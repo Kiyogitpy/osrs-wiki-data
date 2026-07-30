@@ -1,0 +1,48 @@
+{{Mmgtable
+|Activity = Killing [[brine rats]]
+|Category = Combat/Mid
+|Experience1 = Combat
+|Experience1num = 200
+|Experience2 = Hitpoints
+|Experience2num = 66.666
+|Experience3 = Slayer
+|Experience3num = 50
+|Image = [[File:Brine rat.png|100px]]
+|Input1 = Lobster
+|Input1isph = y
+|Input1num = 25
+|Intensity = Moderate
+|Item =
+* [[Rat bone weapon]]
+* [[Spade]]
+* [[Dramen staff|Dramen]] or [[Lunar staff]] (unless elite [[Lumbridge & Draynor Diary]] is completed)
+* Best [[food]] ([[lobsters]] or better)
+|Location = [[Brine Rat Cavern]]
+|Members = Yes
+|Other = Started [[Fairytale II - Cure a Queen]]<br/>Completed [[Lost City]] for [[Dramen staff]] or completed the elite [[Lumbridge & Draynor Diary]]
+|Output1 = Brine sabre
+|Output1num = {{#expr:1*(1/512)}}
+|Output2 = Death rune
+|Output2num = {{#expr:7*(18/128)}}
+|Output3 = Raw shark
+|Output3num = {{#expr:(3*(6/128))+(8*(2/128))}}
+|Output4 = Raw lobster
+|Output4num = {{#expr:10*(6/128)}}
+|Output5 = Raw pike
+|Output5num = {{#expr:18*(2/128)}}
+|Output6 = Blood rune
+|Output6num = {{#expr:4*(2/128)}}
+|Quest = [[Olaf's Quest]]
+|Skill =
+* {{SCP|Slayer|47}}
+* {{SCP|Attack|60+}}, {{SCP|Strength}}, {{SCP|Defence}} recommended
+* {{SCP|Cooking|45+}} recommended
+|isperkill = y
+|kph = 500
+|Details =
+'''The profit rate assumes {{#var:kph}} kills per hour. Your actual profits may be higher or lower depending on your speed and luck.'''
+
+[[Brine rat]]s, which can drop the [[brine sabre]] worth {{Coins|{{GEP|Brine sabre}}}} at a rate of 1/512, are found inside [[Brine Rat Cavern|their cavern]] and require 47 [[Slayer]] and completion of [[Olaf's Quest]]. Using [[Fairy ring]] code {{Fairycode|dks}} is strongly recommended as it takes you south-west of the access point on top of the icy mountain where a [[spade]] is used to dig next to the [[windswept tree]] on the hill. Once inside, head east, then north and west in the cave. Collect the [[death runes]], noted [[sharks]], [[pikes]] and [[lobsters]] they drop. Also, at 45 [[Cooking]], players can camp here by cooking [[raw swordfish]] using [[Olaf Hradson]]'s [[fire]] outside.
+}}
+{{Money making}}
+[[Category:MMG/Combat]]

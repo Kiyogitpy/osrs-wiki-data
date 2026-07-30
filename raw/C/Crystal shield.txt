@@ -1,0 +1,221 @@
+{{External|rs}}
+{{Otheruses|the present day Crystal shield|the item as it functioned before 2019|Crystal shield (historical)}}
+{{Infobox Item
+|version1 = Active
+|version2 = Inactive
+|version3 = New
+|name1 = Crystal shield
+|name2 = Crystal shield (inactive)
+|name3 = Crystal shield
+|image = [[File:Crystal shield.png]]
+|release = [[25 July]] [[2019]]
+|update = Song of the Elves
+|members = Yes
+|quest = No
+|tradeable = No
+|equipable = Yes
+|stackable = No
+|noteable = No
+|options1 = Wield, Check, Revert, Drop
+|options2 = Wield, Revert, Drop
+|options3 = Wield, Check, Revert, Drop
+|wornoptions1 = Check
+|wornoptions2 = None
+|wornoptions3 = No
+|examine = A nice sturdy crystal shield.
+|value = 300000
+|alchable = No
+|weight = 2.721
+|id1 = 23991
+|id2 = 23993
+|id3 = 24127
+|leagueRegion = Tirannwn
+}}
+[[File:Crystal shield detail.png|left|130px]]
+The '''crystal shield''' is a powerful [[Degradation|degradable]] [[Shields|shield]] available after a player completes the [[Roving Elves]] quest, and a possible reward from this quest along with the [[crystal bow]]. To wield the crystal shield, a player must have 70 [[Defence]], 50 [[Agility]], and have completed the Roving Elves quest.
+
+It can be made by combining 40 [[crystal shard]]s with one [[crystal weapon seed]] at a [[singing bowl]] in [[Prifddinas]]. Alternatively, the crystal shield can be purchased from [[Islwyn]] for 750,000 [[coins]] even if the player chose the [[crystal bow]] as their initial quest reward for completing Roving Elves. It can be considered similar to [[Barrows equipment]] due to its substantial power and expensive repair costs. The crystal shield's melee defence bonuses are comparable to those of a [[Dragon sq shield|dragon square shield]]. However, its ranged defence bonus is the highest of any one-handed shield.
+
+==Combat stats==
+{{Infobox Bonuses
+|version1 = Active
+|version2 = Inactive
+|version3 = New
+|bucketname = Active
+|astab = 0
+|aslash = 0
+|acrush = 0
+|amagic1 = -10
+|amagic2 = 0
+|amagic3 = -10
+|arange1 = -10
+|arange2 = 0
+|arange3 = -10
+|dstab1 = +51
+|dstab2 = 0
+|dstab3 = +51
+|dslash1 = +54
+|dslash2 = 0
+|dslash3 = +54
+|dcrush1 = +53
+|dcrush2 = 0
+|dcrush3 = +53
+|dmagic = 0
+|drange1 = +80
+|drange2 = 0
+|drange3 = +80
+|str = 0
+|rstr = 0
+|mdmg = 0
+|prayer = 0
+|slot = shield
+|image = [[File:Crystal shield equipped male.png|190px]]
+|altimage = [[File:Crystal shield equipped female.png|190px]]
+}}
+
+==Uses==
+The crystal shield's extremely high Ranged defence bonus and high melee defence bonuses makes it ideal for prolonged encounters where the player will take a lot of damage over time from multiple attack styles, such as when fighting the [[Dagannoth Kings]] or the [[Moons of Peril]]. While the [[elysian spirit shield]] and [[Dinh's bulwark]] are considered to be the best shields for tanking damage, the crystal shield being extremely cheap in relation to the elysian spirit shield and it allowing the player to wield a weapon at the same time compared to the bulwark makes it a solid choice even in late-game encounters like the [[Inferno]] and the [[Fortis Colosseum]], where it is commonly used among learners of the content. 
+
+Despite this, the shield has no Magic defence bonuses whatsoever, along with having a small penalty to Ranged and Magic attack bonuses. While the former can be mitigated with [[Protect from Magic]], the latter may prove troublesome if the player does not bring any armour switches. Additionally, the shield forbids the use of most Ranged weapons like bows and the [[toxic blowpipe]], along with not allowing melee weapons to benefit from the accuracy and strength bonuses granted by [[defender]]s.
+
+==Creation==
+{{#vardefine:crystalshardvalue|{{#ifexpr:{{#vardefineecho:seedvalue|{{GEP|Enhanced crystal teleport seed}} / 150}} > {{#vardefineecho:divinesupercombatvalue|({{GEP|Divine super combat potion(4)}} - {{GEP|Super combat potion(4)}}) / 0.4}} | {{#var:seedvalue}} | {{#var:divinesupercombatvalue}}}} round 1}}
+<tabber>
+|-| Crafting =
+{{Recipe
+|skill1 = Smithing
+|skill1lvl = 78
+|skill1boostable = Yes
+|skill1exp = 2000
+|skill2 = Crafting
+|skill2lvl = 78
+|skill2boostable = Yes
+|skill2exp = 2000
+|notes = {{SCP|Quest}} Completion of [[Song of the Elves]]
+|members = Yes
+|ticks = 3
+|ticksnote = Takes 3 ticks to create an entire inventory
+|facilities = Singing bowl
+|mat1 = Crystal weapon seed
+|mat2 = Crystal shard
+|mat2quantity = 40
+|mat2cost = {{#var:crystalshardvalue}}
+|mat2itemnote = Value based on {{#ifexpr:{{#var:seedvalue}} > {{#var:divinesupercombatvalue}} | the cost of obtaining by exchanging [[enhanced crystal teleport seed]]s with [[Amrod]] | the potential profit of using the crystal shards to create [[divine super combat potion]]s}}
+|output1 = Crystal shield
+|output1cost = No
+|output1subtxt = Crafting
+}}
+|-| Ilfeen = 
+{{Recipe
+|notes = {{SCP|Quest}} Completion of [[ Roving Elves]]
+|members = Yes
+|ticks = 0
+|facilities = Ilfeen
+|mat1 = Crystal weapon seed
+|mat2 = Coins
+|mat2quantity = 150000
+|mat2quantitynote = Cost from fifth re-enchantment onwards. Initial enchantment is {{NoCoins|750,000|c}}, decreasing with each re-enchantment.
+|mat2cost = 1
+|output1 = Crystal shield
+|output1cost = No
+|output1subtxt = Ilfeen
+}}
+</tabber>
+
+==Degradation==
+The crystal shield starts with 2,500 charges but degrades 1 charge for every non-zero hit while it is equipped. Once the shield runs out of charges, it becomes inactive, losing all stats. In order to use it again, the player must either recharge it with [[crystal shard]]s (if they have completed [[Song of the Elves]]), or revert it into a [[crystal weapon seed]] and convert it via [[Ilfeen]]. Note that if the player chooses the shield as a reward for completing [[Roving Elves]], the crystal shield given to them will only begin with '''500 charges''' instead.
+
+Once the crystal shield has reverted to a crystal seed, a player has the option of either buying a new crystal shield for the cost of 750,000 [[coins]] from [[Islwyn]], which doesn't require a seed, or having the seed converted back into a full shield or bow for a fee.
+
+Ilfeen will recharge crystal weapon seeds into [[crystal bow]]s, [[crystal halberd]]s, or crystal shields. She can be found teleporting back and forth between two clearings in [[Isafdar]]. After completing Song of the Elves, she can be found in the south-west part of [[Prifddinas]].
+
+Initially, Ilfeen charges 750,000 coins to re-enchant a crystal seed into a crystal shield. However, the price is decreased by 150,000 coins each time Ilfeen re-enchants a seed for a player, in the following manner, until reaching the minimum recharge cost of 150,000 coins:
+
+{| class="wikitable"
+!Enchantment
+!Cost for re-enchantment
+!Cost per hit
+|-
+|First
+|{{Coins|750000}}
+|{{Coins|300}}
+|-
+|Second
+|{{Coins|600000}}
+|{{Coins|240}}
+|-
+|Third
+|{{Coins|450000}}
+|{{Coins|180}}
+|-
+|Fourth
+|{{Coins|300000}}
+|{{Coins|120}}
+|-
+|Fifth and thereafter
+|{{Coins|150000}}
+|{{Coins|60}}
+|}
+
+The amount that Ilfeen charges is dependent on the total number of crystal seeds she has re-enchanted, not the number of crystal shields she has recharged. For example, a player who has previously paid Ilfeen to re-enchant a crystal seed into a [[crystal bow]] would only have to pay her {{NoCoins|600000|c}} to re-enchant a seed into a crystal shield.
+
+For players who have completed [[Song of the Elves]], an alternative way of making crystal weapons and shields is using a crystal weapon seed and 40 [[crystal shard]]s along with 78 [[Smithing]] and 78 [[Crafting]] on a [[singing bowl]] in [[Prifddinas]]. Players who do not meet the skill requirements can pay a nearby elf to create the weapon for an additional 20 shards. Crystal shards can be used on the shield to recharge the shield to a maximum of 20,000 charges, with each shard providing 100 charges, adding the shards to the shield does not require the Smithing and Crafting levels. 
+
+However, it is far more cost efficient in the long term to instead use the [[Crystal shard#Value|crystal shards on potions]] and use the money from selling them to re-enchant your crystal equipment.
+
+==Shop locations==
+{{Store locations list|Crystal shield}}
+
+==Used in recommended equipment==
+{{Used in recommended equipment|Crystal shield}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 10 September 2025
+|update = Pet Insurance Rework & More
+|change = The crystal shield can now be used to complete the [[Combat Achievement]] task [[Mine's Better]].
+}}
+{{Subject changes
+|date = 12 March 2025
+|update = Permanent Deadman: World 345 Improvements
+|change = The [[crystal halberd]], [[crystal bow]], and crystal shield supports a bank item option for changing charges, with all three items sharing the same "Quantity" value, using Crystal charges instead of coins.
+}}
+{{Subject changes
+|date = 1 August 2019
+|update = SOTE Changes and Small Game Updates
+|poll = 
+|change = Crystal shields and armour no longer degrade when taking a 0 hit.
+}}
+{{Subject changes
+|date = 25 July 2019
+|update = Song of the Elves
+|poll = Song of the Elves rewards
+|change = Crystal equipment stats no longer become gradually lower as the weapon degrades, converting all imbued crystal shields into crystal weapon seeds and removing the ability to imbue them through [[Nightmare Zone]]. The crystal shield can now alternatively be made through crystal shards instead of paying Ilfeen.
+}}
+{{Subject changes
+|date = 16 April 2015
+|update = Clan Wars Game Modes & More
+|change = A "Check" option was added to see the remaining charges.
+}}
+{{Subject changes
+|date = 13 March 2014
+|update = Rejuvenating the Wilderness: More risk, more reward
+|change = Crystal equipment now reverts to a seed when dropped on death.
+}}
+{{Subject changes
+|date = 26 September 2013
+|update = Patch Notes (26 September 2013)
+|poll = Old School feature poll 10: New Rewards
+|change = Crystal bows and shields can be imbued, making them keep their combat stats unchanged as they degrade.
+}}
+{{Subject changes footer}}
+==Trivia==
+*During the [[Demonic Pacts League]], due to [[regenerate (Demonic Pacts League)]], it was possible for the crystal shield to have more than 20,000 charges.
+
+{{Crystal items}}
+{{Nightmare Zone}}
+{{Roving Elves}}
+
+[[Category:Items with charges]]
+[[Category:Quest items]]

@@ -1,0 +1,83 @@
+{{External|rs=Robe Store owner}}
+{{Infobox NPC
+|name = Wizard Sinina
+|image = [[File:Wizard Sinina.png|150px]]
+|release = [[26 January]] [[2005]]
+|update = Slayer Skill
+|members = Yes
+|race = [[Human]]
+|location = [[Wizards' Guild]]
+|shop = [[Magic Guild Store - Mystic Robes]]
+|gender = Male
+|options = Talk-to, Trade
+|examine = A Supplier of Magical robes.
+|map = {{Map|name=Wizard Sinina|x=2591|y=3088|plane=1|r=6|mtype=square}}
+|id = 3249
+|leagueRegion = Kandarin
+}}
+[[File:Wizard Sinina chathead.png|left]]
+'''Wizard Sinina''' sells [[mystic robes]] and other mystic equipment in the [[Wizards' Guild]] through the [[Magic Guild Store - Mystic Robes|mystic robes store]]. He is located on the {{FloorNumber|uk=1}} of the guild, next to [[Wizard Akutha]].
+
+If a player has achieved 99 [[Magic]], they can purchase a [[magic cape]] and its respective hood from him for 99,000 coins.
+
+Level 66 [[Magic]] is required to access the Wizards' Guild, where Wizard Sinina resides (the level can be [[Temporary skill boost|boosted]]).
+
+==Stock==
+{{StoreTableHead|sellmultiplier=1000|buymultiplier=600|delta=1|bucket=No}}
+{{StoreLine|name=Mystic hat|stock=1000|restock=100}}
+{{StoreLine|name=Mystic robe top|stock=1000|restock=100}}
+{{StoreLine|name=Mystic robe bottom|stock=1000|restock=100}}
+{{StoreLine|name=Mystic gloves|stock=1000|restock=100}}
+{{StoreLine|name=Mystic boots|stock=1000|restock=100}}
+{{StoreTableBottom}}
+===Magic cape===
+If a player has 99 [[Magic]], they will have access to a duplicate version of the shop, with the only difference being the addition of the [[Magic cape]]. The stock of this shop is '''not''' shared with the regular shop.
+{{StoreTableHead|sellmultiplier=1000|buymultiplier=600|delta=1|hidecaption=y|bucket=No}}
+{{StoreLine|name=Magic cape|bucketname=Magic cape#Untrimmed|buy=N/A|stock=1|restock=1|gemw=no}}
+{{StoreTableBottom}}
+===Magic cape(t)===
+For players with 99 [[Magic]] and at least one other [[Skill mastery|99]], they will access a second duplicate shop. Just like the previous, the stock of this shop is not shared with the others.
+{{StoreTableHead|sellmultiplier=1000|buymultiplier=600|delta=1|hidecaption=y|bucket=No}}
+{{StoreLine|name=Magic cape(t)|bucketname=Magic cape#Trimmed|buy=N/A|stock=1|restock=1|gemw=no}}
+{{StoreTableBottom}}
+
+==Dialogue==
+{{hastranscript|NPC}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 27 February 2020
+|update = Game Improvements and Email Linking for Mobile Accounts
+|type =
+|change = Wizard Sinina's dialogue now matches his chat options.
+}}
+{{Subject changes
+|date = 28 June 2018
+|update = Game Integrity Changes: Part 1
+|change = The NPC's name was changed from "Robe Store owner" to "Wizard Sinina".
+}}
+{{Subject changes
+|date = 18 October 2006
+|update = Capes of Achievement... and Goats!
+|change = The NPC was graphically updated.
+}}
+{{Subject changes
+|date = 1 June 2005
+|change = The NPC's mystic robe bottom was graphically updated.
+}}
+{{Subject changes footer}}
+===Gallery (historical)===
+{|style="text-align: center" cellpadding="15"
+|[[File:Wizard Sinina (historical v1).png|center|300x150px]]
+|[[File:Wizard Sinina (historical v2).png|center|300x150px]]
+|[[File:Wizard Sinina.png|center|300x150px]]
+|-
+|26 January 2005 –<br/>1 June 2005
+|1 June 2005 –<br/>18 October 2006
+|18 October 2006 –<br/>present
+|}
+
+{{Wizards' Guild}}
+{{Skillcape}}
+{{Yanille}}

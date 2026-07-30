@@ -1,0 +1,214 @@
+'''Ensouled heads''' are items that can be dropped by their respective monsters. These heads can be reanimated by using the appropriate spell within the [[Arceuus spellbook]] on the head, consuming the head in the process. [[Reanimation spells|Reanimation]] can be cast on any ensouled head within a 31x31 area where that head was dropped by a monster. This will work indefinitely, even if the ensouled head is picked up, so long as it is not put into the [[bank]], [[trade]] screen, [[Grand Exchange]], or [[price checker]]. If the player has put the head into the bank, trade screen, Grand Exchange, or price checker, the reanimation spell will only work within range of the [[Dark Altar]]. 
+
+When reanimated, the monster will attack after the animation completes, and they will override [[Single-way combat]] rules. Upon killing the monster, [[Prayer]] experience will be rewarded. The amount of Prayer experience gained increases with higher-levelled heads. Reanimation spells are divided into four tiers, which determines the [[Magic]] level required in order to use the spell. Some reanimated monsters do have additional requirements, so players should take note of this before reanimating a head.
+
+Wearing [[Zealot's robes]] provides a 1.25% chance per piece (5% for full set) to save the ensouled head after casting the reanimation spell. A chat message "''Your Zealot's robes save the ensouled head but still grant you experience.''" confirms when the effect activates.
+
+Players may send ensouled heads straight to the bank by using a charge of the [[Soul bearer]], a reward from completing the [[Bear Your Soul]] miniquest.
+
+A confirmed list of drop rates can be found here.{{CiteTwitter|author=Mod Kieren|url=https://twitter.com/JagexKieren/status/689153404288004097|date=18 January 2016|archiveurl=https://reldo.runescape.wiki/i/97552|archivedate=25 March 2019|quote=Fair few people asking about ensouled head drop rates... Here you go! [https://pbs.twimg.com/media/CZBdXm_WUAIRceC.png:large]}}
+
+==Ensouled heads==
+''For information about the cost per experience, see [[Calculator:Prayer/Ensouled heads]]''
+
+{| class="wikitable sortable align-center-1 align-left-2 align-left-3 align-center-5 align-left-6 align-left-12" style="text-align:right;"
+! rowspan="2" colspan="2" |Ensouled head
+! rowspan="2" |Reanimated Monster
+! rowspan="2" |Counts toward<br/>{{SCP|Slayer}} Slayer task
+! rowspan="2" colspan="2" |Spell
+! colspan="2" |{{SCP|Magic|link=yes}}
+! colspan="2" |{{SCP|Prayer|link=yes}}
+! rowspan="2" |Runes for spell
+! colspan="2" |Costs
+|-
+!Lvl!!Exp
+!Lvl!!Exp
+!per Reanimation
+!per {{SCP|Prayer}} Exp
+|-
+|{{plinkt|Ensouled goblin head|txt=Goblin}}
+|[[Reanimated goblin]]||{{Yes}}||{{plinkt|Basic Reanimation}}
+|16||32||1||130
+||{{RuneReq|Body=4|Nature=2}}
+|{{Coins|-{{GEP|Body rune|4}}-{{GEP|Nature rune|2}}-{{GEP|Ensouled goblin head}}}}
+|{{Coins|(-{{GEP|Body rune|4}}-{{GEP|Nature rune|2}}-{{GEP|Ensouled goblin head}})/130}}
+|-
+|{{plinkt|Ensouled monkey head|txt=Monkey}}
+|[[Reanimated monkey]]||{{Yes}}||{{plinkt|Basic Reanimation}}
+|16||32||1||182
+||{{RuneReq|Body=4|Nature=2}}
+|{{Coins|(-{{GEP|Body rune|4}}-{{GEP|Nature rune|2}}-{{GEP|Ensouled monkey head}})}}
+|{{Coins|(-{{GEP|Body rune|4}}-{{GEP|Nature rune|2}}-{{GEP|Ensouled monkey head}})/182}}
+|-
+|{{plinkt|Ensouled imp head|txt=Imp}}
+|[[Reanimated imp]]||{{No}}||{{plinkt|Basic Reanimation}}
+|16||32||1||286
+||{{RuneReq|Body=4|Nature=2}}
+|{{Coins|(-{{GEP|Body rune|4}}-{{GEP|Nature rune|2}}-{{GEP|Ensouled imp head}})}}
+|{{Coins|(-{{GEP|Body rune|4}}-{{GEP|Nature rune|2}}-{{GEP|Ensouled imp head}})/286}}
+|-
+|{{plinkt|Ensouled minotaur head|txt=Minotaur}}
+|[[Reanimated minotaur]]||{{Yes}}||{{plinkt|Basic Reanimation}}
+|16||32||1||364
+||{{RuneReq|Body=4|Nature=2}}
+|{{Coins|(-{{GEP|Body rune|4}}-{{GEP|Nature rune|2}}-{{GEP|Ensouled minotaur head}})}}
+|{{Coins|(-{{GEP|Body rune|4}}-{{GEP|Nature rune|2}}-{{GEP|Ensouled minotaur head}})/364}}
+|-
+|{{plinkt|Ensouled scorpion head|txt=Scorpion}}
+|[[Reanimated scorpion]]||{{Yes}}||{{plinkt|Basic Reanimation}}
+|16||32||1||454
+||{{RuneReq|Body=4|Nature=2}}
+|{{Coins|(-{{GEP|Body rune|4}}-{{GEP|Nature rune|2}}-{{GEP|Ensouled scorpion head}})}}
+|{{Coins|(-{{GEP|Body rune|4}}-{{GEP|Nature rune|2}}-{{GEP|Ensouled scorpion head}})/454}}
+|-
+|{{plinkt|Ensouled bear head|txt=Bear}}
+|[[Reanimated bear]]||{{Yes}}||{{plinkt|Basic Reanimation}}
+|16||32||1||480
+||{{RuneReq|Body=4|Nature=2}}
+|{{Coins|(-{{GEP|Body rune|4}}-{{GEP|Nature rune|2}}-{{GEP|Ensouled bear head}})}}
+|{{Coins|(-{{GEP|Body rune|4}}-{{GEP|Nature rune|2}}-{{GEP|Ensouled bear head}})/480}}
+|-
+|{{plinkt|Ensouled unicorn head|txt=Unicorn}}
+|[[Reanimated unicorn]]||{{No}}||{{plinkt|Basic Reanimation}}
+|16||32||1||494
+||{{RuneReq|Body=4|Nature=2}}
+|{{Coins|(-{{GEP|Body rune|4}}-{{GEP|Nature rune|2}}-{{GEP|Ensouled unicorn head}})}}
+|{{Coins|(-{{GEP|Body rune|4}}-{{GEP|Nature rune|2}}-{{GEP|Ensouled unicorn head}})/494}}
+|-
+|{{plinkt|Ensouled dog head|txt=Dog}}
+|[[Reanimated dog]]||{{Yes}}||{{plinkt|Adept Reanimation}}
+|41||80||1||520
+||{{RuneReq|Body=4|Nature=3|Soul=1}}
+|{{Coins|(-{{GEP|Body rune|4}}-{{GEP|Nature rune|3}}-{{GEP|Soul rune|1}}-{{GEP|Ensouled dog head}})}}
+|{{Coins|(-{{GEP|Body rune|4}}-{{GEP|Nature rune|3}}-{{GEP|Soul rune|1}}-{{GEP|Ensouled dog head}})/520}}
+|-
+|{{plinkt|Ensouled chaos druid head|txt=Chaos druid}}
+|[[Reanimated chaos druid]]||{{Yes}}||{{plinkt|Adept Reanimation}}
+|41||80||1||584
+||{{RuneReq|Body=4|Nature=3|Soul=1}}
+|{{Coins|(-{{GEP|Body rune|4}}-{{GEP|Nature rune|3}}-{{GEP|Soul rune|1}}-{{GEP|Ensouled chaos druid head}})}}
+|{{Coins|(-{{GEP|Body rune|4}}-{{GEP|Nature rune|3}}-{{GEP|Soul rune|1}}-{{GEP|Ensouled chaos druid head}})/584}}
+|-
+|{{plinkt|Ensouled giant head|txt=Giant}}
+|[[Reanimated giant]]||{{Maybe|Partial}}<ref group="t">Only works for [[Hill Giant]] tasks, regardless of the type of giant the head was obtained from.</ref>||{{plinkt|Adept Reanimation}}
+|41||80||1||650
+||{{RuneReq|Body=4|Nature=3|Soul=1}}
+|{{Coins|(-{{GEP|Body rune|4}}-{{GEP|Nature rune|3}}-{{GEP|Soul rune|1}}-{{GEP|Ensouled giant head}})}}
+|{{Coins|(-{{GEP|Body rune|4}}-{{GEP|Nature rune|3}}-{{GEP|Soul rune|1}}-{{GEP|Ensouled giant head}})/650}}
+|-
+|{{plinkt|Ensouled ogre head|txt=Ogre}}
+|[[Reanimated ogre]]||{{Yes}}||{{plinkt|Adept Reanimation}}
+|41||80||1||716
+||{{RuneReq|Body=4|Nature=3|Soul=1}}
+|{{Coins|(-{{GEP|Body rune|4}}-{{GEP|Nature rune|3}}-{{GEP|Soul rune|1}}-{{GEP|Ensouled ogre head}})}}
+|{{Coins|(-{{GEP|Body rune|4}}-{{GEP|Nature rune|3}}-{{GEP|Soul rune|1}}-{{GEP|Ensouled ogre head}})/716}}
+|-
+|{{plinkt|Ensouled elf head|txt=Elf}}
+|[[Reanimated elf]]||{{Yes}}||{{plinkt|Adept Reanimation}}
+|41||80||1||754
+||{{RuneReq|Body=4|Nature=3|Soul=1}}
+|{{Coins|(-{{GEP|Body rune|4}}-{{GEP|Nature rune|3}}-{{GEP|Soul rune|1}}-{{GEP|Ensouled elf head}})}}
+|{{Coins|(-{{GEP|Body rune|4}}-{{GEP|Nature rune|3}}-{{GEP|Soul rune|1}}-{{GEP|Ensouled elf head}})/754}}
+|-
+|{{plinkt|Ensouled troll head|txt=Troll}}
+|[[Reanimated troll]]||{{Yes}}||{{plinkt|Adept Reanimation}}
+|41||80||1||780
+||{{RuneReq|Body=4|Nature=3|Soul=1}}
+|{{Coins|(-{{GEP|Body rune|4}}-{{GEP|Nature rune|3}}-{{GEP|Soul rune|1}}-{{GEP|Ensouled troll head}})}}
+|{{Coins|(-{{GEP|Body rune|4}}-{{GEP|Nature rune|3}}-{{GEP|Soul rune|1}}-{{GEP|Ensouled troll head}})/780}}
+|-
+|{{plinkt|Ensouled horror head|txt=Horror}}
+|[[Reanimated horror]]||{{Maybe|Partial}}<ref group="t">Only works for [[jungle horror]] tasks, regardless of the type of horror the head was obtained from.</ref>||{{plinkt|Adept Reanimation}}
+|41||80||1||832
+||{{RuneReq|Body=4|Nature=3|Soul=1}}
+|{{Coins|(-{{GEP|Body rune|4}}-{{GEP|Nature rune|3}}-{{GEP|Soul rune|1}}-{{GEP|Ensouled horror head}})}}
+|{{Coins|(-{{GEP|Body rune|4}}-{{GEP|Nature rune|3}}-{{GEP|Soul rune|1}}-{{GEP|Ensouled horror head}})/832}}
+|-
+|{{plinkt|Ensouled kalphite head|txt=Kalphite}}
+|[[Reanimated kalphite]]||{{Yes}}||{{plinkt|Expert Reanimation}}
+|72||138||1||884
+||{{RuneReq|Nature=3|Blood=1|Soul=2}}
+|{{Coins|(-{{GEP|Blood rune|1}}-{{GEP|Nature rune|3}}-{{GEP|Soul rune|2}}-{{GEP|Ensouled kalphite head}})}}
+|{{Coins|(-{{GEP|Blood rune|1}}-{{GEP|Nature rune|3}}-{{GEP|Soul rune|2}}-{{GEP|Ensouled kalphite head}})/884}}
+|-
+|{{plinkt|Ensouled dagannoth head|txt=Dagannoth}}
+|[[Reanimated dagannoth]]||{{Yes}}||{{plinkt|Expert Reanimation}}
+|72||138||1||936
+||{{RuneReq|Nature=3|Blood=1|Soul=2}}
+|{{Coins|(-{{GEP|Blood rune|1}}-{{GEP|Nature rune|3}}-{{GEP|Soul rune|2}}-{{GEP|Ensouled dagannoth head}})}}
+|{{Coins|(-{{GEP|Blood rune|1}}-{{GEP|Nature rune|3}}-{{GEP|Soul rune|2}}-{{GEP|Ensouled dagannoth head}})/936}}
+|-
+|{{plinkt|Ensouled bloodveld head|txt=Bloodveld}}
+|[[Reanimated bloodveld]]||{{Yes}}||{{plinkt|Expert Reanimation}}
+|72||138||1||1,040
+||{{RuneReq|Nature=3|Blood=1|Soul=2}}
+|{{Coins|(-{{GEP|Blood rune|1}}-{{GEP|Nature rune|3}}-{{GEP|Soul rune|2}}-{{GEP|Ensouled bloodveld head}})}}
+|{{Coins|(-{{GEP|Blood rune|1}}-{{GEP|Nature rune|3}}-{{GEP|Soul rune|2}}-{{GEP|Ensouled bloodveld head}})/1040}}
+|-
+|{{plinkt|Ensouled tzhaar head|txt=TzHaar}}
+|[[Reanimated TzHaar]]||{{Yes}}||{{plinkt|Expert Reanimation}}
+|72||138||1||1,104
+||{{RuneReq|Nature=3|Blood=1|Soul=2}}
+|{{Coins|(-{{GEP|Blood rune|1}}-{{GEP|Nature rune|3}}-{{GEP|Soul rune|2}}-{{GEP|Ensouled tzhaar head}})}}
+|{{Coins|(-{{GEP|Blood rune|1}}-{{GEP|Nature rune|3}}-{{GEP|Soul rune|2}}-{{GEP|Ensouled tzhaar head}})/1104}}
+|-
+|{{plinkt|Ensouled demon head|txt=Demon}}
+|[[Reanimated demon]]||{{Maybe|Partial}}<ref group="t">Only works for [[lesser demon]] tasks, regardless of the type of demon the head was obtained from.</ref>||{{plinkt|Expert Reanimation}}
+|72||138||1||1,170
+||{{RuneReq|Nature=3|Blood=1|Soul=2}}
+|{{Coins|(-{{GEP|Blood rune|1}}-{{GEP|Nature rune|3}}-{{GEP|Soul rune|2}}-{{GEP|Ensouled demon head}})}}
+|{{Coins|(-{{GEP|Blood rune|1}}-{{GEP|Nature rune|3}}-{{GEP|Soul rune|2}}-{{GEP|Ensouled demon head}})/1170}}
+|-
+|{{plinkt|Ensouled hellhound head|txt=Hellhound}}
+|[[Reanimated hellhound]]||{{Yes}}||{{plinkt|Expert Reanimation}}
+|72||138||1||1,200
+||{{RuneReq|Nature=3|Blood=1|Soul=2}}
+|{{Coins|(-{{GEP|Blood rune|1}}-{{GEP|Nature rune|3}}-{{GEP|Soul rune|2}}-{{GEP|Ensouled hellhound head}})}}
+|{{Coins|(-{{GEP|Blood rune|1}}-{{GEP|Nature rune|3}}-{{GEP|Soul rune|2}}-{{GEP|Ensouled hellhound head}})/1200}}
+|-
+|{{plinkt|Ensouled aviansie head|txt=Aviansie}}
+|[[Reanimated aviansie]]||{{Yes}}||{{plinkt|Master Reanimation}}
+|90||170||1||1,234
+||{{RuneReq|Nature=4|Blood=2|Soul=4}}
+|{{Coins|(-{{GEP|Blood rune|2}}-{{GEP|Nature rune|4}}-{{GEP|Soul rune|4}}-{{GEP|Ensouled aviansie head}})}}
+|{{Coins|(-{{GEP|Blood rune|2}}-{{GEP|Nature rune|4}}-{{GEP|Soul rune|4}}-{{GEP|Ensouled aviansie head}})/1234}}
+|-
+|{{plinkt|Ensouled abyssal head|txt=Abyssal}}
+|[[Reanimated abyssal]]||{{Yes}}||{{plinkt|Master Reanimation}}
+|90||170||1||1,300
+||{{RuneReq|Nature=4|Blood=2|Soul=4}}
+|{{Coins|(-{{GEP|Blood rune|2}}-{{GEP|Nature rune|4}}-{{GEP|Soul rune|4}}-{{GEP|Ensouled abyssal head}})}}
+|{{Coins|(-{{GEP|Blood rune|2}}-{{GEP|Nature rune|4}}-{{GEP|Soul rune|4}}-{{GEP|Ensouled abyssal head}})/1300}}
+|-
+|{{plinkt|Ensouled dragon head|txt=Dragon}}
+|[[Reanimated dragon]]||{{No}}||{{plinkt|Master Reanimation}}
+|90||170||1||1,560
+||{{RuneReq|Nature=4|Blood=2|Soul=4}}
+|{{Coins|(-{{GEP|Blood rune|2}}-{{GEP|Nature rune|4}}-{{GEP|Soul rune|4}}-{{GEP|Ensouled dragon head}})}}
+|{{Coins|(-{{GEP|Blood rune|2}}-{{GEP|Nature rune|4}}-{{GEP|Soul rune|4}}-{{GEP|Ensouled dragon head}})/1560}}
+|}
+{{Reflist|group=t}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 10 January 2024
+|update = Children of the Sun
+|poll = Varlamore Activities & Kourend Changes
+|change = As [[Kourend Favour]] has been removed, killing reanimated monsters no longer rewards it.
+}}
+{{Subject changes
+|date = 30 March 2022
+|update = Guardians of the Rift Improvements
+|change = Ensouled heads can now drop in instanced areas.
+}}
+{{Subject changes footer}}
+
+==Trivia==
+* Brimstone keys have a chance to appear if reanimated in the designated slayer area.
+* Reanimated creatures will not count towards [[God Wars Dungeon]] kill count to their respective gods.
+==References==
+{{Reflist}}
+
+{{Ensouled heads}}
+[[Category:Ensouled heads|*]]

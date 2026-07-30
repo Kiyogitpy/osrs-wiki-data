@@ -1,0 +1,203 @@
+{{External|rs=General stores|rsc=General Store}}
+The '''general store''' is a type of shop placed in many locations in [[Gielinor]]. Unlike [[specialty shop]]s, general stores usually accept all tradeable items, making them a useful place to sell miscellaneous goods that do not have a dedicated store. General stores are identified on the [[map]] by a pot [[File:General store icon.png]] [[icon]]. Many general stores have both a [[shop keeper]] and a [[shop assistant]], both of which can be used to access the shop stock.
+
+==Staples==
+[[File:Lumbridge General Store.png|thumb|250px|A typical general store.]]
+Each general store carries a few commonly used, inexpensive items. It rarely runs out of these items for long, as they tend to restock quickly. The following is the most conventional inventory for a general store:
+*[[Pot]]
+*[[Jug]]
+*[[Empty jug pack]]
+*[[Shears]]
+*[[Bucket]]
+*[[Bowl]]
+*[[Cake tin]]
+*[[Tinderbox]]
+*[[Chisel]]
+*[[Hammer]]
+Most general stores available in the [[free-to-play]] map area also carry the following:
+*[[Newcomer map]]
+*[[Security book]]
+Other common items for the general store include:
+*[[Rope]]
+*[[Knife]]
+*[[Vial of water]]
+*[[Pestle and mortar]]
+*[[Candle]]
+*[[Unlit torch]]
+*[[Cooked meat]]
+*[[Bronze pickaxe]]
+*[[Bronze axe]]
+*[[Iron axe]]
+*[[Spade]]
+
+==Anything goes==
+[[File:Lumbridge General Store stock.png|thumb|The stock of a typical general store.]]
+In addition to regular stock, players may sell any tradeable item to a store, so the general store in each town will often have a stock of the local specialty, though any item can be sold to any location. A player can buy any item in the general store that they want if they have enough money. Bargains may sometimes be found from players unaware of typically higher street prices, or in too much of a hurry to find a buyer.
+
+===Player sell prices===
+When selling to a general store, the price when it has no stock of that item is the low alchemy value, i.e. 40% of the item's in-game [[value]] (the item's stock price when buying from a [[specialty shop]]). The minimum price the player receives for selling any item is 10% of the item's [[value]], so 25% of the item's initial (low alchemy/general store) price.
+
+Every overstocked item causes the selling price to decrease by a certain percentage of the item's value. Since all [[Free-to-play|free to play]] stores have this value at 3%, this causes the minimum price (10% of the item's [[value]]) to be reached after the store is overstocked with 10 of that item, the lowest value is 0.3% reaching the minimum after 100 items.
+
+<math>\text{Sell price} = \text{Value}  \times \frac{\text{Max}(10,  \text{BuyPercentage} - \text{Stock} \times \text{ChangePercentage} )}{100}</math>
+
+For example, [[tiara]] has a [[value]] of 100 [[coins]] and a Low Alch price of 40 coins so the first tiara is sold for that. The lowest price that tiaras go for is 10% of item's [[value]] which is 10 coins. Each sold tiara decreases the price by 3% of 100 coins = 3 coins.
+
+<math>\text{Sell price} = 100  \times \frac{\text{Max}(10,  \text{40} - \text{Stock} \times \text{3} )}{100} = \text{Max}(10,  \text{40} - \text{Stock} \times \text{3} )</math>
+
+'''Note:''' The general stores in the [[Bandit Camp (Wilderness)|Wilderness Bandit Camp]] ([[Bandit Duty Free|Bandit Duty Free General Store]]), and in [[Rogues' Den]] ([[Martin Thwait's Lost and Found]]) will buy items at a high alchemy price, which is 60% of its [[value]], or 150% of the price offered in normal general stores. The general stores in [[West Ardougne]] ([[West Ardougne General Store]]), [[Pollnivneach]] ([[Pollnivneach general store.|Pollnivneach general store]]), and the [[Legends' Guild]] ([[Legends Guild General Store.|Legends Guild General Store]]) will buy items at 55% of their [[value]], or 137.5% of the price offered in normal general stores.
+
+'''Note for members:''' Given the combinations: the [[Martin Thwait's Lost and Found]] is the best place to sell items up to 10 at a time,  up to 44 items the 55%-1% stores give the best value (for example the [[Legends Guild General Store.|Legends Guild General Store]]). If selling more items at once the [[Void Knight General Store]] and [[Jennifer's General Supplies]] offer the best prices given the low change value. If selling tiaras (with the value of 100), selling 10 gives {{Coins|550}}, {{Coins|550}} and {{Coins|423}} and 100 gives {{Coins|1660}}, {{Coins|2045}} and {{Coins|2525}} respectively.
+
+===Player buy prices===
+When buying items from a general store, the price starts at 127% of the item's [[value]] with 1 item in stock and decreases by 3% (in F2P) with each extra item stocked until it reaches 30% of the item's [[value]] at 34 items in stock.
+
+<math>\text{Buy price} = \text{Max}\left(\frac{\text{Value} \times (130 - 3 \times \text{Stock})}{100}, \frac{30 \times \text{Value}}{100}\right)</math>
+
+==Locations==
+{|class="wikitable sortable"
+!Store
+!Location
+!Buys at
+!Change<br/>per sale
+!Members
+|-
+|[[Aemad's Adventuring Supplies.]]||[[East Ardougne]]||40%||2%||{{Members|Yes}}
+|-
+|[[Al Kharid General Store]]||[[Al Kharid]]||40%||3%||{{Members|No}}
+|-
+|[[Aldarin General Store]]||[[Aldarin]]||40%||3%||{{Members|Yes}}
+|-
+|[[Arhein's General Goods]]||[[Catherby]]||40%||3%||{{Members|Yes}}
+|-
+|[[Arnold's Eclectic Supplies.]]||[[Piscatoris Fishing Colony]]||55%||2%||{{Members|Yes}}
+|-
+|[[Auburnvale General Store]]||[[Auburnvale]]||40%||3%||{{Members|Yes}}
+|-
+|[[Aurel's Supplies]]||[[Burgh de Rott]]||40%||3%||{{Members|Yes}}
+|-
+|[[Bandit Duty Free]]||[[Wilderness Bandit Camp]]||60%||3%||{{Members|No}}
+|-
+|[[Bolkoy's Village Shop]]||{{FloorNumber|uk=1}} of [[Tree Gnome Village (location)|Tree Gnome Village]]||40%||3%||{{Members|Yes}}
+|-
+|[[Burthorpe Supplies]]||[[Burthorpe]]||40%||3%||{{Members|Yes}}
+|-
+|[[Cam Torum General Store]]||[[Cam Torum]]||40%||3%||{{Members|Yes}}
+|-
+|[[Dal's General Ogre Supplies]]||[[Gu'Tanoth]]||40%||3%||{{Members|Yes}}
+|-
+|[[Darkmeyer General Store]]||[[Darkmeyer]]||40%||3%||{{Members|Yes}}
+|-
+|[[Dorgesh-Kaan General Supplies]]||[[Dorgesh-Kaan]]||55%||3%||{{Members|Yes}}
+|-
+|[[Durrik's Goods]]||[[Deepfin Mine]]||15%||0.8%||{{Members|Yes}}
+|-
+|[[Dwarven shopping store]]||[[Dwarven Mine]]||30%||3%||{{Members|No}}
+|-
+|[[Edgeville General Store]]||[[Edgeville]]||40%||3%||{{Members|No}}
+|-
+|[[Falador General Store]]||[[Falador]]||40%||3%||{{Members|No}}
+|-
+|[[Fortis General Store]]||[[Civitas illa Fortis]]||40%||3%||{{Members|Yes}}
+|-
+|[[Fossil Island General Store]]||[[Museum Camp]]||40%||3%||{{Members|Yes}}
+|-
+|[[General Store (Canifis)]]||[[Canifis]]||10%||3%||{{Members|Yes}}
+|-
+|[[Gunslik's Assorted Items]]||[[Keldagrim]]||40%||3%||{{Members|Yes}}
+|-
+|[[Ifaba's General Store]]||[[Ape Atoll]]||50%||2%||{{Members|Yes}}
+|-
+|[[Jennifer's General Supplies]]||[[Shayzien]]||40%||0.3%||{{Members|Yes}}
+|-
+|[[Jiminua's Jungle Store.]]||[[Karamja]]||50%||2%||{{Members|Yes}}
+|-
+|[[Jiminua's Jungle Store.]] (diary)||[[Karamja]]||55%{{Efn|Requires [[Karamja gloves 3]] or better to be equipped|group=T|name=Buy}}||2%||{{Members|Yes}}
+|-
+|[[Karamja General Store]]||[[Musa Point]] ([[Karamja]])||40%||3%||{{Members|No}}
+|-
+|[[Karamja General Store]] (diary)||[[Musa Point]] ([[Karamja]])||60%{{Efn|group=T|name=Buy}}||3%||{{Members|Yes}}
+|-
+|[[Kastori General Store]]||[[Kastori]]||40%||3%||{{Members|Yes}}
+|-
+|[[Khazard General Store]]||[[Port Khazard]]||40%||1%||{{Members|Yes}}
+|-
+|[[Leenz's General Supplies]]||[[Port Piscarilius]]||40%||1%||{{Members|Yes}}
+|-
+|[[Legends Guild General Store.]]||{{FloorNumber|uk=1}} of [[Legends' Guild]]||55%||1%||{{Members|Yes}}
+|-
+|[[Little Munty's Little Shop]]||[[Lovakengj]]||40%||1%||{{Members|Yes}}
+|-
+|[[Little Shop of Horace]]||[[Hosidius]]||40%||1%||{{Members|Yes}}
+|-
+|[[Lletya General Store]]||[[Lletya]]||40%||3%||{{Members|Yes}}
+|-
+|[[Lumbridge General Store]]||[[Lumbridge]]||40%||3%||{{Members|No}}
+|-
+|[[Martin Thwait's Lost and Found.]]||[[Rogues' Den]]||60%||2%||{{Members|Yes}}
+|-
+|[[Miscellanian General Store]]||[[Miscellania and Etceteria Dungeon]]||40%||3%||{{Members|Yes}}
+|-
+|[[Moon Clan General Store.]]||[[Lunar Isle]]||55%||1%||{{Members|Yes}}
+|-
+|[[Nardah General Store.]]||[[Nardah]]||40%||3%||{{Members|Yes}}
+|-
+|[[Obli's General Store.]]||[[Shilo Village (location)|Shilo Village]]||50%||2%||{{Members|Yes}}
+|-
+|[[Obli's General Store.]] (diary)||[[Shilo Village (location)|Shilo Village]]||60%{{Efn|Requires [[Karamja gloves 1]] or better to be equipped|group=T}}||2%||{{Members|Yes}}
+|-
+|[[Outer Fortis General Store]]||[[Outer Fortis]]||40%||3%||{{Members|Yes}}
+|-
+|[[Pollnivneach general store.]]||[[Pollnivneach]]||55%||1%||{{Members|Yes}}
+|-
+|[[Port Phasmatys General Store]]||[[Port Phasmatys]]||40%||3%||{{Members|Yes}}
+|-
+|[[Port Roberts General Store]]||[[Port Roberts]]||40%||3%||{{Members|Yes}}
+|-
+|[[Prifddinas General Store]]||[[Prifddinas]]||40%||3%||{{Members|Yes}}
+|-
+|[[Quartermaster's Stores]]||[[Tyras Camp]]||40%||3%||{{Members|Yes}}
+|-
+|[[Quetzacalli Gorge General Store]]||[[Quetzacalli Gorge]]||40%||3%||{{Members|Yes}}
+|-
+|[[Rasolo the Wandering Merchant]]||South of [[Baxtorian Falls]]||5%||3%||{{Members|Yes}}
+|-
+|[[Razmire General Store.]]||[[Mort'ton]]||40%||3%||{{Members|Yes}}
+|-
+|[[Regath's Wares]]||[[Arceuus]]||40%||1%||{{Members|Yes}}
+|-
+|[[Rimmington General Store]]||[[Rimmington]]||40%||3%||{{Members|No}}
+|-
+|[[Salvager Overlook General Store]]||[[Salvager Overlook]]||40%||3%||{{Members|Yes}}
+|-
+|[[Sigmund the Merchant (shop)]]||[[Rellekka]]||50%||3%||{{Members|Yes}}
+|-
+|[[Sunset Coast General Store]]||[[Sunset Coast]]||40%||3%||{{Members|Yes}}
+|-
+|[[Tal Teklan General Store]]||[[Tal Teklan]]||40%||3%||{{Members|Yes}}
+|-
+|[[The Lighthouse Store]]||[[Lighthouse]]||55%||3%||{{Members|Yes}}
+|-
+|[[Trader Stan's Trading Post]]||{{NA}}||15%||2%||{{Members|Yes}}
+|-
+|[[Varrock General Store]]||[[Varrock]]||40%||3%||{{Members|No}}
+|-
+|[[Void Knight General Store]]||[[Void Knights' Outpost]]||40%||0.3%||{{Members|Yes}}
+|-
+|[[Warrens General Store]]||[[The Warrens]]||40%||3%||{{Members|Yes}}
+|-
+|[[West Ardougne General Store]]||[[West Ardougne]]||55%||2%||{{Members|Yes}}
+|-
+|[[Zanaris General Store]]||[[Zanaris]]||40%||3%||{{Members|Yes}}
+|}
+{{Notelist|group=T}}
+
+==Trivia==
+* Despite having the general store icon, [[Bandit Bargains]] in the [[Bandit Camp (Kharidian Desert)|desert bandit camp]] and [[Bedabin Village Bartering]] in the [[Bedabin Camp]] only buy and sell items that are stocked by default, rather than accepting any tradeable item like other general stores.
+*The [[Shantay Pass Shop]] and [[Ali's Discount Wares]] sell several items typically found at general stores, but only buy the items stocked by default.
+*The [[Bunbridge General Store]] and its cunicular [[Shop keeper (2020 Easter event)|shop keeper]] could be accessed in [[Bunbridge]] during the [[2020 Easter event]]. Curiously, the shop's stock was not identical to the [[Lumbridge General Store]], with the latter selling [[Knife|knives]] and [[spade]]s.
+*If players sell too many different items to a shop, it can fill up, preventing new item types from being sold. Players who attempt it will receive the message “The shop has run out of space.”
+
+{{General stores}}
+{{Shops}}
+[[Category:General stores]]

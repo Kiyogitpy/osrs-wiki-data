@@ -1,0 +1,58 @@
+{{Infobox Ship Part
+|name = Saradominist trim
+|image = [[File:Boat trim (skiff, Saradominist).png|200px]]
+|icon = [[File:Saradominist paint.png]]
+|release = [[19 November]] [[2025]]
+|update = Sailing is OUT TODAY!
+|members = Yes
+|examine = A strong blue trim to decorate your boat in the colour of Saradomin. Does not make surrounding water holy.
+|id = 59639,59657
+|itemid = 32299
+}}
+The '''Saradominist trim''' is a cosmetic boat [[trim]] which changes the colour of the trim on [[skiff]]s and [[sloop]]s. It is built via the [[boat schematics]] board at the [[Shipyard]], requiring level 25 [[Sailing]] and 20 [[Construction]].
+
+==Creation==
+<tabber>
+|-| Skiff=
+{{Recipe
+|skill1 = Sailing
+|skill1lvl = 25
+|skill1boostable = Yes
+|skill1exp = 0
+|skill2 = Construction
+|skill2lvl = 20
+|skill2boostable = Yes
+|skill2exp = 10
+|members = Yes
+|ticks = 5
+|facilities = Boat schematics
+|mat1 = Saradominist paint
+|mat1cost = No
+|mat1quantity = 1
+|output1 = Saradominist trim
+|output1pic = Saradominist paint
+|output1subtxt = Skiff
+}}
+|-| Sloop=
+{{Recipe
+|skill1 = Sailing
+|skill1lvl = 25
+|skill1boostable = Yes
+|skill1exp = 0
+|skill2 = Construction
+|skill2lvl = 20
+|skill2boostable = Yes
+|skill2exp = 20
+|members = Yes
+|ticks = 5
+|facilities = Boat schematics
+|mat1 = Saradominist paint
+|mat1cost = No
+|mat1quantity = 2
+|output1 = Saradominist trim
+|output1pic = Saradominist paint
+|output1subtxt = Sloop
+}}
+</tabber>
+
+{{Shipbuilding}}

@@ -1,0 +1,42 @@
+{{external|rs}}
+[[File:Minimap.png|right]]
+[[File:Wiki lookup.png|left]]
+[[File:Wiki lookup (mobile).png|left]]
+The '''Wiki lookup''' is a button found on the bottom right corner of the [[Minimap]], directly beneath the [[world map]]. It uses this wiki's [[RuneScape:Lookup|RSLookup extension]] and allows players to query searches from in-game to this Wiki. Wiki integration was added [[23 January]] [[2020]].
+
+Players can enable the Wiki lookup button via the Interfaces tab within the [[Settings]] interface, and can be re-disabled in the same manner.
+
+==Functions==
+Right clicking the Wiki lookup icon displays two options:
+
+* The Lookup-entity option, when clicked, becomes highlighted. While the icon is highlighted, players can click on an NPC, object or item (in the [[Inventory]] as well as in the [[Worn Equipment]] tab) to open the relevant Wiki page, if one is available, in the player's default web browser. This can even be used for entities that the player is unable to reach (for example, using the lookup-entity on an NPC behind a closed door).
+* The Search option, allows players to enter a term in the chatbox and search the Wiki for any relevant pages.
+
+===Other wiki lookup features===
+In addition to the wiki lookup button, there are other methods to reach the Wiki via in-game means:
+* The [[Account Management]]'s links tab contains a link to the [[Main Page]].
+* Typing <code>::wiki [query]</code> in the chatbox. For example, typing <code>::wiki Weird gloop</code> will open the wiki article for [[Weird gloop]]. 
+** Redirects, such as <code>::wiki fandom</code> (which redirects to [[Fossilised dung]]) will work as well.
+* Right-clicking a quest in the [[Quest]] tab will provide a link to the full and quick guides for that quest.
+* Right-clicking a diary in the [[Achievement Diary]] tab will provide a link to the specific diary.
+* Whilst viewing a specific boss/raid within the [[Combat Achievements]] interface, the lookup button can be clicked on to open the wiki article for that boss/raid.
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 23 April 2026
+|update = Leagues VI Changes
+|change = 
+* Using the wiki lookup on items in the [[bank]] or the [[Grand Exchange]] no longer causes a crash on mobile.
+* You can now use the wiki look-up functionality on items in the bank when the bank interface is open.
+}}
+{{Subject changes
+|date = 20 April 2022
+|update = IOS Closed Beta & Inventory Rework
+|change = 
+* The Wiki lookup will now direct players to articles more reliably; for example, using the lookup on an item named "Key" will now bring up the article for the specific key rather than the article named [[Key]]. 
+* The line-of-sight requirement has been removed, allowing looking up of objects or NPCs that are out of the player's range.
+}}
+{{Subject changes footer}}
+
+{{Interface}}

@@ -1,0 +1,26 @@
+{{External|rs}}
+{{Infobox NPC
+|version1 = 1
+|version2 = 2
+|name = Pyramid block
+|image = [[File:Pyramid block (Agility Pyramid).png|250x250px]]
+|release = [[16 January]] [[2006]]
+|update = Agility Pyramid
+|members = Yes
+|race = N/A
+|location = [[Agility Pyramid]]
+|examine = A pyramid block.
+|map1 = {{Map|x=3366|y=2845|plane=3|r=3|mapID=-1|mtype=square}}
+|map2 = {{Map|x=3372|y=2847|plane=1|r=3|mapID=-1|mtype=square}}
+|id1 = 5787
+|id2 = 5788
+|leagueRegion = Desert
+}}
+Moving '''pyramid blocks''' may push players off the level of the [[Agility Pyramid]] they're found on. If timed properly, players will be able to get past these blocks. If incorrectly timed, players will be pushed down to the level below and receive eight damage.
+
+Pyramid block movement is bound to a 15-[[Game tick|tick]] cycle.
+For 10 ticks, the block does not obstruct movement; for the other 5 ticks, it does.
+The obstruction begins the tick the block starts extending visually, and ends 1 tick after the block starts retracting visually.
+The two pyramid blocks are not necessarily synchronized.
+
+{{Agility course obstacles}}

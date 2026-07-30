@@ -1,0 +1,219 @@
+{{Switch infobox
+|text1 = In combat
+|item1 =
+{{Infobox Monster
+|name = Manta ray
+|image = [[File:Manta ray (Sailing).png|280px]]
+|release = [[19 November]] [[2025]]
+|update = Sailing is OUT TODAY!
+|members = Yes
+|combat = 133
+|size = 3
+|examine = Might be feeling a little flat.
+|xpbonus = 
+|max hit = 8
+|aggressive = No
+|poisonous = No
+|attack style = [[Slash]]
+|attack speed = 4
+|respawn = 50
+|hitpoints = 194
+|att = 155
+|str = 75
+|def = 40
+|mage = 1
+|range = 0
+|attbns = 0
+|strbns = 0
+|amagic = 0
+|mbns = 0
+|arange = 0
+|rngbns = 0
+|dstab = 0
+|dslash = 0
+|dcrush = 0
+|dmagic = 0
+|dlight = 50
+|dstandard = 50
+|dheavy = 20
+|poisonresistance = 0
+|venomresistance = 100
+|immuneburn = Immune to strong burns
+|id = 15220
+|leagueRegion = N/A
+}}
+|text2 = Defeated
+|item2 =
+{{Infobox NPC
+|name = Manta ray
+|image = [[File:Manta ray (Sailing, defeated).png|250px]]
+|release = [[19 November]] [[2025]]
+|update = Sailing is OUT TODAY!
+|level = 133
+|members = Yes
+|location = Varies
+|options = Harvest
+|examine = Might be feeling even more flat.
+|map = No
+|id = 15221
+|leagueRegion = No
+}}
+}}
+'''Manta rays''' are monsters that can be found in the [[Shrouded Ocean]]. They may be assigned as a [[bounty task]] starting at 60 [[Sailing]]. A guaranteed bounty task can be received from [[Port Tyras]]. They commonly drop [[ray barbs]] which can be used to make [[trawling net]]s.
+
+When killed, they frequently drop large numbers of [[Herbs|grimy herbs]] and [[seeds]]. If hunting them for an extended period of time, consider bringing along a [[herb sack]] and/or [[seed box]]. They also drop [[raw manta ray]]s, which can be stored in a [[fish barrel]] to save inventory space. 
+
+Any boat with a [[rune keel]] or better will not take any damage from manta rays.
+
+==Locations==
+{{LocTableHead}}
+{{LocLine
+|location = [[The Everdeep]] - south of [[Deepfin Point]]
+|levels = 133
+|members = Yes
+|1927,2665|1932,2650|1935,2684|1940,2670|1956,2677|1963,2668|1977,2669|1954,2653|1969,2643|1964,2633|1951,2637|1945,2626|1934,2634
+|leagueRegion = N/A
+}}
+{{LocLine
+|location = [[Southern Expanse]] - south-west of the [[Isle of Serpents]]
+|levels = 133
+|members = Yes
+|1682,2360|1673,2357|1670,2348|1694,2355|1706,2354|1710,2347|1696,2332|1704,2337|1697,2344|1675,2337|1682,2327|1689,2348|1687,2342
+|leagueRegion = N/A
+}}
+{{LocLine
+|location = [[Southern Expanse]] - west of [[Sunbleak Island]]
+|levels = 133
+|members = Yes
+|1992,2320|1996,2340|2002,2324|2008,2335|2006,2346|2018,2322|2026,2331|2020,2342|2023,2348|2023,2360|2035,2322|2042,2346|2043,2337
+|leagueRegion = N/A
+}}
+{{LocTableBottom}}
+
+==Bounty info==
+{{BountyTaskList|monster=Manta ray (monster)}}
+
+==Drops==
+{{DropLogProject|kills=473448}}
+
+The average value of a manta ray kill is {{Coins|{{Average drop value|raw=yes}}}}.
+
+===Pre-roll===
+{{DropsTableHead}}
+{{DropsLine|name=Ray barbs|quantity=1|rarity=1/20}}
+{{DropsTableBottom}}
+
+===Sailing seeds and frags===
+{{DropsTableHead}}
+{{DropsLine|name=Pillar frag|quantity=1|rarity=16/297}} <!-- 8/99 then 1,2 / 3 -->
+{{DropsLine|name=Umbral frag|quantity=1|rarity=8/297}}
+{{DropsLine|name=Camphor seed|quantity=1|rarity=15/1980}} <!-- 1/99 then 15,4,1 / 20 -->
+{{DropsLine|name=Ironwood seed|quantity=1|rarity=4/1980}}
+{{DropsLine|name=Rosewood seed|quantity=1|rarity=1/1980}}
+{{DropsTableBottom}}
+
+===Seeds===
+''There is a 30/99 chance of receiving 1-2 seeds from the [[uncommon seed drop table]], a 6/99 chance of receiving 1 seed from the [[rare seed drop table]], and a 4/99 chance of receiving 1 seed from the [[tree-herb seed drop table]].''
+{{#vardefine:rareseed|6/99 / 1090}}{{#vardefine:treeseed|4/99 / 250}}
+{{DropsTableHead}}
+{{UncommonSeedDropLines|30/99|1-2}}
+{{DropsLine|name=Toadflax seed|quantity=1|rarity=1/{{#expr:1/({{#var:rareseed}}*216) round 1}}}}
+{{DropsLine|name=Irit seed|quantity=1|rarity=1/{{#expr:1/({{#var:rareseed}}*148) round 1}}}}
+{{DropsLine|name=Belladonna seed|quantity=1|rarity=1/{{#expr:1/({{#var:rareseed}}*143) round 1}}}}
+{{DropsLine|name=Avantoe seed|quantity=1|rarity=1/{{#expr:1/({{#var:rareseed}}*103) round 1}}}}
+{{DropsLine|name=Poison ivy seed|quantity=1|rarity=1/{{#expr:1/({{#var:rareseed}}*101) round 1}}}}
+{{DropsLine|name=Cactus seed|quantity=1|rarity=1/{{#expr:1/({{#var:rareseed}}*96) round 1}}}}
+{{DropsLine|name=Potato cactus seed|quantity=1|rarity=1/{{#expr:1/({{#var:rareseed}}*70) round 1}}}}
+{{DropsLine|name=Kwuarm seed|quantity=1|rarity=1/{{#expr:1/({{#var:rareseed}}*69) round 1}}}}
+{{DropsLine|name=Snapdragon seed|quantity=1|rarity=1/{{#expr:1/({{#var:rareseed}}*46 + {{#var:treeseed}}*28) round 1}}}}
+{{DropsLine|name=Cadantine seed|quantity=1|rarity=1/{{#expr:1/({{#var:rareseed}}*32) round 1}}}}
+{{DropsLine|name=Lantadyme seed|quantity=1|rarity=1/{{#expr:1/({{#var:rareseed}}*23) round 1}}}}
+{{DropsLine|name=Snape grass seed|quantity=3|rarity=1/{{#expr:1/({{#var:rareseed}}*20) round 1}}}}
+{{DropsLine|name=Dwarf weed seed|quantity=1|rarity=1/{{#expr:1/({{#var:rareseed}}*14) round 1}}}}
+{{DropsLine|name=Torstol seed|quantity=1|rarity=1/{{#expr:1/({{#var:rareseed}}*9 + {{#var:treeseed}}*22) round 1}}}}
+{{DropsLine|name=Ranarr seed|quantity=1|rarity=1/{{#expr:1/({{#var:treeseed}}*30) round 1}}}}
+{{DropsLine|name=Watermelon seed|quantity=15|rarity=1/{{#expr:1/({{#var:treeseed}}*21) round 1}}}}
+{{DropsLine|name=Willow seed|quantity=1|rarity=1/{{#expr:1/({{#var:treeseed}}*20) round 1}}}}
+{{DropsLine|name=Mahogany seed|quantity=1|rarity=1/{{#expr:1/({{#var:treeseed}}*18) round 1}}}}
+{{DropsLine|name=Maple seed|quantity=1|rarity=1/{{#expr:1/({{#var:treeseed}}*18) round 1}}}}
+{{DropsLine|name=Teak seed|quantity=1|rarity=1/{{#expr:1/({{#var:treeseed}}*18) round 1}}}}
+{{DropsLine|name=Yew seed|quantity=1|rarity=1/{{#expr:1/({{#var:treeseed}}*18) round 1}}}}
+{{DropsLine|name=Papaya tree seed|quantity=1|rarity=1/{{#expr:1/({{#var:treeseed}}*14) round 1}}}}
+{{DropsLine|name=Magic seed|quantity=1|rarity=1/{{#expr:1/({{#var:treeseed}}*11) round 1}}}}
+{{DropsLine|name=Palm tree seed|quantity=1|rarity=1/{{#expr:1/({{#var:treeseed}}*10) round 1}}}}
+{{DropsLine|name=Spirit seed|quantity=1|rarity=1/{{#expr:1/({{#var:treeseed}}*8) round 1}}}}
+{{DropsLine|name=Dragonfruit tree seed|quantity=1|rarity=1/{{#expr:1/({{#var:treeseed}}*6) round 1}}}}
+{{DropsLine|name=Celastrus seed|quantity=1|rarity=1/{{#expr:1/({{#var:treeseed}}*4) round 1}}}}
+{{DropsLine|name=Redwood tree seed|quantity=1|rarity=1/{{#expr:1/({{#var:treeseed}}*4) round 1}}}}
+{{DropsTableBottom}}
+
+===Unnoted herbs===
+''There is a 19/99 chance of rolling the [[herb drop table]], and a 2/99 chance of rolling the [[useful herb drop table]].''
+{{#vardefine:hdt|19/99 / 128}}{{#vardefine:usefulHdt|2/99 / 16}}
+{{DropsTableHead}}
+{{DropsLine|name=Grimy guam leaf|quantity=2-3|rarity=1/{{#expr:1/({{#var:hdt}}*32) round 1}}}}
+{{DropsLine|name=Grimy marrentill|quantity=2-3|rarity=1/{{#expr:1/({{#var:hdt}}*24) round 1}}}}
+{{DropsLine|name=Grimy tarromin|quantity=2-3|rarity=1/{{#expr:1/({{#var:hdt}}*18) round 1}}}}
+{{DropsLine|name=Grimy harralander|quantity=2-3|rarity=1/{{#expr:1/({{#var:hdt}}*14) round 1}}}}
+{{DropsLine|name=Grimy ranarr weed|quantity=2-3|rarity=1/{{#expr:1/({{#var:hdt}}*11 + {{#var:usefulHdt}}*4) round 1}}}}
+{{DropsLine|name=Grimy irit leaf|quantity=2-3|rarity=1/{{#expr:1/({{#var:hdt}}*8) round 1}}}}
+{{DropsLine|name=Grimy avantoe|quantity=2-3|rarity=1/{{#expr:1/({{#var:hdt}}*6 + {{#var:usefulHdt}}*5) round 1}}}}
+{{DropsLine|name=Grimy kwuarm|quantity=2-3|rarity=1/{{#expr:1/({{#var:hdt}}*5) round 1}}}}
+{{DropsLine|name=Grimy cadantine|quantity=2-3|rarity=1/{{#expr:1/({{#var:hdt}}*4) round 1}}}}
+{{DropsLine|name=Grimy lantadyme|quantity=2-3|rarity=1/{{#expr:1/({{#var:hdt}}*3) round 1}}}}
+{{DropsLine|name=Grimy dwarf weed|quantity=2-3|rarity=1/{{#expr:1/({{#var:hdt}}*3) round 1}}}}
+{{DropsLine|name=Grimy snapdragon|quantity=2-3|rarity=1/{{#expr:1/({{#var:usefulHdt}}*4) round 1}}}}
+{{DropsLine|name=Grimy torstol|quantity=2-3|rarity=1/{{#expr:1/({{#var:usefulHdt}}*3) round 1}}}}
+{{DropsTableBottom}}
+
+===Noted herbs===
+{{CombatHerbDropTableInfo|4/99}}
+{{DropsTableHead}}
+{{CombatHerbDropLines|4/99|2-3 (noted)}}
+{{DropsTableBottom}}
+
+===Other===
+{{DropsTableHead}}
+{{DropsLine|name=Raw manta ray|quantity=1|rarity=15/99}}
+{{DropsLine|name=Bucket of sand|quantity=10-15 (noted)|rarity=5/99}}
+{{DropsLine|name=Seaweed|quantity=10-15 (noted)|rarity=5/99}}
+{{DropsTableBottom}}
+
+===Tertiary===
+{{DropsTableHead}}
+{{DropsLine|name=Manta ray skin|quantity=1|rarity=1/10|raritynotes=<ref name=bounty group=d>Only dropped while on an applicable [[bounty task]].</ref>|gemw=no}}
+{{DropsLineClue|type=hard|rarity=1/120|approx=yes}}
+{{DropsTableBottom}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 1 April 2026
+|update = Remaining Getting Around Changes
+|change = Reduced Hitpoints from 225 to 194 and combat level from 141 to 133.
+}}
+{{Subject changes
+|date = 18 March 2026
+|update = Boat Combat Fixes
+|change = To compensate for [[boat combat]] changes, manta rays received the following adjustments:
+* Hitpoints increased from 160 to 225.
+* Defence level increased from 0 to 40.
+* Combat level increased from 114 to 140.
+* Ray barbs drop rate decreased from 1/16.2 to 1/20.
+}}
+{{Subject changes
+|date = 26 November 2025
+|update = Sailing: Week One Feedback & Fixes
+|change = Sea creatures that shouldn’t drop bones (such as sharks, rays, and kraken) no longer do so.
+}}
+{{Subject changes footer}}
+
+==Trivia==
+* Despite dropping them in game, {{wp|manta rays}} do not actually have barbs, though {{wp|sting rays}} do.
+* [[Ray barbs]] were originally intended to be a 1 in 100 drop,{{CiteNews|url=https://secure.runescape.com/m=news/sailing-xp-review--further-fixes?oldschool=1|title=Sailing XP Review & Further Fixes|newsdate=03 December 2025}} but due to a bug they were much more common, at a rate of <math>100 / \left(1 + H_{99}\right) \approx 1/16.188</math> where <math>H_N</math> is the ''N''<sup>th</sup> {{wp|harmonic number}}.{{CiteReddit|author=Mod Goblin|url=https://www.reddit.com/r/2007scape/comments/1pdv5o8/beyond_kneecapping_salvaging_jagex_posted_the/ns8rspb/|title=Beyond kneecapping salvaging, Jagex posted the official rates of sailing drops. Can we discuss their absurdity?|quote=There are a handful of drops that are rolling twice|date=4 December 2025}}
+
+==References==
+{{Reflist}}
+
+{{Ship combat}}
+{{Port tasks}}

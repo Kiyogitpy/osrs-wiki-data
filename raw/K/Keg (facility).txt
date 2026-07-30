@@ -1,0 +1,134 @@
+{{Infobox Ship Part
+|name = Keg (empty)
+|image = [[File:Keg (empty).png|200px]]
+|icon = [[File:Keg icon.png]]
+|release = [[19 November]] [[2025]]
+|update = Sailing is OUT TODAY!
+|members = Yes
+|hotspot = [[Facility hotspot|Facility]]
+|options = Check, Fill
+|examine = An empty oak keg ready to be filled with alcohol.
+|id = 59691
+|itemid = 32231
+}}
+A '''keg''' is a [[boat facility]] that can be filled with certain [[Chartin' Charles McAtless#Ales|ales]] rewarded from [[sea charting]]. It can be built at specific [[facility hotspot]]s on the boat, requiring level 33 [[Sailing]] and 25 [[Construction]], granting 313 Construction experience. As the keg requires a [[barrel stand]] to build, players must also have cleared the Shark rank of [[the Tempor Tantrum]] [[Barracuda Trial]].
+
+Filling a keg requires 25 of a specific ale, which can either be noted or unnoted, but not a mixture of both. Once filled, players will receive certain benefits to activities at sea depending on the ale used. Multiple kegs can be built on a [[boat]] to fill them with different ales in order to receive multiple benefits, but filling them with the same ale will not cause their effects to stack.
+
+Players can also freely obtain an infinite amount of the filled ale by using a [[beer glass]] on it. However, if emptied via the "Empty" option, the ales are not returned.
+
+A keg moved with a [[Facility bottle]] will lose all of its contents and will need to be refilled with ale.
+
+==Creation==
+The [[barrel stand]] is not consumed when building this facility.
+
+{{Recipe
+|skill1 = Sailing
+|skill1lvl = 33
+|skill1boostable = No
+|skill1exp = 0
+|skill2 = Construction
+|skill2lvl = 25
+|skill2boostable = Yes
+|skill2exp = 313
+|members = Yes
+|ticks = 5
+|tools = Saw, Hammer, Barrel stand
+|mat1 = Oak plank
+|mat1quantity = 5
+|mat2 = Iron nails
+|mat2quantity = 20
+|output1 = Keg (facility)
+|output1txt = Keg
+|output1pic = Keg icon
+|output1cost = 0
+}}
+
+==Benefits==
+{| class="wikitable" style=width:850px;
+! colspan="2" |Keg
+! Unlock requirement
+!Keg passive effect
+!Drink effect
+|-
+|[[Keg of grog|Grog]]
+|[[File:Keg of grog.png|center|120px]]
+|None
+|None
+|Restores 3 [[Hitpoints]] and [[Temporary skill boost|temporarily boosts]] [[Strength]] by 4% + 1 and [[Temporary skill drain|drains]] [[Attack]] by 5% + 3
+|-
+|[[Keg of cider|Cider]]
+|[[File:Keg of cider.png|center|120px]]
+|None
+|None
+|Restores 1 [[Hitpoints|Hitpoint]] and [[Temporary skill boost|temporarily boosts]]  [[Farming]] by 1 while [[Temporary skill drain|draining]] [[Attack]] and [[Strength]] by 2; also used to rename ships at [[Sleve McDichael]]
+|-
+|[[Keg of whirlpool surprise|Whirlpool Surprise]]
+|[[File:Keg of whirlpool surprise.png|center|120px]]
+|Clear the Shark rank of [[the Tempor Tantrum]]
+|Grants a +2 invisible Sailing boost, and gives the [[Crew Management|crew]] a minimum of 2 [[Deckhandiness]] and 2 [[Helmsmanship]]
+|[[Temporary skill boost|Temporarily boosts]] [[Cooking]] by 2 and [[Sailing]] by 3, while [[Temporary skill drain|draining]] [[Agility]] by 2
+|-
+|[[Keg of kraken ink stout|Kraken Ink Stout]]
+|[[File:Keg of kraken ink stout.png|center|120px]]
+|Completely [[sea charting|chart]] 5 seas in both the [[Ardent Ocean]] and [[Unquiet Ocean]]
+|Increases the likelihood of [[ocean encounters]] by 4%
+|[[Temporary skill boost|Temporarily boosts]] [[Magic]] by 2 and [[Sailing]] by 1
+|-
+|[[Keg of perildance bitter|Perildance Bitter]]
+|[[File:Keg of perildance bitter.png|center|120px]]
+|Completely [[Sea charting|chart]] 8 seas in the [[Western Ocean]] and 5 seas in the [[Shrouded Ocean]]
+|Increases the max hit of [[Cannon (facility)|ship cannons]] by one
+|[[Temporary skill boost|Temporarily boosts]] [[Sailing]] by 1, [[Strength]] and [[Ranged]] by 2, while [[Temporary skill drain|draining]] [[Magic]] by 2
+|-
+|[[Keg of trawler's trust|Trawler's Trust]]
+|[[File:Keg of trawler's trust.png|center|120px]]
+|Completely [[Sea charting|chart]] 50 seas across all oceans
+|Grants a 5% chance for players to catch an extra fish while [[deep sea trawling]]
+|[[Temporary skill boost|Temporarily boosts]] [[Sailing]] and [[Fishing]] by 2, while [[Temporary skill drain|draining]] [[Attack]] by 2
+|-
+|[[Keg of horizon's lure|Horizon's Lure]]
+|[[File:Keg of horizon's lure.png|center|120px]]
+|Completely [[Sea charting|chart]] 70 seas across all oceans
+|Increases Sailing experience gained by 2.5% from all activities
+|[[Temporary skill boost|Temporarily boosts]] [[Sailing]] by 4, while [[Temporary skill drain|draining]] [[Thieving]] by 2
+|}
+
+==Transcript==
+{{Hastranscript|scenery}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 18 March 2026
+|update = Boat Combat Fixes
+|change = Fixed a bug where the invisible +2 Sailing boost for the Keg of Whirlpool Surprise was not applying in certain situations.
+}}
+{{Subject changes
+|date = 3 December 2025
+|update = Sailing XP Review & Further Fixes 
+|change = Fixed the Horizon's Lure so that it correctly applies its +2.5% XP boost to all activities in Sailing, meaning:
+* Harvesting from the Crystal Extractor
+* Sorting/Salvaging (on a boat)
+** Or sorting at a dock with a boat spawned with the keg on
+* Handing in Port Tasks
+** If a boat is spawned with the keg on it
+* Trimming the sails
+* Collecting crates in a Barracuda Trial
+* Completing a Barracuda Trial
+}}
+{{Subject changes
+|date = 19 November 2025
+|update = Sailing is OUT TODAY!
+|change = The content was released.
+}}
+{{Subject changes
+|prerelease = yes
+|date = 5 November 2025
+|update = Sailing Technical Pre-Release
+|change = The content was added to the game but unobtainable.
+}}
+{{Subject changes footer}}
+
+{{Shipbuilding}}
+{{Sailing}}

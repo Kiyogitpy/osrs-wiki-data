@@ -1,0 +1,92 @@
+{{Mmgtable
+|Activity = Killing [[kurask]]s
+|Image = [[File:Kurask.png|300px]]
+|Skill =
+* {{SCP|Slayer|70}}
+* {{SCP|Attack|75+}}, {{SCP|Strength|75+}}, {{SCP|Defence|75+}} recommended
+* {{SCP|Magic|55+}} recommended
+* {{SCP|Herblore|93}} recommended
+|Item =
+* [[leaf-bladed weapons]], [[Broad-tipped ammunition|broad ammunition]], or a staff which is able to autocasts [[Magic Dart]]
+* Food, such as [[Cooked karambwan]]s
+* Runes to cast [[High Level Alchemy]]
+|Quest = Completion of [[Song of the Elves]], if killing them in Iorweth Dungeon
+|Other =
+* For transportation, access to [[Fairy ring]]s ({{fairycode|AJR}}) or [[slayer ring]]s.
+|Experience1 = Combat
+|Experience1num = {{#expr: 97*1*4}}
+|Experience2 = Hitpoints
+|Experience2num = {{#expr: 97*1}}
+|Experience3 = Slayer
+|Experience3num = 97
+|isperkill = y
+|kph = 180
+|Input1 = Cooked karambwan
+|Input1num = 40
+|Input1isph = yes
+|Input2 = Divine super combat potion(4)
+|Input2num = 10 / 4
+|Input2isph = yes
+|Input3 = Nature rune
+|Input3num = 1 / 10
+|Input4 = Fire rune
+|Input4num = 5 / 10
+
+|Output1 = Mithril kiteshield
+|Output1num = 3 / 124
+|Output2 = Rune longsword
+|Output2num = 3 / 124
+|Output3 = Adamant platebody
+|Output3num = 3 / 124
+|Output4 = Rune axe
+|Output4num = 3 / 124
+|Output5 = Leaf-bladed sword
+|Output5num = 1 / 384
+|Output6 = Mystic robe top (light)
+|Output6num = 1 / 512
+|Output7 = Leaf-bladed battleaxe
+|Output7num = 1 / 1026
+|Output8 = Nature rune
+|Output8num = {{#expr:10 * 10 / 124 + 15 * 7 / 124 + 30 * 4 / 124}}
+|Output9 = Coins
+|Output9num = 2500 * 16 / 124 + 10000 * 5 / 124
+|Output9value = 1
+|Output10 = Flax
+|Output10num = 100 * 6 / 124
+|Output11 = White berries
+|Output11num = 12 * 6 / 124
+|Output12 = Big bones
+|Output12num = 20 * 5 / 124
+|Output13 = Papaya fruit
+|Output13num = 10 * 4 / 124
+|Output14 = Coconut
+|Output14num = 10 * 4 / 124
+|Output15 = Gem drop table
+|Output15num = 6 / 124
+|Output15value = {{GDTValue}}
+|Output16 = Herbs
+|Output16num = 18 / 124
+|Output16value = {{HerbDTValue}}
+|Output17 = Seeds
+|Output17num = 15 / 124
+|Output17value = {{RareSeedDTValue}}
+|Output18 = Crystal shards
+|Output18num = 4 * 1/ 24
+|Output18value = ({{GEP|Divine super combat potion(4)}}-{{GEP|Super combat potion(4)}})*2.5
+|Output18note = Only in [[Iorwerth Dungeon]]
+
+|Location = [[Fremennik Slayer Dungeon]] or [[Iorwerth Dungeon]]
+|Category = Combat/Mid
+|Members = Yes
+|Intensity = Moderate
+|Details = 
+[[Kurask]]s are slayer creatures, which can only be damaged with [[leaf-bladed weapons]], [[Broad-tipped ammunition|broad ammunition]], or the [[Magic Dart]] spell. They are the only creature, besides its [[King kurask|superior variant]], to drop a [[Leaf-bladed battleaxe]].
+
+Kurasks can be found at the far end of the [[Fremennik Slayer Dungeon]]. There are two shortcuts in the dungeon, the first is available with 41 [[Agility]] and the second with 61 Agility. 
+
+Kurasks are also found in the southern part of the [[Iorwerth Dungeon]], where they can drop [[crystal shards]]. Killing them there may significantly increase the average value per kill. The value estimate for the crystal shards assumes they are used for making [[divine super combat potion]]s, requiring a herblore level of {{SCP|Herblore|97}}, or {{SCP|Herblore|93}} if boosting using botanical pies. The time required for making these is not counted in the estimated profit per hour.
+|exclude = No
+}}
+
+{{Money making}}
+[[Category:MMG/Combat]]

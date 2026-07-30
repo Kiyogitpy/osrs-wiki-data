@@ -1,0 +1,98 @@
+{{Infobox Scenery
+|version1 = Tree
+|version2 = Stump
+|name1 = Jatoba tree
+|name2 = Tree stump
+|image1 = [[File:Jatoba tree.png|150px|class=pageimage]]
+|image2 = [[File:Tree stump (jatoba tree).png|250px]]
+|release = [[19 November]] [[2025]]
+|update = Sailing is OUT TODAY!
+|members = Yes
+|location = [[The Great Conch]]
+|options = Chop down
+|examine1 = This tree is giving off a nasty smell. It almost smells like feet!
+|examine2 = This is what is left of a jatoba tree.
+|map = No
+|id1 = 58555
+|id2 = 58556
+|leagueRegion = No
+}}
+A '''jatoba tree''' is a lumber tree requiring level 40 [[Woodcutting]] to cut, granting 92 Woodcutting [[experience]] for each set of [[jatoba logs]] received. 
+
+==Tree locations==
+{{ObjectTableHead}}
+{{ObjectLocLine
+|name = Jatoba tree
+|location = [[Abalone Cliffs]]
+|members = Yes
+|x:3141,y:2511|x:3152,y:2516|x:3151,y:2527|x:3146,y:2525
+|mapID = -1
+|mtype = pin
+|leagueRegion = N/A
+}}
+{{ObjectLocLine
+|name = Jatoba tree
+|location = [[The Summer Shore]]
+|members = Yes
+|x:3102,y:2407|x:3128,y:2428|x:3121,y:2416|x:3119,y:2405|x:3116,y:2403|x:3112,y:2412|x:3107,y:2424|x:3107,y:2414|x:3106,y:2419|x:3103,y:2417
+|mapID = -1
+|mtype = pin
+|leagueRegion = N/A
+}}
+{{ObjectTableBottom}}
+
+==Woodcutting info==
+{{Woodcutting info
+|name = Jatoba tree
+|level = 40
+|xp = 92
+|tool = [[Axe]]
+|time = 8.4 seconds
+}}
+
+{{DropsTableHead}}
+{{DropsLineSkill|name=Jatoba logs|quantity=1|rarity=Always|skill=Woodcutting}}
+{{DropsTableBottom}}
+
+===Conditional drops===
+The following table shows items that can be received in addition to the main resource.
+
+{{DropsTableHead}}
+{{DropsLineSkill|name=Clue nest|quantity=1|rarity=Unknown|skill=Woodcutting|image=Clue nest (beginner).png|raritynotes=<ref group=d name=twitcher>[[Twitcher's gloves]] allow the wearer to make a specific type of nest 20% more likely to appear.</ref>|namenotes=<ref group=d>Clue nests will drop as [[Bird nest (empty)]] and [[scroll boxes]] after the completion of [[X Marks the Spot]]</ref>}}
+{{DropsLineSkill|name=Bird nest (egg)|quantity=1|rarity=Unknown|skill=Woodcutting|raritynotes=<ref group=d name=twitcher></ref><ref group=d name=rabbit></ref>|image=Bird nest (blue egg).png}}
+{{DropsLineSkill|name=Bird nest (seeds)|quantity=1|rarity=Unknown|skill=Woodcutting|raritynotes=<ref group=d name=twitcher></ref><ref group=d name=rabbit>The [[Strung rabbit foot]] makes seeds nests slightly less likely to appear, increasing the chances of receiving a ring or egg nest.</ref>}}
+{{DropsLineSkill|name=Bird nest (ring)|quantity=1|rarity=Unknown|raritynotes=<ref group=d name=twitcher></ref><ref group=d name=rabbit></ref>|skill=Woodcutting}}
+{{DropsLineSkill|name=Beaver|quantity=1|rarity=1/262000|approx=yes|skill=Woodcutting|raritynotes=<ref group=d>Scales from 1 in 263,336 chance at level 40 to 1 in 261,861 chance at level 99.</ref>}}
+{{DropsTableBottom}}
+
+==Mechanics==
+A roll to receive a log is done every 4 game [[ticks]] when chopping. The chance to successfully chop is affected by the [[axe]] used and Woodcutting level: better axes and a higher woodcutting level increase the likelihood of successfully receiving a log.
+
+===Cut chance===
+{{Skilling success chart|label=Jatoba tree cut chance|showbefore=no
+|label1=Bronze|low1=8|high1=25|req1=40|color1=saddlebrown|image1=Bronze axe.png
+|label2=Iron|low2=12|high2=37|req2=40|color2=dimgray|image2=Iron axe.png
+|label3=Steel|low3=16|high3=50|req3=40|color3=lightgray|image3=Steel axe.png
+|label4=Black|low4=18|high4=56|req4=40|color4=black|image4=Black axe.png
+|label5=Mithril|low5=20|high5=62|req5=40|color5=slateblue|image5=Mithril axe.png
+|label6=Adamant|low6=24|high6=75|req6=40|color6=seagreen|image6=Adamant axe.png
+|label7=Rune|low7=28|high7=87|req7=41|color7=steelblue|image7=Rune axe.png
+|label8=Dragon|low8=30|high8=93|req8=61|color8=firebrick|image8=Dragon axe.png
+|label9=Crystal|low9=32|high9=100|req9=71|color9=cyan|image9=Crystal axe.png
+}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 26 June 2025
+|update = Sailing Beta - Available Now On Desktop or Mobile
+|change = Jatoba trees appeared in the Sailing Beta. 
+}}
+{{Subject changes footer}}
+
+==Trivia==
+* In real life, the [[wikipedia:Hymenaea courbaril|Jatoba tree]] is also known as the ''West Indian locust'' or ''Stinktoe'' among other names, and is a hardwood tree found in the Carribean, and Central and South America. Its wood is often used to make furniture and wooden floors, and its sap is used in the production of incenses, perfume and varnish.
+** The source of the smell mentioned in the examine text is the edible pulp of the seed pods that the tree produces and is described as having a strong cheese-like scent.
+
+{{Sailing resources}}
+{{Trees}}

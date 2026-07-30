@@ -1,0 +1,49 @@
+{{Infobox Item
+|name = Musca powder
+|image = [[File:Musca powder.png]]
+|release = [[26 July]] [[2023]]
+|update = Desert Treasure II - The Fallen Empire
+|members = Yes
+|quest = [[Desert Treasure II - The Fallen Empire]]
+|tradeable = No
+|equipable = No
+|stackable = Yes
+|noteable = No
+|options = Destroy
+|examine = Mushroom in powder form.
+|value = 200
+|alchable = No
+|weight = 0.000
+|id = 28342
+}}
+[[File:Musca powder detail.png|left|130px]]
+'''Musca powder''' is the result of using a [[pestle and mortar]] on a [[musca mushroom]],  where between five and six powders are given per mushroom with the amount being tied to your [[Herblore]] level. The amount of powder produced is based on the equation <math> \lfloor \frac{level-20}{10}\rfloor</math>, and is capped between 1 and 6 powders. Due to the required 62 Herblore for [[Desert Treasure II - The Fallen Empire|Desert Treasure II]], the only amounts players will normally see are 4, 5, and 6 powders. Six are mixed in the asylum's [[Fermentation Vat]], alongside six [[Arder powder]] and six [[Salax salt]], to create one [[Arder-musca poison]], which are used to wake [[Duke Sucellus]].
+
+Musca powder can also be fed to Duke Sucellus to deal 5 damage to him, requiring 40 powder total to awaken the boss.
+
+==Creation==
+{{Recipe
+|members = Yes
+|ticks = 0
+|ticksnote = Auto-crushing musca mushroom is 0, then 2, then 3 ticks.
+|tools = Pestle and mortar
+|mat1 = Musca mushroom
+|mat1cost = No
+|output1 = Musca powder
+|output1cost = No
+|output1quantity = 6
+}}
+
+==Products==
+{{Uses material list|Musca powder}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 2 July 2025
+|update = Stackable Clues are here!
+|change = Players can now feed Duke Sucellus mushroom powder by left-clicking him instead of having to use the powder on him.
+}}
+{{Subject changes footer}}
+
+{{Desert Treasure II - The Fallen Empire}}

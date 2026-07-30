@@ -1,0 +1,200 @@
+{{External|rs}}
+{{Infobox Item
+|version1 = Unpoisoned
+|version2 = Poison
+|version3 = Poison+
+|version4 = Poison++
+|version5 = Karambwan poison
+|bucketname1 = (unp)
+|bucketname2 = (p)
+|bucketname3 = (p+)
+|bucketname4 = (p++)
+|bucketname5 = (kp)
+|name1 = Rune hasta
+|name2 = Rune hasta(p)
+|name3 = Rune hasta(p+)
+|name4 = Rune hasta(p++)
+|name5 = Rune hasta(kp)
+|image1 = [[File:Rune hasta.png]]
+|image2 = [[File:Rune hasta(p).png]]
+|image3 = [[File:Rune hasta(p+).png]]
+|image4 = [[File:Rune hasta(p++).png]]
+|image5 = [[File:Rune hasta(kp).png]]
+|release = [[3 July]] [[2007]]
+|update = Barbarian Training
+|members = Yes
+|quest = No
+|tradeable1 = Yes
+|tradeable2 = Yes
+|tradeable3 = Yes
+|tradeable4 = Yes
+|tradeable5 = No
+|equipable = Yes
+|stackable = No
+|noteable1 = Yes
+|noteable2 = Yes
+|noteable3 = Yes
+|noteable4 = Yes
+|noteable5 = No
+|options = Wield, Drop
+|examine1 = A rune-tipped, one-handed hasta.
+|examine2 = A poison-tipped, one-handed rune hasta.
+|examine3 = A poison-tipped, one-handed rune hasta.
+|examine4 = A poison-tipped, one-handed rune hasta.
+|examine5 = A karambwan poison-tipped, one-handed rune hasta.
+|value = 20800
+|weight = 2.267
+|exchange1 = Yes
+|exchange2 = Yes
+|exchange3 = Yes
+|exchange4 = Yes
+|exchange5 = No
+|id1 = 11377
+|id2 = 11414
+|id3 = 11417
+|id4 = 11419
+|id5 = 11416
+}}
+{{Synced switch
+|version1 = [[File:Rune hasta detail.png|left|120px]]
+|version2 = [[File:Rune hasta(p) detail.png|left|120px]]
+|version3 = [[File:Rune hasta(p+) detail.png|left|120px]]
+|version4 = [[File:Rune hasta(p++) detail.png|left|120px]]
+|version5 = [[File:Rune hasta(kp) detail.png|left|120px]]
+}}
+The '''rune hasta''' is a one-handed [[melee]] [[members]] [[weapon]], similar to the [[spear]]. 40 [[Attack]] and the Smithing section of the [[Barbarian Training]] [[miniquest]] are required to wield this weapon. Although hastae offer negative defensive bonuses, the fact that they can be used with a [[shield]] provides more defence than a normal spear. It can be [[Poison#Weapon poisoning|poisoned]].
+
+To obtain a rune hasta, the player can either create one using the [[Smithing]] skill with 90 Smithing, 1 [[runite bar]] and a [[Magic logs|magic log]], trade with another player, or kill [[brutal red dragon]]s or [[brutal black dragon]]s.
+
+==Combat stats==
+{{Infobox Bonuses
+|version1 = Unpoisoned
+|version2 = Poison
+|version3 = Poison+
+|version4 = Poison++
+|version5 = Karambwan poison
+|bucketname1 = (unp)
+|bucketname2 = (p)
+|bucketname3 = (p+)
+|bucketname4 = (p++)
+|bucketname5 = (kp)
+|astab = +36
+|aslash = +36
+|acrush = +36
+|amagic = 0
+|arange = 0
+|dstab = -10
+|dslash = -10
+|dcrush = -9
+|dmagic = 0
+|drange = -10
+|str = +42
+|rstr = 0
+|mdmg = 0
+|prayer = 0
+|slot = weapon
+|speed = 4
+|attackrange = 1
+|combatstyle = Spear
+|image1 = [[File:Rune hasta equipped male.png|130px]]
+|image2 = [[File:Rune hasta(p) equipped male.png|130px]]
+|image3 = [[File:Rune hasta(p+) equipped male.png|130px]]
+|image4 = [[File:Rune hasta(p++) equipped male.png|130px]]
+|image5 = [[File:Rune hasta(kp) equipped male.png|130px]]
+|altimage1 = [[File:Rune hasta equipped female.png|120px]]
+|altimage2 = [[File:Rune hasta(p) equipped female.png|120px]]
+|altimage3 = [[File:Rune hasta(p+) equipped female.png|120px]]
+|altimage4 = [[File:Rune hasta(p++) equipped female.png|120px]]
+|altimage5 = [[File:Rune hasta(kp) equipped female.png|120px]]
+}}
+
+{{CombatStyles|Spear|speed=4|attackrange=1}}
+
+==Creation==
+{{Switch infobox
+|text1 = Unpoisoned
+|item1 = {{Recipe
+|skill1 = Smithing
+|skill1lvl = 90
+|skill1boostable = Yes
+|skill1exp = 150
+|notes = {{SCP|Quest}} Learn [[Barbarian Training#Barbarian Smithing|Barbarian Smithing]]
+|members = Yes
+|ticks = 4
+|tools = Hammer
+|facilities = Barbarian anvil
+|mat1 = Runite bar
+|mat2 = Magic logs
+|output1 = Rune hasta
+}}
+|text2 = Poison
+|item2 = {{Recipe
+|members = Yes
+|ticks = 0
+|mat1 = Rune hasta
+|mat1quantity = 1
+|mat2 = Weapon poison
+|mat2quantity = 1
+|output1 = Rune hasta(p)
+|output1quantity = 1
+}}
+|text3 = Poison+
+|item3 = {{Recipe
+|members = Yes
+|ticks = 0
+|mat1 = Rune hasta
+|mat1quantity = 1
+|mat2 = Weapon poison(+)
+|mat2quantity = 1
+|output1 = Rune hasta(p+)
+|output1quantity = 1
+}}
+|text4 = Poison++
+|item4 = {{Recipe
+|members = Yes
+|ticks = 0
+|mat1 = Rune hasta
+|mat1quantity = 1
+|mat2 = Weapon poison(++)
+|mat2quantity = 1
+|output1 = Rune hasta(p++)
+|output1quantity = 1
+}}
+|text5 = Karambwan poison
+|item5 = {{Recipe
+|members = Yes
+|ticks = 0
+|mat1 = Rune hasta
+|mat1quantity = 1
+|mat2 = Karambwan paste (poison)
+|mat2txt = Karambwan paste
+|mat2quantity = 1
+|mat2cost = No
+|output1 = Rune hasta(kp)
+|output1quantity = 1
+|output1cost = No
+}}
+}}
+
+==Item sources==
+{{Drop sources|Rune hasta}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 7 July 2021
+|update = Small Changes & Tweaks
+|poll =
+|change = The position of the weapon and its variants on female players has been adjusted so that they appear to be equipped properly.
+}}
+{{Subject changes
+|date = 21 April 2021
+|update = Fishing Trawler Improvements and Equipment Rebalance: Part One
+|change = The hasta's [[attack speed]] has been decreased from 5 (every 3.0 seconds) to 4 (every 2.4 seconds).
+}}
+{{Subject changes footer}}
+
+{{Stab weapons}}
+{{Rune equipment}}
+
+[[Category:Weapons that inflict poison]]

@@ -1,0 +1,181 @@
+{{#ifeq:{{PAGENAME}}|Temporary skill boost|===Defence===|}}
+{| class="wikitable align-center-1"
+! colspan="2" |Boost
+!Level<br/>increase
+!Visibility
+!Other info
+|-
+|{{plinkt|Defence cape}}
+|1
+|Visible
+|Activating the cape's effect will increase the corresponding skill by 1.
+|-
+|{{plinkp|Cabbage}}
+|[[Cabbage (Draynor Manor)|Draynor Manor Cabbage]]
+|1 or 2
+|Visible
+|{{SCP|Hitpoints|link=yes}} 1<br/>{{SCP|Defence|link=yes}} floor(StaticLevel * 0.02) + 1<br/>Available to [[free-to-play]] players.
+|-
+|
+|[[Bird bath|Bird Bath]]
+|2
+|Visible
+|Can also damage or poison the player. See [[Bird bath]] for details.
+|-
+|{{plinkt|Kebab}}
+|1-3
+|Visible
+|4% chance to do so. Available to [[free-to-play]] players. See [[kebab]] for details.
+|-
+|{{plinkt|Poison chalice}}
+|1 or 4
+|Visible
+|Has a variety of beneficial and disastrous effects. See [[poison chalice]] for details.
+|-
+|{{plinkt|Spicy stew}}<br/>([[red spice]])
+|±0-5
+|Visible
+|{{SCP|Hitpoints|link=yes}} 11<br/>Depending on type of stew, any skill except [[Hitpoints]] can be boosted or reduced by 0 to 5 levels randomly.
+|-
+|{{plinkt|Excalibur}}
+|8
+|Visible
+|Uses up 100% [[Special attack]] energy.
+|-
+|{{plinkp|Defence potion(4)}}
+|[[Defence potion]]
+|3-12
+|Visible
+|{{SCP|Defence|link=yes}} floor(StaticLevel * 0.1) + 3<br/>
+|-
+|{{plinkt|Defence mix}}
+|3-12
+|Visible
+|{{SCP|Hitpoints|link=yes}} 6 per dose.<br/>{{SCP|Defence|link=yes}} 3 + floor(StaticLevel * 0.1)
+Requires [[Barbarian training]].
+|-
+|{{chatlp|Abidor Crank}}
+|[[Abidor Crank]]
+|3-12
+|Visible
+|{{SCP|Defence|link=yes}} floor(StaticLevel * 0.1) + 3
+|-
+|{{plinkt|Elder (-)}}
+|4-13
+|Visible
+|{{SCP|Attack|link=yes}} 4 + floor(StaticLevel * 0.1)<br/>{{SCP|Defence|link=yes}} 4 + floor(StaticLevel * 0.1)<br/>{{SCP|Strength|link=yes}} 4 + floor(StaticLevel * 0.1)<br/>''Only usable within the [[Chambers of Xeric]].''
+|-
+|{{plinkt|Overload (-)}}
+|4-13
+|Visible
+|Acts as an [[Elder (-)|elder (-)]], [[Twisted (-)|twisted (-)]], and [[Kodai (-)|kodai (-)]] potion in one dose.<br/>{{SCP|Hitpoints|link=yes}} - 50<br/>{{SCP|Attack|link=yes}} 4 + floor(StaticLevel * 0.1)<br/>{{SCP|Defence|link=yes}} 4 + floor(StaticLevel * 0.1)<br/>{{SCP|Strength|link=yes}} 4 + floor(StaticLevel * 0.1)<br/>{{SCP|Ranged|link=yes}} 4 + floor(StaticLevel * 0.1)<br/>{{SCP|Magic|link=yes}} 4 + floor(StaticLevel * 0.1)<br/>The boost is reapplied every 15 seconds for 5 minutes.<br/>(This lost health is refunded after the overload ends).<br/>''Only usable within the [[Chambers of Xeric]].''
+|-
+|{{plinkt|Elder potion}}
+|5-17
+|Visible
+|{{SCP|Attack|link=yes}} 5 + floor(StaticLevel * 0.13)<br/>{{SCP|Defence|link=yes}} 5 + floor(StaticLevel * 0.13)<br/>{{SCP|Strength|link=yes}} 5 + floor(StaticLevel * 0.13)<br/>''Only usable within the [[Chambers of Xeric]].''
+|-
+|{{plinkt|Overload (Chambers of Xeric)}}
+|5-17
+|Visible
+|Acts as an [[Elder potion|elder]], [[Twisted potion|twisted]], and [[Kodai potion|kodai]] potion in one dose.<br/>{{SCP|Hitpoints|link=yes}} - 50<br/>{{SCP|Attack|link=yes}} 5 + floor(StaticLevel * 0.13)<br/>{{SCP|Defence|link=yes}} 5 + floor(StaticLevel * 0.13)<br/>{{SCP|Strength|link=yes}} 5 + floor(StaticLevel * 0.13)<br/>{{SCP|Ranged|link=yes}} 5 + floor(StaticLevel * 0.13)<br/>{{SCP|Magic|link=yes}} 5 + floor(StaticLevel * 0.13)<br/>The boost is reapplied every 15 seconds for 5 minutes.<br/>(This lost health is refunded after the overload ends).<br/>''Only usable within the [[Chambers of Xeric]].''
+|-
+|{{plinkt|Sapphire glacialis (item)}}
+|4-18
+|Visible
+|{{SCP|Defence|link=yes}} 4 + floor(StaticLevel * 0.15)<br/>Can be used on another player. Boost affects the player it is used on.<br/>Acquired from the [[Hunter]] skill.
+|-
+|{{plinkt|Sapphire glacialis mix}}
+|4-18
+|Visible
+|{{SCP|Defence|link=yes}} 4 + floor(StaticLevel * 0.15)<br/>Also affects up to three players adjacent to the user, if used in a [[multicombat area]].<br/>Acquired from the [[Hunter]] skill.
+|-
+|{{plinkt|Bandages (Theatre of Blood)}}
+|4-18
+|Visible
+|{{SCP|Hitpoints|link=yes}} 20<br/>{{SCP|Attack|link=yes}} 4 + floor(StaticLevel * 0.15)<br/>{{SCP|Defence|link=yes}} 4 + floor(StaticLevel * 0.15)<br/>{{SCP|Strength|link=yes}} 4 + floor(StaticLevel * 0.15)<br/>{{SCP|Ranged|link=yes}} 4 + floor(StaticLevel * 0.1)<br/>{{SCP|Magic|link=yes}} 4
+|-
+|{{plinkt|Super defence}}
+|5-19
+|Visible
+|{{SCP|Defence|link=yes}} 5 + floor(StaticLevel * 0.15)
+|-
+|{{plinkt|Super def. mix}}
+|5-19
+|Visible
+|{{SCP|Hitpoints|link=yes}} 6 per dose.<br/>{{SCP|Defence|link=yes}} 5 + floor(StaticLevel * 0.15)
+Requires [[Barbarian training]].
+|-
+|{{plinkt|Divine super defence potion}}
+|5-19
+|Visible
+|{{SCP|Defence|link=yes}} 5 + floor(StaticLevel * 0.15)<br/>Stat draining for Defence is disabled for 5 minutes, meaning the player's Defence level will stay fully boosted.<br/>After the 5 minutes are over, Defence level will be restored to its base level.
+|-
+|{{plinkt|Super combat potion}}
+|5-19
+|Visible
+|{{SCP|Attack|link=yes}} 5 + floor(StaticLevel * 0.15)<br/>{{SCP|Defence|link=yes}} 5 + floor(StaticLevel * 0.15)<br/>{{SCP|Strength|link=yes}} 5 + floor(StaticLevel * 0.15)
+|-
+|{{plinkt|Divine super combat potion}}
+|5-19
+|Visible
+|{{SCP|Attack|link=yes}} 5 + floor(StaticLevel * 0.15)<br/>{{SCP|Defence|link=yes}} 5 + floor(StaticLevel * 0.15)<br/>{{SCP|Strength|link=yes}} 5 + floor(StaticLevel * 0.15)<br/>Stat draining for melee combat stats is disabled for 5 minutes, meaning the player's melee combat stats will stay fully boosted.<br/>After the 5 minutes are over, melee combat stats will be restored to their base level.
+|-
+|{{plinkt|Bastion potion}}
+|5-19
+|Visible
+|{{SCP|Defence|link=yes}} 5 + floor(StaticLevel * 0.15)<br/>{{SCP|Ranged|link=yes}} 4 + floor(StaticLevel * 0.1)<br/>Acts as a [[Ranging potion|ranging]] and [[super defence]] potion in one dose.
+|-
+|{{plinkt|Divine bastion potion}}
+|5-19
+|Visible
+|{{SCP|Defence|link=yes}} 5 + floor(StaticLevel * 0.15)<br/>{{SCP|Ranged|link=yes}} 4 + floor(StaticLevel * 0.1)<br/>Stat draining for Ranged and Defence is disabled for 5 minutes, meaning the player's Ranged and Defence levels will stay fully boosted.<br/>After the 5 minutes are over, Ranged and Defence levels will be restored to its base level.
+|-
+|{{plinkt|Battlemage potion}}
+|5-19
+|Visible
+|{{SCP|Defence|link=yes}} 5 + floor(StaticLevel * 0.15)<br/>{{SCP|Magic|link=yes}} 4<br/>Acts as a [[Magic potion|magic]] and [[super defence]] potion in one dose.
+|-
+|{{plinkt|Divine battlemage potion}}
+|5-19
+|Visible
+|{{SCP|Hitpoints|link=yes}} - 10 <br/>{{SCP|Defence|link=yes}} 5 + floor(StaticLevel * 0.15)<br/>{{SCP|Magic|link=yes}} 4<br/>Acts as a battlemage potion.<br/>Passive stat draining for Magic and Defence is disabled for 5 minutes, meaning the player's Magic and Defence levels will stay fully boosted.<br/>After the 5 minutes are over, Magic and Defence levels will be restored to its base level.
+|-
+|{{plinkt|Overload (Nightmare Zone)}}
+|5-19
+|Visible
+|cts as a [[super combat]], [[super ranging]], and [[super magic]] potion in one dose.<br/>{{SCP|Hitpoints|link=yes}} - 50<br/>{{SCP|Attack|link=yes}} 5 + floor(StaticLevel * 0.15)<br/>{{SCP|Defence|link=yes}} 5 + floor(StaticLevel * 0.15)<br/>{{SCP|Strength|link=yes}} 5 + floor(StaticLevel * 0.15)<br/>{{SCP|Ranged|link=yes}} 5 + floor(StaticLevel * 0.15)<br/>{{SCP|Magic|link=yes}} 5 + floor(StaticLevel * 0.15)<br/>The boost is reapplied every 15 seconds for 5 minutes.<br/>(This lost health is refunded after the overload ends).<br/>''Only usable within the [[Nightmare Zone]].''
+|-
+|{{plinkt|Smouldering heart}}
+|?-20
+|Visible
+|{{SCP|Attack|link=yes}} ?-20<br/>{{SCP|Strength|link=yes}} ?-20<br/>{{SCP|Ranged|link=yes}} ?-14<br/>{{SCP|Magic|link=yes}} ?-11<br/>The boost is reapplied continuously for 2 minutes, after which it starts decaying naturally. This stat boost scales at an unknown rate with level and the listed one is the boost received at level 99.
+|-
+|{{plinkp|Saradomin brew(4)}}
+|[[Saradomin brew]]
+|2-21
+|Visible
+|{{SCP|Defence|link=yes}} 2 + floor(StaticLevel * 0.2)<br/>{{SCP|Hitpoints|link=yes}} 2 + floor(StaticLevel * 0.15)<br/>{{SCP|Attack|link=yes}} - floor(CurrentLevel * 0.1) - 2<br/>{{SCP|Strength|link=yes}} - floor(CurrentLevel * 0.1) - 2<br/>{{SCP|Magic|link=yes}} - floor(CurrentLevel * 0.1) - 2<br/>{{SCP|Ranged|link=yes}} - floor(CurrentLevel * 0.1) - 2<br/>[[Hitpoints]] can rise above base level with this boost.
+|-
+|{{plinkt|Elder (+)}}
+|6-21
+|Visible
+|{{SCP|Attack|link=yes}} 6 + floor(StaticLevel * 0.16)<br/>{{SCP|Defence|link=yes}} 6 + floor(StaticLevel * 0.16)<br/>{{SCP|Strength|link=yes}} 6 + floor(StaticLevel * 0.16)<br/>''Only usable within the [[Chambers of Xeric]].''
+|-
+|{{plinkt|Overload (+)}}
+|6-21
+|Visible
+|Acts as an [[Elder (+)|elder (+)]], [[Twisted (+)|twisted (+)]], and [[Kodai (+)|kodai (+)]] potion in one dose.<br/>{{SCP|Hitpoints|link=yes}} - 50<br/>{{SCP|Attack|link=yes}} 6 + floor(StaticLevel * 0.16)<br/>{{SCP|Defence|link=yes}} 6 + floor(StaticLevel * 0.16)<br/>{{SCP|Strength|link=yes}} 6 + floor(StaticLevel * 0.16)<br/>{{SCP|Ranged|link=yes}} 6 + floor(StaticLevel * 0.16)<br/>{{SCP|Magic|link=yes}} 6 + floor(StaticLevel * 0.16)<br/>The boost is reapplied every 15 seconds for 5 minutes.<br/>(This lost health is refunded after the overload ends).<br/>''Only usable within the [[Chambers of Xeric]].''
+|-
+|{{plinkt|Moonlight potion}}
+|3-26
+|Visible
+|{{SCP|Attack|link=yes}} 3 + floor(StaticLevel * 0.1) if 3-44 {{SCP|Herblore|link=yes}}<br/>{{SCP|Attack|link=yes}} 5 + floor(StaticLevel * 0.15) if 45+ {{SCP|Herblore|link=yes}}<br/>{{SCP|Defence|link=yes}} 3 + floor(StaticLevel * 0.1) if 30-65 {{SCP|Herblore|link=yes}}<br/>{{SCP|Defence|link=yes}} 5 + floor(StaticLevel * 0.15) if 66-69 {{SCP|Herblore|link=yes}}<br/>{{SCP|Defence|link=yes}} 7 + floor(StaticLevel * 0.2) if 70+ {{SCP|Herblore|link=yes}}<br/>{{SCP|Strength|link=yes}}  3 + floor(StaticLevel * 0.1) if 12-54 {{SCP|Herblore|link=yes}}<br/>{{SCP|Strength|link=yes}} 5 + floor(StaticLevel * 0.15) if 55+ {{SCP|Herblore|link=yes}}<br/>{{SCP|Prayer|link=yes}} 7 + floor(max(StaticLevel * 0.25, HerbloreLevel * 0.3))<br/>Stat draining for Defence is disabled for 5 minutes if Herblore is 70 or higher.<br/>''Only usable in [[Neypotzli]].''
+|-
+|{{plinkt|Smelling salts|pic=Smelling salts (2)}}
+|11-26
+|Visible
+|{{SCP|Attack|link=yes}} 11 + floor(StaticLevel * 0.16)<br/>{{SCP|Defence|link=yes}} 11 + floor(StaticLevel * 0.16)<br/>{{SCP|Strength|link=yes}} 11 + floor(StaticLevel * 0.16)<br/>{{SCP|Ranged|link=yes}} 11 + floor(StaticLevel * 0.16)<br/>{{SCP|Magic|link=yes}} 11 + floor(StaticLevel * 0.16)<br/>Restores [[run energy]] by 25%.<br/>The boost is reapplied every 15 seconds for 8 minutes.<br/>''Only usable within the [[Tombs of Amascut]].''
+|}{{#ifeq:{{PAGENAME}}|Defence||[[Category:Defence]]
+[[Category:Temporary skill boost]]
+}}<!-- categorisation is done by [[Template:Infobox Skill]] -->

@@ -1,0 +1,108 @@
+{{External|rs|rsc=Uncut Jade}}
+{{Infobox Item
+|name = Uncut jade
+|image = [[File:Uncut jade.png]]
+|release = [[27 January]] [[2003]]
+|update = Shilo Village Quest online
+|members = Yes
+|quest = No
+|tradeable = Yes
+|equipable = No
+|stackable = No
+|noteable = Yes
+|options = Drop
+|examine = This would be worth more cut.
+|value = 30
+|weight = 0.003
+|exchange = Yes
+|id = 1627
+}}
+[[File:Uncut jade detail.png|left|130px]]
+An '''uncut jade''' is a semi-precious [[gem]] used in [[Crafting]]. It can be cut with a [[chisel]] at level 13 Crafting to make a [[jade]], granting 20 [[experience]]. There is a chance to unsuccessfully cut the jade, resulting in a [[crushed gem]] and 5 experience.
+
+Uncut jades are found mostly with the [[Mining]] skill, only by mining [[gem rocks]] which are located in [[Shilo Village (location)|Shilo Village]] after a player has completed the [[Shilo Village]] [[quest]], in the [[Lunar Isle mine]] after [[Lunar Diplomacy]], or on [[The Onyx Crest]] after 47 [[Sailing]]; or by mining the shell of the [[Gemstone Crab]]. Jades can also be found while panning at the [[Digsite]] near the [[River Salve]], or they may be stolen from [[Humans Against Monsters|H.A.M]] members via the [[Thieving]] skill.
+
+==Cutting chance==
+The chance to successfully cut a jade is: <math>\frac{(\text{level}-1)*145/98+101}{256}</math>{{CiteTwitter|author=Mod Ash|url=https://twitter.com/JagexAsh/status/1084600993038389248|date=13 January 2019|archiveurl=https://reldo.runescape.wiki/i/101000|archivedate=14 June 2019}}
+
+{{Skilling success chart|label=Gem cutting rates
+|label1=Opal|low1=128|high1=250|req1=1|color1=gray|image1=Opal.png
+|label2=Jade|low2=100|high2=245|req2=13|color2=green|image2=Jade.png
+|label3=Red topaz|low3=90|high3=240|req3=16|color3=red|image3=Red topaz.png
+}}
+
+Based on this probability formula, the price of uncut jade {{Coins|{{GEP|Uncut jade}}}} and the price of jade {{Coins|{{GEP|Jade}}}}, the minimum Crafting level to break even or better when cutting jade is {{GemBreakeven
+| uncut = {{GEP|Uncut jade}}
+| cut = {{GEP|Jade}}
+| r = 1.4795918367
+| beta = 101
+| gamma = 256}}.
+
+==Training==
+===Crafting===
+{|class="wikitable sortable" style="text-align: center;"
+|-
+!{{SCP|Crafting}} Level
+!Input
+!Material Cost<ref group="t">Cost calculated assuming all inputs are purchased from the [[Grand Exchange]].</ref>
+!Output
+!Sell Price
+!Profit / loss
+!{{SCP|Crafting}} XP/Craft
+!XP/Hour
+!Coins/XP
+|-
+|13
+|{{plink|Uncut jade}}
+|{{Coins|{{GEP|Uncut jade}}}}
+|{{plink|Jade}}
+|{{Coins|{{GEP|Jade}}}}
+|{{Coins|{{GEP|Jade}}-{{GEP|Uncut jade}}}}
+|20
+|<span title="XP rates based on an assumed 2900 cuts per hour" style="cursor:help; border-bottom:1px dotted;">58,000</span>
+|{{Coins|({{GEP|Jade}}-{{GEP|Uncut jade}})/20}}
+|-
+|}
+{{Reflist|group="t"}}
+
+==Products==
+{{Uses material list|Uncut jade}} 
+==Item sources==
+{{Drop sources|Uncut jade}}
+
+===Shop locations===
+{{Store locations list|Uncut jade}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 6 August 2007
+|update = Clan Chat
+|change = The item was graphically updated.
+}}
+{{Subject changes footer}}
+
+===Gallery (historical)===
+{|style="text-align: center" cellpadding="15"
+|[[File:Uncut jade detail (beta).png|center|300x150px]]
+|[[File:Uncut jade detail (historical).png|center|300x150px]]
+|[[File:Uncut jade detail.png|center|300x150px]]
+|-
+|[[File:Uncut jade (beta).png|center]]
+|[[File:Uncut jade (historical).png|center]]
+|[[File:Uncut jade.png|center]]
+|-
+|RuneScape 2<br/>Beta
+|29 March 2004 –<br/>6 August 2007
+|6 August 2007 –<br/>present
+|}
+
+==Trivia==
+*Jade existed in ''[[RuneScape Classic]]'', but its only uses were in the [[Legends' Quest]] and as an item to sell to the general stores for [[Coins|money]].
+
+==References==
+{{Reflist}}
+
+{{Jade}}
+{{Gems}}
+[[Category:Crafting items]]

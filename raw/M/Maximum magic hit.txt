@@ -1,0 +1,248 @@
+{{otheruses|maximum magic hit|other uses|Maximum hit}}
+{{Cleanup}}
+'''Maximum magic hit''' is the maximum damage a player can deal in a single [[magic]] attack. It is affected by player's [[Magic]] level, equipment and other special bonuses.
+
+In most cases, the [[Tumeken's shadow]] provides the highest maximum magic hit possible. The exceptions to this are the [[Volatile nightmare staff|Volatile nightmare staff's]] [[Special attacks|special attack]], the [[Accursed sceptre|Accursed sceptre's]] special attack while in the [[wilderness]], the Accursed sceptre's against [[Revenants]] in the wilderness while wearing an [[Amulet of avarice]] and having [[Forinthry surge|Forinthry Surge]], and [[barrage spells]] when hitting up to nine targets.
+
+== Calculating maximum magic hit ==
+All [[Magic]] damage starts with a magic attack in the form of a [[spellbook]] [[Combat spells|combat spell]], a charged [[powered staff]], or one of the three magic [[special attacks]]. Once the magic attack's max hit is looked up (referred to as the "base max damage"), it undergoes several mathematical operations before arriving at the applied damage seen in-game. Many factors affect [[magic damage]] including wearing magic damage equipment, monster type, status conditions, player location, and more. 
+
+The entire set of equations are listed below; a floor operation is applied after every step of the calculation. The following sections will go over each line in more detail.
+
+Note that this page does not cover accuracy rolls, only how max hits are calculated. 
+
+<!-- this is still kind of terrible but a bit easier to read now at least-->
+<!-- eventually: simplify by just providing 1 example per line of how the multipliers work, and somewhere else (in explanation section?) note what order they are applied in -->
+<math>\begin{array}{lcl}
+BaseDamageModifier & = & \lfloor BaseMaxDamage + ChaosGauntlets + Charge\rfloor\\
+\\
+PrimaryMagicDamage & = & \lfloor BaseDamageModifier \times (1 + min(1,(VisibleBonuses - Void) \times ShadowBonus) + Void + Salve + Avarice + SmokeBattlestaff + VirtusRobesAncientBonus + Prayer)\rfloor + \lfloor BaseDamageModifier \times ElementalWeakness \rfloor \\ 
+\\
+PreHitRoll & = & \Bigg\lfloor\bigg\lfloor\Big\lfloor\lfloor PrimaryMagicDamage \times (1 + Slayer)\rfloor \times (1 + SceptreWilderness)\Big\rfloor \times (1 + AccursedSceptreSpecialAttack)\bigg\rfloor \times (1 + Tomes)\Bigg\rfloor\\
+\\
+HitRoll & = & \lfloor max(1,random(0,PreHitRoll))\rfloor\\
+\\
+PostHitRoll & = & \Bigg\lfloor\bigg\lfloor (HitRoll + \big\lfloor\lfloor HitRoll \times MarkOfDarkness\rfloor \times DemonbaneEff\big\rfloor) \times (1 + AhrimsDamned)\bigg\rfloor \times (1 + CastleWarsBracelet)\Bigg\rfloor\\
+\end{array}
+</math>
+
+=== Base Max Damage ===
+The player's magic level does not affect the max damage for [[Combat spells|spells]] except for [[Magic Dart|Magic dart]] and standard spellbook's elemental spells (wind, water, and earth). The max damage for all [[Powered staff|powered staves]] and [[special attacks]], however, does depend on the player's magic level. In all cases, a higher magic level will increase accuracy, making it more likely to successfully hit.
+
+<!-- surely this can be collapsed down -->
+{| class="wikitable mw-collapsible mw-collapsed" style="text-align:center; white-space:nowrap;"
+|-
+! colspan="9" |Base Max Damage - [[Spellbook]] spells
+|-
+! colspan="3" |[[File:Standard spellbook.png]] [[Standard spellbook]] 
+! colspan="3" |[[File:Ancient spellbook.png]] [[Ancient Magicks]]
+! colspan="3" |[[File:Arceuus spellbook.png]] [[Arceuus spellbook]]
+|-
+! colspan="2" |Spell
+!Base<ref group="b">The maximum hit for elemental spells increases to match the highest unlocked spell of that tier once your [[Magic]] level is high enough to use it.</ref>  <!-- someone reword this to be better -->
+! colspan="2" |Spell
+!Base
+! colspan="2" |Spell
+!Base
+|-
+| colspan="1" rowspan="1" |<span class="plinkt-template">[[File:Wind_Strike.png|link=Wind_Strike|alt=Wind Strike icon]]</span>|| colspan="1" rowspan="1" |[[Wind Strike]]|| 8|| colspan="1" rowspan="1" |[[File:Smoke Rush.png]]|| colspan="1" rowspan="1" |[[Smoke Rush]]||13|| colspan="1" rowspan="1" |[[File:Ghostly Grasp.png]]
+|[[Ghostly Grasp]]
+|12
+|-
+|<span class="plinkt-template">[[File:Water_Strike.png|link=Water_Strike|alt=Water Strike icon]]</span>||[[Water Strike]]||8||[[File:Shadow Rush.png]]||[[Shadow Rush]] ||14|| [[File:Skeletal Grasp.png]]
+|[[Skeletal Grasp]]
+| 17
+|-
+|<span class="plinkt-template">[[File:Earth_Strike.png|link=Earth_Strike|alt=Earth Strike icon]]</span>||[[Earth Strike]]||8||[[File:Blood Rush.png]]||[[Blood Rush]]|| 15||[[File:Undead Grasp.png]] 
+|[[Undead Grasp]]
+|24
+|-
+|<span class="plinkt-template">[[File:Fire_Strike.png|link=Fire_Strike|alt=Fire Strike icon]]</span>
+|[[Fire Strike]]
+|8
+|[[File:Ice Rush.png]]
+|[[Ice Rush]]
+|16
+| colspan="1" rowspan="1" |[[File:Inferior Demonbane.png]]
+| colspan="1" rowspan="1" |[[Inferior Demonbane]]
+|16
+|-
+|<span class="plinkt-template">[[File:Wind_Bolt.png|link=Wind_Bolt|alt=Wind Bolt icon]]</span>
+|[[Wind Bolt]]
+|12
+|[[File:Smoke Burst.png]]
+|[[Smoke Burst]]
+|17
+|[[File:Superior Demonbane.png]]
+|[[Superior Demonbane]]
+|23
+|-
+|<span class="plinkt-template">[[File:Water_Bolt.png|link=Water_Bolt|alt=Water Bolt icon]]</span>
+|[[Water Bolt]]
+|12
+|[[File:Shadow Burst.png]]
+|[[Shadow Burst]]
+|18
+|[[File:Dark Demonbane.png]]
+|[[Dark Demonbane]]
+|30
+|-
+|<span class="plinkt-template">[[File:Earth_Bolt.png|link=Earth_Bolt|alt=Earth Bolt icon]]</span>
+|[[Earth Bolt]]
+|12
+|[[File:Blood Burst.png]]
+|[[Blood Burst]]
+|21
+| colspan="3" rowspan="19" |
+|-
+|<span class="plinkt-template">[[File:Fire_Bolt.png|link=Fire_Bolt|alt=Fire Bolt icon]]</span>
+|[[Fire Bolt]]
+|12
+|[[File:Ice Burst.png]]
+|[[Ice Burst]]
+|22
+|-
+|<span class="plinkt-template">[[File:Crumble_Undead.png|link=Crumble_Undead|alt=Crumble Undead icon]]</span>
+|[[Crumble Undead]]
+|15
+|[[File:Smoke Blitz.png]]
+|[[Smoke Blitz]]
+|23
+|-
+|<span class="plinkt-template">[[File:Wind_Blast.png|link=Wind_Blast|alt=Wind Blast icon]]</span>
+|[[Wind Blast]]
+|16
+|[[File:Shadow Blitz.png]]
+|[[Shadow Blitz]]
+|24
+|-
+|<span class="plinkt-template">[[File:Water_Blast.png|link=Water_Blast|alt=Water Blast icon]]</span>
+|[[Water Blast]]
+|16
+|[[File:Blood Blitz.png]]
+|[[Blood Blitz]]
+|25
+|-
+|<span class="plinkt-template">[[File:Iban_Blast.png|link=Iban_Blast|alt=Iban Blast icon]]</span>
+|[[Iban Blast]]
+|25
+|[[File:Ice Blitz.png]]
+|[[Ice Blitz]]
+|26
+|-
+|<span class="plinkt-template">[[File:Earth_Blast.png|link=Earth_Blast|alt=Earth Blast icon]]</span>
+|[[Earth Blast]]
+|16
+|[[File:Smoke Barrage.png]]
+|[[Smoke Barrage]]
+|27
+|-
+|<span class="plinkt-template">[[File:Fire_Blast.png|link=Fire_Blast|alt=Fire Blast icon]]</span>||[[Fire Blast]]||16|| [[File:Shadow Barrage.png]]||[[Shadow Barrage]] ||28
+|-
+|<span class="plinkt-template">[[File:Saradomin_Strike.png|link=Saradomin_Strike|alt=Saradomin Strike icon]]</span>|| [[Saradomin Strike]]||20||[[File:Blood Barrage.png]]||[[Blood Barrage]] ||29
+|-
+|<span class="plinkt-template">[[File:Claws_of_Guthix.png|link=Claws_of_Guthix|alt=Claws of Guthix icon]]</span>||[[Claws of Guthix]]||20||[[File:Ice Barrage.png]]||[[Ice Barrage]]||30
+|-
+|<span class="plinkt-template">[[File:Flames_of_Zamorak.png|link=Flames_of_Zamorak|alt=Flames of Zamorak icon]]</span>||[[Flames of Zamorak]]||20|| colspan="3" rowspan="9" |
+|-
+|<span class="plinkt-template">[[File:Wind_Wave.png|link=Wind_Wave|alt=Wind Wave icon]]</span>||[[Wind Wave]]||20
+|-
+|<span class="plinkt-template">[[File:Water_Wave.png|link=Water_Wave|alt=Water Wave icon]]</span>||[[Water Wave]]||20
+|-
+|<span class="plinkt-template">[[File:Earth_Wave.png|link=Earth_Wave|alt=Earth Wave icon]]</span>||[[Earth Wave]]||20
+|-
+|<span class="plinkt-template">[[File:Fire_Wave.png|link=Fire_Wave|alt=Fire Wave icon]]</span>||[[Fire Wave]]||20
+|-
+|<span class="plinkt-template">[[File:Wind_Surge.png|link=Wind_Surge|alt=Wind Surge icon]]</span>||[[Wind Surge]]||24
+|-
+|<span class="plinkt-template">[[File:Water_Surge.png|link=Water_Surge|alt=Water Surge icon]]</span>||[[Water Surge]]||24
+|-
+| <span class="plinkt-template">[[File:Earth_Surge.png|link=Earth_Surge|alt=Earth Surge icon]]</span>|| [[Earth Surge]]||24
+|-
+|<span class="plinkt-template">[[File:Fire_Surge.png|link=Fire_Surge|alt=Fire Surge icon]]</span>
+|[[Fire Surge]]
+|24
+|}
+<references group="b"/>
+
+The maximum hit formula for weapons and spells whose max hit depends on the player's magic level can be found on their respective pages.
+<!-- probably put the formulas on this page at some point -->
+
+=== Base Damage Modifier ===
+'''Chaos Gauntlets:''' If these are equipped while casting a [[bolt spell]], add '''+3'''.
+
+'''Charge:''' If [[Charge]] has been cast by the player and remains active when casting a [[god spells]] while also wearing their respective [[god cape]], add '''+10'''.
+
+=== Primary Magic Damage ===
+This is the additive phase. The different bonuses are added together before being multiplied against the base damage modifier.
+
+'''Visible Bonuses:''' The visible bonuses are the sum of all magic damage bonuses which are displayed in the player's [[Equipment Stats]] , excluding the [[Elite Void Knight equipment]] set's 5% magic damage bonus.
+
+'''Shadow Bonus:''' This is the passive effect of the [[Tumeken's shadow]]. Multiply by '''4''' when equipped inside [[Tombs of Amascut]], '''3''' when equipped outside of TOA, and '''1''' when not equipped.
+
+'''min:''' The "minimum" function uses the lesser value of '''Shadow Bonus''' or 1. This caps the passive effect of the '''Shadow Bonus''' at 100%.
+
+'''Void:''' If wearing the [[Elite void]] set and [[Void mage helm]], add '''+5%'''.
+
+'''Salve:''' If wearing a [[Salve amulet(i)]] or [[Salve amulet(ei)]] and attacking an [[undead]] monster, add '''+15%''' or '''+20%''' respectively.
+
+'''Avarice:''' If wearing a [[Amulet of avarice]] and attacking a [[revenant]], add '''+20%'''. If [[Forinthry surge]] is active, add an additional +15% for a total of '''+35%'''.
+
+'''Smoke Battlestaff/Twinflame staff:''' If equipped with a [[Smoke battlestaff]], [[Mystic smoke staff]], or a [[Twinflame staff]] while casting a spell from the [[standard spellbook]], add '''+10%'''.
+
+'''Virtus Robes Ancient Bonus:''' If wearing any piece of the [[Virtus robes]] while casting a spell from the [[Ancient Magicks]], add '''+3%''' per piece worn.
+
+'''Prayer:''' If the [[prayer]] [[Mystic Lore]], [[Mystic Might]], [[Mystic Vigour]], or [[Augury]] is active, add '''+1%''', '''+2%''', '''+3%''', or '''+4%''' respectively.
+
+=== Pre Hit Roll ===
+This is the pre-roll multiplicative phase. Each bonus is sequentially multiplied then rounded down.
+
+'''Slayer:''' If wearing a [[Black mask (i)]] or a [[Slayer helmet (i)]] while attacking a monster that's part of the player's current [[slayer task]], and also while not wearing an [[Amulet of avarice]] or any variant of the [[Salve amulet]] (or at least not attacking a [[revenant]]/[[undead]] monster while wearing it), add '''+15%'''. <!-- someone reword this, it is clunky -->
+
+'''Sceptre Wilderness:''' If wielding a charged [[Thammaron's sceptre]] or [[Accursed sceptre]] or their [[Thammaron's sceptre (a)|autocast]] [[Accursed sceptre (a)|modes]], and attacking a monster in the [[Wilderness]], add '''+50%'''.
+
+'''Accursed Sceptre Special Attack:''' If using the special attack of a charged [[Accursed sceptre]], add '''+50%'''. Note that even when using the autocast sceptre, the special attack will still use the sceptre's built-in spell; this means the special attack in either mode will be calculated the same.
+
+'''Tome of Fire:''' If wielding a charged [[Tome of fire]] and casting a [[fire spell]] from the [[standard spellbook]], add '''+10%'''. (In PvP, add +50% instead.)
+
+'''Tome of Water:''' If wielding a charged [[Tome of water]] and casting a [[water spell]] from the [[standard spellbook]], add '''+10%'''. (In PvP, add +20% instead.)
+
+'''Tome of Earth:''' If wielding a charged [[Tome of earth]] and casting an [[earth spell]] from the [[standard spellbook]], add '''+10%'''.
+
+=== Elemental weakness ===
+Elemental weakness is calculated by multiplying the base max damage by the monster's weakness, and rounding down. This additional damage is then added to the maximum hit determined above.
+
+Note that due to the floor operation being applied twice (once to magic damage from gear and again to elemental weakness), the maximum hit may often be lower than what players expect.
+<!-- Someone else can prettify this -->
+
+=== Hit Roll ===
+At this point, the game rolls to determine what the hit damage will be. This will be a random integer ranging from zero to the max hit calculated so far. If a zero is rolled, it will be changed to a 1.
+
+=== Post Hit Roll ===
+Before the damage from the hit roll is applied and seen in-game, it undergoes some additional post hit roll damage modifiers. Simular to the pre-hit roll, each of these are multiplicative meaning they're multiplied and then rounded down, one at a time.
+
+'''Mark of Darkness:''' If [[Mark of Darkness]] has been cast by the player and remains active when casting a [[Demonbane spells|Demonbane spell]] from the [[Arceuus spellbook]], add '''+25%'''. Demonbane spells cast with a [[Purging staff]] instead add '''+50%'''.
+
+* '''Demonbane effectiveness''' If a demonic enemy's [[Demon (attribute)|demonbane effectiveness]] is different from the baseline of 100%, multiply the added damage from Mark of Darkness by this. Rounded down.
+
+'''Ahrim's Damned:''' If equipped with the [[Ahrim the Blighted's equipment]] set and an [[Amulet of the damned]], there's a 25% chance for any magic attack to deal 30% extra damage. Note that a player will see two different max [[hitsplat]]s in-game depending if this effect is rolled or not. Additionally, this effect will never be triggered at a [[combat dummy]]. Add '''+30%'''.
+
+'''Castle Wars Bracelet:''' If a [[Castle wars bracelet|Castle Wars bracelet]] was equipped at the start of the [[Castle Wars]] [[minigame]] and the player is attacking the flag bearer, add '''+20%'''.
+
+'''Twinflame staff:''' When casting a [[Bolt spells|bolt]], [[Blast spells|blast]] or [[Wave spells|wave]] spell with the [[Twinflame staff]] a second hit with 40% (rounded down) of the initial damage is added. Add '''+40%'''.
+
+=== Applied Hit ===
+Finally, the calculated Magic damage is applied in-game and displayed in the [[hitsplat]] icon.
+
+==Trivia==
+
+* The only Magic attacks that don't cost [[runes]], tar, or charges are the [[special attacks]] for the [[eldritch nightmare staff]] and [[volatile nightmare staff]].
+* There are only five Magic-based special attacks. Those are from the [[eldritch nightmare staff]], [[volatile nightmare staff]], [[accursed sceptre]] (and its [[accursed sceptre (a)|autocast version]]), the [[purging staff]], and the [[eye of ayak]].
+** This is increased to seven when including melee weapons with Magic-based special attacks, those being the [[Voidwaker]] and [[Saradomin's blessed sword]] (the normal [[Saradomin sword]]'s special attack does have a Magic component; however, it rolls against the opponent's slash defence).
+* The most magic damage that can be applied to the passive effect of [[Tumeken's shadow]] is 27%. This is because certain gear, such as the [[Salve amulet]] and [[slayer helmet (i)]], aren't multiplied by the effect. Thus, a player within [[Tombs of Amascut]] can reach the 100% magic damage cap of the effect, while outside of the raid the most magic damage they can reach from the effect is 81%.
+* The maximum Magic damage possible in a single attack is 594. This is by using [[Ice Barrage]] against nine targets with [[Accursed sceptre (a)]] in the Wilderness, on a Slayer task, while wearing the best [[Magic damage]] gear, and using [[Augury]]. The chance of this happening is 1/67^9 or 1/27,206,534,396,294,900 not including the attack roll. 
+
+[[Category:Magic]]
+[[Category:Mechanics]]
+
+{{Combat Mechanics}}

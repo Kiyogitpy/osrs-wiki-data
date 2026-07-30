@@ -1,0 +1,108 @@
+{{External|rs}}
+{{Infobox Item
+|name = Elemental shield
+|image = [[File:Elemental shield.png]]
+|release = [[2 June]] [[2004]]
+|update = Elemental Workshop Quest
+|members = Yes
+|quest = [[Elemental Workshop I]]
+|tradeable = Yes
+|equipable = Yes
+|stackable = No
+|noteable = Yes
+|options = Wield, Drop
+|examine = A magic shield.
+|value = 20
+|weight = 0.226
+|exchange = Yes
+|id = 2890
+}}
+[[File:Elemental shield detail.png|left|120px]]
+The '''elemental shield''' may be made during and after the [[Elemental Workshop I]] quest in the Elemental Workshop dungeon.
+
+To make the shield, players must have a [[Smithing]] level of 20, an [[elemental metal]], a [[hammer]], and either a [[battered book]] or [[slashed book]] in their inventory. Use the elemental metal on a [[Workbench (Elemental Workshop)|workbench]] in the elemental workshop to make the shield. Smithing the shield grants the player 20 Smithing [[experience]]. To equip the shield, players must have completed the [[Elemental Workshop I]] quest.
+
+An elemental shield can be used for partial protection against the breath of [[Skeletal wyvern|skeletal wyverns]] and [[wyverns]]. When worn, it reduces the maximum damage of wyvern icy breath attacks to 10. 
+
+Upon completion of [[Elemental Workshop II]], players can equip the [[mind shield]] for an additional +3 magic defence over the elemental shield.
+
+==Combat stats==
+{{Infobox Bonuses
+|astab = +0
+|aslash = +0
+|acrush = +0
+|amagic = +0
+|arange = +0
+|dstab = +0
+|dslash = +0
+|dcrush = +0
+|dmagic = +6
+|drange = +0
+|str = +0
+|rstr = +0
+|mdmg = +0
+|prayer = +0
+|slot = shield
+|image = [[File:Elemental shield equipped male.png|180px]]
+|altimage = [[File:Elemental shield equipped female.png|180px]]
+}}
+
+==Creation==
+<tabber>
+Battered book=
+{{Recipe
+|skill1 = Smithing
+|skill1lvl = 20
+|skill1boostable = Yes
+|skill1exp = 20
+|notes = {{SCP|Quest}} Partial completion of [[Elemental Workshop I]]
+|members = Yes
+|ticks = 4
+|tools = Hammer, Battered book
+|facilities = Workbench (Elemental Workshop)
+|mat1 = Elemental metal
+|mat1cost = No
+|output1 = Elemental shield
+|output1subtxt = Battered book
+}}
+|-|
+Slashed book=
+{{Recipe
+|skill1 = Smithing
+|skill1lvl = 20
+|skill1boostable = Yes
+|skill1exp = 20
+|notes = {{SCP|Quest}} Partial completion of [[Elemental Workshop I]]
+|members = Yes
+|ticks = 4
+|tools = Hammer, Slashed book
+|facilities = Workbench (Elemental Workshop)
+|mat1 = Elemental metal
+|mat1cost = No
+|output1 = Elemental shield
+|output1subtxt = Slashed book
+}}
+</tabber>
+
+==Products==
+{{Uses material list|Elemental shield}}
+
+==Shop locations==
+{{Store locations list|Elemental shield}}
+
+==Sound effects==
+{{SFXTableHead}}
+{{SFXLine|file=Elemental shields wield.wav|desc=Wielding}}
+{{SFXTableBottom}}
+
+==Treasure Trails==
+{{EmoteClueHeader}}
+{{EmoteClue|tier=hard|emote=Raspberry|location=Inside the [[Fishing Guild]] bank|item1=Elemental shield|item2=blue d'hide chaps|item3=rune warhammer}}
+{{EmoteClueBottom}}
+
+==Used in recommended equipment==
+{{Used in recommended equipment|Elemental shield}}
+
+{{Elemental Workshop I}}
+{{Magic armour}}
+[[Category:Shields]]

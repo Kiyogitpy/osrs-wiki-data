@@ -1,0 +1,89 @@
+{{External|rs}}
+{{otheruses|def=no|other uses|Karambwan}}
+{{Infobox Item
+|name = Poison karambwan
+|image = [[File:Poison karambwan.png]]
+|release = [[14 September]] [[2004]]
+|update = Tai Bwo Wannai Trio
+|members = Yes
+|quest = No
+|tradeable = No
+|equipable = No
+|stackable = No
+|noteable = No
+|edible = Yes
+|options = Eat, Drop
+|examine = Cooked octopus. It looks poorly cooked and quite dangerous.
+|value = 250
+|weight = 0.650
+|id = 3146
+}}
+[[File:Poison_karambwan_detail.png|left|200px]]
+'''Poison karambwan''' is a type of untradeable [[food]] that damages the player for 5 [[poison]] damage.  It can be obtained by cooking [[raw karambwan]], granting 80 experience when successful. Prior to completing [[Tai Bwo Wannai Trio]] and speaking to [[Tinsay]], poison karambwan will always be made when successfully cooking raw karambwan. After this event, raw karambwan can be made into either poison karambwan or into [[cooked karambwan]], which heals for 18 [[Hitpoints]]. When cooking there is a chance to fail, resulting in [[burnt karambwan]]. The burn rate decreases as the player's [[Cooking]] level increases, and it will stop burning entirely at Cooking level 99 on both ranges and fires.
+
+Poison karambwan will only damage you if you have at least 6 [[Hitpoints]]. It applies a green [[poison]] hitsplat which is purely visual: you will not be poisoned or continue to take poison damage afterwards.
+
+Poison karambwan can be used with a [[pestle and mortar]], to create [[karambwan paste]] which can be used to poison [[spear]]s and [[hasta]]e. 
+
+Eating one will give the message {{mes|You eat the Karambwan.}}, followed  by {{mes|It tastes ... painful.}}
+
+==Creation==
+{{Recipe
+|skill1 = Cooking
+|skill1lvl = 1
+|skill1exp = 80
+|members = Yes
+|ticks = 1
+|ticksnote = First karambwan is 1 tick; subsequent karambwans are 4 ticks
+|facilities = Cooking range
+|mat1 = Raw karambwan
+|output1 = Poison karambwan
+|output1cost = No
+}}
+
+===Cooking chance===
+{{Skilling success chart|label=Poison karambwan cooking chance
+|label1=Fire or Range|low1=70|high1=255|req1=1|color1=gray|image1=Poison_karambwan.png
+|label2=Hosidius +5%|low2=82|high2=267|req2=1|color2=red|image2=Poison_karambwan.png
+|label3=Hosidius +10%|low3=95|high3=280|req3=79|color3=blue|image3=Poison_karambwan.png
+}}
+
+==Products==
+{{Uses material list|Poison karambwan}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 12 February 2007
+|update = A sq'irk a day...
+|change = The item was renamed from "Cooked karambwan" to "Poison karambwan".
+}}
+{{Subject changes
+|date = 31 July 2006
+|update = Crossbows
+|change = The item could no longer be made into banknotes.
+}}
+{{Subject changes
+|daterange = 26 – 31 January 2005
+|change = The item's inventory sprite was slightly adjusted.
+}}
+{{Subject changes footer}}
+
+===Gallery (historical)===
+{|style="text-align: center" cellpadding="15"
+|[[File:Poison karambwan detail (historical).png|center|300x150px]]
+|[[File:Poison karambwan detail.png|center|300x150px]]
+|-
+|[[File:Poison karambwan (historical).png|center]]
+|[[File:Poison karambwan.png|center]]
+|-
+|14 September 2004 ⁠–<br/>26-31 January 2005
+|26-31 January 2005 –<br/>present
+|}
+
+==Trivia==
+*Attempting to apply a poison karambwan to a spear without making it into paste results in the dialogue "''This blasted Karambwan just falls off the spear! My life is becoming such a grind...''"
+
+{{Items that can damage oneself}}
+{{Tai Bwo Wannai Trio}}
+{{Fish}}

@@ -1,0 +1,56 @@
+{{Infobox Item
+|name = Servery cooked meat
+|image = [[File:Servery cooked meat.png]]
+|release = [[7 January]] [[2016]]
+|update = Zeah: Great Kourend
+|members = Yes
+|quest = No
+|tradeable = No
+|equipable = No
+|stackable = No
+|noteable = No
+|options = Eat, Drop
+|examine = There's plenty of cattle around Hosidius. Let's assume that's what this is.
+|value = 1
+|weight = 0.283
+|id = 13413
+}}
+[[File:Servery cooked meat detail.png|left|150x150px]]
+'''Servery cooked meat''' is obtained by cooking [[servery raw meat]] in the [[Hosidius]] [[mess]], granting 1 [[Cooking]] experience. It is used in creating [[servery stew]] and [[servery meat pie]].
+
+If you try to eat the servery cooked meat, [[Ewesey]] will tell you that it is not for you.
+
+==Creation==
+{{Recipe
+|skill1 = Cooking
+|skill1lvl = 1
+|skill1exp = 1
+|members = Yes
+|ticks = 1
+|ticksnote = Make-X is 1, then 3, then 4 ticks
+|facilities = Clay oven
+|mat1 = Servery raw meat
+|mat1cost = No
+|output1 = Servery cooked meat
+|output1cost = No
+}}
+
+===Cooking chance===
+{{Skilling success chart|label=Servery cooked meat cooking chance
+|label1=Clay oven|low1=128|high1=512|req1=1|color1=saddlebrown|image1=Cooking range icon.png
+}}
+
+==Products==
+{{Uses material list|Servery cooked meat}}
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 10 January 2019
+|update = The Kebos Lowlands
+|change = The examine text was slightly modified, the old examine text was "There's plenty of cattle around Kourend. Let's assume that's what this is."
+}}
+{{Subject changes footer}}
+
+{{Servery items}}
+{{Meat}}[[Category:Servery]]
+[[Category:Meat]]

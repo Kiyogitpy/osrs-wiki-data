@@ -1,0 +1,29 @@
+{{Infobox Scenery
+|name = Dead Tree
+|image = [[File:Dead Tree (Waterfall Dungeon).png|250x250px]]
+|release = 
+|update = 
+|members = Yes
+|quest = [[Waterfall Quest]]
+|location = [[Waterfall Dungeon]] entrance
+|options = Climb
+|examine = It's too wet for firewood.
+|map = {{Map|x=2512|y=3465|mtype=pin}}
+|id = 2020
+}}
+'''Dead tree''' is a tree located on a small islet in the middle of the [[River Dougne]], directly above the entrance to the [[Waterfall Dungeon]]. In order to reach the dungeon, a [[rope]] must be used on the tree, which will allow the player to climb down to the entrance. The tree also has a climb option, but attempting to climb the tree will always fail. Instead, the player will be washed down the river and arrive on the riverbank some distance to the south.
+
+The dead tree cannot be chopped with an axe.
+
+==Interactions==
+Using a [[rope]] on the tree will print the message "''You tie the rope to the tree and climb down to the ledge below.''" and bring the player to the ledge with the entrance to the [[Waterfall Dungeon]].
+
+{{Map|2511,3463|mtype=pin|align=left|group=rope|caption=The location of the player after using a rope on the dead tree.}}
+
+{{clear|left}}
+
+Attempting to climb the tree will instead wash the player down the river, printing the message "''You try to use the tree to climb down...''" followed by "''...but you slip and fall into the water.''". After washing up on the shore, the player will be dealt a small amount of damage (up to 9) and say {{overhead|Ouch!}}.
+
+{{Map|2527,3413|mtype=pin|align=left|group=climb|caption=The location of the player after attempting to climb the tree.}}
+
+{{Waterfall Quest}}

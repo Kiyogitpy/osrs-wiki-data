@@ -1,0 +1,81 @@
+{{Infobox Scenery
+|defver = 2
+|version1 = Unbuilt
+|version2 = Built
+|name1 = Furnace space
+|name2 = Furnace
+|image1 = [[File:Furnace space.png|280px]]
+|image2 = [[File:Furnace (amenity).png|280px]]
+|release = [[19 November]] [[2025]]
+|update = Sailing is OUT TODAY!
+|members = Yes
+|quest = No
+|location = [[Charred Island]], [[Buccaneers' Haven]], and [[Grimstone]]
+|options1 = Build, Inspect
+|options2 = Smelt
+|examine1 = I could build something here!
+|examine2 = A hot place for forging things in.
+|map = No
+|id1 = 58660
+|id2 = 58661
+|leagueRegion = No
+}}
+A '''furnace''' is an [[island amenity]] that can be built in a furnace space on [[Charred Island]], [[Buccaneers' Haven]], [[The Onyx Crest]] and [[Grimstone]] with level 56 [[Construction]].
+
+==Locations==
+{{ObjectTableHead}}
+{{ObjectLocLine
+|name = Furnace
+|location = [[Buccaneers' Haven]]
+|members = Yes
+|x:2062,y:3683
+|mapID = -1
+|mtype = pin
+|leagueRegion = N/A
+}}
+{{ObjectLocLine
+|name = Furnace
+|location = [[The Onyx Crest]]
+|members = Yes
+|x:2982,y:2281
+|mapID = -1
+|mtype = pin
+|leagueRegion = N/A
+}}
+{{ObjectTableBottom}}
+
+==Creation==
+{{Recipe
+|skill1 = Construction
+|skill1lvl = 56
+|skill1exp = 170
+|members = Yes
+|tools = Saw, Hammer
+|mat1 = Steel bar
+|mat1quantity = 8
+|mat2 = Coal
+|mat2quantity = 2
+|mat3 = Tinderbox
+|mat3quantity = 1
+|output1txt = Furnace
+|output1 = Furnace (amenity)
+|output1pic = Furnace icon
+|facilities = Furnace space
+}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 19 November 2025
+|update = Sailing is OUT TODAY!
+|change = The content was released.
+}}
+{{Subject changes
+|date = 5 November 2025
+|update = Sailing Technical Pre-Release
+|prerelease = yes
+|change = The object was added to the game, but was inaccessible.
+}}
+{{Subject changes footer}}
+
+{{Island amenities}}

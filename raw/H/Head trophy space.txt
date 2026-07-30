@@ -1,0 +1,119 @@
+{{External|rs}}
+{{otheruses|player-owned house mounting space|[[Getting Ahead]] mounting space|Mounted Head Space (Getting Ahead)}}
+{{Infobox Scenery
+|name = Head trophy space
+|image = [[File:Head trophy space.png|200px]]
+|release = [[31 May]] [[2006]]
+|update = PLAYER-OWNED HOUSES!
+|members = Yes
+|quest = No
+|location = [[Player-owned house]] ([[skill hall]])
+|options = Build
+|examine = You can mount a monster head here.
+|map = No
+|id = 15382
+}}
+'''Head trophy space''' is a [[hotspot]] in the [[Skill Hall]] of a [[player-owned house]] that is only visible to the player when in [[building mode]]. Players can use this trophy space to mount stuffed [[Trophy head|trophy heads]] earned from [[Slayer]] monster drops.
+
+==Creation Menu==
+{|class="wikitable align-left-4" style="text-align:center;"
+!Key<ref>Press this key on your keyboard while in the Creation Menu to build this item.</ref>
+!{{SCP|Construction}} Level
+!colspan=2|Display
+!Materials
+!Experience
+!Cost
+|-
+|1
+|38
+|{{plinkt|Teak display (head trophy)|pic=Teak display (head trophy) icon|txt=Teak display}}
+|{{plink|Teak plank}} x2
+|{{SCP|Construction|180}}
+|{{Coins|{{GEP|Teak plank|2}}}}
+|-
+|2
+|58
+|{{plinkt|Mahogany display (head trophy)|pic=Mahogany display (head trophy) icon|txt=Mahogany display}}
+|{{plink|Mahogany plank}} x2
+|{{SCP|Construction|280}}
+|{{Coins|{{GEP|Mahogany plank|2}}}}
+|-
+|3
+|78
+|{{plinkt|Gilded display|pic=Gilded display icon}}
+|{{plink|Mahogany plank}} x2<br/>{{plink|Gold leaf}} x2
+|{{SCP|Construction|600}}
+|{{Coins|{{GEP|Mahogany plank|2}} + {{GEP|Gold leaf|2}}}}
+|}
+{{Reflist}}
+
+==Uses==
+Monster heads that have been stuffed by the [[Taxidermist]] can be added to displays whilst in building mode. Each display can show trophies of its tier in addition to the ones of the previous tier; for example, the mahogany display can still be used to show off the basilisk, but not the King Black Dragon.
+
+Mounted trophies are saved per [[account]], and are shared between all other trophy displays in a house. Duplicate heads can be added for additional experience, provided that the player has stuffed them and are in building mode.
+
+When mounting superlative trophies on a [[gilded display]], players will be notified that combat experience will be given, and are given the option to accept or decline them before mounting them.
+
+{| class="wikitable center-align-1"
+|-
+!colspan=2|Display
+!Trophies
+!Experience
+|-
+|{{plinkt|Teak display (head trophy)|pic=Teak display (head trophy) icon|rowspan=3|txt=Teak}}
+|{{plink|Crawling hand (mounted)|pic=Crawling hand (mounted) icon|txt=Crawling hand}}
+|{{SCP|Construction|31}}, {{SCP|Slayer|261}}
+|-
+|{{plink|Cockatrice head (mounted)|pic=Cockatrice head (mounted) icon|txt=Cockatrice}}
+|{{SCP|Construction|44}}, {{SCP|Slayer|294}}
+|-
+|{{plink|Basilisk head (mounted)|pic=Basilisk head (mounted) icon|txt=Basilisk}}
+|{{SCP|Construction|63}}, {{SCP|Slayer|343}}
+|-
+|{{plinkt|Mahogany display (head trophy)|pic=Mahogany display (head trophy) icon|rowspan=2|txt=Mahogany}}
+|{{plink|Kurask head (mounted)|pic=Kurask head (mounted) icon|txt=Kurask}}
+|{{SCP|Construction|77}}, {{SCP|Slayer|657}}
+|-
+|{{plink|Abyssal demon head (mounted)|pic=Abyssal demon head (mounted) icon|txt=Abyssal demon}}
+|{{SCP|Construction|109}}, {{SCP|Slayer|889}}
+|-
+|{{plinkt|Gilded display|pic=Gilded display icon|rowspan=4|txt=Gilded}}
+|{{plink|Kbd head (mounted)|pic=Kbd head (mounted) icon|txt=King Black Dragon}}
+| rowspan="4" |{{SCP|Construction|223}}, {{SCP|Attack|200}}{{SCP|Strength}}{{SCP|Defence}}{{SCP|Ranged}}{{SCP|Magic}}
+|-
+|{{plink|Kalphite Queen head (mounted)|pic=Kalphite Queen head (mounted) icon|txt=Kalphite Queen}}
+|-
+|{{plink|Vorkath's head (mounted)|pic=Vorkath's head (mounted) icon|txt=Vorkath}}{{efn|Requires level 82 {{SCP|Construction}} to mount.|name="conReq"}}
+|-
+|{{plink|Alchemical hydra heads (mounted)|pic=Alchemical hydra heads (mounted) icon|txt=Alchemical Hydra}}{{efn|name="conReq"}}
+|}
+{{Notelist}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 26 February 2025
+|update = Game Jam: POH Improvements
+|poll = Summer Summit 2024 - Summary
+|change = The trophy display has been reworked:
+* Tiered displays can be built to attach stuffed head trophies to, rather than needing the corresponding stuffed head before building one.
+* The trophies added are now saved per account and are also shared between additional trophy displays built, meaning they are not lost when the display is removed.
+* Trophies built before this update have been converted to the corresponding displays, e.g. the [[Kbd head (mounted)|mounted King Black Dragon]] is now a [[gilded display]].
+}}
+{{Subject changes
+|date = 11 January 2023
+|update = Secrets of the North & More!
+|change = Mounting stuffed heads in your [[player-owned house]] now gives you the option to avoid gaining [[Defence]] experience.
+}}
+{{Subject changes
+|date = 28 May 2015
+|update = Farming & World Switcher Tweaks
+|change = You are now prompted with a warning when mounting a KQ or KBD head.
+}}
+{{Subject changes footer}}
+
+==Trivia==
+* When talked to, the mounted trophy uses an NPC object as its dialogue box chathead, taking the model of a grey and black cat. This is not seen ingame.
+** The NPC's examine text "And with its head he came galumphing back" is a reference to the [[wikipedia:Jabberwocky|Jabberwocky]] poem from Alice Through the Looking-Glass.
+
+{{Hall (skill trophies)}}

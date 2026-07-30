@@ -1,0 +1,107 @@
+{{MMGWarning|This method takes place in the Wilderness.}}
+{{Mmgtable
+|Activity = Killing [[green dragon]]s (Ironman)
+|Image = [[File:Green dragon.png|300px]]
+|Skill =
+* {{SCP|Combat|60+}} recommended for [[Melee]]
+* {{SCP|Prayer|25}} recommended for [[Protect Item]]
+|Item =
+* [[Dragon scimitar]], [[Abyssal whip]], or [[Dragon hunter lance]]
+* A [[Dragon defender]], [[anti-dragon shield]], or [[dragonfire shield]]
+* Replaceable melee equipment
+* [[Looting bag]]
+|Quest = None
+|Other =
+* {{SCP|Herblore|69+}} for [[Antifire potion]]s to allow use of a defender.
+* [[Blighted super restore]]s or [[Prayer potion]]s
+* [[Cooked karambwan]]s
+|Experience1 = Combat
+|Experience1num = 75*4
+|Experience2 = Hitpoints
+|Experience2num = 75*4/3
+|Experience3 = Prayer
+|Experience3num = 504+1560/35
+|isperkill = y
+|kph = 180
+|Input1 = Extended antifire(4)
+|Input1num = 1.50
+|Input1value = 0
+|Input1isph = y
+|Input2 = Ring of dueling
+|Input2num = 2/125 <!-- do we assume 25 kills/trip? sure why not -->
+|Input2value = 765
+|Input3 = Tan Leather
+|Input3num = 1/5
+|Input3value = 180+100 <!--1 nature 1 astrals shop cost-->
+|Input4 = Master Reanimation
+|Input4num = 1/35
+|Input4value = 180*4+400*2+300*4<!--4 nature rune 2 blood rune 4 soul rune shop cost-->
+|Input5 = High Level Alchemy
+|Input5num = 1/128
+|Input5value = 180 <!--1 nature shop cost-->
+|Input6 = Super attack(4)
+|Input6num = 2.5
+|Input6isph = y
+|Input6value = 0
+|Input7 = Super strength(4)
+|Input7num = 2.5
+|Input7isph = y
+|Input7value = 0
+|Input8 = Blighted super restore(4)
+|Input8num = 6
+|Input8isph = y
+|Input8value = 0
+|Output1 = Dragon bones
+|Output1num = 1
+|Output1value = 0
+|Output1note = Used at the chaos altar for Prayer XP
+|Output2 = Green dragonhide
+|Output2num = 1
+|Output2value = 1560
+|Output2note = Crafting into leather bodies and alched
+|Output3 = Ensouled dragon head
+|Output3num = 1/35
+|Output3value = 0
+|Output3note = Reanimated into Prayer XP
+|Output4 = Rune dagger
+|Output4num = 1/128
+|Output4value = 4800
+|Output5 = Nature rune
+|Output5num = 15/25.6
+|Output5value = 180
+|Location = Immediately north of the [[Graveyard of Shadows]], in circa level 24-25 [[Wilderness]], [[Myths' Guild]] basement if players have completed [[Dragon Slayer II]]
+|Category = Ironman
+|Members = Yes
+|Exclude = Yes
+|Intensity = Moderate
+|Details = '''The profit rate assumes {{#var:kph}} kills per hour. Your actual profits may be higher or lower depending on your speed and luck.'''
+
+{{Map|3140,3707|r=10|mtype=square|align=right|caption=Location of the [[green dragon]]s in the Wilderness.}}
+
+[[Green dragons]] are monsters found in the [[Wilderness]], always drop [[dragon bones]] and [[green dragonhide]] (along with various other chance drops). Due to their low hitpoints and guaranteed drops, they are useful to kill for Prayer experience while also granting craftable items for coins. 
+
+There are multiple locations to kill green dragons in the Wilderness. The location indicated on the map to the right can be reached by leaving [[Ferox enclave]] to the north. This location is a relatively safe place, since players may teleport without needing an [[amulet of glory]] (for locations in level 21-30 Wilderness), or the need to run south to level 20 Wilderness or less (using a teleport other than from [[dragonstone]] jewellery can only be done in level 20 Wilderness or below). 
+
+Once higher stats and gear is acquired, killing green dragons with a [[Dragon hunter lance]] is much more efficient and nearly doubles your kills per hour to 360. 
+
+Players who have completed the [[elite Wilderness Diary]] will automatically [[note]] all dragon bones received on dragon kills in the Wilderness. This will extend the possible length of trips, since a player could hold around 50 green dragon hides in their inventory and looting bag, and just use 1 slot for dragon bones. This, of course, increases players' risk, since they will be holding twice as much loot.
+===Myths' Guild Dungeon===
+{{Map|1943,8995|r=8|mtype=square|mapID=31|align=right|caption=Location of the [[green dragon]]s in the Myths' Guild Dungeon.}}
+
+Players who have completed [[Dragon Slayer II]] can kill [[green dragon]]s in the [[Myths' Guild]] basement. These are outside the wilderness and much closer to a bank, alongside ease of access with the [[mythical cape]] teleport. Kill rates will be improved by bringing the best gear available without risk of player killers, alongside faster banking options, but may have more competition from players.
+
+}}
+{| class="wikitable"
+|+ Approximate kills per hour [https://dps.osrs.wiki?id=SagaciousOomlieLove]
+|-
+! Setup !! Gear !! KPH
+|-
+| Low Level Ranged || Rune crossbow safespotting || 140
+|-
+| Low Level Melee || Dragon scimitar / Dragon defender || 180
+|-
+| High Level Ranged || Dragon Hunter Crossbow || 260
+|-
+| High Level Melee || Dragon Hunter Lance || 320
+|}
+{{Money making}}

@@ -1,0 +1,68 @@
+{{Infobox Scenery
+|version1 = Closed
+|version2 = Opened
+|name = Chest
+|image1 = [[File:Chest (underwater).png|280px]]
+|image2 = [[File:Chest (underwater) (opened).png|275px]]
+|release = [[7 September]] [[2017]]
+|update = Fossil Island
+|members = Yes
+|quest = [[Bone Voyage]]
+|location = [[Underwater]] area of [[Fossil Island]]
+|options1 = None
+|options2 = Search
+|examine1 = Is something living within?
+|examine2 = Yep, certainly not your average chest.
+|map = No
+|id1 = 30972
+|id2 = 30971
+}}
+'''Chests''' are located in the [[Underwater]] area of [[Fossil Island]]. They are part of the [[Underwater Agility and Thieving]] training activity. When in their opened state, players can search them for a chance to receive [[glistening tear]]s and [[mermaid's tear]]s. Successfully searching a chest rewards 4.5 experience in [[Agility]] and [[Thieving]].  Failing a search will either display the message {{Mes|You jerk back as something nibbles your hand.}}with no additional effect, or the message {{Mes|You jerk back as something nibbles your hand and lose some breath.}}, depleting the player's [[oxygen level]]. Additionally, players can keep searching the same chest multiple times, until it closes. For these extra searches, there is a 1/8.5 chance{{fact}} to receive one of each tear.
+
+==Skill info==
+{{Skill info
+|name = Chest
+|skill1name = Agility
+|skill2name = Thieving
+|skill1lvl = 1
+|skill2lvl = 1
+|skill1exp = 4.5
+|skill2exp = 4.5
+|loc = [[Underwater Agility and Thieving]]
+}}
+
+==Locations==
+{{ObjectTableHead}}
+{{ObjectLocLine
+|name = Chest
+|location = [[Underwater]], {{FloorNumber|uk=1}}
+|members = Yes
+|mapID = 30
+|plane = 1
+|3783,10254|3785,10257
+|mtype = pin
+|leagueRegion = misthalin
+}}
+{{ObjectLocLine
+|name = Chest
+|location = [[Underwater]], {{FloorNumber|uk=0}}
+|members = Yes
+|mapID = 30
+|plane = 0
+|3718,10250|3732,10248|3742,10242|3753,10242|3751,10267|3752,10269|3753,10266|3760,10259|3768,10279|3774,10260|3777,10279|3780,10294|3784,10269|3797,10271|3800,10290|3819,10295|3817,10284|3835,10290|3836,10289|3814,10270|3818,10270|3816,10267|3804,10265|3811,10261|3821,10248|3833,10243|3797,10245|3796,10244|3782,10242|3791,10255|3787,10254|3782,10256|3782,10254
+|mtype = pin
+|leagueRegion = misthalin
+}}
+{{ObjectTableBottom}}
+
+==Drops==
+{{DropsTableHead}}
+{{DropsLineSkill|name=Nothing|rarity=15/17|skill=Thieving}}
+{{DropsLineSkill|name=Mermaid's tear|quantity=1|rarity=2/17|raritynotes=<ref name="guaranteed" group="n">The first search after the blinking arrow moved is always successful, with subsequent searches having specified success chance.</ref>|skill=Thieving}}
+{{DropsLineSkill|name=Glistening tear|quantity=1|rarity=2/17|raritynotes=<ref name="guaranteed" group="n"/>|skill=Thieving}}
+{{FossilDropLines|fossil=6|numulite=20|access=2/17|skill=Thieving}}
+{{DropsTableBottom}}
+{{Reflist|group=n}}
+
+{{Fossil Island}}
+{{Chests}}

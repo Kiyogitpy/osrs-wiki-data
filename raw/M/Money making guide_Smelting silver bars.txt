@@ -1,0 +1,23 @@
+{{Mmgtable
+|Activity = Smelting [[silver bar]]s
+|Image = [[File:Silver bar detail.png|300px]]
+|Skill = {{SCP|Smithing|20}} [[Smithing]] required
+|Item = {{Coins|{{#expr:ceil(980*{{GEP|Silver ore}}/30000)}}*10000}}+
+|Quest = None
+|Other = None
+|Experience1 = Smithing
+|Experience1num = 13.7
+|isperkill = y
+|kph = 980
+|kph name = Bars per hour
+|Input1 = Silver ore
+|Output1 = Silver bar
+|Location = [[Edgeville]]
+|Category = Skilling
+|SkillCategory = Smithing
+|Members = No
+|Intensity = Low
+|Details =
+Smelting [[silver ore]] requires 20 [[Smithing]]. It is recommended to use the [[Edgeville furnace]], as it is the closest one to a bank without requirements. The cost of one ore is {{Coins|{{GEP|Silver ore}}}} and each [[silver bar]] costs {{Coins|{{GEP|Silver bar}}}}, yielding a profit of {{Coins|{{GEP|Silver bar}}-{{GEP|Silver ore}}}}. Each inventory will take approximately 80–90 seconds to complete, for up to 40–45 trips per hour.
+}}
+{{Money making}}

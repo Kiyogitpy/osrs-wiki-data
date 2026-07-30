@@ -1,0 +1,106 @@
+{{Infobox Item
+|name = Enhanced quetzal whistle
+|image = [[File:Enhanced quetzal whistle.png]]
+|release = [[20 March]] [[2024]]
+|update = Varlamore: Part One
+|members = Yes
+|quest = No
+|tradeable = No
+|equipable = No
+|stackable = No
+|noteable = No
+|options = Signal, Check, Rumour, Last-destination, Drop
+|examine = An enhanced quetzal whistle crafted from yew logs.
+|value = 10
+|weight = 0.004
+|id = 29273
+}}
+[[File:Enhanced quetzal whistle detail.png|130px|left]]
+[[File:Quetzal whistle signal.gif|thumb|220px|A player uses the "Signal" option on the whistle, calling over a quetzal to fly them.]]
+An '''enhanced quetzal whistle''' is a teleportation item that takes players to any built [[Quetzal Transport System]] landing site. When the teleport function is clicked, it will open the transport interface. It cannot be used beyond level 20 [[Wilderness]].
+
+The whistle is made via the right-click "Craft" option on an [[enhanced quetzal whistle blueprint]], whilst having a [[basic quetzal whistle]], [[yew logs]], and a [[knife]] in the inventory. The blueprints can be obtained from [[Hunters' loot sack (disambiguation)|hunters' loot sacks]] or purchased from other players; players who have completed 100 [[Hunters' Rumours]] without ever getting an enhanced whistle blueprint will receive an untradeable [[Torn enhanced quetzal whistle blueprint|torn variant]] from their next hunters' loot sack to be used in crafting the whistle for themselves.
+
+The enhanced whistle can hold up to 20 charges, but can be upgraded to a [[perfected quetzal whistle]], which holds up to 50. The "Check" option will display a message containing the whistle's remaining charges, ex. {{Mes|Your quetzal whistle has 4 charges remaining.}}remaining. Lastly, the "Rumour" option on the whistle will remind players of their active rumour, ex. {{Mes|Your current rumour target is a grey chinchompa. You'll need to bring back some of its fur. Cervus was the source of the rumour.}}.
+
+Quetzal whistles may be used to teleport to any built landing site in the Quetzal Transport System without needing to unlock [[Renu]] during [[Twilight's Promise]].
+
+There is an option in the game [[settings]] to configure the quetzal whether to open a map or directly teleport you to the guild. The tickbox for this can be found under the Gameplay section.
+
+==Creation==
+<tabber>
+Regular =
+{{Recipe
+|tools = Knife
+|members = Yes
+|ticks = 0
+|mat1 = Basic quetzal whistle
+|mat1cost = No
+|mat2 = Enhanced quetzal whistle blueprint
+|mat3 = Yew logs
+|output1 = Enhanced quetzal whistle
+|output1cost = No
+}}
+|-|
+Torn =
+{{Recipe
+|tools = Knife
+|members = Yes
+|ticks = 0
+|mat1 = Basic quetzal whistle
+|mat1cost = No
+|mat2 = Torn enhanced quetzal whistle blueprint
+|mat2cost = No
+|mat3 = Yew logs
+|output1 = Enhanced quetzal whistle
+|output1cost = No
+}}
+</tabber>
+
+==Destination==
+{{Map|1585,3053|mtype=pin|align=left}}{{clear|left}}
+
+==Charging==
+Quetzal whistles are charged by bringing the whistle, alongside certain raw meats from [[hunter creatures]] or [[Quetzal feed]] to [[Soar Leader Pitri]]. The amount of charges provided are dependent on the type of meat given. Additionally, the raw meat must be present in the player's inventory, not as banknotes or stored in a [[meat pouch]].
+
+[[Hunters' Rumours]] are effective ways to get charges via quetzal feed and raw meat. With 69 Hunter, [[dashing kebbit]]s become a good alternate option.
+
+{{Quetzal Whistle Charges}}
+
+==Products==
+{{Uses material list|Enhanced quetzal whistle}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 4 February 2026
+|update = Deadman: Annihilation Tweaks, Shellbane Gryphon CAs & More!
+|poll = Getting Around Poll
+|change =
+* Using a charged quetzal whistle will now open the transport interface immediately.
+* You can now select unlocked destinations directly.
+* The quetzal whistle now has a "Last-destination" option.
+* The quetzal whistle can now be toggled to send the player directly to the [[Hunter Guild]] or open the transport interface.
+}}
+{{Subject changes
+|date = 11 June 2025
+|update = Misc Galore & Yama Tweaks
+|change = Using the quetzal whistle to teleport no longer causes delayed damage after arrival, preventing deaths from damage queued during the teleport animation.
+}}
+{{Subject changes
+|date = 24 April 2024
+|update = Varlamore Tweaks, GameJam V Commences & More!
+|change = It is now possible to charge multiple quetzal whistles at once.
+}}
+{{Subject changes footer}}
+
+== Trivia ==
+
+* Trying to use the whistle above level 20 wilderness will result in the chat messages {{Mes|Unfortunately, large birds can't just fly you to Varlamore from here.}} and {{Mes|You'll need to be below level 20 wilderness.}} This is a potential reference to a frequently discussed "plot hole" in the Lord of the Rings series<ref>https://www.polygon.com/lord-of-the-rings/22432394/eagles-lotr-plot-hole-mordor/</ref>.
+
+== References ==
+
+{{Reflist}}
+
+{{Hunter Guild}}
+{{Teleportation items}}

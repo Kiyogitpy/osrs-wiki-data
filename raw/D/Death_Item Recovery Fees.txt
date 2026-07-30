@@ -1,0 +1,37 @@
+== Item recovery fees ==
+
+=== From a grave ===
+''Most'' items [[Value|worth]] less than {{Coins|100000}} can be reclaimed for free from a [[grave]], but items worth more have a fee depending on the item's value:
+
+* No fee for items worth less than 100k
+* {{Coins|1000}} for each reclaimed item between 100k and 1m
+* {{Coins|10000}} for each reclaimed item between 1m and 10m
+* {{Coins|100000}} for each reclaimed item equal to or above 10m
+* The total combined fees are capped at {{Coins|500000}}
+*[[Ironmen]] get a 50% discount when reclaiming items from their grave.
+
+The fee is deducted from [[Death's Coffer]], if available, or else from the bank.
+
+Players have 15 minutes after [[Spawning#Respawn point|respawning]] to return to their grave and collect any items inside. The 15-minute timer does not count down when a player is logged out, [[idle]] for more than 10 seconds, or has the grave interface open.
+
+=== From Death's Office ===
+After the 15 minute [[grave]] timer has expired, items are sent to [[Death's Office]] where the reclamation fee is 5% for items worth {{coins|100000}} or more. These items will be stored indefinitely. [[Ironmen]] get a 50% discount when reclaiming items either from their grave or Death's Office; putting the reclamation fee at 2.5%. This stacks with other discounts. Players can opt to have Death collect these items immediately without waiting.
+
+The fee is deducted from [[Death's Coffer]], if available, or else from the bank.
+
+=== From an item retrieval service ===
+Varies widely, see the [[Item Retrieval Service]] page.
+
+===Discounted deaths===
+Some content has a discount that reduces death fees (usually by 75%), which is lifted once the player has reached a certain success threshold:
+
+*[[Desert Treasure II - The Fallen Empire|Desert Treasure II]] bosses: 75% until 5 successful kills, then standard fee applies
+*[[Doom of Mokhaiotl]] - 75% until 20 total attempts across all floors, then standard fee applies
+*[[Fortis Colosseum]] - 75% until 100 waves are successfully cleared, then standard fee applies
+*[[Yama]] - 75% until 10 successful kills, then standard fee applies
+*[[Zulrah]] - Free until 50 successful kills, then {{Coins|100,000}} fee
+
+*[[Theatre of Blood]] - Unlimited deaths in Entry Mode, otherwise {{Coins|100,000}} fee
+*[[Tombs of Amascut]] - Unlimited deaths with no [[Tombs_of_Amascut#Invocations_and_Raid_Level|death invocation]]s on, otherwise standard fee applies
+
+[[Category:Mechanics]]

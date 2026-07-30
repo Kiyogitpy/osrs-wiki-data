@@ -1,0 +1,122 @@
+{{Infobox Item
+|name = Seeking dragon arrow
+|image = [[File:Seeking dragon arrow 1.png]] [[File:Seeking dragon arrow 2.png]] [[File:Seeking dragon arrow 3.png]] [[File:Seeking dragon arrow 4.png]] [[File:Seeking dragon arrow 5.png]]
+|release = [[30 June]] [[2026]]
+|update = The Blood Moon Rises - Out Today!
+|members = Yes
+|quest = No
+|tradeable = Yes
+|placeholder = Yes
+|equipable = Yes
+|stackable = Yes
+|noteable = No
+|options = Wield, Drop
+|examine = An arrow made using a dragon's talon.
+|value = 800
+|weight = 0.000
+|exchange = Yes
+|id = 33595
+}}
+[[File:Seeking dragon arrow detail.png|150px|left]]
+'''Seeking dragon arrows''' are [[seeker arrows|an improved variant]] of [[dragon arrow]]s, boasting a +20 ranged attack bonus over their regular variants, as well as increasing the player's minimum hit from 1 to 3 upon a [[successful hit]].
+
+Seeking dragon arrows can be made through several ways:
+* Attaching [[dragon arrowtips]] to [[seeking headless arrow]]s, requiring level 90 [[Fletching]] and granting 225 experience per set of 15.
+* Using seeking headless arrows on dragon arrows to create them in sets of 150. No experience is given for this.
+* Using a [[bucket of bloodwood sap]] directly on dragon arrows to create them in sets of 15 per bucket. This is never recommended, as the sap can treat higher tier logs that yield higher quantities of [[seeking arrow shaft]]s per log.
+
+==Combat stats==
+{{Infobox Bonuses
+|astab = 0
+|aslash = 0
+|acrush = 0
+|amagic = 0
+|arange = +20
+|dstab = 0
+|dslash = 0
+|dcrush = 0
+|dmagic = 0
+|drange = 0
+|str = 0
+|rstr = +60
+|mdmg = 0
+|prayer = 0
+|slot = ammo
+}}
+
+==Creation==
+<tabber>
+Arrowtips=
+{{Recipe
+|skill1 = Fletching
+|skill1lvl = 90
+|skill1boostable = Yes
+|skill1exp = 225
+|members = Yes
+|ticks = 2
+|mat1 = Dragon arrowtips
+|mat1quantity = 15
+|mat2 = Seeking headless arrow
+|mat2quantity = 15
+|output1 = Seeking dragon arrow
+|output1quantity = 15
+}}
+|-|
+Dragon arrows=
+{{Recipe
+|skill1 = Fletching
+|skill1lvl = 1
+|skill1exp = 0
+|members = Yes
+|ticks = 2
+|mat1 = Dragon arrow
+|mat1quantity = 150
+|mat2 = Seeking headless arrow
+|mat2quantity = 150
+|output1 = Seeking dragon arrow
+|output1quantity = 150
+}}
+|-|
+Bloodwood sap=
+{{Recipe
+|skill1 = Fletching
+|skill1lvl = 1
+|skill1exp = 0
+|members = Yes
+|ticks = 1
+|mat1 = Bucket of bloodwood sap
+|mat1quantity = 1
+|mat2 = Dragon arrow
+|mat2quantity = 15
+|output1 = Seeking dragon arrow
+|output1quantity = 15
+}}
+</tabber>
+
+==Used in recommended equipment==
+{{Used in recommended equipment|Seeking dragon arrow}}
+
+==Gallery==
+<gallery captionalign="center", widths="120">
+Seeking dragon arrow 1 detail.png|1 seeking dragon arrow
+Seeking dragon arrow 2 detail.png|2 seeking dragon arrows
+Seeking dragon arrow 3 detail.png|3 seeking dragon arrows
+Seeking dragon arrow 4 detail.png|4 seeking dragon arrows
+Seeking dragon arrow detail.png|5 seeking dragon arrows
+</gallery>
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 15 July 2026
+|update = The Blood Moon Rises & Bank Tags Tweaks
+|change = Players can now use seeking headless arrows directly on fully-made arrows to "upgrade" them to their seeking variant.
+}}
+{{Subject changes
+|date = 8 July 2026
+|update = The Blood Moon Rises Tweaks & Fixes
+|change = Seeking arrows now only provide a +20 ranged attack bonus when using [[bow]]s.
+}}
+{{Subject changes footer}}
+
+{{Arrow}}

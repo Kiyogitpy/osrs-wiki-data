@@ -1,0 +1,133 @@
+{{Mmgtable
+|Activity = Killing [[The Whisperer]]
+|Image = [[File:Fighting the Whisperer.png|300px]]
+|Skill = {{SCP|Magic|90+}}<br/>{{SCP|Prayer|77+}} recommended for [[Augury]]
+|Item =
+* Weapons: [[Tumeken's shadow]], [[Volatile nightmare staff]], [[Venator bow]]
+* Armour: [[Ancestral robe top]], [[Ancestral robe bottom]], [[Ancestral hat]], [[Occult necklace]], [[Imbued saradomin cape]], [[Magus ring]], [[Eternal boots]], [[Tormented bracelet]]
+* Food & Potions: [[Shark]] or better, [[Saturated heart]], [[Super restore]]s
+|Quest = [[Desert Treasure II]] 
+|Other = If you can get a [[the Whisperer]] task from [[Konar quo Maten]], [[Nieve]], or [[Duradel]] wear the [[slayer helmet]].
+|Experience1 = Combat
+|Experience1num = {{#expr:900*1.675*4}}
+|Experience2 = Hitpoints
+|Experience2num = {{#expr:900*1.675*4/3}}
+|isperkill = y
+|kph = 20
+|Input1 = Tumeken's shadow
+|Input1note =(Charges) 
+|Input1num = 50
+|Input1value = {{GEP|Chaos rune|5}}+{{GEP|Soul rune|2}}
+|Input2 = Super restore(4)
+|Input2num = 1.4
+|Input3 = {{Cheap food}}
+|Input3num = 1
+|Input4 = Bronze arrow
+|Input4num = 4
+|Input4note = (Used with [[Venator bow]])
+|Input5 = Ancient essence
+|Input5value = {{GEP|Ancient essence}}
+|Input5num = 4
+|Input5note = (Charges for Venator bow)
+
+{{#vardefine:shadowQuartzValue|{{#expr:
+  {{GEP|Dragon plateskirt|1}}*(1/5) +
+  {{GEP|Soul rune|500}}*(1/5) +
+  {{GEP|Steam rune|500}}*(1/5) +
+  {{GEP|Raw monkfish|100}}*(1/5) +
+  {{GEP|Runite ore|20}}*(1/5)
+}}}}
+
+|Output1 = Bellator ring
+|Output1num = {{#expr:1*(1/512)}}
+|Output1value = {{#expr:{{GEP|Bellator ring}} - 3*{{GEP|Chromium ingot}} - {{GEP|Warrior icon}} - 500*{{GEP|Blood rune}}}}
+|Output2 = Siren's staff
+|Output2num = {{#expr:1*(1/512)}}
+|Output2value = {{#expr:({{GEP|Soulreaper axe}} - 500*{{GEP|Blood rune}})/4}}
+|Output3 = Chromium ingot
+|Output3num = {{#expr:1*(1/170)}}
+|Output4 = Virtus mask
+|Output4num = {{#expr:1*(1/1536)}}
+|Output5 = Virtus robe top
+|Output5num = {{#expr:1*(1/1536)}}
+|Output6 = Virtus robe bottom
+|Output6num = {{#expr:1*(1/1536)}}
+|Output7 = Awakener's orb
+|Output7num = {{#expr:1*(1/34.5)}}
+|Output8 = Shadow quartz
+|Output8num = {{#expr:1*(1/209.3)}}
+|Output8value = {{#var:shadowQuartzValue}}
+|Output8note = <ref name="shadowQuartz">Assumes you are using the Shadow quartz to open the [[Chest (Ancient Vault)|chest]] in the [[Ancient Vault]].</ref>
+|Output9 = Manta ray
+|Output9num = {{#expr:3.5*(1/5.5)}}
+|Output10 = Prayer potion(3)
+|Output10num = {{#expr:1*(1/5.5)}}
+|Output11 = Ancient brew(2)
+|Output11num = {{#expr:1*(1/5.5)}}
+|Output12 = Coal
+|Output12num = {{#expr:455*(8/100)}}
+|Output13 = Adamantite ore
+|Output13num = {{#expr:157*(8/100)}}
+|Output14 = Battlestaff
+|Output14num = {{#expr:105*(1/50)}}
+|Output15 = Bronze longsword
+|Output15num = {{#expr:24*(1/100)}}
+|Output16 = Mithril longsword
+|Output16num = {{#expr:10*(1/100)}}
+|Output17 = Adamant longsword
+|Output17num = {{#expr:14*(1/100)}}
+|Output18 = Dragon javelin tips
+|Output18num = {{#expr:126*(8/100)}}
+|Output19 = Uncut ruby
+|Output19num = {{#expr:87*(1/20)}}
+|Output20 = Runite ore
+|Output20num = {{#expr:63*(1/50)}}
+|Output21 = Dragon plateskirt
+|Output21num = {{#expr:10*(1/100)}}
+|Output22 = Pure essence
+|Output22num = {{#expr:420*(1/100)}}
+|Output23 = Iron ore
+|Output23num = {{#expr:133*(1/100)}}
+|Output24 = Gold ore
+|Output24num = {{#expr:133*(1/100)}}
+|Output25 = Mithril ore
+|Output25num = {{#expr:133*(1/100)}}
+|Output26 = Water rune
+|Output26num = {{#expr:420*(1/100)}}
+|Output27 = Sapphire
+|Output27num = {{#expr:59*(1/100)}}
+|Output28 = Emerald
+|Output28num = {{#expr:59*(1/100)}}
+|Output29 = Ruby
+|Output29num = {{#expr:59*(1/100)}}
+|Output30 = Raw monkfish
+|Output30num = {{#expr:1050*(1/100)}}
+|Output31 = Death rune
+|Output31num = {{#expr:700*(8/100)}}
+|Output32 = Uncut diamond
+|Output32num = {{#expr:87*(1/20)}}
+|Output33 = Soul rune
+|Output33num = {{#expr:1400*(1/50)}}
+|Output34 = Steam rune
+|Output34num = {{#expr:700*(8/100)}}
+|Output35 = Chaos rune
+|Output35num = {{#expr:210*(1/100)}}
+|Output36 = Runite bolts (unf)
+|Output36num = {{#expr:126*(8/100)}}
+|Output37 = Gold ring
+|Output37num = {{#expr:1*(2/512)}}
+|Location = [[Lassar Undercity]]
+|Category = Combat/High
+|Intensity = High
+|Members = Yes
+|Details = The profit rate assumes you are killing [[The Whisperer]] with magic and averaging {{#var:kph}} kills per hour. This calculator's default estimate assumes the player is using excellent equipment, has maximum combat stats and will not take unnecessary damage to get the additional 50% loot from the standard drop table. Your actual profits will likely vary depending on your speed, luck and how often you take avoidable damage or die. 
+
+Using [[Tumeken's shadow]] with best-in-slot gear and a [[venator bow]] will result in 20 kills an hour and food becomes essentially optional, as one of the boss' mechanics heal the player when the specific trigger is dealt with, and unlike the other Desert Treasure II bosses, the Whisperer does not possess any form of chip damage. If the player is using a [[trident of the swamp]] or [[sangunesti staff]], the kills per hour will significantly drop to around 16 kills an hour, hampering profit rates. The guide assumes the player is using best-in-slot gear.
+
+The Whisperer has some of the best common drops out of the four bosses, having the highest quantities out of all the Desert Treasure II bosses, especially [[runite ore]] (in batches of 46/69), [[battlestaff|battlestaves]] (70/105). Due to the higher costs of magic and having the highest health of the four bosses, she also has the highest drop rate chances, with a 1/34.5 rate for an [[awakener's orb]] and a 1/64 chance at the unique drop table, of which there is a 3/8 roll for progress towards a [[bellator vestige]] or a [[chromium ingot]] and a 1/8 chance for a [[siren's staff]] and virtus robes (of which 1/3 roll is made for the determinate piece), making the effective drop rate of virtus robes 1/1536.
+
+'''Note:''' The profit per hour assumes the player crafts the [[Soulreaper axe]] using the siren's staff, which requires one to obtain a similarly rare drop from each of three other bosses. If the player does not complete the axe, they can expect much lower profits.
+
+===Strategy===
+See the [[The Whisperer]] article and the [[The Whisperer/Strategies|strategy guide]] for additional information.
+}}

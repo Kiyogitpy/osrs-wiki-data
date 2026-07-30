@@ -1,0 +1,73 @@
+{{Incomplete|Missing drop rates for various items}}
+
+{{Mmgtable
+|Activity = Killing [[Frost nagua]]s
+|Image = [[File:Ruins_of_Tapoyauik_-_bottom_level.png|480px]]
+|Skill = {{SCP|Slayer|48}}, {{SCP|Attack|55+}}, {{SCP|Strength|60+}}, {{SCP|Prayer|37+}}, {{SCP|Hunter|75}}
+* Recommended: {{SCP|Attack|70+}}, {{SCP|Strength|75+}}, {{SCP|Prayer|70+}}, {{SCP|Hunter|85}}
+|Item =
+* [[Dual macuahuitl]] or other multiple hitsplat weapon such as [[Glacial temotli]], [[Sulphur blades]], or [[Torag's hammers]].
+* Melee combat gear. [[Blood moon armour]] when using Dual macuahuitl or items with [[Prayer items|prayer bonus]].
+|Quest =
+* Partial completion of [[The Heart of Darkness]].
+|Intensity = Moderate
+|Other =
+* [[Ectoplasmator]] (optional)
+
+|Experience1 = Combat
+|Experience1num = (120)*4
+|Experience2 = Hitpoints
+|Experience2num = (120)*4/3
+|Experience3 = Prayer
+|Experience3num = 24
+|isperkill = y
+|kph = 180
+
+|Output1 = Glacial temotli
+|Output1num = {{#expr:1/500}}
+|Output2 = Frozen tear
+|Output2num = {{#expr:((5+10)/2*(1/10))+(100/100)}}
+|Output3 = Rune mace
+|Output3num = {{#expr:1/34}}
+|Output4 = Prayer potion(1)
+|Output4num = {{#expr:1/17}}
+|Output5 = Water orb
+|Output5num = {{#expr:((2+6)/2*(1/11.33))}}
+|Output6 = Water talisman
+|Output6num = {{#expr:1/34}}
+|Output7 = Jug of water
+|Output7num = {{#expr:1/34}}
+|Output8 = Water rune
+|Output8num = {{#expr:((10+30)/2*(1/11.33))+((30+100)/2*(1/11.33))}}
+|Output9 = Chaos rune
+|Output9num = {{#expr:((20+40)/2*(1/11.33))}}
+|Output10 = Death rune
+|Output10num = {{#expr:((10+30)/2*(1/17))}}
+|Output11 = Nature rune
+|Output11num = {{#expr:((10+20)/2*(1/17))}}
+|Output12 = Gold ore
+|Output12num = {{#expr:((10+20)/2*(1/11.33))}}
+|Output13 = Mithril ore
+|Output13num = {{#expr:((5+10)/2*(1/17))}}
+|Output14 = Coal
+|Output14num = {{#expr:((10+15)/2*(1/11.33))}}
+|Output15 = Soft clay
+|Output15num = {{#expr:((10+20)/2*(1/11.33))}}
+|Output16 = Gem drop table
+|Output16num = 1/34
+|Output16value = {{GDTValue}}
+|Location = [[Ruins of Tapoyauik]]
+|Category = Combat/Mid
+|Members = yes
+|Details = '''The profit rate assumes {{#var:kph}} kills per hour. Your actual profits may be higher or lower depending on your speed and luck.'''
+
+Nearby [[Moonlight moth]]s require {{SCP|Hunter|75}} hunter to catch, which restore 22 [[prayer points]] when caught. Moonlight moths can be caught barehanded with {{SCP|Hunter|85}} hunter to remove the need for a [[Butterfly net]].
+
+[[Protect from Magic]] will nullify all damage thus food is not required. Periodically, the Frost nagua will mark the ground under the player's feet with icicles which will erupt after a short period draining some of the player's prayer. This can be dodged by stepping onto another tile.
+
+The untradeable [[Pendant of ates (inert)]] drop can be converted into 100 [[Frozen tear]]s.
+
+Bringing an [[Ectoplasmator]] will award 24 {{SCP|Prayer}} experience per kill.
+}}
+{{Money making}}
+[[Category:MMG/Combat]]

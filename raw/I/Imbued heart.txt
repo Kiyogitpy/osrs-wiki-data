@@ -1,0 +1,90 @@
+{{External|rs=Vecna skull}}
+{{Infobox Item
+|name = Imbued heart
+|image = [[File:Imbued heart.png]]
+|release = [[15 September]] [[2016]]
+|update = Superior Slayer Encounters
+|members = Yes
+|quest = No
+|tradeable = Yes
+|equipable = No
+|stackable = No
+|noteable = Yes
+|options = Invigorate, Drop
+|examine = This heart holds a magical power within.
+|value = 500000
+|weight = 0.350
+|exchange = Yes
+|id = 20724
+|leagueRegion = General
+}}
+[[File:Imbued heart detail.png|left|150px]]
+The '''imbued heart''' is a magic-boosting item dropped by [[superior slayer monster]]s, which are rare encounters unlocked after purchasing the unlock ''Bigger and Badder'' for 50 [[Slayer reward point]]s from any [[Slayer master]].
+
+Players can use the ''Invigorate'' option on the heart to temporarily increase their [[Magic]] level by 1 + 10% of the player's level, rounded down. It can be activated an infinite number of times, but it can only be activated once every seven minutes per player, regardless of how many imbued hearts are owned. Attempting to use the ''Invigorate'' option while it is on cooldown will result in the chatbox message ''The heart is still drained of its power. Judging by how it feels, it will be ready in around X minutes.''
+
+The cooldown resets on death, even in safe minigames such as [[Castle Wars]]. The quickest way a player can reset the cooldown is by travelling back and forth through the [[Clan Wars]] [[free-for-all portal|free-for-all (white) portal]], or by drinking from the [[Pool of Refreshment]] (which also removes buffed levels), both located in the [[Ferox Enclave]].
+
+Players cannot bring the imbued heart into legacy duels within the [[Emir's Arena]] to gain an advantage in magical duels if the "no potions" option is enabled.
+
+An imbued heart can be upgraded to a [[saturated heart]] by adding 150,000 [[ancient essence]] to it, increasing the Magic boost by +3, making the boost not gradually drain (like [[divine potion]]s) and reducing the cooldown from 7 minutes to 5 minutes. Doing so is non-reversible.
+
+==Magic boost by level==
+[[File:Imbued heart.gif|thumb|140px|A player uses the ''Invigorate'' option on the imbued heart, boosting their magic level.]]
+Magic boost is calculated with: <math display="inline">\left \lfloor \text{Magic Level} \times \frac{1}{10} \right \rfloor + 1</math>
+{| class="wikitable" style="text-align:center;"
+!{{SCP|Magic}} Level
+!Boost
+!{{SCP|Magic}} Level
+!Boost
+|-
+|'''1–9'''||+1||'''50–59'''||+6
+|-
+|'''10–19'''||+2||'''60–69'''||+7
+|-
+|'''20–29'''||+3||'''70–79'''||+8
+|-
+|'''30–39'''||+4||'''80–89'''||+9
+|-
+|'''40–49'''||+5||'''90–99'''||+10
+|}
+
+==Products==
+{{Uses material list|Imbued heart}}
+
+==Item sources==
+The drop rate of the imbued heart is determined by the [[Slayer]] requirement for the monster being slain. The exact formula is <math>\frac{1}{8 \times \left(200-\left\lfloor\frac{\left(\text{Slayer Req} + 55\right)^2}{125}\right\rfloor\right)} </math>
+
+{{Drop sources|Imbued heart}}
+
+==Transcript==
+{{Hastranscript|item}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 11 January 2023
+|update = Secrets of the North & More!
+|change = The sound effect that plays when using the "Invigorate" option was changed.
+}}
+{{Subject changes
+|date = 15 August 2019
+|update = Small Game Updates and Betas
+|poll =
+|change = Major reset events that restore stat-boosts, such as death, will now reset the imbued heart's timer if it was used.
+}}
+{{Subject changes
+|date = 15 March 2018
+|update = QoL, Deadman and the Falador Party Room
+|change = The item's value was increased from 14,000 to 500,000.
+}}
+{{Subject changes footer}}
+
+==Trivia==
+*The imbued heart is the ''Old School RuneScape'' equivalent of the {{RSL|Vecna skull}} in ''RuneScape 3''.
+*The animation that appears when using the imbued heart is a blood red version of the [[Saradomin sword]]'s special attack.
+*Recoloured versions of the imbued heart were used for the [[Demon's heart (darkness)|Demon's heart]] that were used to imbue the [[god capes]] in the [[Mage Arena II]] miniquest prior to the miniquest's rework.
+
+[[Category:Collection log items]]
+[[Category:Temporary skill boost]]
+[[Category:Magic boosting items]]

@@ -1,0 +1,52 @@
+{{Mmgtable
+|Activity = Deep sea trawling [[Bluefin shoal]]s
+|Image = [[File:Deep sea trawling.png|300px]]
+|Skill = 
+* {{SCP|Sailing|72}}
+* {{SCP|Fishing|87}}
+* {{SCP|Construction|59}}
+* {{SCP|Crafting|62}} (Ironmen only)
+* {{SCP|Woodcutting|66}} (Ironmen only)
+|Item =
+* [[Camphor crate]]s which are not consumed
+* [[Sloop]] with Camphor or better hull and 2 [[Cotton trawling net]]s
+* [[Adamant helm]] for protection against [[Tangled kelp]]
+|Quest =
+* {{SCP|Quest}} [[Pandemonium]]
+|Intensity = Moderate
+|Other = 
+* Jolly Jim ({{SCP|Sailing|85}}) or Cabin Boy Jenkins ({{SCP|Quest}} Dragon Slayer 1)
+* Crewmate with Helmsmanship 3 or higher
+|Experience1 = Fishing
+|Experience1num = .25 * (265.5 * 0.05 + 220.5 * 0.95)
+|Experience2 = Sailing
+|Experience2num = 62.5
+|isperkill = y
+|kph = 570
+|kph name = Fish per hour
+|Input1 = Ice cooler
+|Input1num = 1/10
+|Input1value = 1
+|Input2 = Fine fish offcuts
+|Input2num = 40
+|Input2isph = y
+|Output1 = Angler's paint
+|Output1num = 1/(17744*3)
+|Output2 = Raw bluefin
+|Output2num = 95/100
+|Output3 = Raw marlin
+|Output3num = 5/100
+|Location = [[Rainbow reef]]
+|Category = Skilling
+|SkillCategory = Sailing
+|Members = Yes
+|Details = 
+[[Bluefin shoal]]s are located in [[Buccaneers' Haven]] and [[Rainbow Reef]]. Trawling at Rainbow Reef is strongly recommended, as the Buccaneers' haven route crosses several different aggressive monsters.
+
+The listed profit assumes {{#var:kph}} fish caught per hour. By clicking your net once per tick, the catch rate can be increased by ~33%. The bluefin shoal is sometimes replaced with a [[vibrant shoal]], which also provides raw marlin. One should expect around 95% bluefin caught, and 5% of marlin, though this and the catch rates in general may vary depending on luck and facilities as well as what random events the player values more than following the shoal.
+
+The recommended setup is a sloop with two cotton trawling nets, a camphor or better hull to keep up with the shoal, a wind or gale catcher, and a large cargo hold. One crewmember should be assigned to the helm and another crewmember assigned to a trawling net. The player should operate the other trawling net.
+
+[[Fish crate (empty)|Empty fish crates]] in the cargo hold will automatically be packed with fish that are deposited in the cargo hold. Each crate requires one space in the cargo hold. One should bring 10–15 fewer fish crates than spaces in the cargo hold to account for depositing the fish and a few repair kits. When emptied in the bank [[camphor crate]]s are returned, which can be recharged with an [[ice cooler]].
+}}
+{{Money making}}

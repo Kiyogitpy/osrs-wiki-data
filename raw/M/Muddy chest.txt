@@ -1,0 +1,72 @@
+{{external|rs|rsc}}
+{{Infobox Scenery
+|version1 = Closed
+|version2 = Open
+|name1 = Closed chest
+|name2 = Open chest
+|image1 = [[File:Muddy chest (closed).png|300px]]
+|image2 = [[File:Muddy chest (open).png|300px]]
+|release = [[13 August]] [[2001]]
+|update = Wilderness system online
+|members = No
+|quest = No
+|location = [[Lava Maze]]
+|options1 = Open
+|options2 = None
+|examine1 = I wonder what's inside.
+|examine2 = Perhaps I should search it.
+|map = {{Map|name=Muddy chest|x=3089|y=3859|r=2|mtype=square}}
+|id1 = 170
+|id2 = 171
+|leagueRegion = Wilderness
+}}
+The '''muddy chest''' is a locked chest located in the centre of [[Lava Maze]]. It can only be opened with a [[muddy key]], consuming one key each time the chest is opened. A slash weapon is necessary to cut through the web that allows access to the maze centre ([[Aranea boots]] may also be used), or 82 [[Agility]] to use the [[Stepping_stone_(Lava_Maze)|stepping stone]] shortcut north of the fenced area.
+
+Opening the chest is a task in the [[Medium Wilderness Diary]].
+
+Players attempting to loot this chest should beware of [[player killing|player killers]] as it is in level 43 [[Wilderness]]. If attacked by a PKer, the closest escape routes are descending into the [[Lava Maze Dungeon]] or using the stepping stone shortcut. Additionally, [[lesser demon]]s reside near the chest.
+
+==Loot==
+{{DropLogProject|kills=6959}}
+
+The average muddy chest opening on [[members]] worlds is worth {{Coins|{{Average drop value|mob=Muddy chest|wildernessslayer=yes|raw=yes}}}}.
+{{#vardefine:lootval|{{#expr:{{GEP|Uncut ruby}}+{{GEP|Mithril bar|2}}+{{GEP|Law rune|5}}+{{GEP|Death rune|5}}+{{GEP|Chaos rune|15}}}}}}<!--
+-->{{#vardefine:netval|{{#var:lootval}}-{{GEP|Muddy key}}}}
+At the current prices, the guaranteed loot from one [[muddy key]] is worth {{NoCoins|{{#var:lootval}}}} coins, with a net {{#ifexpr:{{#var:netval}}>=0|gain|loss}} of {{NoCoins|{{#var:netval}}}} coins if the chest is opened on a [[free-to-play]] world, or if no items from the [[#Rare loot table|rare loot table]] are rolled.
+
+===100%===
+
+{{DropsTableHead}}
+{{DropsLineReward|name=Uncut ruby|quantity=1|rarity=Always}}
+{{DropsLineReward|name=Mithril bar|quantity=2 (noted)|rarity=Always}}
+{{DropsLineReward|name=Law rune|quantity=5|rarity=Always}}
+{{DropsLineReward|name=Death rune|quantity=5|rarity=Always}}
+{{DropsLineReward|name=Chaos rune|quantity=15|rarity=Always}}
+{{DropsTableBottom}}
+
+===Rare loot table===
+
+''There is a 3/40 (7.5%) chance to receive one additional drop on [[members]] worlds.''
+
+{{DropsTableHead}}
+{{DropsLineReward|name=Blighted manta ray|namenotes={{(m)}}|quantity=25 (noted)|rarity=3/280}}
+{{DropsLineReward|name=Blighted karambwan|namenotes={{(m)}}|quantity=25 (noted)|rarity=3/280}}
+{{DropsLineReward|name=Blighted ancient ice sack|namenotes={{(m)}}|quantity=25|rarity=3/280}}
+{{DropsLineReward|name=Blighted anglerfish|namenotes={{(m)}}|quantity=15 (noted)|rarity=3/280}}
+{{DropsLineReward|name=Blighted super restore(4)|namenotes={{(m)}}|quantity=3 (noted)|rarity=3/280}}
+{{DropsLineReward|name=Larran's key|namenotes={{(m)}}|quantity=1|rarity=6/280}}
+{{DropsTableBottom}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 7 February 2024
+|update = Poll 80 Wilderness Changes & More
+|poll = 
+|change = [[Blighted#Items|Blighted supplies]] and [[Larran's key]]s have been added as possible loot from opening the muddy chest, while the [[mithril dagger]], [[anchovy pizza]], and [[coins]] were removed from the loot table. The number of [[mithril bar]]s was increased to 2 and they are now noted. The numbers of looted runes were also increased.
+}}
+{{Subject changes footer}}
+
+{{Chests}}
+{{Lava Maze}}
+[[Category:Wilderness]]

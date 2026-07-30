@@ -1,0 +1,481 @@
+{{REL Guide Links}}
+
+==Overview==
+{{Main|Thieving training}}
+[[Thieving]] is modified by the following [[Raging Echoes League/Relics|relics]]:
+
+{{plink|Dodgy Deals (Raging Echoes League)|txt=Dodgy Deals}} gives Thieving a 100% success rate for all checks, automatic re-pickpocketing for NPCs and stalls, pickpocketed items come noted, [[coin pouch]] count is increased by 3x, and whilst pickpocketing NPCs, item and coin loot is multiplied by the amount of same types in an 11x11 area.
+
+==Training==
+{{Main|Thieving training}}
+
+[[Thieving]] can be trained by a variety of methods. Traditional methods involve pickpocketing NPCs or stealing from stalls. 
+
+* {{RE|Desert}} unlocks the ability to [[blackjacking|blackjack]] bandits in [[Pollnivneach]] starting at level 45 Thieving.
+* [[Pyramid Plunder]] in the {{RE|Desert}} allows training as early as level 21 Thieving, with up to 270k base XP per hour at level 91.
+* [[Stealing artefacts]] in {{RE|Kourend}} in [[Port Piscarilius]] can be done starting at level 49 Thieving. This method can reach up to 261k XP per hour at level 99 and allows multi-skilling methods.
+* Stealing from [[Rogues' Castle]] [[Chest (Rogues' Castle)|chests]] in the {{RE|Wilderness}} requires level 84 Thieving and offers fast experience and about{{coins|2500000}} per hour.
+* [[Stealing valuables]] in {{RE|Varlamore}} is a low-effort alternative to faster methods. This method requires level 50 Thieving.
+* [[Underwater thieving]] is available in {{RE|Misthalin}} and allows training [[Agility]] at the same time.
+* Stealing from [[Gem stall|Gem stalls]] in {{RE|Fremennik}} gets you 8M per hour (with x12) depending on efficiency 
+
+===Thievable NPCs===
+''Loot from these NPCs is located on their respective pages.'' Experience per hour is calculated using the 100% success rate of [[Dodgy Deals (Raging Echoes League)|Dodgy Deals]] with no experience multiplier. View each NPCs page for the skilling success chance at varying levels.
+{| class="wikitable sortable align-center-1"
+! colspan="2" |Name
+!{{SCP|Thieving}} Level
+!Base XP
+!Exp./ Hour
+!Area(s)
+!Notes
+|-
+|{{plinkt|Man|pic=Thief Man}}/[[Woman]]
+|1
+|8
+|{{formatnum:{{#expr:8*(6000)/2 round 0}}}}
+|{{RE|Misthalin}}{{RE|Kandarin}}{{RE|Kourend}}{{RE|Asgarnia}}{{RE|Desert}}{{RE|Karamja}}{{RE|Wilderness}}{{RE|Varlamore}}
+|Found all around [[Gielinor]].
+|-
+|{{plinkt|Farmer|pic=Thief Farmer}}
+|10
+|14.5
+|{{formatnum:{{#expr:14.5*(6000)/2 round 0}}}}
+|{{RE|Misthalin}}{{RE|Kandarin}}{{RE|Kourend}}{{RE|Varlamore}}
+|Commonly found in [[Lumbridge]] farms and north of [[Ardougne]].
+|-
+|{{plinkt|H.A.M. members|pic=Thief Ham (Man)}}
+|15
+|22.2
+|{{formatnum:{{#expr:22.2*(6000)/2 round 0}}}}
+|{{RE|Misthalin}}
+|Wearing [[H.A.M. clothing]] reduces chances of being jailed or thrown out, but does not increase the success rate.{{CiteTwitter|author=Mod Ash|url=https://twitter.com/JagexAsh/status/751400357473947648|date=8 July 2016|archiveurl=https://reldo.runescape.wiki/i/97065|archivedate=20 December 2019|quote=HAM kit doesn't reduce getting caught, but each piece makes you slightly less likely to be ejected after being caught.|name=ham|group=t}}
+|-
+|{{plinkt|Warrior (Thieving)|txt=Warriors|pic=Thief Warrior}}/[[Al Kharid warrior]]
+|25
+|26
+|{{formatnum:{{#expr:26*(6000)/2 round 0}}}}
+|{{RE|Misthalin}}{{RE|Kandarin}}{{RE|Desert}}
+|Warrior women are commonly found in back of [[Varrock Palace]] on the ground floor.
+|-
+|{{chatlp|Villager|pic=Digsite workman (1) chathead}}
+|[[Digsite workman]] 
+|25
+|10.4
+|{{formatnum:{{#expr:10.4*(6000)/4 round 0}}}}
+|{{RE|Misthalin}}
+|Do not have coin pouches but have two untradeable items.
+|-
+|{{plinkt|Rogue|pic=Thief Rogue}}
+|32
+|36.5
+|{{formatnum:{{#expr:36.5*(6000)/2 round 0}}}}
+|{{RE|Wilderness}}
+|Found deep in [[Wilderness]] south-west of [[Mage Arena]] or in far north-east Wilderness at [[Rogues' Castle]].
+|-
+|{{plinkt|Cave goblin (Dorgesh-Kaan)|pic=Thief Cave goblin|txt=Cave goblin}}
+|36
+|40
+|{{formatnum:{{#expr:40*(6000)/2 round 0}}}}
+|{{RE|Misthalin}}
+|Found in [[Dorgesh-Kaan]] after completion of {{SCP|Quest}} [[Death to the Dorgeshuun]].
+|-
+|{{plinkt|Master Farmer|pic=Thief Master farmer}}
+|38
+|43
+|{{formatnum:{{#expr:43*(6000)/2 round 0}}}}
+|{{RE|Misthalin}}{{RE|Kandarin}}{{RE|Kourend}}{{RE|Varlamore}}
+|Rarity of seed loot increases with [[Farming]] level.
+
+Since this NPC does not give a [[Coin pouch]], the duration of uninterrupted pickpocketing with [[Dodgy Deals (Raging Echoes League)|Dodgy Deals]] depends on the frequency of rare seeds obtained. Rarer seeds are likely to be the last seed that enter the player's inventory and break the automatic re-pickpocket effect of [[Dodgy Deals (Raging Echoes League)|Dodgy Deals]]. The 28th rarest seed is the [[Harralander seed]] at a rate of 1/206, while with a [[Seed box]] for +5 effective inventory spaces, the 33rd rarest seed is either a [[Mushroom seed]] (rate of 1/492) or an [[Irit seed]] (rate of 1/651)—depending on farming level. Higher farming levels decrease the rarity of the [[Ranarr seed]] from the 42nd rarest seed (1/3494) to the 30th (1/268.8). This means that a [[Seed box]] reduces the required actions per minute by around 2.5x.
+|-
+|{{plinkt|Guard|pic=Thief Guard}}
+|40
+|46.8
+|{{formatnum:{{#expr:46.8*(6000)/2 round 0}}}}
+|{{RE|Asgarnia}}{{RE|Misthalin}}{{RE|Kandarin}}{{RE|Varlamore}}
+|
+|-
+|{{plinkt|Fremennik Citizen|pic=Thief Fremennik}}
+|45
+|65
+|{{formatnum:{{#expr:65*(6000)/2 round 0}}}}
+|{{RE|Fremennik}}
+|
+|-
+|{{plinkt|Bearded Pollnivnian Bandit|pic=Thief Pollnivnian bandit}}
+|45
+|65
+|{{formatnum:{{#expr:65*(6000)/2 round 0}}}}
+|{{RE|Desert}}
+|
+|-
+|{{plinkt|Wealthy citizen|pic=Thief Wealthy citizen|txt=Wealthy citizen}}
+|50
+|96
+|{{formatnum:{{#expr:96*(6000)/2 round 0}}}}
+|{{RE|Varlamore}}
+|Can be pickpocketed consecutively with a single click when distracted by street urchins nearby.<br/>Also drops [[easy clue scroll]]s fairly commonly.
+|-
+|{{plinkt|Bandit (Bandit Camp)|pic=Thief Desert bandit|txt=Desert Bandit}}
+|53
+|79.4
+|{{formatnum:{{#expr:79.4*(6000)/2 round 0}}}}
+|{{RE|Desert}}
+|
+|-
+|{{plinkt|Knight of Ardougne|pic=Thief Knight}}
+|55
+|84.3
+|{{formatnum:{{#expr:84.3*(6000)/2 round 0}}}}
+|{{RE|Kandarin}}
+|
+|-
+|{{plinkt|Bandit (Pollnivneach)|pic=Thief Pollnivnian bandit|txt=Pollnivian Bandit}}
+|55
+|84.3
+|{{formatnum:{{#expr:84.3*(6000)/2 round 0}}}}
+|{{RE|Desert}}
+|
+|-
+|{{plinkt|Watchman (Yanille)|pic=Thief Watchman|txt=Yanille Watchman}}
+|65
+|137.5
+|{{formatnum:{{#expr:137.5*(6000)/2 round 0}}}}
+|{{RE|Kandarin}}
+|
+|-
+|{{plinkt|Menaphite Thug|pic=Thief Menaphite thug}}
+|65
+|137.5
+|{{formatnum:{{#expr:137.5*(6000)/2 round 0}}}}
+|{{RE|Desert}}
+|
+|-
+|{{plinkt|Paladin|pic=Thief Paladin}}
+|70
+|131.8
+|{{formatnum:{{#expr:131.8*(6000)/2 round 0}}}}
+|{{RE|Kandarin}}
+|
+|-
+|{{plinkt|Gnome|pic=Thief Gnome}}
+|75
+|133.5
+|{{formatnum:{{#expr:133.5*(6000)/2 round 0}}}}
+|{{RE|Kandarin}}
+|
+|-
+|{{plinkt|Hero|pic=Thief Hero}}
+|80
+|163.3
+|{{formatnum:{{#expr:163.3*(6000)/2 round 0}}}}
+|{{RE|Kandarin}}
+|
+|-
+|{{plinkt|Vyre (Thieving)|pic=Vyre icon|txt=Vyre}}
+|82
+|306.9
+|{{formatnum:{{#expr:306.9*(6000)/2 round 0}}}}
+|{{RE|Morytania}}
+|Completion of {{SCP|Quest}} [[Sins of the Father]] to access [[Darkmeyer]].
+|-
+|{{plinkt|Elf (Thieving)|pic=Thief Elf|txt=Elf}}
+|85
+|353.3
+|{{formatnum:{{#expr:353.3*(6000)/2 round 0}}}}
+|{{RE|Tirannwn}}
+|
+|-
+|{{plinkt|TzHaar-Hur|pic=Thief TzHaar-Hur}}
+|90
+|103.4
+|{{formatnum:{{#expr:103.4*(6000)/2 round 0}}}}
+|{{RE|Karamja}}
+|Requires a {{plink|Fire cape}} to access the inner city of [[Mor Ul Rek]]. [[Ice gloves]] are recommended to reduce damage taken.
+|}
+{{Reflist|group=t}}
+
+===Thievable stalls===
+''Loot from these stalls is located on their respective pages.'' Experience rates do not include any multipliers.
+{| class="wikitable sortable align-center-1"
+! colspan="2" |Stall
+!{{SCP|Thieving}} Level
+!Exp./ Hour
+!Exp./Hour<br/>(Dodgy Deals)
+!Area(s)
+|-
+|{{plinkt|Vegetable stall|pic=Cabbage}}
+|2
+|18,000
+|{{formatnum:{{#expr:10*(6000)/2 round 0}}}}
+|{{RE|Fremennik}}
+|-
+|{{plinkt|Bakery stall|pic=Bread}}
+|5
+|28,800
+|{{formatnum:{{#expr:16*(6000)/2 round 0}}}}
+|{{RE|Kandarin}}{{RE|Kourend}}{{RE|Fremennik}}{{RE|Varlamore}}
+|-
+|{{plinkt|Crafting stall|pic=Chisel}}
+|5
+|8,228.5
+|{{formatnum:{{#expr:20*(6000)/2 round 0}}}}
+|{{RE|Kandarin}}{{RE|Fremennik}}
+|-
+|{{plinkt|Monkey food stall|pic=Banana}}
+|5
+|8,228.5
+|{{formatnum:{{#expr:16*(6000)/2 round 0}}}}
+|{{RE|Kandarin}}
+|-
+|{{plinkt|Monkey general stall|pic=Pot}}
+|5
+|8,228.5
+|{{formatnum:{{#expr:25*(6000)/2 round 0}}}}
+|{{RE|Kandarin}}
+|-
+|{{plinkt|Tea stall|pic=Cup of tea}}
+|5
+|8,228.5
+|{{formatnum:{{#expr:16*(6000)/2 round 0}}}}
+|{{RE|Kourend}}{{RE|Misthalin}}
+|-
+|{{plinkt|Silk stall|pic=Silk}}
+|20
+|17,280
+|{{formatnum:{{#expr:24*(6000)/2 round 0}}}}
+|{{RE|Kandarin}}{{RE|Kourend}}{{RE|Fremennik}}{{RE|Tirannwn}}{{RE|Varlamore}}
+|-
+|{{plinkt|Wine stall|pic=Jug of wine}}
+|22
+|9,720
+|{{formatnum:{{#expr:27*(6000)/2 round 0}}}}
+|{{RE|Misthalin}}
+|-
+|{{plinkt|Fruit Stall|pic=Cooking apple}}
+|25
+|39,046
+|{{formatnum:{{#expr:28.5*(6000)/2 round 0}}}}
+|{{RE|Kourend}}
+|-
+|{{plinkt|Seed stall|pic=Potato seed 5}}
+|27
+|4,000
+|{{formatnum:{{#expr:10*(6000)/2 round 0}}}}
+|{{RE|Misthalin}}
+|-
+|{{plinkt|Fur stall|pic=Grey wolf fur}}
+|35
+|12,960
+|{{formatnum:{{#expr:45*(6000)/2 round 0}}}}
+|{{RE|Kandarin}}{{RE|Fremennik}}{{RE|Varlamore}}
+|-
+|{{plinkt|Fish stall|pic=Raw salmon}}
+|42
+|15,120
+|{{formatnum:{{#expr:42*(6000)/2 round 0}}}}
+|{{RE|Fremennik}}
+|-
+|{{plinkt|Crossbow stall|pic=Bronze bolts}}
+|49
+|20,800
+|{{formatnum:{{#expr:52*(6000)/2 round 0}}}}
+|{{RE|Fremennik}}
+|-
+|{{plinkt|Silver stall|pic=Silver ore}}
+|50
+|6,480
+|{{formatnum:{{#expr:205*(6000)/2 round 0}}}}
+|{{RE|Kandarin}}{{RE|Kourend}}{{RE|Fremennik}}{{RE|Tirannwn}}
+|-
+|{{plinkt|Spice stall|pic=Spice}}
+|65
+|3,645
+|{{formatnum:{{#expr:92*(6000)/2 round 0}}}}
+|{{RE|Kandarin}}{{RE|Tirannwn}}{{RE|Varlamore}}
+|-
+|{{plinkt|Magic stall|pic=Air rune}}
+|65
+|4,500
+|{{formatnum:{{#expr:90*(6000)/2 round 0}}}}
+|{{RE|Kandarin}}
+|-
+|{{plinkt|Scimitar stall|pic=Iron scimitar}}
+|65
+|7,200
+|{{formatnum:{{#expr:210*(6000)/2 round 0}}}}
+|{{RE|Kandarin}}
+|-
+|{{plinkt|Gem stall|pic=Sapphire}}
+|75
+|3,200
+|{{formatnum:{{#expr:408*(6000)/2 round 0}}}}
+|{{RE|Kandarin}}{{RE|Kourend}}{{RE|Fremennik}}{{RE|Tirannwn}}{{RE|Karamja}}{{RE|Varlamore}}
+|-
+|{{plinkt|Ore stall|pic=Runite ore}}
+|82
+|10,800
+|{{formatnum:{{#expr:350*(6000)/2 round 0}}}}
+|{{RE|Karamja}}
+|}
+
+===Thievable chests===
+''Loot from these chests is located on their respective pages.''
+{| class="wikitable sortable align-center-1"
+! colspan="2" |Chest
+!{{SCP|Thieving}} Level
+![[Experience]]/Hour<br/>(without world hopping)
+!Location(s)
+!Respawn Time
+|-
+|{{plinkt|Chest (10 coins)|pic=Coins|txt=10 coin chest}}
+|13||4,000
+|{{RE|Kandarin}}{{RE|Wilderness}}{{RE|Fremennik}}{{RE|Asgarnia}}
+|7 seconds
+|-
+|{{plinkt|Chest (nature runes)|pic=Nature rune|txt=Nature rune chest}}
+|28||6,000
+|{{RE|Kandarin}}{{RE|Wilderness}}{{RE|Fremennik}}
+|15 seconds
+|-
+|{{plinkt|Chest (Isle of Souls Dungeon)|pic=Dark key|txt=Isle of Souls Dungeon}}
+|28||180,000
+|{{RE|Misthalin}}
+|0 seconds
+|-
+|{{plinkt|Chest (Aldarin Villas)|pic=Eclipse red|txt=Aldarin Villas chest}}
+|36||110,000
+|{{RE|Varlamore}}
+|1.8 seconds
+|-
+|{{plinkt|Chest (50 coins)|pic=Coins|txt=50 coin chest}}
+|43||9,000
+|{{RE|Kandarin}}{{RE|Tirannwn}}{{RE|Wilderness}}
+|50 seconds
+|-
+|{{plinkt|Chest (steel arrowtips)|pic=Steel arrowtips|txt=Steel arrowtips chest}}
+|47||2,500
+|{{RE|Kandarin}}{{RE|Tirannwn}}
+|210 seconds
+|-
+|{{plinkt|Chest (Dorgesh-Kaan Average)|pic=Oil lamp|txt=Dorgesh-Kaan average chest}}
+|52||3,400
+|{{RE|Misthalin}}
+|210 seconds
+|-
+|{{plinkt|Chest (blood runes)|pic=Blood rune|txt=Blood runes chest}}
+|59||6,500
+|{{RE|Kandarin}}
+|135 seconds
+|-
+|{{plinkt|Stone chest|pic=Xerician fabric}}
+|64||85,000
+|{{RE|Kourend}}
+|0 seconds
+|-
+|{{plinkt|Chest (Ardougne Castle)|pic=Raw shark|txt=Ardougne Castle chest}}
+|72||4,500
+|{{RE|Kandarin}}
+|400 seconds
+|-
+|{{plinkt|Chest (Dorgesh-Kaan Rich)|pic=Uncut sapphire|txt=Dorgesh-Kaan rich chest}}
+|78||7,800
+|{{RE|Misthalin}}
+|300 seconds
+|-
+|{{plinkt|Chest (Rogues' Castle)|pic=Dragonstone|txt=Rogues' Castle chest}}
+|84||300,000
+|{{RE|Wilderness}}
+|10 seconds
+|}
+{{Reflist|group=t}}
+
+==Temporary boosts==
+{| class="wikitable sortable"
+! colspan=2 | Item !! width=100 | Region !! Notes
+|-
+| align=center | {{plinkp|Spicy stew}} || [[Spicy stew]] ([[yellow spice]]) ||{{RE|Desert}} || Boosts [[Thieving]] by ±0-5. Requires manual completion of the [[Freeing Evil Dave]] subquest in [[Recipe for Disaster]].
+|-
+| align=center | {{plinkp|Poison chalice}} || [[Poison chalice]] ||{{RE|Kandarin}} || Boosts [[Thieving]] by ±0-1. May inflict damage up to 90% of total HP.
+|-
+| align=center | {{plinkp|Bandit's brew}} || [[Bandit's brew]] ||{{RE|Desert}} || Boosts [[Thieving]] by 1. Only purchasable from [[The Big Heist Lodge]].
+|-
+| align=center | {{plinkp|Spring sq'irkjuice}} || [[Spring sq'irkjuice]] ||{{RE|Desert}} || Boosts [[Thieving]] by 1. Obtained with level 25 [[Thieving]] from the [[Sorceress's Garden]] [[minigame]].
+|-
+| align=center | {{plinkp|Autumn sq'irkjuice}} || [[Autumn sq'irkjuice]] ||{{RE|Desert}} || Boosts [[Thieving]] by 2. Obtained with level 45 [[Thieving]] from the [[Sorceress's Garden]] [[minigame]].
+|-
+| align=center | {{plinkp|Summer sq'irkjuice}} || [[Summer sq'irkjuice]] ||{{RE|Desert}} || Boosts [[Thieving]] by 3. Obtained with level 65 [[Thieving]] from the [[Sorceress's Garden]] [[minigame]].
+|}
+{{Reflist}}
+
+== Other equipment ==
+{| class="wikitable sortable" 
+! colspan=2 | Item !! width=100 | Region !! Notes
+|-
+| align=center | {{plinkp|Lockpick}} || [[Lockpick]] ||{{RE|Misthalin}} || Only obtainable in the starting area from [[young impling]]s with level 22 [[Hunter]]. May also be obtained from [[Rogues]]{{REIcon|Wilderness}} or the [[Yanille agility dungeon]]{{REIcon|Kandarin}} or [[Martin Thwait's Lost and Found]]{{REIcon|Asgarnia}} or [[Scavenger beast]]{{REIcon|Kourend}} or [[Bandit (Bandit Camp)|Desert Bandit]]{{REIcon|Desert}}.
+|-
+| align=center | {{plinkp|Ham hood}} || [[H.A.M. robes]] ||{{RE|Misthalin}} || While wearing parts of this outfit, players are slightly less likely to be kicked out of the H.A.M. Hideout when failing to pick the pockets of H.A.M. members, with the effect increasing with the number of pieces worn.
+|-
+| align=center | {{plinkp|Dodgy necklace}} || [[Dodgy necklace]] ||{{RE|Misthalin}} || While equipped, provides a 25% chance to prevent the player from being stunned and damaged while pickpocketing. Has 10 charges. Obtainable with level 16 [[Crafting]] and level 7 [[Magic]].
+|-
+| align=center | {{plinkp|Gloves of silence}} || [[Gloves of silence]] ||{{RE|Kandarin}} || While equipped, reduces a player's chance of failure while pickpocketing by 5%. Degradable and repairable. Requires 54 [[Hunter]] to equip. Obtainable with level 57 [[Hunter]]. Does not stack with the [[Ardougne cloak]].
+|-
+| align=center | {{plinkp|Ardougne cloak 3}} || [[Ardougne cloak 3]] ||{{RE|Kandarin}} || 10% increased chance of succeeding when pickpocketing around Gielinor (even if the cloak is not equipped).
+|-
+| align=center | {{plinkp|Rogue mask}} || [[Rogue outfit]] || {{RE|Asgarnia}} || While wearing pieces of the rogue armour, there is a chance of pickpocketing twice the loot from an NPC, with the full set guaranteeing double loot. Each piece increases the chance of double loot by 20%. Experience drops remain unaffected.
+|}
+
+===Skillcape===
+{| class="wikitable sortable"
+! colspan=2 | Item !! width=100 | Region !! Master !! Notes
+|-
+| align=center | {{plinkp|Thieving cape}} || [[Thieving cape]] ||{{RE|Asgarnia}} || [[Martin Thwait]] || While equipped, players pickpocketing NPCs will have an additional 10% chance of being successful. This effect stacks multiplicatively with the [[Ardougne Diary]]{{REIcon|Kandarin}} or [[gloves of silence]]{{REIcon|Kandarin}} bonuses.
+|}
+
+==Quests==
+{| class="wikitable sortable lighttable"
+|-
+! Quest !! Base XP<br>Reward !! Requirements !! Required Regions !! Autocompleted Regions
+|-
+| [[Tower of Life]] || 500 || {{SCP|Construction|10|link=yes}} || {{RE|Kandarin}} || 
+|-
+| [[The Golem]] || 1,000 || {{SCP|Crafting|20|link=yes}}<br>{{SCP|Thieving|25|link=yes}} || {{RE|Desert}} || 
+|-
+| [[The Hand in the Sand]] || 1,000 || {{SCP|Crafting|49|link=yes}}<br>{{SCP|Thieving|17|link=yes}} || {{RE|Asgarnia}}<br>{{RE|Kandarin}} || 
+|-
+| [[Spirits of the Elid]] || 1,000 || {{SCP|Magic|33|link=yes}}<br>{{SCP|Thieving|37|link=yes}}<br>{{SCP|Ranged|37|link=yes}}<br>{{SCP|Mining|37|link=yes}} || {{RE|Desert}} || 
+|-
+| [[Biohazard]] || 1,250 || align=center | <nowiki>-</nowiki> || {{RE|Asgarnia}}<br>{{RE|Kandarin}} || {{RE|Fremennik}}<br>{{RE|Tirannwn}}
+|-
+| [[The Giant Dwarf]] || 1,500 || {{SCP|Crafting|12|link=yes}}<br>{{SCP|Firemaking|16|link=yes}}<br>{{SCP|Magic|33|link=yes}}<br>{{SCP|Thieving|14|link=yes}} || {{RE|Asgarnia}}<br>{{RE|Fremennik}} || 
+|-
+| [[Hazeel Cult]] || 1,500 || align=center | <nowiki>-</nowiki> || {{RE|Kandarin}} || {{RE|Desert}}<br>{{RE|Fremennik}}
+|-
+| [[Fight Arena]] || 2,175 || align=center | <nowiki>-</nowiki> || {{RE|Kandarin}} || {{RE|Desert}}<br>{{RE|Fremennik}}
+|- 
+| [[The Path of Glouphrie]] || 5,000 || {{SCP|Thieving|56|link=yes}} || {{RE|Kandarin}} || 
+|- 
+| [[Ethically Acquired Antiquities]] || 6,000 || {{SCP|Thieving|25|link=yes}} || {{RE|Asgarnia}}<br>{{RE|Varlamore}} || 
+|-
+| [[Contact!]] || 7,000 || align=center | <nowiki>-</nowiki> || {{RE|Desert}} || 
+|-
+| [[Land of the Goblins]] || 8,000 || {{SCP|Thieving|45|link=yes}} || {{RE|Asgarnia}}{{RE|Fremennik}}{{RE|Kandarin}} ||
+|-
+| [[Death on the Isle]] || 10,000 || {{SCP|Thieving|34|link=yes}}<br>{{SCP|Agility|32|link=yes}} || {{RE|Varlamore}} || 
+|-
+| [[Grim Tales]] || 25,000 || {{SCP|Agility|59|link=yes}}<br>{{SCP|Farming|45|link=yes}}<br>{{SCP|Herblore|52|link=yes}}<br>{{SCP|Thieving|58|link=yes}}<br>{{SCP|Woodcutting|71|link=yes}} || {{RE|Asgarnia}} || 
+|}
+
+===XP rewards with skill choice===
+{| class="wikitable sortable lighttable"
+|-
+! Quest !! Base XP<br>Reward !! Requirements !! Required Regions !! Autocompleted Regions
+|-
+| [[X Marks the Spot]] || 300 || align=center | <nowiki>-</nowiki> || {{RE|Asgarnia}} || {{RE|Fremennik}}<br>{{RE|Kourend}}
+|-
+| [[A Tail of Two Cats]] || 2,500 twice || align=center | <nowiki>-</nowiki> || {{RE|Asgarnia}}<br>{{RE|Desert}} || {{RE|Fremennik}}
+|-
+| [[Sins of the Father]] || 15,000 6 times || {{SCP|Woodcutting|62|link=yes}}<br>{{SCP|Fletching|60|link=yes}}<br>{{SCP|Crafting|56|link=yes}}<br>{{SCP|Agility|52|link=yes}}<br>{{SCP|Attack|50|link=yes}}<br>{{SCP|Slayer|50|link=yes}}<br>{{SCP|Magic|49|link=yes}} || {{RE|Morytania}} || 
+|}
+
+{{Raging Echoes League}}

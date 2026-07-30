@@ -1,0 +1,56 @@
+{{Infobox Ship Part
+|name = Rope trawling net
+|image = [[File:Rope trawling net.png|250px]]
+|icon = [[File:Rope trawling net icon.png]]
+|type = [[Trawling net]]
+|release = [[19 November]] [[2025]]
+|update = Sailing is OUT TODAY!
+|members = Yes
+|hotspot = [[Facility hotspot|Facility]]
+|options = Operate, Raise, Lower, Collect-from
+|examine = A net made of rope that can be used to trawl for fish.
+|id = 59755,59759,59763
+|itemid = 32220
+}}
+'''Rope trawling nets''' are a type of [[trawling net]] that can be built on a [[boat]] to be used in [[deep sea trawling]]. It can be built at the corresponding [[facility hotspot]], requiring level 56 [[Sailing]] and 45 [[Construction]], granting 458 Construction experience.
+
+Rope trawling nets can only fish at shallow depths, and can catch up to two fish per action. Additionally, only one trawling net can be built on a raft and skiff, while a sloop allows two.
+
+[[Crewmates]] with at least level 1 [[Deckhandiness]] can be assigned to operate the trawling net, as long as the player has the required Sailing level. As such, players who used [[Temporary skill boost|temporary boosts]] to build it must maintain the Sailing boost when a crewmate or themselves are using it.
+
+==Creation==
+{{Recipe
+|skill1 = Sailing
+|skill1lvl = 56
+|skill1boostable = Yes
+|skill1exp = 0
+|skill2 = Construction
+|skill2lvl = 45
+|skill2boostable = Yes
+|skill2exp = 458
+|members = Yes
+|ticks = 5
+|tools = Saw, Hammer
+|mat1 = Rope
+|mat1quantity = 7
+|mat2 = Teak plank
+|mat2quantity = 4
+|mat3 = Steel bar
+|mat3quantity = 4
+|mat4 = Lead bar
+|mat4quantity = 2
+|output1 = Rope trawling net
+|output1pic = Rope trawling net icon
+}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 20 May 2026
+|update = The Red Reef is Out Today!
+|change = The amount of Sailing experience granted when operating the net has been increased from 4 to 7.
+}}
+{{Subject changes footer}}
+
+{{Deep sea trawling}}
+{{Shipbuilding}}

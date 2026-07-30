@@ -1,0 +1,366 @@
+{{Otheruses|free-to-play food|all food|Food/All food}}
+
+<!--
+Sleek solution for generating a list of items, but wouldn't have the heal information or be in an easy-to-read table format:
+<DPL>
+category=Free-to-play items
+category=Food
+category=Edible items
+notcategory=Discontinued content
+ordermethod=sortkey
+order=ascending
+</DPL>
+
+Hard-coding for now (using [[Food/All_food]] as a base table)
+-->
+{| class="wikitable sortable sticky-header align-center-1 align-right-6 align-right-7"
+! colspan=2 |Food
+!Heals<ref>Healing is shown as [per bite × total bites] for foods with multiple bites</ref>
+! data-sort-type=number |Skill(s)<br/>Needed
+!Notes
+! data-sort-type=number |GP per heal<ref>GP per heal on food that take multiple bites indicate the total hitpoints healed, rather than per bite or dose.</ref>
+!Price
+|-
+|{{plinkt|Shrimps}}
+|3
+|{{SCP|Cooking|1}} {{SCP|Fishing|1}}
+|Caught via small net fishing.
+|{{Coins|{{GEP|Shrimps}}/3}}
+|{{Coins|{{GEP|Shrimps}}}}
+|-
+|{{plinkt|Anchovies}}
+|1
+|{{SCP|Cooking|1}} {{SCP|Fishing|15}}
+|Caught via small net fishing.
+|{{Coins|{{GEP|Anchovies}}/1}}
+|{{Coins|{{GEP|Anchovies}}}}
+|-
+|{{plinkt|Sardine}}
+|4
+|{{SCP|Cooking|1}} {{SCP|Fishing|5}}
+|Caught via bait fishing.
+|{{Coins|{{GEP|Sardine}}/4}}
+|{{Coins|{{GEP|Sardine}}}}
+|-
+|{{plinkt|Salmon}}
+|9
+|{{SCP|Cooking|25}} {{SCP|Fishing|30}}
+|Caught via fly fishing.
+|{{Coins|{{GEP|Salmon}}/9}}
+|{{Coins|{{GEP|Salmon}}}}
+|-
+|{{plinkt|Trout}}
+|7
+|{{SCP|Cooking|15}} {{SCP|Fishing|20}}
+|Caught via fly fishing.
+|{{Coins|{{GEP|Trout}}/7}}
+|{{Coins|{{GEP|Trout}}}}
+|-
+|{{plinkt|Herring}}
+|5
+|{{SCP|Cooking|5}} {{SCP|Fishing|10}}
+|Caught via bait fishing.
+|{{Coins|{{GEP|Herring}}/5}}
+|{{Coins|{{GEP|Herring}}}}
+|-
+|{{plinkt|Pike}}
+|8
+|{{SCP|Cooking|20}} {{SCP|Fishing|25}}
+|Caught via bait fishing.
+|{{Coins|{{GEP|Pike}}/8}}
+|{{Coins|{{GEP|Pike}}}}
+|-
+|{{plinkt|Tuna}}
+|10
+|{{SCP|Cooking|30}} {{SCP|Fishing|35}}
+|Caught with a [[harpoon]].
+|{{Coins|{{GEP|Tuna}}/10}}
+|{{Coins|{{GEP|Tuna}}}}
+|-
+|{{plinkt|Swordfish}}
+|14
+|{{SCP|Cooking|45}} {{SCP|Fishing|50}}
+|Caught with a [[harpoon]].
+|{{Coins|{{GEP|Swordfish}}/14}}
+|{{Coins|{{GEP|Swordfish}}}}
+|-
+|{{plinkt|Lobster}}
+|12
+|{{SCP|Cooking|40}} {{SCP|Fishing|40}}
+|Caught with a [[lobster pot]].
+|{{Coins|{{GEP|Lobster}}/12}}
+|{{Coins|{{GEP|Lobster}}}}
+|-
+|{{plinkt|Karamjan rum}}
+|5
+|
+|Drains [[Attack]] and increases [[Strength]].
+|{{Coins|30/5}}
+|{{Coins|30}}
+|-
+|{{plinkt|Cake}}
+| data-sort-value=12 |4 × 3
+|{{SCP|Cooking|40}}
+|Baked by players, see [[Cooking]] skill.<br/>Heals 4 Hitpoints per bite (3 bites total).
+|{{Coins|{{GEP|Cake}}/12}}
+|{{Coins|{{GEP|Cake}}}}
+|-
+|{{plinkt|Chocolate cake}}
+| data-sort-value=15 |5 × 3
+|{{SCP|Cooking|50}}
+|Made by adding [[chocolate bar]] or [[Chocolate dust|dust]] to [[cake]].<br/>Heals 5 Hitpoints per bite (3 bites total).
+|{{Coins|{{GEP|Chocolate cake}}/15}}
+|{{Coins|{{GEP|Chocolate cake}}}}
+|-
+|{{plinkt|Asgarnian ale}}
+|1
+|
+|Drains [[Attack]] and increases [[Strength]].
+|{{Coins|{{GEP|Asgarnian ale}}/1}}
+|{{Coins|{{GEP|Asgarnian ale}}}}
+|-
+|{{plinkt|Wizard's mind bomb}}
+|1
+|
+|Drains [[Attack]], [[Strength]], and [[Defence]]. Increases [[Magic]].
+|{{Coins|{{GEP|Wizard's mind bomb}}/1}}
+|{{Coins|{{GEP|Wizard's mind bomb}}}}
+|-
+|{{plinkt|Dwarven stout}}
+|1
+|
+|Drains [[Attack]], [[Strength]], and [[Defence]]. Increases [[Mining]] and [[Smithing]].
+|{{Coins|{{GEP|Dwarven stout}}/1}}
+|{{Coins|{{GEP|Dwarven stout}}}}
+|-
+|{{plinkt|Beer}}
+|1
+|
+|Drains [[Attack]] and increases [[Strength]].
+|{{Coins|{{GEP|Beer}}/1}}
+|{{Coins|{{GEP|Beer}}}}
+|-
+|{{plinkt|Potato}}
+|1
+|
+|
+|{{Coins|{{GEP|Potato}}/1}}
+|{{Coins|{{GEP|Potato}}}}
+|-
+|{{plinkt|Onion}}
+|1
+|
+|
+|{{Coins|{{GEP|Onion}}/1}}
+|{{Coins|{{GEP|Onion}}}}
+|-
+|{{plinkt|Pumpkin}}
+|14
+|
+|[[File:Ironman chat badge.png|Ironman]] Only available to free-to-play [[Ironman|Ironmen]] during a [[Halloween]] event.
+|{{Coins|{{GEP|Pumpkin}}/14}}
+|{{Coins|{{GEP|Pumpkin}}}}
+|-
+|{{plinkt|Easter egg}}
+|14
+|
+|[[File:Ironman chat badge.png|Ironman]] Only available to free-to-play [[Ironman|Ironmen]] during an [[Easter]] event.
+|{{Coins|{{GEP|Easter egg}}/14}}
+|{{Coins|{{GEP|Easter egg}}}}
+|-
+|{{plinkt|Banana}}
+|2
+|
+|
+|{{Coins|{{GEP|Banana}}/2}}
+|{{Coins|{{GEP|Banana}}}}
+|-
+|{{plinkt|Cabbage}}
+|1
+|
+|
+|{{Coins|{{GEP|Cabbage}}/1}}
+|{{Coins|{{GEP|Cabbage}}}}
+
+|-
+|{{plinkt|Cabbage (Draynor Manor)}}
+|1
+|
+|Increases [[Defence]].
+|{{NA}}
+|{{NA}}
+|-
+|{{plinkt|Spinach roll}}
+|2
+|
+|
+|{{Coins|{{GEP|Spinach roll}}/2}}
+|{{Coins|{{GEP|Spinach roll}}}}
+|-
+|{{plinkt|Kebab}}
+| data-sort-value=3 |0 <sup>(12/128)</sup><br/>3 + 7%<sup>(80/128)</sup><br/>6 + 14% <sup>(32/128)</sup><br/>7 + 24% <sup>(4/128)</sup>
+|
+|Most likely to heal 3 + 7% of the [[Hitpoints]] level.<br/>Can heal 0 or up to 7 + 24%.<br/>Rare chances to apply buffs, drains, or no effects at all.
+|{{Coins|{{GEP|Kebab}}/20}} – {{Coins|{{GEP|Kebab}}}} 
+|{{Coins|{{GEP|Kebab}}}}
+|-
+|{{plinkt|Chocolate bar}}
+|3
+|
+|
+|{{Coins|{{GEP|Chocolate bar}}/3}}
+|{{Coins|{{GEP|Chocolate bar}}}}
+|-
+|{{plinkt|Tomato}}
+|2
+|
+|
+|{{Coins|{{GEP|Tomato}}/2}}
+|{{Coins|{{GEP|Tomato}}}}
+|-
+|{{plinkt|Cheese}}
+|2
+|
+|
+|{{Coins|{{GEP|Cheese}}/2}}
+|{{Coins|{{GEP|Cheese}}}}
+|-
+|{{plinkt|Half full wine jug}}
+|7
+|
+|[[File:Ironman chat badge.png|Ironman]] Only available to free-to-play [[Ironman|Ironmen]] during a [[birthday]] event.<br/>Drains [[Attack]].
+|{{Coins|{{GEP|Half full wine jug}}/7}}
+|{{Coins|{{GEP|Half full wine jug}}}}
+|-
+|{{plinkt|Jug of wine}}
+|11
+|{{SCP|Cooking|35}}
+|Upon consumption, Attack is temporarily decreased by 2 points and leaves a jug behind.
+|{{Coins|{{GEP|Jug of wine}}/11}}
+|{{Coins|{{GEP|Jug of wine}}}}
+|-
+|{{plinkt|Stew}}
+|11
+|{{SCP|Cooking|25}}
+|Once eaten, an empty bowl remains in the inventory.
+|{{Coins|{{GEP|Stew}}/11}}
+|{{Coins|{{GEP|Stew}}}}
+|-
+|{{plinkt|Cooked chicken}}
+|3
+|{{SCP|Cooking|1}}
+|Raw chicken is obtained by killing [[chicken]]s.
+|{{Coins|{{GEP|Cooked chicken}}/3}}
+|{{Coins|{{GEP|Cooked chicken}}}}
+|-
+|{{plinkt|Cooked meat}}
+|3
+|{{SCP|Cooking|1}}
+|Raw meat can be obtained by killing [[cow]]s or [[giant rat]]s.
+|{{Coins|{{GEP|Cooked meat}}/3}}
+|{{Coins|{{GEP|Cooked meat}}}}
+|-
+|{{plinkt|Plain pizza}}
+| data-sort-value=14 |7 × 2
+|{{SCP|Cooking|35}}
+|Baked by players, see [[cooking]] skill.<br/>Heals 7 Hitpoints per bite (2 bites total).
+|{{Coins|{{GEP|Plain pizza}}/14}}
+|{{Coins|{{GEP|Plain pizza}}}}
+|-
+|{{plinkt|Meat pizza}}
+| data-sort-value=16 |8 × 2
+|{{SCP|Cooking|45}}
+|Made by using [[cooked meat]] or [[Cooked chicken|chicken]] on a [[plain pizza]].<br/>Heals 8 Hitpoints per bite (2 bites total).
+|{{Coins|{{GEP|Meat pizza}}/16}}
+|{{Coins|{{GEP|Meat pizza}}}}
+|-
+|{{plinkt|Anchovy pizza}}
+| data-sort-value=18 |9 × 2
+|{{SCP|Cooking|55}}
+|Made by using [[anchovies]] on a [[plain pizza]].<br/>Heals 9 Hitpoints per bite (2 bites total).
+|{{Coins|{{GEP|Anchovy pizza}}/18}}
+|{{Coins|{{GEP|Anchovy pizza}}}}
+|-
+|{{plinkt|Bread}}
+|5
+|{{SCP|Cooking|1}}
+|Baked by players, see [[Cooking]] skill.
+|{{Coins|{{GEP|Bread}}/5}}
+|{{Coins|{{GEP|Bread}}}}
+|-
+|{{plinkt|Apple pie}}
+| data-sort-value=14 |7 × 2
+|{{SCP|Cooking|30}}
+|Made by using a [[cooking apple]] on a [[pie shell]] to make an [[uncooked apple pie]] and cooking it.<br/>Heals 7 Hitpoints per bite (2 bites total).
+|{{Coins|{{GEP|Apple pie}}/14}}
+|{{Coins|{{GEP|Apple pie}}}}
+|-
+|{{plinkt|Redberry pie}}
+| data-sort-value=10 |5 × 2
+|{{SCP|Cooking|10}}
+|Baked by players, see [[Cooking]] skill.<br/>Heals 5 Hitpoints per bite (2 bites total).
+|{{Coins|{{GEP|Redberry pie}}/10}}
+|{{Coins|{{GEP|Redberry pie}}}}
+|-
+|{{plinkt|Meat pie}}
+| data-sort-value=12 |6 × 2
+|{{SCP|Cooking|20}}
+|Baked by players, see [[Cooking]] skill.<br/>Heals 6 Hitpoints per bite (2 bites total).
+|{{Coins|{{GEP|Meat pie}}/12}}
+|{{Coins|{{GEP|Meat pie}}}}
+|-
+|{{plinkt|Sliced banana}}
+|2
+|
+|Made by using a [[knife]], as well as most weapons with a [[Slash]] [[attack style]] on a [[banana]].
+|{{Coins|{{GEP|Sliced banana}}/2}}
+|{{Coins|{{GEP|Sliced banana}}}}
+|-
+|{{plinkt|Baguette}}
+|6
+|
+|Given by the [[sandwich lady]].
+|{{NA}}
+|{{NA}}
+|-
+|{{plinkt|Triangle sandwich}}
+|6
+|
+|Given by the [[sandwich lady]].
+|{{Coins|{{GEP|Triangle sandwich}}/6}}
+|{{Coins|{{GEP|Triangle sandwich}}}}
+|-
+|{{plinkt|Roll}}
+|6
+|
+|Given by the [[sandwich lady]].
+|{{NA}}
+|{{NA}}
+|-
+|{{plinkt|Square sandwich}}
+|6
+|
+|Given by the [[sandwich lady]].
+|{{NA}}
+|{{NA}}
+|-
+|{{plinkt|Steak sandwich}}
+|6
+|
+|Made by using [[bread]] on [[cooked meat]] with a [[knife]] in the inventory.<br>Recipe can be learnt from the cook in the [[Blue Moon Inn]].
+|{{NA}}
+|{{NA}}
+|-
+|{{plinkt|Cooked t-bone steak}}
+|9
+|{{SCP|Cooking|13}}
+|Dropped by [[Brutus]].
+|{{Coins|{{GEP|Cooked t-bone steak}}/9}}
+|{{Coins|{{GEP|Cooked t-bone steak}}}}
+|-
+|}
+{{reflist}}
+
+{{Free-to-play guides}}
+[[Category:Food]]
+[[Category:Free-to-play]]

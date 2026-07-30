@@ -1,0 +1,56 @@
+{{Otheruses|the pools in Ferox Enclave|the pool constructed in the player-owned house|Ornate rejuvenation pool}}
+
+{{Infobox Scenery
+|name = Pool of Refreshment
+|image = [[File:Pool of Refreshment.png|220px]]
+|release = [[16 July]] [[2020]]
+|update = Ferox Enclave
+|members = No
+|quest = No
+|location = [[Ferox Enclave]], [[Daimon's Crater]]
+|options = Drink
+|examine = A peculiar drink that restores stats and run energy.
+|map = No
+|id = 39651
+}}
+The '''pools of refreshment''' fully restore the player's [[hitpoints]], [[prayer points]], and [[Energy|run energy]]; cure [[poison]], [[venom]], and [[disease]]; and reset all [[Temporary skill boost|boosted]] or [[Temporary skill drain|lowered]] [[skills]]. Drinking from it will also disable all currently active [[prayer]]s.
+
+Two pools of refreshment are found in the chapel in [[Ferox Enclave]], as well as in the lobby area in [[Daimon's Crater]] for the [[Bounty Hunter]] minigame. The pools located in the enclave '''do not''' restore [[Special attacks|special attack]] energy, while the one in the crater does. 
+
+One of the fastest ways to reach the enclave for [[members]] is by using a [[ring of dueling]].
+
+Upon drinking from the pool, the message {{mes|You feel reinvigorated after drinking from the pool.}} is displayed. 
+
+==Locations==
+{{ObjectTableHead}}
+{{ObjectLocLine
+|name = Pool of Refreshment
+|location = [[Ferox Enclave]] - chapel
+|leagueRegion = Wilderness
+|members = No
+|x:3128,y:3638|x:3128,y:3633
+|mtype = pin
+}}
+{{ObjectLocLine
+|name = Pool of Refreshment
+|location = [[Daimon's Crater]] - lobby area
+|leagueRegion = No
+|members = Yes
+|x:3417,y:4061|x:3429,y:4065
+|mtype = pin
+}}
+{{ObjectTableBottom}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 24 May 2023
+|type = hotfix
+|change = The pool of refreshment inside the Bounty Hunter lobby now restores one's special attack energy.
+}}
+{{Subject changes footer}}
+
+==See also==
+* [[Ornate rejuvenation pool]]
+
+{{Ferox Enclave}}

@@ -1,0 +1,104 @@
+{{External|rs|rsc=Dwarven Stout}}
+{{Redirect|Stout|the [[Keldagrim]] stout|Kelda stout}}
+{{Infobox Item
+|name = Dwarven stout
+|image = [[File:Dwarven stout.png]]
+|release = [[6 April]] [[2001]]
+|update = Massive update!
+|members = No
+|quest = No
+|tradeable = Yes
+|equipable = No
+|stackable = No
+|noteable = Yes
+|options = Drink, Drop
+|examine = A pint of thick dark beer.
+|value = 2
+|weight = 0.550
+|respawn = 100
+|exchange = Yes
+|id = 1913
+}}
+[[File:Dwarven stout detail.png|left|120px]]
+'''Dwarven stout''' is a type of [[ale]] that restores 1 [[Hitpoints|Hitpoint]] and [[Temporary skill boost|temporarily boosts]]  [[Mining]] and [[Smithing]] by 1 while [[Temporary skill drain|draining]] [[Attack]], [[Strength]] and [[Defence]] by 4% + 2. It can be obtained through [[brewing]] at level 19 [[Cooking]], granting 215 experience. It is brewed using 2 [[Bucket of water|buckets of water]], 2 [[barley malt]], 4 [[hammerstone hops]],  and 1 pot of [[ale yeast]]. The stronger, mature version of the ale is the [[dwarven stout(m)]].
+
+Drinking a dwarven stout will give the messages: {{mes|You drink the Dwarven Stout. It tastes foul.}} {{mes|It tastes pretty strong too.}}
+
+==Creation==
+{{Recipe
+|skill1 = Cooking
+|skill1lvl = 19
+|skill1boostable = Yes
+|skill1exp = 215
+|members = Yes
+|ticks = 3
+|facilities = Brewery
+|mat1 = Bucket of water
+|mat1quantity = 2
+|mat2 = Barley malt
+|mat2quantity = 2
+|mat3 = Hammerstone hops
+|mat3quantity = 4
+|mat4 = Ale yeast
+|mat5 = Beer glass
+|mat5quantity = 8
+|output1 = Dwarven stout
+|output1quantity = 8
+}}
+
+==Instructions==
+{{Instructions
+|step1 = Use 2 [[bucket of water]] on the [[fermenting vat]]
+|step2 = Use 2 [[barley malt]] on the fermenting vat
+|step3 = ''Optional:'' Use 1 [[the stuff]] on the fermenting vat, increasing the chance to mature the ale from 5% to 64%
+|step4 = Use 4 [[hammerstone hops]] on the fermenting vat
+|step5 = Use 1 [[ale yeast]] on the fermenting vat
+|step6 = Wait 1 to 1.5 days (or up to 5 days if the stuff was used) until the beer has fermented
+|step7 = Use 8 [[beer glass]]es on the completed ale in the fermenting vat
+}}
+
+==Item sources==
+{{Drop sources|Dwarven stout}}
+
+===Spawns===
+{{ItemSpawnTableHead}}
+{{ItemSpawnLine|name=Dwarven stout|location=[[White Wolf Tunnel]]|members=Yes|mapID=20
+|2863,9875|2870,9878|2861,9878|leagueRegion=asgarnia,kandarin}}
+{{ItemSpawnLine
+|name=Dwarven stout
+|location=[[Deepfin Point]]
+|members=Yes
+|mapID=-1
+|1938,2758
+|leagueRegion = N/A}}
+{{ItemSpawnTableBottom}}
+
+===Shop locations===
+{{Store locations list|Dwarven stout}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 11 July 2005
+|update = Farming
+|change = The item was recoloured.
+}}
+{{Subject changes footer}}
+===Gallery (historical)===
+{|style="text-align: center" cellpadding="15"
+|[[File:Dwarven stout detail (historical).png|center|300x150px]]
+|[[File:Dwarven stout detail.png|center|300x150px]]
+|-
+|[[File:Dwarven stout (historical).png|center]]
+|[[File:Dwarven stout.png|center]]
+|-
+|29 March 2004 ⁠–<br/>11 July 2005
+|11 July 2005 ⁠–<br/>present
+|}
+==Trivia==
+*According to the book [[Gielinor's flora - hops]], dwarven stout has a roasted wheat taste combined with a sweet, creamy, almost chocolate-like touch, and is popular amongst dwarves.
+{{Alcoholic beverages}}
+{{Brewing}}
+[[Category:Temporary skill boost]]
+[[Category:Mining boosting items]]
+[[Category:Smithing boosting items]]

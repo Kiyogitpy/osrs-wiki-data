@@ -1,0 +1,87 @@
+{{Infobox Scenery
+|name = Volcanic sulphur
+|image = [[File:Volcanic sulphur (rock).png|220px]]
+|release = [[7 January]] [[2016]]
+|update = Zeah: Great Kourend
+|members = Yes
+|quest = No
+|location = [[Sulphur mine]]
+|options = Mine
+|examine = A sulphur-based mixture is extruding from the unstable minerals below.
+|map = No
+|id = 28496,28497,28498
+}}
+'''Volcanic sulphur''' is a rock found in the [[Lovakengj]] [[sulphur mine]] on the northern side. Mining volcanic sulphur requires level 42 [[Mining]] and an equipped breathing filter (such as a [[gas mask]], [[face mask]], or [[slayer helmet]]) to mine, and grants 35 Mining experience.
+
+A breathing filter is required to attempt to mine volcanic sulphur; if unequipped, a warning is shown in the chatbox stating {{mes|You'll choke on the fumes if you try to mine without protection.}} In addition, [[poison gas cloud]]s within the mine will deal rapid hits of 1-3 damage per tick to unprotected players instead of the usual 1 damage per tick with protection.
+
+It is recommended to mine the volcanic sulphur deposits from the south or from the west to avoid taking excessive damage since the gas clouds cannot damage you when directly south or west of you.
+
+Volcanic sulphur is used along with [[juniper charcoal]], [[saltpetre]], and a [[pot]] to create a [[dynamite pot]], which is then added with a [[ball of wool]] to create [[dynamite]], an item used to participate in the [[blast mine]].
+
+==Locations==
+{{ObjectTableHead}}
+{{ObjectLocLine
+|name = Volcanic sulphur
+|location = [[Sulphur mine]]
+|members = Yes
+|x:1423,y:3872|x:1445,y:3863|x:1439,y:3869|x:1432,y:3866|x:1446,y:3873
+|mtype = pin
+|mapID = -1
+|leagueRegion = Kourend
+}}
+{{ObjectTableBottom}}
+
+==Mining info==
+{{Mining info
+|name = Volcanic sulphur
+|level = 42
+|xp = 35
+|tool = [[Pickaxe]]
+|time = 25.2 seconds
+}}
+
+===Pre roll drops===
+A gem table rolls before the main drop table.{{CiteTwitter|author=Mod Ash|url=https://twitter.com/JagexAsh/status/1227166090603778048|date=11 February 2020|archiveurl=https://reldo.runescape.wiki/i/106144|archivedate=27 November 2020|quote=It adds a gem roll before each ore roll, and if you receive a gem you don't get the ore roll.}} There's a chance to receive nothing here so that players can receive no items from a rock even if they are guaranteed to receive an ore in the main drop table.{{CiteTwitter|author=Mod Ash|url=https://twitter.com/JagexAsh/status/1280254444513435648|date=6 July 2020|archiveurl=https://reldo.runescape.wiki/i/99458|archivedate=27 November 2020|quote=Yes, [the mining gem table has] got [...] chance of giving no gem.}} The table gets more likely to be rolled if the player has an [[amulet of glory]] equipped: the probability grows from 1/256 to 1/86.{{CiteTwitter|author=Mod Ash|url=https://twitter.com/JagexAsh/status/830809149210521601|date=7 Feb 2017|archiveurl=https://reldo.runescape.wiki/i/98499|archivedate=18 Jun 2019|quote=[the actual increase when wearing the Amulet of Glory while mining is] 1/86 rather than 1/256 for a gem.}}
+
+{{DropsTableHead}}
+{{DropsLineSkill|name=Nothing|quantity=1|rarity=70/32768|altrarity=70/11008|raritynotes=<ref group="d" name="row">The drop rate is increased while wearing an [[amulet of glory]]</ref>|skill=Mining}}
+{{DropsLineSkill|name=Uncut sapphire|quantity=1|rarity=32/32768|altrarity=32/11008|raritynotes={{NamedRef|row|group=d}}|skill=Mining}}
+{{DropsLineSkill|name=Uncut emerald|quantity=1|rarity=16/32768|altrarity=16/11008|raritynotes={{NamedRef|row|group=d}}|skill=Mining}}
+{{DropsLineSkill|name=Uncut ruby|quantity=1|rarity=8/32768|altrarity=8/11008|raritynotes={{NamedRef|row|group=d}}|skill=Mining}}
+{{DropsLineSkill|name=Uncut diamond|quantity=1|rarity=2/32768|altrarity=2/11008|raritynotes={{NamedRef|row|group=d}}|skill=Mining}}
+{{DropsTableBottom}}
+
+===Main drops===
+{{DropsTableHead}}
+{{DropsLineSkill|name=Volcanic sulphur|quantity=1|rarity=Always|skill=Mining}}
+{{DropsTableBottom}}
+
+===Conditional drops===
+The following table shows items that can be received in addition to the main resource.
+
+{{DropsTableHead}}
+{{DropsLineSkill|name=Clue geode (beginner)|quantity=1|rarity=Rare|skill=Mining}}
+{{DropsLineSkill|name=Clue geode (easy)|quantity=1|rarity=Rare|skill=Mining}}
+{{DropsLineSkill|name=Clue geode (medium)|quantity=1|rarity=Rare|skill=Mining}}
+{{DropsLineSkill|name=Clue geode (hard)|quantity=1|rarity=Rare|skill=Mining}}
+{{DropsLineSkill|name=Clue geode (elite)|quantity=1|rarity=Rare|skill=Mining}}
+{{DropsLineSkill|name=Rock golem|quantity=1|rarity=1/710000|raritynotes={{CiteTwitter|author=Mod Ash|url=https://twitter.com/JagexAsh/status/796658921570238465|date=10 November 2016|archiveurl=https://reldo.runescape.wiki/i/99315|archivedate=26 May 2020|quote=[just received the rock golem from mining volcanic sulphur. the drop rate for that isn't on the wiki, do you know the base chance?] 710,000 - (25 * skill level)}}|skill=Mining}}
+{{DropsTableBottom}}
+
+{{Reflist|group=d}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 10 January 2024
+|update = Children of the Sun
+|poll = Varlamore Activities & Kourend Changes
+|change = As [[Kourend Favour]] has been removed, the amount of Mining experience given by volcanic sulphur has been increased from 25 to 35.
+}}
+{{Subject changes footer}}
+
+==References==
+{{Reflist}}
+
+{{Mining}}

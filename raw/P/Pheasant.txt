@@ -1,0 +1,90 @@
+{{External|rs}}
+{{otheruses|the random event NPC|the Woodcutting pet|Pheasant (pet)|the Forestry NPC|Pheasant (Pheasant Control)}}
+{{Infobox Monster
+|version1 = 1 tail
+|version2 = 2 tails
+|version3 = 3 tails
+|version4 = 4 tails
+|name = Pheasant
+|image1 = [[File:Pheasant (1 tail).png|200px]]
+|image2 = [[File:Pheasant (2 tails).png|200px]]
+|image3 = [[File:Pheasant (3 tails).png|200px]]
+|image4 = [[File:Pheasant (4 tails).png|200px]]
+|release = [[1 August]] [[2005]]
+|update = Waterbirth Island
+|members = No
+|combat = 3
+|size = 1
+|examine = A brightly coloured game bird.
+|xpbonus = -100
+|max hit = 1
+|aggressive = No
+|poisonous = No
+|attack style = [[Stab]]
+|attack speed = 4
+|respawn = 5
+|hitpoints = 5
+|att = 3
+|str = 3
+|def = 3
+|mage = 1
+|range = 1
+|attbns = 0
+|strbns = 0
+|amagic = 0
+|mbns = 0
+|arange = 0
+|rngbns = 0
+|dstab = 0
+|dslash = 0
+|dcrush = 0
+|dmagic = 0
+|dlight = 0
+|dstandard = 0
+|dheavy = 0
+|poisonresistance = 0
+|venomresistance = 0
+|id1 = 373
+|id2 = 5500
+|id3 = 374
+|id4 = 5502
+|leagueRegion = No
+}}
+'''Pheasants''' are birds that are featured in the [[Freaky Forester]] [[Random events|random event]], in which the player is tasked with killing a pheasant with a specific number of tails, and delivering its carcass to the Freaky Forester. Despite the Freaky Forester asking for the [[raw pheasant]] from a pheasant with a specific number of tails, ''all'' pheasants will drop the same raw pheasant as if it was correct, which the Freaky Forester will accept for a reward.
+
+The event can be left at any time by using the portal, this however grants no rewards if the event is not completed.
+
+Pheasants have 5 [[hitpoints]] and the first blow to them always hits for 5 damage, thereby killing the bird, dropping a [[raw pheasant]]. Players receive no experience for killing the pheasant, making the random event safe for [[skiller]]s. Attempting to attack another pheasant with one in the inventory results in the message {{mes|You already have a pheasant carcass. You don't need to kill another.}} If the player kills two pheasants (so there are two carcasses on the ground) and picks one up, attempting to pick up the second one results in the message {{mes|You already have a pheasant carcass in your inventory, you don't need to kill another.}} After handing in a raw pheasant and being told to leave, attempting to attack a pheasant results in the message {{mes|You don't need to attack any more pheasants. You're allowed to leave.}}
+
+==Drops==
+===100%===
+{{DropsTableHead}}
+{{DropsLine|name=Raw pheasant|quantity=1|rarity=Always|gemw=No}}
+{{DropsTableBottom}}
+
+==Sound effects==
+{{SFXTableHead}}
+{{SFXLine|file=Pheasant attack.wav|desc=Attacking}}
+{{SFXLine|file=Pheasant death.wav|desc=Dying}}
+{{SFXLine|file=Pheasant hit.wav|desc=Being attacked}}
+{{SFXTableBottom}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|daterange = 9 May 2013 – 16 December 2020
+|update = 
+|change = All pheasants now drop the same item, so any pheasant can be killed instead of just the one requested by the Freaky Forester. Formerly, upon failure to deliver the correct raw pheasant no reward be given and the player would be teleported off to a random spot on the map rather than returned back to their origin.{{CiteTwitter|author=Mod Ash|url=https://twitter.com/JagexAsh/status/1339666686509768707|date=17 December 2020|archiveurl=https://reldo.runescape.wiki/i/97947|archivedate=17 December 2020|quote=Yes. When it was made as an anti-bot event, the idea was that bots couldn't just keep giving him pheasants until they stumbled upon the correct one and claimed the reward. So he takes what he's given, but the reward is dependent on it being the correct one.}} <!--9 May 2013 [[Raw pheasant (historical)]]--> <!-- 16 December 2020 [[Talk:Freaky Forester#Wrong-tailed pheasant]]-->
+}}
+{{Subject changes
+|date = 8 November 2018
+|update = The Portal Nexus
+|change = The pheasants can be attacked even if the player has their attack options hidden.
+}}
+{{Subject changes footer}}
+
+==References==
+{{Reflist}}
+
+{{Random events}}
+[[Category:Birds]]

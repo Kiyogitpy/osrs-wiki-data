@@ -1,0 +1,189 @@
+{{Mmgtable
+|Activity = Killing [[Phantom Muspah]] (Twisted Bow)
+|Image = [[File:Fighting_Phantom_Muspah.png|300px]]
+|Skill =
+* {{SCP|Ranged|90+}} recommended
+* {{SCP|Defence|80+}} recommended for [[Masori armour]]
+* {{SCP|Prayer|74+}} for [[Rigour]]  recommended
+* {{SCP|Magic|85+}} for summoning [[thralls]] and casting [[greater corruption]]
+* Various others required for quests to complete [[Secrets of the North]]
+|Item = 
+* Ranged only: [[Twisted bow]] with [[Dragon arrows]], [[Elder maul]], [[Zaryte crossbow]] with [[Sapphire dragon bolts (e)]] and strong Ranged armour<br/>
+*For more information on gear setups, see [[Phantom Muspah/Strategies]]
+|Quest = [[Secrets of the North]]
+|Intensity = High
+|Other = {{SCP|Construction|82+}} for an [[Ornate rejuvenation pool]] recommended<br/>[[Rune pouch]] containing runes to summon [[Thralls]] and cast [[Greater Corruption]]<br/>[[Icy basalt]] or access to a PoH portal to [[Weiss]]<br/>If the player has completed [[Desert Treasure II]] and has obtained the [[Frozen tablet]] from [[Duke Sucellus]], they can use it on their [[Ring of shadows]] for the fastest way to get to [[Ghorrock Dungeon]].<br/>If not flicking [[Smite]] during prayer shield phase, [[Sapphire bolts (e)]] can be used instead of [[Sapphire dragon bolts (e)]] to save money.
+|Experience1 = Ranged
+|Experience1num = {{#expr:850*2.075*4}}
+|Experience2 = Hitpoints
+|Experience2num = {{#expr:850*2.075*4/3}}
+|isperkill = y
+|kph = 25
+{{#vardefine:regchance|0.99}} <!-- Chance player will receive regular loot (no venator shard) -->
+|Input1 = {{Cheap food}}
+|Input1num = 3
+|Input2 = Divine ranging potion(4)
+|Input2num = 0.12
+|Input3isph = y
+|Input3 = Super restore(4)
+|Input3num = 25
+|Input4 = Dragon arrow
+|Input4num = 8
+|Input5 = Sapphire dragon bolts (e)
+|Input5num = 1.2
+|Input6 = Resurrect Greater Ghost
+|Input6num = 30
+|Input6value = {{GEP|Fire rune|10}} + {{GEP|Blood rune|5}} + {{GEP|Cosmic rune}}
+|Input6isph = y
+|Input7 = Greater Corruption
+|Input7value = {{GEP|Blood rune}} + {{GEP|Soul rune|3}}
+
+|Output1 = Ancient essence
+|Output1num = {{#expr:1*(759.4)}}
+|Output2 = Venator shard
+|Output2num = {{#expr:1*(1/100)}}
+|Output3 = Frozen cache
+|Output3num = {{#expr:1*(1/25)}}*{{#var:regchance}}
+|Output3value = {{Average drop value|mob=Frozen cache|raw=y}}
+|Output4 = Ancient icon
+|Output4num = {{#expr:1*(1/50)}}*{{#var:regchance}}
+|Output4value = 5000*{{GEP|Ancient essence}}
+|Output4note = <ref name="ancientIcon">Assumes you are breaking down the Ancient icon into 5,000 [[Ancient essence]].</ref>
+|Output5 = Shark
+|Output5num = {{#expr:5*(1/9)}}*{{#var:regchance}}
+|Output6 = Summer pie
+|Output6num = {{#expr:5*(1/9)}}*{{#var:regchance}}
+|Output7 = Ancient brew(3)
+|Output7num = {{#expr:1.5*(1/9)}}*{{#var:regchance}}
+|Output8 = Ranging potion(3)
+|Output8num = {{#expr:1.5*(1/9)}}*{{#var:regchance}}
+|Output9 = Super restore(3)
+|Output9num = {{#expr:2.5*(1/9)}}*{{#var:regchance}}
+|Output10 = Prayer potion(3)
+|Output10num = {{#expr:2.5*(1/9)}}*{{#var:regchance}}
+|Output11 = Rune kiteshield
+|Output11num = {{#expr:2*(3*(10/235))}}*{{#var:regchance}}
+|Output12 = Dragon plateskirt
+|Output12num = {{#expr:2*(5/235)}}*{{#var:regchance}}
+|Output13 = Rune platelegs
+|Output13num = {{#expr:2*(3*(5/235))}}*{{#var:regchance}}
+|Output14 = Black d'hide body
+|Output14num = {{#expr:2*(5/235)}}*{{#var:regchance}}
+|Output15 = Dragon platelegs
+|Output15num = {{#expr:2*(2*(4/235))}}*{{#var:regchance}}
+|Output16 = Rune sword
+|Output16num = {{#expr:2*(1/235)}}*{{#var:regchance}}
+|Output17 = Law rune
+|Output17num = {{#expr:2*(146*(10/235))}}*{{#var:regchance}}
+|Output18 = Soul rune
+|Output18num = {{#expr:2*(380*(10/235))}}*{{#var:regchance}}
+|Output19 = Death rune
+|Output19num = {{#expr:2*(428*(10/235))}}*{{#var:regchance}}
+|Output20 = Smoke rune
+|Output20num = {{#expr:2*(314*(15/235))}}*{{#var:regchance}}
+|Output21 = Chaos rune
+|Output21num = {{#expr:2*(480*(5/235))}}*{{#var:regchance}}
+|Output22 = Fire rune
+|Output22num = {{#expr:2*(1964*(5/235))}}*{{#var:regchance}}
+|Output23 = Steel cannonball
+|Output23num = {{#expr:2*(670*(5/235))}}*{{#var:regchance}}
+|Output24 = Grimy toadflax
+|Output24num = {{#expr:2*(40*(48/128)*(8/235))}}*{{#var:regchance}}
+|Output25 = Grimy kwuarm
+|Output25num = {{#expr:2*(6*(25/128)*(8/235))}}*{{#var:regchance}}
+|Output26 = Grimy cadantine
+|Output26num = {{#expr:2*(6*(20/128)*(8/235))}}*{{#var:regchance}}
+|Output27 = Grimy dwarf weed
+|Output27num = {{#expr:2*(6*(20/128)*(8/235))}}*{{#var:regchance}}
+|Output28 = Grimy lantadyme
+|Output28num = {{#expr:2*(6*(15/128)*(8/235))}}*{{#var:regchance}}
+|Output29 = Yew seed
+|Output29num = {{#expr:(2*(2*(5/235)))+(2*(3*(5/235)*(18/250)))}}*{{#var:regchance}}
+|Output30 = Torstol seed
+|Output30num = {{#expr:(2*(2*(5/235)))+(2*(3*(5/235)*(22/250)))}}*{{#var:regchance}}
+|Output31 = Palm tree seed
+|Output31num = {{#expr:(2*(2*(5/235)))+(2*(3*(5/235)*(10/250)))}}*{{#var:regchance}}
+|Output32 = Ranarr seed
+|Output32num = {{#expr:(2*(3*(5/235)))+(2*(5*(3/235)))+(2*(3*(5/235)*(30/250)))}}*{{#var:regchance}}
+|Output33 = Snapdragon seed
+|Output33num = {{#expr:(2*(3*(5/235)*(28/250)))+(2*(5*(4/235)))}}*{{#var:regchance}}
+|Output34 = Watermelon seed
+|Output34num = {{#expr:2*(49*(5/235)*(21/250))}}*{{#var:regchance}}
+|Output35 = Willow seed
+|Output35num = {{#expr:2*(3*(5/235)*(20/250))}}*{{#var:regchance}}
+|Output36 = Mahogany seed
+|Output36num = {{#expr:2*(3*(5/235)*(18/250))}}*{{#var:regchance}}
+|Output37 = Maple seed
+|Output37num = {{#expr:2*(3*(5/235)*(18/250))}}*{{#var:regchance}}
+|Output38 = Teak seed
+|Output38num = {{#expr:2*(3*(5/235)*(18/250))}}*{{#var:regchance}}
+|Output39 = Papaya tree seed
+|Output39num = {{#expr:2*(3*(5/235)*(14/250))}}*{{#var:regchance}}
+|Output40 = Magic seed
+|Output40num = {{#expr:2*(3*(5/235)*(11/250))}}*{{#var:regchance}}
+|Output41 = Dragonfruit tree seed
+|Output41num = {{#expr:2*(3*(5/235)*(6/250))}}*{{#var:regchance}}
+|Output42 = Celastrus seed
+|Output42num = {{#expr:2*(3*(5/235)*(4/250))}}*{{#var:regchance}}
+|Output43 = Redwood tree seed
+|Output43num = {{#expr:2*(3*(5/235)*(4/250))}}*{{#var:regchance}}
+|Output44 = Spirit seed
+|Output44num = {{#expr:(2*(1*(2/235)))+(2*(3*(5/235)*(8/250)))}}*{{#var:regchance}}
+|Output44value = {{SeedPackValue|5|spiritseed=Yes|hespori=No}}
+|Output45 = Adamantite ore
+|Output45num = {{#expr:2*(22*(10/235))}}*{{#var:regchance}}
+|Output46 = Gold ore
+|Output46num = {{#expr:2*(180*(10/235))}}*{{#var:regchance}}
+|Output47 = Teak plank
+|Output47num = {{#expr:2*(22*(10/235))}}*{{#var:regchance}}
+|Output48 = Molten glass
+|Output48num = {{#expr:2*(89*(15/235))}}*{{#var:regchance}}
+|Output49 = Coal
+|Output49num = {{#expr:2*(163*(5/235))}}*{{#var:regchance}}
+|Output50 = Pure essence
+|Output50num = {{#expr:2*(2314*(5/235))}}*{{#var:regchance}}
+|Output51 = Runite ore
+|Output51num = {{#expr:2*(18*(3/235))}}*{{#var:regchance}}
+|Output52 = Silver ore
+|Output52num = {{#expr:2*(101*(2/235))}}*{{#var:regchance}}
+|Output53 = Raw shark
+|Output53num = {{#expr:2*(28*(10/235)*(3/8))}}*{{#var:regchance}}
+|Output54 = Shark lure
+|Output54num = {{#expr:2*(56*(10/235)*(3/8))}}*{{#var:regchance}}
+|Output55 = Manta ray
+|Output55num = {{#expr:2*(28*(10/235)*(2/8))}}*{{#var:regchance}}
+|Output56 = Water orb
+|Output56num = {{#expr:2*(21*(10/235))}}*{{#var:regchance}}
+|Output57 = Dragon bolts (unf)
+|Output57num = {{#expr:2*(89*(10/235))}}*{{#var:regchance}}
+|Output58 = Limpwurt root
+|Output58num = {{#expr:2*(21*(3/235))}}*{{#var:regchance}}
+|Output59 = Rare drop table
+|Output59num = {{#expr:2*(5/235)}}*{{#var:regchance}}
+|Output59value = {{RDTValue}}
+|Location = [[Weiss]]/[[Ghorrock dungeon]]
+|Category = Combat/High
+|Members = Yes
+|Details = 
+'''The listed profit rate assumes {{#var:kph}} kills per hour, but 30 can be achieved by using magic during the melee phases. Your expected profit will vary depending on your kills per hour and luck on venator shard drops.'''
+
+For overall boss strategy, please see [[Phantom Muspah/Strategies|the strategy page]] for Phantom Muspah.
+
+{{clear|left}}
+[[File:Phantom Muspah - stepback method.mp4|thumb|300px|A player demonstrating the stepback method with a metronome. Once the player takes a hit from the Phantom Muspah, click one tile away from it on the third tick.]]
+Before the fight starts, stand near the cave entrance and wait for the boss to spawn. Pray accordingly to which style the boss is currently using. Remember to summon thralls when your current one runs out of time. If using the melee step-back method, stand approximately 4 tiles east of the muspah's respawn point.
+
+Run back and kite the boss if it is using melee to prevent it from attacking you. If you're able to, you can avoid its melee attack entirely by use of the stepback method, which involves moving at least one tile away from the boss one tick before its attack animation starts, as seen in the demonstration to the right. If the [[Phantom Muspah|Muspah]] is moving while performing its melee attack and the player has [[Protect from Melee]] activated, it should always hit a 0.
+
+Players using only the [[Twisted bow]] and no magic should use 2 [[Elder maul]] special attacks with as much crush accuracy gear as possible at the start of the fight to reduce the boss's defence, returning to their [[player-owned house]] to reset their special attack until at least 1 special attack lands (this will happen 8 out of 9 attempts on average). Following 2 elder maul specs, if the player has access to [[surge potion]] and [[lightbearer]], they should regenerate to 75% special attack by the time smite phase arrives on most kills, allowing a [[Zaryte crossbow]] special attack with [[sapphire bolts (e)]] to be used. Players should return to their [[player-owned house]] , then teleport back with a [[Ring of shadows]] between each kill in order to reset their surge potion timer and regenerate special attack.
+
+Players using magic and ranged should use a [[Zaryte crossbow]] as their special attack weapon, firing [[Sapphire bolts (e)]] with the special attack during smite phase. If the player has access to [[surge potion]] and [[lightbearer]], a [[ruby dragon bolts (e)]] special attack can be used on the ranged phase early in the fight, and then another [[sapphire bolts (e)]] special attack during smite phase.
+
+[[File:Phantom Muspah - lightning clouds safespot.png|thumb|left|180px|A player completely avoids the shadow orbs by standing on the highlighted tile; a weapon with an attack range of 10 ensures the player is never dragged out of the tile whilst attacking.]]
+When the boss starts teleporting around the arena, there is a square near the centre in the south-west corner where you can stand to avoid all of the shadow orbs fired as well as being able to keep attacking the boss without being dragged out.
+
+During the prayer shield phase, cast [[Greater Corruption]]. This applies corruption to the boss which can help with removing its shield if you aren't comfortable with flicking Smite. Equip your crossbow and sapphire bolts (e) and proceed to attack the boss, using your special attack to proc the sapphire special effect and praying accordingly. Once the shield drops, re-equip your twisted bow and finish it off.
+
+}}
+{{Money making}}
+[[Category:MMG/Combat]]

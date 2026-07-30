@@ -1,0 +1,489 @@
+{{Safe activity|instance=true}}{{External|rs}}This page summaries some advanced strategies for the [[Barbarian Assault]] [[minigame]]. The article assumes very good knowledge of the minigame; visit [[Barbarian Assault|gameplay]] and [[Barbarian Assault/Strategies|strategies]] to understand mechanics referenced throughout before attempting. 
+
+Players seeking only to complete a diary task or obtain a [[fighter torso]] should note that it is completely possible to do so without using the techniques listed.
+
+== General strategies ==
+[[File:Barbarian Assault Team.png|thumb|The current team interface.]]
+[[File:Barbarian Assault Spawns.png|thumb|Spawn positions on waves 1-9 with the scroll order Attacker-Attacker-Healer-Collector-Defender.]]
+===Scrolling order===
+The most common scroll order for experienced players is Attacker-Attacker-Healer-Collector-Defender. If solo attacking, the second attacker is replaced with a healer. The team leader should never be a healer or defender, as the scroll takes up necessary inventory space. The defender also frequently repairs the runner trap, which may briefly delay penance creatures from spawning or prevent the call from changing by accident.
+
+The order of players on the team interface determines their spawn position at the start of each wave. Placing the healer and defender in 3rd and 5th spawns them closest to their [[Barbarian Assault#Machines|dispensers]]. On wave 10 spawn positions are different; the 5th player spawns far away from the dispensers. This should be the defender and not the healer, as it's more important for the healer to stock food quickly.
+
+===Team leader strategies===
+====Stalling====
+When the team leader is stalled (e.g. by an animation), the following aspects of the game are influenced:
+{| class="wikitable"
+|-
+!Game aspect
+!Explanation
+!Uses
+!Name
+|-
+|Cannon depletion||Cannons normally deplete the tick after an egg is shot. If the team leader is stalled, the cannon cannot deplete.||Shoots multiple eggs. See [[Egg launcher]] for mechanics background.
+|Duping
+|-
+|End of the game||Normally, the game checks every 6 seconds to see if all penance are dead, ending the wave if they are. If the team leader is stalled, waves can end either sooner or later.||Ends the wave slightly more quickly
+|Forcing
+|-
+|Call change||Normally, the call changes every 30 seconds; if the team leader is stalled, the call change is delayed.||Used in advanced healer strategies.
+|Extending or "x"
+|-
+|Penance spawning||If the team leader is stalled, the spawn times of the penance are delayed.||This is usually not a benefit.
+|None
+|}Because stalling influences so many aspects of the game, it is quite difficult to do correctly. For example, if you use a cooking cape to multiply eggs when all penance are almost dead, this could extend the game considerably after they all die, or when you multiply eggs when not all reserve healers have spawned yet, the spawn is delayed, also slowing down the wave.
+
+Commonly used stalls are:
+{| class="wikitable"
+! colspan="2" |Stall
+!Length (ticks)
+!Length (seconds)
+!Requirements
+!Notes
+|-
+| colspan="2" |Perform [[Skill Cape (emote)|skill cape emote]]||5-32
+|3-19.2||[[Cape of Accomplishment]]||See [[Skill Cape (emote)|Skill Cape]]. Can't be used in combat.
+|-
+| colspan="2" |Perform [[Uri transform]] emote||13
+|7.8||Completed 300 [[hard clue]]s||Can't be used in combat.
+|-
+| colspan="2" |Equip [[Mind shield|mind]] or [[elemental shield]]||1
+|0.6||[[Elemental Workshop II|Elemental Workshop I]] or [[Elemental Workshop II|II]]||Bring two shields, equip one, and keep clicking the one in the inventory.
+|-
+| colspan="2" |Scan with [[Commorb]]||2
+|1.2||Started [[Wanted!]]||The Commorb v2 from [[The Slug Menace]] can also be used.
+|-
+| colspan="2" |Study [[Nuff's certificate]]||2
+|1.2||Started [[Fairy Tale II|Fairytale II]]|| rowspan="2" |Both of these items can be used in combat, despite not being equipable.
+|-
+| colspan="2" |Drink a [[shrink-me-quick]]||3
+|1.8||Started [[Grim Tales]]
+|-
+| rowspan="3" |Interact with [[pet rock]]:
+|''Stroke''
+|5
+|3
+| rowspan="3" |[[The Fremennik Trials]]
+| rowspan="3" |Players are required to select either ''stroke, stay,'' or ''fetch'' to begin the stall.
+|-
+|''Stay''
+|17
+|10.2
+|-
+|''Fetch''||18
+|10.8
+|-
+| colspan="2" |Preach [[Book of egg|Book of Egg]]
+|6
+|3.6
+|Participation in any [[Easter event|Easter Event]]
+|Can be used in combat. Safest option for Omega Egg against Penance Queen.
+|}
+
+====Wave end checks====
+Most interactions in Barbarian Assault revolves around a 10 tick cycle, which is also tied to the team leader. The wave end check is no exception. Every 10 ticks (6 seconds), the game checks if all penance monsters are dead. If they are, the wave ends and players are brought back up into the wave room. This means that if the penance monsters die between each 10 tick interval, players must wait until the next wave end check before the wave completes. This check itself can also be stalled by the team leader using stall methods above, known as 'force end'.
+
+For example, if the last penance monster is about to die 61.8 (tick 103) seconds into the wave, players must wait an additional 4.2 seconds (7 ticks) before the next wave end check happens at 66 (tick 110). Team leader can click on a stall at 59.4 (tick 99), the stall occurs on the next tick at 60.0 (tick 100), and that will cause the wave end check to delay. If a [[shrink-me-quick]] is used, the wave end check delays from 60.0 (tick 100) to 61.8 (tick 103), where it would check if all penance monsters are dead, find that it's true and immediately end the wave. Note that once a wave end check is delayed, it delays all subsequent checks by the same amount. In the example, the wave end check will now happen at 61.8 (tick 103), 67.8 (tick 113) and so on.
+
+If any player in the team that isn't the team leader is stalled for 5 ticks after the wave ends, such as shooting an egg from the egg hopper or an untimely death, they have a chance of staying in the wave whilst all other players spawn in the wave room upstairs. This causes a mismatch, where the game treats the player as having left the team, but the player who was stalled is still in a null team. The team leader must right click - clear all players on the scroll, then re-invite each member again, before proceeding to the next wave.
+
+== Attacker ==
+[[File:Penance cave.png|thumb|width=230x230|An eastern [[penance cave]].]]
+
+====Penance mechanics====
+Fighters and rangers spawn every 6 seconds, unless the maximum simultaneous amount of fighters or rangers has been reached (that is, the most that can be in the arena at any given time; refer to the table [[Barbarian Assault/Strategies#Wave information|above]]). After this maximum has been reached, a creature will only be spawned to replace a creature that is killed. This goes on until there are no more creatures available to spawn.
+
+The maximum simultaneous amount and total amount of fighters and rangers is counted separately. In order to kill the creatures as fast as possible (as opposed to as safely as possible), combat stats over 90 are recommended for solo play. As fighters have a 2.4-second death animation and rangers have a 1.2-second death animation, fighters respawn more slowly; based on these two facts, the '''optimal''' creature killing order for each wave is as follows, assuming damage is no concern:
+{| class="wikitable align-center-1 align-center-2"
+!Wave
+!Fastest Killing Order
+|-
+|1
+|Alternate starting from fighter then ranger
+|-
+|2
+|Kill 2 fighters, then alternate from ranger to fighter
+|-
+|3
+|Alternate from ranger to fighter
+|-
+|4+
+|Alternate from fighter to ranger
+|}
+
+====Solo Attacker====
+
+{{Equipment
+|align = right
+|head = Void ranger helm
+|cape = Dizana's quiver
+|neck = Necklace of anguish
+|ammo = 
+|weapon = 3rd age bow
+|torso = Elite void top
+|legs = Elite void robe
+|shield = 
+|gloves = Void knight gloves
+|boots = Avernic treads (max)
+|ring = Ultor ring
+}}
+{{Inventory|align=right
+|Dinh's bulwark |Infernal cape |Amulet of rancour |Torva platebody
+|Adamant seeds |Ferocious gloves |Torva full helm |Torva platelegs
+|Attacker horn |Dragon claws |Venator bow |Magic shortbow (i)
+|Bullet arrow |Field arrow |Dark bow |Herblore cape(t)
+|Blunt arrow |Field arrow |Scrawled note (Monkey Madness II) |Stone tablet (The Garden of Death, 4)
+|Shrink-me-quick |Mind shield |Book of egg |Woodcut. cape(t)
+|Scroll (Barbarian Assault) |Divine super combat potion |Divine ranging potion|Goading potion
+}}
+{{clear|left}}
+With the introduction of more powerful gear over time, modern meta often involve the scroller to either solo or take on more monsters whilst the second attack leaves early. Multi-hitting weapons such as the [[venator bow]] and the [[Dinh's bulwark]] are vital to maximise damage, so that penance fighters and rangers die consistently for reserves to spawn.
+
+A [[goading potion]] can also be used to easily gain aggression of the penance fighters and rangers. This helps to prevent the monsters from roaming east immediately after spawning.
+
+Solo attackers should bring in additional switches to maximise the area of effect damage from Dinh's bulwark special attack, which has a strength buff based on the player's defensive stats. Therefore, [[Torva armour]], [[Bandos armour]] or [[Justiciar armour]] can increase damage and survivability. Since attacker role has a minimum guaranteed hit based on attacker level, the [[dragon claws]] special attack guarantees minimum 20 damage for a level 5 attacker, making it useful for ensuring a ranger or fighter dies before the next spawn cycle. The damage can be further enhanced by bringing an [[amulet of rancour]] or [[amulet of torture]], [[ferocious gloves]] or [[barrow gloves]] and [[infernal cape]] or [[fire cape]].
+
+A [[dark bow]] is commonly used as a basic last attack before the call changes. This takes advantage of the time spent waiting for the next call by using a weapon with a slow attack speed but high damage.
+
+Your attack priority should be first to tag newly spawned rangers and fighters to gain aggression (unless using a goading potion) with [[3rd age bow]] or [[magic shortbow]], then attack monsters in a 3x3 stack with a [[venator bow]]. If the call is accurate style, use the Dinh's special attack. If monsters are lined up in a 1x3 stack and the call is controlled, aggressive or defensive, you can use the [[crystal halberd]] special attack or [[scythe of Vitur]] instead, although the halberd and scythe has mostly been abandoned in modern setups. It's important to avoid using venator bow on isolated targets due to the slower attack speed.
+
+As a scroller, it's highly beneficial to understand the wave mechanics in detail, specifically regarding the 10-ticks cycle (6 seconds). This cycle dictates most mechanics in barbarian assault, including as mentioned previously the fighter and ranger spawning. Call change happens after 50 ticks (30 seconds). Solo attacker needs to prioritise tagging new spawns at the earliest tick possible, so the mastery of timing the attack speed of various weapons to the 10-tick cycle separates beginner to advanced attacker players.
+
+As an example, [[shortbow (weapon)|shortbows]] has an attack speed of 3 ticks on rapid style. At the start of the 10-tick cycle, after shooting 3 times, 9 ticks would have passed. If you choose to shoot again, your weapon will be on cooldown when the next monster spawns. Advanced attackers would burn the final tick by stopping the attack manually for 1 tick.
+
+Depending on the team's strategy, adjust the type of items for stalling as required. Refer to the [[Barbarian Assault/Advanced strategies#stalling|stalling section]] above for more details.
+
+When a wave ends, the scroller spawns first into the next room with an evenly distributed chance to spawn on any of the 61 tiles available. Normally, the wave end report interface would pop up and delay all players in the room. However, as the scroller, if you're able to spawn or move towards the ladder before the interface appears, you can quick-start down the ladder to immediately move onto the next wave. The chance of spawning next to the ladder is <math>\frac{4}{61}</math> or 6.6%. The chance can be increased by using [[adamant seeds]] to forcibly path 1 tile east whilst your character is delayed by the interface. Since the ladder is at the south-eastern corner of the room, using the adamant seed against the wall at the eastern-most section will push you one tile west instead, lining you up to the ladder. Further methods to increase the likelihood include pre-moving and using items such as [[knife]] and [[branch]].
+
+== Defender ==
+=== Baiting Runners===
+{{Main|Penance Runner#Mechanics}}
+[[File:Barbarian_assault_runner_bait_zones.png|thumb|The zones a penance runner searches for bait. Numbers in the corner are the order the runner will search the zones for bait. Because the good worms in zone 2 are the highest priority, this runner will choose that bait to eat.]]
+When no bait is in range, penance runners will walk 5 tiles in any direction except north, with a strong preference to the south. This is known as '''running'''. When any bait (good or bad) is within range (4 tiles for defender level 1, 5 tiles for level 2-5) after a runner stops running, it will start a search for the 'best' bait to eat.
+
+Runners target by searching adjacent 8x8 zones of tiles from the one it is in. These zones are fixed and will always be the same. The runner searches the zones in columns starting in the north-east, ending in the south-west. The accompanying image shows an example of these zones and the order a runner will search them. When a zone is found with bait, the runner will then look to see if there is more than one bait in the zone. If there is, it will choose the most recently dropped bait as its target. Because of the direction they search, '''runners prefer bait to the east and north''' of them. This means runners will always eat bait at the trap instead of other dropped bait in the strategy.
+
+The following table lists the possible actions of a runner, and how food influences it:
+{| class="wikitable align-center-1 align-center-2"
+!Action
+!Description
+!Following action
+|-
+|Run
+|The runner moves <u>up to</u> 5 tiles east (1/6 chance), west (1/6 chance ), or south (4/6 chance). This Can be blocked by players.
+|Idle
+|-
+|Idle
+|The runner stands in place until the next attempt to search for food.
+|Target '''or''' yield
+|-
+|Target
+|The runner finds visible bait within range and moves '''any direction''' to the targeted bait.
+|Eat
+|-
+|Yield
+|The runner can't find bait while checking, and idles briefly.
+|Run
+|-
+|Eat (good bait)
+|The bait disappears. The runner will idle '''only''' if it moved 3-5 tiles to eat, otherwise it will run.
+|Run '''or''' idle
+|-
+|Eat (bad bait)
+|The bait disappears. The runner moves several tiles north, or south if it is already north of the trap.
+|Run
+|}
+
+=== Omega egg spamming preparation ===
+Defenders who aren't confident that the collector knows how to properly prepare to spam (loading them all at once instead of one-by-one) can give a singular omega egg at a time to the collector, and hold onto the remaining ones until (if) another is needed.
+
+=== Multi-killing ===
+
+Multi-killing is a strategy for killing multiple runners on a single trap charge. This means less time is spent repairing, fewer logs may be needed for the wave, and the chance of runners eating each other's bait (causing them to run away) is significantly lower.
+
+A multi-kill (or multi) happens when multiple runners reach the trap food at the exact moment that they want to eat it.
+
+All advanced Defender strategies have multi-killing as a basis. For more advanced multi killing strategies than the ones listed here, such as soft crash, pickup and pickup soft crash, see the [[Guide:Barbarian Assault User Guides|user guides]].
+
+==== Slow multi-kill ====
+[[File:Penance Multi-kill.mp4|thumb|A player completing a slow multi-kill.]]
+
+The easiest way to multi-kill is known as a ''slow multi-kill''. This is a great strategy to learn first.
+
+Instead of doing a tick-perfect action yourself, a slow multi relies on a runner eating a food to initiate the multi. Other runners that also wanted that food will panic ("crash"), and once their panic is over they eat the remaining food at the same time.
+
+It requires the defender to drop bait by the trap and stand on top of it. When a player is standing on top of it, runners can not pass through the player to eat the bait, and thus get stuck. For this type of multi-kill, the runner trap '''must be fully repaired with 2 charges''' to work.
+
+Once the runners have gathered around the bait, the defender should step one tile to the south and stand there. This will first let one runner eat at the trap and die, followed by the rest of the stack shortly after. Some runners in the stack may move away from the trap during the multi-kill and thus not die, but they can be dealt with by stepping back on the bait and setting up for another multi-kill (the runners will target the remaining bait in the pile).
+
+Other players running through the defender will cause the runners to pass through the defender. To continue blocking runners, the defender should step off of the bait and then step back on, so the runners can no longer pass through. Be careful not to accidentally pick up food.
+
+==== 1 Tick Multi-killing ====
+It is possible to kill multiple runners with a single trap charge instead of the two required for the basic multi-killing strategy. This allows the defender to use even fewer logs per wave, and eliminates the potential for a runner to escape the multi-kill.
+
+For normal multi-kill, the defender must step away from the bait on the trap on a specific tick in the runner's bait targeting cycle. The timing for this is every 6 seconds from the beginning of the wave, which is the same timing as penance spawning, or every other hit from poison to a penance healer poisoned on time. Players on RuneLite will have the barbarian assault plugin installed by default, which indicates the wave time underneath the role call information. You can use the ingame wave timer to determine when to step off at 6 seconds intervals, beginning at 30 -> 24 -> 18 -> 12 -> 6.
+
+It is also possible to time the multi-kill based on the location of the final penance runner after watching the direction it moves first after spawning.
+
+Here is the timing to move off of the bait for each direction of the final runner:
+*South: Move after the penance runner passes the eastern edge of the egg launcher platform.
+*West: Move after the penance runner bumps into the northern edge of the egg launcher platform.
+*East: Move as the penance runner passes the small spike north of the trap.
+
+=== Overstock Calling ===
+Healer role often make use of [[Guide:Barbarian Assault_Indepth_Methods#Healer_Codes_(OS)|healer codes]] to ensure effective usage of food, commonly starting from wave 4. The more advanced methods requires the healer to take additional good food at the beginning of the wave before left-click stock all. This is known as overstocking, abbreviated to OS. This means the defender must call as early as possible when the wave starts, before the healer reaches the [[healer item machine]]. To do so, defender can right click on their defender horn prior to a wave ending. The context menu for the horn stays open even as your character is transported to the next wave room and into the next wave. Once you spawn to the next wave, you can immediately call the correct food for the healer.
+
+=== Luring Healers ===
+When done correctly, the Defender is much faster on later waves than the Healer, so advanced strategies often rely on the defender to help the healer role by making the Penance healers walk favourably. The collector and attackers may also help with this in some cases.
+
+In this section "healer" refers to the Penance Healer monster, and "healing player" to the player with the healer role.
+
+This section mostly applies to waves 5+. On early waves just try to be fast.
+
+After a healer spawns, it tries to target a player to poison them. After poisoning a player, a healer tries to target a runner, and after that a player, and so on.
+
+If a healer cannot find a runner when it searches one, it will randomly roam around the map, which is usually inefficient.
+
+When a healer targets a player but cannot reach them, it will slowly follow them wherever they go. This can be bad when the healer is lured away from the healing player. This can be good  when used to make healers stand still in certain places.
+
+Three basic steps are always beneficial:
+
+==== Hiding ====
+The first healer that spawns should target the healing player, not the defender. Hide behind the east edge of the cannon hill until the first healer targets the healing player, then place the trap food.
+
+==== Mainstack delay ====
+Before grabbing logs, prevent newly spawned healers from following you by quickly stepping east to make them poison you before running west.
+
+==== Wall luring ====
+After placing enough food to kill the last runners and repairing the trap, hide behind the corner east of the trap to make healers get stuck on the wall. At some point, run south and on the cannon hill while they keep following you, and shoot the cannon.
+
+== Healer ==
+
+[[File:Healing vial(2) detail.png|thumb|width=236x236|A half-full [[healing vial]].]]
+
+=== Poisoned food mechanics ===
+To poison a Penance Healer, simply use the food called by the defender ([[Poisoned worms|worms]], [[Poisoned meat|meat]] or [[Poisoned tofu|tofu]]) on it. This will deal 4 damage, every time, as well as inflict poison, which will damage the Penance Healer over time. Every 30 seconds, the correct food changes, and the defender should call it out again; if no food is displayed in the assault interface, ask the defender to call.
+
+The basic strategy is to always make sure all Penance Healers are poisoned at least once. Penance Healers that are not poisoned always have priority; after that, the Penance Healers with the lowest poison damage ticking down should be poisoned again. Poison damage from each food will be as follows:  
+{| class="wikitable"
+!Immediate damage
+!First five poison hits
+!Second five hits
+!Third five hits
+!Final five hits
+!Total damage
+!Time (ticks)
+!Time (seconds)
+|-
+|4 x1
+|4 x5
+|3 x5
+|2 x5
+|1 x5
+|54
+|100
+|60
+|}
+Unlike traditional poison damage, poison on the Penance Healers hits every '''five game ticks'''. The following table shows how many food are needed for a single Penance Healer on each wave, assuming food is only directly used once, and all other damage from latent poison.
+{| class="wikitable align-center-1 align-right-2 align-right-3 align-left-4"
+|-
+!Wave
+!Hitpoints
+!Food needed
+!List of hits
+|-
+|'''1'''
+|27
+|1
+|4 (initial), 4-4-4-4-4-3
+|-
+|'''2'''
+|32 
+|1
+|4, 4-4-4-4-4-3-3-2
+|-
+|'''3'''
+|37
+|1
+|4, 4-4-4-4-4-3-3-3-3-1
+|-
+|'''4'''
+|43
+|1
+|4, 4-4-4-4-4-3-3-3-3-3-2-2
+|-
+|'''5''' 
+|49 
+|1
+|4, 4-4-4-4-4-3-3-3-3-3-2-2-2-2-2
+|-
+|'''6'''
+|55
+|2
+|Full cycle, 1
+|-
+| '''7'''
+|60
+|2
+|Full cycle, 4, 2
+|-
+|'''8'''
+|67
+|2
+|Full cycle, 4, 4-4-1
+|-
+|'''9''' 
+|76
+|2
+|Full cycle, 4, 4-4-4-4-2
+|-
+| '''10'''
+|60
+|2
+|Full cycle, 4, 2
+|}The healer often has to re-stock at the [[healer item machine]] multiple times during a wave. If necessary, drop food you have too much of, and/or right click the machine for specific food.
+
+====Healer points====
+The healer receives a relatively small amount of base points in an entire round, equal to 305 points. However, the healer rarely loses points, as it takes '''four''' incorrect food applications to receive a 2-point penalty for the healers, (and a 1-point penalty for the other 3 roles). On the other hand, the healer <u>receives</u> 2 points for every 18 hitpoints healed on other players (and 1 point is given to the other roles). Thus, more points can be gained if teammates are healed more often. 
+
+To increase points, when the wave is almost over, players can try to heal all teammates to full for extra points. If there are two healers, healing each other gives more points than drinking from the pool. Given that up to 3 wrong food can be used without getting a penalty, the healer can try to guess the food if the defender is slow at calling. Try not to use more than 3 wrong food on waves 1-9. 
+
+Wave 10 provides a fixed reward of 80 points in the player's role and 5 points in the other 3 roles, and there are no bonuses for healing nor penalties for incorrect food.
+====Quickly killing penance healers====
+'''''Note:''' in these sections, "healer" refers to the [[Penance Healer|monster]].''
+
+If everybody on the team is good at playing their role, the healer role is slowest on later waves. Therefore, quickly killing healers is very important. As always, '''do not run through the defender if they stand near their trap'''. Doing so will mess up their [[Barbarian Assault/Strategies#Multi-killing|multi-kill]] and severely slow down the wave.
+
+Quickly killing healers requires finding a balance between using a lot of food on them and having enough food to poison the healers that will spawn later. By spam-using the correct food on a healer, you can kill it much quicker, but you also run out of food.
+
+Every wave has a number of healers (1 to 6) to initially spawn, and a number of healers (0 to 3) that only spawns after the first healers die, known as ''reserves''. See [[Barbarian Assault/Strategies#Wave information|wave information]] for details.
+
+Advanced strategies focus on quickly getting the reserves to spawn, and then quickly killing them.
+
+There are two general ways to do so:
+#If there are ''x'' reserves, use more food on ''x'' healers and then quickly kill all reserves when they come out.
+#If there are ''x'' reserves, use more food on ''x-1'' healers, then poison the reserves that spawn, and for the last reserve spam-kill it with an inventory full of the correct food, while the rest of the team shoots eggs.
+
+Which strategy to use depends on the specific wave and the cooperation of the other teammates. Wave-specific strategies are described in the next section.
+
+More specific strategies  as found in the [[Guide:Barbarian Assault User Guides|user guides]] often describe how much food to use on which healer, written down in a system known as "healer codes". For example, 1-5-1-1 means "use 1 food on the first healer, 5 on the second, 1 on the third and 1 on the fourth", which is a good strategy for the first part of any wave.
+[[File:Penance Healer (wave 4).png|thumb|width=429x429|A [[Penance healer]].]]
+
+====Healer wave breakdown====
+=====Waves 1 and 2=====
+These waves don't have any reserves, and the healer role is usually the fastest here. Poison all penance healers, and use some extra food to kill them more quickly.
+=====Waves 3, 4, and 5=====
+These waves have a single reserve, which you want to quickly get out. Spam food on the first or second healer to kill it quickly, while also poisoning all other healers. After first call change the reserve should be out, and you can use the newly called food to kill it quicker.
+=====Waves 6 and 7=====
+From wave 6 onward all healers need to be re-poisoned to die. Also, from wave 6 onward you may want to re-stock just before the third call, such that you have more food to spam. If doing this, try to fully empty your inventory before re-stocking.  Wave 6 has two reserves and wave 7 has three. For both waves, a good strategy is to quickly spawn two reserves, and then spam food on the reserves that spawn. Don't forget to timely re-poison slowly dying healers.
+
+=====Wave 8 and 9=====
+Waves 8 and 9 start off with more than 4 healers, which means the last few spawn <u>after</u> the first call change. Both waves have two reserves. The strategy used here highly depends on the other teammates: if they need much healing, or if they pull the healers west, or if they don't shoot many eggs with the egg launcher, you will have to use a less optimal strategy. In general, quickly kill either one or two healers while slowly killing the others, and then quickly kill the reserves as they spawn.
+=====Wave 10=====
+In wave 10, the healers spawn slightly more west, so it is more difficult not to make them wander away. Wave 10 has three reserves. If you want to count on help from the cannon to kill the reserves, you will need a good team that knows how to get the healers to the cannon. Try to quickly kill 2 or 3 healers while slowly killing the others, and then quickly kill the reserves. Then, try to heal up your teammates before the queen spawns.
+
+== Glossary of terms ==
+{| class="wikitable sortablw"
+!Term
+!Meaning
+!Example usage
+|-
+|Block
+|Blocking a runner's path, usually the west-direction at spawn.
+|''Block 24s pls.''
+|-
+|Book
+|[[Book of egg]]
+|''w7 60 book.''
+|-
+|Call
+|Say information to your teammate.
+|''Call pls.''
+|-
+|Cannon
+|[[Egg launcher]]
+|''Go shoot cannon''
+|-
+|Disp
+|Short for dispenser, referring to the item machines or [[Collector Converter]]
+|''Runner near disp.''
+|-
+|Dbl
+|Healer double overstocking, meaning they'll take the correct food twice before stock-up.
+|''Dbl7/8''
+|-
+|Delay
+|Wave 5 onwards, Defender to delay below Healer aggro line until 18s, when 2nd Healer spawns.
+|''Delay pls.''
+|-
+|FE / RE
+|Penance Fighter / Ranger east side
+|''2fe.''
+|-
+|Force
+|Stalling in the game to either: force spawn a reserve, delay wave-end check until all mobs die, or force spawn Omega egg
+|''ee runner force''
+|-
+|GC
+|High Gamble Count
+|''What's your gc?''
+|-
+|Horn
+|[[Horn of glory]]. Can be an option if someone isn't calling, but usually means to trap any aggroed healers at the Horn for quicker access from dispenser.
+|''w8 42/48 Horn.''
+|-
+|Ladder
+|Reset the wave by climbing the ladder to the South-West.
+|''Healers narnia, ladder.''
+|-
+|Logs
+|Location where the logs spawn for Defender. Used as a reference for any mobs, usually Penance Healer, are roaming that area.
+|''RP is at logs''
+|-
+|Lure
+|Gained Penance healer aggression
+|''I learned 42 to cannon.''
+|-
+|Narnia
+|Penance mob, usually Penance Healer, is roaming randomly without aggroing onto anything
+|''Healer narnia, late.''
+|-
+|OS
+|Overstocking, where the Healer player take additional 'good' food at the beginning of the wave before Stock-Up.
+|''OS 6/9''
+|-
+|Phase
+|When a player runs into and out of another player's tile, usually the defender, the tile no longer blocks the NPC from moving past the player.
+|''Healer phased me again...''
+|-
+|Pool
+|Either [[healer spring]] or [[poison crater]] or [[lava crater]]
+|C.H.A.D.
+Coll-Heal-Att-Def-Coll
+
+''Everyone pool!''<br>''Heal D Poison / Def D Lava''
+|-
+|RP
+|Repoison. This could either mean the timing to repoison a Penance Healer for efficiency, or referring to a Penance Healer that requires repoisoning.
+|''RP Late.''
+|-
+|Scroll
+|The team leader.
+|''Roles pls / R? / Second healer?''
+|-
+|shr
+|[[shrink-me-quick]]
+|''e-e shr.''
+|-
+|Unp
+|Unpoisoned healer.
+|''18 unp need rp''
+|-
+|x
+|Stall the call ("extend") on a certain wave such that the healer role can more easily
+use the remaining food in their inventory before the call switches.
+|''any x?''<br>''x 6 ,9 pls''<br>''x now.''
+|}
+
+[[Category:Barbarian Assault]]
+[[Category:Strategies]]

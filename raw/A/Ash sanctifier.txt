@@ -1,0 +1,121 @@
+{{Infobox Item
+|name = Ash sanctifier
+|image = [[File:Ash sanctifier.png]]
+|release = [[16 June]] [[2021]]
+|update = A Kingdom Divided
+|members = Yes
+|quest = No
+|tradeable = No
+|equipable = No
+|stackable = No
+|noteable = No
+|options = Check, Activity, Uncharge, Destroy
+|destroy = Your death runes will fall out. You can get another ash sanctifier from Tyss at the Dark Altar.
+|examine = Scatters ashes.
+|value = 1
+|weight = 0.025
+|id = 25781
+}}
+[[File:Ash sanctifier detail.png|left|130px]]
+The '''ash sanctifier''' is a reward from completing the [[Hard Kourend & Kebos Diary]], where players can then claim it from [[Tyss]] near the [[Dark Altar]]. To use it, it must be charged with [[death rune]]s, gaining 10 charges per death rune at a cost of {{Coins|{{GEP|Death_rune|.1}}}} per charge. The charge limit is 2,147,483,647. Players can configure the charges while the sanctifier is in their bank by right-clicking on Configure-Charges, as long as players have the required materials. Un-charging it will return the unused death runes. 
+
+When charged and carried in the inventory, the ash sanctifier will automatically purify [[Remains#Demonic ashes|demonic ashes]] that are dropped from [[Demon (attribute)|demonic]] creatures upon death, granting the player '''half''' the [[Prayer]] [[experience]] they would have received from scattering the ashes themselves, or the full amount if the [[Elite Kourend & Kebos]] Diary is completed, consuming one charge in the process. This effect can be toggled with the right-click "Activity" option.
+
+It is always kept on PvM Death. Should the player die in PvP and it is not one of their protected items, it will be sent to a [[gravestone]]. In all cases, the ash sanctifier will retain all of its charges.
+
+The ash sanctifier will not affect [[bones]]. For this, use the [[Bonecrusher]] or [[Bonecrusher necklace]]. For [[spectral]] creatures that do not drop ashes or bones, use the [[Ectoplasmator]].
+
+==Usage cost==
+{|class="wikitable sortable"
+! colspan="2" rowspan="2" |Ashes
+! colspan="3" |Hard Kourend & Kebos Diary
+! colspan="3" |Elite Kourend & Kebos Diary
+|-
+!XP
+! Cost/XP<ref name=":0">Compared to leaving ashes.</ref>
+! GE Cost/XP<ref name=":1">Compared to banking and selling ashes.</ref>
+!XP
+!Cost/XP<ref name=":0" />
+!GE Cost/XP<ref name=":1" />
+|-
+|{{plinkt|Fiendish ashes}}
+|5
+|{{Coins|-{{GEP|Death_rune|.1}}/5}}
+|{{Coins|-({{GEP|Fiendish ashes}}+{{GEP|Death_rune|.1}})/5}}
+|10
+|{{Coins|-{{GEP|Death_rune|.1}}/10}}
+|{{Coins|-({{GEP|Fiendish ashes}}+{{GEP|Death_rune|.1}})/10}}
+|-
+|{{plinkt|Vile ashes}}
+|12.5
+|{{Coins|-{{GEP|Death_rune|.1}}/12.5}}
+|{{Coins|-({{GEP|Vile ashes}}+{{GEP|Death_rune|.1}})/12.5}}
+|25
+|{{Coins|-{{GEP|Death_rune|.1}}/25}}
+|{{Coins|-({{GEP|Vile ashes}}+{{GEP|Death_rune|.1}})/25}}
+|-
+|{{plinkt|Malicious ashes}}
+|32.5
+|{{Coins|-{{GEP|Death_rune|.1}}/32.5}}
+|{{Coins|-({{GEP|Malicious ashes}}+{{GEP|Death_rune|.1}})/32.5}}
+|65
+|{{Coins|-{{GEP|Death_rune|.1}}/65}}
+|{{Coins|-({{GEP|Malicious ashes}}+{{GEP|Death_rune|.1}})/65}}
+|-
+|{{plinkt|Abyssal ashes}}
+|42.5
+|{{Coins|-{{GEP|Death_rune|.1}}/42.5}}
+|{{Coins|(-{{GEP|Abyssal ashes}}+{{GEP|Death_rune|.1}})/42.5}}
+|85
+|{{Coins|-{{GEP|Death_rune|.1}}/85}}
+|{{Coins|(-{{GEP|Abyssal ashes}}+{{GEP|Death_rune|.1}})/85}}
+|-
+|{{plinkt|Infernal ashes}}
+|55
+|{{Coins|-{{GEP|Death_rune|.1}}/55}}
+|{{Coins|-({{GEP|Infernal ashes}}+{{GEP|Death_rune|.1}})/55}}
+|110
+|{{Coins|-{{GEP|Death_rune|.1}}/110}}
+|{{Coins|-({{GEP|Infernal ashes}}+{{GEP|Death_rune|.1}})/110}}
+|-
+|}
+<references/>
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 5 March 2025
+|update = Game Jam: Charges QoL
+|change = The Ash sanctifier supports a bank item option for changing charges.
+}}
+{{Subject changes
+|date = 12 August 2021
+|update = Tombs of Amascut: Rewards Beta
+|poll = Mini Poll - Miscellaneous Improvements
+|change = The ash sanctifier now gives full Prayer experience upon completing the Elite Kourend & Kebos Diary.
+}}
+{{Subject changes
+|date = 30 June 2021
+|update = Phosani's Nightmare
+|poll =
+|change = The amount of charges provided per death rune has been decreased from 100 to 10. Existing charges before this update have been divided by 10.
+}}
+{{Subject changes
+|date = 23 June 2021
+|update = New Client Features: Milestone 1
+|change = The ash sanctifier will now prompt the player to input the desired amount of death runes to charge the item, rather than just taking all of it from the player's inventory.
+}}
+{{Subject changes
+|date = 17 June 2021
+|update = A Kingdom Divided
+|type = hotfix
+|change = The ash sanctifier no longer gives full Prayer experience upon completing the Elite Kourend & Kebos Diary, as the original poll never specified giving full experience for scattering ashes with the sanctifier.
+}}
+{{Subject changes footer}}
+
+==Trivia==
+* This item was initially named as the "Ash scatterer" in the [[Update:Poll 75 Game Improvements Blog|original poll blog]], but was changed to "Ash sanctifier" after player feedback.
+
+{{Achievement diary}}
+
+[[Category:Items with charges]]

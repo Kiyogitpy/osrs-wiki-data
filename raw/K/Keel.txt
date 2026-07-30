@@ -1,0 +1,333 @@
+The '''keel''' is a core boat part, used in [[shipbuilding]] to make boats for [[Sailing]]. Keels are only used in making [[skiff]]s and [[sloop]]s - a [[raft]] of any type does not have a keel. They are built at the [[Shipyard]] by interacting with the [[boat schematics]] board.
+
+Keels are made of metal and affect the ship's armour and hitpoints, with higher-tier metals giving the ship more of each. For each 100 armour, there is one flat armour provided to the boat, and this can make the boat effectively invulnerable against certain enemies. 
+
+An [[adamant keel]] or higher is required to navigate the [[crystal flecked]] waters off the coast of [[Tirannwn]].
+
+==Comparison between boat types==
+
+=== Materials ===
+Skiffs and sloops all have slightly different materials used for their keels, but each tier follows the same basic formula. Across all shipbuilding, each kind of log always corresponds to a particular kind of nail. Regular [[logs]] correspond to [[bronze nails]], up to [[rosewood logs]] with [[dragon nails]]. Large Keel Parts are made at the same smithing anvil upon which standard keel parts are made.
+{| class="wikitable"
+!colspan=2| Skiff
+!
+!colspan=2| Sloop
+|-
+|{{plinkt|Bronze keel parts|txt=Tier of keel parts}} x 10{{refn|Equivalent to 50 bars of the same tier}}
+!
+|{{plinkt|Large bronze keel parts|txt=Same tier of large keel parts}} x 16{{refn|Equivalent to 400 bars of the same tier}}
+|-
+|{{plinkt|Lead bar|txt=Lead or cupronickel bar}} x 5{{refn|At Steel tier or above only|name=a}}
+!
+|{{plinkt|Lead bar|txt=Lead or cupronickel bar}} x 5{{refn|name=a}}
+|}
+{{reflist}}
+
+=== Stats ===
+Stat wise, the armour provided by the keel at a specific tier is the '''same''' for both skiff and sloop, the health it provides '''varies''' between boat types.
+{{Boat Keel Stats}}
+
+==Skiff keels==
+{|class="wikitable align-left-4" style="text-align:center;"
+!{{SCP|Sailing}} Level
+!{{SCP|Construction}} Level
+!colspan=2|Keels
+!Materials
+!Max HP
+!Armour
+!{{SCP|Construction}} Experience
+!Cost
+!Shipwright fee
+|-
+|15
+|1
+|{{plinkt|Bronze keel#Skiff|txt=Bronze skiff keel|pic=Bronze keel icon}}
+|{{plink|Bronze keel parts}} x10
+|50
+|100
+|100
+|{{Coins|{{GEP|Bronze keel parts|10}}}}
+|{{NA}}
+|-
+|22
+|17
+|{{plinkt|Iron keel#Skiff|txt=Iron skiff keel|pic=Iron keel icon}}
+|{{plink|Iron keel parts}} x10
+|50
+|200
+|200
+|{{Coins|{{GEP|Iron keel parts|10}}}}
+|{{Coins|2100}}
+|-
+|39
+|32
+|{{plinkt|Steel keel#Skiff|txt=Steel skiff keel|pic=Steel keel icon}}
+|{{plink|Steel keel parts}} x10
+{{plink|Lead bar}} x5
+|60
+|300
+|311
+|{{Coins|{{GEP|Steel keel parts|10}}}}
+|{{Coins|11000}}
+|-
+|54
+|50
+|{{plinkt|Mithril keel#Skiff|txt=Mithril skiff keel|pic=Mithril keel icon}}
+|{{plink|Mithril keel parts}} x10<br />{{plink|Lead bar}} x5
+|60
+|400
+|511
+|{{Coins|{{GEP|Mithril keel parts|10}} + {{GEP|Lead bar|5}}}}
+|{{Coins|68000}}
+|-
+|66
+|62
+|{{plinkt|Adamant keel#Skiff|txt=Adamant skiff keel|pic=Adamant keel icon}}
+|{{plink|Adamant keel parts}} x10<br />{{plink|Lead bar}} x5
+|70
+|600
+|761
+|{{Coins|{{GEP|Adamant keel parts|10}} + {{GEP|Lead bar|5}}}}
+|{{NA}}
+|-
+|85
+|78
+|{{plinkt|Rune keel#Skiff|txt=Rune skiff keel|pic=Rune keel icon}}
+|{{plink|Rune keel parts}} x10<br />{{plink|Cupronickel bar}} x5
+|80
+|800
+|1,511
+|{{Coins|{{GEP|Rune keel parts|10}} + {{GEP|Cupronickel bar|5}}}}
+|{{NA}}
+|-
+|97
+|87
+|{{plinkt|Dragon keel#Skiff|txt=Dragon skiff keel|pic=Dragon keel icon}}
+|{{plink|Dragon keel parts}} x10<br />{{plink|Cupronickel bar}} x5
+|80
+|1000
+|2,511
+|{{Coins|{{GEP|Dragon keel parts|10}} + {{GEP|Cupronickel bar|5}}}}
+|{{NA}}
+|}
+
+==Sloop keels==
+{|class="wikitable align-left-4" style="text-align:center;"
+ 
+!{{SCP|Sailing}} Level
+!{{SCP|Construction}} Level
+!colspan=2|Keels
+!Materials
+!Max HP
+!Armour
+!{{SCP|Construction}} Experience
+!Cost
+!Shipwright fee
+|-
+|50
+|1
+|{{plinkt|Bronze keel#Sloop|txt=Bronze sloop keel|pic=Bronze keel icon}}
+|{{plink|Large bronze keel parts}} x16
+|70
+|100
+|160
+|{{Coins|{{GEP|Large bronze keel parts|16}}}}
+|{{NA}}
+|-
+|50
+|17
+|{{plinkt|Iron keel#Sloop|txt=Iron sloop keel|pic=Iron keel icon}}
+|{{plink|Large iron keel parts}} x16
+|70
+|200
+|320
+|{{Coins|{{GEP|Large iron keel parts|16}}}}
+|{{Coins|2100}}
+|-
+|50
+|32
+|{{plinkt|Steel keel#Sloop|txt=Steel sloop keel|pic=Steel keel icon}}
+|{{plink|Large steel keel parts}} x16<br />{{plink|Lead bar}} x5
+|90
+|300
+|491
+|{{Coins|{{GEP|Large steel keel parts|16}} + {{GEP|Lead bar|5}}}}
+|{{Coins|11000}}
+|-
+|54
+|50
+|{{plinkt|Mithril keel#Sloop|txt=Mithril sloop keel|pic=Mithril keel icon}}
+|{{plink|Large mithril keel parts}} x16<br />{{plink|Lead bar}} x5
+|90
+|400
+|811
+|{{Coins|{{GEP|Large mithril keel parts|16}} + {{GEP|Lead bar|5}}}}
+|{{Coins|68000}}
+|-
+|66
+|62
+|{{plinkt|Adamant keel#Sloop|txt=Adamant sloop keel|pic=Adamant keel icon}}
+|{{plink|Large adamant keel parts}} x16<br />{{plink|Lead bar}} x5
+|100
+|600
+|1,211
+|{{Coins|{{GEP|Large adamant keel parts|16}} + {{GEP|Lead bar|5}}}}
+|{{NA}}
+|-
+|85
+|78
+|{{plinkt|Rune keel#Sloop|txt=Rune sloop keel|pic=Rune keel icon}}
+|{{plink|Large rune keel parts}} x16<br />{{plink|Cupronickel bar}} x5
+|120
+|800
+|2,411
+|{{Coins|{{GEP|Large rune keel parts|16}} + {{GEP|Cupronickel bar|5}}}}
+|{{NA}}
+|-
+|97
+|87
+|{{plinkt|Dragon keel#Sloop|txt=Dragon sloop keel|pic=Dragon keel icon}}
+|{{plink|Large dragon keel parts}} x16<br />{{plink|Cupronickel bar}} x5
+|120
+|1000
+|4,011
+|{{Coins|{{GEP|Large dragon keel parts|16}} + {{GEP|Cupronickel bar|5}}}}
+|{{NA}}
+|}
+
+==Flat armour==
+Keels provide [[flat armour]] to boats, allowing for reduction of damage dealt by enemies. Higher tier keels provide greater levels of damage reduction.
+
+{| class="wikitable"
+|- {{#ifeq:{{#var:part_type}}|Bronze|class="table-yes" style="font-weight:bold"}}
+! Tier !! Damage reduction
+|- {{#ifeq:{{#var:part_type}}|Bronze|class="table-yes" style="font-weight:bold"}}
+| Default || 0
+|- {{#ifeq:{{#var:part_type}}|Bronze|class="table-yes" style="font-weight:bold"}}
+| [[File:Bronze keel icon.png|link=]] [[Bronze keel|Bronze]] || 1
+|- {{#ifeq:{{#var:part_type}}|Iron|class="table-yes" style="font-weight:bold"}}
+| [[File:Iron keel icon.png|link=]] [[Iron keel|Iron]] || 2
+|- {{#ifeq:{{#var:part_type}}|Steel|class="table-yes" style="font-weight:bold"}}
+| [[File:Steel keel icon.png|link=]] [[Steel keel|Steel]] || 3
+|- {{#ifeq:{{#var:part_type}}|Mithril|class="table-yes" style="font-weight:bold"}}
+| [[File:Mithril keel icon.png|link=]] [[Mithril keel|Mithril]] || 4
+|- {{#ifeq:{{#var:part_type}}|Adamant|class="table-yes" style="font-weight:bold"}}
+| [[File:Adamant keel icon.png|link=]] [[Adamant keel|Adamant]] || 6
+|- {{#ifeq:{{#var:part_type}}|Rune|class="table-yes" style="font-weight:bold"}}
+| [[File:Rune keel icon.png|link=]] [[Rune keel|Rune]] || 8
+|- {{#ifeq:{{#var:part_type}}|Dragon|class="table-yes" style="font-weight:bold"}}
+| [[File:Dragon keel icon.png|link=]] [[Dragon keel|Dragon]] || 10
+|}
+
+===Damage reduction by monster===
+==== Mammals ====
+{| class="wikitable"
+|- {{#ifeq:{{#var:part_type}}|Bronze|class="table-yes" style="font-weight:bold"}}
+! Tier !! [[Dolphin]] !! [[Mogre (sea)|Mogre]]!! [[Narwhal]]!! [[Orca]]
+|- {{#ifeq:{{#var:part_type}}|Bronze|class="table-yes" style="font-weight:bold"}}
+| [[File:73.png|link=]] [[Monster_maximum_hit|Max Hit]] || {{no|2}} || {{no|6}} || {{no|7}} || {{no|13}} 
+|- {{#ifeq:{{#var:part_type}}|Bronze|class="table-yes" style="font-weight:bold"}}
+| [[File:Bronze keel icon.png|link=]] [[Bronze keel|Bronze]] || {{no|1}} || {{no|5}} || {{no|6}} || {{no|12}} 
+|- {{#ifeq:{{#var:part_type}}|Iron|class="table-yes" style="font-weight:bold"}}
+| [[File:Iron keel icon.png|link=]] [[Iron keel|Iron]] || {{yes|0}} || {{no|4}} || {{no|5}} || {{no|11}} 
+|- {{#ifeq:{{#var:part_type}}|Steel|class="table-yes" style="font-weight:bold"}}
+| [[File:Steel keel icon.png|link=]] [[Steel keel|Steel]] || {{yes|0}} || {{no|3}} || {{no|4}} || {{no|10}} 
+|- {{#ifeq:{{#var:part_type}}|Mithril|class="table-yes" style="font-weight:bold"}}
+| [[File:Mithril keel icon.png|link=]] [[Mithril keel|Mithril]] || {{yes|0}} || {{no|2}} || {{no|3}} || {{no|9}} 
+|- {{#ifeq:{{#var:part_type}}|Adamant|class="table-yes" style="font-weight:bold"}}
+| [[File:Adamant keel icon.png|link=]] [[Adamant keel|Adamant]] || {{yes|0}} || {{yes|0}} || {{no|1}} || {{no|7}} 
+|- {{#ifeq:{{#var:part_type}}|Rune|class="table-yes" style="font-weight:bold"}}
+| [[File:Rune keel icon.png|link=]] [[Rune keel|Rune]] || {{yes|0}} || {{yes|0}} || {{yes|0}}|| {{no|5}} 
+|- {{#ifeq:{{#var:part_type}}|Dragon|class="table-yes" style="font-weight:bold"}}
+| [[File:Dragon keel icon.png|link=]] [[Dragon keel|Dragon]] || {{yes|0}} || {{yes|0}} || {{yes|0}}|| {{no|3}} 
+|}
+
+==== Sharks ====
+{| class="wikitable"
+|- {{#ifeq:{{#var:part_type}}|Bronze|class="table-yes" style="font-weight:bold"}}
+! Tier !! [[Bull shark]] !! [[Hammerhead shark]] !! [[Tiger shark]] !! [[Great white shark]]
+|- {{#ifeq:{{#var:part_type}}|Bronze|class="table-yes" style="font-weight:bold"}}
+| [[File:73.png|link=]] [[Monster_maximum_hit|Max Hit]] || {{no|5}} || {{no|7}} || {{no|9}} || {{no|15}}
+|- {{#ifeq:{{#var:part_type}}|Bronze|class="table-yes" style="font-weight:bold"}}
+| [[File:Bronze keel icon.png|link=]] [[Bronze keel|Bronze]] || {{no|4}} || {{no|6}} || {{no|8}} || {{no|14}}
+|- {{#ifeq:{{#var:part_type}}|Iron|class="table-yes" style="font-weight:bold"}}
+| [[File:Iron keel icon.png|link=]] [[Iron keel|Iron]] || {{no|3}} || {{no|5}} || {{no|7}} || {{no|13}}
+|- {{#ifeq:{{#var:part_type}}|Steel|class="table-yes" style="font-weight:bold"}}
+| [[File:Steel keel icon.png|link=]] [[Steel keel|Steel]] || {{no|2}} || {{no|4}} || {{no|6}} || {{no|12}}
+|- {{#ifeq:{{#var:part_type}}|Mithril|class="table-yes" style="font-weight:bold"}}
+| [[File:Mithril keel icon.png|link=]] [[Mithril keel|Mithril]] || {{no|1}} || {{no|3}} || {{no|5}} || {{no|11}}
+|- {{#ifeq:{{#var:part_type}}|Adamant|class="table-yes" style="font-weight:bold"}}
+| [[File:Adamant keel icon.png|link=]] [[Adamant keel|Adamant]] || {{yes|0}} || {{no|1}} || {{no|3}} || {{no|9}}
+|- {{#ifeq:{{#var:part_type}}|Rune|class="table-yes" style="font-weight:bold"}}
+| [[File:Rune keel icon.png|link=]] [[Rune keel|Rune]] || {{yes|0}} || {{yes|0}} || {{no|1}} || {{no|7}}
+|- {{#ifeq:{{#var:part_type}}|Dragon|class="table-yes" style="font-weight:bold"}}
+| [[File:Dragon keel icon.png|link=]] [[Dragon keel|Dragon]] || {{yes|0}} || {{yes|0}} || {{yes|0}} || {{no|5}}
+|}
+
+==== Kraken ====
+{| class="wikitable"
+|- {{#ifeq:{{#var:part_type}}|Bronze|class="table-yes" style="font-weight:bold"}}
+! Tier !! [[Pygmy kraken]] !! [[Spined kraken]] !! [[Armoured kraken]] !! [[Veiled kraken]] !! [[Vampyre kraken]]
+|- {{#ifeq:{{#var:part_type}}|Bronze|class="table-yes" style="font-weight:bold"}}
+| [[File:73.png|link=]] [[Monster_maximum_hit|Max Hit]] || {{no|10}} || {{no|14}} || {{no|18}} || {{no|19}} || {{no|22}}
+|- {{#ifeq:{{#var:part_type}}|Bronze|class="table-yes" style="font-weight:bold"}}
+| [[File:Bronze keel icon.png|link=]] [[Bronze keel|Bronze]] || {{no|9}} || {{no|13}} || {{no|17}} || {{no|18}} || {{no|21}}
+|- {{#ifeq:{{#var:part_type}}|Iron|class="table-yes" style="font-weight:bold"}}
+| [[File:Iron keel icon.png|link=]] [[Iron keel|Iron]] || {{no|8}} || {{no|12}} || {{no|16}} || {{no|17}} || {{no|20}}
+|- {{#ifeq:{{#var:part_type}}|Steel|class="table-yes" style="font-weight:bold"}}
+| [[File:Steel keel icon.png|link=]] [[Steel keel|Steel]] || {{no|7}} || {{no|11}} || {{no|15}} || {{no|16}} || {{no|19}}
+|- {{#ifeq:{{#var:part_type}}|Mithril|class="table-yes" style="font-weight:bold"}}
+| [[File:Mithril keel icon.png|link=]] [[Mithril keel|Mithril]] || {{no|6}} || {{no|10}} || {{no|14}} || {{no|15}} || {{no|18}}
+|- {{#ifeq:{{#var:part_type}}|Adamant|class="table-yes" style="font-weight:bold"}}
+| [[File:Adamant keel icon.png|link=]] [[Adamant keel|Adamant]] || {{no|4}} || {{no|8}} || {{no|12}} || {{no|13}} || {{no|16}}
+|- {{#ifeq:{{#var:part_type}}|Rune|class="table-yes" style="font-weight:bold"}}
+| [[File:Rune keel icon.png|link=]] [[Rune keel|Rune]] || {{no|2}} || {{no|6}} || {{no|10}} || {{no|11}} || {{no|14}}
+|- {{#ifeq:{{#var:part_type}}|Dragon|class="table-yes" style="font-weight:bold"}}
+| [[File:Dragon keel icon.png|link=]] [[Dragon keel|Dragon]] || {{yes|0}} || {{no|4}} || {{no|8}} || {{no|9}} || {{no|12}}
+|}
+
+==== Rays ====
+{| class="wikitable"
+|- {{#ifeq:{{#var:part_type}}|Bronze|class="table-yes" style="font-weight:bold"}}
+! Tier !! [[Eagle ray]] !! [[Butterfly ray]]!! [[Stingray]]!! [[Manta ray (monster)|Manta ray]]
+|- {{#ifeq:{{#var:part_type}}|Bronze|class="table-yes" style="font-weight:bold"}}
+| [[File:73.png|link=]] [[Monster_maximum_hit|Max Hit]] || {{no|3}} || {{no|4}} || {{no|6}} || {{no|8}} 
+|- {{#ifeq:{{#var:part_type}}|Bronze|class="table-yes" style="font-weight:bold"}}
+| [[File:Bronze keel icon.png|link=]] [[Bronze keel|Bronze]] || {{no|2}} || {{no|3}} || {{no|5}} || {{no|7}} 
+|- {{#ifeq:{{#var:part_type}}|Iron|class="table-yes" style="font-weight:bold"}}
+| [[File:Iron keel icon.png|link=]] [[Iron keel|Iron]] || {{no|1}} || {{no|2}} || {{no|4}} || {{no|6}} 
+|- {{#ifeq:{{#var:part_type}}|Steel|class="table-yes" style="font-weight:bold"}}
+| [[File:Steel keel icon.png|link=]] [[Steel keel|Steel]] || {{yes|0}} || {{no|1}} || {{no|3}} || {{no|5}} 
+|- {{#ifeq:{{#var:part_type}}|Mithril|class="table-yes" style="font-weight:bold"}}
+| [[File:Mithril keel icon.png|link=]] [[Mithril keel|Mithril]] || {{yes|0}} || {{yes|0}} || {{no|2}} || {{no|4}} 
+|- {{#ifeq:{{#var:part_type}}|Adamant|class="table-yes" style="font-weight:bold"}}
+| [[File:Adamant keel icon.png|link=]] [[Adamant keel|Adamant]] || {{yes|0}} || {{yes|0}} || {{yes|0}} || {{no|2}} 
+|- {{#ifeq:{{#var:part_type}}|Rune|class="table-yes" style="font-weight:bold"}}
+| [[File:Rune keel icon.png|link=]] [[Rune keel|Rune]] || {{yes|0}} || {{yes|0}} || {{yes|0}} || {{yes|0}} 
+|- {{#ifeq:{{#var:part_type}}|Dragon|class="table-yes" style="font-weight:bold"}}
+| [[File:Dragon keel icon.png|link=]] [[Dragon keel|Dragon]] || {{yes|0}} || {{yes|0}} || {{yes|0}} || {{yes|0}} 
+|}
+
+==== Birds ====
+{| class="wikitable"
+|- {{#ifeq:{{#var:part_type}}|Bronze|class="table-yes" style="font-weight:bold"}}
+! Tier !! [[Tern]] !! [[Osprey]]!! [[Frigatebird]]!! [[Albatross]]
+|- {{#ifeq:{{#var:part_type}}|Bronze|class="table-yes" style="font-weight:bold"}}
+| [[File:73.png|link=]] [[Monster_maximum_hit|Max Hit]] || {{no|3}} || {{no|6}} || {{no|8}} || {{no|10}} 
+|- {{#ifeq:{{#var:part_type}}|Bronze|class="table-yes" style="font-weight:bold"}}
+| [[File:Bronze keel icon.png|link=]] [[Bronze keel|Bronze]] || {{no|2}} || {{no|5}} || {{no|7}} || {{no|9}} 
+|- {{#ifeq:{{#var:part_type}}|Iron|class="table-yes" style="font-weight:bold"}}
+| [[File:Iron keel icon.png|link=]] [[Iron keel|Iron]] || {{no|1}} || {{no|4}} || {{no|6}} || {{no|8}} 
+|- {{#ifeq:{{#var:part_type}}|Steel|class="table-yes" style="font-weight:bold"}}
+| [[File:Steel keel icon.png|link=]] [[Steel keel|Steel]] || {{yes|0}} || {{no|3}} || {{no|5}} || {{no|7}} 
+|- {{#ifeq:{{#var:part_type}}|Mithril|class="table-yes" style="font-weight:bold"}}
+| [[File:Mithril keel icon.png|link=]] [[Mithril keel|Mithril]] || {{yes|0}} || {{no|2}} || {{no|4}} || {{no|6}} 
+|- {{#ifeq:{{#var:part_type}}|Adamant|class="table-yes" style="font-weight:bold"}}
+| [[File:Adamant keel icon.png|link=]] [[Adamant keel|Adamant]] || {{yes|0}} || {{yes|0}} || {{no|2}} || {{no|4}} 
+|- {{#ifeq:{{#var:part_type}}|Rune|class="table-yes" style="font-weight:bold"}}
+| [[File:Rune keel icon.png|link=]] [[Rune keel|Rune]] || {{yes|0}} || {{yes|0}} || {{yes|0}} || {{no|2}} 
+|- {{#ifeq:{{#var:part_type}}|Dragon|class="table-yes" style="font-weight:bold"}}
+| [[File:Dragon keel icon.png|link=]] [[Dragon keel|Dragon]] || {{yes|0}} || {{yes|0}} || {{yes|0}} || {{yes|0}} 
+|}
+
+{{Shipbuilding}}

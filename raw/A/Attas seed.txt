@@ -1,0 +1,61 @@
+{{Infobox Item
+|name = Attas seed
+|image = [[File:Attas seed 1.png]] [[File:Attas seed 2.png]] [[File:Attas seed 3.png]] [[File:Attas seed 4.png]] [[File:Attas seed 5.png]]
+|release = [[10 January]] [[2019]]
+|update = The Kebos Lowlands
+|members = Yes
+|quest = No
+|tradeable = No
+|equipable = No
+|stackable = Yes
+|noteable = No
+|options = Drop
+|examine = Plant this in an anima farming patch.
+|value = 1000
+|weight = 0.000
+|id = 22881
+|leagueRegion = Kourend
+}}
+[[File:Attas seed detail.png|left|150px]]
+'''Attas seeds''' are a type of [[anima seed]] requiring level 76 [[Farming]] (boostable) to plant. They are obtained exclusively from the [[Hespori]], and can only be planted in the [[anima patch]] within the intermediate tier of the [[Farming Guild]]. Planting an attas seed gives 100 [[Farming]] [[experience]].
+
+From the moment the seed is planted, the [[attas plant]] will increase the yield of player's farming patches worldwide, by increasing the chance to save a [[Farming#Variable crop yield|harvest life]] by 5%.{{CiteTwitter|author=Mod Ash|url=https://twitter.com/JagexAsh/status/1199288075186294784|date=26 November 2019|archiveurl=https://reldo.runescape.wiki/i/105451|archivedate=25 May 2020|quote=Percentage reduction on losing a life at each roll - specifically 5%.}} This effect stacks with other similar chance-to-save boosts, such as the [[magic secateurs]] and the [[Farming cape]]. The plant will provide this effect for approximately 3.5 days (8 x 640 mins) before dying. To maximise the duration of the plant's effects, it is recommended to plant it ~10 minutes after the [[Farming tick]] occurs in the following times (UTC):
+*Day 1: 12:00 AM, 10:40 AM, 9:20 PM
+*Day 2: 8:00 AM, 6:40 PM
+*Day 3: 5:20 AM, 4:00 PM
+*Day 4: 2:40 AM, 1:20 PM
+The next growth stage will occur in approximately '''{{#expr:floor((640-floor(({{#time:U}} mod 38400) / 60)) / 60)}} hours and {{#expr:(640-floor(({{#time:U}} mod 38400) / 60)) mod 60}} minutes''' {{Purge|(refresh)|hover=The timer uses the clock from the site cache. Click to refresh it for a more accurate time.}}. After refreshing, when this timer indicates 10 hours and 40 minutes, this signifies a [[Farming#Growth timing|Farming tick]] just occurred. Due to the Farming tick varying between accounts, it is recommended to wait another 15 minutes, after it says 10 hours and 25 minutes.
+
+Once the Attas plant reaches its eighth growth stage (~74 hours after planting), it will begin to take on a withered appearance, indicating the plant will die in the next growth stage, though the benefits will remain until death. In order to reap the Attas plant's benefits again, players must clear the anima patch and plant another Attas seed. The plant cannot be resurrected with the [[Resurrect Crops]] spell. Players can remove the plant before the plant dies by using a spade on the anima patch, being prompted ''"are you sure you want to dig up this patch?"''
+
+==Farming info==
+{{Farming page|Attas plant}}
+
+==Item sources==
+{{Drop sources|Attas seed}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 17 January 2019
+|update = Kebos Graphical Changes and Other Fixes
+|change = [[Anima seed]]s no longer give hints about growing them in plant pots when attempting to plant them in non-anima patches, as that is not how they grow.
+}}
+{{Subject changes footer}}
+
+==Gallery==
+<gallery captionalign="center" widths="120">
+Attas seed 1 detail.png|One attas seed
+Attas seed 2 detail.png|Two attas seeds
+Attas seed 3 detail.png|Three attas seeds
+Attas seed 4 detail.png|Four attas seeds
+Attas seed detail.png|Five attas seeds
+</gallery>
+
+==Trivia==
+*Attas seeds are likely named after the Greek mythological figure and Phrygian god of Vegetation, [[wikipedia:Attis|Attis]].
+==References==
+{{reflist}}
+
+{{Seeds}}
+[[Category:Collection log items]]

@@ -1,0 +1,62 @@
+{{Infobox Item
+|name = Gilded staff of collection
+|image = [[File:Gilded staff of collection.png]]
+|release = [[29 January]] [[2025]]
+|update = Bounty Hunter Changes, Collection Log Updates & Emote Improvements
+|members = Yes
+|quest = No
+|tradeable = No
+|equipable = Yes
+|stackable = No
+|noteable = No
+|options = Wield, Create-book, Drop
+|wornoptions = Collection Log, Collections Overview, Create-book
+|examine = A staff of collection, gilded tier.
+|value = 15
+|weight = 1.814
+|id = 30613
+}}
+[[File:Gilded staff of collection detail.png|left|130px]]
+The '''gilded staff of collection''' is an item obtained from [[the Collector]] in the [[Varrock Museum]], which requires having registered 90% of all [[collection log]] items (rounded down to the nearest 25); as such, at least {{formatnum:{{#expr:trunc({{globals|collection log slots}}*0.9) - {{globals|collection log slots}}*0.9mod25}}}} items must be logged. When equipped, it can be used to access the collection log and its overview interface.
+
+The staff additionally has a "Create-book" option which produces a [[collection log (gilded)|gilded collection log]] that can be equipped in the [[off-hand slot]].
+
+As of [[1 July]] [[2026]], there are '''338''' players with the Gilded staff of collection.
+
+{{Bug| Logging in with the [[Quest List]] or [[Achievement Diaries]] tabs previously selected will forcibly unequip the staff, if previously equipped, with the game message: {{mes|As you were no longer eligible to hold your staff, it was unequipped.}} Furthermore, the first attempt in the login session to equip the staff will be unsuccessful, with the game message: {{mes|You require at least 2147483647 collections logged to equip this item.}} }}
+
+==Combat stats==
+{{Infobox Bonuses
+|astab = 0
+|aslash = 0
+|acrush = 0
+|amagic = 0
+|arange = 0
+|dstab = 0
+|dslash = 0
+|dcrush = 0
+|dmagic = 0
+|drange = 0
+|str = 0
+|rstr = 0
+|mdmg = 0
+|prayer = 0
+|slot = weapon
+|speed = 4
+|attackrange = 1
+|combatstyle = Blunt
+|image = [[File:Gilded staff of collection equipped male.png|130px]]
+|altimage = [[File:Gilded staff of collection equipped female.png|130px]]
+}}
+{{CombatStyles|Blunt|speed=4|attackrange=1}}
+
+==Historical requirements==
+* Initially, the staff released with a requirement of 1,400 items logged.
+** On [[2 July]] [[2025]], the required amount of items logged increased to 1,425 with the release of [[scroll case]]s.
+** On [[19 November]] [[2025]], the required amount of items logged increased to 1,500 with the release of the [[Sailing]] skill.
+** On [[25 February]] [[2026]], the required amount of items logged increased to 1,525 with the release of [[Brutus]] and the [[pristine spider silk]].
+
+==Trivia==
+* Trying to equip the staff after losing the requirements to wield it when enough new collection logs slots are added gives the message {{mes|You require at least [X] collections logged to equip this item.}}
+
+{{Collection log}}

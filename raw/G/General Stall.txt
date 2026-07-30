@@ -1,0 +1,59 @@
+{{External|rs}}
+{{Infobox Scenery
+|name = General Stall
+|image = [[File:General Stall.png|250px]]
+|release = [[6 December]] [[2004]]
+|update = Monkey Madness
+|members = Yes
+|quest = No
+|location = [[Marim]]
+|options = Steal from
+|examine = This table has items of a general nature on it.
+|map = {{Map|x=2753|y=2775|mtype=pin|group=pinex}}
+|id = 4876
+|leagueRegion = kandarin
+}}
+The '''General Stall''' is a unique thievable [[stall]] located on [[Ape Atoll]], owned by [[Ifaba]] as part of [[Ifaba's General Store]]. A minimum level of 5 [[Thieving]] is required to steal from this stall, and the player must be in human form. A successful attempt will reward 25 Thieving [[experience]] and either a [[hammer]], [[pot]], or [[tinderbox]].
+
+The nearby [[monkey archers]] and [[Padulah]] will attack players unless [[Monkey Madness II]] has been completed. If attempting to steal when in [[Greegree|monkey form]], players will get the message {{Mes|You wouldn’t like to blow your cover by getting caught stealing.}}
+
+If Padulah is in range he will interrupt any attempt to steal by saying "Don't you dare touch that without buying it!" (or the equivalent in the [[Monkey language]]). This can be easily avoided by standing on the south side of the stall.
+
+Unlike most thievable stalls, the player has a chance to fail when stealing from this stall, receiving the [[game message]] {{Mes|You attempt to steal from the stall but you miss your chance...}}, though it can be tried again immediately. It is possible to steal while in the proprietor's line of sight, and after stealing he will still trade with the player instead of calling for guards.
+
+Upon stealing from the stall, it reverts to a [[Bamboo Desk|bamboo desk]] until it restocks.
+
+==Thieving==
+===Thieving chance===
+{{Skilling success chart|label=General Stall thieving chance|showbefore=no
+|label1=General Stall|low1=128|high1=512|req1=5|color1=orange|image1=Pot.png
+}}
+
+===Thieving info===
+{{Thieving info
+|name = General stall
+|level = 5
+|xp = 25
+|type = Stall
+|time = 4.8 seconds
+}}
+{{DropLogProject|kills=896|type=stalls}}
+{{DropsTableHead}}
+{{DropsLineSkill|name=Hammer|quantity=1|rarity=1/3|skill=Thieving}}
+{{DropsLineSkill|name=Pot|quantity=1|rarity=1/3|skill=Thieving}}
+{{DropsLineSkill|name=Tinderbox|quantity=1|rarity=1/3|skill=Thieving}}
+{{DropsTableBottom}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 8 May 2024
+|update = Project Rebalance: Skilling & Poll 81 MTA Changes
+|change = 
+* The respawn timer for the stall has been reduced from 7 to 4.8 seconds.
+* The [[Thieving]] [[experience]] awarded for stealing from the stall has been increased from 16 to 25.
+}}
+{{Subject changes footer}}
+
+{{Stalls}}
+{{Ape Atoll}}

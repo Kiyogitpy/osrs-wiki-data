@@ -1,0 +1,180 @@
+{{Otheruses|the pickpocketable citizens of Darkmeyer|other vyres|Vyrewatch|the vampyre race as a whole|Vampyre}}
+[[File:Vyre icon.png|left]]
+'''Vyres''' are citizens of [[Darkmeyer]] that can be talked to as well as pickpocketed from with level 82 [[Thieving]]. A successful pickpocket yields coins or other items and 306.9 Thieving experience.
+
+Although the [[rogue equipment]] can be used to double the rewards from pickpocketing, nearby [[Vyrewatch Sentinel]]s are hostile to anyone not wearing a full set of [[vyre noble clothing]] and the bank cannot be used without it. Players may opt to only wear the [[rogue gloves]] and [[rogue mask]] as they occupy different equipment slots or use the full rogue equipment set when there are no sentinels near; for the latter strategy, there are many vyres who can be trapped in their houses. [[Noctillion Lugosi]] can be trapped inside the bank. [[Vallessia von Pitt]] can be trapped in a house with [[Jug of wine]] spawn while also being relatively close to a bank chest.
+
+==List of vyres==
+Vyres that can be pickpocketed include:
+*Middle tier:
+**[[Caninelle Draynar]]
+**[[Carnivus Belamorta]]
+**[[Diphylla Bechstein]]
+**[[Draconis Sanguine]]
+**[[Lasenna Rasputin]]
+**[[Mort Nightshade]]
+**[[Mortina Daubenton]]
+**[[Pipistrelle Draynar]]
+**[[Remus Kaninus]]
+**[[Valentin Rasputin]]
+**[[Vallessia Dracyula]]
+**[[Vallessia von Pitt]]
+**[[Vampyressa van Von]]
+**[[Vampyrus Diaemus]]
+**[[Violetta Sanguine]]
+**[[Vlad Bechstein]]
+**[[Vlad Diaemus]]
+**[[Vonnetta Varnis]]
+*The Crypt:
+**[[Crimsonette van Marr]]
+**[[Grigor Rasputin]]
+**[[Vormar Vakan]]
+*Upper tier:
+**[[Alek Constantine]]
+**[[Episcula Helsing]]
+**[[Haemas Lamescus]]
+**[[Misdrievus Shadum]]
+**[[Nakasa Jovkai]]
+**[[Natalidae Shadum]]
+**[[Noctillion Lugosi]]
+**[[Valentina Diaemus]]
+**[[Von van Von]]
+
+==Money making==
+{{Mmgsection|Pickpocketing vyres}}
+
+==Pickpocketing==
+===Pickpocket chance===
+The chance of a successful pickpocket without boosts is 42% at level 82 and 50.196% at level 99.{{CiteTwitter|author=Mod Husky|url=https://twitter.com/JagexHusky/status/1273565053296484352|date=18 June 2020|archiveurl=https://reldo.runescape.wiki/i/104936|archivedate=18 June 2020|quote=The base chance [for vyres] appears to be a 3.137% chance at level 1 and a 50.196% chance at level 99 (i.e. before modifications from any items/diarys)}} This increases by 10% if the [[Thieving cape]] is worn and by another 10% with the completion of the [[hard Ardougne Diary]], making the highest possible success rate 60.546875%. A successful pickpocket yields [[coins]] or other items and 306.9 [[Thieving]] experience.
+
+{{Skilling success chart|label=Vyre pickpocket chance|showbefore=no
+|label1=Normal|low1=8|high1=128|req1=82|color1=gray|image1=Vyre icon.png
+|label2=Gloves of silence|low2=8|high2=134|req2=82|color2=darkblue|image2=Gloves of silence.png
+|label3=Ardougne Diary|low3=8|high3=140|req3=82|color3=black|image3=Ardougne cloak 3.png
+|label4=Thieving cape + Ardougne Diary|low4=8|high4=154|req4=99|color4=purple|image4=Thieving cape.png
+}}
+
+===Pickpocketing info===
+{{Thieving info
+|name = Vyre
+|level = 82
+|xp = 306.9
+|type = Pickpocket
+|timename = [[Stun_(status)#Thieving|Stun]] Timer
+|time = 6s
+|damage = 5
+}}
+
+===Loot===
+{{DropLogProject|kills=4080000|type=pickpockets}}
+
+A successful pickpocket attempt will gain the following loot:
+{{DropsTableHead|leagueRegion=Morytania}}
+{{DropsLineSkill|name=Coins|quantity=230-315|rarity=109/132|skill=Thieving}}
+{{DropsLineSkill|name=Death rune|quantity=2|rarity=8/132|skill=Thieving}}
+{{DropsLineSkill|name=Blood rune|quantity=4|rarity=2/132|skill=Thieving}}
+{{DropsLineSkill|name=Blood pint|quantity=1|rarity=6/132|skill=Thieving}}
+{{DropsLineSkill|name=Uncut ruby|quantity=1|rarity=5/132|skill=Thieving}}
+{{DropsLineSkill|name=Diamond|quantity=1|rarity=1/132|skill=Thieving}}
+{{DropsLineSkill|name=Cooked mystery meat|quantity=1|rarity=1/132|skill=Thieving}}
+{{DropsLineSkill|name=Blood shard|quantity=1|rarity=1/5000|raritynotes={{CiteTwitter|author=Mod Husky|url=https://twitter.com/JagexHusky/status/1365286720049205250|date=26 February 2021|archiveurl=https://reldo.runescape.wiki/i/108489|archivedate=26 February 2021|quote=The rates for the blood shard are 1/5k from pickpocketing and 1/1.5k from killing Vyres which I believe is what the wiki already have, seems the crowd sourcing for droprates got it spot on!}}|skill=Thieving}}
+{{DropsTableBottom}}
+
+Each successful pickpocket is worth: {{Coins|
+{{#vardefineecho:vpp|{{#expr:
+ (109/132) * (230+315)/2 +
+ (8/132)*{{GEP|Death rune|2}} +
+ (2/132)*{{GEP|Blood rune|4}} +
+ (6/132)*{{GEP|Blood pint|1}} +
+ (5/132)*{{GEP|Uncut ruby|1}} +
+ (1/132)*{{GEP|Diamond|1}} +
+ (1/132)*{{GEP|Cooked mystery meat|1}} +
+ (1/5000)*{{GEP|Blood shard|1}}
+ }}}}
+}}, or {{Coins|{{#var:vpp}}*2}} with the full [[Rogue equipment|rogue's outfit]].
+
+Excluding the Blood shard: {{Coins|
+{{#vardefineecho:vps|{{#expr:
+ (109/132) * (230+315)/2 +
+ (8/132)*{{GEP|Death rune|2}} +
+ (2/132)*{{GEP|Blood rune|4}} +
+ (6/132)*{{GEP|Blood pint|1}} +
+ (5/132)*{{GEP|Uncut ruby|1}} +
+ (1/132)*{{GEP|Diamond|1}} +
+ (1/132)*{{GEP|Cooked mystery meat|1}}
+ }}}}
+}}, or {{Coins|{{#var:vps}}*2}} with the full [[Rogue equipment|rogue's outfit]].
+===Tertiary===
+{{DropsTableHead}}
+{{DropsLineSkill
+|name=Rocky
+|quantity=1
+|skill=thieving
+|rarity=1/97,125
+|altrarity=1/96,700
+|altraritydash=yes
+|raritynotes=
+{{Refn|group=d| The drop rate increases with Thieving level; see [[Rocky#Drop_rates|Rocky]] page for more details.}}
+}}
+{{DropsTableBottom}}
+==Gallery==
+===Middle tier===
+<gallery>
+Caninelle Draynar.png|[[Caninelle Draynar]]
+Carnivus Belamorta.png|[[Carnivus Belamorta]]
+Diphylla Bechstein.png|[[Diphylla Bechstein]]
+Draconis Sanguine.png|[[Draconis Sanguine]]
+Lasenna Rasputin.png|[[Lasenna Rasputin]]
+Mort Nightshade.png|[[Mort Nightshade]]
+Mortina Daubenton.png|[[Mortina Daubenton]]
+Pipistrelle Draynar.png|[[Pipistrelle Draynar]]
+Remus Kaninus.png|[[Remus Kaninus]]
+Valentin Rasputin.png|[[Valentin Rasputin]]
+Vallessia Dracyula.png|[[Vallessia Dracyula]]
+Vallessia von Pitt.png|[[Vallessia von Pitt]]
+Vampyressa van Von.png|[[Vampyressa van Von]]
+Vampyrus Diaemus.png|[[Vampyrus Diaemus]]
+Violetta Sanguine.png|[[Violetta Sanguine]]
+Vlad Bechstein.png|[[Vlad Bechstein]]
+Vlad Diaemus.png|[[Vlad Diaemus]]
+Vonnetta Varnis.png|[[Vonnetta Varnis]]
+</gallery>
+
+===The Crypt===
+<gallery>
+Crimsonette van Marr.png|[[Crimsonette van Marr]]
+Grigor Rasputin.png|[[Grigor Rasputin]]
+Vormar Vakan.png|[[Vormar Vakan]]
+</gallery>
+
+===Upper tier===
+<gallery>
+Alek Constantine.png|[[Alek Constantine]]
+Episcula Helsing.png|[[Episcula Helsing]]
+Haemas Lamescus.png|[[Haemas Lamescus]]
+Misdrievus Shadum.png|[[Misdrievus Shadum]]
+Nakasa Jovkai.png|[[Nakasa Jovkai]]
+Natalidae Shadum.png|[[Natalidae Shadum]]
+Noctillion Lugosi.png|[[Noctillion Lugosi]]
+Valentina Diaemus.png|[[Valentina Diaemus]]
+Von van Von.png|[[Von van Von]]
+</gallery>
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 18 June 2020
+|update = Poll 71 and Darkmeyer Updates
+|poll =
+|change = The chance to succeed while pickpocketing vyres has been improved from ~40% at 99 Thieving to 50.196%.
+}}
+{{Subject changes footer}}
+
+==Trivia==
+* The [[Rogue equipment|rogue's outfit]] will always give the player an additional {{Coins|230}} upon a successful pickpocket, regardless of how much was in the coin pouch they thieved.
+
+==References==
+{{Reflist}}
+
+{{Pickpocket}}
+{{Vampyres}}

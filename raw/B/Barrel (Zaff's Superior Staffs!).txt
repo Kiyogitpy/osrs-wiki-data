@@ -1,0 +1,79 @@
+{{Infobox Scenery
+|version1 = Full
+|version2 = Empty
+|name = Barrel
+|image1 = [[File:Barrel (Zaff's Superior Staffs!, full).png|250x250px]]
+|image2 = [[File:Barrel (Zaff's Superior Staffs!, empty).png|250x250px]]
+|release = [[8 June]] [[2017]]
+|update = Pest Control & Open Weekend
+|members = Yes
+|location = [[Zaff's Superior Staffs!]]
+|options1 = Claim-staves
+|options2 = None
+|examine1 = Staves in a barrel.
+|examine2 = No staves in a barrel.
+|map = {{Map|3201,3437|mtype=pin}}
+|dropversion = Easy diary,Medium diary,Hard diary,Elite diary
+|id1 = 26462
+|id2 = 30358
+|leagueRegion = Misthalin
+}}
+A '''barrel''' can be found on the {{FloorNumber|uk=0}} of [[Zaff's Superior Staffs]]. Players can claim varying amounts of [[battlestaves]] from the barrel, corresponding to which tier of the [[Varrock Diary]] they have completed.
+
+The table below shows the corresponding number of available [[Battlestaff|battlestaves]] for each of the Varrock Diary sets, and the profit made from selling them on the [[Grand Exchange]].
+{| class="wikitable align-left-1" style="text-align: right;"
+!Diary
+!Daily stock
+!Total price
+!Profit
+!Profit per 14 days
+!Profit per 30 days
+|-
+|[[Easy Varrock Diary|Easy]]
+|15
+|{{Coins|105000}}
+|{{Coins|{{GEP|Battlestaff|15}}-105000}}
+|{{Coins|({{GEP|Battlestaff|15}}-105000)*14}}
+|{{Coins|({{GEP|Battlestaff|15}}-105000)*30}}
+|-
+|[[Medium Varrock Diary|Medium]]
+|30
+|{{Coins|210000}}
+|{{Coins|{{GEP|Battlestaff|30}}-210000}}
+|{{Coins|({{GEP|Battlestaff|30}}-210000)*14}}
+|{{Coins|({{GEP|Battlestaff|30}}-210000)*30}}
+|-
+|[[Hard Varrock Diary|Hard]]
+|60
+|{{Coins|420000}}
+|{{Coins|{{GEP|Battlestaff|60}}-420000}}
+|{{Coins|({{GEP|Battlestaff|60}}-420000)*14}}
+|{{Coins|({{GEP|Battlestaff|60}}-420000)*30}}
+|-
+|[[Elite Varrock Diary|Elite]]
+|120
+|{{Coins|840000}}
+|{{Coins|{{GEP|Battlestaff|120}}-840000}}
+|{{Coins|({{GEP|Battlestaff|120}}-840000)*14}}
+|{{Coins|({{GEP|Battlestaff|120}}-840000)*30}}
+|}
+
+==Staves==
+{{DropsTableHead}}
+{{DropsLineReward|name=Battlestaff|quantity=15|rarity=Always|raritynotes={{Refn|Obtained when claiming with the [[Easy Varrock Diary]] completed.|group=d}}|dropversion=Easy diary}}
+{{DropsLineReward|name=Battlestaff|quantity=30|rarity=Always|raritynotes={{Refn|Obtained when claiming with the [[Medium Varrock Diary]] completed.|group=d}}|dropversion=Medium diary}}
+{{DropsLineReward|name=Battlestaff|quantity=60|rarity=Always|raritynotes={{Refn|Obtained when claiming with the [[Hard Varrock Diary]] completed.|group=d}}|dropversion=Hard diary}}
+{{DropsLineReward|name=Battlestaff|quantity=120|rarity=Always|raritynotes={{Refn|Obtained when claiming with only the [[Elite Varrock Diary]] completed.|group=d}}|dropversion=Elite diary}}
+{{DropsTableBottom}}
+
+==Transcript==
+{{hastranscript|Scenery}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 8 June 2017
+|update = Pest Control & Open Weekend
+|change = The barrel's appearance now changes depending on whether or not the player has bought their daily battlestaves.
+}}
+{{Subject changes footer}}

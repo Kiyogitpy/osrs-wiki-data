@@ -1,0 +1,44 @@
+{{External|rs}}
+{{Infobox NPC
+|name = Aurel
+|image = [[File:Aurel.png|120px]]
+|release = [[22 March]] [[2006]]
+|update = In Aid of the Myreque
+|members = Yes
+|race = [[Human]]
+|quest = [[In Aid of the Myreque]]
+|location = [[Burgh de Rott]]
+|shop = [[Aurel's Supplies]]
+|gender = Male
+|options = Talk-to, Trade
+|examine = A flea infested, pale looking excuse of a man.
+|map = {{Map|3515,3241|mtype=pin}}
+|id = 4445
+|leagueRegion = Morytania
+}}
+[[File:Aurel chathead.png|left]]
+'''Aurel''' runs the general store in [[Burgh de Rott]].
+
+During the [[quest]] [[In Aid of the Myreque]], players will need to repair [[Aurel's Supplies|his shop]]. Then, players will have to stock up his general store with 10 [[Bronze axe|bronze axes]], 3 [[tinderbox]]es and either 10 [[raw mackerel]] or 10 [[thin snail]]s (item varies for each player). This will get him to start working again.
+
+If players lose their [[Gadderhammer]], he will sell it back to them for 3,000 coins.
+
+==Stock==
+{{StoreTableHead|sellmultiplier=1300|buymultiplier=400|delta=30|bucket=No}}
+{{StoreLine|name=Bronze axe|stock=10|restock=100}}
+{{StoreLine|name=Tinderbox|stock=10|restock=100}}
+{{StoreLine|name=Thin snail|stock=10|restock=100}}
+{{StoreLine|name=Raw mackerel|stock=10|restock=100}}
+{{StoreTableBottom}}
+
+===Gadderhammer===
+The [[Gadderhammer]] can only be bought if the player has lost theirs.
+{{StoreTableHead|hidebuy=y|hidestock=y|hiderestock=y|hidecaption=y}}
+{{StoreLine|name=Gadderhammer|stock=inf|sell=3000|buy=N/A}}
+{{StoreTableBottom}}
+
+==Dialogue==
+{{hastranscript|NPC}}
+
+{{Burgh de Rott}}
+{{In Aid of the Myreque}}

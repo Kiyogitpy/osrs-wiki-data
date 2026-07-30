@@ -1,0 +1,96 @@
+{{HasStrategy|page=Pay-to-play_Mining_training#Levels_41–99:_Calcified_rocks}}{{Infobox Scenery
+|version1 = 1
+|version2 = 2
+|version3 = 3
+|version4 = 4
+|name = Calcified rocks
+|image1 = [[File:Calcified rocks (1).png|100px]]
+|image2 = [[File:Calcified rocks (2).png|100px]]
+|image3 = [[File:Calcified rocks (3).png|100px]]
+|image4 = [[File:Calcified rocks (4).png|100px]]
+|release = [[20 March]] [[2024]]
+|update = Varlamore: Part One
+|members = Yes
+|location = [[Cam Torum mine]]
+|options = Mine
+|examine = A rocky outcrop with bones embedded in it.
+|map = No
+|id1 = 51485
+|id2 = 51487
+|id3 = 51489
+|id4 = 51491
+}}
+'''Calcified rocks''' are found in the [[Cam Torum Mine]], requiring level 41 [[Mining]] to mine. Rather than ore, mining the rocks will yield [[blessed bone shards]], as well as a small chance of receiving a [[calcified deposit]]. [[Mining enhancers]] such as [[Varrock armour]] do '''not''' provide extra resources with calcified rocks.
+
+Bone shards are stackable, but at least one empty inventory space is still required to mine the rocks.
+
+The rocks deplete after around 70 seconds. Every 1–2 minutes, water will leak from certain rocks, boosting the [[skilling success rate]] by 15%. This is indicated by the message {{mes|Some cracks around the cave begin to ooze water.|color=purple}} When the water stops flowing after 20-30 seconds, the deposit will be depleted.
+
+To disincentivise [[world hopping]] for watery rocks, players who do so whilst in the mine will receive the message {{mes|Your pickaxe keeps slipping on the rocks as it's still wet from the last deposit.|color=red}} This de-buff can be removed by leaving the area and returning. Alternatively, waiting for the next cycle of watery rocks will also clear the de-buff.
+
+Mining calcified rocks under the correct conditions will give a [[Token (Varlamore)|red token]]; when the player receives one, a game message will state {{mes|You find a small token while mining.}}
+
+==Locations==
+{{ObjectTableHead}}
+{{ObjectLocLine
+|name = Calcified rocks
+|location = [[Cam Torum mine]]
+|x:1499,y:9546|x:1514,y:9546|x:1497,y:9543|x:1521,y:9543|x:1497,y:9540|x:1501,y:9537|x:1518,y:9537
+|x:1498,y:9546|x:1517,y:9546|x:1521,y:9542|x:1505,y:9537
+|x:1516,y:9546
+|x:1497,y:9542|x:1521,y:9541|x:1502,y:9537|x:1517,y:9537
+|members = Yes
+|mtype = pin
+|plane = 1
+|mapID = -1
+|leagueRegion = Varlamore
+}}
+{{ObjectTableBottom}}
+
+==Mining info==
+{{Mining info
+|version1 = Bone shards
+|version2 = Calcified deposit
+|name = Calcified rocks
+|level = 41
+|xp1 = 33
+|xp2 = 36
+|tool = [[Pickaxe]]
+|time = 30 seconds
+}}
+
+Rocks deplete on a timer rather than from being mined, and either [[blessed bone shards]] or [[calcified deposit]]s are produced on every successful mining attempt. Calcified deposits also grant an additional 3 experience when received.
+
+{{DropsTableHead}}
+{{DropsLineSkill|name=Blessed bone shards|quantity=1-3|rarity=74/75|skill=Mining|gemw=no}}
+{{DropsLineSkill|name=Calcified deposit|quantity=1|rarity=1/75|skill=Mining|gemw=no}}
+{{DropsTableBottom}}
+
+The probability to succeed on a given mining attempt scales with Mining level, and when water is oozing the success rate is boosted by 15%.
+
+===Pre-roll===
+{{MiningPreGemDropTable}}
+
+===Tertiary===
+The following items can drop together with the main resources. The rates shown are for a successful mining attempt.
+
+{{DropsTableHead}}
+{{DropsLineSkill|name=Token (Varlamore)|quantity=1|rarity=Varies|skill=Mining|gemw=no}}
+{{SkillingTertiaryDropLines|skill=mining|baserate=741600|minlevel=41|maxlevel=99|varlamore=yes|varlamoreDropVersion=no}}
+{{DropsTableBottom}}
+
+===Experience rates===
+{{Main|Pay-to-play_Mining_training#Levels_41–99:_Calcified_rocks}}{{Main|Pay-to-play_Prayer_training#Obtaining_shards}}
+
+==Equipment==
+*{{plink|Celestial ring}}s and [[Celestial signet|signets]] provide an invisible +4 boost to Mining level, regardless of charges.
+*{{plink|Prospector kit|pic=Prospector helmet}} boosts Mining experience by 2.5%.
+*{{plink|Amulet of glory|pic=Amulet of glory(4)}} increases the chance of obtaining gems when charged.
+*[[Mining gloves (disambiguation)|Mining gloves]], [[mining cape]]s, [[Varrock armour]], and charged celestial rings do not provide any chance to receive extra resources.
+
+==References==
+{{Reflist}}
+
+{{Cam Torum}}
+{{Mining}}
+[[Category:Needs skilling success chart]]

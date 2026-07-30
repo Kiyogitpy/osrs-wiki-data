@@ -1,0 +1,233 @@
+{{External|rs|rsc=Rune Spear}}
+{{Infobox Item
+|version1 = Unpoisoned
+|version2 = Poison
+|version3 = Poison+
+|version4 = Poison++
+|version5 = Karambwan poison
+|bucketname1 = (unp)
+|bucketname2 = (p)
+|bucketname3 = (p+)
+|bucketname4 = (p++)
+|bucketname5 = (kp)
+|name1 = Rune spear
+|name2 = Rune spear(p)
+|name3 = Rune spear(p+)
+|name4 = Rune spear(p++)
+|name5 = Rune spear(kp)
+|image1 = [[File:Rune spear.png]]
+|image2 = [[File:Rune spear(p).png]]
+|image3 = [[File:Rune spear(p+).png]]
+|image4 = [[File:Rune spear(p++).png]]
+|image5 = [[File:Rune spear(kp).png]]
+|release1 = [[14 April]] [[2003]]
+|release2 = [[14 April]] [[2003]]
+|release3 = [[11 July]] [[2005]]
+|release4 = [[11 July]] [[2005]]
+|release5 = [[14 September]] [[2004]]
+|update1 = New Throwing Weapons!
+|update2 = New Throwing Weapons!
+|update3 = Farming
+|update4 = Farming
+|update5 = Tai Bwo Wannai Trio
+|members = Yes
+|quest = No
+|tradeable1 = Yes
+|tradeable2 = Yes
+|tradeable3 = Yes
+|tradeable4 = Yes
+|tradeable5 = No
+|equipable = Yes
+|stackable = No
+|noteable1 = Yes
+|noteable2 = Yes
+|noteable3 = Yes
+|noteable4 = Yes
+|noteable5 = No
+|options = Wield, Drop
+|examine1 = A rune tipped spear.
+|examine2 = A poisoned rune tipped spear.
+|examine3 = A poisoned rune tipped spear.
+|examine4 = A poisoned rune tipped spear.
+|examine5 = A Karambwan poisoned rune tipped spear.
+|value = 20800
+|weight = 2.267
+|exchange1 = Yes
+|exchange2 = Yes
+|exchange3 = Yes
+|exchange4 = Yes
+|exchange5 = No
+|id1 = 1247
+|id2 = 1261
+|id3 = 5714
+|id4 = 5728
+|id5 = 3175
+}}
+{{Synced switch
+|version1 = [[File:Rune spear detail.png|left|100px]]
+|version2 = [[File:Rune spear(p) detail.png|left|100px]]
+|version3 = [[File:Rune spear(p+) detail.png|left|100px]]
+|version4 = [[File:Rune spear(p++) detail.png|left|100px]]
+|version5 = [[File:Rune spear(kp) detail.png|left|100px]]
+}}
+The '''rune spear''' is a two-handed [[melee weapon]] requiring 40 [[Attack]] to wield. Unlike most other [[rune equipment]], rune spears are [[members]]-only. Rune spears can be created at a [[barbarian anvil]] with 90 [[Smithing]], requiring one [[runite bar]] and one [[magic log]], as well as partial completion of the [[Barbarian Training]] [[miniquest]]. Like most spears, the rune spear can be [[Poison#Weapon poisoning|poisoned]].
+
+A rune spear is also a requirement for a [[Clue scroll (hard)|hard clue scroll]]. [[Ironmen]] can acquire it by completing [[Tai Bwo Wannai Trio]] for a rune spear (kp) then using a [[cleaning cloth]] on it, or by buying it from [[Mount Karuulm Weapon Shop]].
+
+This item is a rare drop from the [[rare drop table]]. Wearing a [[ring of wealth]] will increase the chances of receiving one from the rare drop table.
+
+==Combat stats==
+{{Infobox Bonuses
+|version1 = Unpoisoned
+|version2 = Poison
+|version3 = Poison+
+|version4 = Poison++
+|version5 = Karambwan poison
+|bucketname1 = (unp)
+|bucketname2 = (p)
+|bucketname3 = (p+)
+|bucketname4 = (p++)
+|bucketname5 = (kp)
+|astab = +36
+|aslash = +36
+|acrush = +36
+|amagic = 0
+|arange = 0
+|dstab = +1
+|dslash = +1
+|dcrush = 0
+|dmagic = 0
+|drange = 0
+|str = +42
+|rstr = 0
+|mdmg = 0
+|prayer = 0
+|slot = 2h
+|speed = 4
+|attackrange = 1
+|combatstyle = Spear
+|image1 = [[File:Rune spear equipped male.png|100px]]
+|image2 = [[File:Rune spear(p) equipped male.png|100px]]
+|image3 = [[File:Rune spear(p+) equipped male.png|100px]]
+|image4 = [[File:Rune spear(p++) equipped male.png|100px]]
+|image5 = [[File:Rune spear(kp) equipped male.png|100px]]
+|altimage1 = [[File:Rune spear equipped female.png|100px]]
+|altimage2 = [[File:Rune spear(p) equipped female.png|100px]]
+|altimage3 = [[File:Rune spear(p+) equipped female.png|100px]]
+|altimage4 = [[File:Rune spear(p++) equipped female.png|100px]]
+|altimage5 = [[File:Rune spear(kp) equipped female.png|100px]]
+}}
+
+{{CombatStyles|Spear|speed=4|attackrange=1}}
+
+==Creation==
+{{Switch infobox
+|text1 = Unpoisoned
+|item1 = {{Recipe
+|skill1 = Smithing
+|skill1lvl = 90
+|skill1boostable = Yes
+|skill1exp = 150
+|notes = {{SCP|Quest}} Learn [[Barbarian Training#Barbarian Smithing|Barbarian Smithing]]
+|members = Yes
+|ticks = 4
+|tools = Hammer
+|facilities = Barbarian anvil
+|mat1 = Runite bar
+|mat2 = Magic logs
+|output1 = Rune spear
+}}
+|text2 = Poison
+|item2 = {{Recipe
+|members = Yes
+|ticks = 0
+|mat1 = Rune spear
+|mat1quantity = 1
+|mat2 = Weapon poison
+|mat2quantity = 1
+|output1 = Rune spear(p)
+|output1quantity = 1
+}}
+|text3 = Poison+
+|item3 = {{Recipe
+|members = Yes
+|ticks = 0
+|mat1 = Rune spear
+|mat1quantity = 1
+|mat2 = Weapon poison(+)
+|mat2quantity = 1
+|output1 = Rune spear(p+)
+|output1quantity = 1
+}}
+|text4 = Poison++
+|item4 = {{Recipe
+|members = Yes
+|ticks = 0
+|mat1 = Rune spear
+|mat1quantity = 1
+|mat2 = Weapon poison(++)
+|mat2quantity = 1
+|output1 = Rune spear(p++)
+|output1quantity = 1
+}}
+|text5 = Karambwan poison
+|item5 = {{Recipe
+|members = Yes
+|ticks = 0
+|mat1 = Rune spear
+|mat1quantity = 1
+|mat2 = Karambwan paste (poison)
+|mat2txt = Karambwan paste
+|mat2quantity = 1
+|mat2cost = No
+|output1 = Rune spear(kp)
+|output1quantity = 1
+|output1cost = No
+}}
+}}
+
+==Item sources==
+===Rune spear===
+{{Drop sources|Rune spear}}
+
+====Shop locations====
+{{Store locations list|Rune spear}}
+
+===Rune spear(kp)===
+====Shop locations====
+{{Store locations list|Rune spear(kp)}}
+
+==Treasure Trails==
+{{EmoteClueHeader}}
+{{EmoteClue|tier=hard|emote=Jig|location=By the dungeon entrance in [[Jiggig]]|item1=Rune spear|item2=rune platelegs|item3=Rune heraldic helm|img3=Rune helm (h1)|cost3={{min|{{GEP|Rune helm (h1)}}|{{GEP|Rune helm (h2)}}|{{GEP|Rune helm (h3)}}|{{GEP|Rune helm (h4)}}|{{GEP|Rune helm (h5)}}}}}}
+{{EmoteClueBottom}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 21 April 2021
+|update = Fishing Trawler Improvements and Equipment Rebalance: Part One
+|change = The spear's [[attack speed]] has been increased from 5 (every 3.0 seconds) to 4 (every 2.4 seconds).
+}}
+{{Subject changes
+|date = 22 August 2006
+|update = Naming conventions
+|change =
+*The extra strong poisoned variant was renamed from "Rune spear(+)" to "Rune spear(p+)".
+*The super strong poisoned variant was renamed from "Rune spear(s)" to "Rune spear(p++)".
+}}
+{{Subject changes
+|date = 9 May 2005
+|update = Barrows
+|change = The spear's attack speed was increased to 5 ticks (3.0 seconds).
+}}
+{{Subject changes
+|daterange = 20 July –<br/>7 September 2004
+|change = The poisoned version's examine was changed from "''A rune tipped spear.''" to "''A poisoned rune tipped spear.''"
+}}
+{{Subject changes footer}}
+
+{{Stab weapons}}
+{{Rune equipment}}
+
+[[Category:Weapons that inflict poison]]

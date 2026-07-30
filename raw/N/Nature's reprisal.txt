@@ -1,0 +1,83 @@
+{{Gone}}
+{{Infobox Item
+|defver = 2
+|version1 = Uncharged
+|version2 = Charged
+|name1 = Nature's reprisal (uncharged)
+|name2 = Nature's reprisal
+|image1 = [[File:Nature's reprisal (uncharged).png]]
+|image2 = [[File:Nature's reprisal.png]]
+|release = [[27 November]] [[2024]]
+|update = Leagues V: Raging Echoes OUT NOW!
+|removal = [[22 January]] [[2025]]
+|removalupdate = Bank QoL & Mini Menu Improvements
+|members = Yes
+|quest = No
+|tradeable = No
+|bankable = Yes
+|equipable = Yes
+|stackable = No
+|noteable = No
+|options1 = Wield, Check, Drop
+|options2 = Wield, Check, Uncharge, Drop
+|examine = A piece of living nature, with a will for vengeance.
+|value = 50000
+|weight = 1.814
+|id1 = 30392
+|id2 = 30390
+|leagueRegion = Kourend
+}}
+{{Synced switch
+|version1 = [[File:Nature's reprisal (uncharged) detail.png|150px|left]]
+|version2 = [[File:Nature's reprisal detail.png|150px|left]]
+}}
+[[File:Nature's reprisal - projectiles.gif|thumb|300px|A player uses the melee, ranged, and magic attacks of the nature's reprisal.]]
+'''Nature's reprisal''' is a two-handed weapon that was dropped from the Echo variant of the [[Hespori]] during the [[Raging Echoes League]]. Similar to [[salamander]]s, it is able to attack with all three combat styles, with the added benefit of an expanded [[attack range]], even when using melee.
+
+The reprisal is charged with 1 [[Nature rune|nature]] and 5 [[Earth rune|earth runes]], and it can hold up to 5,000 charges.
+
+The drop has a 1/15 chance to drop from Hespori, and players will '''always''' receive a nature's reprisal on their 30th Hespori (Echo) kill.
+
+==Combat stats==
+{{Infobox Bonuses
+|version1 = Uncharged
+|version2 = Charged
+|astab = 95
+|aslash = 0
+|acrush = 0
+|amagic = 45
+|arange = 155
+|dstab = 0
+|dslash = 0
+|dcrush = 0
+|dmagic = 0
+|drange = 0
+|str = 103
+|rstr = 92
+|mdmg = 12
+|prayer = 0
+|slot = 2h
+|speed = 5
+|attackrange = 7
+|combatstyle = Multi-Style
+|image = [[File:Nature's reprisal equipped male.png|180px]]
+|altimage = [[File:Nature's reprisal equipped female.png|180px]]
+}}
+
+{{CombatStyles|Multi-Style|speed=5|attackrange=7}}
+
+==Magic maximum hit==
+The following formula may be used to describe the maximum hit of the Nature's reprisal:
+
+<math>\begin{align}
+\text{Hit}_\text{max} &= \lfloor \frac{\text{Magic level} - 15}{3} \rfloor + 3&& \\
+\end{align}</math>
+
+This is equivalent to a [[Trident of the swamp]], but since there is a 12% Magic damage bonus, it will hit higher when used in similar setups.
+
+==Gallery==
+<gallery mode="packed" heights="200" style="text-align:left">
+Raging Echoes League - echo gear concept art.png|Concept art of the Raging Echo equipment, by [[Mod Jerv]].
+</gallery>
+
+{{Raging Echoes League}}

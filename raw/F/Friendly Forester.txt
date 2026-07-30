@@ -1,0 +1,319 @@
+{{Infobox NPC
+|version1 = Normal
+|version2 = UIM
+|name = Friendly Forester
+|image = [[File:Friendly Forester.png|200px]]
+|release = [[28 June]] [[2023]]
+|update = Forestry: The Way of the Forester - Part One
+|members = No
+|race = [[Human]]
+|location = [[Draynor Village]], [[Seers' Village]], [[Prifddinas]], [[Nemus Retreat]]
+|shop = [[Forestry Shop]]
+|gender = Male
+|options1 = Talk-to, Trade
+|options2 = Talk-to, Trade, Log-storage
+|examine = He's at home in the forests.
+|map = No
+|shopversion = (1),(2),(3)
+|id1 = 11427
+|id2 = 6724
+|leagueRegion = Misthalin, Kandarin, Tirannwn
+}}
+[[File:Friendly Forester chathead.png|left]]
+The '''Friendly Forester''' runs the [[Forestry Shop]]. He can be found in [[Draynor Village]], [[Seers' Village]], [[Prifddinas]], and outside [[Nemus Retreat]].
+
+When talking with the Friendly Forester, he mentions that the forests have awakened and that there is a growing need for individuals trained in the ways of [[Forestry]], he highlights the importance of working together with fellow foresters to look after the woodlands and help them flourish.
+He will then inform the player about the [[Forestry kit]], which allows players to start participating in [[Forestry events]].
+
+The Forester sits in front of a permanent [[fire]] that is used for [[Cooking]], as it is fairly close to a bank at the forester's Draynor and Seers' locations. Next to the Forester is a small log where players can take a [[bronze axe]] to start training [[Woodcutting]].
+
+==Location==
+<div style="display: flex; flex-wrap: wrap;">
+{{Map|name=Friendly Forester|x=3096|y=3238|title=[[Friendly Forester]]|description=[[Forestry Shop]]|mtype=pin|caption=Location in [[Draynor Village]]|align=left}}
+{{Map|name=Friendly Forester|x=2728|y=3478|title=[[Friendly Forester]]|description=[[Forestry Shop]]|mtype=pin|caption=Location in [[Seers' Village]]|align=left}}
+{{Map|name=Friendly Forester|x=3303|y=6125|mapID=29|title=[[Friendly Forester]]|description=[[Forestry Shop]]|mtype=pin|caption=Location in [[Prifddinas]]|align=left}}
+{{Map|name=Friendly Forester|x=1352|y=3298|mapID=0|title=[[Friendly Forester]]|description=[[Forestry Shop]]|mtype=pin|caption=Location in [[Nemus Retreat]]|align=left}}
+</div>
+
+==Ultimate Ironmen Uses==
+For [[Ultimate Ironman|ultimate ironmen]], the Friendly Forester will store logs for use in the [[Forestry shop]]. This storage is account-wide, so players can deposit at any Friendly Forester and purchase items from another using the logs required. This is through a right-click option 'Log-storage'. Players can choose to check the log storage or deposit all logs. Depositing all logs causes all logs, including noted logs, to be deposited. Depositing logs can also be done using a log in the player's inventory prompting the player how many they wish to deposit of this type of log. Depositing logs in this manner does '''not''' deposit noted logs if the player wishes to keep noted logs for other purposes.
+
+{|class=wikitable
+! Forester location !! Nearby trees !! Nearby teleports
+|-
+| [[Draynor Village]] || [[Willow tree]], [[Tree]], [[Oak tree]] || [[Amulet of glory]], [[Achievement diary cape]]
+|-
+| [[Seers' Village]] || [[Tree]], [[Maple tree]], [[Oak tree]], [[Yew tree]], [[Magic tree]] (to the south-west) || [[Camelot Teleport]] (after completion of the Hard [[Kandarin Diary]])
+|-
+| [[Prifddinas]] || [[Teak tree]], [[Mahogany tree]], [[Tree (Prifddinas)|Tree]], [[Magic tree]] (to the west) || [[Spirit tree]], [[Teleport crystal]], [[Teleport to House]]
+|-
+| [[Nemus Retreat]] || [[Yew tree]], [[Oak tree]] || [[Pendant of ates]]
+|}
+
+==Stock==
+{{StoreTableHead|currency=Anima-infused bark|hidestock=no|hiderestock=y|hidebuy=y|hidege=y|hidecaption=y|column1=Logs Required|column2=Materials needed to craft|column3=Skill Requirements|column4=Members|bucket=No}}
+{{StoreLine
+|name=Forestry kit
+|displayname=Forestry kit
+|sell=0
+|buy=N/A
+|stock=inf
+|gemw=no
+|column1=None
+|column2=None
+|column3=None
+|column4={{Members|no}}
+}}
+{{StoreLine
+|name=Secateurs blade
+|sell=20
+|buy=N/A
+|stock=inf
+|gemw=no
+|column1={{plinkp|Oak logs}} 10 [[Oak logs]] (noted)<br>{{plinkp|Willow logs}} 5 [[Willow logs]] (noted)
+|column2={{plinkp|Iron bar}} 1 [[Iron bar]]
+|column3={{SCP|Smithing|35|link=yes}}<br>{{SCP|Woodcutting|35|link=yes}}
+|column4={{Members|yes}}
+}}
+{{StoreLine
+|name=Ritual mulch
+|sell=150
+|buy=N/A
+|stock=inf
+|gemw=no
+|column1={{plinkp|Maple logs}} 10 [[Maple logs]] (noted)
+|column2=A clean high-tier herb <br>([[Avantoe]] or higher)
+|column3={{SCP|Farming|50|link=yes}}<br>{{SCP|Woodcutting|68|link=yes}}
+|column4={{Members|yes}}
+}}
+{{StoreLine
+|name=Log brace
+|sell=3000
+|buy=N/A
+|stock=inf
+|gemw=no
+|column1={{plinkp|Maple logs}} 300 [[Maple logs]] (noted)<br>{{plinkp|Yew logs}} 300 [[Yew logs]] (noted)
+|column2={{plinkp|Steel nails}} 45 [[Steel nails]]<br>{{plinkp|Rope}} 2 [[Rope]]<br>{{plinkp|Adamantite bar}} 3 [[Adamantite bars]]
+|column3={{SCP|Smithing|75|link=yes}}<br>{{SCP|Woodcutting|75|link=yes}}
+|column4={{Members|yes}}
+}}
+{{StoreLine
+|name=Clothes pouch blueprint
+|sell=10000
+|buy=N/A
+|stock=inf
+|gemw=no
+|column1={{plinkp|Willow logs}} 300 [[Willow logs]] (noted)<br>{{plinkp|Maple logs}} 300 [[Maple logs]] (noted)
+|column2={{plinkp|Thread}} 1 [[Thread]]<br>{{plinkp|Leather}} 1 [[Leather]]
+|column3={{SCP|Crafting|50|link=yes}}<br>{{SCP|Woodcutting|50|link=yes}}
+|column4={{Members|yes}}
+}}
+{{StoreLine
+|name=Cape pouch
+|sell=2500
+|buy=N/A
+|stock=inf
+|gemw=no
+|column1=None
+|column2=None
+|column3=None
+|column4={{Members|yes}}
+}}
+{{StoreLine
+|name=Log basket
+|sell=5000
+|buy=N/A
+|stock=inf
+|gemw=no
+|column1={{plinkp|Oak logs}} 300 [[Oak logs]] (noted)<br>{{plinkp|Willow logs}} 300 [[Willow logs]] (noted)
+|column2=None
+|column3=None
+|column4={{Members|yes}}
+}}
+{{StoreLine
+|name=Felling axe handle
+|sell=10000
+|buy=N/A
+|stock=inf
+|gemw=no
+|column1={{plinkp|Oak logs}} 500 [[Oak logs]] (noted)
+|column2=None
+|column3=None
+|column4={{Members|no}}
+}}
+{{StoreLine
+|name=Twitcher's gloves
+|sell=5000
+|buy=N/A
+|stock=inf
+|gemw=no
+|column1={{plinkp|Willow logs}} 500 [[Willow logs]] (noted)
+|column2=None
+|column3=None
+|column4={{Members|yes}}
+}}
+{{StoreLine
+|name=Funky shaped log
+|sell=15000
+|buy=N/A
+|stock=inf
+|gemw=no
+|column1={{plinkp|Oak logs}} 500 [[Oak logs]] (noted)<br>{{plinkp|Willow logs}} 500 [[Willow logs]] (noted)<br>{{plinkp|Teak logs}} 500 [[Teak logs]] (noted)<br>{{plinkp|Maple logs}} 500 [[Maple logs]] (noted)<br>{{plinkp|Mahogany logs}} 500 [[Mahogany logs]] (noted)<br>{{plinkp|Arctic pine logs}} 500 [[Arctic pine logs]] (noted)<br>{{plinkp|Yew logs}} 500 [[Yew logs]] (noted)<br>{{plinkp|Magic logs}} 500 [[Magic logs]] (noted)<br>{{plinkp|Redwood logs}} 500 [[Redwood logs]] (noted)
+|column2=None
+|column3=None
+|column4={{Members|yes}}
+}}
+{{StoreLine
+|name=Sawmill voucher
+|sell=150
+|buy=N/A
+|stock=inf
+|gemw=no
+|column1=None
+|column2=None
+|column3=None
+|column4={{Members|yes}}
+}}
+{{StoreLine
+|name=Lumberjack boots
+|sell=1000
+|buy=N/A
+|stock=inf
+|gemw=no
+|column1={{plinkp|Maple logs}} 100 [[Maple logs]] (noted)<br>{{plinkp|Yew logs}} 200 [[Yew logs]] (noted)
+|column2=None
+|column3=None
+|column4={{Members|yes}}
+}}
+{{StoreLine
+|name=Lumberjack hat
+|sell=1200
+|buy=N/A
+|stock=inf
+|gemw=no
+|column1={{plinkp|Yew logs}} 200 [[Yew logs]] (noted)<br>{{plinkp|Magic logs}} 100 [[Magic logs]] (noted)
+|column2=None
+|column3=None
+|column4={{Members|yes}}
+}}
+{{StoreLine
+|name=Lumberjack legs
+|sell=1300
+|buy=N/A
+|stock=inf
+|gemw=no
+|column1={{plinkp|Yew logs}} 160 [[Yew logs]] (noted)<br>{{plinkp|Magic logs}} 140 [[Magic logs]] (noted)
+|column2=None
+|column3=None
+|column4={{Members|yes}}
+}}
+{{StoreLine
+|name=Lumberjack top
+|sell=1500
+|buy=N/A
+|stock=inf
+|gemw=no
+|column1={{plinkp|Yew logs}} 60 [[Yew logs]] (noted)<br>{{plinkp|Magic logs}} 120 [[Magic logs]] (noted)<br>{{plinkp|Redwood logs}} 120 [[Redwood logs]] (noted)
+|column2=None
+|column3=None
+|column4={{Members|yes}}
+}}
+{{StoreLine
+|name=Forestry boots
+|sell=1250
+|buy=N/A
+|stock=inf
+|gemw=no
+|column1={{plinkp|Lumberjack boots}} 1 [[Lumberjack boots|Lumberjack Boots]]<br>{{plinkp|Oak logs}} 60 [[Oak logs]] (noted)<br>{{plinkp|Willow logs}} 60 [[Willow logs]] (noted)<br>{{plinkp|Teak logs}} 60 [[Teak logs]] (noted)<br>{{plinkp|Maple logs}} 60 [[Maple logs]] (noted)<br>{{plinkp|Mahogany logs}} 60 [[Mahogany logs]] (noted)<br>{{plinkp|Arctic pine logs}} 60 [[Arctic pine logs]] (noted)<br>{{plinkp|Yew logs}} 60 [[Yew logs]] (noted)
+<br>{{plinkp|Magic logs}} 60 [[Magic logs]] (noted)<br>{{plinkp|Redwood logs}} 60 [[Redwood logs]] (noted)
+|column2=None
+|column3=None
+|column4={{Members|yes}}
+}}
+{{StoreLine
+|name=Forestry hat
+|sell=1250
+|buy=N/A
+|stock=inf
+|gemw=no
+|column1={{plinkp|Lumberjack hat}} 1 [[Lumberjack hat|Lumberjack Hat]]<br>{{plinkp|Oak logs}} 60 [[Oak logs]] (noted)<br>{{plinkp|Willow logs}} 60 [[Willow logs]] (noted)<br>{{plinkp|Teak logs}} 60 [[Teak logs]] (noted)<br>{{plinkp|Maple logs}} 60 [[Maple logs]] (noted)<br>{{plinkp|Mahogany logs}} 60 [[Mahogany logs]] (noted)<br>{{plinkp|Arctic pine logs}} 60 [[Arctic pine logs]] (noted)<br>{{plinkp|Yew logs}} 60 [[Yew logs]] (noted)<br>{{plinkp|Magic logs}} 60 [[Magic logs]] (noted)<br>{{plinkp|Redwood logs}} 60 [[Redwood logs]] (noted)
+|column2=None
+|column3=None
+|column4={{Members|yes}}
+}}
+{{StoreLine
+|name=Forestry legs
+|sell=1250
+|buy=N/A
+|stock=inf
+|gemw=no
+|column1={{plinkp|Lumberjack legs}} 1 [[Lumberjack legs|Lumberjack Legs]]<br>{{plinkp|Oak logs}} 60 [[Oak logs]] (noted)<br>{{plinkp|Willow logs}} 60 [[Willow logs]] (noted)<br>{{plinkp|Teak logs}} 60 [[Teak logs]] (noted)<br>{{plinkp|Maple logs}} 60 [[Maple logs]] (noted)<br>{{plinkp|Mahogany logs}} 60 [[Mahogany logs]] (noted)<br>{{plinkp|Arctic pine logs}} 60 [[Arctic pine logs]] (noted)<br>{{plinkp|Yew logs}} 60 [[Yew logs]] (noted)<br>{{plinkp|Magic logs}} 60 [[Magic logs]] (noted)<br>{{plinkp|Redwood logs}} 60 [[Redwood logs]] (noted)
+|column2=None
+|column3=None
+|column4={{Members|yes}}
+}}
+{{StoreLine
+|name=Forestry top
+|sell=1250
+|buy=N/A
+|stock=inf
+|gemw=no
+|column1={{plinkp|Lumberjack top}} 1 [[Lumberjack top|Lumberjack Top]]<br>{{plinkp|Oak logs}} 60 [[Oak logs]] (noted)<br>{{plinkp|Willow logs}} 60 [[Willow logs]] (noted)<br>{{plinkp|Teak logs}} 60 [[Teak logs]] (noted)<br>{{plinkp|Maple logs}} 60 [[Maple logs]] (noted)<br>{{plinkp|Mahogany logs}} 60 [[Mahogany logs]] (noted)<br>{{plinkp|Arctic pine logs}} 60 [[Arctic pine logs]] (noted)<br>{{plinkp|Yew logs}} 60 [[Yew logs]] (noted)<br>{{plinkp|Magic logs}} 60 [[Magic logs]] (noted)<br>{{plinkp|Redwood logs}} 60 [[Redwood logs]] (noted)
+|column2=None
+|column3=None
+|column4={{Members|yes}}
+}}
+{{StoreLine
+|name=Golden pheasant egg
+|sell=75000
+|buy=N/A
+|stock=inf
+|gemw=no
+|column1=None
+|column2=None
+|column3=None
+|column4={{Members|yes}}
+}}
+{{StoreLine
+|name=Fox whistle
+|sell=75000
+|buy=N/A
+|stock=inf
+|gemw=no
+|column1=None
+|column2=None
+|column3=None
+|column4={{Members|yes}}
+}}
+{{StoreTableBottom}}
+
+==Dialogue==
+{{Hastranscript|npc}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 23 July 2025
+|update = Varlamore: The Final Dawn Out Now
+|change = 
+*The "Shop" option has been renamed to "Trade".
+*A friendly forester has been added just outside [[Nemus Retreat]] in [[Varlamore]].
+}}
+{{Subject changes
+|date = 5 February 2025
+|update = Royal Titans
+|change = The [[Golden Pheasant Egg]] and [[Fox Whistle]] can now be purchased from the [[Forestry Shop]] for 75,000 [[Anima-infused bark]] a piece.
+}}
+{{Subject changes
+|date = 12 July 2023
+|update = Forestry: Part One - Further Changes
+|change = [[Ironman_Mode#Ultimate|Ultimate Ironman]] players may now deposit [[logs]] with the Friendly Forester for use in the [[Forestry Shop]].
+}}
+{{Subject changes footer}}
+
+{{Forestry}}
+{{Draynor Village}}
+{{Seers' Village}}
+{{Prifddinas}}
+{{Auburn Valley}}
+[[Category:Seated NPCs]]

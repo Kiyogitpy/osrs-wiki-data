@@ -1,0 +1,103 @@
+{{external|rs=Blood amulet of fury}}
+{{Infobox Item
+|name = Amulet of blood fury
+|image = [[File:Amulet of blood fury.png]]
+|release = [[4 June]] [[2020]]
+|update = Darkmeyer
+|members = Yes
+|quest = No
+|tradeable = No
+|equipable = Yes
+|stackable = No
+|noteable = No
+|options = Wear, Check, Revert
+|wornoptions = Check
+|destroy = ''This will turn it back into an Amulet of Fury. The Blood shard will be permanently lost.''
+|examine = A very powerful onyx amulet, imbued with blood magic.
+|value = 402000
+|weight = 0.020
+|id = 24780
+|leagueRegion = morytania
+}}
+[[File:Amulet of blood fury detail.png|left|120px]]
+The '''amulet of blood fury''' is an [[amulet of fury]] temporarily enhanced with a [[blood shard]], granting a passive chance for [[life leech]] on '''melee attacks only'''. The blood shard can be obtained as a rare drop from [[Vyrewatch Sentinel|vyrewatch sentinel]]s or [[Venator|venators]], or via pickpocketing [[vyre]]s.
+
+When killed by another player and the amulet of blood fury is not one of the items protected on death, the amulet is converted to a normal amulet of fury; the blood shard and any remaining charges are lost.
+
+==Combat stats==
+{{Infobox Bonuses
+|astab = +10
+|aslash = +10
+|acrush = +10
+|amagic = +10
+|arange = +10
+|dstab = +15
+|dslash = +15
+|dcrush = +15
+|dmagic = +15
+|drange = +15
+|str = +8
+|rstr = 0
+|mdmg = 0
+|prayer = +5
+|slot = neck
+|image = [[File:Amulet of blood fury equipped.png|130px]]
+|altimage = [[File:Amulet of blood fury equipped female.png|130px]]
+}}
+
+==Creation==
+[[File:Attaching kraken tentacle.gif|thumb|A player attaches a blood shard to an amulet of fury]] 
+{{Recipe
+|members = Yes
+|ticks = 4
+|mat1 = Amulet of fury
+|mat2 = Blood shard
+|output1 = Amulet of blood fury
+|output1cost = No
+}}
+
+==Passive effect== 
+When dealing melee damage, the amulet grants a passive 20% chance to heal 30% of the damage dealt on any hit. On average, players will heal for roughly 6% of the melee damage they deal. This can trigger independently from [[Guthan the Infested's equipment]] ability, and could potentially happen at the same time.{{CiteTwitter|author=Mod Ash|url=https://twitter.com/JagexAsh/status/1598365957466247168|date=1 December 2022|archiveurl=https://reldo.runescape.wiki/i/109172|archivedate=10 December 2022|quote=I think they can both trigger independently of each other, potentially at the same time.}}
+
+Once created, the amulet has 10,000 charges. Additional blood shards can be used to charge the amulet up to a maximum of 30,000 charges - each additional blood shard adds 10,000 charges. Players can configure the charges while the amulet is in their bank by right-clicking on Configure-Charges, as long as players have the required materials. A charge is depleted for every [[successful hit|successful]] melee hit regardless of whether the amulet's effect triggers. One charge currently costs {{NoCoins|{{GEP|Blood shard}}/10000}} coins. For weapons that hit multiple times per attack (such as [[scythe of vitur]]), it may consume multiple charges per swing. When it runs out of charges, the blood shard breaks, leaving the player with only the amulet of fury.
+
+Shard lifespan will greatly depend on the player's attack speed and accuracy. Assuming 100% accuracy:
+
+* With a 4 tick weapon (such as the [[abyssal whip]] or [[Ghrazi rapier]]), one shard will last for 6.7 hours of sustained combat before depleting ({{NoCoins|{{#expr:floor({{GEP|Blood shard}}/6.7)}}}} per hour).
+* With a 5 tick weapon (such as the [[Osmumten's fang]] or [[noxious halberd]]), one shard will last 8.3 hours ({{NoCoins|{{#expr:floor({{GEP|Blood shard}}/8.37)}}}} per hour).
+* With a 5 tick weapon hitting three times (such as the [[Scythe of vitur]]), one shard will last 2.8 hours ({{NoCoins|{{#expr:floor({{GEP|Blood shard}}/2.87)}}}} per hour).
+
+The total health that a fully charged amulet will heal is approximately the player's maximum hit multiplied by 300: for example, with a setup with a maximum hit of 50, the amulet will heal 15,000 hit points on average before breaking. This is equivalent to 750 [[Shark|sharks]] which would cost {{NoCoins|{{GEP|Shark}}*750}}.
+
+==Used in recommended equipment==
+{{Used in recommended equipment|Amulet of blood fury}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 5 March 2025
+|update = Game Jam: Charges QoL
+|change = The Amulet of blood fury supports a bank item option for changing charges.
+}}
+{{Subject changes
+|date = 30 September 2020
+|update = Last Poll 72 Updates
+|change = The amulet of blood fury no longer stretches while performing certain emotes.
+}}
+{{Subject changes
+|date = 2 September 2020
+|update = Costume Room Rework
+|poll = Old School Content Poll 72: Costume Rooms & Skilling
+|change = The amulet of blood fury's chance to heal and amount healed has been increased from 10% for both to 20% and 30% respectively.
+}}
+{{Subject changes footer}}
+
+==References==
+{{Reflist}}
+
+{{Onyx}}
+{{Amulets}}
+
+{{Upgraded equipment}}
+[[Category:Items with charges]]
+[[Category:Upgraded equipment]]

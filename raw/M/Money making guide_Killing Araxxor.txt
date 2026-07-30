@@ -1,0 +1,170 @@
+{{Mmgtable
+|Activity = Killing [[Araxxor]]
+|Image = [[File:Fighting Araxxor.png|300px]]
+|Skill =
+* {{SCP|Attack|80+}}, {{SCP|Strength|90+}}, {{SCP|Ranged|86+}} recommended
+* {{SCP|Magic|80+}} recommended for [[Resurrection spells|thralls]] and [[Death charge]]
+* {{SCP|Prayer|70+}} recommended for [[Piety]]
+* {{SCP|Slayer|92+}} to receive [[Araxyte]] slayer tasks.
+* {{SCP|Smithing|72}}, {{SCP|Crafting|86}} to create the [[Noxious halberd]] and [[Amulet of rancour]]
+|Item =
+* Melee: [[Scythe of Vitur]] (set to crush),<br/>[[Slayer helmet (i)]], [[Amulet of rancour]], [[Inquisitor's hauberk]], [[Inquisitor's plateskirt]],<br/>[[Ultor ring]] or [[Berserker ring (i)]], [[Primordial boots]], [[Fire cape]] or [[Infernal cape]], [[Ferocious gloves]] or [[Barrows gloves]]
+* Ranged: [[Heavy ballista]] with [[Dragon javelin]]s
+* Other: [[Rune pouch]] containing runes for [[Resurrection spells|thralls]] and [[Death charge]] (1 extra inventory slot is required)
+* Special attack: [[Burning claws]] or [[Dragon claws]] or [[Elder maul]] or [[Voidwaker]]
+* '''For recommended equipment and recommended inventory, see this page:'''
+* [[Araxxor/Strategies#Equipment|Araxxor/Strategies]]
+|Quest =
+* Completion of [[Priest in Peril]] for access to [[Morytania]]
+|Intensity = High
+|Other = 
+* Food & Potions: [[Divine super combat potion]]s, [[Divine ranging potion]]s, [[Super restore]]s or [[Prayer potion]]s,<br/> [[Anglerfish]], [[Extended anti-venom+]]
+|Other Benefits = Varies {{SCP|Combat}} {{SCP|Slayer}}
+|isperkill = y
+|kph = 35
+|Input1 = Scythe of vitur
+|Input1num = 27
+|Input1value = {{GEP|Vial of blood|1/100}} + {{GEP|Blood rune|2}}
+|Input1note = (Charges)
+|Input2 = {{Cheap food}}
+|Input2num = 2
+|Input3 = Divine super combat potion(4)
+|Input3num = 0.08571
+|Input4 = Divine ranging potion(4)
+|Input4num = 0.08571
+|Input5 = Extended anti-venom+(4)
+|Input5num = 0.072916 
+|Input6= Super restore(4)
+|Input6num = 0.8571
+|Input7 = Dragon javelin
+|Input7num = 2
+|Input8 = Resurrect Greater Zombie
+|Input8num = 45
+|Input8value = {{GEP|Fire rune|10}} + {{GEP|Blood rune|5}} + {{GEP|Cosmic rune}}
+|Input8isph = y
+|Input9 = Death Charge
+|Input9value = {{GEP|Death rune}} + {{GEP|Blood rune}} + {{GEP|Soul rune}}
+
+
+|Output1 = Araxyte fang
+|Output1num = {{#expr:1*(1/600)}}
+|Output1value = {{#expr:{{GEP|Amulet of rancour}} - {{GEP|Amulet of torture}} }}
+|Output2 = Noxious blade
+|Output2num = {{#expr:1*(1/600)}}
+|Output2value = {{#expr:{{GEP|Noxious halberd}} /3 }}
+|Output3 = Noxious point
+|Output3num = {{#expr:1*(1/600)}}
+|Output3value = {{#expr:{{GEP|Noxious halberd}} /3 }}
+|Output4 = Noxious pommel
+|Output4num = {{#expr:1*(1/600)}}
+|Output4value = {{#expr:{{GEP|Noxious halberd}} /3 }}
+|Output5 = Araxyte venom sac
+|Output5num = {{#expr:(1*(1/16)) + (6*(5/115)) + (12*(2/115)) }}
+|Output6 = Spider cave teleport
+|Output6num = {{#expr:(3*(8/115)) }}
+|Output7 = Super combat potion(1)
+|Output7num = {{#expr:(1*(1/16)) }}
+|Output8 = Prayer potion(4)
+|Output8num = {{#expr:(1*(1/8)) }}
+|Output9 = Shark
+|Output9num = {{#expr:(2.5*(1/16)) }}
+|Output10 = Wild pie
+|Output10num = {{#expr:(2.5*(1/16)) }}
+|Output11 = Rune platelegs
+|Output11num = {{#expr:(2*(8/115)) }}
+|Output12 = Rune kiteshield
+|Output12num = {{#expr:(2*(8/115)) }}
+|Output13 = Dragon mace
+|Output13num = {{#expr:(2*(6/115)) }}
+|Output14 = Rune 2h sword
+|Output14num = {{#expr:(5*(1/115)) }}
+|Output15 = Dragon platelegs
+|Output15num = {{#expr:(2*(1/115)) }}
+|Output16 = Death rune
+|Output16num = {{#expr:(250*(5/115)) }}
+|Output17 = Nature rune
+|Output17num = {{#expr:(80*(2/115)) }}
+|Output18 = Mud rune
+|Output18num = {{#expr:(100*(1/115)) }}
+|Output19 = Blood rune
+|Output19num = {{#expr:(180*(1/115)) }}
+|Output20 = Yew seed
+|Output20num = {{#expr:((1*(4/115))+(1*(1/115)*(18/250))) }}
+|Output21 = Toadflax seed
+|Output21num = {{#expr:(4*(3/115)) }}
+|Output22 = Ranarr seed
+|Output22num = {{#expr:((3*(1/115))+(3*(1/115)*(30/250))) }}
+|Output23 = Snapdragon seed
+|Output23num = {{#expr:((3*(1/115))+(3*(1/115)*(28/250))) }}
+|Output24 = Magic seed
+|Output24num = {{#expr:((2*(1/115))+(1*(1/115)*(11/250))) }}
+|Output25 = Torstol seed
+|Output25num = {{#expr:(1*(1/115)*(22/250)) }}
+|Output26 = Watermelon seed
+|Output26num = {{#expr:(15*(1/115)*(21/250)) }}
+|Output27 = Willow seed
+|Output27num = {{#expr:(1*(1/115)*(20/250)) }}
+|Output28 = Mahogany seed
+|Output28num = {{#expr:(1*(1/115)*(18/250)) }}
+|Output29 = Maple seed
+|Output29num = {{#expr:(1*(1/115)*(18/250)) }}
+|Output30 = Teak seed
+|Output30num = {{#expr:(1*(1/115)*(18/250)) }}
+|Output31 = Papaya tree seed
+|Output31num = {{#expr:(1*(1/115)*(14/250)) }}
+|Output32 = Palm tree seed
+|Output32num = {{#expr:(1*(1/115)*(10/250)) }}
+|Output33 = Dragonfruit tree seed
+|Output33num = {{#expr:(1*(1/115)*(6/250)) }}
+|Output34 = Celastrus seed
+|Output34num = {{#expr:(1*(1/115)*(4/250)) }}
+|Output35 = Redwood tree seed
+|Output35num = {{#expr:(1*(1/115)*(4/250)) }}
+|Output36 = Spirit seed
+|Output36num = {{#expr:1*(1/115)*(8/250) }}
+|Output36value = {{SeedPackValue|5|spiritseed=Yes|hespori=No}}
+|Output37= Earth orb
+|Output37num = {{#expr:(45*(6/115)) }}
+|Output38 = Coal
+|Output38num = {{#expr:(120*(4/115)) }}
+|Output39 = Adamantite ore
+|Output39num = {{#expr:(85*(4/115)) }}
+|Output40 = Raw shark
+|Output40num = {{#expr:(21*(4/115)) + (100*(1/115))}}
+|Output41 = Mort myre fungus
+|Output41num = {{#expr:(24*(4/115)) }}
+|Output42 = Yew logs
+|Output42num = {{#expr:(70*(3/115)) }}
+|Output43 = Runite ore
+|Output43num = {{#expr:(12*(2/115)) }}
+|Output44 = Red spiders' eggs
+|Output44num = {{#expr:(40*(2/115)) }}
+|Output45 = Raw monkfish
+|Output45num = {{#expr:(120*(1/115)) }}
+|Output46 = Pure essence
+|Output46num = {{#expr:(1200*(1/115)) }}
+|Output47 = Antidote++(3)
+|Output47num = {{#expr:(6*(4/115)) }}
+|Output48 = Wine of zamorak
+|Output48num = {{#expr:(8*(3/115)) }}
+|Output49 = Bark
+|Output49num = {{#expr:(15*(1/115)) }}
+|Output50 = Rare drop table
+|Output50num = {{#expr:(1*(1/115)) }}
+|Output50value = {{RDTValue}}
+|Location = [[Morytania Spider Cave]]
+|Category = Combat/High
+|Members = Yes
+|Details = 
+'''The profit rate assumes {{#var:kph}} kills per hour. Depending on luck and kill speed, your personal profit per hour may vary. The player can opt to bring an [[Amulet of blood fury]] to help heal up from the residual chip-damage taken, however this will greatly eat into your profits especially when used alongside the [[Scythe of Vitur]].
+
+'''Warning:''' In order to make the actual profit listed in this guide, the player '''must''' have 86 [[Crafting]] and 72 [[Smithing]], as all of Araxxor's drops are untradeable in their initial form. Only the fully crafted item is tradeable, and without these requirements, the expected profit will be significantly lower.
+
+[[Araxxor]] is located within the [[Morytania Spider Cave]]. He has his own room, which places the player inside an instance when entered. After a brief period, Araxxor will descend from the ceiling and begin the fight with the player. Upon being defeated, the player can loot his corpse to obtain a loot roll or choose to destroy it for no loot, but double the chance of receiving the [[Nid]] pet. The player will still roll for [[Clue scroll]]s if the corpse is destroyed though.
+
+[[Araxxor]] can also be killed starting from level 87 [[Slayer]] if on a [[Slayer_task/Spiders|Spider slayer task]] and using [[Wild pie]]s, although you will not be able to kill very many per task.
+
+For recommended equipment and recommended inventory, see this page: [[Araxxor/Strategies#Equipment|Araxxor/Strategies]]
+}}
+{{Money making}}
+[[Category:MMG/Combat]]

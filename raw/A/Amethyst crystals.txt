@@ -1,0 +1,122 @@
+{{Infobox Scenery
+|version1 = Amethyst crystals
+|version2 = Empty
+|name1 = Amethyst crystals
+|name2 = Empty wall
+|image1 = [[File:Amethyst crystals.png|250px]]
+|image2 = [[File:Empty wall.png|250px]]
+|release = [[22 June]] [[2017]]
+|update = Mining Guild Expansion
+|members = Yes
+|quest = No
+|location = [[Mining Guild]]
+|options = Mine
+|examine1 = This wall is densely packed with crystals.
+|examine2 = There's nothing here.
+|map = No
+|id1 = 11388,11389
+|id2 = 11393
+}}
+'''Amethyst crystals''' are the highest level rock in ''[[Old School RuneScape]]'', requiring 92 [[Mining]] to mine. They are located exclusively in the [[Mining Guild]] with two areas to mine them from; the area directly west of the bank chest requires completion of the elite [[Falador Diary]] (and having spoken to [[Belona]] for permission), while the area further south-east has no additional requirements to mine. 
+
+When successfully mined by a player, they receive an [[amethyst]], which yields 240 Mining [[experience]]. Each amethyst crystal can be mined 2-3 times before fully depleting. After being mined, amethyst takes 75 seconds to [[respawn]].
+
+Wearing [[expert mining gloves]] allows the player to mine one additional amethyst before the geode depletes. Wearing any other mining gloves does ''not'' affect its chance to deplete.
+
+==Locations==
+{{ObjectTableHead}}
+{{ObjectLocLine
+|name = Crystal
+|location = [[Mining Guild]]
+|members = Yes
+|mapID = -1
+|x:3009,y:9727|x:3002,y:9724|x:3004,y:9721|x:3005,y:9721|x:3006,y:9720|x:3006,y:9719|x:3009,y:9718|x:3011,y:9714|x:3012,y:9712|x:3005,y:9711|x:3008,y:9711|x:3005,y:9710|x:3012,y:9710|x:3002,y:9709|x:3007,y:9709|x:3002,y:9708|x:3011,y:9708|x:3028,y:9707|x:3009,y:9706|x:3018,y:9706|x:3029,y:9704|x:3017,y:9703|x:3026,y:9703|x:3017,y:9701|x:3023,y:9701|x:3025,y:9701|x:3029,y:9701|x:3020,y:9699|x:3024,y:9698|x:3025,y:9698
+|x:3006,y:9727|x:3010,y:9727|x:3004,y:9726|x:3002,y:9723|x:3011,y:9722|x:3010,y:9720|x:3010,y:9716|x:3002,y:9714|x:3002,y:9713|x:3007,y:9713|x:3008,y:9712|x:3001,y:9711|x:3012,y:9711|x:3008,y:9710|x:3006,y:9709|x:3028,y:9706|x:3005,y:9705|x:3006,y:9705|x:3007,y:9705|x:3017,y:9704|x:3026,y:9704|x:3020,y:9703|x:3029,y:9703|x:3017,y:9702|x:3026,y:9702|x:3029,y:9702|x:3022,y:9701|x:3024,y:9701|x:3019,y:9699|x:3021,y:9699|x:3023,y:9698|x:3026,y:9698
+|mtype = pin
+|leagueRegion = Asgarnia
+}}
+{{ObjectTableBottom}}
+
+==Mining info==
+{{Mining info
+|name = Amethyst Crystals
+|level = 92
+|xp = 240
+|tool = [[Pickaxe]]
+|time = 75 seconds (1:15)
+}}
+
+===Pre roll drops===
+{{MiningPreGemDropTable}}
+
+===Main drops===
+The probability for a player to receive some [[amethyst]] drop depends on the player's mining level. The rock will deplete after 2-3 amethysts are mined, unless affected by the effect of [[Expert mining gloves|expert mining gloves]] which will then deplete after 3-4.
+
+{{DropsTableHead}}
+{{DropsLineSkill|name=Amethyst|quantity=1|rarity=Always|skill=Mining}}
+{{DropsTableBottom}}
+
+The chance of successfully mining an amethyst crystal varies from around 3.5% at level 92, scaling up to about 4.3% at level 99.{{CiteTwitter|author=Mod Ash|url=https://twitter.com/JagexAsh/status/1573018219920646145|date=22 September 2022|archiveurl=https://reldo.runescape.wiki/i/102431|archivedate=22 September 2022|quote=-7% at level 1 (if that were allowed), +4% at level 99. Interpolate linearly between those for your visible stat.}} Bear in mind only invisible boosts provide improvements over level 99.
+
+{{Skilling success chart|label=Amethyst crystal mining chance|showbefore=no
+|label1=Amethyst crystal|low1=-18|high1=10|highLevel=110|req1=92|color1=#b57a9b|image1=Amethyst.png
+}}
+
+===Conditional drops===
+The following table shows items that can be received in addition to the main resource.
+
+A player's actual chances of receiving the pet are <math>\frac{1}{46350-(Lvl*25)}</math>, where <math display="inline">Lvl</math> is the player's Mining level.
+
+The drop rates for [[clue geodes]] vary with mining level, and can be found using the [[Calculator:Mining/Clue geodes|calculator]].
+
+{{DropsTableHead}}
+{{DropsLineSkill|name=Clue geode (beginner)|quantity=1|rarity=Uncommon|skill=Mining}}
+{{DropsLineSkill|name=Clue geode (easy)|quantity=1|rarity=Rare|skill=Mining}}
+{{DropsLineSkill|name=Clue geode (medium)|quantity=1|rarity=Rare|skill=Mining}}
+{{DropsLineSkill|name=Clue geode (hard)|quantity=1|rarity=Rare|skill=Mining}}
+{{DropsLineSkill|name=Clue geode (elite)|quantity=1|rarity=Very rare|skill=Mining}}
+{{DropsLineSkill|name=Unidentified minerals|quantity=1|rarity=1/20|raritynotes={{CiteForum|author=Mod Ed|url=http://services.runescape.com/m=forum/forums.ws?380,381,397,65924240,goto,4|title=Mining Guild Expansion|archiveurl=https://reldo.runescape.wiki/i/106356|archivedate=15:02, 20 May 2021 (UTC)|forum=Old School Announcements|postdate=22 June 2017}}|skill=Mining}}
+{{DropsLineSkill|name=Rock golem|quantity=1|rarity=1/44000|approx=yes|raritynotes={{CiteTwitter|author=Mod Ed|url=https://twitter.com/JagexEd/status/877802987200139264|date=22 June 2017|archiveurl=https://reldo.runescape.wiki/i/102277|archivedate=26 May 2020|quote=Mining Amethyst will offer a chance to obtain the Mining Skillpet. The chance of this is 1/x where x = 46350 - (Base Mining Level * 25).}}|skill=Mining}}
+{{DropsTableBottom}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 15 May 2024
+|update = Further Project Rebalance (Skilling) & Varlamore Changes
+|change = A sound now plays when amethyst crystals fully deplete.
+}}
+{{Subject changes
+|date = 8 May 2024
+|update = Project Rebalance: Skilling & Poll 81 MTA Changes
+|change = Amethyst veins can now give players 2-3 [[amethyst]] before depleting.
+}}
+{{Subject changes
+|date = 15 March 2023
+|update = The Last of Poll 78
+|poll= New Skill: Community Consultation and Poll 78
+|change = * The object has been renamed from "Crystals" to "Amethyst crystals".
+* The "Prospect" option was removed.
+}}
+{{Subject changes
+|date = 7 December 2022
+|update = Quest Speedrunning: Batch 3 & More
+|poll = Old School Content Poll 77: Quality of Life
+|change = The random tick delay after mining amethyst has been removed.
+}}
+{{Subject changes
+|date = 3 November 2021
+|update = Android Beta Signup & Small QoL Changes
+|poll = 
+|change = The permanently empty amethyst vein in the [[Mining Guild]] has been replaced with a blank wall.
+}}
+{{Subject changes footer}}
+
+==Trivia==
+*Amethyst crystals are the only 'rock' in the game that can always have a chance at acquiring [[unidentified minerals]], since they are unique to the Mining Guild.
+*Unlike other rocks that have mining glove interactions, amethyst crystals, [[runite rocks]], and [[sandstone rocks]] are only affected by one set of [[Mining gloves (disambiguation)|mining gloves]] - the [[Expert mining gloves|expert gloves]]. All other rocks that have mining glove interactions are affected by both the expert gloves and one or  both of the standard [[mining gloves]] and the [[superior mining gloves]], depending on ore type.
+
+==References==
+{{Reflist}}
+
+{{Mining}}

@@ -1,0 +1,103 @@
+{{Infobox Item
+|defver = 2
+|version1 = Uncharged
+|version2 = Charged
+|name1 = Lithic sceptre (uncharged)
+|name2 = Lithic sceptre
+|image1 = [[File:Lithic sceptre (uncharged).png]]
+|image2 = [[File:Lithic sceptre.png]]
+|release = [[15 April]] [[2026]]
+|update = Leagues VI: Demonic Pacts - Launches Today!
+|members = Yes
+|quest = No
+|tradeable = No
+|bankable = Yes
+|equipable = Yes
+|stackable = No
+|noteable = No
+|options1 = Wield, Charge, Drop
+|options2 = Wield, Check, Uncharge, Drop
+|examine1 = A powerful staff that can shatter enemies, when charged.
+|examine2 = A powerful staff that can shatter enemies.
+|value = 75000
+|weight = 2.000
+|id1 = 33257
+|id2 = 33255
+|leagueRegion = Morytania
+}}
+{{Synced switch
+|version1 = [[File:Lithic sceptre (uncharged) detail.png|130px|left]]
+|version2 = [[File:Lithic sceptre detail.png|130px|left]]
+}}
+The '''lithic sceptre''' is a one-handed magic [[powered staff|powered sceptre]] that can be obtained from the [[Echo Grotesque Guardians]] in the [[Demonic Pacts League]]. It is charged with 1 [[body rune]] and 3 [[earth runes]] per charge, holding up to 10,000 charges when fully charged.
+
+Every time the player attacks with the sceptre, they will gain a "Shatter stack", which can be stacked up to 14. One Shatter stack will be lost every ~30s when out of combat, regardless of if it is equipped or not. Shatter stacks are also lost upon teleporting or entering an instance.
+
+[[File:Lithic sceptre attack.webm|thumb|300px|A player using the lithic sceptre's built in spell.]]
+
+==Combat stats==
+{{Infobox Bonuses
+|version1 = Uncharged
+|version2 = Charged
+|astab = 0
+|aslash = 0
+|acrush = 0
+|amagic = 25
+|arange = 0
+|dstab = 10
+|dslash = 10
+|dcrush = 10
+|dmagic = 20
+|drange = 0
+|str = 0
+|rstr = 0
+|mdmg = 0
+|prayer = 0
+|slot = weapon
+|speed = 4
+|attackrange = 7
+|combatstyle = Powered Staff
+|image = [[File:Lithic sceptre equipped male.png|150px]]
+|altimage = [[File:Lithic sceptre equipped female.png|150px]]
+}}
+
+{{CombatStyles|Powered Staff|speed=4|attackrange=7}}
+
+==Maximum hit==
+The following formula may be used to describe the maximum hit of the lithic sceptre:
+
+<math>\begin{align}
+ \text{Max Hit} &= \max \left(10, \lfloor \frac{\text{MagicLevel}}{3} \rfloor - 10\right)\\
+\end{align}</math>
+===Calculator===
+{{Magic damage calculator|Lithic sceptre}}
+
+==Special attack==
+The lithic sceptre has a [[special attack]], ''Explosive Shatter'', which consumes 5 shatter stacks and does not require special attack energy. ''Explosive Shatter'' deals 150% of the player's max hit as magic damage and up to 75% as [[typeless damage]] to 12 enemies within 3 tiles. The typeless damage from the special attack is still considered a powered staff attack and will work with the effect of the [[crystal blessing]].
+
+Equipping the lithic sceptre replaces the special attack interface with a unique graphic ([[File:Shatter Stack.png|link=]]) that indicates the Shatter stack resource, however the player's special attack energy continues to regenerate in the background normally.
+
+<gallery widths=300px heights=200px>
+Shatter (Normal).gif|A player performing the lithic sceptre's special attack, ''Explosive Shatter''.
+Shatter (Kill).gif|An additional lightning strike animation plays when the special attack kills the targeted monster.
+Explosive Shatter.webm|The shatter hitting an icefiend 3 tiles away.
+</gallery>
+
+==Transcript==
+{{Hastranscript|item}}
+
+==Item sources==
+{{Drop sources|Lithic sceptre}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 6 May 2026
+|update = Further Leagues VI Changes
+|change =
+* The lithic sceptre no longer loses charges upon using the [[Flask of fervour (item)|flask of fervour]].
+* The lithic sceptre now correctly requires 5 shatter stacks and is no longer blocked by Tombs of Amascut's "Overly Draining" invocation.
+}}
+{{Subject changes footer}}
+
+{{Demonic Pacts League}}

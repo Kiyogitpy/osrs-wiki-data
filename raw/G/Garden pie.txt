@@ -1,0 +1,84 @@
+{{External|rs}}
+{{Infobox Item
+|version1 = Full
+|version2 = Half
+|name1 = Garden pie
+|name2 = Half a garden pie
+|image1 = [[File:Garden pie.png]]
+|image2 = [[File:Half a garden pie.png]]
+|release = [[20 February]] [[2006]]
+|update = Updates, updates and more updates...
+|members = Yes
+|quest = No
+|tradeable = Yes
+|equipable = No
+|stackable = No
+|noteable = Yes
+|edible = Yes
+|options = Eat, Drop
+|examine = What I wouldn't give for a good steak about now...
+|value1 = 24
+|value2 = 12
+|weight = 0.001
+|exchange1 = Yes
+|exchange2 = No
+|id1 = 7178
+|id2 = 7180
+}}
+{{Synced switch
+|version1 = [[File:Garden pie detail.png|left|180px]]
+|version2 = [[File:Half a garden pie detail.png|left|180px]]
+}}
+'''Garden pie''' is a type of [[pie]] that restores 12 [[Hitpoints]] in total, 2 bites each healing for 6. It also [[Temporary skill boost|temporarily boosts]] [[Farming]] by 3. A pie dish will remain after both bites are consumed. 
+
+It can be created by baking a [[raw garden pie]] on a [[cooking range]], requiring level 34 [[Cooking]] and granting 138 experience when successful. When cooking there is a chance to fail, resulting in [[burnt pie]]. The [[burn rate]] decreases as the player's [[Cooking]] level increases, and it will stop burning entirely at Cooking level 68. Alternatively, casting the [[Bake Pie]] spell from the [[lunar spellbook]] will always create a pie without burning it.
+
+Garden pie is a possible task from [[Romily Weaklax]] in the [[Cooks' Guild]].
+
+==Creation==
+{{Recipe
+|skill1 = Cooking
+|skill1lvl = 34
+|skill1boostable = Yes
+|skill1exp = 138
+|members = Yes
+|ticks = 1
+|ticksnote = The ticks increase to 4 when using the Make-X functionality.
+|facilities = Cooking range
+|mat1 = Raw garden pie
+|output1 = Garden pie
+}}
+
+{{Instructions
+|step1 = Use a [[pastry dough]] on a [[pie dish]] to make a [[pie shell]]
+|step2 = Use a [[tomato]] on the pie shell to make a [[part garden pie (tomato)]]
+|step3 = Use an [[onion]] on the part garden pie (tomato) to make a [[part garden pie (onion)]]
+|step4 = Use a [[cabbage]] on the part garden pie (onion) to make a [[raw garden pie]]
+|step5 = Cook the raw garden pie on a [[range]] to finish a garden pie
+}}
+
+===Cooking chance===
+{{Skilling success chart|label=Garden pie cooking chance
+|label1=Range|low1=48|high1=352|req1=34|color1=saddlebrown|image1=Garden pie.png
+|label2=Hosidius +5%|low2=60|high2=364|req2=34|color2=red|image2=Garden pie.png
+|label3=Hosidius +10%|low3=73|high3=377|req3=79|color3=blue|image3=Garden pie.png
+}}
+
+==Item sources==
+{{Drop sources|Garden pie}}
+
+===Shop locations===
+{{Store locations list|Garden pie}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 26 February 2015
+|update = The Grand Exchange
+|change = The half eaten version was made untradeable on the [[Trading Post]]/[[Grand Exchange]].
+}}
+{{Subject changes footer}}
+
+{{Pies}}
+[[Category:Temporary skill boost]]
+[[Category:Farming boosting items]]

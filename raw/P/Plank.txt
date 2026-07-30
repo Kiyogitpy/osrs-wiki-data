@@ -1,0 +1,208 @@
+{{External|rs|rsc}}
+{{otheruses|the construction material}}
+{{Infobox Item
+|name = Plank
+|image = [[File:Plank.png]]
+|release = [[13 August]] [[2001]]
+|update = Wilderness system online
+|members = No
+|quest = No
+|tradeable = Yes
+|equipable = No
+|stackable = No
+|noteable = Yes
+|options = Drop
+|examine = A plank of wood!
+|value = 1
+|weight = 0.800
+|respawn = 100
+|exchange = Yes
+|id = 960
+}}
+[[File:Plank detail.png|left|130px]]
+A '''plank''' is a common [[Construction]] item and is used in several [[quests]]. Made from normal [[logs]], it is the lowest-level type of [[planks|plank]]. Each plank used while training Construction yields 29 [[experience]]. They are also used to repair [[fishing crane]]s, which yields [[Crafting]] and [[Construction]] [[experience]] equal to 4 times the player's current level.
+
+==Creation==
+===Sawmill===
+<tabber>
+Sawmill=
+{{Recipe
+|members = Yes
+|ticks = 1
+|facilities = Sawmill
+|mat1 = Logs
+|mat2 = Coins
+|mat2quantity = 100
+|mat2cost = 1
+|output1 = Plank
+|output1subtxt = Sawmill
+}}
+|-|
+Sawmill + Sawmill coupon=
+{{Recipe
+|members = Yes
+|ticks = 1
+|facilities = Sawmill
+|mat1 = Logs
+|mat2 = Sawmill coupon (wood plank)
+|output1 = Plank
+|output1subtxt = Sawmill + Sawmill coupon
+}}
+|-|
+Sawmill + Sawmill voucher=
+{{Recipe
+|members = Yes
+|ticks = 1
+|facilities = Sawmill
+|mat1 = Logs
+|mat2 = Coins
+|mat3 = Sawmill voucher
+|mat2quantity = 100
+|mat2cost = 1
+|output1 = Plank
+|output1quantity = 2
+|output1subtxt = Sawmill + Sawmill voucher
+}}
+</tabber>
+
+===Plank Make===
+<tabber>
+Plank Make=
+{{Recipe
+|skill1 = Magic
+|skill1lvl = 86
+|skill1boostable = Yes
+|skill1exp = 90
+|notes = {{SCP|Quest}} Completion of [[Dream Mentor]]
+|members = Yes
+|ticks = 5
+|ticksnote = Manual casting is 3 ticks, auto-casting is 5 ticks
+|mat1 = Logs
+|mat2 = Coins
+|mat2quantity = 70
+|mat2cost = 1
+|mat3 = Nature rune
+|mat4 = Astral rune
+|mat4quantity = 2
+|mat5 = Earth rune
+|mat5quantity = 15
+|output1 = Plank
+|output1subtxt = Plank Make
+}}
+|-|
+Plank Make + Sawmill voucher=
+{{Recipe
+|skill1 = Magic
+|skill1lvl = 86
+|skill1boostable = Yes
+|skill1exp = 90
+|notes = {{SCP|Quest}} Completion of [[Dream Mentor]]
+|members = Yes
+|ticks = 5
+|ticksnote = Manual casting is 3 ticks, auto-casting is 6 ticks
+|mat1 = Logs
+|mat2 = Coins
+|mat2quantity = 70
+|mat2cost = 1
+|mat3 = Nature rune
+|mat4 = Astral rune
+|mat4quantity = 2
+|mat5 = Earth rune
+|mat5quantity = 15
+|mat6 = Sawmill voucher
+|output1 = Plank
+|output1quantity = 2
+|output1subtxt = Plank Make + Sawmill voucher
+}}
+</tabber>
+
+==Money making==
+{{Mmgsection|Collecting planks}}
+
+==Uses==
+===Quests===
+*[[Dragon Slayer I]]: 3 × planks to repair the Lady Lumbridge
+*[[Monk's Friend]]: 1 × plank (alternatively [[logs]])
+*[[Underground Pass]]: 1 × plank
+*[[Observatory Quest]]: 3 × planks
+*[[Horror from the Deep]]: 2 × planks
+*[[In Search of the Myreque]]: 6 × planks to repair rope bridge
+*[[Mountain Daughter]]: 1 × plank
+*[[In Aid of the Myreque]]: 11 × planks
+*[[Royal Trouble]]: 1 × plank
+*[[Darkness of Hallowvale]]: 2 × planks
+*[[Cold War]]: 1 × plank to make [[clockwork suit]]
+*[[The Great Brain Robbery]]: 18 × planks
+*[[Getting Ahead]]: 2 × planks to make [[Mounted Head (Getting Ahead)|mounted head]]
+*[[Scrambled!]]: 2 × planks
+
+===Miniquests===
+*[[Daddy's Home]]: 10 × planks
+
+==Products==
+{{Uses material list|Plank}}
+
+==Item sources==
+{{Drop sources|Plank}}
+
+===Spawns===
+{{ItemSpawnTableHead}}
+{{ItemSpawnLine|name=Plank|location=[[Port Khazard]]|members=Yes|2648,3156|2651,3155|leagueRegion=Kandarin}}
+{{ItemSpawnLine|name=Plank|location=[[Barbarian Outpost]] - north of the agility course|members=Yes|2550,3575|2553,3576|2554,3575|2556,3573|leagueRegion=Kandarin}}
+{{ItemSpawnLine|name=Plank|location=[[Kebos Lowlands mine]]|members=Yes|1203,3652|1202,3649|leagueRegion=Kourend}}
+{{ItemSpawnLine|name=Plank|location=[[Ape Atoll]] - hut in south-western coast|members=Yes|2701,2717|2704,2718|leagueRegion=Kandarin}}
+{{ItemSpawnLine|name=Plank|location=[[Wilderness]] - [[Graveyard of Shadows]]|members=No|3148,3671|3154,3659|3154,3670|3171,3680|3182,3669|leagueRegion=Wilderness}}
+{{ItemSpawnLine|name=Plank|location=[[Fossil Island]] - [[Museum Camp]]|members=Yes|3734,3805|3730,3817|leagueRegion=Misthalin}}
+{{ItemSpawnLine|name=Plank|location=[[Entrana]] - near the [[Law Altar]] entrance|members=Yes|2846,3384|2848,3383|leagueRegion=Asgarnia}}
+{{ItemSpawnLine|name=Plank|location=[[Crandor]] - crashed ship at the south-eastern coast. 3 require [[Telekinetic Grab]].|members=No|2847,3232|2847,3238|2851,3239|2856,3231|2856,3236|leagueRegion=Karamja}}
+{{ItemSpawnLine|name=Plank|location=[[Wilderness]] - by [[Larran's small chest]]|members=No|3275,3664|3291,3652|leagueRegion=Wilderness}}
+{{ItemSpawnLine|name=Plank|location=[[Miscellania and Etceteria Dungeon]] - up the lift|members=Yes|mapID=-1|plane=1
+|2509,10290|leagueRegion=Fremennik}}
+{{ItemSpawnLine|name=Plank|location=[[Underground Pass (dungeon)|Underground Pass]] - first level|members=Yes|mapID=10163
+|2435,9726|leagueRegion=Tirannwn}}
+{{ItemSpawnLine|name=Plank|location=[[Isle of Souls]]|members=Yes|2265,2888|leagueRegion=Misthalin}}
+{{ItemSpawnLine|name=Plank|location=[[Necropolis]] - south-east of [[Sophanem]]|members=Yes|3323,2733|3312,2724|3352,2747|leagueRegion=Desert}}
+{{ItemSpawnLine|name=Plank|location=[[Ghorrock Dungeon]]|members=Yes|2915,10342|2922,10326|mapID=-1|leagueRegion=Fremennik}}
+{{ItemSpawnLine|name=Plank|location=[[Colossal Wyrm Remains]]|members=Yes|1636,2922|1640,2927|leagueRegion=Varlamore}}
+{{ItemSpawnLine|name=Plank|location=[[Civitas illa Fortis]]|members=Yes|1745,3181|leagueRegion=Varlamore}}
+{{ItemSpawnLine|name=Plank|location=[[Shipwreck Cove]]|members=Yes|1563,3316|1572,3321|1574,3317|1583,3315|1579,3305|1567,3309|leagueRegion=Varlamore}}
+{{ItemSpawnLine|name=Plank|location=[[Tlati Rainforest]]|members=Yes|1235,3074|1238,3076|leagueRegion=Varlamore}}
+{{ItemSpawnTableBottom}}
+
+===Shop locations===
+{{Store locations list|Plank}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 22 May 2006
+|update = Royal Trouble
+|change = The item was graphically updated.
+}}
+{{Subject changes
+|date = 13 July 2004
+|update = Nature Spirit Quest
+|change = The item was graphically updated.
+}}
+{{Subject changes footer}}
+
+===Gallery (historical)===
+{|style="text-align: center" cellpadding="15"
+|[[File:Plank detail (historical, v1).png|center|300x150px]]
+|[[File:Plank detail (historical, v2).png|center|300x150px]]
+|[[File:Plank detail.png|center|300x150px]]
+|-
+|[[File:Plank (historical, v1).png|center]]
+|[[File:Plank (historical, v2).png|center]]
+|[[File:Plank.png|center]]
+|-
+|29 March 2004 –<br/>13 July 2004
+|13 July 2004 –<br/>22 May 2006
+|22 May 2006 ⁠–<br/>present
+|}
+
+==Trivia==
+*Prior to an update where the [[Sawmill operator]] was made accessible in [[free-to-play]], plank spawns in the Wilderness and [[Elaborate lockbox|elaborate]] or [[ornate lockbox]]es in the [[Camdozaal Vault]] were the only sources of planks for free-to-play players prior to completing [[Dragon Slayer I]].
+*There are no uses for planks in [[free-to-play]] except for the [[Dragon Slayer I]] [[quest]].
+
+{{Construction items}}

@@ -1,0 +1,285 @@
+{{External|rs}}
+{{Infobox Item
+|version1 = Empty
+|version2 = Gypsum
+|version3 = Hardening
+|version4 = Impression
+|version5 = Tin
+|version6 = Copper
+|version7 = Tin and copper
+|version8 = Key
+|version9 = Strange
+|name = Tin
+|image1 = [[File:Tin (empty).png]]
+|image2 = [[File:Tin (gypsum).png]]
+|image3 = [[File:Tin (hardening).png]]
+|image4 = [[File:Tin (impression).png]]
+|image5 = [[File:Tin (tin).png]]
+|image6 = [[File:Tin (copper).png]]
+|image7 = [[File:Tin (tin and copper).png]]
+|image8 = [[File:Tin (key).png]]
+|image9 = [[File:Tin (strange).png]]
+|release = [[27 June]] [[2005]]
+|update = Recruitment Drive
+|members = Yes
+|quest = [[Recruitment Drive]]
+|tradeable = No
+|bankable = No
+|equipable = No
+|stackable = No
+|noteable = No
+|options = Drop
+|examine1 = I could probably pour something into this.
+|examine2 = A tin layered with some stuff from a vial.
+|examine3 = It's full of a white lumpy mixture that seems to be hardening.
+|examine4 = There is an impression of a key embedded in it.
+|examine5 = There is an impression of a key, filled with tin ore.
+|examine6 = There is an impression of a key, filled with copper ore.
+|examine7 = There is an impression of a key, filled with tin and copper ore.
+|examine8 = There is a bronze key surrounded by plaster in this tin.
+|examine9 = There is a strange concoction filling this tin.
+|value1 = 10
+|value2 = 20
+|value3 = 20
+|value4 = 20
+|value5 = 20
+|value6 = 20
+|value7 = 20
+|value8 = 20
+|value9 = 20
+|alchable = No
+|weight1 = 0.100
+|weight2 = 0.101
+|weight3 = 0.101
+|weight4 = 0.101
+|weight5 = 0.101
+|weight6 = 0.101
+|weight7 = 0.101
+|weight8 = 0.101
+|weight9 = 0.101
+|id1 = 5592
+|id2 = 5600
+|id3 = 5593
+|id4 = 5594
+|id5 = 5595
+|id6 = 5596
+|id7 = 5597
+|id8 = 5598
+|id9 = 5599
+}}
+{{Synced switch
+|version1 = [[File:Tin (empty) detail.png|left|150x150px]]
+|version2 = [[File:Tin (gypsum) detail.png|left|150x150px]]
+|version3 = [[File:Tin (hardening) detail.png|left|150x150px]]
+|version4 = [[File:Tin (impression) detail.png|left|150x150px]]
+|version5 = [[File:Tin (tin) detail.png|left|150x150px]]
+|version6 = [[File:Tin (copper) detail.png|left|150x150px]]
+|version7 = [[File:Tin (tin and copper) detail.png|left|150x150px]]
+|version8 = [[File:Tin (key) detail.png|left|150x150px]]
+|version9 = [[File:Tin (strange) detail.png|left|150x150px]]
+}}
+A '''Tin''' is a [[quest items|quest item]] used only in [[Recruitment Drive]]. It is found by searching a crate during [[Miss Cheevers]]'s trial.
+
+It is used as a mould to create the [[Bronze key (Recruitment Drive)|bronze key]] needed to escape the room.
+
+Duplicates can be [[drop trick]]ed by searching the crate to obtain another.
+
+{{clear|left}}
+{|class="wikitable"
+!Icon
+!Examine
+!Directions
+|-
+|[[File:Tin (empty).png]]
+|I could probably pour something into this.
+|Found on shelves.
+|-
+|[[File:Tin (gypsum).png]]
+|A tin layered with some stuff from a vial.
+|Use [[gypsum]] on the first tin.
+|-
+|[[File:Tin (hardening).png]]
+|It's full of a white lumpy mixture that seems to be hardening.
+|Use [[vial of liquid]] on second tin.
+|-
+|[[File:Tin (impression).png]]
+|There is an impression of a key embedded in it.
+|Use third tin on chained key.
+|-
+|[[File:Tin (tin).png]]
+|There is an impression of a key, filled with tin ore.
+|Use [[tin ore powder]] on fourth tin.
+|-
+|[[File:Tin (copper).png]]
+|There is an impression of a key, filled with copper ore.
+|Use [[cupric ore powder]] on fourth tin.
+|-
+|[[File:Tin (tin and copper).png]]
+|There is an impression of a key, filled with tin and copper ore.
+|Use [[cupric ore powder]] on fifth tin, or [[tin ore powder]] on sixth tin.
+|-
+|[[File:Tin (key).png]]
+|There is a bronze key surrounded by plaster in this tin.
+|Use seventh tin on bunsen burner. Use a [[Knife (Recruitment Drive)|knife]], [[Chisel (Recruitment Drive)|chisel]] or [[Bronze wire (Recruitment Drive)|bronze wire]] on it to get [[Bronze key (Recruitment Drive)|bronze key]].
+|-
+|[[File:Tin (strange).png]]
+|There is a strange concoction filling this tin.
+|Add any incorrect ingredients.
+|}
+
+==Creation==
+===Procedure===
+<tabber>
+Gypsum=
+{{Recipe
+|notes = {{SCP|Quest}} Partial completion of [[Recruitment Drive]]
+|members = Yes
+|ticks = 
+|mat1 = Tin (empty)
+|mat1cost = No
+|mat2 = Gypsum
+|mat2cost = No
+|output1 = Tin (gypsum)
+|output1cost = No
+|output2 = Vial
+}}
+|-|
+Hardening=
+{{Recipe
+|notes = {{SCP|Quest}} Partial completion of [[Recruitment Drive]]
+|members = Yes
+|ticks = 
+|mat1 = Tin (gypsum)
+|mat1cost = No
+|mat2 = Vial of liquid
+|mat2cost = No
+|output1 = Tin (hardening)
+|output1cost = No
+|output2 = Vial
+}}
+
+|-|
+Tin=
+{{Recipe
+|notes = {{SCP|Quest}} Partial completion of [[Recruitment Drive]]
+|members = Yes
+|ticks = 
+|mat1 = Tin (impression)
+|mat1cost = No
+|mat2 = Tin ore powder
+|mat2cost = No
+|output1 = Tin (tin)
+|output1cost = No
+|output2 = Vial
+}}
+|-|
+Copper=
+{{Recipe
+|notes = {{SCP|Quest}} Partial completion of [[Recruitment Drive]]
+|members = Yes
+|ticks = 
+|mat1 = Tin (impression)
+|mat1cost = No
+|mat2 = Cupric ore powder
+|mat2cost = No
+|output1 = Tin (copper)
+|output1cost = No
+|output2 = Vial
+}}
+|-|
+Tin and copper=
+{{Recipe
+|notes = {{SCP|Quest}} Partial completion of [[Recruitment Drive]]
+|members = Yes
+|ticks = 
+|mat1 = Tin (tin)
+|mat1cost = No
+|mat2 = Cupric ore powder
+|mat2cost = No
+|output1 = Tin (tin and copper)
+|output1cost = No
+|output2 = Vial
+}}
+|-|
+Copper and tin=
+{{Recipe
+|notes = {{SCP|Quest}} Partial completion of [[Recruitment Drive]]
+|members = Yes
+|ticks = 
+|mat1 = Tin (copper)
+|mat1cost = No
+|mat2 = Tin ore powder
+|mat2cost = No
+|output1 = Tin (tin and copper)
+|output1cost = No
+|output2 = Vial
+}}
+|-|
+Key=
+{{Recipe
+|notes = {{SCP|Quest}} Partial completion of [[Recruitment Drive]]
+|members = Yes
+|ticks = 
+|facilities = Bunsen burner
+|mat1 = Tin (tin and copper)
+|mat1cost = No
+|output1 = Tin (key)
+|output1cost = No
+}}
+</tabber>
+
+===Extraction===
+<tabber>
+Chisel=
+{{Recipe
+|notes = {{SCP|Quest}} Partial completion of [[Recruitment Drive]]
+|members = Yes
+|ticks = 
+|tools = Chisel (Recruitment Drive)
+|mat1 = Tin (key)
+|mat1cost = No
+|output1 = Tin (impression)
+|output1cost = No
+|output1subtxt = Chisel
+|output2 = Bronze key (Recruitment Drive)
+|output2txt = Bronze key
+|output2cost = No
+}}
+|-|
+Bronze wire=
+{{Recipe
+|notes = {{SCP|Quest}} Partial completion of [[Recruitment Drive]]
+|members = Yes
+|ticks = 
+|tools = Bronze wire (Recruitment Drive)
+|mat1 = Tin (key)
+|mat1cost = No
+|output1 = Tin (impression)
+|output1cost = No
+|output1subtxt = Bronze wire
+|output2 = Bronze key (Recruitment Drive)
+|output2txt = Bronze key
+|output2cost = No
+}}
+|-|
+Knife=
+{{Recipe
+|notes = {{SCP|Quest}} Partial completion of [[Recruitment Drive]]
+|members = Yes
+|ticks = 
+|tools = Knife (Recruitment Drive)
+|mat1 = Tin (key)
+|mat1cost = No
+|output1 = Tin (impression)
+|output1cost = No
+|output1subtxt = Knife
+|output2 = Bronze key (Recruitment Drive)
+|output2txt = Bronze key
+|output2cost = No
+}}
+</tabber>
+
+==Products==
+{{Uses material list|Tin (key)}}
+
+{{Recruitment Drive}}

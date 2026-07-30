@@ -1,0 +1,109 @@
+{{Confuse|Mercenary shipwreck}}
+{{Infobox Scenery
+|version1 = Shipwreck
+|version2 = Sunken
+|name = Merchant shipwreck
+|image1 = [[File:Merchant shipwreck.png|x300px]]
+|image2 = [[File:Merchant shipwreck (sunken).png|x300px]]
+|release = [[19 November]] [[2025]]
+|update = Sailing is OUT TODAY!
+|members = Yes
+|quest = No
+|location = Varies
+|options1 = Inspect
+|options2 = None
+|examine1 = Liquidation sale - all stock slightly water damaged.
+|examine2 = Sold out.
+|map = No
+|id1 = 60478
+|id2 = 60479
+|leagueRegion = No
+}}
+'''Merchant shipwrecks''' are a type of [[Shipwreck salvaging|salvageable shipwreck]] found at sea, requiring level 87 [[Sailing]] to salvage from with a [[salvaging hook]]. Merchant shipwrecks will yield [[opulent salvage]], granting 200 Sailing experience; these can then be sorted at a [[salvaging station]] (or the [[Salvaging station (facility)|boat facility]]), granting loot and an additional 95 Sailing experience.
+
+In a given area of shipwrecks, only a limited number are salvageable (typically 4 of the 6 shipwreck sites) while the remainders are sunken. When a player begins to salvage a merchant shipwreck, a timer of 4 minutes will start counting down, after which the shipwreck will sink; when this occurs, a game message will state {{Mes|You salvage all you can from the shipwreck before it is reclaimed by the sea.}} Shipwrecks may respawn at any time, even immediately after sinking. Because of the shipwreck's spawn mechanics, players may wish to salvage on one of the officially designated worlds so that the active shipwrecks cycle more often.
+
+If utilising a boat's salvaging station and intending to save salvaged herb seeds and grimy herbs, it is suggested to bring a [[seed box]] and [[herb sack]] respectively, to save inventory space while salvaging out at sea. If banking or storing the salvage in the cargo hold, which can be preferred by some players to sort it later without having to drop or store any loot, the closest port with a [[deposit box]] to a salvaging spot is at [[Aldarin]].
+
+==Locations==
+There are three locations in which Merchant Shipwrecks can be found — in the Southern Expanse south of the [[Isle of Serpents]], in Dusk's Maw west of [[Aldarin]], and in Winter's Edge south-west of [[Brittle Isle]].
+
+Each location has three pairs of shipwrecks, with each pair having the ships close enough to each other to salvage both at a time.
+
+{{ObjectTableHead}}
+{{ObjectLocLine
+|name = Merchant shipwreck
+|location = [[Dusk's Maw]]
+|members = Yes
+|1029,2957|1034,2966|1060,2967|1063,2975|1083,2949|1093,2952
+|mtype = pin
+|leagueRegion = N/A
+}}
+{{ObjectLocLine
+|name = Merchant shipwreck
+|location = [[Winter's Edge]]
+|members = Yes
+|1794,3995|1795,3984|1817,4022|1822,4011|1848,3970|1852,3979
+|mtype = pin
+|leagueRegion = N/A
+}}
+{{ObjectLocLine
+|name=Merchant shipwreck
+|location=[[Southern Expanse]]
+|members=Yes
+|1861,2163|1873,2168|1885,2117|1893,2124|1905,2140|1914,2145
+|mtype=pin
+|leagueRegion = N/A
+}}
+{{ObjectTableBottom}}
+
+==Sailing info==
+{{Sailing info
+|level = 87
+|xp = 200 
+|tool = [[Salvaging hook]]
+}}
+
+Better salvaging hooks and a higher Sailing level increases the chance to successfully receive salvage.
+
+{{DropLogProject|jagex=yes|success=yes}}
+
+{{Skilling success chart|label=Salvaging chance|showbefore=no
+|low1=24|high1=50|req1=87|label1=Bronze|image1=Bronze salvaging hook icon.png|color1=saddlebrown
+|low2=25|high2=52|req2=87|label2=Iron|image2=Iron salvaging hook icon.png|color2=dimgray
+|low3=26|high3=55|req3=87|label3=Steel|image3=Steel salvaging hook icon.png|color3=lightgray
+|low4=27|high4=57|req4=87|label4=Mithril|image4=Mithril salvaging hook icon.png|color4=slateblue
+|low5=28|high5=60|req5=87|label5=Adamant|image5=Adamant salvaging hook icon.png|color5=seagreen
+|low6=30|high6=62|req6=87|label6=Rune|image6=Rune salvaging hook icon.png|color6=steelblue
+|low7=32|high7=67|req7=87|label7=Dragon|image7=Dragon salvaging hook icon.png|color7=firebrick
+}}
+
+== Money making ==
+{{Mmgsection|Salvaging merchant shipwrecks}}
+
+===Drops===
+{{DropsTableHead}}
+{{DropsLineSkill|name=Opulent salvage|quantity=1|rarity=Always|skill=sailing|gemw=no}}
+{{DropsLineSkill|name=Soup|quantity=1|rarity=1/160,000|raritynotes={{refn|Only rolled for the player, not crewmates.}}|gemw=no}}
+{{DropsTableBottom}}
+{{Reflist}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 5 December 2025
+|update = An Update On the Sailing XP Review
+|type = hotfix
+|change = The amount of experience given when sorting opulent salvage was increased back to 95.
+}}
+{{Subject changes
+|date = 3 December 2025
+|update = Sailing XP Review & Further Fixes
+|change = 
+* Double salvaging spots have been added to all shipwreck hotspots.
+* The amount of experience given when pulling up salvage from a merchant shipwreck was increased from 190 to 200.
+* The amount of experience given when sorting opulent salvage was decreased from 95 to 34.
+}}
+{{Subject changes footer}}
+
+{{Shipwreck salvaging}}

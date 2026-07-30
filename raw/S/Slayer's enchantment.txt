@@ -1,0 +1,41 @@
+{{Infobox Item
+|name = Slayer's enchantment
+|image = [[File:Slayer's enchantment.png]]
+|release = [[13 April]] [[2017]]
+|update = Wilderness Slayer
+|members = Yes
+|quest = No
+|tradeable = Yes
+|equipable = No
+|stackable = Yes
+|noteable = No
+|options = Drop
+|examine = The parchment contains a spell invented by Slayer Masters in ancient times.
+|value = 1200
+|weight = 0.000
+|exchange = Yes
+|id = 21257
+}}
+[[File:Slayer's enchantment detail.png|left|180px]]
+The '''Slayer's enchantment''' is a parchment that is used on a [[Slayer's staff]] to enchant it into a [[Slayer's staff (e)]] with 2,500 charges. Once the charges run out, it reverts to a basic Slayer's staff.
+
+The enchanted Slayer's staff requires 75 [[Magic]] and 55 [[Slayer]] to wield, which is a significant difference from the basic Slayer's staff requirement of level 50 Magic and level 55 Slayer.
+
+It is dropped by monsters in the [[Wilderness]] while on a [[Slayer task]] given by [[Krystilia]].
+{{clear|left}}
+
+==Drop rate formula==
+[[File:Enchanting slayer's staff.gif|frame|A player applies the Slayer's enchantment.]]
+The drop rate of an enchantment from a Wilderness Slayer assignment depends on the amount of [[hitpoints]] a monster has. The exact formula for regular monsters is <math>\frac{1}{320 - \lfloor Min(300,Hitpoints) \times \frac{8}{10} \rfloor}</math> {{CiteTwitter|author=Mod Ash|url=https://twitter.com/JagexAsh/status/1620781279510958080|date=1 February 2023|archiveurl=https://reldo.runescape.wiki/i/103431|archivedate=1 February 2023|quote=It'd treat it as though its HP had been 300, so that'd be 1/80 like you said.}} Bosses have a drop rate of 1/30.{{CiteTwitter|author=Mod Ash|url=https://twitter.com/JagexAsh/status/973892117675298816|date=14 March 2018|archiveurl=https://reldo.runescape.wiki/i/101388|archivedate=5 June 2019|quote=For nastier bosses (e.g. Callisto) it's 1/30. For other things it scales between 1/320 and 1/80 as the NPC's HP scales from 0 to 300.}}{{CiteTwitter|author=Mod Ash|url=https://twitter.com/JagexAsh/status/1136277168277905408|date=5 June 2019|archiveurl=https://reldo.runescape.wiki/i/105775|archivedate=5 June 2019|quote=The 88.8 would definitely be floored to 88.}}
+
+==Products==
+{{Uses material list|Slayer's enchantment}}
+
+==Item sources==
+{{Drop sources|Slayer's enchantment}}
+
+==Transcript==
+{{Hastranscript|item}}
+
+==References==
+{{Reflist}}

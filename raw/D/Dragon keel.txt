@@ -1,0 +1,94 @@
+{{Infobox Ship Part
+|defver = 2
+|version1 = Skiff
+|version2 = Sloop
+|name = Dragon keel
+|image1 = [[File:Dragon keel (skiff).png|280px]]
+|image2 = [[File:Dragon keel (sloop).png|280px]]
+|icon = [[File:Dragon keel icon.png]]
+|type = [[Keel]]
+|release = [[19 November]] [[2025]]
+|update = Sailing is OUT TODAY!
+|members = Yes
+|examine = A durable keel made from dragon keel parts.
+|id1 = 59522
+|id2 = 59529
+|itemid1 = 32193
+|itemid2 = 32194
+}}
+A '''dragon keel''' is a [[core boat part]] that increases the hitpoints and armour of a [[boat]]. It is built via the [[boat schematics]] board at the [[Shipyard]] after reading the [[dragon keel schematic]], requiring level 97 [[Sailing]] and 87 [[Construction]], granting a variable amount of Construction experience depending on the type of boat.
+
+While sharing the same health value as the [[rune keel]], the dragon keel has an armour rating 200 higher than the rune keel's 800. Because every 100 points of armour provide an increase of [[flat armour]] rating of 1, any boat equipped with it has a flat armour rating of 10, subtracting 10 damage from every single incoming hit, and negating any damage hit of 10 or less.
+
+As such, a boat with a dragon keel built will only ever take damage from [[spined kraken]]s, [[armoured kraken]]s, [[Veiled kraken|veiled krakens]], [[vampyre kraken]]s, [[orca]]s, and [[great white shark]]s.
+
+==Comparison==
+===Required materials===
+{| class="wikitable"
+!colspan=2| Skiff
+!
+!colspan=2| Sloop
+|-
+|{{plinkt|Dragon keel parts}} x 10
+!
+|{{plinkt|Large dragon keel parts}} x 16
+|-
+|{{plinkt|Cupronickel bar}} x 5
+!
+|{{plinkt|Cupronickel bar}} x 5
+|}
+
+===Keel stats===
+{{Boat Keel Stats}}
+
+==Creation==
+'''Ingredients and requirements are different for each of the three types of boats. Select the type below for accurate information.'''
+{{Switch infobox
+|text1 = Skiff
+|item1 = 
+{{Recipe
+|skill1 = Sailing
+|skill1lvl = 97
+|skill1exp = 0
+|skill1boostable = Yes
+|skill2 = Construction
+|skill2lvl = 87
+|skill2exp = 2511
+|skill2boostable = Yes
+|notes = Have read {{plink|Dragon keel schematic}}
+|members = Yes
+|ticks = 5
+|facilities = Boat schematics
+|mat1 = Dragon keel parts
+|mat1quantity = 10
+|mat2 = Cupronickel bar
+|mat2quantity = 5
+|output1= Dragon keel
+|output1pic = Dragon keel icon
+|output1subtxt = Skiff
+}}
+|text2 = Sloop
+|item2 = 
+{{Recipe
+|skill1 = Sailing
+|skill1lvl = 97
+|skill1exp = 0
+|skill1boostable = Yes
+|skill2 = Construction
+|skill2lvl = 87
+|skill2exp = 4011
+|skill2boostable = Yes
+|notes = Have read {{plink|Dragon keel schematic}}
+|members = Yes
+|ticks = 5
+|facilities = Boat schematics
+|mat1 = Large dragon keel parts
+|mat1quantity = 16
+|mat2 = Cupronickel bar
+|mat2quantity = 5
+|output1= Dragon keel
+|output1pic = Dragon keel icon
+|output1subtxt = Sloop
+}}}}
+
+{{Shipbuilding}}

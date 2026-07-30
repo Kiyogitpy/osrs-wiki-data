@@ -1,0 +1,105 @@
+{{Infobox Item
+|version1 = Closed
+|version2 = Open
+|name1 = Large fur pouch
+|name2 = Large fur pouch (open)
+|image1 = [[File:Large fur pouch.png]]
+|image2 = [[File:Large fur pouch (open).png]]
+|release1 = [[20 March]] [[2024]]
+|release2 = [[24 April]] [[2024]]
+|update1 = Varlamore: Part One
+|update2 = Varlamore Tweaks, GameJam V Commences & More!
+|members = Yes
+|quest = No
+|tradeable = No
+|equipable = No
+|stackable = No
+|noteable = No
+|options1 = Fill, Empty, Check, Open, Destroy
+|options2 = Fill, Empty, Check, Close, Destroy
+|examine = A large pouch for carrying animal furs.
+|value = 7500
+|weight = 1.000
+|id1 = 29303
+|id2 = 29470
+}}
+{{Synced switch
+|version1 = [[File:Large fur pouch detail.png|left|130px]]
+|version2 = [[File:Large fur pouch (open) detail.png|left|130px]]
+}}
+'''Large fur pouches''' are an item that can store up to 28 furs acquired from [[hunter creatures]]; non-hunter furs such as [[Grey wolf fur]] and [[bear fur]] cannot be stored in the pouch. They are made with level 65 [[Crafting]] by upgrading a [[medium fur pouch]] with 3 [[kyatt fur]] as well as a [[needle]] and [[thread]], granting 60 Crafting experience. A [[costume needle]] can also be used in place of the regular needle and thread.
+
+Players can right-click to open the pouch, which will have furs that the player acquires from hunting to be automatically placed inside the pouch, provided there is space for it. Players can check the contents of the pouch by selecting the "Check" right-click option, which tells the number of furs the player has inside. Players may empty the pouch at a [[bank]] or a [[bank deposit box]] by right-clicking "Empty" on the item whilst the bank interface is open.
+
+The pouch shares its inventory with every fur pouch you own. This means creating multiple pouches will not let you store more fur. If you have multiple pouches in your inventory, and destroy any of the other pouches, all contents throughout your inventory and bank will be removed.
+
+[[Tatty fur]]s cannot be stored in the pouch.
+
+==Creation==
+{{Tabber
+|tab1 = Needle
+|tab2 = Costume needle
+|tab1content = 
+{{Recipe
+|skill1 = Crafting
+|skill1lvl = 65
+|skill1boostable =yes
+|skill1exp = 60
+|tools = Needle
+|members = yes
+|ticks = 3
+|mat1 = Medium fur pouch
+|mat1cost = No
+|mat2 = Kyatt fur
+|mat2quantity = 3
+|mat3 = Thread
+|mat3quantity = 0.2
+|output1 = Large fur pouch
+|output1cost = No
+|output1subtxt = Needle
+}}
+|tab2content =
+{{Recipe
+|skill1 = Crafting
+|skill1lvl = 65
+|skill1boostable =yes
+|skill1exp = 60
+|tools = Costume needle
+|members = yes
+|ticks = 3
+|mat1 = Medium fur pouch
+|mat1cost = No
+|mat2 = Kyatt fur
+|mat2quantity = 3
+|output1 = Large fur pouch
+|output1cost = No
+|output1subtxt = Costume needle
+}}
+}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 24 April 2024
+|update = Varlamore Tweaks, GameJam V Commences & More!
+|change =
+* The pouch can now be opened or closed. When open, the pouch will fill up with their respective resources.
+* The pouch can now be emptied directly into the [[bank]].
+* The closed variant's inventory icon has been [[graphically updated]].
+}}
+{{Subject changes footer}}
+
+===Gallery (historical)===
+{|style="text-align: center" cellpadding="15"
+|[[File:Large fur pouch detail v1.png|center|300x150px]]
+|[[File:Large fur pouch detail.png|center|300x150px]]
+|-
+|[[File:Large fur pouch v1.png|center]]
+|[[File:Large fur pouch.png|center]]
+|-
+|20 March 2024 –<br/>24 April 2024
+|24 April 2024–<br/>present
+|}
+
+{{Storage Items}}
+{{Hunter}}

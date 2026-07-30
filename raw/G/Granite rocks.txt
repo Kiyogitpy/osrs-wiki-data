@@ -1,0 +1,155 @@
+{{External|rs=Granite rock|dw=Granite Deposit}}
+{{Infobox Scenery
+|name = Granite rocks
+|image = [[File:Granite rocks.png|220px]]
+|release = [[23 January]] [[2006]]
+|update = Enakhra's Lament
+|members = Yes
+|quest = No
+|location = [[Desert Quarry]], [[Necropolis mine]], [[Cape Conch mine]]
+|options = Mine
+|examine = A rocky outcrop.
+|map = No
+|id = 11387
+}}
+'''Granite rocks''' are [[Mining rocks]] that can be mined at level 45 [[Mining]] to produce [[granite]]. They can be found in the [[Bandit Camp Quarry]] south of [[Bandit Camp (Kharidian Desert)|Bandit Camp]], at the [[Necropolis mine]] in the [[Necropolis]], and at the [[Cape Conch mine]] on [[The Great Conch]] island. The first two areas are subject to [[desert heat]], so players mining there need [[waterskin]]s, the [[circlet of water]], or the [[Desert amulet 4]] to avoid taking damage.
+
+Granite respawns quickly, so that a player can mine continuously at a group of only 3-4 rocks, making it useful for fast [[Mining training]]. Granite rocks are also a popular place to utilize advanced [[Tick manipulation#3-tick Mining|tick manipulation]] techniques for the fastest XP rates.
+
+To increase granite yield, it is recommended to wear the following [[mining enhancers]], as they have the chance to activate while mining granite:
+* [[Celestial ring]] and [[Varrock armour 2]] or higher gives a 10% chance to mine an extra granite of the same size, and can be used together. 
+* [[Mining cape]] gives a 5% chance to mine an extra granite of the same size.
+
+Granite rocks cannot give [[Drop table#Mining gem drop table|gems]], though [[clue scrolls]] can be obtained from them.
+
+==Locations==
+{{ObjectTableHead}}
+{{ObjectLocLine
+|name = Granite rocks
+|location = [[Desert Quarry]]
+|members = Yes
+|x:3172,y:2920|x:3173,y:2920|x:3174,y:2920|x:3173,y:2919|x:3178,y:2919|x:3179,y:2919|x:3178,y:2918|x:3179,y:2918|x:3166,y:2916|x:3167,y:2916|x:3166,y:2915|x:3167,y:2915|x:3167,y:2911|x:3164,y:2910|x:3165,y:2910|x:3164,y:2909|x:3165,y:2909|x:3165,y:2908|x:3167,y:2904|x:3168,y:2904|x:3167,y:2903|x:3168,y:2903|x:3172,y:2903|x:3173,y:2903|x:3172,y:2902|x:3173,y:2902|x:3168,y:2915|x:3170,y:2914|x:3170,y:2913|x:3168,y:2911|x:3174,y:2904|x:3175,y:2904|x:3175,y:2922|x:3175,y:2923
+|mtype = pin
+|mapID = -1
+|leagueRegion = desert
+}}
+{{ObjectLocLine
+|name = Granite rocks
+|location = [[Necropolis mine]]
+|members = Yes
+|x:3317,y:2710|x:3318,y:2710|x:3316,y:2709|x:3316,y:2708|x:3320,y:2705
+|mtype = pin
+|mapID = -1
+|leagueRegion = desert
+}}
+{{ObjectLocLine
+|name = Granite rocks
+|location = [[Cape Conch mine]]
+|members = Yes
+|x:3243,y:2353|x:3247,y:2350|x:3248,y:2350|x:3249,y:2350|x:3250,y:2349|x:3254,y:2353|x:3254,y:2353|x:3256,y:2353|x:3256,y:2354
+|mtype = pin
+|mapID = -1
+|leagueRegion = N/A
+}}
+{{ObjectTableBottom}}
+
+==Types of granite==
+{|class="wikitable align-center-1"
+! colspan="2" |Size
+!XP
+!Examine text
+|-
+|[[File:Granite (500g).png|link=]]
+|500g
+|50
+|A tiny chunk of granite.
+|-
+|[[File:Granite (2kg).png|link=]]
+|2kg
+|60
+|A small chunk of granite.
+|-
+|[[File:Granite (5kg).png|link=]]
+|5kg
+|75
+|A medium-sized chunk of granite.
+|}
+
+==Mining info==
+{{Mining info
+|name = Granite rocks
+|level = 45
+|xp = 50-75
+|tool = [[Pickaxe]]
+|time = 5.4 seconds
+}}
+
+Rocks deplete and produce one granite on every successful mining attempt, though more be gained using [[#Equipment|special equipment]].
+
+{{DropsTableHead}}
+{{DropsLineSkill|name=Granite (500g)|quantity=1|rarity=Common|skill=Mining}}
+{{DropsLineSkill|name=Granite (2kg)|quantity=1|rarity=Common|skill=Mining}}
+{{DropsLineSkill|name=Granite (5kg)|quantity=1|rarity=Common|skill=Mining}}
+{{DropsTableBottom}}
+
+The probability to receive a particular weight of granite on a given mining attempt scales with Mining level according to the figure below. The chance to receive ''any'' granite varies from 42.0% at level 45 to 68.2% at level 99.<!--
+P(any) = 1 - (1 - stat_random(low=6, high=64, level=45)) * (1 - stat_random(low=8, high=75, level=45)) * ...
+-->
+
+{{Skilling success chart|label=Granite rock mining chance|cascade=yes|showbefore=no
+|label1=5kg|low1=6|high1=64|req1=45|color1=gray|image1=Granite (5kg).png
+|label2=2kg|low2=8|high2=75|req2=45|color2=red|image2=Granite (2kg).png
+|label3=500g|low3=16|high3=100|req3=45|color3=blue|image3=Granite (500g).png
+}}
+
+===Tertiary===
+The following items can drop together with the main resource. The rates shown are for a successful mining attempt.
+
+{{DropsTableHead}}
+{{SkillingTertiaryDropLines|skill=mining|baserate=741600|minlevel=45|maxlevel=99|varlamore=no}}
+{{DropsTableBottom}}
+
+==Equipment==
+*{{plink|Varrock armour 2}}, 3, and 4 give a 10% chance to receive an extra granite of the same size.
+*{{plink|Celestial ring}}s and [[Celestial signet|signets]] provide an invisible +4 boost to Mining level, regardless of charges. When charged with [[stardust]], they also give a 10% chance to receive an extra granite of the same size.
+*{{plink|Prospector kit|pic=Prospector helmet}} boosts Mining experience by 2.5%.
+*{{plink|Mining cape}}s give a 5% chance to receive an extra granite of the same size.
+*{{plinkp|Desert amulet 4}} Several items such as the [[desert amulet 4]] can be used to nullify or delay the effects of [[desert heat]].
+*Varrock armour, celestial rings, and Mining capes roll independently; multiple bonus resources can be given.
+*[[Mining gloves]] and all their variants have no effect.
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 8 May 2024
+|update = Project Rebalance: Skilling & Poll 81 MTA Changes
+|change = Added 9 more rocks to the [[Desert Quarry]].
+}}
+{{Subject changes
+|date = 15 March 2023
+|update = The Last of Poll 78
+|poll = New Skill: Community Consultation and Poll 78
+|change = * The object has been renamed from "Rocks" to "Granite rocks".
+* The "Prospect" option was removed.
+}}
+{{Subject_changes
+|date = 21 January 2016
+|update = The Dragon Warhammer
+|poll = Old School Content Poll 37: Skillcape Perks
+|change = The object was graphically updated
+}}
+{{Subject changes footer}}
+
+===Gallery (historical)===
+{|style="text-align: center" cellpadding="15"
+|[[File:Rocks (granite, historical).png|center|300x150px]]
+|[[File:Granite rocks.png|center|300x150px]]
+|-
+|23 January 2006 –<br/>21 January 2016
+|21 January 2016 –<br/>present
+|}
+
+==Trivia==
+*Prior to January [[2007]], [[desert heat]] did not apply in the [[Bandit Camp Quarry]].{{Citation needed}}
+
+{{Mining}}

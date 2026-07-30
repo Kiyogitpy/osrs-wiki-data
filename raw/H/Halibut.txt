@@ -1,0 +1,107 @@
+{{Otheruses|cooked halibut|the raw form|raw halibut}}
+{{Infobox Item
+|name = Halibut
+|image = [[File:Halibut.png]]
+|release = [[19 November]] [[2025]]
+|update = Sailing is OUT TODAY!
+|members = Yes
+|quest = No
+|tradeable = Yes
+|equipable = No
+|stackable = No
+|noteable = Yes
+|options = Eat, Drop
+|examine = Some nicely cooked halibut.
+|value = 170
+|weight = 0.650
+|exchange = Yes
+|id = 32336
+}}
+[[File:Halibut detail.png|130px|left]]
+'''Halibut''' is a type of [[fish]] that restores 20 [[Hitpoints]] when eaten.
+
+It can be obtained by cooking [[raw halibut]] on a [[fire]] or [[cooking range]]. Cooking a halibut requires level 83 [[Cooking]], and grants 212.5 [[experience]] when successful. When cooking there is a chance to fail, resulting in a [[burnt halibut]]. The [[burn rate]] decreases as the player's Cooking level increases, and it will only stop burning at level 99 when cooking at the [[Hosidius Kitchen]] with the elite [[Kourend & Kebos Diary]] completed.
+
+Like [[cooked karambwan]], halibut can be used as a [[fast food]], a subtype of food that incurs non-standard attack or eating delays when consumed. Halibut may be consumed after other foods without delay; this does '''not''' work if the halibut is eaten first, and does '''not''' work when eating two halibut in a row. This technique (commonly referred to as [[combo eating]]) can be further enhanced by drinking a dose of [[Saradomin brew]] after your alternative food item, and before your halibut '''(food>brew>halibut)'''.
+
+==Creation==
+{{Recipe
+|skill1 = Cooking
+|skill1lvl = 83
+|skill1boostable = Yes
+|skill1exp = 212.5
+|members = Yes
+|ticks = 4
+|facilities = Cooking range
+|mat1 = Raw halibut
+|output1 = Halibut
+}}
+
+===Cooking chance===
+{{DropLogProject|jagex=yes|success=yes}}
+
+{{Skilling success chart|label=Halibut cooking chance|showbefore=no
+|label1=Fire|low1=-694|high1=227|req1=83|color1=orange|image1=Firemaking icon.png
+|label2=Range|low2=-684|high2=237|req2=83|color2=saddlebrown|image2=Cooking range icon.png
+|label3=Hosidius +5%|low3=-672|high3=249|req3=83|color3=red|image3=Cooking range icon.png
+|label4=Hosidius +10%|low4=-659|high4=262|req4=83|color4=blue|image4=Cooking range icon.png
+}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 13 May 2026
+|update = Sailing Changes and Gem Bag Expansion
+|change = The item was graphically updated to be more vibrant.
+}}
+{{Subject changes
+|date = 19 November 2025
+|update = Sailing is OUT TODAY!
+|change = The item was released.
+}}
+{{Subject changes
+|prerelease = yes
+|date = 5 November 2025
+|update = Sailing Technical Pre-Release
+|change = The item was added to the game but unobtainable.
+}}
+{{Subject changes
+|date = 3 July 2025
+|update = Introducing a New Renderer for the Official Client!
+|change = Removed from the beta cache with the end of the [[June 2025 Sailing Alpha|Sailing Beta]].
+}}
+{{Subject changes
+|date = 26 June 2025
+|update = Sailing Beta - Available Now On Desktop or Mobile
+|change = Added to the beta cache during the Sailing Beta. The appearance was updated from the alpha version.
+}}
+{{Subject changes
+|date = 26 March 2025
+|update = Poll 83 QoL Changes
+|change = Removed from the beta cache with the end of the [[March 2025 Sailing Alpha|Sailing Alpha]].
+}}
+{{Subject changes
+|date = 20 March 2025
+|update = Sailing Alpha Live Now!
+|change = Added to the beta cache during the Sailing Alpha.
+}}
+{{Subject changes footer}}
+
+===Gallery (historical)===
+{|style="text-align: center" cellpadding="15"
+|[[File:Halibut detail (alpha).png|center|300x150px]]
+|[[File:Halibut v1 detail.png|center|300x150px]]
+|[[File:Halibut detail.png|center|300x150px]]
+|-
+|[[File:Halibut (alpha).png|center]]
+|[[File:Halibut v1.png|center]]
+|[[File:Halibut.png|center]]
+|-
+|20 March 2025 –<br/>26 March 2025
+|26 June 2025 –<br/>13 May 2026
+|13 May 2026 –<br/>Present
+|}
+
+{{Deep sea fishing}}
+{{Fish}}
+[[Category:Food]]

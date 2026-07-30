@@ -1,0 +1,84 @@
+'''Ocean encounters''' are events that appear randomly while [[Sailing]], offering small rewards and Sailing experience. When a boat is moving, a 120 tick (72 second) timer counts down, and when it hits zero, an event has a 1/6 chance to spawn. If an event doesn't spawn, the chance increases to 2/6 after the next interval, then 3/6 after the third, and so on until an event is guaranteed after six intervals lapse. Events spawn ahead of the bow, and disappear after one minute.
+
+On a ship outfitted with a [[keg of kraken ink stout]], the spawn interval is reduced from 120 to 115 ticks (69 seconds), resulting in approximately 4% more encounters over time. On average, an event spawns every {{#expr:floor(120*0.6/60*{{#vardefineecho:avgIntervals|{{#expr:1*(1/6) + 2*((1-1/6)*2/6) + 3*((1-1/6)*(1-2/6)*3/6) + 4*((1-1/6)*(1-2/6)*(1-3/6)*4/6) + 5*((1-1/6)*(1-2/6)*(1-3/6)*(1-4/6)*5/6) + 6*((1-1/6)*(1-2/6)*(1-3/6)*(1-4/6)*(1-5/6)*6/6)}}}})}}:{{#expr:(120*0.6/60*{{#var:avgIntervals}}-floor(120*0.6/60*{{#var:avgIntervals}})) * 60 round 0}} (or {{#expr:floor(115*0.6/60*{{#var:avgIntervals}})}}:{{#expr:(115*0.6/60*{{#var:avgIntervals}}-floor(115*0.6/60*{{#var:avgIntervals}})) * 60 round 0}} with a stout keg). The timer pauses if a boat is stationary and resets when logging out or when an encounter spawns. Each time the player disembarks, 20 ticks are added back to the timer, though the timer can never exceed 115 or 120 ticks.
+
+The timer only counts down if the boat has moved to a new tile, so for instance moving horizontally at a speed of 2 quarter-tiles per tick would effectively double the duration of an interval, as the boat would only see a new tile every other tick. However, increasing the speed beyond 4 quarter-tiles per tick does not influence the duration between spawns. A speed of 4 can be achieved by moving ahead at the lowest speed, a configuration in which players can [[AFK]] for several minutes at a time if they wish to focus on nothing but spawning ocean encounters.
+
+A sound effect (id 10969) is played when an event spawns in the player's vicinity.
+
+==List of ocean encounters==
+{| class="wikitable sortable align-center-4"
+! Ocean encounter
+! Possible rewards
+! Short description
+! Rarity
+|-
+|[[Strong winds]]
+|{{NA}}
+|When sailing into the strong winds, a player can trim their [[sails]] repeatedly for additional speed and experience.
+|~60%
+|-
+|[[Mysterious glow]]
+|
+*{{SCP|Sailing|link=yes}} experience
+*{{Plink|Mysterious_glow#Drops|pic=Uncut_sapphire|txt=Uncut gems}}
+|Sailing over the mysterious glows will spawn a new mysterious glow a few tiles away, giving increasingly more Sailing experience and rewarding an uncut gem after the final glow.
+|~12%
+|-
+|[[Lost crate]]
+|
+*Arrows
+**{{Plinkp|Steel arrow}} {{Plinkp|Mithril arrow}} {{Plinkp|Adamant arrow}} {{Plinkp|Rune arrow}} {{Plinkp|Amethyst arrow}} {{Plinkp|Dragon arrow}} 
+*Construction supplies 
+**{{Plinkp|Sawmill coupon (wood plank)}} {{Plinkp|Sawmill coupon (oak plank)}} {{Plinkp|Teak plank}} {{Plinkp|Mahogany plank}} {{Plinkp|Camphor plank}} {{Plinkp|Ironwood plank}}
+*Farming seeds
+**{{Plinkp|pic=Sweetcorn seed 5}} {{Plinkp|Willow seed 5}} {{Plinkp|Ranarr seed 5}} {{Plinkp|Watermelon seed 5}} {{Plinkp|Yew seed 5}} {{Plinkp|Spirit seed 5}}
+*Potions 
+**{{Plinkp|Strength potion(4)}} {{Plinkp|Superantipoison(2)}} {{Plinkp|Prayer potion(4)}}  {{Plinkp|Stamina potion(2)}} {{Plinkp|Super combat potion(2)}} {{Plinkp|Prayer regeneration potion(1)}}
+*Treated animal hides
+**{{Plinkp|Leather}} {{Plinkp|Snakeskin}} {{Plinkp|Green dragon leather}} {{Plinkp|Red dragon leather}} {{Plinkp|Black dragon leather}} {{Plinkp|Mixed hide base}}
+*Melee weapons
+**{{Plinkp|Steel scimitar}} {{Plinkp|Black warhammer}} {{Plinkp|Adamant scimitar}} {{Plinkp|Rune dagger}} {{Plinkp|Rune battleaxe}} {{Plinkp|Dragon sword}}
+*Metals
+**{{Plinkp|Silver bar}} {{Plinkp|Gold bar}} {{Plinkp|Mithril bar}} {{Plinkp|Adamantite bar}} {{Plinkp|Runite bar}} {{Plinkp|Dragon metal sheet}}
+*Runes
+**{{Plinkp|Mind rune}} {{Plinkp|Law rune}} {{Plinkp|Chaos rune}} {{Plinkp|Nature rune}} {{Plinkp|Blood rune}} {{Plinkp|Wrath rune}} 
+|Lost crates can occasionally be found floating in the water and can be collected. There are multiple tiers of crates, scaling with the player's Sailing level, with increasingly valuable loot.
+|~12%
+|-
+|[[Castaway]]
+|
+*5x the player's {{SCP|Sailing|link=yes}} level as experience upon pick up.
+*10x the player's {{SCP|Sailing|link=yes}} level as experience when the castaway is brought to a dock for a total of 15x.
+*15x the player's {{SCP|Sailing|link=yes}} level as experience when the dog is brought to a dock for a total of 20x.
+|Castaways can be retrieved, then dropped off at a [[gangplank]] or [[mooring point]] for an experience reward.
+|~6%
+|-
+|[[Giant clam]]
+|
+*{{Plink|Giant_clam#Rewards|pic=Radiant pearl|txt=Valuable pearls}}
+|A giant clam can be fed an item, then the next time it is encountered it will have polished that item into a pearl that can be harvested.
+|~6%
+|-
+|[[Clue turtle]]
+|
+*{{Plink|clue scroll|pic=Clue scroll (easy)|txt=Clue scrolls}}
+|Retrieving clue turtles will give a player a [[clue scroll]] or [[scroll box]], as long as they have not reached their clue limit for that tier.
+|~2.5%
+|-
+|[[Ocean Man]]
+|
+*[[File:Fruit_blast.png]][[Gnome cooking#Cocktails|Cocktails]]
+|When spoken to, [[Ocean Man]] will give the player a [[Gnome cooking#Cocktails|cocktail]].
+|~1.2%
+|-
+|[[Lost casket]]
+|
+*One roll of the {{Plink|reward casket|pic=Reward casket (easy)}} of the respective tier
+|Lost caskets can be retrieved that give a single roll of the reward casket of the respective tier.
+|~0.1%
+|-
+|}
+
+{{Ocean encounters}}
+[[Category:Sailing]]

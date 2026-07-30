@@ -1,0 +1,225 @@
+{{Mmgtable
+|Activity = Pickpocketing [[master farmer]]s
+|Image = [[File:Master Farmer.png|150px]]
+|Skill =
+* {{SCP|Thieving|38+}} (94+ recommended)
+* {{SCP|Thieving|50}} and {{SCP|Agility}} for [[Rogue equipment]]
+* Decent {{SCP|Hitpoints}} (if below {{SCP|Thieving|94}})
+* {{SCP|Farming|85}} recommended (higher {{SCP|Farming}} increases rare seed pickpocket rates)
+|Item =
+* [[Rogue equipment]] for guaranteed double loot
+* [[Seed box]] to save inventory space (recommended)
+* [[Food]] (if below {{SCP|Thieving|94}})
+|Quest = None
+|Other = Completion of the [[Ardougne Diary#Hard|Ardougne Diary (Hard)]] OR wearing the [[Thieving cape]]
+|isperkill = y
+|kph = 3000
+|kph name = Pickpockets per hour
+|Experience1 = Thieving
+|Experience1num = 43
+|Output1 = Watermelon seed
+|Output1num = 2 * 1/189
+|Output2 = Snape grass seed
+|Output2num = 2 * 1/260
+|Output3 = Barley seed
+|Output3num = 2 * 6.5 * 1/18
+|Output4 = Hammerstone seed
+|Output4num = 2 * 5 * 1/18
+|Output5 = Asgarnian seed
+|Output5num = 2 * 3.5 * 1/23.9
+|Output6 = Jute seed
+|Output6num = 2 * 5 * 1/24.1
+|Output7 = Yanillian seed
+|Output7num = 2 * 3.5 * 1/36.1
+|Output8 = Krandorian seed
+|Output8num = 2 * 3.5 * 1/72.2
+|Output9 = Wildblood seed
+|Output9num = 2 * 2 * 1/142
+|Output10 = Dwarf weed seed
+|Output10num = 2 * 1/6944
+|Output11 = Lantadyme seed
+|Output11num = 2 * 1/4167
+|Output12 = Cadantine seed
+|Output12num = 2 * 1/2976
+|Output13 = Ranarr seed
+|Output13num = 2 * 1/264.91
+|Output14 = Toadflax seed
+|Output14num = 2 * 1/443
+|Output15 = Avantoe seed
+|Output15num = 2 * 1/947
+|Output16 = Kwuarm seed
+|Output16num = 2 * 1/1389
+|Output17 = Snapdragon seed
+|Output17num = 2 * 1/1854.4
+|Output18 = Torstol seed
+|Output18num = 2 * 1/9271.98
+|Location = [[Ardougne|North Ardougne]] or [[Draynor Village]]
+|Category = Skilling
+|SkillCategory = Thieving
+|Members = Yes
+|Intensity = Moderate
+|Details = '''IMPORTANT: The listed profit rate is calculated at {{SCP|Thieving|94}} while wearing full [[Rogue equipment]] (requires {{SCP|Thieving|50}} and {{SCP|Agility|50}}) with completion of the [[Ardougne Diary|Ardougne Diary (hard)]] (requires {{SCP|Thieving|72}}, boostable). Players with lower Thieving will not achieve this profit rate and should see the table below for their estimated profit. You will also need {{SCP|Farming|85}} to get the expected herb seed drop rates.'''
+<!--table for var define-->{{#vardefine:PRICEonepick|
+{{#expr:(.485 * (
+ 0.368*2.5*{{GEP|Potato seed}} +
+ 0.276*2*{{GEP|Onion seed}} +
+ 0.144*2*{{GEP|Cabbage seed}} +
+ 0.132*1.5*{{GEP|Tomato seed}} +
+ 0.046*1.5*{{GEP|Sweetcorn seed}} +
+ 0.025*1*{{GEP|Strawberry seed}} +
+ 0.011*1*{{GEP|Watermelon seed}}+
+ 0.0079*1*{{GEP|Snape grass seed}}
+) +
+.243 * (
+ 0.229*6.5*{{GEP|Barley seed}} +
+ 0.228*5*{{GEP|Hammerstone seed}} +
+ 0.172*3.5*{{GEP|Asgarnian seed}} +
+ 0.171*5*{{GEP|Jute seed}} +
+ 0.114*3.5*{{GEP|Yanillian seed}} +
+ 0.054*3.5*{{GEP|Krandorian seed}} +
+ 0.029*4*{{GEP|Wildblood seed}}
+) +
+.122 * (
+ 0.376*1*{{GEP|Marigold seed}} +
+ 0.249*1*{{GEP|Nasturtium seed}} +
+ 0.161*1*{{GEP|Rosemary seed}} +
+ 0.119*1*{{GEP|Woad seed}} +
+ 0.095*1*{{GEP|Limpwurt seed}}
+) +
+.097 * (
+ 0.4*1*{{GEP|Redberry seed}} +
+ 0.28*1*{{GEP|Cadavaberry seed}} +
+ 0.2*1*{{GEP|Dwellberry seed}} +
+ 0.08*1*{{GEP|Jangerberry seed}} +
+ 0.029*1*{{GEP|Whiteberry seed}} +
+ 0.011*1*{{GEP|Poison ivy seed}}
+) +
+.048 * (
+ 0.32*1*{{GEP|Guam seed}} +
+ 0.218*1*{{GEP|Marrentill seed}} +
+ 0.149*1*{{GEP|Tarromin seed}} +
+ 0.101*1*{{GEP|Harralander seed}} +
+ 0.069*1*{{GEP|Ranarr seed}} +
+ 0.047*1*{{GEP|Toadflax seed}} +
+ 0.032*1*{{GEP|Irit seed}} +
+ 0.022*1*{{GEP|Avantoe seed}} +
+ 0.015*1*{{GEP|Kwuarm seed}} +
+ 0.01*1*{{GEP|Snapdragon seed}} +
+ 0.007*1*{{GEP|Cadantine seed}} +
+ 0.005*1*{{GEP|Lantadyme seed}} +
+ 0.003*1*{{GEP|Dwarf weed seed}} +
+ 0.002*1*{{GEP|Torstol seed}}
+) +
+.005 * (
+ 0.5*1*{{GEP|Mushroom spore}} +
+ 0.3*1*{{GEP|Belladonna seed}} +
+ 0.2*1*{{GEP|Cactus seed}}
+))}}
+}}
+
+[[Pickpocketing]] [[master farmer]]s can yield good amounts of [[seeds]] for [[Farming]]. The real money-makers are [[Ranarr seed]]s, [[Snapdragon seed]]s, and [[Snape grass seed]]s (worth {{Coins|{{GEP|Ranarr seed}}}}, {{Coins|{{GEP|Snapdragon seed}}}}, and {{Coins|{{GEP|Snape grass seed}}}}, respectively). These seeds are very rare (appearing every 1/302, 1/2083, and 1/260 pickpockets, respectively) but make up {{#expr:
+100*(0.048*.069*{{GEP|Ranarr seed}} + 0.048*.010*{{GEP|Snapdragon seed}} + 0.485*.010*{{GEP|Snape grass seed}})/{{#var:PRICEonepick}} round 1}}% of the profit.
+
+If playing through a third-party [[game client]], it's recommended to pickpocket [[Martin the Master Gardener|Martin]] in [[Draynor]] due to being able to change the left click from talk to pickpocket by holding shift. Talking to him before pickpocketing will prevent him from moving. He will move if you walk outside of a small radius, and will not talk to you again until 20 minutes in-game have elapsed.
+
+If low on health, players can buy wines from [[Fortunato]] in [[Draynor Village]], or steal some cake from the [[Baker]]'s stall if pickpocketing in [[Ardougne]]. Otherwise, players will need to use conventional [[food]] to restore [[Hitpoints]].
+
+With {{SCP|Farming|85}} a player can access the north wing of the Farming Guild wherein a Master Farmer can be trapped within the three-tile area on the west side of the Celastrus tree patch. Once the farmer walks to the furthest southern tile, a player only has to move one tile north every four minutes or so to allow the Master Farmer to move and reset its 5-minute respawn timer. Avoid stepping on the black rabbit or another player as this will cause the farmer to no longer be trapped by your character.
+
+Profit varies enormously based on Thieving level, greatly improving after certain milestones. At {{SCP|Thieving|50}} players can equip full [[Rogue equipment]] for guaranteed double loot, doubling profit. At {{SCP|Thieving|72}} players can complete the [[Ardougne Diary|Ardougne Diary (hard)]] for an additional 10% pickpocketing boost. It is not recommended to thieve Master farmers for profit at low levels as there are much better money making methods out there. Below are some experience and profit estimates at certain levels.
+}}
+{| class="wikitable"
+!{{SCP|Thieving}} Level
+!Success Rate
+!Pickpockets/h
+!Gold/h
+!XP/h
+! colspan="2" |Bonuses
+!Notes
+|-
+|38
+|{{#expr: 100 * {{#vardefineecho:succ38|{{#expr:(5/833)*38 + 17/49}}}} round 1 }}% 
+|{{#expr:{{#vardefineecho:picks38|{{#expr:{{#var:succ38}}*6000/({{#var:succ38}}*2+(1-{{#var:succ38}})*10)}}}} round 0}}
+|{{Coins|{{#expr:trunc ({{#var:picks38}} * {{#var:PRICEonepick}}) }}}}
+|{{Formatexpr|floor(43*{{#var:picks38}})}} {{SCP|Thieving}}
+|
+|
+|-
+|50
+|{{#expr: 100 * {{#vardefineecho:succ50|{{#expr:(5/833)*50 + 17/49}}}} round 1 }}% 
+|{{#expr:{{#vardefineecho:picks50|{{#expr:{{#var:succ50}}*6000/({{#var:succ50}}*2+(1-{{#var:succ50}})*10)}}}} round 0}}
+|{{Coins|{{#expr:trunc ({{#var:picks50}} * 2 * {{#var:PRICEonepick}}) }}}}
+|{{Formatexpr|floor(43*{{#var:picks50}})}} {{SCP|Thieving}}
+|{{plinkp|Rogue equipment|pic=Rogue top}}
+|
+|Players gain the ability to use [[Rogue equipment]] for guaranteed double loot.
+|-
+|60
+|{{#expr: 100 * {{#vardefineecho:succ60|{{#expr:(5/833)*60 + 17/49}}}} round 1 }}% 
+|{{#expr:{{#vardefineecho:picks60|{{#expr:{{#var:succ60}}*6000/({{#var:succ60}}*2+(1-{{#var:succ60}})*10)}}}} round 0}}
+|{{Coins|{{#expr:trunc ({{#var:picks60}} * 2 * {{#var:PRICEonepick}}) }}}}
+|{{Formatexpr|floor(43*{{#var:picks60}})}} {{SCP|Thieving}}
+|{{plinkp|Rogue equipment|pic=Rogue top}}
+|
+|-
+|70
+|{{#expr: 100 * {{#vardefineecho:succ70nd|{{#expr:(5/833)*70 + 17/49}}}} round 1 }}% 
+|{{#expr:{{#vardefineecho:picks70nd|{{#expr:{{#var:succ70nd}}*6000/({{#var:succ70nd}}*2+(1-{{#var:succ70nd}})*10)}}}} round 0}}
+|{{Coins|{{#expr:trunc ({{#var:picks70nd}} * 2 * {{#var:PRICEonepick}}) }}}}
+|{{Formatexpr|floor(43*{{#var:picks70nd}})}} {{SCP|Thieving}}
+|{{plinkp|Rogue equipment|pic=Rogue top}}
+|
+|-
+|72
+|{{#expr: 100 * {{#vardefineecho:succ70|{{#expr:1.1*(5/833)*70 + 17/49}}}} round 1 }}% 
+|{{#expr:{{#vardefineecho:picks70|{{#expr:{{#var:succ70}}*6000/({{#var:succ70}}*2+(1-{{#var:succ70}})*10)}}}} round 0}}
+|{{Coins|{{#expr:trunc ({{#var:picks70}} * 2 * {{#var:PRICEonepick}}) }}}}
+|{{Formatexpr|floor(43*{{#var:picks70}})}} {{SCP|Thieving}}
+|{{plinkp|Rogue equipment|pic=Rogue top}}
+|{{plinkp|Ardougne Diary#Hard|pic=Task Master icon}}
+|Players can boost to complete the [[Ardougne diary | Ardougne diary (hard)]] for the 10% improved pickpocketing success.
+|-
+|80
+|{{#expr: 100 * {{#vardefineecho:succ80nd|{{#expr:(5/833)*80 + 17/49}}}} round 1 }}% 
+|{{#expr:{{#vardefineecho:picks80nd|{{#expr:{{#var:succ80nd}}*6000/({{#var:succ80nd}}*2+(1-{{#var:succ80nd}})*10)}}}} round 0}}
+|{{Coins|{{#expr:trunc ({{#var:picks80nd}} * 2 * {{#var:PRICEonepick}}) }}}}
+|{{Formatexpr|floor(43*{{#var:picks80nd}})}} {{SCP|Thieving}}
+|{{plinkp|Rogue equipment|pic=Rogue top}}
+|
+|-
+|80
+|{{#expr: 100 * {{#vardefineecho:succ80|{{#expr:1.1*(5/833)*80 + 17/49}}}} round 1 }}% 
+|{{#expr:{{#vardefineecho:picks80|{{#expr:{{#var:succ80}}*6000/({{#var:succ80}}*2+(1-{{#var:succ80}})*10)}}}} round 0}}
+|{{Coins|{{#expr:trunc ({{#var:picks80}} * 2 * {{#var:PRICEonepick}}) }}}}
+|{{Formatexpr|floor(43*{{#var:picks80}})}} {{SCP|Thieving}}
+|{{plinkp|Rogue equipment|pic=Rogue top}}
+|{{plinkp|Ardougne Diary#Hard|pic=Task Master icon}}
+|-
+|90
+|{{#expr: 100 * {{#vardefineecho:succ90nd|{{#expr:(5/833)*90 + 17/49}}}} round 1 }}% 
+|{{#expr:{{#vardefineecho:picks90nd|{{#expr:{{#var:succ90nd}}*6000/({{#var:succ90nd}}*2+(1-{{#var:succ90nd}})*10)}}}} round 0}}
+|{{Coins|{{#expr:trunc ({{#var:picks90nd}} * 2 * {{#var:PRICEonepick}}) }}}}
+|{{Formatexpr|floor(43*{{#var:picks90nd}})}} {{SCP|Thieving}}
+|{{plinkp|Rogue equipment|pic=Rogue top}}
+|
+|-
+|90
+|{{#expr: 100 * {{#vardefineecho:succ90|{{#expr:1.1*(5/833)*90 + 17/49}}}} round 1 }}% 
+|{{#expr:{{#vardefineecho:picks90|{{#expr:{{#var:succ90}}*6000/({{#var:succ90}}*2+(1-{{#var:succ90}})*10)}}}} round 0}}
+|{{Coins|{{#expr:trunc ({{#var:picks90}} * 2 * {{#var:PRICEonepick}}) }}}}
+|{{Formatexpr|floor(43*{{#var:picks90}})}} {{SCP|Thieving}}
+|{{plinkp|Rogue equipment|pic=Rogue top}}
+|{{plinkp|Ardougne Diary#Hard|pic=Task Master icon}}
+|-
+|94+
+|100% 
+|3000
+|{{Coins|{{#expr:trunc (3000 * 2 * {{#var:PRICEonepick}}) }}}}
+|{{Formatexpr|floor(43*3000)}} {{SCP|Thieving}}
+|{{plinkp|Rogue equipment|pic=Rogue top}}
+|{{plinkp|Ardougne Diary#Hard|pic=Task Master icon}}/{{plinkp|Thieving cape}}
+|Players stop failing entirely with the [[Ardougne diary | Ardougne diary (hard)]] bonus, or at level 99 with the [[Thieving cape]].
+|}
+If you have 85 or higher Farming, your loot is better, yielding about 53,340 extra gp/hour relative to 71 Farming.
+
+{{Money making}}

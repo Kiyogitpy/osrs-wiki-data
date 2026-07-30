@@ -1,0 +1,92 @@
+{{External|rs}}
+{{Infobox NPC
+|name = Fishing spot
+|image = [[File:Fishing spot new.webp|300px]]
+|release = [[19 November]] [[2025]]
+|update = Sailing is OUT TODAY!
+|members = Yes
+|location = Varies
+|options = Harpoon
+|examine = I can see fish swimming in the water.
+|map = No
+|id = 15074,15078,15081,15085
+|leagueRegion = No
+}}
+'''Fishing spots''' for [[lantern harpooning]] can be found at [[The Onyx Crest]], [[Laguna Aurorae]], [[Wintumber Island]], and [[Buccaneers' Haven]], requiring a [[Sailing]] level of 47, 58, 63, 76 respectively. They can be fished for [[raw swordtip squid]] and [[raw jumbo squid]].
+
+A [[Harpoon (weapon)|harpoon]] is required to fish at these spots, as you cannot [[barehanded fish]] here unlike some other spots which use harpoons.
+
+==Locations==
+{{ObjectTableHead}}
+{{ObjectLocLine
+|name = Fishing spot (lantern)
+|location = [[The Onyx Crest]]
+|members = Yes
+|mapID = 0
+|plane = 0
+|x:3002,y:2271|x:3003,y:2274|x:3003,y:2275|x:3004,y:2279|x:3004,y:2280
+|mtype = pin
+|leagueRegion = N/A
+}}
+{{ObjectLocLine
+|name = Fishing spot (lantern)
+|location = [[Laguna Aurorae]]
+|members = Yes
+|mapID = 0
+|plane = 0
+|x:1176,y:2717|x:1179,y:2717|x:1183,y:2719|x:1184,y:2723|x:1173,y:2724|x:1178,y:2717
+|mtype = pin
+|leagueRegion = N/A
+}}
+{{ObjectLocLine
+|name = Fishing spot (lantern)
+|location = [[Wintumber Island]]
+|members = Yes
+|mapID = 0
+|plane = 0
+|x:2074,y:2601|x:2074,y:2604|x:2076,y:2608|x:2074,y:2602|x:2071,y:2596
+|mtype = pin
+|leagueRegion = N/A
+}}
+{{ObjectLocLine
+|name = Fishing spot (lantern)
+|location = [[Buccaneers' Haven]]
+|members = Yes
+|mapID = 0
+|plane = 0
+|x:2075,y:3675|x:2078,y:3672
+|mtype = pin
+|leagueRegion = N/A
+}}
+{{ObjectTableBottom}}
+
+==Harpoon==
+{{Fishing info
+|name = Fishing spot (lantern)
+|level = 52
+|xp = Varies
+|tool = {{plink|Harpoon}} OR<br /> [[Harpoon (weapon)|variants]], AND<br />any lit [[lantern]]
+|bait = Nothing
+|bucket = No
+}}
+
+===Main drops===
+{{DropsTableHead}}
+{{DropsLineSkill|name=Raw swordtip squid|quantity=1|rarity=common|skill=Fishing}}
+{{DropsLineSkill|name=Raw jumbo squid|quantity=1|rarity=common|skill=Fishing}}
+{{DropsTableBottom}}At 69 Fishing, approximately 69% of the catches will be swordtip squids and 31% will be jumbo squids. At 91 fishing, a sample of 1000 fish yielded 620 swordtip squids and 380 jumbo squids suggesting that the rate does improve with higher levels.
+
+===Conditional drops===
+The following table shows items which can additionally be received upon a successful resource roll.
+
+{{DropsTableHead}}
+{{DropsLineSkill|name=Clue bottle (beginner)|quantity=1|rarity=rare|skill=Fishing}}
+{{DropsLineSkill|name=Clue bottle (easy)|quantity=1|rarity=rare|skill=Fishing}}
+{{DropsLineSkill|name=Clue bottle (medium)|quantity=1|rarity=rare|skill=Fishing}}
+{{DropsLineSkill|name=Clue bottle (hard)|quantity=1|rarity=rare|skill=Fishing}}
+{{DropsLineSkill|name=Clue bottle (elite)|quantity=1|rarity=rare|skill=Fishing}}
+{{DropsLineSkill|name=Heron|quantity=1|rarity=Unknown|skill=Fishing}}
+{{DropsTableBottom}}
+
+{{Fishing spots}}
+[[Category:Needs skilling success chart]]

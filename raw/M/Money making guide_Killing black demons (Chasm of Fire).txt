@@ -1,0 +1,61 @@
+{{MMGWarning|G.E prices are much lower than indicated due to new update. Drop rates are estimates and may have a high level of inaccuracy.}}
+{{Mmgtable
+|Activity = Killing [[black demon]]s in the [[Chasm of Fire]] for [[Yama]] contracts.
+|Exclude = Yes
+|Category = Combat/High
+|Experience1 = Magic
+|Experience1num = 582
+|Experience2 = Ranged
+|Experience2num = 160
+|Experience3 = Prayer
+|Experience3num = 65
+|Image = [[File:Chasm_of_Fire.png|300px]]
+|Input1 = Steel cannonball
+|Input1isph = y
+|Input1num = 1450
+|Input2 = Soul rune
+|Input2isph = n
+|Input2num = 10
+|Input3 = Cosmic rune
+|Input3isph = y
+|Input3num = 12
+|Intensity = Low
+|Item = 
+[[Purging staff]], [[tome of fire]], [[dwarf multicannon]]
+|Location = [[Chasm of Fire]]
+|Members = Yes
+|Other =
+* [[Forgotten brew]] and a [[super restore potion]] if using magic. (Or [[imbued heart]])
+* [[Ranging potion]] or [[super combat potion]] if using melee or ranged.
+* [[Herb sack]], [[ash sanctifier]], and [[soul bearer]] are useful tools for demon drops.
+* [[Dramen staff]] or similar transportation.
+|Output1 = Malicious ashes
+|Output1num = {{#vardefineecho:kph|2}}
+|Output2 = Contract of divine severance
+|Output2num = {{#expr:1*((1/30)/5)}}
+|Output3 = Contract of bloodied blows
+|Output3num = {{#expr:1*((1/30)/5)}}
+|Output4 = Contract of forfeit breath
+|Output4num = {{#expr:1*((1/30)/5)}}
+|Output5 = Contract of sensory clouding
+|Output5num = {{#expr:1*((1/30)/5)}}
+|Output6 = Contract of glyphic attenuation
+|Output6num = {{#expr:1*((1/30)/5)}}
+|Quest = [[A Kingdom Divided]]
+|Skill = {{SCP|Magic|82+}},{{SCP|Prayer|43+}} recommended.
+|isperkill = y
+|kph = 220
+|Details = 
+'''The profit rate assumes {{#var:kph}} kills per hour using [[Dark Demonbane]], [[Mark of Darkness]] and a [[dwarf multicannon]] in a safespot to ensure psudo-multicombat; without caring about the sigil colours. Default KPH (220) was tested without max stats or gear and may be higher in practice. {{Colour|Red|This content is new. G.E prices are not accurate yet.}}'''
+
+Drop rates are doubled if killing demons on-sigil, KPH may be lower and require more banking if using multiple sets of gear, but the added drop rates can be lucrative.
+
+Drop rates are based upon a ''personal'' sample size of 143 dropped contracts and should be considered unofficial rates. Magic is selected as a combat style due to speed but Melee/Ranged are completely viable and may have differing KPH. A rough estimate for a melee setup is 160-180 KPH. Profit takes the average of all contract values for flexibility, players may earn more than the average if they selectively farm the most expensive one.
+
+Lower KPH setups can be very AFK and act as a profitable levelling method with high profits. Cannoning is not required and is simply presented as an option for speed.
+
+For melee it's advised to use [[Protect from Melee]] within the demon aggro radius and use prayer potions. For Ranged and Magic many safespots are available, or the same method as melee can be effective and provide substantial afk combat periods until prayer potions must be consumed. Stat boosting potions and [[Preserve]] are strongly recommended to increase rates and duration of trips.
+
+}}
+{{Money making}}
+[[Category:MMG/Combat]]

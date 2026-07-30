@@ -1,0 +1,127 @@
+{{External|rs}}
+{{Infobox Item
+|defver = 4
+|version1 = 1 dose
+|version2 = 2 dose
+|version3 = 3 dose
+|version4 = 4 dose
+|bucketname1 = (1)
+|bucketname2 = (2)
+|bucketname3 = (3)
+|bucketname4 = (4)
+|name1 = Goblin potion(1)
+|name2 = Goblin potion(2)
+|name3 = Goblin potion(3)
+|name4 = Goblin potion(4)
+|image1 = [[File:Goblin potion(1).png]]
+|image2 = [[File:Goblin potion(2).png]]
+|image3 = [[File:Goblin potion(3).png]]
+|image4 = [[File:Goblin potion(4).png]]
+|release = [[9 February]] [[2022]]
+|update = Land of the Goblins
+|members = Yes
+|quest = [[Land of the Goblins]]
+|tradeable = No
+|equipable = No
+|stackable = No
+|noteable = No
+|options = Drink, Empty, Drop
+|examine1 = 1 dose of Goblin transmogrification potion.
+|examine2 = 2 doses of Goblin transmogrification potion.
+|examine3 = 3 doses of Goblin transmogrification potion.
+|examine4 = 4 doses of Goblin transmogrification potion.
+|value1 = 50
+|value2 = 100
+|value3 = 150
+|value4 = 200
+|weight1 = 0.020
+|weight2 = 0.025
+|weight3 = 0.030
+|weight4 = 0.035
+|id1 = 26587
+|id2 = 26585
+|id3 = 26583
+|id4 = 26581
+}}
+{{Synced switch
+|version1 = [[File:Goblin potion(1) detail.png|left|130x200px]]
+|version2 = [[File:Goblin potion(2) detail.png|left|130x200px]]
+|version3 = [[File:Goblin potion(3) detail.png|left|130x200px]]
+|version4 = [[File:Goblin potion(4) detail.png|left|130x200px|class=pageimage]]
+}}
+A '''goblin potion''' is a transmogrification potion made during [[Land of the Goblins]] by using an [[Toadflax potion (unf)|unfinished toadflax potion]] with [[Pharmakos berries]]. The potion, usable only within the [[Goblin Cave]] and [[Goblin Temple]], will transform the player into a [[goblin (race)|goblin]]. This potion is also used in [[Hopespear's Will]].
+
+The potion's effects will wear off if "in direct sunlight", the player wears something other than a [[goblin mail]], teleports, or if the player attacks something. It requires 47 [[Herblore]] to make the 3-dose potion and yields 55 experience.
+
+==Goblin selection==
+[[File:Goblin potion selection interface.png|thumb|The interface used to select the player's appearance as a goblin.]]
+After drinking the potion, an interface opens to prompt players to select their appearance as a goblin.
+
+{| class="wikitable" style="text-align:center;"
+!Type
+!Appearance
+!Chat head
+!Type
+!Appearance
+!Chat head
+|-
+|1
+|[[File:Goblin mail equipped (Goblin 1).png|140px]]
+|[[File:Goblin 1 chathead.png]]
+|2
+|[[File:Goblin mail equipped (Goblin 2).png|130px]]
+|[[File:Goblin 2 chathead.png]]
+|-
+|3
+|[[File:Goblin mail equipped (Goblin 3).png|130px]]
+|[[File:Goblin 3 chathead.png]]
+|4
+|[[File:Goblin mail equipped (Goblin 4).png|140px]]
+|[[File:Goblin 4 chathead.png]]
+|-
+|5
+|[[File:Goblin mail equipped (Goblin 5).png|130px]]
+|[[File:Goblin 5 chathead.png]]
+|6
+|[[File:Goblin mail equipped (Goblin 6).png|130px]]
+|[[File:Goblin 6 chathead.png]]
+|}
+
+==Creation==
+{{Recipe
+|skill1 = Herblore
+|skill1lvl = 47
+|skill1boostable = No
+|skill1exp = 55
+|notes = {{SCP|Quest}} Partial completion of [[Land of the Goblins]]
+|members = Yes
+|ticks = 2
+|mat1 = Toadflax potion (unf)
+|mat2 = Pharmakos berries
+|mat2cost = No
+|output1 = Goblin potion(3)
+|output1cost = No
+}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 23 April 2026
+|update = Leagues VI Changes
+|change = Teleporting by using an Ancient Magicks spell while under the effect of a Goblin Potion no longer causes stretching.
+}}
+{{Subject changes
+|date = 9 March 2022
+|update = PJ Timer & New Broadcast Settings
+|change = Player models will no longer be distorted when transforming into a goblin and then teleporting.
+}}
+{{Subject changes
+|date = 9 February 2022
+|update = Land of the Goblins
+|poll = Tombs of Amascut, Quests & GIM Improvements
+|change = The item was added to the game.
+}}
+{{Subject changes footer}}
+
+{{Land of the Goblins}}
+{{Potions}}

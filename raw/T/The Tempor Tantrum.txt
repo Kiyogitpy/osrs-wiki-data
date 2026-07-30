@@ -1,0 +1,288 @@
+{{Infobox Activity
+|name = The Tempor Tantrum
+|image = [[File:The Tempor Tantrum.png|300px]]
+|release = [[19 November]] [[2025]]
+|update = Sailing is OUT TODAY!
+|members = Yes
+|location = [[The Storm Tempor]]
+|skills = [[Sailing]]
+|music = [[Test Your Sails]]
+|map = {{Map|x=3032|y=2850|zoom=0}}
+|leagueRegion = No
+}}
+'''The Tempor Tantrum''' is a [[Barracuda Trial]] located in the [[Storm Tempor]], just south of [[The Pandemonium]], which requires level 30 [[Sailing]]{{Boostable|no}}. It can be started by talking to the trial master, [[Rum-dashed Ralph]].
+{{Tile markers box|Module:Tile markers/The Tempor Tantrum (box locations with labels).json|Marlin Rank Crates}}
+Due to the dangerous storms surrounding [[Tempoross Cove]], merchants are unable to sail through the area. The [[Barracudas]] sail through the storm to pick up [[rum shipments]] from [[merchant ship]]s south of the storm, then ferry them back north to the Barracudas' boat. [[Lost supplies]] also litter the area. Delivering all the rum shipments and collecting all the lost supplies in the time given will award a player a barracuda rank.
+
+An [[iron helm]] and [[Oak mast with cloth sail|oak mast]] are required to attempt the trial. Only [[Skiff|Skiffs]] may be used.
+
+If the trial area is left, the player has 10 seconds to return or their progress will be lost.
+
+Players cannot use [[crewmates]] during Tempor Tantrum; if there are crew members present on their ship, they will be unable to start the trial. Rum-dashed Ralph can open the Crew Management interface to allow players to dismiss their crewmates immediately before starting.
+
+==Navigating and hazards==
+[[Gentle rapids]] will provide a speed boost to a player's ship. This boost stacks with the number of rapids sailed over, but decays over time.
+
+[[Lightning cloud]]s appear and move around the trial area, occasionally becoming larger and emitting bolts of lightning. These will reduce a ship's speed and cause damage.
+
+Rocks litter the area. Running into a rock will immediately kill a ship's momentum, reducing it to normal speed again.
+
+* Lap 1 - '''Red'''
+* Lap 2 - '''Blue'''
+* Lap 3 - '''Yellow'''
+
+===Swordfish rank===
+{|class=wikitable
+!Route for Swordfish rank
+|-
+|{{Map|width=500|height=500|mapID=-1|plane=0|mtype=line|align=center|zoom=1|x=3035|y=2850|group=swordfish
+|mtype:line,stroke:#F3304B,desc:First lap
+,2994:2891,2978:2866,2981:2848,2978:2828,2990:2808,3001:2788,3012:2768,3057:2792,3065:2811,3077:2825,3078:2863,3082:2875,3084:2896,3053:2920,
+|mtype:circle,r:4.5,fill:#F3304B,fill-opacity:0.5,stroke-opacity:0.1,stroke:#F3304B
+,2994.5:2891,2978.5:2866,2981.5:2848,2978.5:2828,2990.5:2808,3001.5:2788
+,3012.5:2768,3057.5:2792,3065.5:2811,3077.5:2825,3078.5:2863,3082.5:2875,3084.5:2896,3053.5:2920,
+|mtype:media,img:Barracuda Trials - Crate icon.png,size:15px
+,2994:2891,2978:2866,2981:2848,2978:2828,2990:2808,3001:2788,3012:2768
+,3057:2792,3065:2811,3077:2825,3078:2863,3082:2875,3084:2896,3053:2920
+|mtype:rstext,label:Delivery point,fontsize:11px,weight:bold,colour:,3035,2915
+|mtype:dot,fill:#00FFFF,3036:2926,3037,2766,desc:Boats
+}}
+|}
+
+===Shark rank===
+{|class=wikitable
+!Route for Shark rank
+|-
+|{{Map|width=500|height=500|mapID=-1|plane=0|mtype=line|align=center|zoom=1|x=3035|y=2850|group=shark
+|mtype:line,stroke:#F3304B,desc:First lap
+,3035:2922,3017:2898,3014:2885,3005:2875,3003:2870,3003:2832
+,3005:2825,3025:2814,3025:2795,3035:2786,3050:2765,3055:2762
+,3070:2768,3085:2800,3094:2835,3092:2840,3081:2855,3079:2862
+,3082:2875,3059:2907,3047:2911,3035:2914
+|mtype:line,stroke:#55D5D5,desc:Second lap
+,3035:2914,3027:2914,3013:2910,2982:2884,2977:2864,2977:2859
+,2985:2803,3000:2783,3019:2762,3043:2762,3058:2794,3074:2830
+,3075:2855,3064:2882,3064:2897,3059:2906,3047:2910,3035:2914
+|mtype:rstext,label:Delivery point,fontsize:11px,weight:bold,colour:,3035,2915
+|mtype:dot,fill:#00FFFF,3036:2926,3037,2766,desc:Boats
+}}
+|}
+
+===Marlin rank===
+{|class=wikitable
+!Route for smoother Marlin
+|-
+|{{Map|width=500|height=500|mapID=-1|plane=0|mtype=line|align=center|zoom=1|x=3035|y=2850|group=marlin2
+|mtype:line,stroke:#F3304B,desc:First lap
+,3035:2922,3017:2898,3014:2885,3005:2875,3003:2870,3003:2832
+,3005:2825,3025:2814,3025:2795,3035:2786,3050:2765,3055:2762
+,3070:2768,3085:2800,3094:2835,3092:2840,3081:2855,3079:2862
+,3082:2875,3059:2907,3047:2911,3035:2914
+|mtype:line,stroke:#55D5D5,desc:Second lap
+,3035:2914,3027:2914,3013:2910,2982:2884,2977:2864,2977:2859
+,2985:2803,3000:2783,3019:2762,3043:2762,3058:2794,3074:2830
+,3075:2855,3064:2882,3064:2897,3059:2906,3047:2910,3035:2914
+|mtype:line,stroke:#FFC338,desc:Third lap
+,3035:2914,3027:2913,3013:2909,2983:2884,2963:2883,2957:2880
+,2955:2874,2958:2870,2965:2865,2966:2849,2955:2830,2953:2810
+,2955:2804,2983:2785,3000:2769,3021:2760,3037:2760,3070:2761
+,3088:2766,3095:2773,3116:2840,3116:2856,3116:2856,3094:2880
+,3073:2916,3036:2926,
+|mtype:circle,r:4.5,fill:#F3304B,fill-opacity:0.5,stroke-opacity:0.1,stroke:#F3304B
+,3018.5:2889,3001.5:2866,3004.5:2834,3006.5:2819,3030.5:2815,3028.5:2789
+,3077.5:2775,3082.5:2800,3093.5:2835,3078.5:2863,3082.5:2875,3059.5:2904
+|mtype:circle,r:4.5,fill:#55D5D5,fill-opacity:0.5,stroke-opacity:0.1,stroke:#55D5D5
+,2994.5:2891,2978.5:2866,2981.5:2848,2978.5:2828,2990.5:2808,3001.5:2788
+,3012.5:2768,3037.5:2762,3057.5:2792,3065.5:2811,3077.5:2825,3060.5:2882
+|mtype:circle,r:4.5,fill:#FFC338,fill-opacity:0.5,stroke-opacity:0.1,stroke:#FFC338
+,2963.5:2882,2965.5:2865,2957.5:2829,2953.5:2809,2966.5:2795,2987.5:2777
+,3095.5:2775,3119.5:2855,3093.5:2882,3084.5:2896,3079.5:2906,3053.5:2920
+|mtype:media,img:Barracuda Trials - Crate icon.png,size:15px
+,3018:2889,3001:2866,3004:2834,3006:2819,3030:2815,3028:2789,3077:2775,3082:2800,3093:2835
+,3078:2863,3082:2875,3059:2904,2994:2891,2978:2866,2981:2848,2978:2828,2990:2808,3001:2788
+,3012:2768,3037:2762,3057:2792,3065:2811,3077:2825,3060:2882,2963:2882,2965:2865,2957:2829
+,2953:2809,2966:2795,2987:2777,3095:2775,3119:2855,3093:2882,3084:2896,3079:2906,3053:2920
+|mtype:rstext,label:Delivery point,fontsize:11px,weight:bold,colour:,3035,2915
+|mtype:dot,fill:#00FFFF,3036:2926,3037,2766,desc:Boats
+}}
+|}
+
+{|class=wikitable
+!Route for faster Marlin
+|-
+|{{Map|width=500|height=500|mapID=-1|plane=0|mtype=line|align=center|zoom=1|x=3035|y=2850|group=marlin
+|mtype:line,stroke:#F3304B,desc:First lap
+,3036:2926,3018:2889,3001:2866,3004:2834,3006,2819,3028,2789,3077:2775
+,3087:2769,3095:2775,3082:2800,3093:2835,3119:2855,3093:2882,3084:2896,3079:2906
+,3053:2920,3036:2926
+
+|mtype:line,stroke:#55D5D5,desc:Second lap
+,3036:2926,2994:2891,2978:2866,2981:2848,2978:2828,2990:2808
+,3001:2788,3012:2768,3037:2762,3057:2792,3065:2811,3077:2825
+,3078:2863,3082:2875,3060:2882,3059:2904,3036:2926
+
+|mtype:line,stroke:#FFC338,desc:Third lap
+,3035:2922,3017:2898,3014:2885,3005:2875,3003:2870,3005:2825
+,3025:2814,3030:2815,3037:2766,2987,2777,2966,2795,2953,2809
+,2957,2829,2965,2865,2963,2882,3036,2926
+
+|mtype:circle,r:4.5,fill:#F3304B,fill-opacity:0.5,stroke-opacity:0.1,stroke:#F3304B
+,3018.5:2889,3001.5:2866,3004.5:2834,3006,2819,3028,2789,3077.5:2775,3095.5:2775
+,3082.5:2800,3093.5:2835,3119.5:2855,3093.5:2882,3084.5:2896,3079.5:2906,3053.5:2920
+
+|mtype:circle,r:4.5,fill:#55D5D5,fill-opacity:0.5,stroke-opacity:0.1,stroke:#55D5D5
+,2994.5:2891,2978.5:2866,2981.5:2848,2978.5:2828,2990.5:2808
+,3001.5:2788,3012.5:2768,3037.5:2762,3057.5:2792,3065.5:2811,3077.5:2825
+,3078.5:2863,3082.5:2875,3060.5:2882,3059.5:2904
+
+|mtype:circle,r:4.5,fill:#FFC338,fill-opacity:0.5,stroke-opacity:0.1,stroke:#FFC338
+,3030.5:2815,2987.5:2777,2966.5:2795,2953.5:2809,2957.5:2829,2965.5:2865,2963.5:2882
+
+|mtype:media,img:Barracuda Trials - Crate icon.png,size:15px
+,3018,2889,3001,2866,3004,2834,3006,2819,3028,2789,3077,2775,3095,2775
+,3082,2800,3093,2835,3119,2855,3093,2882,3084,2896,3079,2906,3053,2920
+,2994,2891,2978,2866,2981,2848,2978,2828,2990,2808,3001,2788,3012,2768
+,3037,2762,3057,2792,3065,2811,3077,2825,3078,2863,3082,2875,3060,2882
+,3059,2904,3030:2815,2987,2777,2966,2795,2953,2809,2957,2829,2965,2865
+,2963,2882
+|mtype:rstext,label:Delivery point,fontsize:11px,weight:bold,colour:,3035,2915
+|mtype:dot,fill:#00FFFF,3036:2926,3037,2766,desc:Boats
+}}
+|}
+
+==Tips==
+[[File:Barracuda trial interface (The Tempor Tantrum).png|thumb|right|The rank selection interface for The Tempor Tantrum Barracuda trial.]]
+* Only one rum shipment can be collected at a time, necessitating multiple loops around the course at higher difficulties.
+* If using a [[game client]] that allows it, increase draw distance to see crates from farther away. Tile markers can also be used to plot a route to follow.
+* Hull and mast upgrades can drastically improve trial times, and can be built using boosts such as a [[spicy stew]]. Some useful upgrades for skiffs are listed below:
+{|class="wikitable align-left-3 align-left-4" style="text-align:center;"
+!{{SCP|Sailing}} Level
+!{{SCP|Construction}} Level
+!Boat part
+!Materials
+!Cost
+!Boat Speed
+!Boat hitpoints
+|-
+|31
+|23
+|{{ilink|Teak hull#Skiff|pic=Teak hull and hull parts icon|txt=Teak hull}}
+|{{plink|Teak hull parts}} x10<br/>{{plink|Steel nails}} x300<br/>{{plink|Swamp tar}} x20
+{{plink|Lead bar}} x5
+|{{Coins|{{GEP|Teak hull parts|10}} + {{GEP|Steel nails|300}} + {{GEP|Swamp tar|20}}}}
+|2
+|60
+|-
+|rowspan=2|36
+|rowspan=2|26
+|rowspan=2|{{ilink|Teak mast and canvas sails#Skiff|pic=Teak mast and canvas sails icon|txt=Teak mast and canvas sails}}
+|rowspan=2|{{plink|Teak logs}} x10<br/>{{plink|Steel nails}} x40<br/>{{plink|Bolt of canvas}} x5
+|rowspan=2|{{Coins|{{GEP|Oak logs|10}} + {{GEP|Steel nails|40}} + {{GEP|Bolt of canvas|5}}}}
+!Speed Boost Duration
+!Acceleration
+|-
+|24
+|0.5
+|-
+|52
+|45
+|{{ilink|Mahogany mast and canvas sails#Skiff|pic=Mahogany mast and canvas sails icon|txt=Mahogany mast and canvas sails}}
+|{{plink|Mahogany logs}} x10<br />{{plink|Mithril nails}} x40<br />{{plink|Bolt of canvas}} x5
+|{{Coins|{{GEP|Mahogany logs|10}} + {{GEP|Mithril nails|40}} + {{GEP|Bolt of canvas|5}}}}
+|27
+|0.5
+|}
+
+==Rewards==
+Rewards include the [[stormy key]], [[barrel stand]] and [[Ralph's fabric roll]]. A barrel stand is required to build a [[keg (Facility)|keg]] facility on a ship. Additionally, [[Whirlpool surprise]] is unlocked by achieving the Shark rank and can be obtained by talking to [[Rum-dashed Ralph]].
+
+Additionally, completing the Marlin rank has a 1/240 chance to award [[Barracuda paint]].
+
+Completing trials awards experience, with an additional one-time bonus when a new rank is achieved by beating the target time. Prior ranks must be earned before the next is available to attempt, starting with Swordfish. Additionally, each crate picked up during the trials has a chance of giving you 1 [[sawmill coupon (oak plank)]].
+{| class="wikitable"
+|+
+!colspan="2" | Rank
+!Trial XP
+!Lost Supplies
+!Cumulative lap XP
+!Target Time
+!Cumulative XP/hr
+!Bonus XP
+!Reward
+|-
+|[[File:Unranked icon.png|center]]
+|Unranked
+|150
+|150
+|300
+| -
+|
+| -
+| -
+|-
+|[[File:Swordfish rank icon.png|center]]
+|Swordfish
+|385
+|210
+|595
+|1:48
+|20,000
+|1,000
+|{{Plink|Stormy key}}
+|-
+|[[File:Shark rank icon.png|center]]
+|Shark
+|650
+|375
+|1,025
+|2:51
+|21,600
+|2,000
+|{{Plink|Barrel stand}}
+{{Plink|Whirlpool surprise}}
+|-
+|[[File:Marlin rank icon.png|center]]
+|Marlin
+|1,250
+|540
+|1,790
+|4:30
+|23,800
+|3,000
+|{{Plink|Ralph's fabric roll}}
+|}
+
+<!-- Here to fill the experience sources bucket, hidden to avoid showing duplicate data on the page -->
+<div style="display:none;">
+{{Sailing info
+|version1 = Unranked
+|version2 = Swordfish
+|version3 = Shark
+|version4 = Marlin
+|name = The Tempor Tantrum (Barracuda Trial)
+|skill1name = Sailing
+|skill1lvl = 30
+|skill1exp1 = 150
+|skill1exp2 = 385
+|skill1exp3 = 650
+|skill1exp4 = 1250
+}}
+</div>
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 17 December 2025
+|update = More Sailing and Interface Changes
+|change =
+* Your boat can no longer get stuck on the scoreboard buoy during the Tempor Tantrum.
+* Barracuda Trials now finish when you sail away, meaning you can only start a trial when close by.
+}}
+{{Subject changes
+|date = 26 November 2025
+|update = Sailing: Week One Feedback & Fixes
+|change = Fixed issues with extra trial boxes and uneven box collision within all Barracuda Trials.
+}}
+{{Subject changes footer}}
+
+{{Barracuda Trials}}

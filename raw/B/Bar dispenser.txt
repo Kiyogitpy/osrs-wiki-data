@@ -1,0 +1,61 @@
+{{Infobox Scenery
+|version1 = Empty
+|version2 = Pouring
+|version3 = Hot
+|version4 = Cooled
+|name = Bar dispenser
+|image1 = [[File:Bar dispenser (Empty).png|250x250px]]
+|image2 = [[File:Bar dispenser (Pouring).png|250x250px]]
+|image3 = [[File:Bar dispenser (Hot).png|250x250px]]
+|image4 = [[File:Bar dispenser (Cooled).png|250x250px]]
+|release = [[23 August]] [[2005]]
+|update = Blast Furnace
+|members = Yes
+|quest = N/A
+|location = [[Keldagrim]]
+|options1 = Check
+|options2 = None
+|options3 = Take, Check
+|options4 = Take, Check
+|examine1 = Your bars will come out here.
+|examine2 = Your bars will come out here.
+|examine3 = The bars are glowing hot!
+|examine4 = Your bars are ready to take.
+|map = {{Map|mapID=10022|x:1940,y:4963|mtype=pin}}
+|id1 = 9093
+|id2 = 9094
+|id3 = 9095
+|id4 = 9096
+}}
+
+The '''bar dispenser''' is part of the [[Blast Furnace]] minigame. The metal melted in the [[melting pot]] is cast into bars using this machine. Players can collect the bars when they are cooled, or by wearing [[ice gloves]]. The cooling can be sped up with a [[bucket of water]].
+
+When using a bucket of water to cool down the glowing hot bars, all other players standing within five tiles of the dispenser will have their bars cooled as well, including [[Ironman Mode|Ironman]] accounts.{{CiteDiscord|author=Mod Ash|url=https://discord.com/channels/324132423636090880/431834766325841920/1345881413571837994|date=2 March 2025|quote=When one player who's got hot bars uses a bucket of water there, the bars are cooled for them ''and for any other player within 5 tiles, including Ironmen'', whose bars were also in the same hot state at the time.|image=Ash bar dispenser cooling.png|archiveurl=https://reldo.runescape.wiki/i/27962794#chat-messages-431834766325841920-1345881413571837994|archivedate=2026-03-07}}
+
+Up to 28 bars of a given type can be held by the bar dispenser.
+
+==Contribution experience==
+{{Skill info
+|name = Subject name
+|skill1name = Smithing
+|skill1lvl = 1
+|skill1exp = 1.5
+|skill1note = Experience is granted to all players who have recently contributed to the manual operation of the Blast Furnace.
+|loc = Blast Furnace
+|facility = Bar dispenser
+|timename = Cooldown time
+|time = 10 ticks
+}} 
+
+During manual operation of the [[blast furnace]], a token amount of [[Smithing]] experience is awarded to all players who have recently helped operate the furnace at the moment bars are being dispensed to one of the participants.{{CiteTwitter|author=Mod Ash|url=https://twitter.com/JagexAsh/status/1537490827643170823|date=16 June 2022|archiveurl=https://reldo.runescape.wiki/i/103931|archivedate=28 February 2023|quote=If someone's successfully smelting there, everyone who's been helping operate the machinery recently enough gets a little token XP like that. (Specifically 1.5.)}} Methods of contribution include driving the [[pedals]], refueling the [[Stove (Blast Furnace)|stove]], operating the [[Pump (Blast Furnace)|pump]], and keeping an eye on the [[temperature gauge]]. When the molten metal is poured into the dispenser, all contributing participants are given 1.5 Smithing experience, including the player whose bars are being cast in case they helped operate the machinery (on top of the regular experience granted for smelting the bars).
+
+As it is not possible to contribute to the smelting process on official Blast Furnace [[world]]s, given it is delegated to the dwarves working there, no token contribution experience is granted on those worlds. There is a cooldown period of 10 ticks (6 seconds) after receiving this experience bonus before it can be received again.
+
+==Trivia==
+*A comment left in the code for the token contribution experience describes its function as follows: <code>// EVERYONE GETS XP HURRAH</code>.{{CiteTwitter|author=Mod Ash|url=https://twitter.com/JagexAsh/status/891666375021821953|date=30 July 2017|archiveurl=https://reldo.runescape.wiki/i/99936|archivedate=28 February 2023|quote=The developer's comment in the code says something like "XP for all - hooray!" if I recall correctly.}}
+
+==References==
+{{Reflist}}
+
+{{Blast Furnace}}
+[[Category:Bank PIN protection]]

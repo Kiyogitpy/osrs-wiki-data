@@ -1,0 +1,343 @@
+{{Mmgtable
+|Activity = Completing solo [[Tombs of Amascut]] at raid level 545
+|Image = [[File:Tombs_of_Amascut_-_Fighting_Zebak.png|300px]]
+|Skill =
+* {{SCP|Attack|95+}}, {{SCP|Strength|95+}}, {{SCP|Defence|90+}}, {{SCP|Hitpoints|95+}}, {{SCP|Ranged|90+}} recommended
+* {{SCP|Magic|94+}}
+* {{SCP|Prayer|77+}} recommended
+|Item =
+* See setup below
+|Quest = [[Beneath Cursed Sands]] completed to access Tombs of Amascut
+|Other = [[King's Ransom]] to use [[Piety]] (strongly recommended)<br/>[[Rigour]] and [[Augury]] unlocked (strongly recommended)<br/>Completion of [[Mage Arena II]] to use imbued [[God capes]] <br/>
+|Other Benefits = Varied {{SCP|Combat}}
+|isperkill = y
+|kph = 1.7
+{{#vardefine:regchance|0.9148}} <!-- Chance player will receive regular loot (i.e. no unique) -->
+|Input1 = Divine super combat potion(2)
+|Input1num = 1
+|Input2 = Sanfew serum(4)
+|Input2num = 5
+|Input3 = Prayer regeneration potion(4)
+|Input3num = 1
+|Input4 = Surge potion(4)
+|Input4value = {{GEP|Torstol potion (unf)|4/3}} + {{GEP|Demonic tallow|4/3}}
+|Input4num = 1
+|Input5 = Toxic blowpipe
+|Input5num = 75
+|Input5value = {{GEP|Zulrah's scales}}+{{GEP|Dragon dart|1/5}}
+|Input5note = (Dragon darts + Scales)
+|Input6 = Resurrect Greater Ghost
+|Input6value = {{GEP|Fire rune|10}}+{{GEP|Blood rune|5}}+{{GEP|Cosmic rune}}
+|Input6num = 15
+|Input7 = Seeking dragon arrow
+|Input7num = 20
+|Input8 = Tumeken's shadow
+|Input8num = 150
+|Input8value = {{GEP|Chaos rune|5}}+{{GEP|Soul rune|2}}
+|Input8note = (Charges)
+|Input9 = Black chinchompa
+|Input9num = 6
+|Input10 = Ruby dragon bolts (e)
+|Input10num = 2 <!-- with upgraded quiver, .2 * number of ZCB specs per raid (estimated 10) -->
+|Output1 = Tumeken's shadow (uncharged)
+|Output1num = {{#expr:1*(1/16.5) * (1 - {{#var:regchance}})}}
+|Output2 = Masori mask
+|Output2num = {{#expr:1*(1/8.25) * (1 - {{#var:regchance}})}}
+|Output3 = Masori body
+|Output3num = {{#expr:1*(1/8.25) * (1 - {{#var:regchance}})}}
+|Output4 = Masori chaps
+|Output4num = {{#expr:1*(1/8.25) * (1 - {{#var:regchance}})}}
+|Output5 = Elidinis' ward
+|Output5num = {{#expr:1*(1/5.5) * (1 - {{#var:regchance}})}}
+|Output6 = Osmumten's fang
+|Output6num = {{#expr:1*(1/4.71) * (1 - {{#var:regchance}})}}
+|Output7 = Lightbearer
+|Output7num = {{#expr:1*(1/5.50) * (1 - {{#var:regchance}})}}
+|Output8 = Coins
+|Output8num = {{#expr:3*((1/27)*10023)*{{#var:regchance}}}}
+|Output8value = 1
+|Output9 = Cache of runes
+|Output9num = {{#expr:3*((1/27)*1.5)*{{#var:regchance}}}}
+|Output9value = {{Average drop value|mob=Cache of runes|raw=y}}
+|Output10 = Blood essence
+|Output10num = {{#expr:3*((1/27)*1.5)*{{#var:regchance}}}}
+|Output11 = Death rune
+|Output11num = {{#expr:3*((1/27)*433)*{{#var:regchance}}}}
+|Output12 = Soul rune
+|Output12num = {{#expr:3*((1/27)*207)*{{#var:regchance}}}}
+|Output13 = Ranarr seed
+|Output13num = {{#expr:3*((1/27)*5)*{{#var:regchance}}}}
+|Output14 = Toadflax seed
+|Output14num = {{#expr:3*((1/27)*8.5)*{{#var:regchance}}}}
+|Output15 = Snapdragon seed
+|Output15num = {{#expr:3*((1/27)*8.5)*{{#var:regchance}}}}
+|Output16 = Torstol seed
+|Output16num = {{#expr:3*((1/27)*5.5)*{{#var:regchance}}}}
+|Output17 = Magic seed
+|Output17num = {{#expr:3*((1/27)*2)*{{#var:regchance}}}}
+|Output18 = Coconut milk
+|Output18num = {{#expr:3*((1/27)*8.5)*{{#var:regchance}}}}
+|Output19 = Cactus spine
+|Output19num = {{#expr:3*((1/27)*14)*{{#var:regchance}}}}
+|Output20 = Potato cactus
+|Output20num = {{#expr:3*((1/27)*40)*{{#var:regchance}}}}
+|Output21 = Lily of the sands
+|Output21num = {{#expr:3*((1/27)*9.5)*{{#var:regchance}}}}
+|Output22 = Raw shark
+|Output22num = {{#expr:3*((1/27)*37.5)*{{#var:regchance}}}}
+|Output23 = Raw manta ray
+|Output23num = {{#expr:3*((1/27)*23)*{{#var:regchance}}}}
+|Output24 = Mahogany logs
+|Output24num = {{#expr:3*((1/27)*50)*{{#var:regchance}}}}
+|Output25 = Sapphire
+|Output25num = {{#expr:3*((1/27)*38.5)*{{#var:regchance}}}}
+|Output26 = Emerald
+|Output26num = {{#expr:3*((1/27)*36.5)*{{#var:regchance}}}}
+|Output27 = Ruby
+|Output27num = {{#expr:3*((1/27)*28.5)*{{#var:regchance}}}}
+|Output28 = Diamond
+|Output28num = {{#expr:3*((1/27)*25)*{{#var:regchance}}}}
+|Output29 = Dragonstone
+|Output29num = {{#expr:3*((1/27)*30.5)*{{#var:regchance}}}}
+|Output30 = Gold ore
+|Output30num = {{#expr:3*((1/27)*103)*{{#var:regchance}}}}
+|Output31 = Gold bar
+|Output31num = {{#expr:3*((1/27)*46.5)*{{#var:regchance}}}}
+|Output32 = Dragon med helm
+|Output32num = {{#expr:3*((1/27)*3.5)*{{#var:regchance}}}}
+|Output33 = Dragon dart tip
+|Output33num = {{#expr:3*((1/27)*192.5)*{{#var:regchance}}}}
+|Output34 = Battlestaff
+|Output34num = {{#expr:3*((1/27)*14)*{{#var:regchance}}}}
+|Category = Combat/High
+|Intensity = High
+|Members = Yes
+|Details = '''The profit rate assumes {{#var:kph}} kills per hour in solos with 0 deaths. Your actual profits may be higher or lower depending on your actual kc/hour, your group size, the number of deaths per raid and luck. 1.7 kills per hour requires minimal downtime, few mistakes and efficient strategies. Your average raid time is roughly 33 minutes with max gear. The supply cost given is the average supply cost for completing a raid solo with a Tumeken's shadow.'''
+}}[[File:545 suggested invocations.png|thumb|Suggested invocations for 545, replace "Jog for it" with "Walk for it" when learning, ~2% reduction in profit.]]
+
+Most of the profit from Tombs of Amascut comes from the raid's unique drops. The chance of a unique being received varies based on a number of factors such as raid level, total damage done, number of deaths and number of players. This guide assumes the rate for a deathless solo 545 raid level is approximately 1/12.2, assuming a 3 down Warden with no skull skips and no dinhs at Kephri. The weighting for unique drops is:
+{| class="wikitable align-left-2" style="text-align:center;"
+|+500+ Invocation Unique Weighting
+|-
+! colspan="2" |Item
+!Weighting (% chance)
+![[GE]] Price
+|-
+|{{plinkt|Lightbearer}}
+|1/5.5 (21.21%)
+|{{Coins|{{GEP|Lightbearer|1}}}}
+|-
+|{{plinkt|Osmumten's fang}}
+|1/4.7 (18.18%)
+|{{Coins|{{GEP|Osmumten's fang|1}}}}
+|-
+|{{plinkt|Elidinis' ward}}
+| rowspan="1" |1/5.5 (18.18%)
+|{{Coins|{{GEP|Elidinis' ward|1}}}}
+|-
+|{{plinkt|Masori mask}}
+| rowspan="3" |1/8.25 (12.12%)
+|{{Coins|{{GEP|Masori mask|1}}}}
+|-
+|{{plinkt|Masori body}}
+|{{Coins|{{GEP|Masori body|1}}}}
+|-
+|{{plinkt|Masori chaps}}
+|{{Coins|{{GEP|Masori chaps|1}}}}
+|-
+|{{plinkt|Tumeken's shadow (uncharged)}}
+| rowspan="1" |1/16.5 (6.06%)
+|{{Coins|{{GEP|Tumeken's shadow (uncharged)|1}}}}
+|}
+This page assumes that you are using the setup below.
+
+== Mini Guide ==
+
+=== 545 ===
+
+==== Example runs ====
+* Seercull (33:50.4): https://youtu.be/fo4lmUt1iFE
+* Seercull (32:40.2): https://youtu.be/e2YBNZT_GdU
+* ZCB (32:28.2): https://youtu.be/5TQJaeYmEDo
+
+This guide will '''NOT''' explain how the invocations and mechanics of the raid work, for more information about that see [[Tombs of Amascut/Strategies]]. This guide is aimed for people who have a general understanding of the raid.
+
+The 35 minute timer depending on your room times may not allow for skull skipping. Power -> Life suggested, use preserve at Zebak and at warden p3.
+
+Suggested setup should allow for minimal flicking, '''the inventory is set up in that specific way to allow 1 way switches with rigour'''. Once Apmeken is done you simply equip melee gear and everything falls into place. You can opt to bring more range switches if comfortable, this is quite minimal. With more than a 6 way, bowing zebak is better albeit by a hair, an 8 way saves ~10 seconds at zebak though you can only bring 3 sanfews and 1 regen in that case.
+
+'''NOTE: if you're missing any melee switches or have any downgrades, you may not be able to 3 down warden, bring SGS in that case over a restore. Depending on downgrades, you may even need AGS, check the core calc ('''https://rs.coronne.io/) '''for specifics.'''
+
+{{Equipment
+|align = right
+|head = Ancestral hat
+|cape = Dizana's quiver
+|neck = Amulet of rancour
+|ammo = Seeking dragon arrow
+|ammo2 = Ruby dragon bolts (e)
+|weapon = Black chinchompa
+|weaponquantity = 6
+|torso = Masori body (f)
+|legs = Masori chaps (f)
+|shield = Avernic defender
+|gloves = Ferocious gloves
+|boots = Avernic treads (max)
+|ring = Lightbearer
+}}
+{{Inventory
+|align = right
+|Keris partisan of the sun|Zaryte crossbow|Bone dagger|Osmumten's fang (or)
+|Tumeken's shadow|Ancestral robe top|Occult necklace (or)|Sanguine torva full helm
+|Imbued saradomin cape|Ancestral robe bottom|Confliction gauntlets|Ultor ring
+|Ghrazi rapier|Sanguine torva platebody|Toxic blowpipe|Sanfew serum
+|Infernal cape|Sanguine torva platelegs|Sanfew serum|Sanfew serum
+|Book of the dead|Twisted bow|Sanfew serum|Sanfew serum
+|Divine rune pouch|Divine super combat potion(2)|Prayer regeneration potion(4)|Surge potion(4)
+}}
+{{Rune pouch|align=right
+|Aether rune\1
+|Lava rune\1
+|Blood rune\1
+|Death rune\1
+}}
+
+Splits to aim for
+ Path of Apmeken  - 1:45-1:55
+ Baba - 3:15-3:45 
+ Path of Scabaras - 0:50 - 0:55
+ Kephri - 4:50-5:15
+ Path of Het - 0:35-0:45
+ Akkha - 4:50 - 5:20
+ Path of Crondis - 0:32
+ Zebak - 3:55-4:20
+ Wardens - 8:45-9:45 (assumes skull skipping everything, but you would kill skulls if it's going to be the time breaker)
+
+==== Baba ====
+Bone dagger spec at the start (optional). Kill the baboons for death charge (5:1 is likely preferable if you do not bring a [[Zaryte crossbow]]).
+
+===== Legacy =====
+Red-x possible while 5 ticking through dragging (5:1), see relevant videos. However this is no longer necessary (even with Quiet Prayers invocation, you only take ~30-40 damage). You may opt to do this if you took significant damage from Ampken.
+
+Baboons are "on a timer", what this means that some amount of time has to go before [[Ba-Ba]] can spawn them. At roughly 70% you want to stop doing 5:1 to force baboons to spawn if you want to have [[Death Charge]] from them.
+
+===== Path of Apmeken =====
+Kill order: Shaman -> Cursed -> range/mage/volatile -> melee. Try to blow up melees and baboon thralls with volatiles. Hitting something is always better than losing ticks while trying to get to a higher priority monkey. 
+
+==== Kephri ====
+<gallery widths="300" heights="200" caption="Kephri entries">
+File:Kephri_-_entrytrick.webm|Kephri entry trick, do '''not''' quick enter.
+File:Kephri_-_tickfix.webm|Kephri tickfix entry, this can be done by default now that [[Bone dagger]] has been fixed.
+File:Kephri tiles.png|Place the blue tile first, then the green tile.
+File:545 shifted rangers.png|thumb|How rangers should look after second set of swarms.
+</gallery>
+Use rabba trap to trap both rangers, swarm first set (preferably not letting any leak), swarm until 14. You can hit the melee scarab twice before needing to start swarming, keep [[Piety]] on during swarming to reduce damage from melee scarab. You must walk close to the first swarm after hitting the melee scarab to reduce projectile delay. During the second set of swarms, move to the south eastern edge of the room as you hit arcane to shift the rangers so only one can hit you.
+
+See image for where to place dungs; you need to either do the entry trick or tick fix with a 4t weapon once to make it to the purple tile without losing ticks.
+
+Bone dagger at the '''START''' of Kephri{{efn|Bone dagger bug has been fixed. See [[Update:Varlamore & Summer Sweep-Up Combat Tweaks|6 August 2025 update]].}}. Death charge for keris. If spec hasn't regened before you're low health you can redemption from the agile scarabs.
+
+==== Akkha ====
+<gallery widths="300" heights="200" caption="Akkha transitions">
+File:Akkha_-_East to West Transition.webm|Transition from east to west.
+File:Akkha - North to South transition bad.webm|Transition south from north when getting a bad proc (i.e. procing south)
+File:Akkha - North to South transition good.webm|Transition south from north when getting a good proc (i.e. procing north)
+</gallery>
+Do not lose hits, step back when shadows are about to spawn. Losing 1t can result in a massive loss of time if you miss proccing shadows for memory. If you're using Runelite, "raids death indicator" is a useful plugin to know when to step back.
+
+Going counter clockwise is technically better than going clockwise, this is because the transitions from north <-> south are worse than west <-> east.
+
+If running out of sanfews for w/e reason, can pray [[Mystic Might]] when shadows are not up to preserve some prayer.
+
+==== Zebak ====
+[[File:Path of Crondis - Solo Guide.webm|thumb|right|Consistent 32.4s Path of Crondis method]]
+Use shadows, spec with ZCB.
+
+If Zebak is level 4 and you're healthy it is worth taking range hits off prayer to pray against the blood barrage. It should be noted that every 3 blood barrages zebak spawns the blood spawns and does not need to be prayed against.
+
+===== Path of Crondis =====
+You should do the puzzle like in the video every single time. You have a small chance of getting hit by acid on the way to the first waterfall once as the acid appears on the first tile you need to path to. After that you are able to dodge the second wave of acid. You can ignore the acid for the second waterfall, it will never hit you if you haven't lost any ticks before.
+
+* In teams do '''not''' use the jug on the waterfall, but use it on the tree.
+
+
+
+==== The Wardens ====
+Tank orbs to 75 and rapid heal to 76, stay close to Obelisk to avoid losing time to projectile delay.
+
+Stay melee distance during p2 to reduce damage taken (optional). Death charge every core (especially if speccing core), pray preserve once salt ends.
+
+==== ZCB ====
+A brief note on [[Zaryte crossbow]] usage, it can be brought over a seercull, you'd also want a [[Surge potion]] over a sanfew. ZCB usage is the following:
+
+# Baba: Bone dagger -> Surge. Can blowpipe 2 baboons for a ZCB p3, only do so during boulders.
+# Akkha: Spec as much as you dare, surge pot at the start.
+# Zebak: Adrenaline -> ZCB -> Surge -> ZCB (-> ZCB off cd)
+# Warden p3 on entry  Adrenaline -> ZCB -> Surge -> ZCB (-> ZCB off cd, should regen for p4)
+
+=== 500s ===
+500s do not differ that much from 545s, the main difference is well, you have spec... The GP/H is roughly the same as 545 invocation, it's largely preference. 
+
+There's two recommended setups for 500, with [[Quiet Prayers]] and without. Below you can find setups for each, QP is preferred once comfortable with the raid. With the QoL changes to e.g. [[Ba-Ba]] it's quite comfortable to do them.
+
+==== Setups ====
+Only real difference between the two setups are that you want a dds for QP, you may also bring it for non-QP setups.
+
+===== Quiet Prayers =====
+{|
+!{{Equipment
+|align = left
+|head = Sanguine torva full helm
+|cape = Dizana's quiver
+|neck = Amulet of rancour
+|ammo = Seeking dragon arrow
+|ammoquantity = 
+|ammo2 = Ruby dragon bolts (e)
+|ammo2quantity = 
+|weapon = Voidwaker
+|torso = Masori body (f)
+|legs = Sanguine torva platelegs
+|shield = Avernic defender
+|gloves = Ferocious gloves
+|boots = Avernic treads (max)
+|ring = Lightbearer
+}}
+!{{Inventory|Tumeken's shadow|Imbued saradomin cape|Ancestral robe top|Ancestral hat|Toxic blowpipe|Occult necklace (or)|Ancestral robe bottom|Confliction gauntlets|Zaryte crossbow|Infernal cape|Sanguine torva platebody|Chinchompa\10|Sanfew serum|Necklace of rupture|Masori chaps (f)|Dragon dagger|Sanfew serum|Sanfew serum|Sanfew serum|Sanfew serum|Osmumten's fang (or)|Ghrazi rapier|Keris partisan of the sun|Divine super combat potion(2)|Twisted bow|Sanfew serum|Book of the dead|Divine rune pouch
+|align = left
+}}
+![[File:500s Toa suggested invos.png|thumb|Suggested 500s invocations with Quiet Prayers]]
+|}
+===== Non Quiet Prayers =====
+{|
+!{{Equipment
+|align = left
+|head = Sanguine torva full helm
+|cape = Dizana's quiver
+|neck = Amulet of rancour
+|ammo = Seeking dragon arrow
+|ammoquantity = 
+|ammo2 = Ruby dragon bolts (e)
+|ammo2quantity = 
+|weapon = Voidwaker
+|torso = Masori body (f)
+|legs = Sanguine torva platelegs
+|shield = Avernic defender
+|gloves = Ferocious gloves
+|boots = Avernic treads (max)
+|ring = Lightbearer
+}}
+!{{Inventory|Tumeken's shadow|Imbued saradomin cape|Ancestral robe top|Ancestral hat|Toxic blowpipe|Occult necklace (or)|Ancestral robe bottom|Confliction gauntlets|Zaryte crossbow|Infernal cape|Sanguine torva platebody|Chinchompa\10|Sanfew serum|Necklace of rupture|Masori chaps (f)|Sanfew serum|Sanfew serum|Sanfew serum|Sanfew serum|Sanfew serum|Osmumten's fang (or)|Ghrazi rapier|Keris partisan of the sun|Divine super combat potion(2)|Twisted bow|Sanfew serum|Book of the dead|Divine rune pouch
+|align = left
+}}
+![[File:500s_ToA_invocations_no_QP.png|thumb|Suggested 500s invocations without Quiet Prayers]]
+|}
+
+==== Kephri ====
+Entry trick is preferred in 500s, allows you to do 3 4t attacks, [[Voidwaker]] twice into a keris stab. You don't need Rabba trap as you aren't running ''More Overlords''.
+
+
+
+==Notes==
+{{Notelist}}
+
+{{Money making}}
+[[Category:MMG/Combat]]

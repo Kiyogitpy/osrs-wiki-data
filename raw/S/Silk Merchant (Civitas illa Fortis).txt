@@ -1,0 +1,29 @@
+{{Infobox NPC
+|name = Silk Merchant
+|image = [[File:Silk Merchant (Civitas illa Fortis).png|120px]]
+|release = [[20 March]] [[2024]]
+|update = Varlamore: Part One
+|members = Yes
+|location = [[Civitas illa Fortis]]
+|shop = [[Fortis Silk Stall]]
+|options = Talk-to, Trade
+|examine = A provider of silky goodness.
+|map = {{Map|x=1676|y=3113|r=4|plane=0|mtype=square|mapID=-1}}
+|id = 13334
+|leagueRegion = Varlamore
+}}
+[[File:Silk Merchant (Civitas illa Fortis) chathead.png|left]]
+The '''Silk Merchant''' is the owner of the [[Fortis Silk Stall]], found in the north-west corner of the [[bazaar]] in [[Civitas illa Fortis]].
+
+==Stock==
+{{StoreTableHead|sellmultiplier=500|buymultiplier=500|delta=0|bucket=No}}
+{{StoreLine|name=Needle|stock=5|restock=5}}
+{{StoreLine|name=Thread|stock=100|restock=5}}
+{{StoreLine|name=Silk|stock=50|restock=25}}
+{{StoreTableBottom}}
+
+==Dialogue==
+{{hastranscript|npc}}
+
+{{Civitas illa Fortis}}
+{{Shops}}

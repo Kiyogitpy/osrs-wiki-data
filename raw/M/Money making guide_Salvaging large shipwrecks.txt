@@ -1,0 +1,85 @@
+{{Mmgtable
+|Activity = Salvaging [[large shipwreck]]s
+|Define variables = 
+{{#vardefine:goldring|300/2218}}
+{{#vardefine:sapphirering|300/2218}}
+{{#vardefine:emeraldring|300/2218}}
+{{#vardefine:diamondring|200/2218}}
+{{#vardefine:oysterpearls|200/2218}}
+{{#vardefine:facilitybottle|1/1000}}
+{{#vardefine:alch|{{#expr:{{#var:sapphirering}}+{{#var:emeraldring}}+{{#var:diamondring}}+{{#var:oysterpearls}}+{{#var:facilitybottle}}}}}}
+|Image = [[File:Large shipwreck.png|300px]]
+|Skill = 
+* {{SCP|Sailing|53}}
+* {{SCP|Construction|30}}
+* {{SCP|Magic|55}}
+|Item =
+* [[Sloop]] with 2 [[Mithril salvaging hook]]s
+* [[Salvaging station (facility)]]
+|Quest =
+* {{SCP|Quest}} [[Pandemonium]]
+|Intensity = Low
+|Other = 
+* {{SCP|Sailing|59}} and {{SCP|Construction|52}} for [[adamant salvaging hook]]s
+* [[Chisel]] to cut [[Oyster pearls]] (if not casting [[High Level Alchemy|HA]])
+* [[Log Basket]], [[Plank sack]] and [[Seed box]] to store [[Teak logs|teak logs]], [[Oak plank|oak planks]], seeds and frags
+* [[Gem bag]] to store gems from opening [[Casket|caskets]]
+|Experience1 = Sailing
+|Experience1num = (48*(1/3)+48*(0.3)*(2/3))+24 <!--Find + Sort xp, If 2/3 of salvages are done by crew on salvaging hooks for 30% experience-->
+|Experience2 = Magic
+|Experience2num = {{#var:alch}}*65
+|isperkill = y
+|kph = 360
+|kph name = Salvage per hour
+|Input1 = High Level Alchemy
+|Input1value = {{GEP|Fire rune|5}}+{{GEP|Nature rune}}
+|Input1num = {{#var:alch}} <!--Add alchable qtys as nature runes-->
+|Output1 = Sapphire ring
+|Output1num = {{#var:sapphirering}}
+|Output1value = {{HA|Sapphire ring}}
+|Output2 = Emerald ring
+|Output2num = {{#var:emeraldring}} {{#var:}}
+|Output2value = {{HA|Emerald ring}}
+|Output3 = Steel nails
+|Output3num = {{#expr:3*(200/2218)}}
+|Output4 = Oyster pearls
+|Output4num = {{#var:oysterpearls}}
+|Output4value = {{HA|Oyster pearls}}
+|Output5 = Diamond ring
+|Output5num = {{#var:diamondring}}
+|Output5value = {{HA|Diamond ring}}
+|Output6 = Casket
+|Output6num = {{#expr:1*(100/2218)}}
+|Output6value = {{Average drop value|casket|raw=y}}
+|Output7= Mithril cannonball
+|Output7num = {{#expr:3.5*(50/2218)}}
+|Output8= Mithril nails
+|Output8num = {{#expr:3*(30/2218)}}
+|Output9= Adamant cannonball
+|Output9num = {{#expr:4*(10/2218)}}
+|Output10= Hemp seed
+|Output10num = {{#expr:3*(10/2218)}}
+|Output11= Elkhorn frag
+|Output11num = {{#expr:3*(10/2218)}}
+|Output12= Cotton seed
+|Output12num = {{#expr:3*(5/2218)}}
+|Output13= Pillar frag
+|Output13num = {{#expr:3*(2/2218)}}
+|Output14= Camphor seed
+|Output14num = {{#expr:1*(1/2218)}}
+|Output15= Facility bottle (empty)
+|Output15num = {{#var:facilitybottle}}
+|Output15value = {{HA|Facility bottle (empty)}}
+|Output16= Oak plank
+|Output16num = {{#expr:1*(50/2218)}}
+|Location = [[The ocean]]
+|Category = Skilling
+|SkillCategory = Sailing
+|Members = Yes
+|Details = 
+[[Large shipwreck]]s are located far out at sea, such as south of the [[Great conch]], [[Pest Control Island]], and [[Deepfin Point]]. Salvage and profit assume minimal banking; casting [[High Level Alchemy]] on [[Sapphire ring|sapphire rings]], [[Emerald ring|emerald rings]], [[Diamond ring|diamond rings]], [[Oyster pearls|oyster pearls]] (if not cutting into [[pearl bolt tips]]), and [[Facility bottle|facility bottles]]; storing [[Teak logs|teak logs]] in a [[Log basket|log basket]], [[Oak plank|oak planks]] in a [[Plank sack|plank sack]], uncut gems from caskets in a [[Gem bag|gem bag]], and the seeds and frags in a [[Seed box|seed box]]; and sorting salvage on your boat with the [[Salvaging station (facility)|salvaging station boat facility]].
+
+Experience rates assume you hook 1/3 of the salvage yourself. Salvage and experience per hour can be increased by using tick-manipulation and higher tier salvaging hooks.
+}}
+{{Money making}}
+[[Category:MMG/Skilling]]

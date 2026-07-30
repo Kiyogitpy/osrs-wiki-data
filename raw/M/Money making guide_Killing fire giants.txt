@@ -1,0 +1,62 @@
+{{Mmgtable
+|Activity = Killing [[fire giant]]s
+|Image = [[File:Fire giant (Waterfall Dungeon, 1) safespot.png|300px]]
+|Skill = {{SCP|Ranged|40+}} (50+ recommended) or {{SCP|Magic|13+}} ([[Fire Strike]])
+|Item =
+* Good [[combat]] [[equipment]]
+* [[Rope]]
+* A few pieces of [[food]]
+|Quest = [[Waterfall Quest]]
+|Other =
+* [[Iron equipment|Iron]] [[ammunition]] (or better) to [[Ranged|range]] with or [[runes]] to [[mage]] with.
+* {{SCP|Slayer|55}} and {{SCP|Ranged|61}} for [[Broad bolts]] (optional)
+* {{SCP|Magic|55}} for [[High Level Alchemy]] (optional)
+* {{SCP|Attack|30}} and {{SCP|Magic}} to use a [[Smoke battlestaff]] (optional)
+* {{SCP|Attack|60}}, {{SCP|Strength}}, {{SCP|Defence}} if choosing [[Melee]] instead
+|Experience1 = Combat
+|Experience1num = 444
+|Experience2 = Hitpoints
+|Experience2num = 148
+|Experience3 = Slayer
+|Experience3num = 111
+|isperkill = y
+|kph = 100
+|Input1 = Mind rune
+|Input1num = 1200
+|Input1isph = y
+|Input2 = Water rune
+|Input2num = 1200
+|Input2isph = y
+|Output1 = Rune scimitar
+|Output1num = 1*(1/128)
+|Output2 = Mithril sq shield
+|Output2num = 1*(1/64)
+|Output3 = Fire rune
+|Output3num = ((37*(1/128)) + (150*(1/12.8)))
+|Output4 = Chaos rune
+|Output4num = 5*(7/128)
+|Output5 = Blood rune
+|Output5num = 5*(4/128)
+|Output6 = Fire battlestaff
+|Output6num = 1*(1/128)
+|Output7 = Rune arrow
+|Output7num = 12*(5/128)
+|Output8 = Law rune
+|Output8num = 2*(1/128)
+|Output9 = Ranarr weed
+|Output9num = 1*(19/128*1/78.4)
+|Output10 = Ensouled giant head
+|Output10num = 1*(1/20)
+|Output11 = Rare drop table
+|Output11num = ((1*(1/128)*{{RDTValue}}) + (1*(11/128)*{{GDTValue}}))
+|Output11value = 1
+|Location = [[Waterfall Dungeon]]
+|Category = Combat/Mid
+|Members = Yes
+|Intensity = Low
+|Details = '''The profit rate assumes {{#var:kph}} kills per hour. Your actual profits may be higher or lower depending on your speed and luck.'''
+
+[[Fire giant]]s in the [[Waterfall Dungeon]] unlocked during the [[Waterfall Quest]] drop valuable items like the [[Rune scimitar]]. In the Waterfall Dungeon, they may be [[ranged]] or [[mage]]d safely because there is a [[safespot]] both behind the rock in the middle of the room and in the doorway as the giants are too large (two spaces wide) to attack you. Because of this, it is often quite crowded there, but if you can find an empty world to kill them, you can make a decent sum of money. They can also be [[melee]]d with base 60 stats.
+}}
+{{Money making}}
+[[Category:MMG/Combat]]

@@ -1,0 +1,149 @@
+{{Infobox Scenery
+|version1 = Normal
+|version2 = Depleted
+|name1 = Rubium deposit
+|name2 = Rocks
+|image1 = [[File:Rubium deposit.png|250px]]
+|image2 = [[File:Rubium deposit (depleted).png|250px]]
+|release = [[19 November]] [[2025]]
+|update = Sailing is OUT TODAY!
+|members = Yes
+|quest = No
+|location = [[Charred Dungeon]]
+|options = Mine
+|icon = [[File:Map icon - Strange rocks.png]]
+|examine1 = A large rocky outcrop.
+|examine2 = Stoney!
+|map = No
+|id1 = 58921
+|id2 = 58922
+}}
+'''Rubium deposits''' are [[Mining rocks|rocks]] found in the [[Charred Dungeon]] that can be mined at level 68 [[Mining]] to obtain [[rubium geode]]s and between 10-100 Mining XP. The geodes can be broken open with a [[hammer]] and a [[chisel]] to obtain [[rubium splinters]], the quantity of which scales with Mining level.{{Fact|Is it known whether it's Mining or Crafting level?}} The geodes are not stackable, but the splinters are, so by breaking the geodes players can remain in the mine indefinitely without banking.
+
+Only one of the two deposits is active at a time; the moment one depletes, the other replenishes. Once a player starts mining a rock, it lasts between 4 and 5 minutes, after which the next geode gathered will cause it to deplete.
+
+The resource-duplicating effects of [[Varrock armour 3]],{{Fact|Varrock armour 1 and 2 are untested.}} [[Mining cape]], and [[celestial ring]]s/[[celestial signet|signets]] can all trigger when mining a deposit.
+
+To access the deposits, players must [[moor]] at [[Charred Island]], requiring level 60 [[Sailing]], and permanently attach a [[rope]] to the [[dark hole (Charred Island)|dungeon's entrance]]. A rope spawns on a crate just south of the dungeon entrance. The route through the dungeon passes through a [[multicombat area]] with aggressive [[red dragon|red]] and [[black dragon]]s to reach the mine with [[rubium rocks]] and deposits.
+
+{| class="wikitable"
+|+
+!Mining level
+!Mining XP/hr
+!Splinters/hr
+|-
+|70
+|
+|~450
+|-
+|75
+|5,000
+|~600
+|-
+|80
+|
+|~700
+|-
+|90
+|
+|
+|-
+|97
+|10,000-11,000
+|2100-2200
+|-
+|92-99{{Clarify|Does this amount increase when under the effect of a temporary boost, such as Dragon pickaxe special attack?}}
+|
+|~2200
+|}
+
+==Locations==
+{{ObjectTableHead}}
+{{ObjectLocLine
+|name = Rubium Deposit
+|location = [[Charred Dungeon]]
+|members = Yes
+|mapID = -1
+|x:2679,y:8852|x:2685,y:8847
+|mtype = pin
+|leagueRegion = N/A
+}}
+{{ObjectTableBottom}}
+
+==Mining info==
+{{Mining info
+|name = Rubium deposit
+|level = 68
+|xp = 10-100
+|tool = [[Pickaxe]]
+|time = 4-5 minutes
+}}
+
+The deposits produce one [[rubium geode]]s on every successful mining attempt, though more can be gained using [[#Equipment|special equipment]].
+
+{{DropsTableHead}}
+{{DropsLineSkill|name=Rubium geode|quantity=1|rarity=Always|skill=Mining|gemw=no}}
+{{DropsTableBottom}}
+
+When a geode is received, a random amount of Mining experience is selected from the table below. Each value is equally likely.
+
+{| class="wikitable" style="text-align:center"
+!style="min-width:100px" | {{SCP|Mining}}&nbsp; XP
+!style="min-width:100px" | {{plinkp|Prospector kit|pic=Prospector helmet}} +2.5%
+|-
+|10.0 || 10.2
+|-
+|16.7 || 17.1
+|-
+|18.9 || 19.3
+|-
+|20.8 || 21.3
+|-
+|26.0 || 26.6
+|-
+|32.5 || 38.3
+|-
+|38.3 || 39.2
+|-
+|40.0 || 41.0
+|-
+|56.8 || 58.2
+|-
+|80.0 || 82.0
+|-
+|100.0 || 102.5
+|-
+!colspan=2 | Average
+|-
+|'''40.00''' || '''40.97'''
+|}
+
+===Pre-roll===
+{{MiningPreGemDropTable}}
+
+===Tertiary===
+{{DropsTableHead}}
+{{DropsLineSkill|skill=Mining|name=Rock golem|quantity=1|rarity=|gemw=no|raritynotes={{CiteReddit|title=Changes to Sailing and LMS Rewards Eligibility|url=https://www.reddit.com/r/2007scape/comments/1tp0qgv/comment/oo5a80k/?context=10|author=Mod Yume|quote=Yes, the pet can be obtained from mining both the Rubium Rocks and Deposits 🙂🪨|date=27 May 2026|archiveurl=https://reldo.runescape.wiki/i/27964060|archivedate=27 May 2026}}}}
+{{DropsTableBottom}}
+
+==Equipment==
+*{{plink|Varrock armour 2}} gives a 10% chance to receive an extra geode.
+*{{plink|Celestial ring}}s and [[Celestial signet|signets]] provide an invisible +4 boost to Mining level, regardless of charges. When charged with [[stardust]], they also give a 10% chance to receive an extra geode.
+*{{plink|Prospector kit|pic=Prospector helmet}} boosts Mining experience by 2.5%.
+*{{plink|Amulet of glory|pic=Amulet of glory(4)}} increases the chance of obtaining gems when charged.
+*{{plink|Mining cape}}s give a 5% chance to receive an extra geode.
+*Varrock armour, celestial rings, and Mining capes roll independently; multiple bonus resources can be given.
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 20 May 2026
+|update = The Red Reef is Out Today!
+|change = The rocks can now be mined &ndash; they were renamed from "Strange deposit" to "Rubium deposit" and given a "Mine" menu option.
+}}
+{{Subject changes footer}}
+
+==References==
+{{Reflist}}
+
+{{Mining}}

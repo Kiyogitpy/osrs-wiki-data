@@ -1,0 +1,145 @@
+{{external|rs=Crystal teleport seed}}
+{{Otheruses|def=no|the upgraded crystal|eternal teleport crystal|other uses|teleport crystal (disambiguation)}}
+{{Infobox Item
+|version1 = (1)
+|version2 = (2)
+|version3 = (3)
+|version4 = (4)
+|version5 = (5)
+|name1 = Teleport crystal (1)
+|name2 = Teleport crystal (2)
+|name3 = Teleport crystal (3)
+|name4 = Teleport crystal (4)
+|name5 = Teleport crystal (5)
+|image1 = [[File:Teleport crystal (1).png]]
+|image2 = [[File:Teleport crystal (2).png]]
+|image3 = [[File:Teleport crystal (3).png]]
+|image4 = [[File:Teleport crystal (4).png]]
+|image5 = [[File:Teleport crystal (5).png]]
+|release1 = [[19 July]] [[2005]]
+|release2 = [[19 July]] [[2005]]
+|release3 = [[19 July]] [[2005]]
+|release4 = [[19 July]] [[2005]]
+|release5 = [[5 March]] [[2015]]
+|update1 = Plague City Series Continued
+|update2 = Plague City Series Continued
+|update3 = Plague City Series Continued
+|update4 = Plague City Series Continued
+|update5 = Achievement Diaries
+|members = Yes
+|quest = No
+|tradeable = No
+|equipable = No
+|stackable = No
+|noteable = No
+|options = Lletya, Prifddinas, Toggle, Drop
+|examine = An enchanted teleportation crystal.
+|value1 = 15
+|value2 = 35
+|value3 = 45
+|value4 = 50
+|value5 = 50
+|alchable = No
+|weight = 0.001
+|id1 = 6102
+|id2 = 6101
+|id3 = 6100
+|id4 = 6099
+|id5 = 13102
+}}
+[[File:Teleport crystal detail.png|left|100px]]
+A '''teleport crystal''' is a small [[crystal]] which can teleport a player to the elven village of [[Lletya]] (and [[Prifddinas]] upon completion of the [[Song of the Elves]] quest). Both teleports are reasonably close to a [[bank]], and the [[Lletya]] teleport is close to a [[fruit tree patch]] and an [[altar]].
+
+The crystal has four teleport charges when initially received and, when used up, becomes a [[crystal teleport seed]]. It can then be recharged by [[Eluned]] for 150–750 coins; she will recharge the crystal for the player when it's out of charges; upon completing the [[Western Provinces Diary#Hard|Hard Western Provinces Diary]], she can enchant 5 instead of 3 charges. Players may possess multiple teleport crystals at the same time. After the completion of the Song of the Elves quest, crystals can be charged by [[Eluned]] in south-west Prifddinas or by the [[Elven Scout|elven scout]] at Eluned's former locations. You can find her location in [[Eluned#Finding Eluned]]
+
+Crystal teleport seeds can be obtained as a common drop from [[Elf warrior]]s and [[Elf guard]]s. Note that these are only dropped by the elves found in [[Lletya]] and [[Prifddinas]], as the elves in the [[Iorwerth Camp]] will '''not''' drop it. Players are also required to at least have started [[Mourning's End Part I]], though 50 [[Thieving]] is not required to obtain it. Elf warriors may drop it with one charge or no charges at all.
+
+After [[Song of the Elves]], players can craft an [[eternal teleport crystal]] to allow unlimited teleports. Eternal teleport crystals are crafted from the rarer [[enhanced crystal teleport seed]] rather than the common [[Crystal teleport seed|crystal teleport seeds]].
+
+{| class="wikitable"
+!Recharge #
+!Cost 
+|-
+|1st
+|{{Coins|750}}
+|-
+|2nd
+|{{Coins|600}}
+|-
+|3rd
+|{{Coins|450}}
+|-
+|4th
+|{{Coins|300}}
+|-
+|5th and thereafter
+|{{Coins|150}}
+|}
+
+==Creation==
+{{Recipe
+|notes = {{SCP|Quest}} Started [[Mourning's End Part 1]]
+|members = Yes
+|ticks = 1
+|ticksnote = There is a delay before the first seed is charged, then 1 tick for each additional seed.
+|facilities = Eluned
+|mat1 = Crystal teleport seed
+|mat1cost = no
+|mat2 = Coins
+|mat2quantity = 150
+|mat2quantitynote = Cost from fifth re-enchantment onwards. Initial enchantment is {{NoCoins|750|c}}, decreasing with each re-enchantment.
+|mat2cost = 1
+|output1 = Teleport crystal
+|output1cost = No
+}}
+
+==Teleportation options==
+{{TeleportLocationTableHead}}
+{{TeleportLocationLine|name=[[Lletya]]|x=2328|y=3170}}
+{{TeleportLocationLine|name=[[Prifddinas]]|note={{Efn|Unlocked by completing [[Song of the Elves]]|group=L}}|x=3265|y=6067|mapID=29}}
+{{TableBottom}}
+{{Notelist|group=L}}
+
+==Item sources==
+===Crystal teleport seed===
+{{Drop sources|Crystal teleport seed}}
+
+===Teleport crystal (1)===
+{{Drop sources|Teleport crystal (1)}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 23 May 2024
+|update = Minigame Tweaks, Skilling Adjustments & more!
+|change = The left-click option on elven teleport crystals can now be toggled between [[Lletya]] and [[Prifddinas]].
+}}
+{{Subject changes
+|date = 25 July 2019
+|update = Song of the Elves
+|change = The "Activate" option was replaced with "Lletya" and "Prifddinas" options.
+}}
+{{Subject changes
+|date = 31 August 2017
+|update = Fossil Island Kudos Display, the Champion's Cape, and much more.
+|change = Partially charged versions of the item could now be turned into bank placeholders.
+}}
+{{Subject changes
+|date = 5 March 2015
+|update = Achievement Diaries
+|poll = Old School Achievement Diary Rewards Poll
+|change = The teleport crystal now holds up to 5 charges if you have completed the [[Hard Western Provinces Diary]].
+}}
+{{Subject changes
+|date = 20 June 2013
+|update = Patch Notes (20 June 2013)
+|poll = Old School feature poll 5 – Dom Onion Cave, and more...
+|change = As of this update you can now recharge all your elven teleport crystals in one easy step. Simply find Eluned and she'll offer you the option to recharge them all in one go (subject to you having the right amount of coinage).
+}}
+{{Subject changes footer}}
+
+{{Crystal items}}
+{{Teleportation items}}
+{{Mourning's End Part I}}
+
+[[Category:Items with charges]]

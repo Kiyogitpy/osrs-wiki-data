@@ -1,0 +1,38 @@
+{{External|rs}}
+{{Infobox NPC
+|name = Osvald
+|image = [[File:Osvald.png|120px]]
+|release = [[22 May]] [[2006]]
+|update = Royal Trouble
+|members = Yes
+|race = [[Human]]
+|location = [[Miscellania and Etceteria Dungeon]]
+|shop = [[Miscellanian Food Shop]]
+|gender = Male
+|options = Talk-to, Trade
+|examine = If it's edible, he'll sell it.
+|map = {{Map|name=Osvald|x=2522|y=10252|mapID=-1|r=2|mtype=square}}
+|id = 1081
+|leagueRegion = Fremennik
+}}
+[[File:Osvald chathead.png|left]]
+'''Osvald''' is a [[shop]] owner in the [[Miscellania and Etceteria Dungeon|residential caves]] beneath [[Miscellania Castle]]. He runs the [[Miscellanian Food Shop]], a small store that stocks basic [[food]] and [[cooking]] supplies such as [[chocolate bar]]s, [[cheese]], and [[cabbage]].
+
+Osvald is optimistic about life in the caves, and believes they will soon be as busy as the [[Fremennik]] port town of [[Rellekka]].
+
+==Dialogue==
+{{Hastranscript|npc}}
+
+==Stock==
+{{StoreTableHead|sellmultiplier=1000|buymultiplier=550|delta=20|bucket=No}}
+{{StoreLine|name=Bread|stock=5|restock=50}}
+{{StoreLine|name=Cheese|stock=5|restock=100}}
+{{StoreLine|name=Cabbage|stock=5|restock=100}}
+{{StoreLine|name=Potato|stock=5|restock=100}}
+{{StoreLine|name=Onion|stock=5|restock=100}}
+{{StoreLine|name=Pot of flour|stock=5|restock=100}}
+{{StoreLine|name=Chocolate bar|stock=2|restock=100}}
+{{StoreLine|name=Bucket of milk|stock=5|restock=100}}
+{{StoreTableBottom}}
+
+{{Miscellania and Etceteria Dungeon}}

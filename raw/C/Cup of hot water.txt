@@ -1,0 +1,62 @@
+{{External|rs}}
+{{Infobox Item
+|name = Cup of hot water
+|image = [[File:Cup of hot water.png]]
+|release = [[28 February]] [[2005]]
+|update = One Small Favour
+|members = Yes
+|quest = No
+|tradeable = Yes
+|equipable = No
+|stackable = No
+|noteable = Yes
+|options = Empty, Drop
+|examine = It's hot!
+|value = 10
+|weight = 0.050
+|exchange = Yes
+|id = 4460
+}}
+[[File:Cup of hot water detail.png|left|130px]]
+A '''cup of hot water''' is created by using a [[bowl of hot water]] on an [[empty cup|empty tea cup]] or by heating a [[cup of water]] on a [[range]] or [[fire]]. It is solely used to make a [[Guthix rest]] potion. It is not drinkable like tea is, and it can do nothing by itself.
+
+==Creation==
+<tabber>
+Bowl of hot water=
+{{Recipe
+|members = Yes
+|ticks = 0
+|mat1 = Bowl of hot water
+|mat2 = Empty cup
+|output1 = Cup of hot water
+}}
+|-|
+Cup of water=
+{{Recipe
+|members = Yes
+|ticks = 1
+|ticksnote = Make-All is 1, then 4 ticks
+|facilities = Cooking range
+|mat1 = Cup of water
+|output1 = Cup of hot water
+}}
+</tabber>
+
+==Products==
+{{Uses material list|Cup of hot water}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 7 August 2024
+|update = Poll 82 Changes
+|change = Players can now heat a [[cup of water]] on a [[range]] or [[fire]] to create a cup of hot water.
+}}
+{{Subject changes
+|daterange = 26 April –<br/>6 June 2005
+|change = The item was renamed from "Cup hot water"{{sic}} to "Cup of hot water".
+}}
+{{Subject changes footer}}
+
+{{Tea}}
+{{One Small Favour}}

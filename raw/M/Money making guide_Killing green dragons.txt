@@ -1,0 +1,122 @@
+{{External|rs}}
+{{MMGWarning|This method can take place in the Wilderness.}}
+{{Mmgtable
+|Activity = Killing [[green dragon]]s
+|Version = Wilderness
+|Image = [[File:Green dragon.png|300px]]
+|Skill =
+* {{SCP|Combat|80+}} recommended for [[Melee]]
+* {{SCP|Ranged|60+}} recommended for [[Ranged]]
+* {{SCP|Prayer|25}} recommended for [[Protect Item]]
+|Item =
+* [[Dragon scimitar]] (Requires {{SCP|Quest|Monkey Madness I}}) if using melee, [[Rune crossbow]] if using ranged
+* Reasonably strong [[Melee]] (e.g. [[Rune equipment]] or better) or [[Ranged gear]]
+* An [[anti-dragon shield]] or a [[dragonfire shield]]
+* [[Amulet of glory|Amulet of glory]]
+* [[Looting bag]]
+|Quest = None
+|Other =
+* {{SCP|Quest|Dragon Slayer I}} for an [[anti-dragon shield]]
+* {{SCP|Slayer|55}} for [[Broad bolts]] recommended if using [[Ranged]]
+* ([[Extended antifire|Extended]]) [[Antifire potion]] if using [[Melee]]
+* {{SCP|Quest|Dragon Slayer II}} for Myths' Guild access
+* Rest [[food]] ([[lobsters]] or better)
+|Experience1 = Combat
+|Experience1num = 75*4
+|Experience2 = Hitpoints
+|Experience2num = 75*4/3
+|isperkill = y
+|kph = 180
+|Input1 = Extended antifire(4)
+|Input1num = 1.50
+|Input1isph = y
+|Input2 = Burning amulet(5)
+|Input2num = 2/125 <!-- do we assume 25 kills/trip? sure why not -->
+|Input3 = Super combat potion(4)
+|Input3num= 2.5
+|Input3isph = y
+|Input4 = Blighted manta ray
+|Input4num = 40
+|Input4isph = yes
+|Input5 = Blighted super restore(4)
+|Input5num = 18
+|Input5isph = yes
+|Output1 = Dragon bones
+|Output1num = 1
+|Output2 = Green dragonhide
+|Output2num = 1
+|Output3 = Nature rune
+|Output3num = 15*(5/128)
+|Output4 = Law rune
+|Output4num = 3*(3/128)
+|Output5 = Fire rune
+|Output5num = 37*(1/128)
+|Output6 = Adamantite ore
+|Output6num = 1*(3/128)
+|Output7 = Coins
+|Output7num = 44*(29/128) + 132*(1/5.12) + 200*(10/128) + 11*(5/128) + 400*(1/128)
+|Output7value = 1
+|Output8 = Grimy harralander
+|Output8num = 1*(1/78)
+|Output9 = Grimy ranarr weed
+|Output9num = 1*(1/99.3)
+|Output10 = Grimy irit leaf
+|Output10num = 1*(1/136.5)
+|Output11 = Grimy avantoe
+|Output11num = 1*(1/182)
+|Output12 = Grimy kwuarm
+|Output12num = 1*(1/218.5)
+|Output13 = Grimy cadantine
+|Output13num = 1*(1/273.1)
+|Output14 = Grimy lantadyme
+|Output14num = 1*(1/364.1)
+|Output15 = Grimy dwarf weed
+|Output15num = 1*(1/364.1)
+|Output16 = Adamant full helm
+|Output16num = 1*(1/128)
+|Output17 = Mithril kiteshield
+|Output17num = 1*(1/128)
+|Output18 = Rune dagger
+|Output18num = 1*(1/128)
+|Output19 = Ensouled dragon head
+|Output19num = 1*(1/35)
+|Output20 = Gem drop table
+|Output20num = 1*(5/128)
+|Output20value = {{GDTValue}}
+|Location = Immediately north of the [[Graveyard of Shadows]], in circa level 24-25 [[Wilderness]], [[Myths' Guild]] basement if players have completed [[Dragon Slayer II]]
+|Category = Combat/Mid
+|Members = Yes
+|Intensity = Moderate
+|Details = '''The profit rate assumes {{#var:kph}} kills per hour using melee in the wilderness. Your actual profits may be higher or lower depending on your method, speed, and luck.'''
+===Wilderness===
+{{Map|2978,3615|r=8|mtype=square|align=right|caption=Location of the [[green dragon]]s in the Wilderness, west of the [[Dark Warrior's Fortress]].}}
+
+[[Green dragons]] are monsters found in the [[Wilderness]], always drop [[dragon bones]] and [[green dragonhide]] (along with various other chance drops), which sell for {{NoCoins|{{GEP|Dragon bones}}}} and {{NoCoins|{{GEP|Green dragonhide}}}} respectively. This makes each kill worth {{NoCoins|{{GEP|Dragon bones}}+{{GEP|Green dragonhide}}}} coins, thus offering the player the opportunity to make a good amount of money by killing them and picking up their drops.  So, players should therefore only bring items that they are prepared to lose since '''there still are some [[player killers]] active around the zones where the green dragons are.''' 
+
+There are multiple locations to kill green dragons in the Wilderness. The location indicated on the map to the right can be reached by teleporting to the [[Bandit Camp (Wilderness)|Bandit Camp]] using the [[burning amulet]] and running south-west. This location is a relatively safe place, since players may teleport without needing an [[amulet of glory]] (for locations in level 21-30 Wilderness), or the need to run south to level 20 Wilderness or less (using a teleport other than from [[dragonstone]] jewellery can only be done in level 20 Wilderness or below).
+<!--The best location in which to kill green dragons is the area between the [[Graveyard of Shadows]] and the [[Eastern Ruins]], which is located due north of the [[Grand Exchange]], as it is the closest area inhabited by green dragons to a bank. Because this area is located north of level 20 Wilderness, players must run south in order to teleport away, unless they use one of the items listed [[Wilderness#Teleport restrictions|here]], such as a charged [[amulet of glory]]. It is recommended that players take one such item, in case they are attacked by [[Player killing|player killers]].-->
+
+Each trip will require a few minutes to bank hides and bones and return to the green dragon location.<!-- The best method of banking is to teleport to [[Edgeville]] using a charged amulet of glory, and subsequently returning to the green dragon location by teleporting to the [[Corporeal Beast]]'s lair via a [[games necklace]], exiting, and then walking west-north-west a short distance. --> Kills per hour can be maximised by picking up drops in rotation. It takes a couple of seconds for each dragon's drops to appear after being killed, so it is advisable to pick up the drops only after coming back to the same spot. Players should ensure that they have [[auto retaliate]] toggled on so that they do not accidentally waste time. Use of a [[looting bag]] is also advised.
+
+Players who have completed the [[elite Wilderness Diary]] will automatically [[note]] all dragon bones received on dragon kills in the Wilderness. This will extend the possible length of trips, since a player could hold around 50 green dragon hides in their inventory and looting bag, and just use 1 slot for dragon bones. This, of course, increases players' risk, since they will be holding twice as much loot.
+===Myths' Guild Dungeon===
+{{Map|1943,8995|r=8|mtype=square|mapID=31|align=right|caption=Location of the [[green dragon]]s in the Myths' Guild.}}
+
+Players who have completed [[Dragon Slayer II]] can kill [[green dragon]]s in the [[Myths' Guild]] basement. These are outside the wilderness and much closer to a bank, alongside ease of access with the [[mythical cape]] teleport. Kill rates will be improved by bringing the best gear available without risk of player killers, alongside faster banking options.
+
+}}
+{| class="wikitable"
+|+ Approximate kills per hour [https://dps.osrs.wiki?id=SagaciousOomlieLove]
+|-
+! Setup !! Gear !! KPH
+|-
+| Low Level Ranged || Rune crossbow safespotting || 140
+|-
+| Low Level Melee || Dragon scimitar / Dragon defender || 180
+|-
+| High Level Ranged || Dragon Hunter Crossbow || 260
+|-
+| High Level Melee || Dragon Hunter Lance || 320
+|}
+{{Money making}}
+[[Category:MMG/Combat]]

@@ -1,0 +1,109 @@
+{{Gone|update=Last Man Standing (2019)}}
+{{Confuse|Prayer potion}}
+{{Infobox Item
+|defver = 4
+|version1 = 1 dose
+|version2 = 2 dose
+|version3 = 3 dose
+|version4 = 4 dose
+|bucketname1 = (1)
+|bucketname2 = (2)
+|bucketname3 = (3)
+|bucketname4 = (4)
+|name1 = Prayer potion(1)
+|name2 = Prayer potion(2)
+|name3 = Prayer potion(3)
+|name4 = Prayer potion(4)
+|image1 = [[File:Prayer potion(1) (Last Man Standing).png]]
+|image2 = [[File:Prayer potion(2) (Last Man Standing).png]]
+|image3 = [[File:Prayer potion(3) (Last Man Standing).png]]
+|image4 = [[File:Prayer potion(4) (Last Man Standing).png]]
+|release = [[4 August]] [[2016]]
+|update = Last Man Standing
+|removal = [[29 August]] [[2019]]
+|removalupdate = Last Man Standing (2019)
+|members = Yes
+|quest = No
+|tradeable = Yes
+|equipable = No
+|stackable = No
+|noteable = Yes
+|options = Drink, Drop
+|examine1 = 1 dose of Prayer restore potion.
+|examine2 = 2 doses of Prayer restore potion.
+|examine3 = 3 doses of Prayer restore potion.
+|examine4 = 4 doses of Prayer restore  potion.
+|value1 = 100
+|value2 = 200
+|value3 = 300
+|value4 = 400
+|weight1 = 0.020
+|weight2 = 0.025
+|weight3 = 0.030
+|weight4 = 0.035
+|id1 = 20396
+|id2 = 20395
+|id3 = 20394
+|id4 = 20393
+}}
+{{Synced switch
+|version1 = [[File:Prayer potion(1) (Last Man Standing) detail.png|left|130x200px]]
+|version2 = [[File:Prayer potion(2) (Last Man Standing) detail.png|left|130x200px]]
+|version3 = [[File:Prayer potion(3) (Last Man Standing) detail.png|left|130x200px]]
+|version4 = [[File:Prayer potion(4) (Last Man Standing) detail.png|left|130x200px]]
+}}
+A '''Prayer potion''' was a [[Herblore#Potions|potion]] found in the [[Last Man Standing]] [[minigame]]. A dose of Prayer potion restores [[Prayer]] points equal to 7 + 25% of the player's current Prayer level, rounded down. It provides less Prayer point restoration than a [[super restore]] potion by 1 point per dose. Unlike normal [[prayer potion]]s, these lacked an "Empty" option.
+
+==Effects==
+Prayer restore is calculated with: <math>\lfloor PrayerLevel \times \frac{1}{4} \rfloor + 7</math>
+{| class="wikitable" style="text-align:center"
+!{{SCP|Prayer}} Level!!Boost!!{{SCP|Prayer}} Level!!Boost!!{{SCP|Prayer}} Level!!Boost
+|-
+|'''1-3'''||+7||'''36-39'''||+16||'''72-75'''||+25
+|-
+|'''4-7'''||+8||'''40-43'''||+17||'''76-79'''||+26
+|-
+|'''8-11'''||+9||'''44-47'''||+18||'''80-83'''||+27
+|-
+|'''12-15'''||+10||'''48-51'''||+19||'''84-87'''||+28
+|-
+|'''16-19'''||+11||'''52-55'''||+20||'''88-91'''||+29
+|-
+|'''20-23'''||+12||'''56-59'''||+21||'''92-95'''||+30
+|-
+|'''24-27'''||+13||'''60-63'''||+22||'''96-99'''||+31
+|-
+|'''28-31'''||+14||'''64-67'''||+23
+|-
+|'''32-35'''||+15||'''68-71'''||+24
+|}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 11 July 2019
+|update = Last Man Standing Beta and Splashing Restrictions
+|change = The item could now be made into banknotes.
+}}
+{{Subject changes
+|date = 4 August 2016
+|update = Last Man Standing
+|change = 
+*The item was made fully available with the release of Last Man Standing.
+*Each dose's value was increased from 1 to 100, 200, 300, and 400 respectively.
+}}
+{{Subject changes
+|date = 21 July 2016
+|update = Broken Armour & Open Beta
+|change = The "Empty" option was removed.
+}}
+{{Subject changes
+|date = 14 July 2016
+|update = Hidey Holes & Miniquests
+|change = The item was added to Last Man Standing beta.
+}}
+{{Subject changes footer}}
+
+{{Last Man Standing}}
+{{Last Man Standing in-game items}}
+[[Category:Last Man Standing in-game items]]

@@ -1,0 +1,191 @@
+<!--itemList generates ",Rune axe,Rune pickaxe,Rune med helm", explode pulls out the item name, the ifexpr checks if this process will go above 1200 nats (not allowed), if it does, it sets it to either 0 or whatever will fill to 1200, whichever is higher. If it is a valid item name (not an empty string from explode), then its nature rune usage and profit is added on
+-->{{#vardefine:natureRunes|0}}<!--
+-->{{#vardefine:outputProfit|0}}<!--
+-->{{#vardefine:itemList|{{Profitable alchemy list|num=17|buylimit=30|volume=180|maxItems=1200|f2p=yes}}}}<!--
+-->{{#vardefine:input1|{{#explode:{{#var:itemList}}|,|1}}}}<!--
+-->{{#vardefine:input1limit|{{GELimit|{{#var:input1}}}}}}<!--
+-->{{#ifexpr:{{#var:natureRunes}}+{{#var:input1limit}}>1200|{{#vardefine:input1limit|{{Max|{{Max|{{#expr:1200-{{#var:natureRunes}}}}|0}}|0}}}}|}}<!--
+-->{{#ifeq:{{#var:input1}}|||<!--
+--> {{#vardefine:natureRunes|{{#expr:{{#var:natureRunes}} + {{#var:input1limit}}}}}}<!--
+--> {{#vardefine:outputProfit|{{#expr:{{#var:outputProfit}} + {{#var:input1limit}} * {{Alch|{{#var:input1}}}}}}}}<!--
+-->}}<!--
+-->{{#vardefine:input2|{{#explode:{{#var:itemList}}|,|2}}}}<!--
+-->{{#vardefine:input2limit|{{GELimit|{{#var:input2}}}}}}<!--
+-->{{#ifexpr:{{#var:natureRunes}}+{{#var:input2limit}}>1200|{{#vardefine:input2limit|{{Max|{{#expr:1200-{{#var:natureRunes}}}}|0}}}}|}}<!--
+-->{{#ifeq:{{#var:input2}}|||<!--
+--> {{#vardefine:natureRunes|{{#expr:{{#var:natureRunes}} + {{#var:input2limit}}}}}}<!--
+--> {{#vardefine:outputProfit|{{#expr:{{#var:outputProfit}} + {{#var:input2limit}} * {{Alch|{{#var:input2}}}}}}}}<!--
+-->}}<!--
+-->{{#vardefine:input3|{{#explode:{{#var:itemList}}|,|3}}}}<!--
+-->{{#vardefine:input3limit|{{GELimit|{{#var:input3}}}}}}<!--
+-->{{#ifexpr:{{#var:natureRunes}}+{{#var:input3limit}}>1200|{{#vardefine:input3limit|{{Max|{{#expr:1200-{{#var:natureRunes}}}}|0}}}}|}}<!--
+-->{{#ifeq:{{#var:input3}}|||<!--
+--> {{#vardefine:natureRunes|{{#expr:{{#var:natureRunes}} + {{#var:input3limit}}}}}}<!--
+--> {{#vardefine:outputProfit|{{#expr:{{#var:outputProfit}} + {{#var:input3limit}} * {{Alch|{{#var:input3}}}}}}}}<!--
+-->}}<!--
+-->{{#vardefine:input4|{{#explode:{{#var:itemList}}|,|4}}}}<!--
+-->{{#vardefine:input4limit|{{GELimit|{{#var:input4}}}}}}<!--
+-->{{#ifexpr:{{#var:natureRunes}}+{{#var:input4limit}}>1200|{{#vardefine:input4limit|{{Max|{{#expr:1200-{{#var:natureRunes}}}}|0}}}}|}}<!--
+-->{{#ifeq:{{#var:input4}}|||<!--
+--> {{#vardefine:natureRunes|{{#expr:{{#var:natureRunes}} + {{#var:input4limit}}}}}}<!--
+--> {{#vardefine:outputProfit|{{#expr:{{#var:outputProfit}} + {{#var:input4limit}} * {{Alch|{{#var:input4}}}}}}}}<!--
+-->}}<!--
+-->{{#vardefine:input5|{{#explode:{{#var:itemList}}|,|5}}}}<!--
+-->{{#vardefine:input5limit|{{GELimit|{{#var:input5}}}}}}<!--
+-->{{#ifexpr:{{#var:natureRunes}}+{{#var:input5limit}}>1200|{{#vardefine:input5limit|{{Max|{{#expr:1200-{{#var:natureRunes}}}}|0}}}}|}}<!--
+-->{{#ifeq:{{#var:input5}}|||<!--
+--> {{#vardefine:natureRunes|{{#expr:{{#var:natureRunes}} + {{#var:input5limit}}}}}}<!--
+--> {{#vardefine:outputProfit|{{#expr:{{#var:outputProfit}} + {{#var:input5limit}} * {{Alch|{{#var:input5}}}}}}}}<!--
+-->}}<!--
+-->{{#vardefine:input6|{{#explode:{{#var:itemList}}|,|6}}}}<!--
+-->{{#vardefine:input6limit|{{GELimit|{{#var:input6}}}}}}<!--
+-->{{#ifexpr:{{#var:natureRunes}}+{{#var:input6limit}}>1200|{{#vardefine:input6limit|{{Max|{{#expr:1200-{{#var:natureRunes}}}}|0}}}}|}}<!--
+-->{{#ifeq:{{#var:input6}}|||<!--
+--> {{#vardefine:natureRunes|{{#expr:{{#var:natureRunes}} + {{#var:input6limit}}}}}}<!--
+--> {{#vardefine:outputProfit|{{#expr:{{#var:outputProfit}} + {{#var:input6limit}} * {{Alch|{{#var:input6}}}}}}}}<!--
+-->}}<!--
+-->{{#vardefine:input7|{{#explode:{{#var:itemList}}|,|7}}}}<!--
+-->{{#vardefine:input7limit|{{GELimit|{{#var:input7}}}}}}<!--
+-->{{#ifexpr:{{#var:natureRunes}}+{{#var:input7limit}}>1200|{{#vardefine:input7limit|{{Max|{{#expr:1200-{{#var:natureRunes}}}}|0}}}}|}}<!--
+-->{{#ifeq:{{#var:input7}}|||<!--
+--> {{#vardefine:natureRunes|{{#expr:{{#var:natureRunes}} + {{#var:input7limit}}}}}}<!--
+--> {{#vardefine:outputProfit|{{#expr:{{#var:outputProfit}} + {{#var:input7limit}} * {{Alch|{{#var:input7}}}}}}}}<!--
+-->}}<!--
+-->{{#vardefine:input8|{{#explode:{{#var:itemList}}|,|8}}}}<!--
+-->{{#vardefine:input8limit|{{GELimit|{{#var:input8}}}}}}<!--
+-->{{#ifexpr:{{#var:natureRunes}}+{{#var:input8limit}}>1200|{{#vardefine:input8limit|{{Max|{{#expr:1200-{{#var:natureRunes}}}}|0}}}}|}}<!--
+-->{{#ifeq:{{#var:input8}}|||<!--
+--> {{#vardefine:natureRunes|{{#expr:{{#var:natureRunes}} + {{#var:input8limit}}}}}}<!--
+--> {{#vardefine:outputProfit|{{#expr:{{#var:outputProfit}} + {{#var:input8limit}} * {{Alch|{{#var:input8}}}}}}}}<!--
+-->}}<!--
+-->{{#vardefine:input9|{{#explode:{{#var:itemList}}|,|9}}}}<!--
+-->{{#vardefine:input9limit|{{GELimit|{{#var:input9}}}}}}<!--
+-->{{#ifexpr:{{#var:natureRunes}}+{{#var:input9limit}}>1200|{{#vardefine:input9limit|{{Max|{{#expr:1200-{{#var:natureRunes}}}}|0}}}}|}}<!--
+-->{{#ifeq:{{#var:input9}}|||<!--
+--> {{#vardefine:natureRunes|{{#expr:{{#var:natureRunes}} + {{#var:input9limit}}}}}}<!--
+--> {{#vardefine:outputProfit|{{#expr:{{#var:outputProfit}} + {{#var:input9limit}} * {{Alch|{{#var:input9}}}}}}}}<!--
+-->}}<!--
+-->{{#vardefine:input10|{{#explode:{{#var:itemList}}|,|10}}}}<!--
+-->{{#vardefine:input10limit|{{GELimit|{{#var:input10}}}}}}<!--
+-->{{#ifexpr:{{#var:natureRunes}}+{{#var:input10limit}}>1200|{{#vardefine:input10limit|{{Max|{{#expr:1200-{{#var:natureRunes}}}}|0}}}}|}}<!--
+-->{{#ifeq:{{#var:input10}}|||<!--
+--> {{#vardefine:natureRunes|{{#expr:{{#var:natureRunes}} + {{#var:input10limit}}}}}}<!--
+--> {{#vardefine:outputProfit|{{#expr:{{#var:outputProfit}} + {{#var:input10limit}} * {{Alch|{{#var:input10}}}}}}}}<!--
+-->}}<!--
+-->{{#vardefine:input11|{{#explode:{{#var:itemList}}|,|11}}}}<!--
+-->{{#vardefine:input11limit|{{GELimit|{{#var:input11}}}}}}<!--
+-->{{#ifexpr:{{#var:natureRunes}}+{{#var:input11limit}}>1200|{{#vardefine:input11limit|{{Max|{{#expr:1200-{{#var:natureRunes}}}}|0}}}}|}}<!--
+-->{{#ifeq:{{#var:input11}}|||<!--
+--> {{#vardefine:natureRunes|{{#expr:{{#var:natureRunes}} + {{#var:input11limit}}}}}}<!--
+--> {{#vardefine:outputProfit|{{#expr:{{#var:outputProfit}} + {{#var:input11limit}} * {{Alch|{{#var:input11}}}}}}}}<!--
+-->}}<!--
+-->{{#vardefine:input12|{{#explode:{{#var:itemList}}|,|12}}}}<!--
+-->{{#vardefine:input12limit|{{GELimit|{{#var:input12}}}}}}<!--
+-->{{#ifexpr:{{#var:natureRunes}}+{{#var:input12limit}}>1200|{{#vardefine:input12limit|{{Max|{{#expr:1200-{{#var:natureRunes}}}}|0}}}}|}}<!--
+-->{{#ifeq:{{#var:input12}}|||<!--
+--> {{#vardefine:natureRunes|{{#expr:{{#var:natureRunes}} + {{#var:input12limit}}}}}}<!--
+--> {{#vardefine:outputProfit|{{#expr:{{#var:outputProfit}} + {{#var:input12limit}} * {{Alch|{{#var:input12}}}}}}}}<!--
+-->}}<!--
+-->{{#vardefine:input13|{{#explode:{{#var:itemList}}|,|13}}}}<!--
+-->{{#vardefine:input13limit|{{GELimit|{{#var:input13}}}}}}<!--
+-->{{#ifexpr:{{#var:natureRunes}}+{{#var:input13limit}}>1200|{{#vardefine:input13limit|{{Max|{{#expr:1200-{{#var:natureRunes}}}}|0}}}}|}}<!--
+-->{{#ifeq:{{#var:input13}}|||<!--
+--> {{#vardefine:natureRunes|{{#expr:{{#var:natureRunes}} + {{#var:input13limit}}}}}}<!--
+--> {{#vardefine:outputProfit|{{#expr:{{#var:outputProfit}} + {{#var:input13limit}} * {{Alch|{{#var:input13}}}}}}}}<!--
+-->}}<!--
+-->{{#vardefine:input14|{{#explode:{{#var:itemList}}|,|14}}}}<!--
+-->{{#vardefine:input14limit|{{GELimit|{{#var:input14}}}}}}<!--
+-->{{#ifexpr:{{#var:natureRunes}}+{{#var:input14limit}}>1200|{{#vardefine:input14limit|{{Max|{{#expr:1200-{{#var:natureRunes}}}}|0}}}}|}}<!--
+-->{{#ifeq:{{#var:input14}}|||<!--
+--> {{#vardefine:natureRunes|{{#expr:{{#var:natureRunes}} + {{#var:input14limit}}}}}}<!--
+--> {{#vardefine:outputProfit|{{#expr:{{#var:outputProfit}} + {{#var:input14limit}} * {{Alch|{{#var:input14}}}}}}}}<!--
+-->}}<!--
+-->{{#vardefine:input15|{{#explode:{{#var:itemList}}|,|15}}}}<!--
+-->{{#vardefine:input15limit|{{GELimit|{{#var:input15}}}}}}<!--
+-->{{#ifexpr:{{#var:natureRunes}}+{{#var:input15limit}}>1200|{{#vardefine:input15limit|{{Max|{{#expr:1200-{{#var:natureRunes}}}}|0}}}}|}}<!--
+-->{{#ifeq:{{#var:input15}}|||<!--
+--> {{#vardefine:natureRunes|{{#expr:{{#var:natureRunes}} + {{#var:input15limit}}}}}}<!--
+--> {{#vardefine:outputProfit|{{#expr:{{#var:outputProfit}} + {{#var:input15limit}} * {{Alch|{{#var:input15}}}}}}}}<!--
+-->}}<!--
+-->{{#vardefine:input16|{{#explode:{{#var:itemList}}|,|16}}}}<!--
+-->{{#vardefine:input16limit|{{GELimit|{{#var:input16}}}}}}<!--
+-->{{#ifexpr:{{#var:natureRunes}}+{{#var:input16limit}}>1200|{{#vardefine:input16limit|{{Max|{{#expr:1200-{{#var:natureRunes}}}}|0}}}}|}}<!--
+-->{{#ifeq:{{#var:input16}}|||<!--
+--> {{#vardefine:natureRunes|{{#expr:{{#var:natureRunes}} + {{#var:input16limit}}}}}}<!--
+--> {{#vardefine:outputProfit|{{#expr:{{#var:outputProfit}} + {{#var:input16limit}} * {{Alch|{{#var:input16}}}}}}}}<!--
+-->}}<!--
+-->{{#vardefine:input17|{{#explode:{{#var:itemList}}|,|17}}}}<!--
+-->{{#vardefine:input17limit|{{GELimit|{{#var:input17}}}}}}<!--
+-->{{#ifexpr:{{#var:natureRunes}}+{{#var:input17limit}}>1200|{{#vardefine:input17limit|{{Max|{{#expr:1200-{{#var:natureRunes}}}}|0}}}}|}}<!--
+-->{{#ifeq:{{#var:input17}}|||<!--
+--> {{#vardefine:natureRunes|{{#expr:{{#var:natureRunes}} + {{#var:input17limit}}}}}}<!--
+--> {{#vardefine:outputProfit|{{#expr:{{#var:outputProfit}} + {{#var:input17limit}} * {{Alch|{{#var:input17}}}}}}}}<!--
+-->}}<!--
+-->{{Mmgtable
+|Activity = [[High Level Alchemy|High alch]]ing profitable [[free-to-play]] items
+|Image = [[File:High Level Alchemy.gif]]
+|Skill = {{SCP|Magic|55}}
+|Item =
+* [[Staff of fire]]
+* {{Coins|20,000,000}} coins (recommended)
+|Quest = None
+|Category = Skilling
+|SkillCategory = Magic
+|Members = No
+|Intensity = Low
+|Other = None
+|Experience1 = Magic
+|Experience1num = 65
+|isperkill = y
+|kph = {{#var:natureRunes}}
+|kph name = Casts per hour
+|Input1 = Nature rune
+|Input1num = 1
+|Input2 = {{#ifeq:{{#var:input1}}|||{{#var:input1}}}}
+|Input2num = {{#ifeq:{{#var:input1}}|||{{#var:input1limit}}}} / {{#var:natureRunes}}
+|Input3 = {{#ifeq:{{#var:input2}}|||{{#var:input2}}}}
+|Input3num = {{#ifeq:{{#var:input2}}|||{{#var:input2limit}}}} / {{#var:natureRunes}}
+|Input4 = {{#ifeq:{{#var:input3}}|||{{#var:input3}}}}
+|Input4num = {{#ifeq:{{#var:input3}}|||{{#var:input3limit}}}} / {{#var:natureRunes}}
+|Input5 = {{#ifeq:{{#var:input4}}|||{{#var:input4}}}}
+|Input5num = {{#ifeq:{{#var:input4}}|||{{#var:input4limit}}}} / {{#var:natureRunes}}
+|Input6 = {{#ifeq:{{#var:input5}}|||{{#var:input5}}}}
+|Input6num = {{#ifeq:{{#var:input5}}|||{{#var:input5limit}}}} / {{#var:natureRunes}}
+|Input7 = {{#ifeq:{{#var:input6}}|||{{#var:input6}}}}
+|Input7num = {{#ifeq:{{#var:input6}}|||{{#var:input6limit}}}} / {{#var:natureRunes}}
+|Input8 = {{#ifeq:{{#var:input7}}|||{{#var:input7}}}}
+|Input8num = {{#ifeq:{{#var:input7}}|||{{#var:input7limit}}}} / {{#var:natureRunes}}
+|Input9 = {{#ifeq:{{#var:input8}}|||{{#var:input8}}}}
+|Input9num = {{#ifeq:{{#var:input8}}|||{{#var:input8limit}}}} / {{#var:natureRunes}}
+|Input10 = {{#ifeq:{{#var:input9}}|||{{#var:input9}}}}
+|Input10num = {{#ifeq:{{#var:input9}}|||{{#var:input9limit}}}} / {{#var:natureRunes}}
+|Input11 = {{#ifeq:{{#var:input10}}|||{{#var:input10}}}}
+|Input11num = {{#ifeq:{{#var:input10}}|||{{#var:input10limit}}}} / {{#var:natureRunes}}
+|Input12 = {{#ifeq:{{#var:input11}}|||{{#var:input11}}}}
+|Input12num = {{#ifeq:{{#var:input11}}|||{{#var:input11limit}}}} / {{#var:natureRunes}}
+|Input13 = {{#ifeq:{{#var:input12}}|||{{#var:input12}}}}
+|Input13num = {{#ifeq:{{#var:input12}}|||{{#var:input12limit}}}} / {{#var:natureRunes}}
+|Input14 = {{#ifeq:{{#var:input13}}|||{{#var:input13}}}}
+|Input14num = {{#ifeq:{{#var:input13}}|||{{#var:input13limit}}}} / {{#var:natureRunes}}
+|Input15 = {{#ifeq:{{#var:input14}}|||{{#var:input14}}}}
+|Input15num = {{#ifeq:{{#var:input14}}|||{{#var:input14limit}}}} / {{#var:natureRunes}}
+|Input16 = {{#ifeq:{{#var:input15}}|||{{#var:input15}}}}
+|Input16num = {{#ifeq:{{#var:input15}}|||{{#var:input15limit}}}} / {{#var:natureRunes}}
+|Input17 = {{#ifeq:{{#var:input16}}|||{{#var:input16}}}}
+|Input17num = {{#ifeq:{{#var:input16}}|||{{#var:input16limit}}}} / {{#var:natureRunes}}
+|Input18 = {{#ifeq:{{#var:input17}}|||{{#var:input17}}}}
+|Input18num = {{#ifeq:{{#var:input17}}|||{{#var:input17limit}}}} / {{#var:natureRunes}}
+|Output1 = Coins
+|Output1num = {{#var:outputProfit}}/{{#var:natureRunes}}
+|Output1value = 1
+|Details = The '''maximum''' amount of casts of [[High Alchemy]] per hour is 1,200. Other items may be more profitable, however these are often the most popular, generally profitable, and consistently obtainable due to buy limits. [[RuneScape:Grand Exchange Market Watch/Alchemy|This page]] will list other items that may be profitable.
+
+You can cast High Alchemy on noted items directly instead of repeatedly withdrawing them from a bank.
+
+'''Note:''' Buying bulk directly from other players might yield more profit (since the seller avoids the GE tax), and avoids buy limits. World 308 at the West Varrock Bank and near the anvil is the most common [[free-to-play]] location for these trades. Rune 2h swords, Adamant platebodies, Mithril platebodies and Green d'hide bodies are the main items sold here.
+
+All items have a [[buy limit]], which resets 4 hours after the first of the item is purchased. Use a [[staff of fire]] to increase profit by not using [[fire rune]]s.
+
+Contrary to what is indicated in the output and profit sections above, there is no tax associated with buying items. Therefore, no tax is factored into profit calculations.
+}}
+{{Money making}}

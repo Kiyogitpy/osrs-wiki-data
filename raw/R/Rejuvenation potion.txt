@@ -1,0 +1,110 @@
+{{Infobox Item
+|defver = 4
+|version1 = 1 dose
+|version2 = 2 dose
+|version3 = 3 dose
+|version4 = 4 dose
+|bucketname1 = (1)
+|bucketname2 = (2)
+|bucketname3 = (3)
+|bucketname4 = (4)
+|name1 = Rejuvenation potion (1)
+|name2 = Rejuvenation potion (2)
+|name3 = Rejuvenation potion (3)
+|name4 = Rejuvenation potion (4)
+|image1 = [[File:Rejuvenation potion (1).png]]
+|image2 = [[File:Rejuvenation potion (2).png]]
+|image3 = [[File:Rejuvenation potion (3).png]]
+|image4 = [[File:Rejuvenation potion (4).png]]
+|release = [[8 September]] [[2016]]
+|update = The Wintertodt
+|members = Yes
+|quest = No
+|tradeable = No
+|bankable = No
+|equipable = No
+|stackable = No
+|noteable = No
+|options = Drink, Drop
+|destroy = ''The potion shatters as it hits the floor.''
+|examine = A rejuvenation potion.
+|value = 1
+|weight = 0.035
+|id1 = 20702
+|id2 = 20701
+|id3 = 20700
+|id4 = 20699
+}}
+{{Synced switch
+|version1 = [[File:Rejuvenation potion (1) detail.png|left|120px]]
+|version2 = [[File:Rejuvenation potion (2) detail.png|left|120px]]
+|version3 = [[File:Rejuvenation potion (3) detail.png|left|120px]]
+|version4 = [[File:Rejuvenation potion (4) detail.png|left|120px]]
+}}
+'''Rejuvenation potions''' are created by adding a [[bruma herb]] to a [[rejuvenation potion (unf)]], earning [[Herblore]] [[experience]] equal to the player's Herblore level divided by 10.
+
+Each potion holds 4 doses and are used to heal the [[pyromancer]]s found in the [[Wintertodt]]'s prison. Using a dose on a pyromancer heals them fully and grants the player 75 points towards a [[reward cart]] roll when subduing the Wintertodt. A single dose will fully heal any pyromancer, including those that have been incapacitated. When healing pyromancers, a dose will be consumed from the potion with the fewest doses remaining.
+
+You are able to drink this potion to restore 30% of your own [[Wintertodt#Fighting the Wintertodt|warmth]].
+
+[[Brew'ma]] can create the potions for the player if they wish not to do it themselves or haven't completed [[Druidic Ritual]], provided the player gives them the ingredients.
+
+Attempting to create this potion outside of the Wintertodt's prison results in the message {{mes|You can only do that within the influence of the Bruma tree.}} appearing in the chatbox.
+
+==Creation==
+<tabber>
+|-| Herblore=
+{{Recipe
+|skill1 = Herblore
+|skill1lvl = 1
+|skill1exp = 0.1{{X}}Herblore level
+|members = Yes
+|ticks = 0
+|ticksnote = Auto-creating is 1, then 2, then 3 ticks.
+|mat1 = Rejuvenation potion (unf)
+|mat1cost = no
+|mat2 = Bruma herb
+|mat2cost = no
+|output1 = Rejuvenation potion
+|output1cost = no
+|output1subtxt = Herblore
+}}
+|-| Brew'ma=
+{{Recipe
+|skill1 = Herblore
+|skill1lvl = 1
+|skill1exp = 0
+|members = Yes
+|ticks = 0
+|facilities = Brew'ma
+|mat1 = Rejuvenation potion (unf)
+|mat1cost = no
+|mat2 = Bruma herb
+|mat2cost = no
+|output1 = Rejuvenation potion
+|output1cost = no
+|output1subtxt = Brew'ma
+}}
+</tabber>
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 16 October 2024
+|update = Halloween 2024
+|change = The number of points awarded for healing [[pyromancers]] has been increased from 30 to 75.
+}}
+{{Subject changes
+|date = 9 October 2024
+|update = Wintertodt Updates & Varlamore Drop Rates
+|change = A "Drink" option has been added to the potion. Drinking the potion will now increase the player's warmth meter.
+}}
+{{Subject changes
+|date = 15 September 2016
+|update = Superior Slayer Encounters
+|change = The item was renamed from "Rejuvination potion (n)" to "Rejuvenation potion (n)".
+}}
+{{Subject changes footer}}
+
+{{Wintertodt}}
+{{Potions}}

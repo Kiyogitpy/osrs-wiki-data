@@ -1,0 +1,105 @@
+{{Infobox Item
+|name = Light ballista
+|image = [[File:Light ballista.png]]
+|release = [[6 May]] [[2016]]
+|update = Monkey Madness II
+|members = Yes
+|quest = No
+|tradeable = Yes
+|equipable = Yes
+|stackable = No
+|noteable = Yes
+|options = Wield, Drop
+|examine = A weapon forged from the wreckage of an airship.
+|value = 125000
+|weight = 3.000
+|exchange = Yes
+|id = 19478
+}}
+[[File:Light ballista detail.png|left|200px]]
+The '''light ballista''' is a two-handed [[Crossbow (weapon)|crossbow]] that uses [[javelin]]s as ammunition, requiring level 65 in [[Ranged]] to wield.
+
+It is created by using [[ballista limbs]] on a [[light frame]], then using the resulting [[incomplete light ballista]] on a [[ballista spring]], and finally adding a [[monkey tail]] on an [[unstrung light ballista]]. This process requires 47 [[Fletching]] and grants 330 experience.
+
+Despite being classified as a crossbow, it cannot be used with a [[mith grapple]] to grapple across certain [[Agility]] shortcuts.
+
+==Combat stats==
+{{Infobox Bonuses
+|astab = 0
+|aslash = 0
+|acrush = 0
+|amagic = 0
+|arange = +110
+|dstab = 0
+|dslash = 0
+|dcrush = 0
+|dmagic = 0
+|drange = 0
+|str = 0
+|rstr = 0
+|mdmg = 0
+|prayer = 0
+|slot = 2h
+|speed = 7
+|attackrange = 9
+|combatstyle = Crossbow
+|image = [[File:Light ballista equipped male.png|190px]]
+|altimage = [[File:Light ballista equipped female.png|190px]]
+}}
+
+{{CombatStyles|Crossbow|speed=7|attackrange=9}}
+
+==Special attack==
+[[File:Concentrated Shot (light ballista).gif|thumb|250px|A player performing the light ballista's special attack, ''Concentrated Shot''.]]
+The light ballista has a [[special attack]], ''Concentrated Shot'', which it shares with the [[heavy ballista]]. It performs an attack with 25% increased accuracy and damage and uses 65% of the player's special attack energy.
+
+==Creation==
+{{Recipe
+|skill1 = Fletching
+|skill1lvl = 47
+|skill1boostable = Yes
+|skill1exp = 300
+|members = Yes
+|ticks = 
+|mat1 = Unstrung light ballista
+|mat2 = Monkey tail
+|output1 = Light ballista
+}}
+
+==Sound effects==
+{{SFXTableHead}}
+{{SFXLine|file=Equip ranged.wav|desc=Wielding}}
+{{SFXLine|file=Javelin attack.wav|desc=Attacking}}
+{{SFXLine|file=Powershot.wav|desc=Special attack}}
+{{SFXTableBottom}}
+
+==Comparison between other ranged weapons==
+{{Ranged weapons comparison}}
+
+==Used in recommended equipment==
+{{Used in recommended equipment}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 29 May 2024
+|update = Project Rebalance: Combat Changes
+|change = [[Ava's devices]] now pick up [[Javelins]]
+}}
+{{Subject changes
+|date = 1 December 2016
+|update = Ballista Rework & QOL
+|change = The light ballista's ranged attack bonus was changed from 75 to 110. Its level requirement was also increased from 30 to 65 [[Ranged]] to wield. The light ballista can now fire javelins up to Dragon.
+}}
+{{Subject changes
+|date = 31 October 2016
+|change = The delay between the projectile hitting the player and the damage hitsplat appearing has been removed. Previously, there was a delay that allowed a ballista hit and other weapon special attacks to stack in quick succession.
+}}
+{{Subject changes footer}}
+
+==Trivia==
+*The special attack tooltip stating that it has a 2.4 second delay to attack is false; there is no extra delay associated with the special attack.
+
+{{Ranged weapons}}
+[[Category:Weapons with Special attacks]]
+[[Category:Walk animation modifiers]]

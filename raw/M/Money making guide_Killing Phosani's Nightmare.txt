@@ -1,0 +1,156 @@
+{{Mmgtable
+|Activity = Killing [[Phosani's Nightmare]]
+|Image = [[File:The_Nightmare.png|300px]]
+|Skill =
+* {{SCP|Attack}}, {{SCP|Strength}}, {{SCP|Defence}}, {{SCP|Hitpoints|90+}}, {{SCP|Magic|90+}}
+* {{SCP|Prayer|70+}} recommended
+|Item =
+* Melee: [[Abyssal bludgeon]], [[Scythe of Vitur]] (on crush), [[Inquisitor's mace]] and [[Avernic defender]]<br/>[[Highest_bonuses#Strength|Max strength bonus armour]]
+* Mage: [[Trident of the swamp]], [[Sanguinesti staff]], or [[Tumekens shadow]] with a [[Saturated heart]]<br/>[[Occult necklace]], [[God_capes#Imbuing|Imbued god cape]], [[Ancestral robes]]
+* Food & Potions: [[Divine super combat potion]]s, [[Super restore]]s, [[Anglerfish]] or equivalent 
+* Other: [[Rune pouch]] containing runes for [[Fire surge]] (if using the [[Harmonised nightmare staff]], [[Book of the dead]] and runes for casting [[Resurrect Greater Ghost]] and [[Death Charge]] if not using a harmonised staff)
+|Quest = [[Priest in Peril]] completed to access Morytania
+|Other = [[King's Ransom]] to use [[Piety]] (strongly recommended)<br/>Completion of [[Dragon Slayer II]] for [[Ferocious gloves]]<br/>Completion of [[Recipe for Disaster]] for [[Barrows gloves]] (if not using [[Ferocious gloves]])<br/> Completion of [[Mage Arena II]] to use imbued [[God capes]] <br/> Completion of [[A Kingdom Divided]] to use thralls 
+|Other Benefits = Varied {{SCP|Combat}}
+|isperkill = y
+|kph = 10
+|Input1 = Divine super combat potion(4)
+|Input1num = 1/2.667
+|Input2 = Sanfew serum(4)
+|Input2num = 1.25
+|Input3 = {{Cheap food}}
+|Input3num = 4
+|Input4 = Eye of ayak
+|Input4num = 30
+|Input4note = (Charges)
+|Input4value = {{GEP|Demon tear|1}}
+|Input4note = (Charges)
+|Input5 = Resurrect Greater Ghost
+|Input5num = 40
+|Input5value = {{GEP|Fire rune|10}} + {{GEP|Blood rune|10}} + {{GEP|Cosmic rune}}
+|Input5isph = true
+
+
+|Output1 = Nightmare staff
+|Output1num = {{#expr:1*(1/533)}}
+|Output2 = Inquisitor's great helm	
+|Output2num = {{#expr:1*(1/700)}}
+|Output3 = Inquisitor's hauberk
+|Output3num = {{#expr:1*(1/700)}}
+|Output4 = Inquisitor's plateskirt	
+|Output4num = {{#expr:1*(1/700)}}
+|Output5 = 	Inquisitor's mace
+|Output5num = {{#expr:1*(1/1250)}}
+|Output6 = 	Eldritch orb
+|Output6num = {{#expr:1*(1/1600)}}
+|Output7 = Volatile orb
+|Output7num = {{#expr:1*(1/1600)}}
+|Output8 = Harmonised orb
+|Output8num = {{#expr:1*(1/1600)}}
+|Output9 = Cosmic rune
+|Output9num = {{#expr:333.5*(1/25)}}
+|Output10 = Nature rune
+|Output10num = {{#expr:235*(1/25)}}
+|Output11 = Death rune
+|Output11num = {{#expr:235*(1/25)}}
+|Output12 = Blood rune
+|Output12num = {{#expr:554*(1/25)}}
+|Output13 = Soul rune
+|Output13num = {{#expr:169*(1/25)}}
+|Output14 = Steel cannonball	
+|Output14num = {{#expr:259.5*(1/25)}}
+|Output15 = Rune arrow
+|Output15num = {{#expr:684.5*(3/100)}}
+|Output16 = Snapdragon seed	
+|Output16num = {{#expr:7.5*(3/100)}}
+|Output17 = Magic logs
+|Output17num = {{#expr:67.5*(1/25)}}
+|Output18 = Gold ore
+|Output18num = {{#expr:235*(1/25)}}
+|Output19 = Coal
+|Output19num = {{#expr:339*(1/25)}}
+|Output20 = Mithril ore
+|Output20num = {{#expr:235*(1/20)}}
+|Output21 = Adamantite ore
+|Output21num = {{#expr:67.5*(1/25)}}
+|Output22 = Grimy cadantine	
+|Output22num = {{#expr:19.5*(1/25)}}
+|Output23 = Grimy torstol
+|Output23num = {{#expr:19.5*(1/25)}}
+|Output24 = Uncut emerald
+|Output24num = {{#expr:54*(3/100)}}
+|Output25 = Uncut ruby
+|Output25num = {{#expr:43.5*(3/100)}}
+|Output26 = Runite ore
+|Output26num = {{#expr:18.5*(1/50)}}
+|Output27 = Shark
+|Output27num = {{#expr:19.5*(6/100)}}
+|Output28 = Bass
+|Output28num = {{#expr:22.5*(6/100)}}
+|Output29 = Prayer potion(3)
+|Output29num = {{#expr:11.5*(1/20)}}
+|Output30 = Saradomin brew(3)	
+|Output30num = {{#expr:11.5*(1/20)}}
+|Output31 = Zamorak brew(3)
+|Output31num = {{#expr:11.5*(1/20)}}
+|Output32 = Sanfew serum(3)
+|Output32num = {{#expr:9*(1/20)}}
+|Output33 = Coins
+|Output33num = {{#expr:57503.5*(1/50)}}
+|Output33value = 1
+|Output34 = Jar of dreams
+|Output34num = {{#expr:1*(1/4000)}}
+|Category = Combat/High
+|Intensity = High
+|Members = Yes
+|Details = '''The profit rate assumes {{#var:kph}} kills per hour with max gear and combat stats. Your actual profits may be higher or lower depending on your actual kc/hour, your luck, and how fast you can bank in between kills. The input rate for runes is assuming the player is using an [[eye of ayak]].
+}}
+
+See [[Phosani's Nightmare/Strategies]] for a guide on killing Phosani's Nightmare.
+
+Magic and melee are required for this boss, as the totems are guaranteed to take double damage from magic attacks. The best options are ideally powered staves, such as [[Tumeken's shadow]]. When using best-in-slot magic gear and the boost from an [[imbued heart]], the shadow has a max hit of 66 (132), eye of ayak 44 (88), sangunesti staff 47 (94) and trident of the swamp 46 (92). Granted, the cost of each cast varies; {{Coins|({{GEP|Soul rune}} * 2)+({{GEP|Chaos rune}} * 5)}}, an ayak cast costs {{Coins|({{GEP|Demon tear}})}} a trident cast costs {{Coins|{{GEP|Death rune}}+{{GEP|Chaos rune}}+{{GEP|Fire rune|5}}+{{GEP|Zulrah's scales}}}}. The [[Sanguinesti staff]] has an additional max hit over the trident, but a cast costs {{Coins|({{GEP|Blood rune}} * 3)}}. Ayak is the most cost-effective of the four, with one cast under that of a trident but maintaining good damage with a 3-tick attack speed compared to the other staves' 4 and 5-tick speeds.
+
+The [[scythe of vitur]] and [[inquisitor's mace]] (with the full set) are nearly identical in kill times. However, players seeking to reduce costs are recommended to use the mace over the scythe, as it is more accurate and has no costs, whereas a scythe swing costs {{NoCoins|{{GEP|Blood rune|2}}+{{GEP|Vial of blood|0.01}}}} coins per attack, which can add up over time and cause a loss given the boss' low value of common drops.
+
+The chance of receiving a unique item per kill is ~1/113; The armour, mace, and staff drop table has a ~1/143 chance to roll, and the orb drop table has a 1/533 chance to roll. These are given as tertiary drops. The orbs have a separate drop table from the rest of the drops, so it is possible, although extremely rare, to get an orb and a piece of equipment from one kill.
+
+Using best-in-slot gear and having access to the Slepe teleport, kills should take around 5:00 to 5:30 on average with a minute for banking and returning to the boss. You will get more kills in if you are able to do two or three kill trips at a time.
+
+{| class="wikitable" align="left" style="text-align:center;"
+|-
+! colspan="2" |Item
+!Weighting (% chance)
+![[GE]] Price
+|-
+|{{plinkt|Nightmare staff}}
+| rowspan="1" |3/10 (30%)
+|{{Coins|{{GEP|Nightmare staff|1}}}}
+|-
+|{{plinkt|Inquisitor's great helm}}
+| rowspan="3" |2/10 (20%)
+|{{Coins|{{GEP|Inquisitor's great helm|1}}}}
+|-
+|{{plinkt|Inquisitor's hauberk}}
+|{{Coins|{{GEP|Inquisitor's hauberk|1}}}}
+|-
+|{{plinkt|Inquisitor's plateskirt}}
+|{{Coins|{{GEP|Inquisitor's plateskirt|1}}}}
+|-
+|{{plinkt|Inquisitor's mace}}
+| rowspan="1" |1/10 (10%)
+|{{Coins|{{GEP|Inquisitor's mace|1}}}}
+|-
+|{{plinkt|Eldritch orb}}
+| rowspan="3" |1/3 (33%)
+|{{Coins|{{GEP|Eldritch orb|1}}}}
+|-
+|{{plinkt|Volatile orb}}
+|{{Coins|{{GEP|Volatile orb|1}}}}
+|-
+|{{plinkt|Harmonised orb}}
+|{{Coins|{{GEP|Harmonised orb|1}}}}
+|-
+|}
+{{clear}}
+{{Money making}}
+[[Category:MMG/Combat]]

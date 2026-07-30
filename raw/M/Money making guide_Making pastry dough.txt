@@ -1,0 +1,72 @@
+<!--Assigns variable named bestoutput to be the most valuable water filled container
+Should probably find a way to do a max(output-input) calculation instead of just max(output)-->
+<!--Assigns variable named bestinput to be the input of bestoutput's item-->
+{{MinPrice|format=none|coins=y|link=n|var=varbestinput|Bowl of water|Bucket of water|Jug of water}}
+{{MinPrice|format=none|coins=y|link=n|var=varbestoutput|{{#switch:{{#var:varbestinput_item}}
+|Bowl of water = Bowl
+|Bucket of water = Bucket
+|Jug of water = Jug
+}}}}
+{{Mmgtable
+|Activity = Making [[pastry dough]]
+|Image = {{Inventory|align=center
+|1= {{#var:varbestoutput_item}}
+|2= {{#var:varbestoutput_item}}
+|3= {{#var:varbestoutput_item}}
+|4= {{#var:varbestoutput_item}}
+|5= {{#var:varbestinput_item}}
+|6= {{#var:varbestinput_item}}
+|7= {{#var:varbestinput_item}}
+|8= {{#var:varbestinput_item}}
+|9= {{#var:varbestinput_item}}
+|10= Pot
+|11= Pot
+|12= Pot
+|13= Pot
+|14= Pot of flour
+|15= Pot of flour
+|16= Pot of flour
+|17= Pot of flour
+|18= Pot of flour
+|19= Pastry dough
+|20= Pastry dough
+|21= Pastry dough
+|22= Pastry dough
+|23= 
+|24= 
+|25= 
+|26= 
+|27= 
+|28= 
+}}
+|Skill = None
+|Item = {{Coins|100000}}+ recommended
+|Quest = None
+|Other = None
+|Other Benefits = None
+|isperkill = y
+|kph = 2400
+|kph name = Pastry dough per hour
+|Input1 = {{#var:varbestinput_item}}
+|Input2 = Pot of flour
+|Output1 = Pastry dough
+|Output2 = {{#var:varbestoutput_item}}
+|Output3 = Pot
+|Location = [[Grand Exchange]]
+|Category = Processing
+|Members = No
+|Intensity = Moderate
+|Details = [[Pastry dough]] is required to make [[pie shell]]s, a basic ingredient for [[pie]]s. It is usually quite profitable to add [[{{#var:varbestinput_item}}]] to [[Pot of flour|pots of flour]]. Before attempting this in bulk, buy one of each ingredient, make a pastry dough, and make sure it is profitable.
+
+Withdraw 9 {{#var:varbestinput_item}} and pots of flour from the bank. Use one item on the other, and a menu will pop up to make all of the dough. Each inventory of 9 dough can be made in ~15 seconds, and up to 2,400 pastry dough can be made in a single hour.
+}}
+{| class="wikitable"
+!colspan=2|Item!!Profit
+|-
+|{{plinkt|Bowl of water}}||{{Coins|{{GEP|Pastry dough}}-{{GEP|Bowl of water}}-{{GEP|Bowl}}}}
+|-
+|{{plinkt|Bucket of water}}||{{Coins|{{GEP|Pastry dough}}-{{GEP|Bucket of water}}-{{GEP|Bucket}}}}
+|-
+|{{plinkt|Jug of water}}||{{Coins|{{GEP|Pastry dough}}-{{GEP|Jug of water}}-{{GEP|Jug}}}}
+|}
+{{Money making}}

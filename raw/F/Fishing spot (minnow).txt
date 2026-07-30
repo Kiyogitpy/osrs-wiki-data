@@ -1,0 +1,43 @@
+{{Infobox NPC
+|name = Fishing spot
+|image = [[File:Fishing spot (minnow).png|300px]]
+|release = [[6 July]] [[2017]]
+|update = New fishing skill and more cooking
+|members = Yes
+|location = [[Fishing Guild]]
+|options = Small Net
+|examine = I can see fish rapidly swimming in the water.
+|map = No
+|id = 7730,7731,7732,7733
+|leagueRegion = Kandarin
+}}
+'''Fishing spots''' can be found in the [[Fishing Guild]]. These spots are used to catch [[minnow]]s which can later be exchanged for [[raw shark]]s.
+
+==Location==
+{{ObjectTableHead}}
+{{ObjectLocLine
+|name = Fishing spot (minnow)
+|location = [[Fishing Guild]]
+|members = Yes
+|mapID = 0
+|plane = 0
+|x:2609,y:3443|x:2612,y:3444|x:2617,y:3444|x:2620,y:3443
+|mtype = pin
+|leagueRegion = kandarin
+}}
+{{ObjectTableBottom}}
+
+==Fish==
+{{Fishing info
+|name = Fishing spot 
+|level = 82
+|xp = 26.1
+|tool = {{plink|Small fishing net}}
+|bait = Nothing
+|bucket = No
+}}
+{{DropsTableHead}}
+{{DropsLineSkill|name=Minnow|quantity=10-14|rarity=Always|skill=Fishing|level=82}}
+{{DropsTableBottom}}
+
+{{Fishing spots}}

@@ -1,0 +1,783 @@
+The ''Old School RuneScape'' '''soundbank''' is a bank of instruments that the game uses to play [[Music]]. It was introduced on [[Update:The Feldip Hills are alive with the sound of muuuusic!|6 March 2007]], letting the game's MIDI audio sound consistent across all systems regardless of the sound card being used.
+
+The soundbank allows for the addition of new instruments, as featured in [[The Fat Lady Sings]] and [[Boss Moosic]]. These are commonly backports from ''[[RuneScape 2]]'' additions. Music tracks can also play sound effects separately from MIDI audio, such as in [[Nora's Broken Record (Grim Tales)]].
+<gallery mode="nolines" widths="320">
+File:Xenophobe (v2).ogg|[[Xenophobe]], before the addition of the soundbank. It would have differed based on the sound card being used.
+File:Xenophobe.ogg|Current version of Xenophobe, using the soundbank. It now sounds consistent across all systems.
+</gallery>
+
+== Standard instruments ==
+MIDI has a [[wp:General_MIDI#Parameter_interpretations|standard set of instruments]] to keep instruments across songs consistent. The first bank of the soundbank follows as such.
+{| class="wikitable"
+!ID
+! Instrument
+!Featured in
+|-
+|0
+|Acoustic Grand Piano
+|[[Don't Panic Zanik]]
+|-
+|1
+|Bright Acoustic Piano
+|[[Mythical]]
+|-
+|2
+|Electric Grand Piano
+|[[Doorways]]
+|-
+|3
+|Honky-tonk Piano
+|[[Honkytonky Sea Shanty 2]]
+|-
+|4
+|Electric Piano 1
+|[[Cursed]]
+|-
+|5
+|Electric Piano 2
+|[[Pinball Wizard]]
+|-
+|6
+|Harpsichord
+|[[Zombiism]]
+|-
+|7
+|Clavinet
+|[[Dangerous]]
+|-
+|8
+|Celesta
+|[[Spirits of the Elid]]
+|-
+|9
+|Glockenspiel
+|[[Land of Snow (music track)|Land of Snow]]
+|-
+|10
+|Music Box
+|[[Faerie]]
+|-
+|11
+|Vibraphone
+|[[Witching]]
+|-
+|12
+|Marimba
+|[[Complication]]
+|-
+|13
+|Xylophone
+|[[Gnomeball (music track)|Gnomeball]]
+|-
+|14
+|Tubular Bells
+|[[Expanse]]
+|-
+|15
+|Dulcimer
+|[[Oriental]]
+|-
+|16
+|Drawbar Organ
+|[[Reggae]]
+|-
+|17
+|Percussive Organ
+|[[The Spymaster]]
+|-
+|18
+|Rock Organ
+|[[Fire in the Deep]]
+|-
+|19
+|Church Organ
+|[[Night of the Vampyre]]
+|-
+|20
+|Reed Organ
+|[[The Galleon]]
+|-
+|21
+|Accordion
+|[[Corridors of Power]]
+|-
+|22
+|Harmonica
+|[[Aye Car Rum Ba]]
+|-
+|23
+|Tango Accordion
+|[[Pirates of Peril]]
+|-
+|24
+|Acoustic Guitar (Nylon)
+|[[Dwarf Theme]]
+|-
+|25
+|Acoustic Guitar (Steel)
+|[[Lost Soul]]
+|-
+|26
+|Electric Guitar (Jazz)
+|[[High Spirits]]
+|-
+|27
+|Electric Guitar (Clean)
+|[[Distillery Hilarity]]
+|-
+|28
+|Electric Guitar (Muted)
+|[[Chickened Out]]
+|-
+|29
+|Overdriven Guitar
+|[[The Doom]]
+|-
+|30
+|Distortion Guitar
+|[[Eye See You]]
+|-
+|31
+|Guitar Harmonics
+|[[The Fires of Lletya]]
+|-
+|32
+|Acoustic Bass
+|[[Scape Soft]]
+|-
+|33
+|Electric Bass (Finger)
+|[[Rune Essence (music track)|Rune Essence]]
+|-
+|34
+|Electric Bass (Pick)
+|[[Work Work Work]]
+|-
+|35
+|Fretless Bass
+|[[Grip of the Talon]]
+|-
+|36
+|Slap Bass 1
+|[[Woe of the Wyvern]]
+|-
+|37
+|Slap Bass 2
+|[[Alchemical Attack!]]
+|-
+|38
+|Synth Bass 1
+|[[Alternative Root]]
+|-
+|39
+|Synth Bass 2
+|[[Doorways]]
+|-
+|40
+|Violin
+|[[Head to Head]]
+|-
+|41
+|Viola
+|[[Elven Seed]]
+|-
+|42
+|Cello
+|[[Bolrie's Diary]]
+|-
+|43
+|Contrabass
+|[[Crystal Sword]]
+|-
+|44
+|Tremolo Strings
+|[[Morytanian Mystery]]
+|-
+|45
+|Pizzicato Strings
+|[[All's Fairy in Love & War]]
+|-
+|46
+|Orchestral Harp
+|[[Hermit]]
+|-
+|47
+|Timpani
+|[[Dunjun]]
+|-
+|48
+|String Ensemble 1
+|[[Courage]]
+|-
+|49
+|String Ensemble 2 (Slow Strings)
+|[[Attention]]
+|-
+|50
+|Synth Strings 1
+|[[The Everlasting Slumber]]
+|-
+|51
+|Synth Strings 2
+|[[Crystal Cave]]
+|-
+|52
+|Choir Aahs
+|[[Castle Wars (music track)|Castle Wars]]
+|-
+|53
+|Voice Oohs
+|[[Impulses]]
+|-
+|54
+|Synth Voice
+|[[Lucid Dream]]
+|-
+|55
+|Orchestra Hit
+|[[Armageddon]]
+|-
+|56
+|Trumpet
+|[[Barking Mad]]
+|-
+|57
+|Trombone
+|[[Borderland]]
+|-
+|58
+|Tuba
+|[[Stagnant]]
+|-
+|59
+|Muted Trumpet
+|[[Espionage]]
+|-
+|60
+|French Horn
+|[[Dogs of War]]
+|-
+|61
+|Brass Section
+|[[Royale]]
+|-
+|62
+|Synth Brass 1
+|[[Tempest]]
+|-
+|63
+|Synth Brass 2
+|[[The Emir's Arena]]
+|-
+|64
+|Soprano Sax
+|[[Pick & Shovel]]
+|-
+|65
+|Alto Sax
+|[[Temple of Tribes]]
+|-
+|66
+|Tenor Sax
+|[[Chompy Hunt]]
+|-
+|67
+|Baritone Sax
+|[[Catch Me If You Can]]
+|-
+|68
+|Oboe
+|[[Harmony 2]]
+|-
+|69
+|English Horn
+|[[Venture 2]]
+|-
+|70
+|Bassoon
+|[[Bunny's Sugar Rush]]
+|-
+|71
+|Clarinet
+|[[Warpath]]
+|-
+|72
+|Piccolo
+|[[Corporal Punishment]]
+|-
+|73
+|Flute
+|[[Ready for the Hunt]]
+|-
+|74
+|Recorder
+|[[Jester Minute]]
+|-
+|75
+|Pan Flute
+|[[Roc and Roll]]
+|-
+|76
+|Blown Bottle
+|[[What the Shell!]]
+|-
+|77
+|Shakuhachi
+|[[Desert Voyage]]
+|-
+|78
+|Whistle
+|[[Poles Apart]]
+|-
+|79
+|Ocarina
+|[[Diango's Little Helpers]]
+|-
+|80
+|Lead 1 (square)
+|[[Sunny Side Up]]
+|-
+|81
+|Lead 2 (sawtooth)
+|[[Army of Darkness]]
+|-
+|82
+|Lead 3 (calliope)
+|[[Insect Queen]]
+|-
+|83
+|Lead 4 (chiff)
+|[[Waste Defaced]]
+|-
+|84
+|Lead 5 (charang)
+|[[Venomous]]
+|-
+|85
+|Lead 6 (voice)
+|[[The Fallen Empire (music track)|The Fallen Empire]]
+|-
+|86
+|Lead 7 (fifths)
+|[[Arabique]]
+|-
+|87
+|Lead 8 (bass + lead)
+|[[Technology]]
+|-
+|88
+|Pad 1 (new age)
+|[[Romancing the Crone]]
+|-
+|89
+|Pad 2 (warm)
+|[[The Lost Melody]]
+|-
+|90
+|Pad 3 (polysynth)
+|[[Athletes Foot]]
+|-
+|91
+|Pad 4 (choir)
+|[[Scape Crystal]]
+|-
+|92
+|Pad 5 (bowed)
+|[[Arabique]]
+|-
+|93
+|Pad 6 (metallic)
+|[[King of the Trolls]]
+|-
+|94
+|Pad 7 (halo)
+|[[Technology]]
+|-
+|95
+|Pad 8 (sweep)
+|[[Untouchable]]
+|-
+|96
+|FX 1 (rain)
+|[[Have an Ice Day]]
+|-
+|97
+|FX 2 (soundtrack)
+|[[Tears of Guthix]]
+|-
+|98
+|FX 3 (crystal)
+|[[Altar Ego]]
+|-
+|99
+|FX 4 (atmosphere)
+|[[Wander]]
+|-
+|100
+|FX 5 (brightness)
+|[[Mudskipper Melody]]
+|-
+|101
+|FX 6 (goblins)
+|[[Healin' Feelin']]
+|-
+|102
+|FX 7 (echoes)
+|[[Waterfall (music track)|Waterfall]]
+|-
+|103
+|FX 8 (sci-fi)
+|[[Riverside]]
+|-
+|104
+|Sitar
+|[[The Depths]]
+|-
+|105
+|Banjo
+|[[Country Jig]]
+|-
+|106
+|Shamisen
+|[[Al Kharid (music track)|Al Kharid]]
+|-
+|107
+|Koto
+|[[Tribal]]
+|-
+|108
+|Kalimba
+|[[Subterranea]]
+|-
+|109
+|Bag pipe
+|Unused
+|-
+|110
+|Fiddle
+|[[Jolly R]]
+|-
+|111
+|Shanai
+|[[Village]]
+|-
+|112
+|Tinkle Bell
+|[[Sea Shanty Xmas]]
+|-
+|113
+|Agogo
+|[[Blistering Barnacles]]
+|-
+|114
+|Steel Drums
+|[[Lava is Mine]]
+|-
+|115
+|Woodblock
+|[[Nomad]]
+|-
+|116
+|Taiko Drum
+|[[Village]]
+|-
+|117
+|Melodic Tom
+|[[The Lunar Isle]]
+|-
+|118
+|Synth Drum
+|[[Tribal 2]]
+|-
+|119
+|Reverse Cymbal
+|[[Sarcophagus]]
+|-
+|120
+|Guitar Fret Noise
+|[[The Maze]]
+|-
+|121
+|Breath Noise
+|[[Jungly 3]]
+|-
+|122
+|Seashore
+|[[Cabin Fever]]
+|-
+|123
+|Bird Tweet
+|[[On the Wing]]
+|-
+|124
+|Telephone Ring
+|Unused
+|-
+|125
+|Helicopter
+|Unused
+|-
+|126
+|Applause
+|[[Call of the Tlati]]
+|-
+|127
+|Gunshot
+|[[Barking Mad]]
+|}
+
+== Percussion ==
+The second bank consists of percussion kits. Rather than one instrument being applied across all notes, typically one percussive instrument is mapped to a single note. The majority of these share the same mapping rather than the Roland kits they are based on.<!-- old revision said "ronald" so just assuming -->
+
+{| class="wikitable"
+!ID
+!Percussion kit
+!Featured in
+|-
+|0
+|Standard Drum Kit
+|[[Xenophobe]]
+|-
+|1
+|Gongs
+|[[A Worthy Foe]]
+|-
+|2
+|Ticks and Tocks
+|[[Tick Tock]]
+|-
+|3
+|Dark Drum
+|Unused
+|-
+|4
+|Reverse Dark Drum
+|[[Boss Moosic]]
+|-
+|8
+|Room Drum Kit
+|[[Predator Xarpus]]
+|-
+|16
+|Power Drum Kit
+|[[Ful to the Brim]]
+|-
+|24
+|Electronic Drum Kit
+|[[The Feathered Serpent]]
+|-
+|25
+|Analog Drum Kit
+|[[The Guardian of Tapoyauik]]
+|-
+|40
+|Brush Drum Kit
+|[[Tempor of the Storm]]
+|-
+|48
+|Orchestral Drum Kit
+|[[The Route of All Evil]]
+|-
+|50
+|Ethnic Drum Kit 
+|[[The Burning Sun]]
+|-
+|51
+|Ethnic Drum Kit 2 
+|[[The Burning Sun]]
+|-
+|56
+|Special FX Drum Kit
+|[[Nora's Broken Record (Grim Tales)]]
+|-
+|57
+|Impact Drum Kit
+|[[I'm Sorry]]
+|-
+|127
+|Standard Drum Kit
+|Unused
+|}
+
+== Custom instruments ==
+[[File:Opera Sustained sample.wav|thumb|A soundbank sample of Kate Smith's vocals. When played, they are looped.]]
+The third bank consists of entirely custom additions to the soundbank.
+{| class="wikitable"
+!ID
+!Instrument
+!Featured in
+|-
+|0
+|Choir Ohhs
+|[[The Guidance of Ralos]]
+|-
+|1
+|Opera Staccato
+|[[The Fat Lady Sings]]
+|-
+|2
+|Opera Sustained
+|[[The Fat Lady Sings]]
+|-
+|3
+|Choir Aahs 2
+|[[Song of the Silent Choir]]
+|-
+|4
+|Synth Strings 2
+|[[Song of the Silent Choir]]
+|-
+|5
+|Pizzicato Strings 2
+|[[Oh Rats!]]
+|-
+|6
+|Drum
+|[[The Evil Within]]
+|-
+|7
+|Pan Flute 2
+|[[The Sound of Guthix]]
+|-
+|8
+|Tremolo Strings 2
+|Unused
+|-
+|9
+|Tremolo Strings 3
+|[[Shadow of the Ocean]]
+|-
+|10
+|Echoes
+|[[Strangled (music track)]]
+|-
+|11
+|Ambience
+|[[Oh Rats!]]
+|-
+|12
+|Overdriven Guitar 2
+|Unused
+|-
+|13
+|Ambience 2
+|[[Strangled (music track)]]
+|-
+|14
+|Soft Tone
+|Unused
+|-
+|15
+|Synth Bass 3
+|Unused
+|-
+|16
+|Moo
+|[[Boss Moosic]]
+|-
+|17
+|Overdriven Guitar 3
+|[[The Blood Moon Rises (music track)|The Blood Moon Rises]]
+|-
+|18
+|Bells
+|[[Prey]]
+|-
+|19
+|Accordion
+|Unused
+|-
+|20
+|Quacks
+|[[Boss Moosic]]
+|-
+|21
+|Quacks 2
+|[[Boss Moosic]]
+|-
+|22
+|Overdriven Guitar 4
+|Unused
+|-
+|23
+|Quacks 3
+|[[Boss Moosic]]
+|-
+|24
+|Choir Aahs 3
+|[[The Blood Moon Rises (music track)|The Blood Moon Rises]]
+|-
+|25
+|Choir Aahs 4
+|Unused
+|-
+|26
+|Plink
+|Unused
+|-
+|27
+|Overdriven Guitar 5
+|Unused
+|-
+|28
+|Choir Ohhs 2
+|Unused
+|-
+|29
+|Overdriven Guitar 6
+|Unused
+|-
+|30
+|Organ
+|Unused
+|-
+|31
+|Dulcimer 2
+|[[I'm Sorry]]
+|-
+|32
+|Dulcimer 3
+|[[Gathering]]
+|-
+|33
+|Dulcimer 4
+|[[Business as Unusual]]
+|-
+|34
+|Voice
+|Unused
+|-
+|35
+|Choir Ohhs 3
+|[[The Bridge]]
+|-
+|36
+|Deep Bass
+|Unused
+|-
+|37
+|Crystal 2
+|Unused
+|-
+|38
+|Guitar 2
+|[[The Bridge]]
+|-
+|39
+|Echoes 2
+|[[The Bridge]]
+|-
+|40
+|Drum 2
+|Unused
+|-
+|41
+|Drum 3
+|Unused
+|-
+|42
+|Choir Aahs 5
+|[[The Blood Moon Rises (music track)|The Blood Moon Rises]]
+|}
+
+{{Music}}

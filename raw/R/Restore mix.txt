@@ -1,0 +1,68 @@
+{{External|rs}}
+{{Infobox Item
+|defver = 2
+|version1 = 1 dose
+|version2 = 2 dose
+|bucketname1 = (1)
+|bucketname2 = (2)
+|name1 = Restore mix(1)
+|name2 = Restore mix(2)
+|image1 = [[File:Restore mix(1).png]]
+|image2 = [[File:Restore mix(2).png]]
+|release = [[3 July]] [[2007]]
+|update = Barbarian Training
+|members = Yes
+|quest = No
+|tradeable = Yes
+|equipable = No
+|stackable = No
+|noteable = Yes
+|options = Drink, Empty, Drop
+|examine1 = One dose of fishy restore potion.
+|examine2 = Two doses of fishy restore potion.
+|value1 = 44
+|value2 = 66
+|weight1 = 0.045
+|weight2 = 0.075
+|exchange = Yes
+|id1 = 11451
+|id2 = 11449
+}}
+{{Synced switch
+|version1 = [[File:Restore mix(1) detail.png|left|130px]]
+|version2 = [[File:Restore mix(2) detail.png|left|130px|class=pageimage]]
+}}
+'''Restore mix''' is a [[barbarian potion]] that can be made by adding [[roe]] or [[caviar]] to a [[restore potion(2)]], requiring level 24 [[Herblore]] and giving 21 [[experience]]. This mix can only be created after completing the [[Herblore]] part of [[Barbarian training]] with [[Otto Godblessed]]. It is the highest level barbarian potion that can be made using roe. 
+
+Drinking a sip of the potion gives the message ''"You drink the lumpy potion"''. If the player drinks all doses or empties the potion, it will become a regular empty [[vial]]. 
+
+==Uses==
+Restores [[Attack]], [[Strength]], [[Defence]], [[Ranged]] and [[Magic]] when the level in one of these skills has been temporarily reduced. Each dose restores the affected skill by 10 + 30% of the player's level in that skill (minimum of 10 points at level 1-3 and maximum of 39 points at level 97-99), and heals 3 [[Hitpoints]].
+
+It does '''not''' restore [[Prayer]] points, unlike this potion's [[Super restore mix|super counterpart]].
+
+==Creation==
+{{Recipe
+|skill1 = Herblore
+|skill1lvl = 24
+|skill1boostable = Yes
+|skill1exp = 21
+|notes = {{SCP|Quest}} Learn [[Barbarian_Training#Barbarian_Herblore| Barbarian Herblore]]
+|members = Yes
+|ticks = 1
+|mat1 = Restore potion(2)
+|mat2 = Roe
+|output1 = Restore mix(2)
+}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 15 April 2016
+|update = Bank Placeholder Feedback Changes
+|change = Half full potions could now be turned into bank placeholders.
+}}
+{{Subject changes footer}}
+
+{{Potions}}
+[[Category:Items storable in the potion storage]]

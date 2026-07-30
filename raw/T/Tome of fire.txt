@@ -1,0 +1,143 @@
+{{Infobox Item
+|defver = 2
+|version1 = Empty
+|version2 = Charged
+|name1 = Tome of fire (empty)
+|name2 = Tome of fire
+|image1 = [[File:Tome of fire (empty).png]]
+|image2 = [[File:Tome of fire.png]]
+|release = [[8 September]] [[2016]]
+|update = The Wintertodt
+|members = Yes
+|quest = No
+|tradeable1 = Yes
+|tradeable2 = No
+|equipable = Yes
+|stackable = No
+|noteable1 = Yes
+|noteable2 = No
+|options1 = Wield, Pages, Drop
+|options2 = Wield, Check, Pages, Drop
+|wornoptions1 = Pages
+|wornoptions2 = Check, Pages
+|examine = An ancient tome containing the secrets of fire magic.
+|value = 20000
+|weight = 1.000
+|exchange1 = Yes
+|exchange2 = No
+|id1 = 20716
+|id2 = 20714
+|leagueRegion = Kourend
+}}
+{{Synced switch
+|version1 = [[File:Tome of fire (empty) detail.png|left|160px]]
+|version2 = [[File:Tome of fire detail.png|left|160px]]
+}}
+The '''tome of fire''' is a book held in place of a [[shield]] that is a possible reward from the [[Reward Cart|Reward cart]] upon subduing the [[Wintertodt]]. The tome of fire requires level 50 in [[Magic]] to wield.
+
+The tome is only tradeable when empty. When it is empty, its only function is its magic attack and magic defence equipment bonuses.
+
+Empty tomes can be traded in for 250 [[burnt page]]s per tome (value of {{Coins|{{GEP|Burnt page|250}}}}) by speaking to [[Ignisia]].
+
+This item counts as a [[warm item]] at the Wintertodt. 
+
+If lost to another player in a dangerous PVP death, all charges inside will be converted into pages and dropped for the killer alongside the empty tome.
+
+==Combat stats==
+{{Infobox Bonuses
+|version1 = Empty
+|version2 = Charged
+|astab = 0
+|aslash = 0
+|acrush = 0
+|amagic = +8
+|arange = 0
+|dstab = 0
+|dslash = 0
+|dcrush = 0
+|dmagic = +8
+|drange = 0
+|str = 0
+|rstr = 0
+|mdmg = 0
+|prayer = 0
+|slot = shield
+|image1 = [[File:Tome of fire (empty) equipped.png|130px]]
+|image2 = [[File:Tome of fire equipped.png|130px]]
+|altimage1 = [[File:Tome of fire (empty) equipped female.png|140px]]
+|altimage2 = [[File:Tome of fire equipped female.png|140px]]
+}}
+==Charging==
+The tome can hold 1,000 pages. Players can configure the amount of charges on withdrawal by right-clicking the tome while the tome is in the bank and selecting Configure-Charges.
+
+The tome can be charged with [[burnt page]]s, with each page adding 20 charges at a cost of {{Coins|{{GEP|Burnt page|0.05}}}} per charge. (It costs {{Coins|{{GEP|Burnt page|1000}}}} to fully charge.)
+
+The tome can alternatively be charged with [[Searing page|searing pages]], with each page adding 20 charges at a cost of {{Coins|{{GEP|Searing page|0.05}}}} per charge. (It costs {{Coins|{{GEP|Searing page|1000}}}} to fully charge)
+
+Only one type of page can be in the tome at once; searing pages cannot be added to a tome that is partially filled with burnt pages for example.
+
+Pages can be removed from the tome, but if one or more charges are used from a page, '''the page will be entirely consumed upon removal.'''
+
+==Effects==
+*When the tome has at least one charge, it acts as an infinite source of [[Fire rune|fire runes]] while equipped. Using it as a source of fire runes for non-combat spells '''does not''' consume any charges.
+
+*Casting [[fire spells]] with a charged tome equipped will increase the spell's damage by 10% against NPCs and 50% against players (multiplicative with [[Magic damage|magic damage bonus]] from equipment) and consume one charge per spell. The bonus applies '''only''' to the [[standard spellbook]]'s fire spells ([[Fire Strike]], [[Fire Bolt]], [[Fire Blast]], [[Fire Wave]], and [[Fire Surge]]). Other combat spells that use fire runes such as [[Iban Blast]], [[Flames of Zamorak]], [[Undead Grasp]], [[Dark Demonbane|Demonbane]], and [[smoke spells]] do not benefit from the bonus and do not consume any charges, but still receive the infinite fire runes.
+
+*When charged with [[Searing page|searing pages]], the minimum hit increases from 0 to 10% of the spell's maximum hit. The +10% damage bonus from the tome of fire is not included when calculating the minimum hit.
+
+==Item sources==
+{{Drop sources|Tome of fire (empty)}}
+
+==Used in recommended equipment==
+{{Used in recommended equipment|Tome of fire}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 5 March 2025
+|update = Game Jam: Charges QoL
+|change = The tome of fire supports a bank item option for changing charges.
+}}
+{{Subject changes
+|date = 29 May 2024
+|update = Project Rebalance: Combat Changes
+|change = The tome's damage boost against NPCs has been decreased from a 50% boost to a 10% boost to account for [[elemental weakness]]es.
+}}
+{{Subject changes
+|date = 24 April 2024
+|update = Varlamore Tweaks, GameJam V Commences & More!
+|change = Checking the charges on the tome will now specify whether [[burnt page]]s or [[searing page]]s were used.
+}}
+{{Subject changes
+|date = 24 March 2021
+|update = Fishing Skill Boss and Easter Event
+|change = The "Add or remove pages" option and the "Add pages" option were both renamed to "Pages" to be consistent across the full and empty tomes.
+}}
+{{Subject changes
+|date = 8 April 2020
+|update = Poll 70 Improvements
+|poll = Old School Content Poll 70: Game Improvements
+|change = Ignisia will now trade an empty tome of fire for 250 burnt pages, up from 100.
+}}
+{{Subject changes
+|date = 11 January 2018
+|update = The Return of Galvek
+|poll = Old School Content Poll 57: Quests, Buffs & QoL
+|change = You can now talk to Ignisia, found within the Wintertodt camp, to trade in empty tomes of fire for 100 burnt pages per tome.
+}}
+{{Subject changes
+|date = 1 June 2017
+|update = The Inferno
+|change = The " Add or remove pages"{{sic}} option while equipped had the space at the start removed.
+}}
+{{Subject changes footer}}
+
+==Trivia==
+*In the [[Poll:Old School Content Poll 46: Wintertodt Rewards & Superior Slayer|Old School Content Poll #46]], the tome of fire was proposed to have [[dragonfire]] protection as well, similar to an [[anti-dragon shield]]. It only received 56.7% votes in favour, 18.3% short of passing the poll.
+
+{{Wintertodt}}
+{{Magic armour}}
+[[Category:Warm clothing]]
+[[Category:Magic armour]]
+[[Category:Collection log items]]
+[[Category:Items with charges]]

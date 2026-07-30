@@ -1,0 +1,144 @@
+{{Infobox Scenery
+|version1 = Empty
+|version2 = Eggs
+|name = Nest
+|image1 = [[File:Nest (nice, empty).png|250px]]
+|image2 = [[File:Nest (nice, eggs).png|250px]]
+|release = [[25 September]] [[2024]]
+|update = Varlamore: The Rising Darkness is OUT NOW
+|members = Yes
+|location = Top floor of [[Aldarin]] windmill
+|options1 = None
+|options2 = Search
+|examine1 = A nice nest.
+|examine2 = Will those eggs become baby chicks?
+|map = {{Map|x:1396,y:2892|mtype=pin|plane=3}}
+|id1 = 55064
+|id2 = 55063
+}}
+A '''nest''' can be found on top of the [[Aldarin]] [[windmill]] in [[Varlamore]].
+
+Placing an item in the nest and subsequently logging out or switching worlds will result in it being swapped for a different item if it is one of ten items with a special interaction.
+
+The nest only accepts [[Bank note|unnoted]] [[Items#Tradeability|tradeable]] items whose [[value|item value]] and [[Guide_Prices|Grand Exchange guide price]] don't exceed {{Coins|99,999}} (except for the [[dragon claws]]). The player will be prevented from adding valuable items above this limit. 
+
+Known items:
+* [[Fossilised dung]] returns a [[nasty token]]
+* [[Raw chicken]] returns [[cooked chicken]]
+* [[Gnome spice]] returns an [[iron pickaxe]]
+* [[Rope]] returns [[leather gloves]]
+* [[Dragon claws]] return an [[egg]]
+* [[Rune platelegs]] return a [[runite bar]]
+* [[Adamant scimitar]] returns a [[cake]]
+* [[Mithril limbs]] return a [[mithril crossbow]]
+* [[Steel dagger]] returns an [[ochre snelm]]
+* [[Kwuarm potion (unf)]] returns a [[weapon poison]]
+
+Any other items will be returned to the player when searching the nest again.
+<tabber>
+Fossilised dung=
+{{Recipe
+|facilities = Nest (nice)
+|ticks = 0
+|bucket = No
+|mat1 = Fossilised dung
+|output1 = Nasty token
+}}
+|-|
+Raw chicken=
+{{Recipe
+|facilities = Nest (nice)
+|ticks = 0
+|bucket = No
+|mat1 = Raw chicken
+|output1 = Cooked chicken
+}}
+|-|
+Gnome spice=
+{{Recipe
+|facilities = Nest (nice)
+|ticks = 0
+|bucket = No
+|mat1 = Gnome spice
+|output1 = Iron pickaxe
+}}
+|-|
+Rope=
+{{Recipe
+|facilities = Nest (nice)
+|ticks = 0
+|bucket = No
+|mat1 = Rope
+|output1 = Leather gloves
+}}
+|-|
+Dragon claws=
+{{Recipe
+|facilities = Nest (nice)
+|ticks = 0
+|bucket = No
+|mat1 = Dragon claws
+|output1 = Egg
+}}
+|-|
+Rune platelegs=
+{{Recipe
+|facilities = Nest (nice)
+|ticks = 0
+|bucket = No
+|mat1 = Rune platelegs
+|output1 = Runite bar
+}}
+|-|
+Adamant scimitar=
+{{Recipe
+|facilities = Nest (nice)
+|ticks = 0
+|bucket = No
+|mat1 = Adamant scimitar
+|output1 = Cake
+}}
+|-|
+Mithril limbs=
+{{Recipe
+|facilities = Nest (nice)
+|ticks = 0
+|bucket = No
+|mat1 = Mithril limbs
+|output1 = Mithril crossbow
+}}
+|-|
+Steel dagger=
+{{Recipe
+|facilities = Nest (nice)
+|ticks = 0
+|bucket = No
+|mat1 = Steel dagger
+|output1 = Ochre snelm
+}}
+|-|
+Kwuarm potion (unf)=
+{{Recipe
+|facilities = Nest (nice)
+|ticks = 0
+|bucket = No
+|mat1 = Kwuarm potion (unf)
+|output1 = Weapon poison
+}}
+</tabber>
+
+==Transcript==
+{{Hastranscript|scenery}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 27 September 2024
+|type = Hotfix
+|change = Items exceeding a [[value]] of 99,999, and are not one of the whitelisted items, are no longer allowed to be placed in the Aldarin nest.
+}}
+{{Subject changes footer}}
+
+==Trivia==
+* The nest is a reference to a recurring bird merchant in the ''{{WP|Dark Souls}}'' video game series, where you drop items into their nest and reload the area to get the reward.
+** Trading dung in exchange for a valuable item (a nasty token) mirrors a potential trade in the first ''Dark Souls'' game, where it is possible to exchange a dung pie for a rare upgrade material (demon titanite).

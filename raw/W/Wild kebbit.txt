@@ -1,0 +1,83 @@
+{{External|rs}}
+{{Infobox NPC
+|name = Wild kebbit
+|image = [[File:Wild kebbit.png|280px]]
+|release = [[21 November]] [[2006]]
+|update = HUNTER SKILL!
+|level = 23
+|members = Yes
+|location = [[Piscatoris Hunter area]], [[Auburnvale]]
+|examine = That's a mean looking set of claws.
+|map = No
+|id = 1349
+|leagueRegion = Kandarin,Varlamore
+}}
+[[File:Wild kebbit icon.png|left]]
+The '''wild kebbit''' is a [[kebbit]] that players can capture with the [[Hunter]] skill at level 23 or above, using a [[Deadfall|deadfall trap]], granting 128 Hunter [[experience]]. They can be found in the [[Piscatoris Hunter area]] and north of [[Auburnvale]]. Wild kebbits may be assigned as a [[Hunters' Rumours|hunters' rumour task]] by [[Huntmaster Gilman (Novice)|Huntmaster Gilman]].
+
+The hunting technique used for catching these kebbits is the [[deadfall trap]]. To set up a deadfall trap, the player will need a [[knife]] and some [[logs]]. After setting up a trap, just wait for a kebbit to get stuck underneath it. The [[fletching knife]] can be wielded and used to set up traps.
+
+They drop [[kebbit claws]] when caught, which can be used to make [[spiked vambraces]].
+
+==Location==
+{{LocTableHead}}
+{{LocLine
+|Name = Wild kebbit
+|location = [[Piscatoris Hunter area]]({{Fairycode|akq}})
+|levels = N/A
+|members = Yes
+|mapID = 0
+|plane = 0
+|x:2362,y:3578|x:2307,y:3577|x:2309,y:3577|x:2362,y:3577|x:2350,y:3563|x:2351,y:3563|x:2316,y:3560|x:2318,y:3560|x:2330,y:3552|x:2330,y:3550|x:2342,y:3544|x:2343,y:3544|x:2306,y:3541|x:2307,y:3541|x:2363,y:3540|x:2363,y:3537|x:2315,y:3526|x:2315,y:3523|x:2348,y:3523|x:2349,y:3523
+|mtype = pin
+|leagueRegion = Kandarin
+}}
+{{LocLine
+|Name = Wild kebbit
+|location = [[Auburnvale]]
+|levels = N/A
+|members = Yes
+|mapID = 0
+|plane = 0
+|x:1378,y:3385|x:1379,y:3385|x:1379,y:3392|x:1380,y:3392|x:1380,y:3399|x:1381,y:3399|x:1389,y:3393|x:1390,y:3393|x:1397,y:3391|x:1398,y:3391|x:1398,y:3387|x:1399,y:3387
+|mtype = pin
+|leagueRegion = Varlamore
+}}
+{{LocTableBottom}}
+
+==Hunter info==
+{{Hunter info
+|name = Wild kebbit
+|level = 23
+|xp = 128
+|trap = [[Deadfall]]
+|bait = [[Raw meat]]
+|retaliation = No
+}}
+
+==Drops==
+{{DropsTableHead}}
+{{DropsLineSkill|name=Bones|quantity=1|rarity=Always|skill=Hunter}}
+{{DropsLineSkill|name=Kebbit claws|quantity=1|rarity=Always|skill=Hunter}}
+{{DropsLineSkill|name=Raw wild kebbit|quantity=1|rarity=Always|skill=Hunter}}
+{{DropsLineSkill|name=Kebbity tuft|quantity=1|rarity=1/15|raritynotes=<ref group=d>Only dropped if investigating a [[Hunters' Rumours|Hunter's Rumour]]</ref><ref group=d>Guaranteed after 30 catches, or 28 while wearing the [[guild hunter outfit]]</ref>|skill=Hunter}}
+{{DropsTableBottom}}
+
+===Hunting chance===
+{{Skilling success chart|label=Wild kebbit catch chance|showbefore=no
+|label1=Wild kebbit|low1=29|high1=385|req1=23|color1=Brown|image1=Wild kebbit icon.png
+|label2=With bait|low2=32|high2=388|req2=23|color2=Green|image2=Raw beef.png
+|label3=With smoke|low3=31|high3=387|req3=23|color3=Orange|image3=Lit torch.png
+|label4=Bait and smoke|low4=34|high4=390|req4=23|color4=Blue|image4=Cake of guidance.png
+}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 24 April 2024
+|update = Varlamore Tweaks, GameJam V Commences & More!
+|change = [[Deadfall]] NPCs have had their pathfinding improved so they don't get stuck as often.
+}}
+{{Subject changes footer}}
+
+{{Hunter creatures}}

@@ -1,0 +1,148 @@
+{{Infobox Item
+|defver = 2
+|version1 = Uncharged
+|version2 = Charged
+|name1 = Toxic staff (uncharged)
+|name2 = Toxic staff of the dead
+|image1 = [[File:Toxic staff (uncharged).png]]
+|image2 = [[File:Toxic staff of the dead.png]]
+|release = [[8 January]] [[2015]]
+|update = Zulrah - The Solo Snake Boss
+|members = Yes
+|quest = No
+|tradeable1 = Yes
+|tradeable2 = No
+|equipable = Yes
+|stackable = No
+|noteable1 = Yes
+|noteable2 = No
+|options1 = Wield, Dismantle, Drop
+|options2 = Wield, Check, Uncharge
+|wornoptions1 = None
+|wornoptions2 = Check
+|examine1 = It needs to be charged with Zulrah's scales.
+|examine2 = A ghastly weapon with evil origins, with a toxic fang attached.
+|value = 1000006
+|weight = 1.500
+|exchange1 = Yes
+|exchange2 = No
+|id1 = 12902
+|id2 = 12904
+}}
+{{Synced switch
+|version1 = [[File:Toxic staff (uncharged) detail.png|left|150px]]
+|version2 = [[File:Toxic staff of the dead detail.png|left|150px]]
+}}
+The '''toxic staff of the dead''' is a one-handed [[bladed staff]] made by using a [[magic fang]] on a [[staff of the dead]], requiring 59 [[Crafting]] to do so. This process is '''reversible''', provided that the staff is uncharged. It also requires 75 [[Attack]] and 75 [[Magic]] to wield.
+
+Aside from increased stats, the toxic staff shares the same features as the regular [[staff of the dead]], with one extra benefit; players using combat spells when wielding the staff have a 25% chance of inflicting [[venom]] on their opponent. However, if the opponent is an NPC and the [[serpentine helm]] is worn in conjunction with the staff, there is a 100% chance of envenoming them. The player can also envenom opponents using the staff's melee attack.
+
+The staff can be turned into the [[Toxic staff (deadman)]] by using it on [[Nigel]] if the [[Annihilation weapon scroll]] has been previously used on him.
+
+==Combat stats==
+{{Infobox Bonuses
+|version1 = Uncharged
+|version2 = Charged
+|astab = +55
+|aslash = +70
+|acrush = 0
+|amagic1 = +17
+|amagic2 = +25
+|arange = 0
+|dstab = 0
+|dslash = +3
+|dcrush = +3
+|dmagic = +17
+|drange = 0
+|str = +72
+|rstr = 0
+|mdmg = +15
+|prayer = 0
+|slot = weapon
+|speed = 4
+|attackrange = 1
+|combatstyle = Bladed Staff
+|image1 = [[File:Toxic staff (uncharged) equipped.png|150px]]
+|image2 = [[File:Toxic staff of the dead equipped.png|150px]]
+|altimage1 = [[File:Toxic staff (uncharged) equipped female.png]]
+|altimage2 = [[File:Toxic staff of the dead equipped female.png]]
+}}
+{{CombatStyles|Bladed Staff|speed=4|attackrange=1}}
+{{Autocasting|standard=yes|arceuus=yes|ancient=no|standard-comment=Includes [[Crumble Undead]], [[Magic Dart]], and [[Flames of Zamorak]].}}
+==Special attack==
+[[File:Power of Death.gif|thumb|170px|A player using the toxic staff of the dead's special attack, ''Power of Death''.]]
+The staff has a [[special attack]], ''Power of Death'', that halves all of the opponent's [[melee]] damage, consuming 100% of the player's special attack energy. Upon activating the special attack, a message will appear in the player's chatbox: {{mes|Spirits of deceased evildoers offer you their protection.|color=green}}
+
+The effect lasts for one minute after using the special attack, but will instantly end if the player takes damage while the staff is not equipped. In addition, the effect stacks with the PvP damage reduction effect of the [[Protect from Melee]] [[prayer]]. The effect '''does not''' stack with itself should the player manage to cast the effect more than once before the initial cast expires.
+
+The special attack '''cannot''' be used in legacy duels within the [[Emir's Arena]] if magic is disabled.
+
+This special attack is also shared with the [[staff of the dead]], [[staff of light]], and [[staff of balance]].
+
+==Creation==
+{{Recipe
+|skill1 = Crafting
+|skill1lvl = 59
+|skill1exp = 0
+|skill1boostable = Yes
+|tools = Chisel
+|members = Yes
+|ticks = 1
+|mat1 = Staff of the dead
+|mat2 = Magic fang
+|output1 = Toxic staff (uncharged)
+}}
+
+==Products==
+{{Uses material list|Toxic staff of the dead}}
+
+==Charging==
+The staff can always be used to cast spells, however when '''charged''' the staff provides a '''+8 magic attack bonus''' and a '''chance to inflict [[venom]]''' on opponents struck by the staff or by spells cast while wielding it. Similar to [[Serpentine helm]], the staff will immediately use 10 scales when the player enters combat and will use another 10 if the player is still in combat after a minute has passed. A continuous hour of combat uses {{#expr:11000 / (18 + 20/60)}} scales, costing {{NoCoins|{{GEP|Zulrah's scales|11000}}/(18 + 20/60)|c}} per hour or {{NoCoins|{{GEP|Zulrah's scales|10}}|c}} per minute.
+
+{| class="wikitable align-right-2"
+!Resource 
+!Cost per charge
+|-
+|1 x {{plink|Zulrah's scales}}
+|{{Coins|{{GEP|Zulrah's scales}}}}
+|-
+! '''Total cost per charge'''
+| style="text-align:right;" | {{Coins|{{GEP|Zulrah's scales}}}}
+|}
+
+Fully charging the staff with 11,000 [[Zulrah's scales]] costs {{NoCoins|{{GEP|Zulrah's scales|11000}}|c}}. It can be charged by using Zulrah's scales on the staff. Players can configure the charges while the weapon is in their bank by right-clicking on Configure-Charges, as long as players have the required materials.
+
+Modifying the staff by removing the fang, or trading the staff to other players is only possible while the staff is uncharged. Players may uncharge the staff at any time to recover all unused scales.
+
+If a player dies with the staff in [[Player killing|PvP]] scenarios and it is not protected, any scales that were used to charge it will appear on the floor along with the uncharged staff.
+
+==Used in recommended equipment==
+{{Used in recommended equipment|Toxic staff of the dead}}
+
+==Comparison between other magic weapons==
+{{Magic weapons comparison}}
+
+==Concept art==
+<gallery>
+Toxic staff of the dead work-in-progress.png
+</gallery>
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 5 March 2025
+|update = Game Jam: Charges QoL
+|change = The Toxic staff of the dead supports a bank item option for changing charges.
+}}
+{{Subject changes footer}}
+
+==Trivia==
+*Before [[Update:Buy 50, Item Changes and QoL|an update]] on [[16 November]] [[2017]], the toxic staff of the dead envenomed NPCs at the same rate as players at a rate of 1 in 4 (25%), regardless of whether a serpentine helm was worn.
+
+{{Upgraded equipment}}
+{{Zulrah}}
+{{Magic weapons}}
+{{God Wars Dungeon}}
+[[Category:Weapons with Special attacks]]
+[[Category:Items with charges]]
+[[Category:Upgraded equipment]]

@@ -1,0 +1,70 @@
+{{Infobox Scenery
+|name = Chest
+|image = [[File:Chest (stealing valuables).png|250px]]
+|release = [[20 March]] [[2024]]
+|update = Varlamore: Part One
+|members = Yes
+|quest = No
+|location = [[Civitas illa Fortis]]
+|options = Search
+|examine = I wonder if there's anything valuable left in here.
+|map = No
+|id = 52008
+}}
+'''Chests''' are stolen from during the [[stealing valuables]] activity in [[Civitas illa Fortis]]. They can be found in the houses in the south-western part of the city owned by [[Caius]], [[Victor (Civitas illa Fortis)|Victor]], and [[Lavinia]]. Stealing valuables requires level 50 [[Thieving]] and grants 45 experience. Thieving the chest rewards [[valuables]] and occasionally [[jewellery]] or a [[blessed bone statuette]]. [[Rogue equipment]] will not double the valuables obtained. The player will repeatedly steal from the chest while searching.
+
+To access a house, a [[house key]] must first be obtained, and the house must be vacant when unlocking the [[locked door]] at the entrance.
+
+Along with chests, the player can also steal from [[Wardrobe (stealing valuables)|wardrobes]] and [[Jewellery case (stealing valuables)|jewellery cases]]. Occasionally, a flashing arrow [[File:Yellow arrow map marker.png]] will appear above one of the objects in the house, indicated by a game message in the chatbox stating {{mes|You notice something shine somewhere else in the house.|colour=#a53fff}} Searching these objects will net a one-time bonus of 14 valuables and 630 Thieving experience. The arrow will disappear after around 7 seconds if the player has not stolen from it before then.
+
+==Locations==
+{{ObjectTableHead}}
+{{ObjectLocLine
+|name = Chest
+|location = [[Civitas illa Fortis]]
+|leagueRegion = Varlamore
+|members = Yes
+|plane = 0
+|1633,3103|1635,3124|1640,3094|1640,3122|1666,3093|1669,3089
+}}
+{{ObjectTableBottom}}
+
+==Thieving info==
+{{Thieving info
+|version1 = Regular
+|version2 = Flashing arrow
+|name = Chest
+|level = 50
+|xp1 = 45
+|xp2 = 630
+|type = 
+}}
+
+{{DropsTableHead}}
+{{DropsLineSkill|name=Valuables|quantity=1|rarity=Always|skill=Thieving|raritynotes=<ref group=d>Only when the flashing arrow is not present above the chest.</ref>}}
+{{DropsLineSkill|name=Valuables|quantity=14|rarity=Always|skill=Thieving|raritynotes=<ref group=d>Only when the flashing arrow is present above the chest.</ref>}}
+{{DropsLineSkill|name=Blessed bone statuette (eagle)|quantity=1|rarity=12/6250|approx=y|skill=Thieving}}
+{{DropsLineSkill|name=Blessed bone statuette (fox)|quantity=1|rarity=12/6250|approx=y|skill=Thieving}}
+{{DropsLineSkill|name=Blessed bone statuette (buffalo)|quantity=1|rarity=12/6250|approx=y|skill=Thieving}}
+{{DropsLineSkill|name=Gold necklace|quantity=1|rarity=10/6250|approx=y|skill=Thieving}}
+{{DropsLineSkill|name=Gold amulet|quantity=1|rarity=10/6250|approx=y|skill=Thieving}}
+{{DropsLineSkill|name=Gold ring|quantity=1|rarity=10/6250|approx=y|skill=Thieving}}
+{{DropsLineSkill|name=Emerald amulet|quantity=1|rarity=10/6250|approx=y|skill=Thieving}}
+{{DropsLineSkill|name=Sapphire amulet|quantity=1|rarity=10/6250|approx=y|skill=Thieving}}
+{{DropsLineSkill|name=Emerald necklace|quantity=1|rarity=9/6250|approx=y|skill=Thieving}}
+{{DropsLineSkill|name=Sapphire necklace|quantity=1|rarity=9/6250|approx=y|skill=Thieving}}
+{{DropsLineSkill|name=Ruby amulet|quantity=1|rarity=5/6250|approx=y|skill=Thieving}}
+{{DropsLineSkill|name=Ruby necklace|quantity=1|rarity=5/6250|approx=y|skill=Thieving}}
+{{DropsLineSkill|name=Diamond amulet|quantity=1|rarity=3/6250|approx=y|skill=Thieving}}
+{{DropsLineSkill|name=Ruby ring|quantity=1|rarity=2/6250|approx=y|skill=Thieving}}
+{{DropsLineSkill|name=Emerald ring|quantity=1|rarity=2/6250|approx=y|skill=Thieving}}
+{{DropsLineSkill|name=Sapphire ring|quantity=1|rarity=2/6250|approx=y|skill=Thieving}}
+{{DropsLineSkill|name=Diamond ring|quantity=1|rarity=1/6250|approx=y|skill=Thieving}}
+{{DropsLineSkill|name=Diamond necklace|quantity=1|rarity=1/6250|approx=y|skill=Thieving}}
+{{DropsTableBottom}}
+{{reflist|group=d}}
+
+==Transcript==
+{{Hastranscript|scenery}}
+
+{{Stealing valuables}}

@@ -1,0 +1,130 @@
+{{External|rs}}
+{{Infobox Item
+|version1 = Clay
+|version2 = Porcelain
+|version3 = Trimmed
+|name = Teapot with leaves
+|image1 = [[File:Teapot with leaves (clay).png]]
+|image2 = [[File:Teapot with leaves (porcelain).png]]
+|image3 = [[File:Teapot with leaves (trimmed).png]]
+|release = [[31 May]] [[2006]]
+|update = PLAYER-OWNED HOUSES!
+|members = Yes
+|quest = No
+|tradeable = Yes
+|equipable = No
+|stackable = No
+|noteable = Yes
+|options = Drop
+|examine = Add boiling water to make a tea.
+|value = 1
+|weight = 1.500
+|id1 = 7700
+|id2 = 7712
+|id3 = 7724
+}}
+{{Synced switch
+|version1 = [[File:Teapot with leaves (clay) detail.png|left|150x150px]]
+|version2 = [[File:Teapot with leaves (porcelain) detail.png|left|150x150px]]
+|version3 = [[File:Teapot with leaves (trimmed) detail.png|left|150x150px]]
+}}
+
+A '''teapot with leaves''' is an item used to [[Cup of tea (Player-owned house)#Making a cup of tea|make tea]] in the [[kitchen]] of a [[player-owned house]] allowing the player to temporarily boost [[Construction]] by up to 3 levels. A player can obtain this item by using a [[teapot]] with [[tea leaves]]. Requiring a [[Cooking]] level of 20, players can use this item on a [[hot kettle]], producing a [[pot of tea]] and gaining 52 experience. The contents can then be poured into up to 4 empty [[Empty cup (clay)|clay]], [[Porcelain cup (porcelain)|porcelain]], or [[Porcelain cup (trimmed)|trimmed porcelain cup]]s.
+
+Regardless of the teapot used in the tea-making process, the boost only depends on the style of cup used.
+
+'''Note:''' Leaving the player-owned house will cause all tea-related items to disappear from the inventory. 
+
+{|class=wikitable
+! colspan=2|Teapot
+! Shelf (Construction level)
+|-
+| align="center"|[[File:Pot of tea (clay).png]]
+| Clay
+| [[Wooden shelves 1]] (6), [[Wooden shelves 2]] (12), [[Oak shelves 1]] (34)
+|-
+| align="center"|[[File:Pot of tea (porcelain).png]]
+| Porcelain
+| [[Wooden shelves 3]] (23), [[Oak shelves 2]] (45), [[Teak shelves 1]] (56)
+|-
+| align="center"|[[File:Pot of tea (trimmed).png]]
+| Trimmed porcelain
+| [[Teak shelves 2]] (67)
+|}
+
+==Creation==
+<tabber>
+Clay= 
+{{Recipe
+|skill1 = Cooking
+|skill1lvl = 20
+|skill1boostable = Yes
+|skill1exp = 0
+|members = Yes
+|ticks = 0
+|mat1 = Teapot#Clay
+|mat1pic = Teapot (clay)
+|mat1cost = No
+|mat1txt = Teapot
+|mat2 = Tea leaves
+|mat2cost = no
+|output1 = Teapot with leaves#Clay
+|output1pic = Teapot with leaves (clay)
+|output1txt = Teapot with leaves
+|output1cost = 0
+}}
+|-|
+Porcelain=
+{{Recipe
+|skill1 = Cooking
+|skill1lvl = 20
+|skill1boostable = Yes
+|skill1exp = 0
+|members = Yes
+|ticks = 0
+|mat1 = Teapot#Porcelain
+|mat1pic = Teapot (porcelain)
+|mat1cost = No
+|mat1txt = Teapot
+|mat2 = Tea leaves
+|mat2cost = no
+|output1 = Teapot with leaves#Porcelain
+|output1pic = Teapot with leaves (porcelain)
+|output1txt = Teapot with leaves
+|output1cost = 0
+}}
+|-|
+Trimmed=
+{{Recipe
+|skill1 = Cooking
+|skill1lvl = 20
+|skill1boostable = Yes
+|skill1exp = 0
+|members = Yes
+|ticks = 0
+|mat1 = Teapot#Trimmed
+|mat1pic = Teapot (trimmed)
+|mat1cost = No
+|mat1txt = Teapot
+|mat2 = Tea leaves
+|mat2cost = no
+|output1 = Teapot with leaves#Trimmed
+|output1pic = Teapot with leaves (trimmed)
+|output1txt = Teapot with leaves
+|output1cost = 0
+}}
+</tabber>
+
+==Products==
+{{Uses material list|Teapot with leaves#Clay|Teapot with leaves#Porcelain|Teapot with leaves#Trimmed}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 26 February 2015
+|update = The Grand Exchange
+|change = The item was made members-only.
+}}
+{{Subject changes footer}}
+
+{{Tea}}

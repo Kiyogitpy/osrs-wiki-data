@@ -1,0 +1,68 @@
+{{External|rs}}
+{{Infobox Item
+|name = Cooked rabbit
+|image = [[File:Cooked rabbit.png]]
+|release = [[20 September]] [[2004]]
+|update = Plague City Part 4 Released
+|members = Yes
+|quest = No
+|tradeable = Yes
+|equipable = No
+|stackable = No
+|noteable = Yes
+|edible = Yes
+|options = Eat, Drop
+|examine = Mmm this looks tasty.
+|value = 4
+|weight = 0.141
+|exchange = Yes
+|id = 3228
+}}
+[[File:Cooked rabbit detail.png|left|130px]]
+'''Cooked rabbit''' is a type of [[food]] that restores 5 [[Hitpoints]] when eaten. It can be obtained by cooking a [[raw rabbit]] on a [[fire]] or [[cooking range]], granting 30 experience when successful. When cooking there is a chance to fail, resulting in [[burnt meat]]. The [[burn rate]] decreases as the player's [[Cooking]] level increases, and it will stop burning entirely at Cooking level 34 on both ranges and fires.
+
+Either cooked rabbit or [[roast rabbit]] is required for the quest [[Regicide]].
+
+==Creation==
+{{Recipe
+|skill1 = Cooking
+|skill1lvl = 1
+|skill1exp = 30
+|members = Yes
+|ticks = 1
+|ticksnote = Increases to 4 with the use of the Make-X functionality.
+|facilities = Cooking range
+|mat1 = Raw rabbit
+|output1 = Cooked rabbit
+}}
+
+{{Skilling success chart|label=Rabbit cooking chance
+|label1=Fire or Range|low1=128|high1=512|req1=1|color1=gray|image1=Cooked rabbit.png
+|label2=Hosidius +5%|low2=140|high2=524|req2=1|color2=red|image2=Cooked rabbit.png
+|label3=Hosidius +10%|low3=153|high3=537|req3=79|color3=blue|image3=Cooked rabbit.png
+}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 16 May 2006
+|update = Game engine upgraded!
+|change = The item was graphically updated.
+}}
+{{Subject changes footer}}
+
+===Gallery (historical)===
+{|style="text-align: center" cellpadding="15"
+|[[File:Cooked rabbit detail (historical).png|center|300x150px]]
+|[[File:Cooked rabbit detail.png|center|300x150px]]
+|-
+|[[File:Cooked rabbit (historical).png|center]]
+|[[File:Cooked rabbit.png|center]]
+|-
+|20 September 2004 –<br/>16 May 2006
+|16 May 2006 –<br/>present
+|}
+
+{{Meat}}
+{{Regicide}}
+[[Category:Meat]]

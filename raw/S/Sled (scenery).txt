@@ -1,0 +1,36 @@
+{{Infobox Scenery
+|name = Sled
+|image = [[File:Sled (scenery).png|240px]]
+|release = [[9 December]] [[2020]]
+|update = Christmas 2020
+|members = No
+|location = [[Scrubfoot's cave]]
+|options = Take
+|icon = [[File:Map icon - item.png]]
+|examine = A goblin-made sled. Looks surprisingly sturdy.
+|map = No
+|id = 40892
+|leagueRegion = Asgarnia
+}}
+The '''sled''' found in [[Scrubfoot's cave]] is a piece of scenery used to spawn a [[Sled (2020 Christmas event)|sled]]. It has the appearance of an item, including an orange name, but does not disappear after being picked up. While the scenery is configured to have a red dot appear on the minimap like a real item spawn, the top floor of the cave has no minimap rendered and instead only shows the NPCs and other dropped items.
+
+Taking a sled prints the message {{mes|You pick up a sled. There seems to be more available, should you ever lose it.}} If the player already has a sled it will instead print {{mes|You already have a sled. There's really no need to get another.}} and if the player has no inventory space it prints {{mes|You don't have enough inventory space to do that.}}
+
+
+==Locations==
+{{ObjectTableHead}}
+{{ObjectLocLine
+|name = Sled
+|location = [[Scrubfoot's cave]]
+|members = No
+|plane = 3
+|mapID = -1
+|1972,6227
+|leagueRegion = Asgarnia
+}}
+{{ObjectTableBottom}}
+
+==Drops==
+{{DropsTableHead}}
+{{DropsLineReward|name=Sled (2020 Christmas event)|quantity=1|rarity=Always}}
+{{DropsTableBottom}}

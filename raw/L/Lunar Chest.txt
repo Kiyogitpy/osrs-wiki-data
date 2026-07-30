@@ -1,0 +1,171 @@
+{{Otheruses|[[Moons of Peril]] rewards|the chest unlocked using a [[Moon key]]|Chest (moon key)}}
+{{Infobox Scenery
+|version1 = Closed
+|version2 = Open
+|name = Lunar Chest
+|image1 = [[File:Lunar Chest (closed).png|280px]]
+|image2 = [[File:Lunar Chest (open).png|273px]]
+|release = [[20 March]] [[2024]]
+|update = Varlamore: Part One
+|members = Yes
+|quest = No
+|location = [[Neypotzli]]
+|options = Claim
+|examine = It's decorated with fine stonework depictions of the moon in its various phases.
+|map = {{Map|x=1513|y=9580|mtype=pin|mapID=45}}
+|id1 = 51346
+|id2 = 51347
+|leagueRegion = Varlamore
+}}
+{{Listen
+|filename = Unique drop sound effect.ogg
+|title = Unique drop [[sound effect]]
+|desc = The sound that plays when receiving a unique drop.
+|align = right
+}}
+The '''Lunar Chest''' is a chest found in the Ancient Shrine within [[Neypotzli]]. It can be opened after defeating at least one of the [[Moons of Peril]], although all Moons must be defeated once in order to unlock the chest for the first time. On average it takes approximately 320 openings in order to receive all uniques.
+
+==Loot mechanics==
+Defeating any one of the Moons of Peril grants the player a non-stackable 1/56 chance at a piece of their equipment: for example, defeating the [[Blood Moon]] will give a 1/56 chance at a piece of the [[blood moon armour]] set. If successfully rolled, a separate 1/(number of items in set not obtained yet){{CiteNews|url=https://secure.runescape.com/m=news/varlamore-tweaks--drop-rates?oldschool=1|title=Varlamore Tweaks & Drop Rates|newsdate=4 April 2024|quote=In a move to enhance your looting experience, we've also implemented a duplication protection system. This means you won't receive duplicate items from a set until you've completed the set, ensuring a smoother progression towards collecting all set pieces.}} roll is made to determine which remaining piece is given. As such, the player will not obtain duplicate pieces from a set until each piece in the set has been received at least once.
+
+The Moons may be defeated alongside one another, with independent rolls being made for the respective unique items of each Moon defeated; it is possible to receive uniques from two or all three Moons in one chest. Defeating all three of the Moons of Peril will result in an overall chance of receiving at least one unique item of <math>1 - \left ( \tfrac{55}{56} \right )^3</math>, (or 1/19).{{CiteNews|url=https://secure.runescape.com/m=news/a=13/undead-pirates-colosseum-changes--more?oldschool=1|title=Undead Pirates, Colosseum Changes & more!|newsdate=10 April 2024|quote=Additionally, a clarification from last week's post: we made an error in our post last week with regards to the Perilous Moon drop rates. In it, we stated that each boss slain gave a 1/56 chance of obtaining its respective armour set, totalling a 3/56 (or ~1/18.67) chance for a unique. That much is correct! What's not correct is our statement that defeating all three bosses would provide an additional 1/56 roll at any item, for a total of 1/14. This is not the case and has never been the case, we just got some wires crossed with our post last week and can only apologise for that!|notes=This is a correction made by Jagex after posting incorrect rates in a previous news post.|name=droprates}} The expected number of chests to complete all three sets is 320.
+
+If a unique item is received, the standard loot table will not be rolled ''at all''; otherwise, the table will be rolled a number of times depending on the number of Moons defeated:
+* 1 Moon gives 1 roll
+* 2 Moons give 3 rolls
+* 3 Moons give 6 rolls
+
+==Rewards==
+The average Lunar Chest loot is worth {{Coins|3/56 * (1/12 * {{GEP|Eclipse atlatl}} + 
+        1/12 * {{GEP|Eclipse moon helm}} + 
+        1/12 * {{GEP|Eclipse moon chestplate}} + 
+        1/12 * {{GEP|Eclipse moon tassets}} + 
+        1/12 * {{GEP|Dual macuahuitl}} + 
+        1/12 * {{GEP|Blood moon helm}} + 
+        1/12 * {{GEP|Blood moon chestplate}} + 
+        1/12 * {{GEP|Blood moon tassets}} + 
+        1/12 * {{GEP|Blue moon spear}} + 
+        1/12 * {{GEP|Blue moon helm}} + 
+        1/12 * {{GEP|Blue moon chestplate}} + 
+        1/12 * {{GEP|Blue moon tassets}}) + 
+53/56 * (6 * 1/6 * (72+120)/2 * {{GEP|Atlatl dart}} + 
+         6 * 1/7.5 * (79+119)/2 * {{GEP|Swamp tar}} + 
+         6 * 1/10 * (6+12)/2 * {{GEP|Supercompost}} + 
+         6 * 1/10 * (15+25)/2 * {{GEP|Soft clay}} + 
+         6 * 1/10 * (12+18)/2 * {{GEP|Grimy harralander}} + 
+         6 * 1/15 * (30+45)/2 * {{GEP|Water orb}} + 
+         6 * 1/15 * (1+2)/2 * {{GEP|Maple seed}} + 
+         6 * 1/30 * (42+54)/2 * {{GEP|Wyrmling bones}} + 
+         6 * 1/30 * (12+18)/2 * {{GEP|Grimy irit leaf}} + 
+         6 * 1/30 * 1 * {{GEP|Yew seed}})}} if all 3 Moons are defeated before opening the chest. Excluding uniques, the average loot is worth {{Coins|53/56 * (6 * 1/6 * (72+120)/2 * {{GEP|Atlatl dart}} + 
+         6 * 1/7.5 * (79+119)/2 * {{GEP|Swamp tar}} + 
+         6 * 1/10 * (6+12)/2 * {{GEP|Supercompost}} + 
+         6 * 1/10 * (15+25)/2 * {{GEP|Soft clay}} + 
+         6 * 1/10 * (12+18)/2 * {{GEP|Grimy harralander}} + 
+         6 * 1/15 * (30+45)/2 * {{GEP|Water orb}} + 
+         6 * 1/15 * (1+2)/2 * {{GEP|Maple seed}} + 
+         6 * 1/30 * (42+54)/2 * {{GEP|Wyrmling bones}} + 
+         6 * 1/30 * (12+18)/2 * {{GEP|Grimy irit leaf}} + 
+         6 * 1/30 * 1 * {{GEP|Yew seed}})}}.
+
+On average, each chest opening also provides {{#expr:53/56 * 6 * 5 * ((2/30 * (160+179)/2) + (3/30 * (6+12)/2)*45)}} prayer experience from the untradeable [[blessed bone shards]] and [[sun-kissed bones]] with [[Jug of blessed wine|blessed wine]] (or {{#expr:53/56 * 6 * 5 * ((2/30 * (160+179)/2) + (3/30 * (6+12)/2)*45 + (1/30 * (42+54)/2)*21)}} including Wyrmling bones) or {{#expr:53/56 * 6 * 6 * ((2/30 * (160+179)/2) + (3/30 * (6+12)/2)*45)}} with [[Jug of blessed sunfire wine|blessed sunfire wine]] (or {{#expr:53/56 * 6 * 6 * ((2/30 * (160+179)/2) + (3/30 * (6+12)/2)*45 + (1/30 * (42+54)/2)*21)}} including Wyrmling bones).
+<!----
+chance to get reg loot * number of rolls * prayer experience per shard * avg shard per roll (for bone shards, sunkissed bones, wyrmling bones)
+---->
+
+===Uniques===
+''The drop rates displayed below do not account for the [[Bad luck mitigation|duplicate protection]] system.''{{DropsTableHead}}
+{{DropsLineReward|name=Eclipse atlatl|quantity=1|rarity=1/224}}
+{{DropsLineReward|name=Eclipse moon helm|quantity=1|rarity=1/224}}
+{{DropsLineReward|name=Eclipse moon chestplate|quantity=1|rarity=1/224}}
+{{DropsLineReward|name=Eclipse moon tassets|quantity=1|rarity=1/224}}
+{{DropsLineReward|name=Dual macuahuitl|quantity=1|rarity=1/224}}
+{{DropsLineReward|name=Blood moon helm|quantity=1|rarity=1/224}}
+{{DropsLineReward|name=Blood moon chestplate|quantity=1|rarity=1/224}}
+{{DropsLineReward|name=Blood moon tassets|quantity=1|rarity=1/224}}
+{{DropsLineReward|name=Blue moon spear|quantity=1|rarity=1/224}}
+{{DropsLineReward|name=Blue moon helm|quantity=1|rarity=1/224}}
+{{DropsLineReward|name=Blue moon chestplate|quantity=1|rarity=1/224}}
+{{DropsLineReward|name=Blue moon tassets|quantity=1|rarity=1/224}}
+{{DropsTableBottom}}
+
+===Standard loot===
+{{DropsTableHead}}
+{{DropsLineReward|name=Atlatl dart|quantity=72-120|rarity=5/30|rolls=6}}
+{{DropsLineReward|name=Blessed bone shards|quantity=160-179|rarity=2/30|rolls=6|gemw=no}}
+{{DropsLineReward|name=Wyrmling bones|quantity=42-54 (noted)|rarity=1/30|rolls=6}}
+{{DropsLineReward|name=Sun-kissed bones|quantity=6-12 (noted)|rarity=3/30|rolls=6|gemw=no}}
+{{DropsLineReward|name=Swamp tar|quantity=79-119|rarity=4/30|rolls=6}}
+{{DropsLineReward|name=Water orb|quantity=30-45 (noted)|rarity=2/30|rolls=6}}
+{{DropsLineReward|name=Supercompost|quantity=6-12 (noted)|rarity=3/30|rolls=6}}
+{{DropsLineReward|name=Soft clay|quantity=15-25 (noted)|rarity=3/30|rolls=6}}
+{{DropsLineReward|name=Grimy harralander|quantity=12-18 (noted)|rarity=3/30|rolls=6}}
+{{DropsLineReward|name=Grimy irit leaf|quantity=12-18 (noted)|rarity=1/30|rolls=6}}
+{{DropsLineReward|name=Maple seed|quantity=1-2|rarity=2/30|rolls=6}}
+{{DropsLineReward|name=Yew seed|quantity=1|rarity=1/30|rolls=6}}
+{{DropsTableBottom}}
+
+===Calculations===
+Here are some values expressing how many chests you need to open to have a certain chance of getting the items.
+
+{| class="wikitable" style="text-align:right;"
+! | Odds
+! | Specific Item{{efn|Calculated using stochastic matrices}}
+! | Specific Set{{efn|Numerically determined using https://anydice.com/program/3fd3c}}
+! | All Items{{efn|Numerically determined using https://anydice.com/program/3fd3d}}
+|-
+|≥1%
+|3
+|48
+|134
+|-
+|≥10%
+|23
+|99
+|197
+|-
+|≥25%
+|57
+|143
+|243
+|-
+|≥50%
+|117
+|206
+|305
+|-
+|≥75%
+|198
+|286
+|381
+|-
+|≥90%
+|287
+|373
+|463
+|-
+|≥99%
+|476
+|559
+|640
+|}
+
+==Transcript==
+{{hastranscript|scenery}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 3 April 2024
+|update = Varlamore Tweaks & Drop Rates
+|change = The opened version of the chest now also gives "Claim" option, so that multiple players can loot the chest at once.
+}}
+{{Subject changes footer}}
+
+==Notes==
+{{notelist}}
+
+==References==
+{{Reflist}}
+
+{{Neypotzli}}

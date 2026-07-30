@@ -1,0 +1,64 @@
+{{External|rs|rsc=Pitta Bread}}
+{{Infobox Item
+|name = Pitta bread
+|image = [[File:Pitta bread.png]]
+|release = [[14 April]] [[2003]]
+|update = Tourist Trap Quest Online!
+|members = Yes
+|quest = No
+|tradeable = Yes
+|equipable = No
+|stackable = No
+|noteable = Yes
+|options = Drop
+|examine = Nicely baked pitta bread. Needs more ingredients to make a kebab.
+|value = 10
+|weight = 0.100
+|exchange = Yes
+|id = 1865
+}}
+[[File:Pitta bread detail.png|left|150px]]
+'''Pitta bread''' are a type of [[food]] used to make [[Ugthanki kebab]]s, and can be obtained by baking [[pitta dough]] on a [[cooking range]], requiring level 58 [[Cooking]] and granting 40 experience when successful. It will stop burning entirely at [[Cooking]] level 37 on ranges. However, since the Cooking requirement is level 58, it can never be burned.
+
+Players can make [[pitta dough]] with level 58 [[Cooking]] by combining a [[pot of flour]] with a [[Jug of water|jug]] or [[bucket of water]]. They can then use the cooked pitta bread with [[kebab mix]] to complete an [[ugthanki kebab]].
+
+==Creation==
+{{Recipe
+|skill1 = Cooking
+|skill1lvl = 58
+|skill1boostable = Yes
+|skill1exp = 40
+|members = Yes
+|ticks = 1
+|ticksnote = Make all takes 4 ticks (2.4s) per.
+|facilities = Cooking range
+|mat1 = Pitta dough
+|mat1cost = No
+|output1 = Pitta bread
+}}
+
+===Cooking chance===
+{{Skilling success chart|label=Pitta bread cooking chance
+|label1=Range|low1=118|high1=492|req1=58|color1=saddlebrown|image1=Pitta bread.png
+|label2=Hosidius +5%|low2=130|high2=504|req2=58|color2=red|image2=Pitta bread.png
+|label3=Hosidius +10%|low3=143|high3=517|req3=79|color3=blue|image3=Pitta bread.png
+}}
+
+==Products==
+{{Uses material list|Pitta bread}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|daterange = 26 April –<br/>6 June 2005
+|change = The item's examine was changed from "''Mmmm, I need to add some other ingredients yet.''" to "''Nicely baked pitta bread. Needs more ingredients to make a kebab.''"
+}}
+{{Subject changes footer}}
+
+==Trivia==
+* Pitta bread cannot be burned, even though the [[Burnt pitta bread|burnt version]] exists. This is because players can no longer burn it by the time they have the level required to cook it.{{CiteTwitter|author=Mod Ash|url=https://twitter.com/JagexAsh/status/985833852022206464|date=16 April 2018|archiveurl=https://reldo.runescape.wiki/i/97238|archivedate=26 May 2020|quote=Yeah, it looks like the fail chance is already 0 by the time you have the minimum level.}}
+
+==References==
+{{Reflist}}
+
+{{Kebabs}}

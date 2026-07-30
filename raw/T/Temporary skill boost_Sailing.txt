@@ -1,0 +1,60 @@
+{{#ifeq:{{PAGENAME}}|Temporary skill boost|===Sailing===|}}
+Players can boost the [[Sailing]] skill to recruit higher-level [[crewmates]] (providing other requirements are met), perform [[sea charting]], or build higher-tier [[facilities]] and [[core boat parts]]. However, players '''cannot''' boost to dock at [[mooring points]].
+
+If boosting to build an active facility (cannons, salvaging hooks, trawling nets, and chum stations), the boost must be maintained in order for the player or crewmates to keep using it. Core boat parts as well as support facilities (ex: the cargo hold, salvaging station, crystal extractor, etc) can still be used below the minimal level. However, only the owner of a boat can trim sails that they do not have the level to use, and any other player on the boat without the level requirement will have to use boosts to be able to trim the sails.
+
+{| class="wikitable align-center-1"
+! colspan="2" |Boost
+!Level<br/>increase
+!Visibility
+!Other info
+
+|-
+|{{plinkt|Sailing cape}}
+|1
+|Visible
+|Activating the cape's effect will increase the corresponding skill by 1.
+
+|-
+|{{plinkt|Kraken ink stout}}
+|1
+|Visible
+|{{SCP|Magic|link=yes}} 2<br/>{{SCP|Attack|link=yes}} -2
+When onboard in a [[keg (facility)|keg]], it increases the likelihood of [[ocean encounters]] by 4%. 
+
+|-
+|{{plinkt|Perildance bitter}}
+|1
+|Visible
+|{{SCP|Ranged|link=yes}} 2<br/>{{SCP|Strength|link=yes}} 2<br/>{{SCP|Magic|link=yes}} -2
+When onboard in a [[keg (facility)|keg]], it increases the max hit of [[Cannon (facility)|cannons]] by one.  
+
+|-
+|{{plinkt|Trawler's trust}}
+|2
+|Visible
+|{{SCP|Fishing|link=yes}} 2<br/>{{SCP|Attack|link=yes}} -2
+When onboard in a [[keg (facility)|keg]], it grants a 5% chance to catch an extra fish while [[deep sea trawling]].
+
+|-
+|{{plinkt|Whirlpool surprise}}
+|3
+|Visible
+|{{SCP|Cooking|link=yes}} 2<br/>{{SCP|Agility|link=yes}} -2
+When onboard in a [[keg (facility)|keg]], it grants a +2 invisible Sailing boost and gives the [[Crew Management|crew]] a minimum of 2 [[Deckhandiness]] and 2 [[Helmsmanship]].
+
+|-
+|{{plinkt|Horizon's lure}}
+|4
+|Visible
+|{{SCP|Thieving|link=yes}} -2
+When onboard in a [[keg (facility)|keg]], it boosts Sailing experience gained by 2.5%.
+
+|-
+|{{plinkt|Spicy stew}}<br/>([[yellow spice]])
+||±0-5
+|Visible
+|{{SCP|Hitpoints|link=yes}} 11<br/>Depending on type of stew, any skill except [[Hitpoints]] can be boosted or reduced by 0 to 5 levels randomly.
+|}{{#ifeq:{{PAGENAME}}|Sailing||[[Category:Sailing]]
+[[Category:Temporary skill boost]]
+}}<!-- categorisation is done by [[Template:Infobox Skill]] -->

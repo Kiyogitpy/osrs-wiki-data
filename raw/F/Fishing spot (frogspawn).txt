@@ -1,0 +1,101 @@
+{{External|rs=Fishing spot (frog spawn, eels)}}
+{{Infobox NPC
+|name = Fishing spot
+|image = [[File:Fishing spot (frogspawn).webp|300px]]
+|release = [[31 May]] [[2005]]
+|update = New fishing skill and more cooking
+|members = Yes
+|location = '''See page'''
+|options = Net/Small Net, Bait
+|examine = I can see fish swimming in the water.
+|map = No
+|dropversion = Small net,Bait
+|id = 1497,1498,1499,1500,10653
+|leagueRegion = Misthalin, Asgarnia
+}}
+
+'''Fishing spots''' containing [[frogspawn]] can be found in swamp areas around Lumbridge. These spots are used to catch [[Frog spawn]], as well as two types of eels.
+
+==Locations==
+{{ObjectTableHead}}
+{{ObjectLocLine
+|name = Fishing spot (frogspawn)
+|location = [[Dorgesh-Kaan South Dungeon]]
+|members = Yes
+|mapID = 10045
+|plane = 0
+|x:2746,y:5230|x:2694,y:5226
+|mtype = pin
+|leagueRegion = Misthalin
+}}
+{{ObjectLocLine
+|name = Fishing spot (frogspawn)
+|location = [[Lumbridge Swamp Caves]]
+|members = Yes
+|mapID = 12
+|plane = 0
+|x:3245,y:9570
+|x:3154,y:9544
+|mtype = pin
+|leagueRegion = misthalin
+}}
+{{ObjectLocLine
+|name = Fishing spot (frogspawn)
+|location = [[Ruins of Camdozaal]]
+|members = Yes
+|mapID = -1
+|plane = 0
+|x:2925,y:5810
+|mtype = pin
+|leagueRegion = asgarnia
+}}
+{{ObjectTableBottom}}
+
+==Fishing info==
+===Net===
+{{Fishing info
+|name = Fishing spot
+|level = 33
+|xp = 75
+|tool = {{plink|Small fishing net}}
+|bait = Nothing
+|bucket = No
+|dropversion = Small net
+}}
+{{DropsTableHead|dropversion=Small net}}
+{{DropsLineSkill|name=Frog spawn|quantity=1|rarity=11/256|skill=Fishing|level=33}}
+{{DropsLineSkill|name=Swamp weed|quantity=1|rarity=43/1000|approx=yes|skill=Fishing}}
+{{DropsTableBottom}}
+===Bait===
+{{Fishing info
+|name = Fishing spot
+|level = 28
+|xp = 80
+|tool = {{plink|Fishing rod}}<br />OR<br />{{plink|Pearl fishing rod}}
+|bait = {{plink|Fishing bait}}
+|bucket = No
+|dropversion = Bait
+}}
+{{DropsTableHead|dropversion=Bait}}
+{{DropsLineSkill|name=Raw slimy eel|quantity=1|rarity=Common|skill=Fishing|level=28}}
+{{DropsLineSkill|name=Raw cave eel|quantity=1|rarity=Common|skill=Fishing|level=38}}
+{{DropsTableBottom}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 20 March 2007
+|update = Dorgesh-Kaan
+|change = The NPCs were graphically updated with the release of Dorgesh-Kaan.
+}}
+{{Subject changes footer}}
+===Gallery (historical)===
+{|style="text-align: center" cellpadding="15"
+|[[File:Fishing spot (frogspawn) (historical).png|center|300x150px]]
+|[[File:Fishing spot (frogspawn).png|center|300x150px]]
+|-
+|31 May 2005 –<br/>20 March 2007
+|20 March 2007 –<br/>present
+|}
+
+{{Fishing spots}}

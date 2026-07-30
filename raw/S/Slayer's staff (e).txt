@@ -1,0 +1,94 @@
+{{Infobox Item
+|name = Slayer's staff (e)
+|image = [[File:Slayer's staff (e).png]]
+|release = [[13 April]] [[2017]]
+|update = Wilderness Slayer
+|members = Yes
+|quest = No
+|tradeable = No
+|equipable = Yes
+|stackable = No
+|noteable = No
+|options = Wield, Check, Revert
+|wornoptions = Check
+|destroy = ''That staff contains [x] charges. You will not be able to get them back.''
+|examine = An old and magical staff, now bearing extra enchantment.
+|value = 25000
+|weight = 1.950
+|id = 21255
+}}
+[[File:Slayer's staff (e) detail.png|left|150px]]
+[[File:Enchanting slayer's staff.gif|frame|A player enchants the slayer's staff.]]
+The '''slayer's staff (e)''' is an upgraded version of the [[slayer's staff]], obtained by using a [[slayer's enchantment]] on it. It requires 75 [[Magic]] and 55 [[Slayer]] to wield. It can be used to cast [[Magic Dart]] like the normal version of the staff.
+
+Upon enchanting the staff, it becomes untradeable and gains 2,500 charges. Once the charges run out, it will revert to a regular Slayer's staff, and an additional Slayer's enchantment must be used on it.
+
+Using the staff increases the damage dealt by [[Magic Dart]] when attacking a [[Slayer]] monster the player is [[Slayer task|assigned]] to kill. Specifically, the [[Maximum Magic hit|max hit]] of Magic Dart when using the slayer's staff (e) increases from <math>\lfloor MagicLevel \times \frac{1}{10} \rfloor + 10</math> to <math>\lfloor MagicLevel \times \frac{1}{6} \rfloor + 13</math>. This stacks with other magic-damage boosts like the [[occult necklace]], [[tormented bracelet]], and [[black mask (i)]]/[[slayer helmet (i)]]. Each cast of Magic Dart consumes 1 charge from the staff if the spell hits. If the spell does not hit, no charges will be consumed. Charges are also not consumed (and damage is not boosted) when casting Magic Dart on a monster that is not a current Slayer assignment.
+
+==Combat stats==
+{{Infobox Bonuses
+|astab = +7
+|aslash = -1
+|acrush = +25
+|amagic = +12
+|arange = 0
+|dstab = +2
+|dslash = +3
+|dcrush = +1
+|dmagic = +10
+|drange = 0
+|str = +35
+|rstr = 0
+|mdmg = 0
+|prayer = 0
+|slot = weapon
+|speed = 4
+|attackrange = staff
+|combatstyle = Staff
+|image = [[File:Slayer's staff (e) equipped.png|140px]]
+|altimage = [[File:Slayer's staff (e) equipped female.png|140px]]
+}}
+{{CombatStyles|Staff|speed=4|attackrange=staff}}
+{{Autocasting|standard=maybe|arceuus=yes|ancient=no|standard-comment=Only includes [[Crumble Undead]], [[Magic Dart]], [[wave spells|wave]] and [[surge spells]].}}
+
+==Creation==
+{{Recipe
+|members = Yes
+|ticks = 
+|mat1 = Slayer's staff
+|mat2 = Slayer's enchantment
+|output1 = Slayer's staff (e)
+|output1cost = No
+}}
+
+==Maximum hit==
+The [[Maximum magic hit|maximum hit]] of [[Magic Dart]] while wielding this staff is dependent on the player's current [[Magic]] level, starting at 25 with level 75 Magic, up to a maximum of 31 at level 108 (with an [[imbued heart]]). Both magic damage bonuses and stat boosts will modify the max hit of the spell; likewise, stat-reductions will lower the damage.
+
+If the player is '''not''' attacking a monster that is part of their Slayer task, the maximum hits of the regular [[Slayer's staff]] applies.
+
+===Calculator===
+{{Magic damage calculator|Magic Dart (e)}}
+
+==Used in recommended equipment==
+{{Used in recommended equipment|Slayer's staff (e)}}
+
+==Comparison between other magic weapons==
+{{Magic weapons comparison}}
+
+==Trivia==
+*Even though the enchantment is supposed to turn the magic dart projectile white, splashed spells still retain their green colour.
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 7 July 2021
+|update = Small Changes & Tweaks
+|poll =
+|change = The weapon's position on female players has been adjusted so that they appear to be equipped properly.
+}}
+{{Subject changes footer}}
+
+{{Magic weapons}}
+{{Slayer equipment}}
+
+[[Category:Items with charges]]

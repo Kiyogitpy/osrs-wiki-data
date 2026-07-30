@@ -1,0 +1,128 @@
+{{External|rs|rsc|dw=Steel Bar}}
+{{Infobox Item
+|name = Steel bar
+|image = [[File:Steel bar.png]]
+|release = [[4 January]] [[2001]]
+|update = Runescape beta is now online!
+|members = No
+|quest = No
+|tradeable = Yes
+|equipable = No
+|stackable = No
+|noteable = Yes
+|options = Drop
+|examine = It's a bar of steel.
+|value = 100
+|weight = 1.814
+|respawn = 1000
+|exchange = Yes
+|id = 2353
+}}
+[[File:Steel bar detail.png|left|120px]]
+A '''Steel bar''' is an item used for creating steel [[Weapons|weaponry]] and [[armour]]. It can be smelted using the [[Smithing]] skill at level 30 Smithing by using 1 [[iron ore]] and 2 [[coal]] on a [[furnace]], providing 17.5 [[experience]] points. Steel bars can be used with an anvil to make [[steel armour]] and [[Steel weapons|weaponry]], granting 37.5 Smithing experience per bar, unless the bar is used with a furnace and [[cannonball mould]] to make [[steel cannonball]]s, granting 25.6 experience per bar instead, which is profitable experience popular among low and mid-level smiths. Steel bars are also used in the [[Mahogany Homes]] minigame.
+
+Currently, smelting a steel bar yields a profit of {{Coins|{{GEP|Steel bar}}-({{GEP|Iron ore}} + {{GEP|Coal|2}}) }}. For players without a [[coal bag]], the most bars one can smith at a time is 9, achieved with an inventory of 18 coal and 9 iron ore.
+
+Steel bars can be received as monster drops from some creatures such as [[moss giant]]s, [[fire giant]]s and as a guaranteed drop of 5 from [[steel dragon]]s.
+
+While wearing the [[Varrock armour]], players have a 10% chance of smelting 2 bars at once using the [[Edgeville furnace]].
+
+==Creation==
+<tabber>
+Standard= 
+{{Recipe
+|skill1 = Smithing
+|skill1lvl = 30
+|skill1boostable = Yes
+|skill1exp = 17.5
+|members = No
+|ticks = 4
+|facilities = Furnace
+|mat1 = Iron ore
+|mat2 = Coal
+|mat2quantity = 2
+|output1 = Steel bar
+|output1subtxt = Normal furnace
+}}
+|-|
+Blast Furnace=
+{{Recipe
+|skill1 = Smithing
+|skill1lvl = 30
+|skill1boostable = Yes
+|skill1exp = 17.5
+|members = Yes
+|ticks = 11
+|ticksnote = Multiple bars are completed at once. Smelting process does not begin until sufficient iron ore and coal is deposited at once.
+|facilities = Blast Furnace
+|mat1 = Iron ore
+|mat2 = Coal
+|mat2quantity = 1
+|output1 = Steel bar
+|output1subtxt = Blast Furnace
+}}
+|-|
+Catalysed= 
+{{Recipe
+|skill1 = Smithing
+|skill1lvl = 30
+|skill1boostable = Yes
+|skill1exp = 35
+|members = Yes
+|ticks = 4
+|facilities = Furnace
+|mat1 = Iron ore
+|mat2 = Coal
+|mat3 = Smithing catalyst
+|mat3cost = {{GEP|Kovac's grog}} * (15 / 300)
+|mat3costnote = Value based on the potential profit of using [[Foundry Reputation]] to instead purchase [[Kovac's grog]] from the [[Giants' Foundry Reward Shop]]
+|output1 = Steel bar
+|output1subtxt = Catalysed
+}}
+|-|
+Superheat=
+{{Recipe
+|skill1 = Smithing
+|skill1lvl = 30
+|skill1boostable = Yes
+|skill1exp = 17.5
+|skill2 = Magic
+|skill2lvl = 43
+|skill2boostable = Yes
+|skill2exp = 53
+|members = No
+|ticks = 3
+|mat1 = Iron ore
+|mat2 = Coal
+|mat2quantity = 2
+|mat3 = Nature rune
+|mat4 = Fire rune
+|mat4quantity = 4
+|output1 = Steel bar
+|output1subtxt = Superheat
+}}
+</tabber>
+
+==Money making==
+{{Mmgsection|Smelting steel bars at Blast Furnace|Smelting steel bars}}
+
+==Smithing table==
+{{Smithing/Steel bar|displayHA=yes}}
+
+==Products==
+{{Uses material list|Steel bar}}
+
+==Item sources==
+{{Drop sources|Steel bar}}
+
+===Spawns===
+{{ItemSpawnTableHead}}
+{{ItemSpawnLine|name=Steel bar|location=[[Brimhaven Dungeon]] (task-only area)|members=Yes|mapID=-1
+|2630,9422|leagueRegion=karamja}}
+{{ItemSpawnTableBottom}}
+
+==Trivia==
+* Steel was used as one of the tiers of post count badges on the [[RuneScape Forums|official Runescape Forums]]. Players needed to have made 500 posts to be given the steel badge.
+
+{{Bar}}
+{{Steel equipment}}

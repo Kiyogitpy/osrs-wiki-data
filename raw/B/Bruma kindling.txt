@@ -1,0 +1,79 @@
+{{Infobox Item
+|name = Bruma kindling
+|image = [[File:Bruma kindling.png]]
+|release = [[8 September]] [[2016]]
+|update = The Wintertodt
+|members = Yes
+|quest = No
+|tradeable = No
+|bankable = No
+|equipable = No
+|stackable = No
+|noteable = No
+|options = Drop
+|destroy = ''The kindling shatters as it hits the floor.''
+|examine = This should light a brazier nicely.
+|value = 1
+|weight = 2.000
+|id = 20696
+}}
+[[File:Bruma kindling detail.png|left|130px]]
+A '''bruma kindling''' is obtained by using a [[knife]] on a [[bruma root]], granting [[Fletching]] experience appropriate to the player's level. The Fletching experience given is equal to 0.6 times the player's Fletching level.
+
+It is used to burn the braziers, found in the four corners of the [[Wintertodt]]'s prison, to drain the Wintertodt's energy, granting [[Firemaking]] experience appropriate to the player's level. Bruma kindlings give approximately 27% more [[Firemaking]] experience than using [[bruma root]]s on the [[brazier]], 3.8 times the player's Firemaking level. When using the [[Fletching knife]], the fletching time is reduced by 1 [[tick]] starting from the second action onward. This represents an average fletching speed increase of 15-30% depending on Wintertodt attacks, most likely around 20%.
+{| class="wikitable"
+|+
+!Actions before
+interruption
+!{{Plink|Knife}}
+!{{Plink|Fletching knife}}
+!Time saved
+(ticks/kindling)
+!Speed increase
+(kindling/tick)
+|-
+|1
+|4 ticks (2.4s)
+|4 ticks (2.4s)
+|0%
+|0%
+|-
+|2
+|8 ticks (4.8s)
+|7 ticks (4.2s)
+|12.5%
+|14.3%
+|-
+|6
+|24 ticks (14.4s)
+|19 ticks (11.4s)
+|20.8%
+|26.3%
+|-
+|14
+|56 ticks (33.6s)
+|43 ticks (26.4s)
+|23.2%
+|30.2%
+|-
+|27
+|108 ticks (64.8s)
+|82 ticks (49.2s)
+|24.1%
+|31.7%
+|}
+
+
+==Firemaking info==
+
+{{Skill info
+|name = Bruma root
+|skill1name = Firemaking
+|skill1lvl = 50
+|skill1exp = 3.8{{X}}Firemaking Level
+|tool = [[Tinderbox]] or [[Bruma torch]]
+|facility = [[Brazier#Burning|Brazier]]
+|loc = [[Wintertodt]]
+}}
+
+{{Wintertodt}}

@@ -1,0 +1,66 @@
+{{External|rs}}
+{{Infobox Scenery
+|name = Wire machine
+|image = [[File:Wire machine.gif|237px]]
+|release = [[20 March]] [[2007]]
+|update = Dorgesh-Kaan
+|members = Yes
+|quest = No
+|location = [[Dorgesh-Kaan]]
+|options = Grab
+|examine = <nowiki/>
+* Chimney: Smmmokin'!
+* Cogs: The guard is there for a reason.
+* Smoke: Bad for your health, kids!
+* Wire machine: Noisy and dangerous; don't get too close.
+* Wire: The wire is collected here.
+|map = {{Map|2716,5271|2716,5272|2716,5274|2715,5272|2716,5271|plane=0|mapID=-1|mtype=pin}}
+|id = 22727,22728,22730,22732
+|leagueRegion = Misthalin
+}}
+
+The '''Wire machine''' is a machine that produces wire. It is located next to the anvil in southern [[Dorgesh-Kaan]]. It can be stolen from at level 44 [[Thieving]] to receive a piece of [[cave goblin wire]] and 22 Thieving experience if successful. After 8 ticks, 5 seconds, the wire respawns and can be grabbed again (a total of 10 ticks per wire stolen). On failure, the player will take 5 points of damage and be temporarily stunned.<!--At level 44 Thieving, the probability of successfully stealing the wire is 52.5%, scaling linearly to 94% at level 99 Thieving.{{CiteTwitter|author=Mod Ash|url=https://twitter.com/JagexAsh/status/1553361288109121539|date=30 July 2022|archiveurl=https://archive.ph/PYMNq|archivedate=31 July 2022|quote=20% at level 1 (if that were allowed) and 94% at level 99. Interpolate linearly between those for your level.}}-->
+
+2 wires will be stolen each time if the [[Elite Lumbridge & Draynor Diary]] is completed. [[Rogue equipment]] has no effect on how much wire is stolen from the machine.
+
+Due to cave goblin wire's use in crafting [[light orb]]s, it has a value of {{Coins|{{GEP|Cave goblin wire}}}}. This makes stealing from the wire machine a potential source of profit. However, the [[Thieving]] experience gained is poor, capping out at around 13,000 experience per hour, assuming no downtime and no failures, but a more realistic experience rate is somewhere around 9,000 experience per hour.
+
+==Thieving info==
+{{Thieving info
+|name = Wire machine
+|level = 44
+|xp = 22
+|type = Chest
+|tool = None
+|time = 6 seconds
+}}
+
+===Thieving chance===
+{{DropLogProject|kills=23848|success=yes}}
+{{Skilling success chart|label=Thieving chance|showbefore=no|
+|label1=Cave goblin wire|low1=50|high1=250|req1=44|color1=brown|image1=Cave_goblin_wire.png
+}}
+
+===Drops===
+{{DropsTableHead}}
+{{DropsLineSkill|name=Cave goblin wire|quantity=1-2|rarity=Always|skill=Thieving|quantitynotes=<ref group=d>Two cave goblin wires are received at once after completion of the [[elite Lumbridge Diary]].</ref>}}
+{{DropsTableBottom}}
+{{Reflist}}
+
+==Money making==
+{{Mmgsection|Stealing cave goblin wire}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 8 May 2024
+|update = Project Rebalance: Skilling & Poll 81 MTA Changes
+|change = Thieving success rates have been increased slightly, from 94.1% at level 99 to 98.0%.
+}}
+{{Subject changes footer}}
+
+==Trivia==
+*The examine text on the chimney is a reference to the 1994 movie ''{{wp|The Mask (1994 film)|The Mask}}''.
+*The examine text on the machine's exhaust is a play on slogans used to discourage youth from smoking cigarettes.
+
+{{Dorgesh-Kaan}}

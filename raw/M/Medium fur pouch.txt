@@ -1,0 +1,97 @@
+{{Infobox Item
+|version1 = Closed
+|version2 = Open
+|name1 = Medium fur pouch
+|name2 = Medium fur pouch (open)
+|image1 = [[File:Medium fur pouch.png]]
+|image2 = [[File:Medium fur pouch (open).png]]
+|release1 = [[20 March]] [[2024]]
+|release2 = [[24 April]] [[2024]]
+|update1 = Varlamore: Part One
+|update2 = Varlamore Tweaks, GameJam V Commences & More!
+|members = Yes
+|quest = No
+|tradeable = No
+|equipable = No
+|stackable = No
+|noteable = No
+|options1 = Fill, Empty, Check, Open, Destroy
+|options2 = Fill, Empty, Check, Close, Destroy
+|examine = A medium-sized pouch for carrying animal furs.
+|value = 4500
+|weight = 1.000
+|id1 = 29301
+|id2 = 29468
+}}
+{{Synced switch
+|version1 = [[File:Medium fur pouch detail.png|left|130px]]
+|version2 = [[File:Medium fur pouch (open) detail.png|left|130px]]
+}}
+'''Medium fur pouches''' are an item that can store up to 21 furs acquired from [[hunter creatures]]. They are made with level 50 [[Crafting]] by upgrading a [[small fur pouch]] with 3 [[graahk fur]] as well as a [[needle]] and [[thread]], granting 40 Crafting experience. A [[costume needle]] can also be used in place of the regular needle and thread.
+
+Players can right-click to open the pouch, which will have furs that the player acquires from hunting to be automatically placed inside the pouch, provided there is space for it. Players can check the contents of the pouch by selecting the "Check" right-click option, which tells the number of furs the player has inside. Players may empty the pouch at a [[bank]] or a [[bank deposit box]] by right-clicking "Empty" on the item whilst the bank interface is open.
+
+A medium fur pouch is required to make a [[large fur pouch]], alongside level 65 Crafting and 3 [[kyatt fur]].
+
+The pouch shares its inventory with every pouch you own. This means creating multiple pouches will not let you store more fur. If you have multiple pouches in your inventory, and destroy any of the other pouches, all contents throughout your inventory and bank will be removed.
+
+[[Tatty fur]]s cannot be stored in the pouch.
+
+==Creation==
+{{Tabber
+|tab1 = Needle
+|tab2 = Costume needle
+|tab1content = 
+{{Recipe
+|skill1 = Crafting
+|skill1lvl = 50
+|skill1boostable = Yes
+|skill1exp = 40
+|tools = Needle
+|members = yes
+|ticks = 3
+|mat1 = Small fur pouch
+|mat1cost = No
+|mat2 = Graahk fur
+|mat2quantity = 3
+|mat3 = Thread
+|mat3quantity = 0.2
+|output1 = Medium fur pouch
+|output1cost = No
+|output1subtxt = Needle
+}}
+|tab2content =
+{{Recipe
+|skill1 = Crafting
+|skill1lvl = 50
+|skill1boostable =Yes
+|skill1exp = 40
+|tools = Costume needle
+|members = yes
+|ticks = 3
+|mat1 = Small fur pouch
+|mat1cost = No
+|mat2 = Graahk fur
+|mat2quantity = 3
+|output1 = Medium fur pouch
+|output1cost = No
+|output1subtxt = Costume needle
+}}
+}}
+
+==Products==
+{{Uses material list|Medium fur pouch}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 24 April 2024
+|update = Varlamore Tweaks, GameJam V Commences & More!
+|change =
+* The pouch can now be opened or closed. When open, the pouch will fill up with their respective resources.
+* The pouch can now be emptied directly into the [[bank]].
+}}
+{{Subject changes footer}}
+
+{{Storage Items}}
+{{Hunter}}

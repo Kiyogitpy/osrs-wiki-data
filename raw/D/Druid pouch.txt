@@ -1,0 +1,88 @@
+{{external|rs}}
+{{Infobox Item
+|version1 = Empty
+|version2 = Filled
+|name = Druid pouch
+|image = [[File:Druid pouch.png]]
+|release = [[13 July]] [[2004]]
+|update = Nature Spirit Quest
+|members = Yes
+|quest = [[Nature Spirit]]; <br/> [[In Search of the Myreque]]; <br/> [[While Guthix Sleeps]]
+|tradeable = No
+|equipable = No
+|stackable1 = No
+|stackable2 = Yes
+|noteable = No
+|options = Fill, Drop
+|examine1 = An empty druid pouch.
+|examine2 = A druid pouch.
+|value = 5
+|weight1 = 0.010
+|weight2 = 0.000
+|respawn = 100
+|id1 = 2957
+|id2 = 2958
+}}
+[[File:Druid pouch detail.png|left|170px]]
+The '''druid pouch''' is an item first obtained during the [[Nature Spirit]] quest. Its main use is to protect the player against the [[ghast]]s that haunt the [[Mort Myre Swamp]].
+
+If lost, an empty druid pouch can be reclaimed from the inside of the [[Nature Grotto|Nature Spirit's grotto]] - one respawns near the grotto pool.
+
+Building the [[Fire of Dehumidification]] after completing [[Making Friends with My Arm]] is a strictly better, non-consumable alternative to druid pouches, though the fire does not have any effect within the [[Temple Trekking]] minigame.
+
+==Charging==
+For the pouch to function, the player must first fill it with blossomed items, such as [[Mort myre fungus|Mort myre fungi]], [[Mort myre stem|stems]], and [[Mort myre pear|pears]], which add charges to the pouch. These items can be obtained by casting Bloom (either with the [[Druidic spell]] given to the player during the quest or with a [[Silver sickle (b)]], [[Emerald sickle (b)]], [[Enchanted emerald sickle (b)]], [[Ruby sickle (b)]], [[Enchanted ruby sickle (b)]], [[Blisterwood sickle]], [[Ivandis flail]], or [[Blisterwood flail]]) near certain scenery in [[Mort Myre Swamp]] or the [[Ancient Guthixian Temple]]. Mort myre fungi can also be obtained by chopping [[Sulliuscep]]s on [[Fossil Island]]. During [[While Guthix Sleeps]], players can also acquire [[vine flower]]s to fill the druid pouch.
+
+{|class="wikitable"
+! Scenery
+!colspan="2"| Blossomed item
+! Charges each
+! Price each
+! Price per charge
+|-
+| [[Rotting log]]
+| {{plinkt|Mort myre fungus}}
+| 1
+| {{Coins|{{GEP|Mort myre fungus}}}}
+| {{Coins|{{GEP|Mort myre fungus}}/1}}
+|-
+| [[Rotting branch]]
+| {{plinkt|Mort myre stem}}
+| 2
+| {{Coins|{{GEP|Mort myre stem}}}}
+| {{Coins|{{GEP|Mort myre stem}}/2}}
+|-
+| [[Small bush]]
+| {{plinkt|Mort myre pear}}
+| 3
+| {{Coins|{{GEP|Mort myre pear}}}}
+| {{Coins|{{GEP|Mort myre pear}}/3}}
+|-
+| [[Dead vine (scenery)|Dead vine]]
+| {{plinkt|Vine flower}}
+| 1
+| {{NA}}
+| {{NA}}
+|}
+
+These items, with the exception of vine flowers, can be purchased from the [[Grand Exchange]], but since they have a relatively high price, it is generally cheaper for players to fill the pouch by harvesting their own blossomed items. Stems and pears provide more uses per fill, but spawn less frequently when Bloom is used.
+
+When the pouch is ''filled'', three blossomed items are selected to be added to the pouch.
+Pears are selected before stems, and stems are selected before fungi.
+''Using'' a blossomed item on the pouch or vice-versa has the same effect as ''filling'' with no influence on which items are selected to be consumed.
+If the inventory does not contain at least three blossomed items, the message {{mes|You need at least three blossomed items to add something to the druid pouch.}} is displayed.
+
+==Function==
+As long as the pouch contains at least one charge, it can be used against the ghasts. When a ghast attacks, or when the pouch is ''used'' on one, it will activate by shooting a green magical projectile at the ghast, making it visible. The visible ghast can then be attacked and killed. It also protects any food that the player has in their inventory from becoming [[Rotten food|rotten]].
+
+==Item sources==
+{{Drop sources|Druid pouch}}
+
+===Spawns===
+{{ItemSpawnTableHead}}
+{{ItemSpawnLine|name=Druid pouch|location=[[Nature Grotto]]|members=Yes|mapID=14|plane=1
+|3443,9741|leagueRegion=Morytania}}
+{{ItemSpawnTableBottom}}
+
+{{Bloom items}}
+{{Nature Spirit}}

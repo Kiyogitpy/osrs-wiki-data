@@ -1,0 +1,177 @@
+{{Gone}}
+{{Infobox Scenery
+|version1 = 1
+|version2 = 2
+|version3 = 3
+|version4 = 4
+|version5 = 5
+|version6 = 6
+|version7 = 7
+|version8 = 8
+|version9 = 9
+|name = Runestone basalt
+|image1 = [[File:Runestone basalt, (1).png|x200px]]
+|image2 = [[File:Runestone basalt, (2).png|x200px]]
+|image3 = [[File:Runestone basalt, (3).png|x200px]]
+|image4 = [[File:Runestone basalt, (4).png|x200px]]
+|image5 = [[File:Runestone basalt, (5).png|x200px]]
+|image6 = [[File:Runestone basalt, (6).png|x200px]]
+|image7 = [[File:Runestone basalt, (7).png|x200px]]
+|image8 = [[File:Runestone basalt, (8).png|x200px]]
+|image9 = [[File:Runestone basalt, (9).png|x200px]]
+|release = [[19 January]] [[2022]]
+|update = Leagues III - Shattered Relics Launch
+|removal = [[16 March]] [[2022]]
+|removalupdate = PvP Arena: Rewards Beta
+|members = Yes
+|location = [[Lighthouse]]<br/>East of [[Tithe Farm]]<br/>North-eastern [[Harmony Island]]
+|options1 = None
+|options2 = None
+|options3 = None
+|options4 = None
+|options5 = None
+|options6 = None
+|options7 = None
+|options8 = Search
+|options9 = Search
+|examine1 = A strange energy can be felt here...
+|examine2 = A strange energy can be felt here...
+|examine3 = A strange energy can be felt here...
+|examine4 = A strange energy can be felt here...
+|examine5 = A strange energy can be felt here...
+|examine6 = A strange energy can be felt here...
+|examine7 = A strange energy can be felt here...
+|examine8 = A strange looking card appears to be placed on the pillar.
+|examine9 = There was a strange looking card on the pillar but it has since faded away.
+|map = {{Map|name=Runestone Basalt|x=2501|y=3641|r=2|mtype=square}}
+|id1 = hist42992
+|id2 = hist42993
+|id3 = hist42994
+|id4 = 42995
+|id5 = 42996
+|id6 = 42997
+|id7 = 42998
+|id8 = 43080
+|id9 = 43081
+}}
+'''Runestone basalts''' were objects found at various locations on [[Shattered Relics League]] worlds. Searching the basalt near the [[Lighthouse]] opens an [https://cdn.runescape.com/assets/img/external/oldschool/2019/blogs/7a65g49qqwq/jato5xu7a4.png image] in the player's internet browser. Another on the beach east of [[Tithe Farm]] opens [https://cdn.runescape.com/assets/img/external/oldschool/2020/newsposts/2020-07-29/5c2s0xcwug.png a second image], while a third on [[Harmony Island]] opens [https://cdn.runescape.com/assets/img/external/oldschool/2021/newsposts/2021-01-15/thumbnaillarge.png another].  Upon first interacting with the stones, they display a message saying: "''You reach for the card but it fades before you can grab it... as if pulled into another realm...''". Thereafter, searching the basalt displays a message saying: "''A faint warm glow can be felt where the card once was... I wonder where it went?''".
+
+The images from the basalts were all used as part of an {{WP|alternate reality game}} (ARG). The ARG was concluded a little over a year after its inception, when players solved the final performance on [[22 January]] [[2023]]. They were rewarded with a set of [[mystic cards]] that could be claimed from [[Diango]] the following day, which will stay in-game indefinitely.
+
+==Phase 1==
+In two of the images, there is text hidden in the triskelion background, which can be revealed in photo editing software by using "Select by colour" with a tolerance of 1. In the remaining image, there are seven pixels that are differently coloured instead.
+
+===Lighthouse Clue===
+
+The hidden text revealed an encoded string of letters: "FHXSPLZLOUCUGS". By taking the file name of the image from the URL, "jato5xu7a4", and converting the numbers to their corresponding letters (an A1Z26 cipher), the key "jatoexugad" was obtained. This allowed "FHXSPLZLOUCUGS" to be decoded as a Vigenère cipher, giving the solution "WHEELOFFORTUNE".
+
+===Harmony Clue===
+
+The hidden text revealed the Hanzi: <span lang="cn">暗輪鑰謎蠱籠間</span>. Respectively, their stroke counts are "13 15 25 17 23 22 12". Converting these stroke counts to letters using A1Z26, the string "MOYQWVL" is revealed. This phrase can then be used as ciphertext, again using the file name of the image ("THUMBNAILLARGE") as the key in a Vigenère cipher, to give the phrase "THEEVIL".
+
+===Kourend Clue===
+
+The Kourend Clue has seven dark cyan pixels scattered in the background. Their positions within the image, in no particular order, are (146, 85), (500, 100), (312, 301), (1271, 111), (1420, 500), (1122, 341), and (816, 522). By sorting each pixel coordinate pair in order from left to right, taking the digit sum of each X and Y pair together to create seven new numbers, "24 10 6 24 14 12 14". Converting this alphanumerically, the string "XJFXNLN" is created. Converting the filename ("5c2s0xcwug") in a similar manner (as well as changing the number zero to the letter Z) turns it into "ECBSZXCWUG". Using the first phrase as ciphertext and the second as a key in a Vigenère cipher, the decoded phrase becomes "THEFOOL". 
+
+When all three images were successfully decoded, they were updated to versions 7, 8, and 9 respectively to reflect the progress made. The phrase "seriously just wait" was hidden in the background in the same manner as the previous clues.
+
+==Phase 2: River clues==
+Clues were updated to a new square format with teal "river" borders that encoded audio information, and no information hidden in the triskelion background. 
+
+===Lighthouse Clue===
+
+From the original version, the lighthouse river clue was updated to give additional hints in the form of three data matrices hidden in the background of the image. Reading the data matrices gave three more ciphers: "mrzivherxhitxlwviqemrwjsyvasvhw", "byxtnwkhjexrlndwqnjam" and "fszrgjwtkhqzjxqnjzsinxyzwgji". Decoding using a Caesar cipher (with shifts of 4, 9 and 5 respectively) the clues reveal: "In verdant depths remains four words / spoken by a voice unheard / a number of clues lie undisturbed". Additionally, Mod Brow tweeted the cipher "soexttymsybhgmohpvpoidweylbrpvjczimnruxhvrlsemygnlvk", which when decoded using the previously used key "WHEELOFFORTUNE" gives "whatifthehintisalreadyinfrontofyouhiddeninplainsight".
+
+The teal borders first need to be divided into four sections. By looking at the individual RGB values of the pixels, the image can be read as audio in mixing software. Observing the spectrograms of the audio files results in four four-letter strings. The spectrograms are most clear when the image is interpreted as a mono unsigned 8-bit audio track, and the y-axis of the spectrogram scaled logarithmically. The borders give the following strings: Top: "EQMK" Right: "ILDD" Bottom: "GEUF" Left: "YJBZ".  
+
+If just the blue values of the teal borders are isolated and are interpreted as audio in the same way the spectrograms were revealed, followed by reversing the audio and doubling the playback speed, a voice can be heard speaking four numbers (one per edge):  EQMK: FIVE,  ILDD: FOUR,  GEUF: NINE,  YJBZ: ZERO. Using each four letter string as ciphertext with their corresponding number spelled out as the key to a Vigenère cipher, the new set of string is "ZIRG" "DXJM" "TWHB" ZFKL". Concatenating these strings and using them as the key to the ciphertext "WHEELOFFORTUNE" gives "CAMBRIDGEENGLAND".
+
+===Harmony Clue===
+In the teal border of the Harmony clue is a MIDI version of the Runescape theme [[Scape Main]]. Some sections have to be reversed if they are to sound as they are in the original.
+
+By looking at the top and bottom, left and right, channels together using a program such as oscilloscope the following code was found 
+"wtwrec yqbwun gfhmfc qzykk."
+
+==Unedited image reference==
+The unedited versions of the images are listed below:
+
+{| class="wikitable"
+!Version!!Image
+|-
+|Version 1||[[File:Runestone basalt clue v1.png|250px]]
+|-
+|Version 2||[[File:Runestone basalt clue v2.png|250px]]
+|-
+|Version 3||[[File:Runestone basalt clue v3.png|250px]]
+|-
+|Version 4 
+(Harmony)
+|[[File:Runestone basalt clue v4.png|250px]]
+|-
+|Version 5
+(Kourend)
+|[[File:Runestone basalt clue v5.png|250px]]
+|-
+|Version 6 
+(Lighthouse)
+|[[File:Runestone basalt clue v6.png|250px]]
+|-
+|Version 7<br />(Lighthouse)||[[File:Runestone basalt clue v7.png|250px]]
+|-
+|Version 8<br />(Harmony)||[[File:Runestone basalt clue v8.png|250px]]
+|-
+|Version 9<br />(Kourend)||[[File:Runestone basalt clue v9.png|250px]]
+|-
+|Version 10<br />(Lighthouse)||[[File:Runestone basalt clue v10.png|250px]]
+|-
+|Version 11<br />(Lighthouse)||[[File:Runestone basalt clue v11.png|250px]]
+|-
+|Version 12<br />(Harmony)||[[File:Runestone basalt clue v12.png|250px]]
+|-
+|Version 13<br />(Harmony)||[[File:Runestone basalt clue v13.png|250px]]
+|-
+|Version 14<br />(Kourend)||[[File:Runestone basalt clue v14.png|250px]]
+|-
+|Version 15<br />(Kourend)||[[File:Runestone basalt clue v15.png|250px]]
+|}
+
+==Gallery==
+<gallery>
+Runestone basalt, (1).png
+Runestone basalt, (2).png
+Runestone basalt, (3).png
+Runestone basalt, (4).png
+Runestone basalt, (5).png
+Runestone basalt, (6).png
+Runestone basalt, (7).png
+Runestone basalt, (8).png
+Runestone basalt, (9).png
+</gallery>
+
+==Trivia==
+*Multiple clues contain references to the ''{{WP|Four Quartets}}'', a collection of four poems written by {{WP|T. S. Eliot}} about humanity's relationship with time:
+**Hidden text contained within Version 2 and Version 3 contains the phrase "the moment in and out of time", which is part of verse 5 of the third poem, ''{{WP|The Dry Salvages}}'':
+''<poem>
+:::...
+:::For most of us, there is only the unattended
+:::Moment, '''the moment in and out of time''',
+:::The distraction fit, lost in a shaft of sunlight,
+:::The wild thyme unseen, or the winter lightning
+:::...
+</poem>''
+**Version 4 contains the phrase "what might have been and what has been". 
+**Version 5 contains the phrase "it points to one end, which is always present".
+**Version 6 contains the phrase "time past and time future".
+***These are all part of verse 1 of the first poem, ''{{WP|Burnt Norton}}'':
+''<poem>
+:::...
+:::Go, go, go, said the bird: human kind
+:::Cannot bear very much reality.
+:::'''Time past and time future'''
+:::'''What might have been and what has been'''
+:::'''Point to one end, which is always present.'''
+:::...
+</poem>''
+*Two of the three clues from Phase 1 are the names of Major Arcana in a standard Tarot Deck: "Wheel of Fortune" and "The Fool". "The Evil" is not a Tarot card, but differs by one letter from the Major Arcana "The Devil".
+
+{{Shattered Relics League}}

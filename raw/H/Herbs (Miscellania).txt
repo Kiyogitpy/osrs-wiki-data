@@ -1,0 +1,49 @@
+{{External|rs}}
+{{Infobox Scenery
+|version1 = 3 weeds
+|version2 = 2 weeds
+|version3 = 1 weed
+|version4 = Raked
+|name = Herbs
+|image1 = [[File:Herbs (Miscellania, 3).png|x250px]]
+|image2 = [[File:Herbs (Miscellania, 2).png|x250px]]
+|image3 = [[File:Herbs (Miscellania, 1).png|x250px]]
+|image4 = [[File:Herbs (Miscellania, raked).png|x250px]]
+|release = [[22 May]] [[2006]]
+|update = Royal Trouble
+|members = Yes
+|location = [[Miscellania]]
+|options1 = Rake
+|options2 = Rake
+|options3 = Rake
+|options4 = None
+|examine = A herb is growing in this patch.
+|map = {{Map|name=Herbs|x=2527|y=3849|r=1|mtype=square}}
+|id1 = 15080
+|id2 = 15081
+|id3 = 15082
+|id4 = 15083
+}}
+'''Herbs''' can be found on the island kingdom of [[Miscellania]]. It can be used during the [[Throne of Miscellania]] [[quest]] and the [[Managing Miscellania]] activity to gain approval with the citizens of Miscellania. In order to rake the patch, the player requires level 10 [[Farming]] and a [[rake]] in their inventory. Each [[weed]] that is raked from the patch yields 1 point towards the player's approval rating. These plots are not affected by [[Auto-weed]].
+
+==Farming info==
+{{Skill info
+|name = Herbs
+|skill1name = Farming
+|skill1lvl = 10
+|skill1exp = 0.1
+}}
+
+===Success chance===
+{{DropLogProject|jagex=yes|success=yes}}
+The chance of successfully raking the patch depends on your Farming level. Successfully raking will reduce the amount of weeds in the patch by 1 stage, add 1 [[weeds]] to your inventory, grant 0.1 Farming experience, and 0.78% approval rating; if you fail, you will automatically attempt to rake it again in {{ticks|4}}. Once successfully raked 3 times, you'll need to wait for it to become weedy again.
+{{Skilling success chart|xlabel=Farming level|showbefore=no
+|label1=Raking the patch|low1=64|high1=255|req1=10|image1=Weeds.png
+}}
+==Loot==
+{{DropsTableHead}}
+{{DropsLineSkill|name=Weeds|quantity=1|rarity=Always}}
+{{DropsTableBottom}}
+
+
+{{Managing Miscellania}}

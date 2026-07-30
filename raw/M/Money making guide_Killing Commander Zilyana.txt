@@ -1,0 +1,133 @@
+{{Mmgtable
+|Activity = Killing [[Commander Zilyana]]
+|Image = [[File:Fighting Commander Zilyana.png|300px]]
+
+|Skill =
+* {{SCP|Combat|100+}} recommended
+* {{SCP|Agility|70}} (required)
+* {{SCP|Ranged|80+}} recommended
+* {{SCP|Defence|80+}} (90+ recommended)
+* {{SCP|Hitpoints|70+}} recommended
+* {{SCP|Prayer|44+}} (74+ recommended)
+|Item =
+* [[Ranged armour]] ([[Blessed dragonhide armour]]/[[Black d'hide armour|Black d'hide]]/[[Armadyl armour]])
+* [[Ranged weapon]] ([[Twisted Bow]] or [[Armadyl Crossbow]] and [[Toxic blowpipe]] recommended) and projectiles ([[Dragon arrows]] or [[Diamond dragon bolts (e)]])
+* [[Ring of suffering]]
+* [[Pegasian boots]]
+* 11 [[Saradomin Brew]]
+* 6 [[Super restore potion]]
+* 5 [[Stamina potion]]
+* 2 [[Ranging potion]]
+* 2 [[Trollheim tablet]] (afterwards switch one back to a [[Teleport to House]] tablet for a 1 click teleport out)
+* [[Rune pouch]] with [[Nature Rune]], [[Mud Rune]], and [[Fire Rune]] for [[Bones to Peaches]] spell and [[High Alchemy]]
+* 1 [[Ecumenical Key]]
+* See [[Commander Zilyana/Strategies]] for further equipment
+|Quest = Partial completion of [[Troll Stronghold]]
+|Intensity = High
+|Other = To access Zilyana's portion of the [[God Wars Dungeon]] you will need 70 agility. If it is your first time going you'll need two [[rope]]s.
+|Experience1 = Ranged
+|Experience1num = 1402.5
+|Experience2 = Hitpoints
+|Experience2num = 467.5
+|isperkill = y
+|kph = 27
+|Input1 = Teleport to house (tablet)
+|Input1num = 2
+|Input1isph = y
+|Input2 = Super restore(4)
+|Input2num = 6
+|Input2isph = y
+|Input3 = Ranging potion(4)
+|Input3num = 2
+|Input3isph = y
+|Input4 = Saradomin brew(4)
+|Input4num = 11
+|Input4isph = y
+|Input5 = Stamina potion(4)
+|Input5num = 5
+|Input5isph = y
+|Input6 = Amethyst dart
+|Input6num = 50
+|Input6isph = y
+|Input7 = Zulrah's scales
+|Input7num = 167
+|Input7isph = y
+|Input8 = Dragon arrow
+|Input8num = 70
+|Input8isph = y
+|Output1 = Armadyl crossbow
+|Output1num = {{#expr:1*(1/508)}}
+|Output2 = Godsword shard 1
+|Output2num = {{#expr:1*(1/762) + 3*(1/1524)}}
+|Output3 = Godsword shard 2
+|Output3num = {{#expr:1*(1/762) + 3*(1/1524)}}
+|Output4 = Godsword shard 3
+|Output4num = {{#expr:1*(1/762) + 3*(1/1524)}}
+|Output5 = Saradomin hilt
+|Output5num = {{#expr:1*(1/508)}}
+|Output6 = Saradomin sword
+|Output6num = {{#expr:1*(1/127) + 3*(1/5376)}}
+|Output7 = Saradomin's light
+|Output7num = {{#expr:1*(1/254)}}
+|Output8 = Prayer potion(4)
+|Output8num = {{#expr:3*(8/127)}}
+|Output9 = Super defence(3)
+|Output9num = {{#expr:3*(8/127)}}
+|Output10 = Magic potion(3)
+|Output10num = {{#expr:3*(8/127)}}
+|Output11 = Saradomin brew(3)
+|Output11num = {{#expr:3*(6/127)}}
+|Output12 = Super restore(4)
+|Output12num = {{#expr:3*(6/127)}}
+|Output13 = Grimy ranarr weed
+|Output13num = {{#expr:5*(8/127) + 3*(1*(8/127))}}
+|Output14 = Ranarr seed
+|Output14num = {{#expr:2*(8/127)}}
+|Output15 = Magic seed
+|Output15num = {{#expr:1*(1/127)}}
+|Output16 = Adamant platebody
+|Output16num = {{#expr:1*(8/127)}}
+|Output17 = Rune dart
+|Output17num = {{#expr:37.5*(8/127)}}
+|Output18 = Rune kiteshield
+|Output18num = {{#expr:1*(8/127)}}
+|Output19 = Rune plateskirt
+|Output19num = {{#expr:1*(8/127)}}
+|Output20 = Coins
+|Output20num = {{#expr:19750*(31.2/127) + 3*(1450*(124/16129)) + 3*(1350*(9/1524)) + 3*(1350*(62/127))}}
+|Output20value = 1
+|Output21 = Diamond
+|Output21num = {{#expr:6*(8/127)}}
+|Output22 = Law rune
+|Output22num = {{#expr:97.5*(8/127) + 3*(7.5*(8/127))}}
+|Output23 = Steel arrow
+|Output23num = {{#expr:3*(97.5*(8/127))}}
+|Output24 = Steel dart
+|Output24num = {{#expr:3*(97.5*(8/127))}}
+|Output25 = Monkfish
+|Output25num = {{#expr:3*(3*(8/127))}}
+|Output26 = Summer pie
+|Output26num = {{#expr:3*(1*(8/127))}}
+|Output27 = Snape grass
+|Output27num = {{#expr:3*(5*(7/127))}}
+|Output28 = Unicorn horn
+|Output28num = {{#expr:3*(6*(8/127))}}
+|Output29 = GWD rare drop table
+|Output29num = {{#expr:1*(10/127)}}
+|Output29value = {{GWDRDTValue}}
+|Location = [[God Wars Dungeon]]
+|Category = Combat/High
+|Members = Yes
+|Details = '''The profit rate assumes {{#var:kph}} kills per hour. Your actual profit may be higher or lower depending on your speed.'''
+
+[[Commander Zilyana]] is a high level [[boss]] that requires relatively high [[combat]] stats and equipment to kill. Zilyana is commonly killed for her [[Armadyl crossbow]] and [[Saradomin hilt]] drops. At higher levels, it is possible to maintain 25-28 kills per hour with high concentration or using a [[twisted bow]] or [[Tumekens shadow]] as the primary weapon.
+
+Typical gear includes the use of [[Masori equipment]] with the [[twisted bow]] or [[Tumekens shadow]] with [[Ancestral]] against Zilyana. A [[blowpipe]] switch is then used for the minions.
+
+;Basic solo strategy
+
+*Attack Zilyana with your [[Tumeken's shadow]], [[Armadyl crossbow]], or [[Twisted bow]] and run around the room. Hug the wall at all times to keep Zilyana following you. Utilise your [[stamina potion]]s to keep your run energy up. Pray [[Protect from Magic]] while killing Zilyana if using ranged or [[Protect from Missiles]] if using mage. If done correctly the only damage you should take is from the range or mage minion, respectively.
+
+*After Zilyana is dead, kill the melee minion first, then range, then magic. This is to minimise the damage taken. Use the [[blowpipe]] special attack to heal.
+}}
+{{Money making}}

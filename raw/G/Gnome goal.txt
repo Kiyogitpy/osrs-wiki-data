@@ -1,0 +1,67 @@
+{{External|rs|rsc=Goal}}
+{{Infobox Scenery
+|name = Gnome goal
+|image = [[File:Gnome goal.png|125px]]
+|release = [[28 January]] [[2003]]
+|update = Gnomeball
+|members = Yes
+|quest = No
+|location = [[Gnome Ball]] Court
+|options = Shoot
+|examine = Aim for the goal!
+|map = {{Map|name=Gnome goal|x=2404|y=3488|r=3|mtype=square}}
+|id = 2393
+}}
+The '''Gnome goal''' is the target for the [[Gnome Ball]] minigame. Shooting and making a goal will give the player's team a point.
+
+==Skill info==
+{{Skill info
+|version1 = 1st goal
+|version2 = 2nd goal
+|version3 = 3rd goal
+|version4 = 4th goal
+|version5 = 5th goal
+|name = Gnome goal
+|skill1name = Ranged
+|skill2name = Agility
+|skill1lvl = 1
+|skill2lvl = 1
+|skill1exp1 = 4
+|skill2exp1 = 4
+|skill1exp2 = 5
+|skill2exp2 = 5
+|skill1exp3 = 6
+|skill2exp3 = 6
+|skill1exp4 = 7
+|skill2exp4 = 7
+|skill1exp5 = 30
+|skill2exp5 = 30
+|item = {{plink|Gnomeball}}
+}}
+
+==Score chance==
+{{DropLogProject|success=yes|jagex=yes}}
+Your chance to score depends on how far away from the goal you are - reducing the further away you are, up to 11 squares - and your Ranged level.
+{{Skilling success chart|label=Scoring a goal|xlabel=Ranged level|ylabel=Success chance
+|label1=0 squares away|low1={{#expr:16+32-2*0}}|high1={{#expr:230+48-3*0}}
+|label2=1 square away|low2={{#expr:16+32-2*1}}|high2={{#expr:230+48-3*1}}
+|label3=2 squares away|low3={{#expr:16+32-2*2}}|high3={{#expr:230+48-3*2}}
+|label4=3 squares away|low4={{#expr:16+32-2*3}}|high4={{#expr:230+48-3*3}}
+|label5=4 squares away|low5={{#expr:16+32-2*4}}|high5={{#expr:230+48-3*4}}
+|label6=5 squares away|low6={{#expr:16+32-2*5}}|high6={{#expr:230+48-3*5}}
+|label7=6 squares away|low7={{#expr:16+32-2*6}}|high7={{#expr:230+48-3*6}}
+|label8=7 squares away|low8={{#expr:16+32-2*7}}|high8={{#expr:230+48-3*7}}
+|label9=8 squares away|low9={{#expr:16+32-2*8}}|high9={{#expr:230+48-3*8}}
+|label10=9 squares away|low10={{#expr:16+32-2*9}}|high10={{#expr:230+48-3*9}}
+|label11=10 squares away|low11={{#expr:16+32-2*10}}|high11={{#expr:230+48-3*10}}
+|label12=11 squares away|low12={{#expr:16+32-2*11}}|high12={{#expr:230+48-3*11}}
+}}
+
+==Trivia==
+*Gnome goals are made out of gnome hair.{{CiteNPC|npc=Gnome Coach|quote=[Player: Those nets are strange.] Ah, made from the finest thread in all the land. [Player: And that is?] Gnome hair.}}
+*A version of the gnome goal called a gnomeball net could be found in the [[2013 Midsummer event|2013 Midsummer]] and [[2013 Thanksgiving event]]s. Gnomeballs could be thrown into them, causing the nearby [[party gnome]]s to celebrate.
+
+==References==
+{{Reflist}}
+
+{{Gnome Ball}}

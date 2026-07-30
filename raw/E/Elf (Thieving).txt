@@ -1,0 +1,182 @@
+{{otheruses|the thieving information|other uses|Elf (disambiguation)}}
+[[File:Arvel.png|right|120px]]
+[[File:Thief Elf.png|left]]
+'''Elves''' are citizens of [[Lletya]] and [[Prifddinas]] that can be talked to as well as pickpocketed from with level 85 [[Thieving]]. A player can only access the [[Lletya]] elves after starting [[Mourning's End Part I]] and the [[Prifddinas]] elves after completing [[Song of the Elves]].
+
+Pickpocketing an Elf is a task for the [[elite Western Provinces Diary]].
+
+==Pickpocketable elves==
+Elves that can be pickpocketed in [[Lletya]] include:
+*[[Arvel]]
+*[[Goreu]]
+*[[Kelyn]]
+*[[Mawrth]]
+
+Elves that can be pickpocketed in [[Prifddinas]] include:
+{{div col|colwidth=10em}}
+*[[Anaire]]
+*[[Aranwe]]
+*[[Aredhel]]
+*[[Caranthir]]
+*[[Celebrian]]
+*[[Celegorm]]
+*[[Cirdan]]
+*[[Curufin]]
+*[[Earwen]]
+*[[Edrahil]]
+*[[Elenwe]]
+*[[Elladan]]
+*[[Enel]]
+*[[Erestor]]
+*[[Enerdhil]]
+*[[Enelye]]
+*[[Feanor]]
+*[[Findis]]
+*[[Finduilas]]
+*[[Fingolfin]]
+*[[Fingon]]
+*[[Galathil]]
+*[[Gelmir]]
+*[[Glorfindel]]
+*[[Guilin]]
+*[[Hendor (elf)|Hendor]]
+*[[Idril]]
+*[[Imin]]
+*[[Iminye]]
+*[[Indis]]
+*[[Ingwe]]
+*[[Ingwion]]
+*[[Lenwe]]
+*[[Lindir]]
+*[[Maeglin]]
+*[[Mahtan]]
+*[[Miriel]]
+*[[Mithrellas]]
+*[[Nellas]]
+*[[Nerdanel]]
+*[[Nimloth]]
+*[[Oropher]]
+*[[Orophin]]
+*[[Saeros]]
+*[[Salgant]]
+*[[Tatie]]
+*[[Thingol]]
+*[[Turgon]]
+*[[Vaire]]
+{{div col end}}
+
+==Money making==
+{{Mmgsection|Pickpocketing elves}}
+
+==Pickpocketing==
+===Pickpocket chance===
+The chance of a successful pickpocket without boosts is 33.94% at level 85 and 39.2% at level 99.{{CiteTwitter|author=Mod Ash|url=https://twitter.com/JagexAsh/status/1176446251337953280|date=24 September 2019|archiveurl=https://reldo.runescape.wiki/i/100217|archivedate=28 May 2020|quote=2.4% at level 1 (if that were allowed) and 39.2% at level 99. Interpolate linearly between those.}} This increases by 10% if the [[Thieving cape]] is worn and by another 10% with the completion of the [[hard Ardougne Diary]], making the highest possible success rate 47.4%. A successful pickpocket yields [[coins]] or other items and 353.3 [[Thieving]] experience. Wearing the [[Rogues outfit]] will yield double loot.
+
+{{Skilling success chart|label=Elf pickpocket chance|showbefore=no
+|label1=Normal|low1=6|high1=100|req1=85|color1=gray|image1=Thief Elf.png
+|label2=Gloves of silence|low2=6|high2=105|req2=85|color2=darkblue|image2=Gloves of silence.png
+|label3=Ardougne Diary|low3=6|high3=110|req3=85|color3=black|image3=Ardougne cloak 3.png
+|label4=Thieving cape + Ardougne Diary|low4=6|high4=121|req4=99|color4=purple|image4=Thieving cape.png
+}}
+
+===Pickpocketing info===
+{{Thieving info
+|name = Elf
+|level = 85
+|xp = 353.3
+|type = Pickpocket
+|timename = [[Stun_(status)#Thieving|Stun]] Timer
+|time = 6s
+|damage = 5
+}}
+
+===Loot===
+{{DropLogProject|kills=1234317}}
+A successful pickpocket attempt will gain one of the following items:
+{{DropsTableHead|leagueRegion=Tirannwn}}
+{{DropsLineSkill|name=Coins|quantity=280-350|rarity=105/128|skill=Thieving}}
+{{DropsLineSkill|name=Death rune|quantity=2|rarity=8/128|skill=Thieving}}
+{{DropsLineSkill|name=Nature rune|quantity=3|rarity=5/128|skill=Thieving}}
+{{DropsLineSkill|name=Jug of wine|quantity=1|rarity=6/128|skill=Thieving}}
+{{DropsLineSkill|name=Diamond|quantity=1|rarity=1/128|skill=Thieving}}
+{{DropsLineSkill|name=Fire orb|quantity=1|rarity=2/128|skill=Thieving}}
+{{DropsLineSkill|name=Gold ore|quantity=1|rarity=1/128|skill=Thieving}}
+{{DropsTableBottom}}
+
+Elves in [[Prifddinas]] have the following two items added to the pickpocket loot table from regular elves, rolled before the main loot table:
+{{DropsTableHead|leagueRegion=Tirannwn}}
+{{DropsLineSkill|name=Crystal shard|quantity=1|rarity=1/35|skill=Thieving}}
+{{DropsLineSkill|name=Enhanced crystal teleport seed|quantity=1|rarity=1/1024|raritynotes={{CiteTwitter|author=Mod Lenny|url=https://twitter.com/JagexLenny/status/1188832222087909377|date=28 October 2019|archiveurl=https://reldo.runescape.wiki/i/104112|archivedate=7 July 2020}}|skill=Thieving}}
+{{DropsTableBottom}}
+
+Each successful pickpocket of Elves in [[Prifddinas]] is worth: {{Coins|
+{{#vardefineecho:vpp|{{#expr:
+0.820 * 315 +
+0.0625*{{GEP|Death rune|2}} +
+0.0390625*{{GEP|Nature rune|3}} +
+0.046882325363338*{{GEP|Jug of wine|1}} +
+0.0078125*{{GEP|Diamond|1}} +
+0.015625*{{GEP|Fire orb|1}} +
+0.007812*{{GEP|Gold ore|1}} +
+0.000976*{{GEP|Enhanced crystal teleport seed|1}} 
+}}}}
+}}, or {{Coins|{{#var:vpp}}*2}} with the full [[Rogue equipment|rogue's outfit]] on top of the crystal shards.
+
+Each successful pickpocket of Elves in [[Lletya]] is worth are {{Coins|
+{{#vardefineecho:vppp|{{#expr:
+0.820 * 315 +
+0.0625*{{GEP|Death rune|2}} +
+0.0390625*{{GEP|Nature rune|3}} +
+0.046882325363338*{{GEP|Jug of wine|1}} +
+0.0078125*{{GEP|Diamond|1}} +
+0.015625*{{GEP|Fire orb|1}} +
+0.007812*{{GEP|Gold ore|1}} 
+}}}}
+}}, or {{Coins|{{#var:vppp}}*2}} with the full rogue's equipment.
+===Tertiary===
+{{DropsTableHead}}
+{{DropsLineSkill
+|name=Rocky
+|quantity=1
+|skill=thieving
+|rarity=1/97,050
+|altrarity=1/96,700
+|altraritydash=yes
+|raritynotes=
+{{CiteTwitter
+|author=Mod Kieren
+|url=https://twitter.com/JagexKieren/status/780410304731709440
+|date=26 September 2016
+|archiveurl=https://reldo.runescape.wiki/i/104505
+|archivedate=26 May 2020
+|quote=Okay... first one! Thieving pet rates! Others soon :). Retweet! [https://pbs.twimg.com/media/CtSTBe9XEAABH3h.jpg]
+}}{{Refn|group=d| The drop rate increases with Thieving level; see [[Rocky#Drop_rates|Rocky]] page for more details.}}
+}}
+{{DropsTableBottom}}
+==Treasure Trails==
+*{{SherlockChallenge|Pickpocketing from an elf|master}}
+
+==Changes==
+===Gallery (historical)===
+{|style="text-align: center" cellpadding="15"
+|[[File:Elf (v1) detail.png|center|300x150px]]
+|[[File:Elf (v2) detail.png|center|300x150px]]
+|[[File:Thief Elf detail.png|center|300x150px]]
+|-
+|[[File:Thief Elf v1.png|center]]
+|[[File:Thief Elf v2.png|center]]
+|[[File:Thief Elf.png|center]]
+|-
+|19 July 2005 –<br/>8 August 2019
+|8 August 2019 –<br/>5 September 2019
+|5 September 2019 –<br/>present
+|}
+
+==Trivia==
+*All of the pickpocketable elves of Prifddinas are named after elves from {{WP|J.R.R. Tolkien}}'s {{WP|Tolkien's legendarium|legendarium}}.
+*A certain line of dialogue for the [[Prifddinas]] elves prompts the player to say "That still only counts as one!" a likely reference to Gimli in ''{{WP|The Lord of the Rings: The Return of the King|The Return of the King}}''.
+
+==References==
+{{Reflist}}
+
+{{Pickpocket}}

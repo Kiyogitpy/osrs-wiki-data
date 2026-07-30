@@ -1,0 +1,40 @@
+[[File:Elemental weakness.png|thumb|235px|right|Elemental weaknesses allow a player's spell to be more powerful than it normally would be.]]
+'''Elemental weakness''' is a stat assigned to monsters that makes them weak to the elemental spells from the [[standard spellbook]]. The elemental spells include the [[strike spells|strike]], [[bolt spells|bolt]], [[blast spells|blast]], [[wave spells|wave]], and [[surge spells|surge]] spells. It '''does not''' include spells which could be viewed as elemental, such as [[Flames of Zamorak]], or spells from other spellbooks, such as [[Ice Rush]].
+
+For every percentage point of elemental weakness that an NPC has, the player will gain an extra 1% [[magic damage]] and 1% [[accuracy|magic accuracy]] to their attacks. The bonus to magic damage is added after all previous magic damage sources, such as equipment or bonuses from the [[Slayer helmet (i)]] or [[Salve amulet (i)]].
+
+<math>\begin{align}
+ \text{Max Hit} =  \biggl\lfloor \lfloor \text{Base Max} \times (1 + \text{Magic Damage} \% ) \rfloor \times (1 + \text{Slayer or Salve} \%) \biggr\rfloor + \lfloor \text{Base Max} \times \text{Elemental Weakness} \% \rfloor
+\end{align}</math>
+
+While the concept of monsters being weaker to certain types of elemental attacks have always been present in the game (e.g. the special effect of [[pearl bolts (e)]] being more effective against "[[Fiery (attribute)|fiery]]" monsters), the current system for elemental spells was added to the game on [[Update:Project Rebalance: Combat Changes|29 May 2024]] as part of [[Project Rebalance]].
+
+==Rules==
+{{Blockquote|For Elemental Weaknesses, most of them have been applied according to the following 'rules':
+*Air Weaknesses can be found on things that fly or float. Things with wings, ghastly ghosts and spooky spectres!
+*Water Weaknesses can be found on anything that feels particularly fiery. Demons, TzHaar and Chromatic Dragons (Vorkath being a notable exception) are the most relevant for many of you.
+*Earth Weaknesses shine against enemies with tough exteriors. Drakes, Wyrms, Trolls, the Giant Mole and Gargoyles are chief among these.
+**We know that Wyrms and Gargoyles also fly, but we can only apply one weakness at a time for now and think their rock-solid exteriors define them more strongly than them being in the air.
+*Fire Weaknesses burn icy assailants and nature-y nemesis to a crisp. Up against something icy or a nasty bug? Kill it with fire!|[[Update:Summer Sweep Up: Combat|Summer Sweep Up: Combat]]}}
+
+==List of NPCs with elemental weaknesses==
+The elemental weaknesses are generally grouped in a few categories. Wind spells are generally more effective against ghosts and some ghostly monsters, as well as skeletons and aviansie. Water spells are generally more effective against fiery monsters, such as drakes and chromatic dragons. Earth spells are more effective against metallic dragons and wyrms, and fire spells are more effective against icy monsters, and bug-like or grassy monsters. The tables below show all current elemental weaknesses for monsters, split by element type.
+
+A monster's elemental weakness can be seen in the 'Other Attributes' tab when using the [[Monster Inspect]] or [[Monster Examine]] spells.
+
+===Air weakness===
+{{Elemental_weakness_table|Air}}
+
+===Water weakness===
+{{Elemental_weakness_table|Water}}
+
+===Earth weakness===
+{{Elemental_weakness_table|Earth}}
+
+===Fire weakness===
+{{Elemental_weakness_table|Fire}}
+
+[[Category:Magic]]
+[[Category:Mechanics]]
+
+{{Combat Mechanics}}

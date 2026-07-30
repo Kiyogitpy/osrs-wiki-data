@@ -1,0 +1,64 @@
+{{external|rs}}
+{{otheruses|the gardener on Entrana|the NPC located in Auburnvale|Francis (Auburnvale)}}
+{{Infobox NPC
+|name = Francis
+|image = [[File:Francis.png|160px]]
+|release = [[11 July]] [[2005]]
+|update = Farming
+|members = Yes
+|race = [[Human]]
+|location = [[Entrana]]
+|shop = [[#Shop|Farming Supplies]]
+|gender = Male
+|options = Talk-to, Pay, Trade
+|examine = Perhaps this gardener might look after your crops for you.
+|map = {{Map|name=Francis|x=2815|y=3336|r=4|mtype=square}}
+|id = 2667
+|leagueRegion = Asgarnia
+}}
+[[File:Francis chathead.png|left]]
+'''Francis''' is a [[monk]] found on the holy island of [[Entrana]], which is inhabited solely by monks who have dedicated their lives to [[Saradomin]]. With the right payment, Francis will look after players' [[hops]] patch when [[farming]] on Entrana, and he also sells items such as [[watering can]]s and [[rake]]s.
+
+==Shop==
+Francis also sells basic farming tools via the [[Farming Supplies]] shop, which can be accessed by talking to him and asking ''Can you sell me something?'', or by the right-click '''Trade''' option.
+
+{{StoreTableHead|hidebuy=y|hidestock=y|hiderestock=y|hidecaption=y|}}
+{{StoreLine|name=Plant cure|stock=inf|sell=40|buy=N/A}}
+{{StoreLine|name=Compost|stock=inf|sell=20|buy=N/A}}
+{{StoreLine|name=Rake|stock=inf|sell=6|buy=N/A}}
+{{StoreLine|name=Empty plant pot|stock=inf|sell=1|buy=N/A}}
+{{StoreLine|name=Watering can|stock=inf|sell=8|buy=N/A}}
+{{StoreLine|name=Gardening trowel|stock=inf|sell=12|buy=N/A}}
+{{StoreLine|name=Seed dibber|stock=inf|sell=6|buy=N/A}}
+{{StoreTableBottom}}
+
+==Dialogue==
+{{Hastranscript|npc}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 16 April 2025
+|update = Easter Event
+|change = The 3-tile diameter wander range for Francis has been reverted.
+}}
+{{Subject changes
+|date = 9 April 2025
+|update = Farming & Autocast QoL Improvements
+|change = The wander range for Francis has been reduced to a 3-tile diameter.
+}}
+{{Subject changes
+|date = 25 September 2024
+|update = Varlamore: The Rising Darkness is OUT NOW
+|change = Francis now has a standard trade interface for purchasing farming supplies, instead of a dialogue menu, alongside all farmers who protect a player's crops.
+}}
+{{Subject changes
+|date = 22 November 2018
+|update = Bird Nest Balancing and PvP Changes
+|change = Gardeners at farming patches now sell plant pots.
+}}
+{{Subject changes footer}}
+
+{{Group of Advanced Gardeners}}
+{{Entrana}}
+[[Category:Saradominists]]

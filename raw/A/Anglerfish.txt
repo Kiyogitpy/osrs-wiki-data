@@ -1,0 +1,114 @@
+{{External|rs=Rocktail}}
+{{Otheruses|cooked anglerfish|the raw form|Raw anglerfish}}
+{{Infobox Item
+|name = Anglerfish
+|image = [[File:Anglerfish.png]]
+|release = [[7 January]] [[2016]]
+|update = Zeah: Great Kourend
+|members = Yes
+|quest = No
+|tradeable = Yes
+|equipable = No
+|stackable = No
+|noteable = Yes
+|edible = Yes
+|options = Eat, Drop
+|examine = I hope this tastes better than it looks.
+|value = 450
+|weight = 0.400
+|exchange = Yes
+|id = 13441
+}}
+[[File:Anglerfish detail.png|180px|left]]
+The '''Anglerfish''' is a type of [[fish]] that restores 3-22 [[Hitpoints]] depending on your [[Hitpoints]] level (see table below). Unlike other foods, anglerfish may also heal above your maximum hitpoints up to the amount restored, with a maximum of 121 hitpoints if the player has a base level of 99 hitpoints. This does '''not''' apply if the player is in combat in a [[PvP]] area, whether with another player or a non-player character. 
+
+It can be obtained by cooking [[raw anglerfish]] on a [[fire]] or [[cooking range]], requiring level 84 [[Cooking]] and granting 230 [[experience]] when successful. When cooking, there is a chance to fail, resulting in a [[burnt anglerfish]]. The [[burn rate]] decreases as the player's Cooking level increases. It will only stop burning entirely if the player is wearing a [[Cooking cape]] or using [[Cooking gauntlets]] at level 97 (87 if [[Kourend & Kebos Diary|elite Kourend & Kebos Diary]] is completed while cooking at the [[Hosidius Kitchen|city kitchens]]).
+
+When at level 93 Hitpoints or higher, the Anglerfish is the second highest instant-health single consumption food, behind the [[marlin]], alongside the [[dark crab]], [[tuna potato]], [[bluefin]] and [[manta ray]]. The anglerfish has the ability to overheal unlike the others, though the dark crab has the lowest weight. 
+
+The tuna potato has the lowest Cooking requirement, but highest weight. [[Cooked moonlight antelope]] and [[cooked dashing kebbit]] heal 26 and 23 health respectively, but part of the healing is delayed, making them not always practical in the same situations.
+
+==Healing==
+If <math>x</math> is the [[Hitpoints]] level of the player, the amount healed is given by the formula below:
+<p><math>f(x) = \lfloor \frac{x}{10} \rfloor +2 \lfloor \frac{x}{25} \rfloor + 5 \lfloor \frac{x}{93} \rfloor + 2 </math></p>
+
+{| class="wikitable"
+!{{SCP|Hitpoints|link=yes}} level
+!Health boost
+|-
+|10–19||3
+|-
+|20–24||4
+|-
+|25–29||6
+|-
+|30–39||7
+|-
+|40–49||8
+|-
+|50–59||11
+|-
+|60–69||12
+|-
+|70–74||13
+|-
+|75–79||15
+|-
+|80–89||16
+|-
+|90–92||17
+|-
+|93–99||22
+|}
+
+==Creation==
+{{Recipe
+|skill1 = Cooking
+|skill1lvl = 84
+|skill1boostable =Yes 
+|skill1exp = 230
+|members = Yes
+|ticks = 4
+|facilities = Cooking range
+|mat1 = Raw anglerfish
+|output1 = Anglerfish
+}}
+
+===Cooking chance===
+{{Skilling success chart|label=Anglerfish cooking chance|showbefore=no
+|label1=Fire|low1=1|high1=200|req1=84|color1=orange|image1=Firemaking icon.png
+|label2=Range|low2=1|high2=220|req2=84|color2=saddlebrown|image2=Cooking range icon.png
+|label3=Gauntlets|low3=12|high3=260|req3=84|color3=grey|image3=Cooking gauntlets.png
+|label4=Hosidius +5%|low4=13|high4=232|req4=84|color4=red|image4=Cooking range icon.png
+|label5=Hosidius +10%|low5=26|high5=245|req5=84|color5=blue|image5=Cooking range icon.png
+|label6=Hosidius +5%, gauntlets|low6=24|high6=272|req6=84|color6=#ffcccb|image6=Cooking gauntlets.png
+|label7=Hosidius +10%, gauntlets|low7=37|high7=285|req7=84|color7=#ccccff|image7=Cooking gauntlets.png
+}}
+
+==Money making==
+{{Mmgsection|Catching anglerfish|Catching anglerfish (Diabolic worms)|Cooking raw anglerfish}}
+
+==Item sources==
+{{Drop sources|Anglerfish}}
+
+==Treasure Trails==
+*{{SherlockChallenge|Angling for an anglerfish whilst wearing the full [[angler's outfit]]|master}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 23 September 2020
+|update = More Poll 72 Updates
+|change = Anglerfish can now overheal while you are in combat on a Target World, provided that you are not in the Wilderness.
+}}
+{{Subject changes
+|date = 22 November 2018
+|update = Bird Nest Balancing and PvP Changes
+|change = Anglerfish no longer overheal if the player is in the [[Wilderness]] or on a [[PvP world]] or [[Bounty Hunter]] world where the player has been in combat or has recently been attacked by a player within the last 10 seconds.
+}}
+{{Subject changes footer}}
+
+{{Fish}}
+[[Category:Food]]
+[[Category:Temporary skill boost]]
+[[Category:Hitpoints boosting items]]

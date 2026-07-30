@@ -1,0 +1,198 @@
+{{HasTask|Monkeys}}
+{{Infobox Monster
+|version1 = Level 141
+|version2 = Level 142
+|name = Tortured gorilla
+|image = [[File:Tortured gorilla.png|230px]]
+|release = [[6 May]] [[2016]]
+|update = Monkey Madness II
+|members = Yes
+|combat1 = 141
+|combat2 = 142
+|size = 2
+|examine = One of Glough's tortured creations.
+|xpbonus = 12.5
+|max hit1 = 13
+|max hit2 = 29
+|aggressive = Yes, unless the player has completed [[Monkey Madness II]]
+|poisonous = No
+|attack style1 = [[Magic]], [[Ranged]], [[Crush]]
+|attack style2 = [[Crush]]
+|attack speed1 = 5
+|attack speed2 = 4
+|respawn1 = 100
+|respawn2 = N/A
+|slayxp1 = 210
+|slayxp2 = 110
+|cat = Monkeys
+|assignedby = turael,spria
+|hitpoints1 = 210
+|hitpoints2 = 110
+|att1 = 105
+|att2 = 180
+|str1 = 95
+|str2 = 90
+|def1 = 95
+|def2 = 110
+|mage1 = 95
+|mage2 = 110
+|range1 = 95
+|range2 = 1
+|attbns1 = 22
+|attbns2 = 90
+|strbns1 = 16
+|strbns2 = 123
+|amagic1 = 20
+|amagic2 = 0
+|mbns1 = 16
+|mbns2 = 0
+|arange1 = 22
+|arange2 = 0
+|rngbns1 = 16
+|rngbns2 = 0
+|dstab = 0
+|dslash = 0
+|dcrush = 0
+|dmagic1 = 25
+|dmagic2 = 0
+|dlight = 0
+|dstandard = 0
+|dheavy = 0
+|poisonresistance = 0
+|venomresistance = 0
+|immunecannon1 = No
+|immunecannon2 = Yes
+|immunethrall = No
+|id1 = 7150,7151,7153
+|id2 = 7095,7096,7097
+}}
+'''Tortured gorillas''' are found in the [[Crash Site Cavern]] after completion of [[Monkey Madness II]]. Nine tortured gorillas are fought during Monkey Madness II; three level 142 gorillas while riding a [[stunted demonic gorilla]] in [[Glough]]'s laboratory, four level 142 gorillas in the [[Tree Gnome Stronghold]], and two level 141 gorillas during the penultimate fight of the quest.
+
+Tortured gorillas are nearly identical to [[demonic gorilla]]s; they can use all three combat styles and can change them, though they will do so after ''four'' missed attacks, not three. Their drop table is considerably worse however, with their unique drops being ten times rarer compared to demonic gorillas. 
+
+Unlike their stronger counterparts, tortured gorillas are not considered [[black demon]]s for a Slayer task, though they do count towards a [[monkey]] task.
+
+==Locations==
+{{LocTableHead}}
+{{LocLine
+|name = Tortured gorilla
+|location = [[Crash Site Cavern]]
+|levels = 141
+|members = Yes
+|mapID = 10036
+|plane = 0
+|x:2131,y:5644|x:2136,y:5646|x:2145,y:5643|x:2146,y:5650|x:2151,y:5649|x:2132,y:5660|x:2137,y:5660|x:2141,y:5661
+|mtype = pin
+|leagueRegion = Kandarin
+}}
+{{LocTableBottom}}
+
+==Drops==
+{{DropLogProject|kills=1355307}}
+
+{{Average drop value}}
+===100%===
+{{DropsTableHead}}
+{{DropsLine|name=Big bones|quantity=1|rarity=Always}}
+{{DropsTableBottom}}
+
+===Uniques===
+''There is a 1/1000 chance of rolling the uniques sub-table.''
+{{DropsTableHead}}
+{{DropsLine|name=Zenyte shard|quantity=1|rarity=1/3000}}
+{{DropsLine|name=Ballista limbs|quantity=1|rarity=1/5000}}
+{{DropsLine|name=Ballista spring|quantity=1|rarity=1/5000}}
+{{DropsLine|name=Light frame|quantity=1|rarity=1/7500}}
+{{DropsLine|name=Heavy frame|quantity=1|rarity=1/15000}}
+{{DropsLine|name=Monkey tail|quantity=1|rarity=1/15000}}
+{{DropsTableBottom}}
+
+===Weapons and armour===
+{{DropsTableHead}}
+{{DropsLine|name=Rune med helm|quantity=1|rarity=41/1000}}
+{{DropsLine|name=Rune scimitar|quantity=1|rarity=22/1000}}
+{{DropsTableBottom}}
+
+===Runes and ammunition===
+{{DropsTableHead}}
+{{DropsLine|name=Adamant bolts|quantity=1|rarity=86/1000}}
+{{DropsLine|name=Cosmic rune|quantity=20-30|rarity=76/1000}}
+{{DropsLine|name=Earth rune|quantity=400-600|rarity=72/1000}}
+{{DropsLine|name=Death rune|quantity=10-20|rarity=69/1000}}
+{{DropsTableBottom}}
+
+===Herbs===
+''There is a 61/1000 chance of rolling the Herbs sub-table.''
+{{#vardefine:herbbase|{{#expr:61/1000/128}}}}
+{{DropsTableHead}}
+{{DropsLine|name=Grimy kwuarm|quantity=1 (noted)|rarity=1/{{#expr:1/(40*{{#var:herbbase}}) round 1}}}}
+{{DropsLine|name=Grimy cadantine|quantity=1 (noted)|rarity=1/{{#expr:1/(32*{{#var:herbbase}}) round 1}}}}
+{{DropsLine|name=Grimy dwarf weed|quantity=1 (noted)|rarity=1/{{#expr:1/(32*{{#var:herbbase}}) round 1}}}}
+{{DropsLine|name=Grimy lantadyme|quantity=1 (noted)|rarity=1/{{#expr:1/(24*{{#var:herbbase}}) round 1}}}}
+{{DropsTableBottom}}
+
+===Seeds===
+{{TreeHerbSeedDropTableInfo|override=There is a 31/1000 chance of rolling the [[tree-herb seed drop table]].{{CiteTwitter|author=Mod Ash|url=https://twitter.com/JagexAsh/status/1663877799252205569|date=31 May 2023|archiveurl=https://reldo.runescape.wiki/i/102278|archivedate=09 June 2023|quote=[Would it be possible to get the drop rate of palm tree seeds from Tormented Gorillas?] It's got about a 3% chance of calling the 'valuable seeds' list, which has a 4% chance of giving a palm seed.}}}}
+{{DropsTableHead}}
+{{TreeHerbSeedDropLines|31/1000}}
+{{DropsTableBottom}}
+
+===Materials===
+{{DropsTableHead}}
+{{DropsLine|name=Javelin shaft|quantity=100-300|rarity=86/1000}}
+{{DropsLine|name=Adamantite bar|quantity=1-2 (noted)|rarity=54/1000}}
+{{DropsLine|name=Ruby|quantity=2-3 (noted)|rarity=53/1000}}
+{{DropsLine|name=Rune javelin tips|quantity=10|rarity=46/1000}}
+{{DropsLine|name=Dragon javelin tips|quantity=5|rarity=46/1000}}
+{{DropsTableBottom}}
+
+===Other===
+{{DropsTableHead}}
+{{DropsLine|name=Shark|quantity=1|rarity=92/1000}}
+{{DropsLine|name=Prayer potion(1)|quantity=1|rarity=61/1000}}
+{{DropsLine|name=Coins|quantity=1000-2000|rarity=96/1000|gemw=No}}
+{{DropsTableBottom}}
+
+===Rare drop table===
+{{RareDropTable|7/1000|naturetalisman=yes}}
+
+===Tertiary===
+{{DropsTableHead}}
+{{DropsLineClue|type=hard|rarity=1/300}}
+{{DropsLine|name=Long bone|quantity=1|rarity=1/400|gemw=No}}
+{{DropsLineClue|type=elite|rarity=1/1500}}
+{{DropsLine|name=Curved bone|quantity=1|rarity=1/5012.5|gemw=No}}
+{{DropsTableBottom}}
+
+==Dialogue==
+{{Hastranscript|npc}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 23 April 2025
+|update = Poll 84: Misc Mayhem
+|change = Tortured gorillas are no longer aggressive after completion of [[Monkey Madness II]].
+}}
+{{subject changes
+|date = 24 May 2023
+|update = Bounty Hunter is Back!
+|change = Tortured gorillas now have an updated melee animation.
+}}
+{{subject changes
+|date = 17 May 2023
+|update = Tithe Farm Updates & More Poll 79!
+|change = * There is now an audio indicator when Tortured gorillas switch [[attack styles]].
+* Tortured gorillas now reset their attack style after a certain period of time out of combat.
+}}
+{{Subject changes footer}}
+
+==Trivia==
+* While tortured gorillas killed during Monkey Madness II do not drop their usual loot, there is still a chance of receiving a long or curved bone.
+
+==References==
+{{Reflist}}
+
+{{Monkey Madness II}}
+{{Gorillas}}
+{{Demons}}

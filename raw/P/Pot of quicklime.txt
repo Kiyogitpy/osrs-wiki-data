@@ -1,0 +1,44 @@
+{{External|rs}}
+{{Infobox Item
+|name = Pot of quicklime
+|image = [[File:Pot of quicklime.png]]
+|release = [[20 September]] [[2004]]
+|update = Plague City Part 4 Released
+|members = Yes
+|quest = [[Regicide]]
+|tradeable = No
+|equipable = No
+|stackable = No
+|noteable = No
+|options = Drop
+|examine = A pot of ground quicklime.
+|value = 5
+|weight = 0.453
+|id = 3214
+}}
+[[File:Pot of quicklime detail.png|left|160px]]
+A '''pot of quicklime''' is one of the items needed to make a [[barrel bomb]] during [[Regicide]]. Players make it by using a [[pestle and mortar]] on a piece of [[quicklime]] whilst they have an [[empty pot]] in their [[inventory]].
+
+==Creation==
+{{Recipe
+|members = Yes
+|ticks = 1
+|tool = Pestle and mortar
+|skill = No
+|notes = Partial completion of [[Regicide]]
+|mat1 = Quicklime
+|mat1cost = No
+|mat2 = Pot
+|mat2qty = 1
+|output1 = Pot of quicklime
+|output1cost = No
+}}
+
+==Products==
+{{Uses material list|Pot of quicklime}}
+
+==Trivia==
+* Confusingly, grinding down quicklime will yield a message stating {{mes|You grind the quicklime to dust and store it in a pot.}} This occurs even if the player does not have an empty pot in their inventory.
+** Furthermore, the absence of pot will yield additional messages {{mes|You burn yourself on the caustic dust before spilling it on the ground. Maybe you need something to store it in.}}
+
+{{Regicide}}

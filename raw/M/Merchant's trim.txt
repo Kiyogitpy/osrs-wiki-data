@@ -1,0 +1,56 @@
+{{Infobox Ship Part
+|name = Merchant's trim
+|image = [[File:Boat trim (skiff, Merchant's).png|200px]]
+|icon = [[File:Merchant's paint.png]]
+|release = [[19 November]] [[2025]]
+|update = Sailing is OUT TODAY!
+|members = Yes
+|examine = A shiny golden trim to decorate your boat. While gold can't buy you happiness, it certainly can buy you style.
+|id = 59640,59658
+|itemid = 32299
+}}
+The '''Merchant's trim''' is a cosmetic boat [[trim]] which changes the colour of the trim on [[skiff]]s and [[sloop]]s. It is built via the [[boat schematics]] board at the [[Shipyard]], requiring level 25 [[Sailing]] and 20 [[Construction]].
+
+==Creation==
+<tabber>
+|-| Skiff=
+{{Recipe
+|skill1 = Sailing
+|skill1lvl = 25
+|skill1boostable = Yes
+|skill1exp = 0
+|skill2 = Construction
+|skill2lvl = 20
+|skill2boostable = Yes
+|skill2exp = 10
+|members = Yes
+|ticks = 5
+|facilities = Boat schematics
+|mat1 = Merchant's paint
+|mat1quantity = 1
+|output1 = Merchant's trim
+|output1pic = Merchant's paint
+|output1subtxt = Skiff
+}}
+|-| Sloop=
+{{Recipe
+|skill1 = Sailing
+|skill1lvl = 25
+|skill1boostable = Yes
+|skill1exp = 0
+|skill2 = Construction
+|skill2lvl = 20
+|skill2boostable = Yes
+|skill2exp = 20
+|members = Yes
+|ticks = 5
+|facilities = Boat schematics
+|mat1 = Merchant's paint
+|mat1quantity = 2
+|output1 = Merchant's trim
+|output1pic = Merchant's paint
+|output1subtxt = Sloop
+}}
+</tabber>
+
+{{Shipbuilding}}

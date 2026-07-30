@@ -1,0 +1,112 @@
+{{external|rs=Limestone rock|dw=Limestone Rock}}
+{{Infobox Scenery
+|version1 = Full
+|version2 = 2 Limestone
+|version3 = 1 Limestone
+|version4 = Depleted
+|name1 = Limestone rock
+|name2 = Limestone rock
+|name3 = Limestone rock
+|name4 = Pile of rock
+|image1 = [[File:Limestone rock.png|220px]]
+|image2 = [[File:Limestone rock (2 limestone).png|220px]]
+|image3 = [[File:Limestone rock (1 limestone).png|220px]]
+|image4 = [[File:Pile of rock (depleted).png|220px]]
+|release = [[20 September]] [[2004]]
+|update = Plague City Part 4 Released
+|members = Yes
+|quest = No
+|location = Varies
+|options = Mine
+|examine1 = A pile of lime rock.
+|examine2 = A pile of lime rock.
+|examine3 = A pile of lime rock.
+|examine4 = A pile of rock formerly containing lime.
+|map = No
+|id1 = 11382
+|id2 = 11383
+|id3 = 11384
+|id4 = 11385
+}}
+'''Limestone rock''' is a rock from which [[limestone]] can be [[Mining|mined]]. Three can be mined from the rock before it is depleted. Limestone is used in several [[skill]]s: [[Mining]], [[Crafting]], and [[Construction]]. It also finds some use in several [[quests]].
+
+{{Colour|red|'''Warning:'''}} Attempting to [[Smithing|smelt]] the limestone without proper glove protection will inflict 8 points of damage.
+
+==Locations==
+{{ObjectTableHead}}
+{{ObjectLocLine
+|name = Limestone rock
+|location = [[Arandar mine]]
+|members = Yes
+|mapID = -1
+|x:2325,y:3271|x:2326,y:3271|x:2322,y:3270|x:2329,y:3270|x:2322,y:3268|x:2325,y:3268|x:2328,y:3267
+|mtype = pin
+|leagueRegion = tirannwn
+}}
+{{ObjectLocLine
+|name = Limestone rock
+|location = [[Limestone Mine|Silvarea mine]]
+|members = Yes
+|mapID = -1
+|x:3373,y:3502|x:3374,y:3502|x:3371,y:3501|x:3375,y:3500|x:3369,y:3499|x:3371,y:3499|x:3373,y:3499|x:3372,y:3497
+|mtype = pin
+|leagueRegion = misthalin
+}}
+{{ObjectTableBottom}}
+
+==Mining info==
+{{Mining info
+|name = Limestone rock
+|level = 10
+|xp = 26.5
+|tool = [[Pickaxe]]
+|time = 5.4 seconds if fully depleted<br/>11.4 seconds if two limestones depleted<br/>23.4 seconds if one limestone depleted
+}}
+
+Limestone rocks deplete by one stage and produce one [[limestone]] on every successful mining attempt, though more limestone can be gained using [[#Equipment|special equipment]].
+
+{{DropsTableHead}}
+{{DropsLineSkill|name=Limestone|quantity=1|rarity=Always|skill=Mining}}
+{{DropsTableBottom}}
+
+The probability to succeed on a given mining attempt scales with Mining level according to the figure below.
+
+{{Skilling success chart|label=Limestone rock mining chance|showbefore=no
+|label1=Limestone|low1=95|high1=350|req1=10|color1=grey|image1=Limestone.png
+}}
+
+===Pre-roll===
+{{MiningPreGemDropTable}}
+
+===Tertiary===
+The following items can drop together with the main resource. The rates shown are for a successful mining attempt.
+
+{{DropsTableHead}}
+{{SkillingTertiaryDropLines|skill=mining|baserate=741600|minlevel=10|maxlevel=99|varlamore=no}}
+{{DropsTableBottom}}
+
+==Equipment==
+*{{plink|Varrock armour 1}}, 2, 3, and and 4 give a 10% chance to receive an extra limestone.
+*{{plink|Celestial ring}}s and [[Celestial signet|signets]] provide an invisible +4 boost to Mining level, regardless of charges. When charged with [[stardust]], they also give a 10% chance to receive an extra limestone.
+*{{plink|Prospector kit|pic=Prospector helmet}} boosts Mining experience by 2.5%.
+*{{plink|Amulet of glory|pic=Amulet of glory(4)}} increases the chance of obtaining gems when charged.
+*{{plink|Mining cape}}s give a 5% chance to receive an extra limestone.
+*Varrock armour, celestial rings, and Mining capes roll independently; multiple bonus resources can be given.
+*[[Mining gloves]] and all their variants have no effect.
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 15 March 2023
+|update = The Last of Poll 78
+|poll= New Skill: Community Consultation and Poll 78
+|change = * The objects have been renamed from "Pile of Rock" to "Limestone rock".
+* The depleted variant was renamed to "Pile of rock", and its examine text has been changed.
+* The "Prospect" option was removed.
+}}
+{{Subject changes footer}}
+
+==References==
+{{Reflist}}
+
+{{Mining}}

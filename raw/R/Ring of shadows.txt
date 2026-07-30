@@ -1,0 +1,110 @@
+{{Infobox Item
+|version1 = Uncharged
+|version2 = Charged
+|name1 = Ring of shadows (uncharged)
+|name2 = Ring of shadows
+|image1 = [[File:Ring of shadows (uncharged).png]]
+|image2 = [[File:Ring of shadows.png]]
+|release = [[26 July]] [[2023]]
+|update = Desert Treasure II - The Fallen Empire
+|members = Yes
+|quest = [[Desert Treasure II]]
+|tradeable = No
+|equipable = Yes
+|stackable = No
+|noteable = No
+|options1 = Wear, Charge, Destroy
+|options2 = Wear, Teleport, Check, Charge, Uncharge
+|wornoptions = Ancient Vault, Ghorrock Dungeon, The Scar, Lassar Undercity, The Stranglewood, Check
+|examine = A powerful ring used to see into other realms...
+|value = 75000
+|weight = 0.004
+|id1 = 28329
+|id2 = 28327
+}}
+{{Synced switch
+|version1 = [[File:Ring of shadows (uncharged) detail.png|left|130px]]
+|version2 = [[File:Ring of shadows detail.png|left|130px]]
+}}
+The '''ring of shadows''' is a special [[ring]] that is obtained as a reward upon completion of [[Desert Treasure II]]. As an upgrade to the [[ring of visibility]], it retains its [[Ring of visibility#Uses|original effects]], as well as having very similar offensive stats to the [[brimstone ring]], making it a decent alternative. It cannot be equipped in the [[Lassar Undercity]].
+
+The ring is charged by using one [[Blood rune|blood]], [[Soul rune|soul]], [[Death rune|death]], and [[law rune]] on the ring and can contain a maximum of 1,000 charges (costing {{NoCoins|({{GEP|Blood rune}} + {{GEP|Soul rune}} + {{GEP|Death rune}} + {{GEP|Law rune}}) * 1000|c}} to fully charge, or {{NoCoins|{{GEP|Blood rune}} + {{GEP|Soul rune}} + {{GEP|Death rune}} + {{GEP|Law rune}}|c}} per teleport). Players can configure the charges while the ring is in their bank by right-clicking on Configure-Charges, as long as players have the required materials. When charged, the ring can teleport players to the [[Ancient Vault]]; additional teleports to the [[Ghorrock Dungeon]], [[the Scar]], the [[Lassar Undercity]], and [[the Stranglewood]] can be unlocked by using tablets received as drops from [[Duke Sucellus]], [[The Leviathan]], [[The Whisperer]], and [[Vardorvis]] respectively on the ring. Uncharging the ring ''does'' refund the runes.
+
+If lost, another can be obtained from the [[Mysterious Bandit]] in the [[Ancient Vault]] for 75,000 coins. Multiple rings can be purchased from the bandit.
+
+Despite the ring's connections with Zaros' generals, it does '''not''' provide Zarosian [[God Wars Dungeon#God-related protection|god protection]] in the [[God Wars Dungeon]].
+
+In PvP death, the ring turns into 75,000 coins regardless of Wilderness location. Any charges in the ring will be '''lost''' along with the ring itself.
+
+==Combat stats==
+{{Infobox Bonuses
+|version1 = Uncharged
+|version2 = Charged
+|astab = 4
+|aslash = 4
+|acrush = 4
+|amagic = 5
+|arange = 4
+|dstab = 0
+|dslash = 0
+|dcrush = 0
+|dmagic = 5
+|drange = 0
+|str = 2
+|rstr = 0
+|mdmg = 0
+|prayer = 2
+|slot = ring
+}}
+==Teleports==
+The ring can teleport to the following locations:
+{{TeleportLocationTableHead}}
+{{TeleportLocationLine|name=[[Ancient Vault]]|x=3296|y=6436|mapID=-1|mtype=square|r=3}}
+{{TeleportLocationLine|name=[[Ghorrock Dungeon]] (requires using the [[frozen tablet]] on the ring)|x=2912|y=10336|mapID=-1|mtype=square|r=3}}
+{{TeleportLocationLine|name=[[The Scar]] (requires using the [[scarred tablet]] on the ring)|x=2019|y=6434|mapID=-1|mtype=square|r=3}}
+{{TeleportLocationLine|name=[[Lassar Undercity]] palace (requires using the [[sirenic tablet]] on the ring)|x=2588|y=6435|mapID=-1|mtype=square|r=3}}
+{{TeleportLocationLine|name=[[The Stranglewood]] temple entrance (requires using the [[strangled tablet]] on the ring). This will teleport you to a potentially DANGEROUS area as there may be multiple Strangled standing at the Pyramid top.|x=1175|y=3424|mapID=-1|mtype=square|r=3}}
+{{TableBottom}}
+
+==Uncharging==
+The ring may only be uncharged if either the player has at least one empty inventory space or the player's inventory contains law runes, death runes, blood runes, and soul runes. If the player does not have enough empty inventory space for all four runes, the runes will be added into the player's inventory in the order of soul, blood, death, law. Any runes that are not able to fit into the inventory will be dropped to the ground.
+
+==Used in recommended equipment==
+{{Used in recommended equipment|Ring of shadows}}
+
+==Gallery==
+<gallery heights="250" style="text-align:left">
+Ring of shadows teleport (Ancient Vault).gif|A player teleports to either the [[Ancient Vault]] or [[The Scar]].
+Ring of shadows teleport (Ghorrock Dungeon).gif|A player teleports to the [[Ghorrock Dungeon]].
+Ring of shadows teleport (Lassar Undercity).gif|A player teleports to the [[Lassar Undercity]].
+Ring of shadows teleport (The Stranglewood).gif|A player teleports to [[The Stranglewood]].
+</gallery>
+
+==Transcript==
+{{hastranscript|item}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 5 March 2025
+|update = Game Jam: Charges QoL
+|change = The Ring of shadows supports a bank item option for changing charges.
+}}
+{{Subject changes
+|date = 3 August 2023
+|update = Desert Treasure II - Tweaks and Drop Rates
+|change = 
+* The player may now purchase multiple rings from the [[Mysterious Bandit]].
+* A "Charge" option has been added to the ring to indicate the runes needed.
+* Ghosts from the [[Hallowed Sepulchre]] will now properly appear when wearing the ring.
+}}
+{{Subject changes footer}}
+
+==Trivia==
+* If the ring is worn while entering the Lassar Undercity, it will be unequipped with the message, "''A strange magic rips your ring of shadows from your finger.''" If the player has no empty inventory spaces, they will be unable to enter the city and receive the message, "''As you go to climb down the rope, you feel a strange magic rejecting your ring of shadows.''" Attempting to equip the ring while in the city will yield the message, "''A strange magic prevents you from putting the ring on.''"
+** Additionally, attempting to teleport there with the ring results in a chatbox message stating "'You will need one free space in your inventory as entering Lassar will unequip your ring.'"
+
+{{Rings}}
+{{Teleportation items}}
+{{Desert Treasure II - The Fallen Empire}}
+[[Category:Items with charges]]

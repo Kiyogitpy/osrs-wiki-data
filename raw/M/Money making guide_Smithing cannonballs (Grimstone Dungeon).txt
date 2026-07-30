@@ -1,0 +1,112 @@
+{{#switch:{{Max|
+  {{#expr:4 * {{GEP|Bronze cannonball}} - {{GEP|Bronze bar}} - 100}}|
+  {{#expr:4 * {{GEP|Iron cannonball}} - {{GEP|Iron bar}} - 100}}|
+  {{#expr:4 * {{GEP|Steel cannonball}} - {{GEP|Steel bar}} - 100}}|
+  {{#expr:4 * {{GEP|Mithril cannonball}} - {{GEP|Mithril bar}} - 100}}|
+  {{#expr:4 * {{GEP|Adamant cannonball}} - {{GEP|Adamantite bar}} - 100}}|
+  {{#expr:4 * {{GEP|Rune cannonball}} - {{GEP|Runite bar}} - 100}}
+}}<!--
+-->|{{#expr:4 * {{GEP|Bronze cannonball}} - {{GEP|Bronze bar}} - 100}} =
+  {{#vardefine:bar|Bronze bar}}
+  {{#vardefine:cannonball|Bronze cannonball}}
+  {{#vardefine:exp|9/4}}<!--
+-->|{{#expr:4 * {{GEP|Iron cannonball}} - {{GEP|Iron bar}} - 100}} =
+  {{#vardefine:bar|Iron bar}}
+  {{#vardefine:cannonball|Iron cannonball}}
+  {{#vardefine:exp|17/4}}<!--
+-->|{{#expr:4 * {{GEP|Steel cannonball}} - {{GEP|Steel bar}} - 100}} =
+  {{#vardefine:bar|Steel bar}}
+  {{#vardefine:cannonball|Steel cannonball}}
+  {{#vardefine:exp|25.6/4}}<!--
+-->|{{#expr:4 * {{GEP|Mithril cannonball}} - {{GEP|Mithril bar}} - 100}} =
+  {{#vardefine:bar|Mithril bar}}
+  {{#vardefine:cannonball|Mithril cannonball}}
+  {{#vardefine:exp|34/4}}<!--
+-->|{{#expr:4 * {{GEP|Adamant cannonball}} - {{GEP|Adamantite bar}} - 100}} =
+  {{#vardefine:bar|Adamantite bar}}
+  {{#vardefine:cannonball|Adamant cannonball}}
+  {{#vardefine:exp|42.5/4}}<!--
+-->|{{#expr:4 * {{GEP|Rune cannonball}} - {{GEP|Runite bar}} - 100}} =
+  {{#vardefine:bar|Runite bar}}
+  {{#vardefine:cannonball|Runite cannonball}}
+  {{#vardefine:exp|50.5/4}}<!--
+-->}}<!--
+-->
+{{Mmgtable
+|Activity = Smithing [[cannonball]]s (Grimstone Dungeon)
+|Image = [[File:Cannonball Smithing.gif]]
+|Skill = 
+* {{SCP|Smithing|35}}
+* {{SCP|Sailing|87}}
+|Item =
+* [[Double ammo mould]]
+* Metal bars
+|Quest =
+* [[Dwarf Cannon]]
+* [[Pandemonium]]
+|Other = None
+|isperkill = y
+|kph = 8600
+|kph name = Cannonballs per hour
+|Experience1 = Smithing
+|Experience1num = {{#var:exp}}
+|Input1 = {{#var:bar}}
+|Input1num = 1/4
+|Input2 = Coins
+|Input2num = 25
+|Input2value = 1
+|Output1 = {{#var:cannonball}}
+|Location = [[Grimstone Dungeon]]
+|Category = Skilling
+|SkillCategory = Smithing
+|Members = Yes
+|Intensity = Moderate
+|Details = With 87 [[Sailing]] cannonballs can be made at twice the speed using the [[Ancient Furnace]] in the [[Grimstone Dungeon]]. [[Isles]] nearby can unnote bars to make cannonballs at a cost of 100 coins per bar.
+}}
+{| class="wikitable"
+! colspan="2" | Bar !! colspan="2" | Cannonballs !! Bar cost !! Extra cost !! Output value !! Profit per bar
+|-
+| {{plinkt|Bronze bar}}
+| 4 × {{plinkt|Bronze cannonball}}
+| {{Coins|{{GEP|Bronze bar}}}}
+| {{Coins|100}}
+| {{Coins|{{#expr:4 * {{GEP|Bronze cannonball}}}}}}
+| {{Coins|{{#expr:4 * {{GEP|Bronze cannonball}} - {{GEP|Bronze bar}} - 100}}}}
+|-
+| {{plinkt|Iron bar}}
+| 4 × {{plinkt|Iron cannonball}}
+| {{Coins|{{GEP|Iron bar}}}}
+| {{Coins|100}}
+| {{Coins|{{#expr:4 * {{GEP|Iron cannonball}}}}}}
+| {{Coins|{{#expr:4 * {{GEP|Iron cannonball}} - {{GEP|Iron bar}} - 100}}}}
+|-
+| {{plinkt|Steel bar}}
+| 4 × {{plinkt|Steel cannonball}}
+| {{Coins|{{GEP|Steel bar}}}}
+| {{Coins|100}}
+| {{Coins|{{#expr:4 * {{GEP|Steel cannonball}}}}}}
+| {{Coins|{{#expr:4 * {{GEP|Steel cannonball}} - {{GEP|Steel bar}} - 100}}}}
+|-
+| {{plinkt|Mithril bar}}
+| 4 × {{plinkt|Mithril cannonball}}
+| {{Coins|{{GEP|Mithril bar}}}}
+| {{Coins|100}}
+| {{Coins|{{#expr:4 * {{GEP|Mithril cannonball}}}}}}
+| {{Coins|{{#expr:4 * {{GEP|Mithril cannonball}} - {{GEP|Mithril bar}} - 100}}}}
+|-
+| {{plinkt|Adamantite bar}}
+| 4 × {{plinkt|Adamant cannonball}}
+| {{Coins|{{GEP|Adamantite bar}}}}
+| {{Coins|100}}
+| {{Coins|{{#expr:4 * {{GEP|Adamant cannonball}}}}}}
+| {{Coins|{{#expr:4 * {{GEP|Adamant cannonball}} - {{GEP|Adamantite bar}} - 100}}}}
+|-
+| {{plinkt|Runite bar}}
+| 4 × {{plinkt|Rune cannonball}}
+| {{Coins|{{GEP|Runite bar}}}}
+| {{Coins|100}}
+| {{Coins|{{#expr:4 * {{GEP|Rune cannonball}}}}}}
+| {{Coins|{{#expr:4 * {{GEP|Rune cannonball}} - {{GEP|Runite bar}} - 100}}}}
+|}
+
+{{Money making}}

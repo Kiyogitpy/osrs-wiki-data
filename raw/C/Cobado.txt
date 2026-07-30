@@ -1,0 +1,62 @@
+{{Infobox NPC
+|name = Cobado
+|image = [[File:Cobado.png|120px]]
+|release = [[20 March]] [[2024]]
+|update = Varlamore: Part One
+|members = Yes
+|race = [[Human]]
+|location = [[Civitas illa Fortis]]
+|shop = [[Cobado's Groceries]]
+|gender = Male
+|options = Talk-to, Trade
+|examine = Is he wearing an orange as a hat?
+|map = {{Map|1702,3112|mtype=pin}}
+|id = 13341
+|leagueRegion = Varlamore
+}}
+[[File:Cobado chathead.png|left]]
+'''Cobado''' is the shop owner of [[Cobado's Groceries]] in [[Civitas illa Fortis]]. As noted by his examine text, he is wearing an orange as a hat, and has slightly different dialogue for players also wearing [[Orange (hat)|an orange]] as a hat.
+
+If the player talks to Cobado while wearing an orange as a hat and having all Varlamore [[token]]s in their possession (7 [[token (Varlamore)|red tokens]], 4 [[nasty token]]s, and 1 [[token (Final Dawn)|purple token]], he will reward you with {{coins|100000}} and a [[blueberry muffin]]. The tokens are not taken from your inventory, but the reward can only be obtained once.
+
+If you talk to him with the purple token but not all of the other tokens in your inventory and haven't yet obtained the blueberry muffin, he will give you a singular [[coins|coin]]. This can also only be obtained once.
+
+==Stock==
+{{StoreTableHead|sellmultiplier=1000|buymultiplier=700|delta=10|bucket=No}}
+{{StoreLine|name=Cooking apple|stock=20|restock=100}}
+{{StoreLine|name=Pineapple|stock=15|restock=100}}
+{{StoreLine|name=Banana|stock=10|restock=100}}
+{{StoreLine|name=Tomato|stock=10|restock=100}}
+{{StoreLine|name=Potato|stock=10|restock=100}}
+{{StoreLine|name=Onion|stock=10|restock=100}}
+{{StoreLine|name=Cabbage|stock=10|restock=100}}
+{{StoreLine|name=Orange|stock=2|restock=100}}
+{{StoreLine|name=Papaya fruit|stock=0|restock=100}}
+{{StoreLine|name=Coconut|stock=0|restock=100}}
+{{StoreLine|name=Strawberry|stock=0|restock=100}}
+{{StoreLine|name=Watermelon|stock=0|restock=100}}
+{{StoreLine|name=Sweetcorn|stock=0|restock=100}}
+{{StoreLine|name=Redberries|stock=3|restock=100}}
+{{StoreLine|name=Cheese|stock=10|restock=100}}
+{{StoreLine|name=Chocolate bar|stock=10|restock=100}}
+{{StoreLine|name=Raw chicken|stock=5|restock=100}}
+{{StoreLine|name=Raw beef|stock=5|restock=100}}
+{{StoreLine|name=Raw rabbit|stock=5|restock=100}}
+{{StoreLine|name=Raw herring|stock=5|restock=100}}
+{{StoreLine|name=Raw cod|stock=5|restock=100}}
+{{StoreLine|name=Raw tuna|stock=5|restock=100}}
+{{StoreLine|name=Raw bass|stock=3|restock=100}}
+{{StoreLine|name=Raw swordfish|stock=2|restock=100}}
+{{StoreTableBottom}}
+
+==Reward==
+{{DropsTableHead}}
+{{DropsLineReward|name=Coins|quantity=100000|rarity=Always|raritynotes=<ref name="random" group="d">Only once.</ref>}}
+{{DropsLineReward|name=Blueberry muffin|quantity=1|rarity=Always|raritynotes=<ref name="random" group="d">Only once.</ref>}}
+{{DropsTableBottom}}
+
+==Dialogue==
+{{Hastranscript|npc}}
+
+{{Shops}}
+{{Varlamore}}

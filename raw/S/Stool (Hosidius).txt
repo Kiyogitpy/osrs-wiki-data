@@ -1,0 +1,69 @@
+{{Infobox Scenery
+|version1 = Red
+|version2 = Blue
+|version3 = Wooden
+|name = Stool
+|image1 = [[File:Stool (Hosidius, red).png|250x250px]]
+|image2 = [[File:Stool (Hosidius, blue).png|250x250px]]
+|image3 = [[File:Stool (Hosidius, wooden).png|250x250px]]
+|release = 
+|update = 
+|members = Yes
+|quest = No
+|location = [[Hosidius]]
+|options = None
+|examine = A stool to sit on.
+|map = No
+|id1 = 27546
+|id2 = 27547
+|id3 = 27548
+}}
+'''Stools''' are scenery found in [[Hosidius]]. There are three variants of the stools, coloured red, blue, and wooden.
+
+The red variant can additionally be found in [[Shayzien]]. The blue variant is unused and cannot be found in game.
+
+==Locations==
+===Red===
+{{ObjectTableHead}}
+{{ObjectLocLine
+|name = Stool
+|location = [[Hosidius]]
+|leagueRegion = Kourend
+|members = Yes
+|plane = 0
+|1773,3595,icon:redPin
+|mtype = pin
+}}
+{{ObjectLocLine
+|name = Stool
+|location = Fake Lord Hosidius office
+|leagueRegion = Kourend
+|members = Yes
+|mapID = -1
+|plane = 0
+|1746,9936,icon:redPin|1748,9934,icon:redPin|1748,9937,icon:redPin
+|mtype = pin
+}}
+{{ObjectLocLine
+|name = Stool
+|location = [[Shayzien]]
+|leagueRegion = Kourend
+|members = Yes
+|plane = 1
+|1482,3637,icon:redPin|1484,3636,icon:redPin
+|mtype = pin
+}}
+{{ObjectTableBottom}}
+
+===Wooden===
+{{ObjectTableHead}}
+{{ObjectLocLine
+|name = Stool
+|location = [[Hosidius]]
+|leagueRegion = Kourend
+|members = Yes
+|plane = 0
+|1741,3615,icon:yellowPin|1743,3615,icon:yellowPin|1776,3595,icon:yellowPin
+|mtype = pin
+}}
+{{ObjectTableBottom}}

@@ -1,0 +1,92 @@
+{{External|rs}}
+{{Infobox Item
+|name = Darklight
+|image = [[File:Darklight.png]]
+|release = [[14 November]] [[2005]]
+|update = Shadow of the Storm
+|members = Yes
+|quest = [[Shadow of the Storm]]
+|tradeable = No
+|equipable = Yes
+|stackable = No
+|noteable = No
+|options = Wield, Drop
+|examine = The magical sword 'Silverlight', enhanced with the blood of Agrith-Naar.
+|value = 500
+|weight = 1.814
+|id = 6746
+}}
+[[File:Darklight detail.png|left|150px]]
+'''Darklight''' is a [[quest items|quest item]] used in [[Shadow of the Storm]]. It is a [[demonbane weapon]] created from the sword [[Silverlight]]. In that quest, it transformed into Darklight after being used to slay the demon [[Agrith-Naar]], which coats it in his blood.
+
+Both [[Silverlight]] and Darklight can be [[Darklight (mounted)|mounted]] on the wall of a [[Quest Hall]] in a [[player-owned house]] at 42 [[Construction]].
+
+If lost, Darklight can be reclaimed from [[Sir Prysin]] for a cost of 1,000 coins. It is '''only''' possible to reclaim it if the player does not have a Silverlight, Darklight, or [[Emberlight]] in their [[inventory]] or [[bank]]. This restriction can be circumvented by using the [[drop trick]], or by storing an owned Emberlight in the [[Emberlight#Treasure Trails|master clue STASH]].
+
+==Combat stats==
+{{Infobox Bonuses
+|astab = +10
+|aslash = +16
+|acrush = -2
+|amagic = 0
+|arange = 0
+|dstab = 0
+|dslash = +3
+|dcrush = +2
+|dmagic = +2
+|drange = 0
+|str = +13
+|rstr = 0
+|mdmg = 0
+|prayer = 0
+|slot = weapon
+|speed = 5
+|attackrange = 1
+|combatstyle = Slash Sword
+|image = [[File:Darklight equipped male.png|180px]]
+|altimage = [[File:Darklight equipped female.png|200px]]
+}}
+
+{{CombatStyles|Slash Sword|speed=5|attackrange=1}}
+
+==Passive effect==
+Against non-demonic enemies, Darklight is a fairly weak weapon with bonuses marginally better than that of a [[steel longsword]] with a lower strength bonus and a small, additional Magic Defence bonus. When used against [[Demon (attribute)|demonic]] monsters, however, Darklight provides a 60% increase in accuracy and damage.{{CiteTwitter|author=Mod Ash|url=https://twitter.com/JagexAsh/status/1096470914395451392|date=15 February 2019|archiveurl=https://archive.is/zhVy3|archivedate=16 November 2020|quote=[Whats the damage increase against demons on the silver light exactly?] Treat your max hit as though it's 60% higher than it is.}} Some demons have modified demonbane effectiveness, which can either reduce or increase this bonus. For example, [[Duke Sucellus]] has 70% demonbane effectiveness, reducing the bonus to 42% accuracy and damage. Darklight also counts as a piece of [[silver weaponry]], and can therefore damage [[Vampyre (attribute)#Tier 2 Vampyres|tier 2 vampyres]], while gaining a 10% damage bonus against [[Vampyre (attribute)#Tier 1 Vampyres|tier 1 vampyres]].
+
+==Special attack==
+[[File:Weaken (special attack).gif|thumb|250px|A player performing the darklight's special attack, ''Weaken''.]]
+Darklight has a [[special attack]], ''Weaken'', which consumes 50% of the player's special attack energy and lowers the opponent's [[Strength]], [[Attack]], and [[Defence]] levels by 5% (10% for [[Demon (attribute)|demons]]) of their base level + 1.{{CiteTwitter|author=Mod Ash|url=https://twitter.com/JagexAsh/status/948619653617717248|date=3 January 2018|archiveurl=https://archive.ph/yDVqL|archivedate=24 December 2022|quote=[It seems like the Darklight special attack actually drains by 5%/10% + 1. Is that true or just an inconsistency I'm seeing?] It's got a +1 in there, yes. Possibly to ensure it always does something, even if a stat is already low.}}
+
+The accuracy roll for ''Weaken'' is made against an opponent's stab defence,{{CiteTwitter|author=Mod Ash|url=https://twitter.com/JagexAsh/status/793083437976543233|date=31 October 2016|archiveurl=https://archive.ph/vuwtr|archivedate=24 December 2022|quote=[Against what defensive style bonus does the special attack of the darklight/arclight roll against? The dds always uses slash.] Stab.}} and its drain effect only applies to [[successful hit]]s.
+
+''Weaken'' will stack additively upon [[successful hit]]s unlike the [[dragon warhammer]], which stacks multiplicatively. Two successful special attacks thus reduce an opponent's Strength, Attack and Defence by 10% + 2, or 20% + 2 against demonic targets.
+
+==Upgrading==
+Darklight can be upgraded into [[Arclight]] by bringing three [[ancient shard]]s and using either the [[ancient shard]]s or Darklight on the [[Altar (Catacombs of Kourend)|Altar]] in the centre of the [[Catacombs of Kourend]]. Doing so further increases the effectiveness against [[Demon (attribute)|demonic]] monsters and changes the [[attack speed]] from 5 to 4 ticks. Attempting to use ancient shards on Darklight while not being at the altar results in the message {{mes|You require additional power from the catacombs altar to create Arclight.}}.
+
+[[Arclight]] has 1000 charges upon creation and gains an additional 1000 charges for every 3 shards added, and can hold a maximum of 10,000 charges. If all charges are consumed, it will become inactive, with the same stats as Darklight.
+
+75 [[Attack]] is required to wield the [[Arclight]].
+
+==Products==
+{{Uses material list|Darklight}}
+
+==Used in recommended equipment==
+{{Used in recommended equipment|Darklight}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 26 May 2022
+|update = Unranked Group Ironman Mode
+|change = The animation of Darklight's special attack no longer disrupts player movement as badly.
+}}
+{{Subject changes footer}}
+
+==References==
+{{Reflist}}
+
+{{Slash weapons}}{{Attribute_affinities}}
+{{Hall (quest trophies)}}
+{{Shadow of the Storm}}
+[[Category:Weapons with Special attacks]]
+[[Category:Defence reduction]]

@@ -1,0 +1,146 @@
+{{Infobox Item
+|name = Aether rune
+|image = [[File:Aether rune.png]]
+|release = [[14 May]] [[2025]]
+|update = Yama, the Master of Pacts: Out Today
+|members = Yes
+|quest = No
+|tradeable = Yes
+|bankable = Yes
+|equipable = No
+|stackable = Yes
+|noteable = No
+|options = Drop
+|examine = A combined cosmic and soul rune.
+|value = 300
+|weight = 0
+|exchange = Yes
+|id = 30843
+}}
+{{redirect|Aether|item used to create aether runes|aether catalyst}}
+[[File:Aether rune detail.png|130px|left]]
+'''Aether runes''' are [[combination runes]] that count as two separate runes: one [[cosmic rune]] ''and'' one [[soul rune]]. Thus, any spell requiring one cosmic rune, one soul rune, or both will spend only one aether rune.
+
+Aether runes can be used to cast [[Death Charge]], [[Dark Demonbane]], and [[Resurrection spells|summon thralls]] with just four runes (aether, [[blood rune|blood]], [[death rune|death]], and [[fire rune]]s), meaning the [[divine rune pouch]] can hold all runes required for these three spells.
+
+They can be created with level 90 [[Runecraft]] using an [[aether catalyst]].
+
+Compared to using soul and cosmic runes separately, using a single aether rune costs {{Coins|{{GEP|Aether rune|1}} - {{GEP|Soul rune|1}} - {{GEP|Cosmic rune|1}}}} more.
+
+==Runecraft info==
+As the true Soul Altar and [[soul talisman]] are not currently accessible, crafting aether runes require the use of [[Magic Imbue]] to bypass the talisman requirement. As such, players must bring [[pure essence]], [[soul rune]]s, and [[aether catalyst]]s to the [[Cosmic Altar]] (for 20.0 Runecraft experience per rune), and then use the soul runes on the altar.
+
+Any bonuses that increase aether rune output '''will increase''' the input cost of [[aether catalyst]]s. This means that using [[Raiments of the Eye]] or [[scarred extract]]s to increase the yield of aether runes will still require one catalyst per rune crafted. However, using these bonuses will reduce the number of soul runes needed to craft aether runes.
+
+Crafting combination runes has a 50% success rate, which is increased to 100% while wearing a [[binding necklace]]. Should the player choose not to use a binding necklace, failed aether runes will not consume any aether catalysts or scarred extracts, though the soul runes and essences will still be destroyed like any other combination rune.
+
+{{Tabber
+|tab1=Pure essence
+|tab1content=
+{{Recipe
+|skill1 = Runecraft
+|skill1lvl = 90
+|skill1boostable = yes
+|skill1exp = 20
+|members = yes
+|ticks = 1
+|facilities = Cosmic Altar
+|tools = Cosmic tiara, Binding necklace, Magic Imbue
+|mat1 = Pure essence
+|mat2 = Soul rune
+|mat3 = Aether catalyst
+|output1 = Aether rune
+|output1quantitynote = 50% chance of success per essence, or<br/> 100% chance of success when wearing a [[Binding necklace]].
+}}
+|tab2=Daeyalt essence
+|tab2content=
+{{Recipe
+|skill1 = Runecraft
+|skill1lvl = 90
+|skill1boostable = yes
+|skill1exp = 30
+|members = yes
+|ticks = 1
+|facilities = Cosmic Altar
+|tools = Cosmic tiara, Binding necklace, Magic Imbue
+|mat1 = Daeyalt essence
+|mat2 = Soul rune
+|mat3 = Aether catalyst
+|output1 = Aether rune
+|output1quantitynote = 50% chance of success per essence, or<br/> 100% chance of success when wearing a [[Binding necklace]].
+}}
+|tab3=Guardian essence
+|tab3content={{Recipe
+|skill1 = Runecraft
+|skill1lvl = 90
+|skill1boostable = no
+|skill1exp = 20
+|members = yes
+|ticks = 1
+|facilities = Cosmic Altar
+|tools = Binding necklace, Magic Imbue
+|notes = Accessible only in the [[Guardians of the Rift]] minigame.
+|mat1 = Guardian essence
+|mat1cost = no
+|mat2 = Soul rune
+|mat3 = Aether catalyst
+|output1 = Aether rune
+|output1quantitynote = 50% chance of success per essence, or<br/> 100% chance of success when wearing a [[Binding necklace]].
+|output2 = Polycatalytic guardian stone
+|output2cost = no
+|output2quantitynote = Only if successfully crafted a rune.
+}}
+|tab4=Scarred extract
+|tab4content=
+{{Recipe
+|skill1 = Runecraft
+|skill1lvl = 90
+|notes =Started [[Desert Treasure II - The Fallen Empire]]
+|skill1boostable = yes
+|skill1exp = 20
+|members = yes
+|ticks = 1
+|facilities = Cosmic Altar
+|tools = Cosmic tiara, Binding necklace, Magic Imbue
+|mat1 = Pure essence
+|mat2 = Soul rune
+|mat3 = Aether catalyst
+|mat3quantity=61
+|mat4 = Scarred extract
+|mat4cost=24000
+|output1 = Aether rune
+|output1quantity  = 61
+|output1quantitynote = 50% chance of success per essence, or<br/> 100% chance of success when wearing a [[Binding necklace]].
+}}
+}}
+
+{{Aether Rune Spells}}
+
+==Products==
+{{Uses material list|Aether rune}}
+
+==Money making==
+{{Mmgsection|Crafting aether runes|Crafting aether runes using scarred extract}}
+
+==Gallery==
+<gallery mode="packed" heights="250" style="text-align:left">
+Aether rune concepts.jpg|Initial model ideas for the aether rune, by [[Mod West]]; the symbols were based on what appeared when he googled “aether”.
+Aether rune concept dual tone.png|Exploration of a "wheel" motif and use of dual toned variants.
+Aether rune concept initial joke.jpg|Early concept of the aether rune made as a joke.
+</gallery>
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 29 May 2025
+|update = Yama CAs & More!
+|change = [[Scarred extract]]s now work as expected with aether runes when using [[daeyalt essence]].
+}}
+{{Subject changes footer}}
+
+==Trivia==
+* {{wp|Aether (classical element)|Aether}} refers to a hypothetical element which was used to explain the propagation of light and gravity in the vacuum of space. In Greek mythology, {{wp|Aether (mythology)|Aether}} is a primordial god who is a personification of the upper sky; the word itself (αἰθήρ) in Ancient Greek also means "pure, fresh air" or "clear sky".
+* Attempting to create aether runes by using a [[Cosmic rune]] on the [[Soul Altar]] in Arceuus yields the chatbox message: {{Mes|There is a faint resonance, but nothing interesting happens.}}
+* Using an [[Aether catalyst]] on the [[Soul Altar]] in Arceuus yields the chatbox message: {{Mes|The catalyst doesn't react. Maybe it needs some place a bit more out there...}}
+
+{{Runes}}

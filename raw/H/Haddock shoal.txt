@@ -1,0 +1,132 @@
+{{Infobox Scenery
+|name = Haddock shoal
+|image = [[File:Haddock shoal.png|290px]]
+|release = [[19 November]] [[2025]]
+|update = Sailing is OUT TODAY!
+|members = Yes
+|location = Varies
+|options = Rod-fish
+|examine = A shoal of haddock.
+|map = No
+|id = 59735
+|leagueRegion = No
+}}
+'''Haddock shoals''' are a type of fish shoal found out at sea. They can be fished for [[raw haddock]] via [[deep sea trawling]], requiring level 73 [[Fishing]] and granting 128.5 experience per successful catch with a [[trawling net]], or 25.7 if caught with a [[fishing rod]].
+
+Unlike coastal fishing spots, players must use a [[boat]] to reach fish shoals and operate a trawling net within range of it, whilst matching the depth the shoal is currently swimming in. Haddock shoals will only swim at a shallow depth, and as such can be caught with a [[rope trawling net]].
+
+Operating a trawling net is always preferred over rod fishing, as the latter requires the use of one [[fish offcut]] or [[fine fish offcut]] per fish, while the former uses it as optional bait to grant a 20% chance of catching an extra fish during a stop.
+
+Regardless of the route chosen, Haddock shoals always stop for {{ticks|120}} at specific points along their path.
+
+==Locations==
+{{ObjectTableHead}}
+{{ObjectLocLine
+|location = [[Anglerfish's Light]]
+|members = Yes
+|2814,2373
+|leagueRegion = N/A
+}}
+{{ObjectLocLine
+|location = [[Misty Sea]]
+|members = Yes
+|1404,2722
+|leagueRegion = N/A
+}}
+{{ObjectLocLine
+|location = [[The Onyx Crest]]
+|members = Yes
+|2978,2223
+|leagueRegion = N/A
+}}
+{{LocTableBottom}}
+
+==Fishing info==
+{{Fishing info
+|version1 = Deep sea trawling
+|version2 = Fishing rod
+|name = Raw haddock
+|level = 73
+|skill1exp1 = 128.5
+|skill1exp2 = 25.7
+|tool1 = None
+|tool2 = {{plink|Fishing rod}}
+|bait1 = None, but using {{plink|Fish offcuts}} or {{plink|Fine fish offcuts}} can increase catch yield.
+|bait2 = {{plink|Fish offcuts}} or {{plink|Fine fish offcuts}}
+|bucket = No
+}}
+{{DropsTableHead}}
+{{DropsLineSkill|name=Raw haddock|quantity=1|rarity=Always|skill=Fishing|level=73}}
+{{DropsLineSkill|name=Golden haddock|quantity=1|rarity=1/2000|skill=Fishing|level=73}}
+{{DropsLineSkill|name=Angler's paint|quantity=1|rarity=1/18000|raritynotes=<ref group=d>Only when using trawling nets.</ref>|skill=Fishing|level=73}}
+{{DropsTableBottom}}
+
+===Catch chance===
+A roll for a successful catch is performed every 3 ticks (1.8s), indicated by the small amount of [[Sailing]] experience granted whenever this occurs. This can be increased to every 2 ticks (1.2s) by clicking the trawling net every tick. For [[crewmates]], a roll is performed every 5 ticks (3s), giving a flat 4% chance of a successful catch.
+
+If rod fishing, a roll is performed every 5 ticks (3s) - the same as regular fishing.
+
+{{DropLogProject|jagex=yes|success=yes}}
+{{Skilling success chart|label=Haddock catch chance|showbefore=no|xlabel=Fishing Level
+|label1=Trawling net|low1=12|high1=28|req1=73|color1=cyan|image1=Rope trawling net icon.png
+|label2=Fishing rod|low2=7|high2=23|req2=73|color2=saddlebrown|image2=Fishing rod.png
+}}
+
+==Routes==
+===Anglerfish's Light===
+One lap of the Anglerfish's Light route takes 1,303 ticks (13 minutes and 2 seconds). This route stops and passes through [[tiger shark]]s.
+{{Tile markers box|Module:Tile markers/Haddock anglerfish's light.json|showpreview=false}}
+{{Map|mtype=dot|align=left|group=routes|2817,2378|2772,2411|2741,2378|2774,2340|2770,2314|2702,2324|2713,2419|2782,2431|2817,2378|group=routes
+|mtype:line,2713:2420,2720:2434,2732:2443,2760:2443,2771:2433,2783:2431,2798:2423,2812:2409,2823:2387,2817:2378,2803:2376,2791:2406,2782:2411,2772:2411,2756:2411,2742:2398,2741:2378,2748:2365,2760:2361,2761:2345,2767:2340,2775:2340,2787:2336,2793:2321,2804:2313,2804:2308,2800:2305,2788:2305,2770:2314,2745:2312,2730:2324,2702:2324,2684:2333,2682:2348,2688:2356,2705:2364,2713:2380,2713:2420}}
+{{clear}}
+
+===Misty Sea===
+One lap of the Misty Sea route takes 1,687 ticks (16 minutes and 52 seconds). This route passes near [[pygmy kraken]] and [[great white sharks]], but both can be avoided if following the shoal closely.
+{{Tile markers box|Module:Tile markers/Haddock misty sea.json|showpreview=false}}
+{{Map|mtype=dot|align=left|group=routes|1409,2720|1429,2768|1521,2758|1599,2723|1483,2704|1594,2687|1586,2629|1519,2619|1443,2662|1387,2674|1409,2720|group=routes
+|mtype:line,1443:2662,1428:2652,1412:2652,1395:2660,1387:2674,1388:2694,1410:2704,1409:2720,1408:2752,1421:2766,1429:2768,1471:2768,1491:2778,1503:2778,1517:2766,1521:2758,1537:2734,1539:2724,1544:2721,1571:2732,1587:2732,1599:2723,1599:2712,1581:2701,1552:2701,1538:2713,1518:2703,1499:2703,1487:2711,1484:2710,1484:2704,1485:2696,1489:2692,1539:2692,1566:2707,1571:2707,1594:2686,1599:2676,1599:2657,1587:2629,1567:2617,1519:2619,1497:2630,1485:2631,1464:2641,1454:2662,1443:2662}}
+{{clear}}
+
+===The Onyx Crest===
+One lap of the Onyx Crest route takes 1,674 ticks (16 minutes and 44 seconds). The route stops and passes through [[spined kraken]].
+{{Tile markers box|Module:Tile markers/Haddock onyx crest.json|showpreview=false}}
+{{Map|mtype=dot|align=left|group=routes|2974,2222|3022,2306|2951,2313|2974,2365|3040,2351|3097,2304|3086,2257|3097,2214|3059,2199|3005,2204|2974,2222|group=routes
+|mtype:line,3004:2204,3000:2210,2975:2210,2962:2216,2959:2221,2963:2226,2975:2222,3005:2222,3016:2242,3042:2255,3049:2262,3050:2268,3039:2290,3022:2306,3006:2309,2988:2328,2965:2309,2951:2313,2942:2315,2939:2319,2944:2333,2946:2357,2957:2365,2974:2365,2993:2364,3005:2339,3017:2342,3028:2358,3041:2351,3058:2337,3058:2311,3064:2301,3070:2301,3077:2309,3097:2304,3111:2296,3114:2285,3093:2271,3086:2256,3087:2243,3110:2223,3108:2218,3096:2214,3059:2198,3028:2167,3009:2176,3003:2182,3004:2204}}
+{{clear}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 19 November 2025
+|update = Sailing is OUT TODAY!
+|change = The content was released.
+}}
+{{Subject changes
+|prerelease = yes
+|date = 5 November 2025
+|update = Sailing Technical Pre-Release
+|change = The content was added to the game but inaccessible.
+}}
+{{Subject changes
+|date = 3 July 2025
+|update = Introducing a New Renderer for the Official Client!
+|change = Removed from the beta cache with the end of the [[June 2025 Sailing Alpha|Sailing Beta]].
+}}
+{{Subject changes
+|date = 26 June 2025
+|update = Sailing Beta - Available Now On Desktop or Mobile
+|change = Added to the beta cache during the Sailing Beta. The name was updated from ''Haddock Shoal'' to ''Haddock shoal''.
+}}
+{{Subject changes
+|date = 26 March 2025
+|update = Poll 83 QoL Changes
+|change = Removed from the beta cache with the end of the [[March 2025 Sailing Alpha|Sailing Alpha]].
+}}
+{{Subject changes
+|date = 20 March 2025
+|update = Sailing Alpha Live Now!
+|change = Added to the beta cache during the Sailing Alpha with the name ''Haddock Shoal''.
+}}
+{{Subject changes footer}}
+
+{{Deep sea fishing}}

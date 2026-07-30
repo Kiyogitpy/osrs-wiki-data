@@ -1,0 +1,103 @@
+{{External|rs|rsc}}
+{{Infobox NPC
+|name = Obli
+|image = [[File:Obli.png|120px]]
+|release = [[27 January]] [[2003]]
+|update = Shilo Village Quest online
+|members = Yes
+|race = [[Human]]
+|location = [[Shilo Village (location)|Shilo Village]]
+|shop = [[Obli's General Store.]]
+|gender = Male
+|options = Talk-to, Trade
+|examine = An intelligent-looking shop owner.
+|map = {{Map|name=Obli|2825,2959|mtype=pin}}
+|id = 5362
+|leagueRegion = Karamja
+}}
+[[File:Obli chathead.png|left]]
+'''Obli''' runs [[Obli's General Store]] in [[Shilo Village (location)|Shilo Village]]. His shop does not have the normal stock of a [[general store]], but rather has the same items available for purchase as [[Jiminua's Jungle Store]] in [[Tai Bwo Wannai]]. The price of items in the store change if the player wears [[Karamja gloves]].
+
+==Dialogue==
+{{hastranscript|NPC}}
+
+==Stock==
+<tabber>
+Default=
+{{StoreTableHead|sellmultiplier=1500|buymultiplier=500|delta=20|bucket=No}}
+{{StoreLine|name=Tinderbox|stock=2|restock=500}}
+{{StoreLine|name=Vial|stock=10|restock=500}}
+{{StoreLine|name=Empty vial pack|stock=100|restock=50|gemw=no}}
+{{StoreLine|name=Pestle and mortar|stock=3|restock=500}}
+{{StoreLine|name=Pot|stock=3|restock=500}}
+{{StoreLine|name=Bronze axe|stock=3|restock=500}}
+{{StoreLine|name=Bronze pickaxe|stock=2|restock=500}}
+{{StoreLine|name=Iron axe|stock=5|restock=700}}
+{{StoreLine|name=Leather body|stock=12|restock=500}}
+{{StoreLine|name=Leather gloves|stock=10|restock=500}}
+{{StoreLine|name=Leather boots|stock=10|restock=500}}
+{{StoreLine|name=Cooked meat|stock=2|restock=500}}
+{{StoreLine|name=Bread|stock=10|restock=500}}
+{{StoreLine|name=Bronze bar|stock=10|restock=500}}
+{{StoreLine|name=Spade|stock=10|restock=500}}
+{{StoreLine|name=Candle|stock=10|restock=500}}
+{{StoreLine|name=Unlit torch|stock=10|restock=500}}
+{{StoreLine|name=Chisel|stock=10|restock=500}}
+{{StoreLine|name=Hammer|stock=10|restock=500}}
+{{StoreLine|name=Papyrus|stock=50|restock=200}}
+{{StoreLine|name=Charcoal|stock=50|restock=200}}
+{{StoreLine|name=Vial of water|stock=50|restock=200}}
+{{StoreLine|name=Water-filled vial pack|stock=50|restock=50|gemw=no}}
+{{StoreLine|name=Machete|stock=50|restock=200}}
+{{StoreLine|name=Rope|stock=10|restock=200}}
+{{StoreTableBottom}}
+|-|
+Karamja gloves=
+{{StoreTableHead|sellmultiplier=1300|buymultiplier=600|delta=20|bucket=No}}
+{{StoreLine|name=Tinderbox|stock=2|restock=500}}
+{{StoreLine|name=Vial|stock=10|restock=500}}
+{{StoreLine|name=Empty vial pack|stock=100|restock=50|gemw=no}}
+{{StoreLine|name=Pestle and mortar|stock=3|restock=500}}
+{{StoreLine|name=Pot|stock=3|restock=500}}
+{{StoreLine|name=Bronze axe|stock=3|restock=500}}
+{{StoreLine|name=Bronze pickaxe|stock=2|restock=500}}
+{{StoreLine|name=Iron axe|stock=5|restock=700}}
+{{StoreLine|name=Leather body|stock=12|restock=500}}
+{{StoreLine|name=Leather gloves|stock=10|restock=500}}
+{{StoreLine|name=Leather boots|stock=10|restock=500}}
+{{StoreLine|name=Cooked meat|stock=2|restock=500}}
+{{StoreLine|name=Bread|stock=10|restock=500}}
+{{StoreLine|name=Bronze bar|stock=10|restock=500}}
+{{StoreLine|name=Spade|stock=10|restock=500}}
+{{StoreLine|name=Candle|stock=10|restock=500}}
+{{StoreLine|name=Unlit torch|stock=10|restock=500}}
+{{StoreLine|name=Chisel|stock=10|restock=500}}
+{{StoreLine|name=Hammer|stock=10|restock=500}}
+{{StoreLine|name=Papyrus|stock=50|restock=200}}
+{{StoreLine|name=Charcoal|stock=50|restock=200}}
+{{StoreLine|name=Vial of water|stock=50|restock=200}}
+{{StoreLine|name=Water-filled vial pack|stock=50|restock=50|gemw=no}}
+{{StoreLine|name=Machete|stock=50|restock=200}}
+{{StoreLine|name=Rope|stock=10|restock=200}}
+{{StoreTableBottom}}
+</tabber>
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 26 July 2005
+|update = The Forgettable Tale...
+|change = The NPC's examine was changed from "''An intelligent looking shop owner.''" to "''An intelligent-looking shop owner.''"
+}}
+{{Subject changes footer}}
+
+===Gallery (historical)===
+{|style="text-align: center" cellpadding="15"
+|[[File:Obli chathead (beta).png|center]]
+|[[File:Obli chathead.png|center]]
+|-
+|RuneScape 2<br/>Beta
+|29 March 2004 –<br/>present
+|}
+
+{{Shilo Village (location)}}

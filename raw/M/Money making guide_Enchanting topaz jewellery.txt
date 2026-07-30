@@ -1,0 +1,52 @@
+{{#switch:{{Max|{{GEP|Efaritay's aid}} - {{GEP|Topaz ring}} - {{GEP|Cosmic rune}}|{{GEP|Necklace of faith}} - {{GEP|Topaz necklace}} - {{GEP|Cosmic rune}}|{{GEP|Bracelet of slaughter}} - {{GEP|Topaz bracelet}} - {{GEP|Cosmic rune}}|{{GEP|Burning amulet(5)}} - {{GEP|Topaz amulet}} - {{GEP|Cosmic rune}}}}<!--
+-->|{{#expr:{{GEP|Efaritay's aid}} - {{GEP|Topaz ring}} - {{GEP|Cosmic rune}}}} = {{#vardefine:input|Topaz ring}}{{#vardefine:output|Efaritay's aid}}<!--
+-->|{{#expr:{{GEP|Necklace of faith}} - {{GEP|Topaz necklace}} - {{GEP|Cosmic rune}}}} = {{#vardefine:input|Topaz necklace}}{{#vardefine:output|Necklace of faith}}<!--
+-->|{{#expr:{{GEP|Bracelet of slaughter}} - {{GEP|Topaz bracelet}} - {{GEP|Cosmic rune}}}} = {{#vardefine:input|Topaz bracelet}}{{#vardefine:output|Bracelet of slaughter}}<!--
+-->|{{#expr:{{GEP|Burning amulet(5)}} - {{GEP|Topaz amulet}} - {{GEP|Cosmic rune}}}} = {{#vardefine:input|Topaz amulet}}{{#vardefine:output|Burning amulet(5)}}<!--
+-->}}<!--
+-->
+{{MMGWarning|Very low trade volume for Efaritay's aid and Necklace of faith, Topaz bracelet GE price is inaccurate}}
+{{Mmgtable
+|Activity =  Enchanting Topaz jewellery
+|Category = Skilling
+|Quest = None
+|Image = [[File:Lvl-3 Enchant.png]] + [[File:{{#var:input}}.png]] = [[File:{{#var:output}}.png]]
+|Skill = {{SCP|Magic|49}}
+|Item =
+* [[Staff of fire]]
+* [[{{#var:input}}]]s
+* [[Cosmic runes]]
+|isperkill = Yes
+|kph = 1600
+|kph name = Casts per hour
+|Experience1 = Magic
+|Experience1num = 59
+|Input1 = {{#var:input}}
+|Input1num = 1
+|Input2 = Cosmic rune
+|Input2num = 1
+|Output1 = {{#var:output}}
+|Output1num = 1
+|Location = [[Grand Exchange]] or [[bank]]
+|Members = Yes
+|SkillCategory = Magic
+|Intensity = Moderate
+|Details = '''Note:''' This method assumes you are manually casting the enchant spell, for a maximum of about 1900 casts per hour. Auto-casting will be approximately 800 casts per hour.
+
+If not using a [[Staff of fire]], alternative [[elemental staves]] or [[Fire runes]] themselves are required to cast [[Lvl-3 Enchant]], though using five Fire runes per cast will cost an additional {{Coins|{{GEP|Fire rune|5}}}} which you would need to account for in your profit.
+
+These are all of the items considered for this money making guide, their potential profit per item and the profit if you were to [[High Level Alchemy|high alch]] them:
+}}
+{| class="wikitable"
+!colspan=2|Item!!Profit!![[File:High Level Alchemy.png]][[High Level Alchemy|HA]] Profit
+|-
+|{{plinkt|Efaritay's aid}}||{{Coins|{{GEP|Efaritay's aid}} - {{GEP|Topaz ring}} - {{GEP|Cosmic rune}}}}||{{Coins|{{HA|Efaritay's aid}}-{{GEP|Topaz ring}}-{{GEP|Cosmic rune}}-{{GEP|Nature rune}}}}
+|-
+|{{plinkt|Necklace of faith}}||{{Coins|{{GEP|Necklace of faith}} - {{GEP|Topaz necklace}} - {{GEP|Cosmic rune}}}}||{{Coins|{{HA|Necklace of faith}}-{{GEP|Topaz necklace}}-{{GEP|Cosmic rune}}-{{GEP|Nature rune}}}}
+|-
+|{{plinkt|Bracelet of slaughter}}||{{Coins|{{GEP|Bracelet of slaughter}} - {{GEP|Topaz bracelet}} - {{GEP|Cosmic rune}}}}||{{Coins|{{HA|Bracelet of slaughter}}-{{GEP|Topaz bracelet}}-{{GEP|Cosmic rune}}-{{GEP|Nature rune}}}}
+|-
+|{{plinkt|Burning amulet(5)}}||{{Coins|{{GEP|Burning amulet(5)}} - {{GEP|Topaz amulet}} - {{GEP|Cosmic rune}}}}||{{Coins|{{HA|Burning amulet(5)}}-{{GEP|Topaz amulet}}-{{GEP|Cosmic rune}}-{{GEP|Nature rune}}}}
+|}
+
+{{Money making}}

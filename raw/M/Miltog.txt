@@ -1,0 +1,48 @@
+{{External|rs}}
+{{Infobox NPC
+|name = Miltog
+|image = [[File:Miltog.png|160px]]
+|release = [[20 March]] [[2007]]
+|update = Dorgesh-Kaan
+|members = Yes
+|race = [[Dorgeshuun]]
+|location = [[Dorgesh-Kaan]]
+|shop = [[Miltog's Lamps]]
+|gender = Female
+|options = Talk-to, Trade
+|examine = Sells lamps to light your way in dark caves.
+|map = {{Map|name=Miltog|x=2721|y=5322|zoom=2|mapID=5|r=4|mtype=square}}
+|id = 2297
+|leagueRegion = Misthalin
+}}
+[[File:Miltog chathead.png|left]]
+'''Miltog''' is the lamp merchant in [[Dorgesh-Kaan]] who runs [[Miltog's Lamps]]. There is also a [[lamp still]] next to her shop. The shop is right next to the Market stall, marked on the map with the [[general store]] icon. In the main stock she sells [[torch]]es, [[mining helmet]]s and [[tinderbox]]es.
+
+==Stock==
+{{StoreTableHead|sellmultiplier=1500|buymultiplier=400|delta=30|bucket=No}}
+{{StoreLine|name=Unlit torch|stock=15|restock=100}}
+{{StoreLine|name=Empty oil lamp|stock=4|restock=100}}
+{{StoreLine|name=Empty oil lantern|stock=2|restock=100}}
+{{StoreLine|name=Bullseye lantern (empty)|stock=1|restock=100}}
+{{StoreLine|name=Mining helmet|stock=1|restock=100}}
+{{StoreLine|name=Tinderbox|stock=10|restock=100}}
+{{StoreLine|name=Light orb|stock=0|restock=100}}
+{{StoreLine|name=Oil lamp|stock=0|restock=100}}
+{{StoreLine|name=Oil lantern|stock=0|restock=100}}
+{{StoreLine|name=Bullseye lantern|stock=0|restock=100}}
+{{StoreTableBottom}}
+
+==Dialogue==
+{{Hastranscript|npc}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 27 March 2007
+|update = What Lies Below
+|change = Miltog's shop has been expanded to allow players to sell a variety of fueled lamps to her.
+}}
+{{Subject changes footer}}
+
+{{Dorgesh-Kaan}}
+[[Category:Dorgeshuun]]

@@ -1,0 +1,201 @@
+{{Infobox Item
+|name = Eldritch nightmare staff
+|image = [[File:Eldritch nightmare staff.png]]
+|release = [[6 February]] [[2020]]
+|update = The Nightmare of Ashihama
+|members = Yes
+|quest = No
+|tradeable = No
+|equipable = Yes
+|stackable = No
+|noteable = No
+|options = Wield, Dismantle, Drop
+|examine = An ancient staff corrupted by darkness. An eldritch orb has been added to it.
+|value = 4600000
+|weight = 1.600
+|id = 24425
+|leagueRegion = Morytania
+}}
+[[File:Eldritch nightmare staff detail.png|left|150px]]
+The '''eldritch nightmare staff''' is a one-handed [[Staves|staff]] that is created by attaching an [[eldritch orb]] to the [[nightmare staff]] granting it a prayer restoring [[Eldritch nightmare staff#Special attack|special attack]]. Requiring level 82 [[Magic]] and 50 [[Hitpoints]] to wield, it can autocast offensive [[standard spells]] as well as [[Ancient Magicks]]. Like the [[Nightmare staff]] it gives a 15% bonus in [[magic damage]]. The upgraded staff is untradeable, but it can be reverted to its tradeable components at any time. If lost on death in the [[Wilderness]], the killer will receive the staff and the orb.
+
+==Combat stats==
+{{Infobox Bonuses
+|astab = 0
+|aslash = 0
+|acrush = 0
+|amagic = +16
+|arange = 0
+|dstab = 0
+|dslash = 0
+|dcrush = 0
+|dmagic = +14
+|drange = 0
+|str = +0
+|rstr = 0
+|mdmg = +15
+|prayer = 0
+|slot = weapon
+|speed = 5
+|attackrange = staff
+|combatstyle = Staff
+|image = [[File:Eldritch nightmare staff equipped male.png|200px]]
+|altimage = [[File:Eldritch nightmare staff equipped female.png|200px]]
+}}
+{{CombatStyles|Staff|speed=5|attackrange=staff}}
+{{Autocasting|standard=yes|arceuus=no|ancient=yes}}
+
+==Special attack==
+[[File:Invocate.gif|thumb|250px|A player performing the eldritch nightmare staff's special attack, ''Invocate''.]]
+The eldritch nightmare staff has a [[special attack]], ''Invocate'', that consumes 55% of the player's special attack energy to hit the target for a high amount of magic damage, also restoring the caster's [[prayer points]] by 50% of the damage dealt. ''Invocate'' can boost the caster's prayer points above their natural prayer level, up to a maximum of 120.  
+
+The Prayer restoration from ''Invocate'' is calculated from the potential damage of a hit before some types of damage immunities are applied. This can allow it to restore prayer even if a monster appears to take zero damage. For example, [[Kurask|kurasks]] can only be harmed by leaf-bladed weaponry, [[Broad bolt|broad bolts]], or the [[Magic Dart]] spell, but if ''Invocate'' would have otherwise hit a 40 before immunity, the restoration effect still takes place for 20 prayer points. This mechanic also applies if the target has less total health than the potential damage of the attack. If a target with only 2 hitpoints remaining is struck with an ''Invocate'' that would have dealt 60 damage, the attacker will still have 30 prayer points restored. 
+
+===Utility===
+Players often use the Eldritch nightmare staff's special attack as a supplement, or replacement for prayer supplies on an extended trip. This can be done with the staff as a primary weapon, or swapping to it when special attack energy is available.  It can be particularly cost saving on slayer tasks that require protection prayers. Because ''Invocate'' must successfully hit a target to restore prayer points, quickly turning on accuracy boosts like [[Mystic Might]] or [[Augury]] before casting the special attack becomes a strategy that pays for itself in prayer restoration. 
+
+Special attack energy naturally recharges at the rate of 10% every 30 seconds,  allowing one restoration from the Eldritch nightmare staff every 180 seconds ''(3 minutes)'' of recharge. The [[Lightbearer]] ring doubles natural energy regeneration speed, reducing it to 90 seconds ''(1.5 minutes)'' of recharge between special attacks. Players with a sufficiently high prayer bonus and [[Lightbearer]], can easily use ''Invocate'' to sustain [[Protection prayers|protect-from]] prayers without potions, indefinitely. 
+
+This staff is a popular choice to use at the [[Inferno]] to conserve supplies. Combined with the [[Lightbearer]] and [[divine rune pouch]], it is considered highly inventory efficient compared to other potential weapons. While its special attack allows for very effective prayer restoration, players seeking similar methods of health restoration should consider the [[Saradomin godsword]] or [[Toxic blowpipe]]. 
+
+During the fight against [[The Nightmare]], ''Invocate'' inflicts double damage upon the totems, potentially restoring very large amounts of prayer points all at once.
+
+===Max hit===
+When calculating the max hit, ''Invocate'' acts like a standard magic spell. The spell has an internal max hit, which is calculated first based on a player's visible [[magic]] level, and rounded down; Then all [[magic damage]] gear, including the +15% from the staff itself, is calculated separately. Because the staff has a magic damage bonus, the max hit seen in-game will always be higher than the spell's internal max hit. 
+
+''Invocate''{{'}}s base damage stops scaling at a visible player magic level of 97. This means that boosting your magic above this level will not increase the internal ceiling of 44 damage. However ''Invocate''{{'}}s damage will still be increased through additional magic damage gear, or items like the [[Slayer helmet (i)]] when on a [[slayer task]].
+
+The max hit varies with visible Magic level according to the formula below. 
+
+<math>\begin{align}
+\text{Spell Max Hit} &= \min\left\{ \left\lfloor\ 44 * \frac{\text{Magic Level}}{99} + 1 \right\rfloor\ , 44 \right\} \\
+\text{Staff Max Hit} &= \left\lfloor\ \text{Spell Max Hit} * 1.15 \right\rfloor\ \\
+\end{align}</math>
+{| class="wikitable mw-collapsible" style="text-align:center; white-space:nowrap;"
+|-
+! rowspan="2" |{{SCP|Magic|link=yes}} levels
+! colspan="2" |Maximum hit
+|-
+!Base spell
+!With staff magic damage
+|-
+|82-83||37||42
+|-
+|84-85||38||43
+|-
+|86-87||39||44
+|-
+|88-89||40||46
+|-
+|90-92||41||47
+|-
+|93-94||42||48
+|-
+|95-96||43||49
+|-
+|97-99+||44||50
+|}
+{| class="wikitable mw-collapsible" style="text-align:center; white-space:nowrap;"
+|-
+! rowspan="2" |{{SCP|Magic|link=yes}} levels
+! colspan="3" |Maximum hit
+|-
+!Situation
+!Gear
+!Max hit
+|-
+| rowspan="5" |97-99+||Staff only||{{plinkp|Eldritch nightmare staff}}||50
+|-
+|[[Best in slot]]
+|{{plinkp|Eldritch nightmare staff}}+{{plinkp|Elidinis' ward (f)}}+{{plinkp|Occult necklace}}+{{plinkp|Confliction gauntlets}}+{{plinkp|Magus ring}}+{{plinkp|God capes#Imbuing|pic=Imbued saradomin cape}}+{{plinkp|Ancestral hat}}+{{plinkp|Ancestral robe top}}+{{plinkp|Ancestral robe bottom}}+{{plinkp|Avernic treads (max)}}+{{plinkp|Augury}}
+|66
+|-
+|[[Undead]]
+|{{plinkp|Eldritch nightmare staff}}+{{plinkp|Elidinis' ward (f)}}+{{plinkp|Salve amulet(ei)}}+{{plinkp|Confliction gauntlets}}+{{plinkp|Magus ring}}+{{plinkp|God capes#Imbuing|pic=Imbued saradomin cape}}+{{plinkp|Ancestral hat}}+{{plinkp|Ancestral robe top}}+{{plinkp|Ancestral robe bottom}}+{{plinkp|Avernic treads (max)}}+{{plinkp|Augury}}
+|73
+|-
+|[[Slayer task]]
+|{{plinkp|Eldritch nightmare staff}}+{{plinkp|Elidinis' ward (f)}}+{{plinkp|Occult necklace}}+{{plinkp|Confliction gauntlets}}+{{plinkp|Magus ring}}+{{plinkp|God capes#Imbuing|pic=Imbued saradomin cape}}+{{plinkp|Slayer helmet (i)}}+{{plinkp|Ancestral robe top}}+{{plinkp|Ancestral robe bottom}}+{{plinkp|Avernic treads (max)}}+{{plinkp|Augury}}
+|74
+|-
+|[[Castle Wars]]
+|{{plinkp|Castle wars bracelet}}+{{plinkp|Eldritch nightmare staff}}+{{plinkp|Elidinis' ward (f)}}+{{plinkp|Occult necklace}}+{{plinkp|Confliction gauntlets}}+{{plinkp|Magus ring}}+{{plinkp|Ancestral robe top}}+{{plinkp|Ancestral robe bottom}}+{{plinkp|Avernic treads (max)}}+{{plinkp|Augury}}
+|76
+|}
+
+===Other notes===
+''Invocate'' grants the player 10 magic experience when cast, and an additional 2 experience per damage dealt. 
+
+The special attack will only damage enemies with flying type immunities, like [[Aviansie]] if an autocast spell has been selected. Having a melee attack style selected will return the message "The Aviansie is flying too high for you to attack using melee."
+
+Unlike the [[ancient mace]]'s special attack, using it against a [[combat dummy]] in a [[player-owned house]] [[Combat Room|combat room]] '''will not''' result in any prayer points restored.
+
+==Creation==
+{{Recipe
+|members = Yes
+|ticks = 
+|mat1 = Nightmare staff
+|mat2 = Eldritch orb
+|output1 = Eldritch nightmare staff
+|output1cost = No
+}}
+
+==Used in recommended equipment==
+{{Used in recommended equipment|Eldritch nightmare staff}}
+
+==Comparison between other magic weapons==
+{{Magic weapons comparison}}
+
+==Transcript==
+{{hastranscript|transclude=yes}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 11 May 2022
+|update = Equipment Rebalance Tier Changes & Poll 76
+|change = The eldritch Nightmare staff now requires level 82 Magic to wield instead of level 75 Magic.
+}}
+{{Subject changes
+|date = 11 November 2020
+|update = The Nightmare and Chambers of Xeric QoL
+|poll = Old School Content Poll 73: The :Joy: of Polls
+|change = The special attack energy cost was reduced from 75% to 55%.
+}}
+{{Subject changes
+|date = 2 September 2020
+|update = Costume Room Rework
+|change = The special attack of the Eldritch nightmare staff will no longer drag players to their opponents if they do not have a spell selected to autocast.
+}}
+{{Subject changes
+|prerelease = yes
+|page = Eldritch nightmare staff (beta)
+|date = 5 December 2019
+|update = Game Improvements and Nightmare Beta Changes
+|change = 
+*The staff now has an additional requirement of 50 [[Hitpoints]] to wield.
+*Invocate's animation was updated; the wielder now uses a unique attack animation, rather than the attack animation used when casting [[Ancient Magicks]].
+*The idle animation when wielding the staff has been changed, with the chain now slightly swinging about.
+}}
+{{Subject changes
+|date = 29 November 2019
+|type = hotfix
+|change = <nowiki/>The following changes were made:
+*The base damage for Invocate now scales based on the player's Magic level rather than a flat 44 base damage.
+*Invocate now hits two ticks after it is cast. To accommodate this change, Invocate's animation was updated to no longer have a projectile; previously, it used the projectile animation of [[Vorkath]]'s magic attack.
+*Players can no longer use Invocate to boost their prayer points via a [[combat dummy]].
+*The amount of prayer points boosted now caps at 120 prayer points rather than at 155, the highest amount possible.
+}}
+{{Subject changes
+|beta = The Nightmare of Ashihama: Rewards Beta
+|daterange = 28 November - 11 December 2019
+|change = First present in The Nightmare of Ashihama: Rewards Beta.
+}}
+{{Subject changes footer}}
+
+{{Magic weapons}}
+{{The Nightmare}}
+
+[[Category:Weapons with Special attacks]]
+[[Category:Temporary skill boost]]
+[[Category:Prayer boosting items]]

@@ -1,0 +1,39 @@
+{{External|rs}}
+{{Infobox Scenery
+|name = Floor spikes
+|image = [[File:Brimhaven Agility Arena - Floor spikes.png|300px]]
+|release = [[27 July]] [[2004]]
+|update = Agility, Potions and Parties!
+|members = Yes
+|location = [[Brimhaven Agility Arena]]
+|options = None
+|examine = Makes human colanders.
+|map = {{Map|2761,9574|2761,9573|2799,9568|2800,9568|2772,9552|2772,9551|plane=3|mapID=-1|mtype=pin}}
+|id = 3582
+}}
+The '''floor spikes''' are an [[Agility]] obstacle found within the [[Brimhaven Agility Arena]]. Failing to jump across the spikes successfully will cause the player to take damage. Players will no longer fail this obstacle at level 50 [[Agility]].
+
+The amount of damage is based on the player's current health, according to the formula below:{{CiteTwitter|author=Mod Ash|url=https://twitter.com/JagexAsh/status/707860724291411969|date=10 March 2016|archiveurl=https://web.archive.org/web/20200430184728/https://twitter.com/JagexAsh/status/707860724291411969|archivedate=30 April 2020|quote=[(...) while on the subject whats the math behind the damage the obstacles deal? it seems to decrease w/ hp] ((HP * 5) / 100) + 2}}
+
+<math>\left\lfloor \frac{ \text{Hitpoints} \cdot 5}{100} \right\rfloor + 2</math>
+
+An unusual property of floor spikes is that clicking outside the agility arena can cause a character to route over the spikes. Careful positioning of the camera can allow a player to click in the same spot repeatedly to continuously jump over the spikes, to gain very low-attention Agility experience.
+
+==Agility info==
+{{Agility info
+|name = Floor spikes
+|version1 = Standard
+|version2 = Karamja gloves
+|level = 20
+|xp1 = 24
+|xp2 = 26.4
+|course = [[Brimhaven Agility Arena]]
+|type = Obstacle
+}}
+
+==References==
+{{Reflist}}
+
+{{Brimhaven Agility Arena}}
+{{Agility course obstacles}}
+[[Category:Needs skilling success chart]]

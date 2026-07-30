@@ -1,0 +1,100 @@
+{{Infobox NPC
+|name = Stymphike
+|image = [[File:Stymphike.png|250x250px]]
+|release = [[30 June]] [[2026]]
+|update = The Blood Moon Rises - Out Today!
+|level =
+|members = Yes
+|location = [[Vampyrium]]
+|examine = I wish I had a tree named after me. 
+|map = No
+|id = 15747
+|leagueRegion = Morytania
+}}
+[[File:Stymphike icon.png|left]]
+'''Stymphikes''' are a [[Hunter]] bird that require 82 Hunter to catch, granting 1,350 Hunter [[experience]]. They are located in [[Vampyrium]], requiring completion of [[The Blood Moon Rises]] to access. 
+
+In order to catch stymphikes, player must have either [[makeshift spear]]s or [[hunter's spear]]s equipped or in their inventory. They must also have some [[letvek]], to bait the tree.
+
+==Hunter info==
+{{Hunter info
+|name = Stymphike
+|level = 82
+|xp = 1350
+|trap = [[Stymphike tree]] 
+|retaliation = No
+}}
+
+{{DropsTableHead}}
+{{DropsLineSkill|skill=hunter|name=Bones|quantity=1|rarity=Always}}
+{{DropsLineSkill|skill=hunter|name=Stymphike feather|quantity=15|rarity=Always}}
+{{DropsLineSkill|skill=hunter|name=Stymphike carcass|quantity=1|rarity=Always}}
+{{DropsTableBottom}}
+
+== Strategy ==
+[[File:Stymphike success.png|thumb|A player successfully hunting a stymphike.]]
+[[File:Stymphike stalemate.png|thumb|The stymphike spotting a player.]]
+Starting at 82 Hunter, stymphikes become a low-effort way to train the skill, with players only needing to click 3 times every 45 seconds.
+
+* First, click on the [[stymphike tree]]s to bait it with 1-3 [[letvek]]. While only one letvek is needed to bait the tree, multiple will often be used, indicated by the messages {{mes|An additional letvek scurries out of your pack as you pull one out to bait the tree.}} if two are used, or {{mes|A few letvek scurry out of your pack as you pull one out to bait the tree.}} if three are used.
+* Immediately after baiting the tree, click on the nearby bush to hide in it. You must click on the bush to hide, or the stymphike will not spawn. While hiding in the bushes, the player will periodically make luring calls for the stymphike, granting 125 experience each time.
+** Players will lure a total of three times before the stymphike spawns, assuming they click the bush immediately after baiting the tree.
+* After roughly 65 [[game ticks]] (39 seconds) a stymphike will appear. The player can either click on the stymphike to spear it, or wait for the character to peek out from the bush and spear it automatically.
+** Stymphikes have 10 hitpoints; if you alert the stymphike, you will fail to one-shot it, and only 6 damage will be dealt, giving two-thirds of the full experience (891) instead. If the stymphike notices a player, it will turn towards it, and a '''{{Mes|!|colour=#ff676e}}''' will appear above its head.
+* As soon as the experience drop appears, click on the tree to bait it, then click on the bush again to hide in it. Players who are "AFK-ing" can turn on sound effects to wait for a scratching sound to switch back to the game window.
+** Where the feathers drop depends on the player's location; if the stymphike's death animation completes before the player clicks out from the bush, the feathers will drop one tile diagonally to the '''south-east'''. If the player clicks "bait" on the tree before the death animation completes, the loot will drop on the tile with the purple shrub, '''underneath the player'''.
+
+=== Rates ===
+With no missed spears, players can theoretically kill 83 stymphikes an hour while collecting feathers, peeking out 3 times before each bird appears. This results in a theoretical maximum of 1,245 feathers an hour, and 143,175 experience.
+{| class="wikitable"
+|+Rates{{Fact|Rates needed for higher levels}}
+!Level
+!Experience
+!Feathers
+|-
+|82
+|120k
+|510
+|-
+|85
+|130k
+|1,000
+|-
+|86
+|140k
+|1,080
+|-
+|99
+|143k
+|1,245
+|}
+
+==Gallery==
+<gallery mode="packed" heights="200" style="text-align:left">
+Stymphike tree concept art.png|Concept art of stymphikes and stymphike trees, by [[Mod Grub]].
+Vampyrium - skilling NPCs concept art.png|Concept art of stymphikes (alongside other Vampyrium skilling creatures), by [[Mod Jerv]].
+</gallery>
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 15 July 2026
+|update = The Blood Moon Rises & Bank Tags Tweaks
+|change = The [[horn of plenty]]'s double catch effect now works correctly when hunting stymphikes.
+}}
+{{Subject changes
+|date = 8 July 2026
+|update = The Blood Moon Rises Tweaks & Fixes
+|change = The amount of feathers dropped has been increased from 5 to 15.
+}}
+{{Subject changes footer}}
+
+==Trivia==
+* Stymphikes are said to impale their prey on the spiked branches of stymphike trees. This is the behaviour of real life {{WP|shrike}}s, which they are likely named after.
+* Upon release it was possible to shoot and get the 1,350 experience drop twice by manually clicking to attack the bird after shooting the first shot. This was hotfixed the next day.
+* Multiple pieces of pre-release concept art refer to the birds as ''Strymphikes'' rather than Stymphikes.
+
+{{Vampyrium}}
+{{Hunter creatures}}
+
+[[Category:Birds]]

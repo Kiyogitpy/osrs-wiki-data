@@ -1,0 +1,85 @@
+{{External|rs}}
+{{Infobox Item
+|version1 = Full
+|version2 = Half
+|name1 = Fish pie
+|name2 = Half a fish pie
+|image1 = [[File:Fish pie.png]]
+|image2 = [[File:Half a fish pie.png]]
+|release = [[20 February]] [[2006]]
+|update = Updates, updates and more updates...
+|members = Yes
+|quest = No
+|tradeable = Yes
+|placeholder = Yes
+|equipable = No
+|stackable = No
+|noteable = Yes
+|options = Eat, Drop
+|examine = Bounty of the sea.
+|value1 = 100
+|value2 = 50
+|weight = 0.001
+|exchange1 = Yes
+|exchange2 = No
+|id1 = 7188
+|id2 = 7190
+}}
+{{Synced switch
+|version1 = [[File:Fish pie detail.png|left|180px]]
+|version2 = [[File:Half a fish pie detail.png|left|180px]]
+}}
+'''Fish pie''' is a type of [[pie]] that contains [[trout]], [[cod]] and a [[potato]]. A fish pie restores 12 [[hitpoints]] in total with 2 bites each healing for 6. It also [[Temporary skill boost|temporarily boosts]] [[Fishing]] by 3, less than the 5 given by the [[admiral pie]]. A pie dish will remain after both bites are consumed. It can be obtained by baking a [[raw fish pie]] on a [[cooking range]], requiring level 47 [[Cooking]] and granting 164 experience when successful. When cooking there is a chance to fail, resulting in [[burnt pie]]. The [[burn rate]] decreases as the player's [[Cooking]] level increases, and it will stop burning entirely at Cooking level 74. Alternatively, casting the [[Bake Pie]] spell from the [[lunar spellbook]] will always create a pie without burning it.
+
+Fish pie is a possible task from [[Romily Weaklax]] in the [[Cooks' Guild]].
+
+==Creation==
+{{Recipe
+|skill1 = Cooking
+|skill1lvl = 47
+|skill1boostable = Yes
+|skill1exp = 164
+|members = Yes
+|ticks = 1
+|ticksnote = The ticks increase to 4 when using the Make-X functionality.
+|facilities = Cooking range
+|mat1 = Raw fish pie
+|output1 = Fish pie
+}}
+
+{{Instructions
+|step1 = Use a [[pastry dough]] on a [[pie dish]] to make a [[pie shell]]
+|step2 = Use a [[trout]] on the pie shell to make a [[part fish pie (trout)]]
+|step3 = Use a [[cod]] on the part fish pie (trout) to make a [[part fish pie (cod)]]
+|step4 = Use a [[potato]] on the part fish pie (cod) to make a [[raw fish pie]]
+|step5 = Cook the raw fish pie on a [[range]] to finish a fish pie
+}}
+
+===Cooking chance===
+{{Skilling success chart|label=Fish pie cooking chance
+|label1=Range|low1=38|high1=332|req1=47|color1=saddlebrown|image1=Fish pie.png
+|label2=Hosidius +5%|low2=50|high2=344|req2=47|color2=red|image2=Fish pie.png
+|label3=Hosidius +10%|low3=63|high3=357|req3=79|color3=blue|image3=Fish pie.png
+}}
+
+==Item sources==
+{{Drop sources|Fish pie}}
+
+===Shop locations===
+{{Store locations list|Fish pie}}
+
+==Trivia==
+* Eating a fish pie results in less healing than eating its ingredients separately. Eating a trout (7 hitpoints), cod (7 hitpoints), and raw potato (1 hitpoint) heals a total of 15 hitpoints.
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 26 February 2015
+|update = The Grand Exchange
+|change = The half eaten version was made untradeable on the [[Trading Post]]/[[Grand Exchange]].
+}}
+{{Subject changes footer}}
+
+{{Pies}}
+[[Category:Temporary skill boost]]
+[[Category:Fishing boosting items]]

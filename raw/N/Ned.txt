@@ -1,0 +1,109 @@
+{{External|rs|rsc}}
+{{Infobox NPC
+|version1 = Ned
+|version2 = Captain Ned
+|version3 = Cutscene
+|name1 = Ned
+|name2 = Captain Ned
+|name3 = Captain Ned
+|image = [[File:Ned.png|120px]]
+|release1 = [[28 February]] [[2001]]
+|release2 = [[4 June]] [[2015]]
+|release3 = [[18 June]] [[2007]]
+|update1 = Yet another new quest, and new options menu
+|update2 = Resizable Mode
+|update3 = The Dragonfire Shield
+|members = No
+|race = [[Human]]
+|quest1 = [[Dragon Slayer I]], [[Prince Ali Rescue]]
+|quest2 = [[Dragon Slayer I]]
+|quest3 = [[Dragon Slayer I]]
+|location1 = [[Draynor Village]]
+|location2 = [[Port Sarim]], [[Crandor]]
+|location3 = [[Lady Lumbridge]]
+|shop = [[Ned's Handmade Rope (100% Wool)|Ned's Handmade Rope]]
+|gender = Male
+|options1 = Talk-to, Trade
+|options2 = Talk-to
+|options3 = None
+|examine = An old sailor.
+|map1 = {{Map|name=Ned|x=3099|y=3259|plane=0|r=3|mtype=square}}
+|map2 = {{Map|name=Captain Ned|2849,3235|plane=1|height=150|mtype=pin}}{{Map|name=Captain Ned|3048,3207|plane=1|height=150|mtype=pin}}
+|map3 = No
+|id1 = 4280
+|id2 = 5864
+|id3 = 824
+|leagueRegion1 = Misthalin
+|leagueRegion2 = Asgarnia,Karamja
+|leagueRegion3 = Karamja
+}}
+[[File:Ned chathead.png|left]]
+'''Captain Ned''' is an old sailor who lives in a small house in eastern [[Draynor Village]]. He plays a part in the [[Dragon Slayer I]] and [[Prince Ali Rescue]] [[quests]]. Players can bring him 15 [[coins]] or four [[balls of wool]] to make a [[rope]]. Alternatively, he sells rope (for 18 coins) at his store, [[Ned's Handmade Rope (100% Wool)]].
+
+After [[The Fremennik Isles]], players who buy rope from him will notice that his rope seems funny, and Ned will confess that he actually gets the ropes from [[Neitiznot]] by trading balls of wool and doesn't actually make them himself. He will give the player another rope for free in exchange for them keeping quiet about it. He will also rename his store to '''Ned's Handmade Rope (100% Wool - not yak, honest!)''' in an attempt to cover up his past deceit.
+
+==Stock==
+After completion of [[The Fremennik Isles]] quest, players will receive a 10% discount from Ned's shop.
+<tabber>
+Default=
+{{StoreTableHead|sellmultiplier=1000|buymultiplier=200|delta=20|bucket=No}}
+{{StoreLine|name=Rope|stock=30|restock=3}}
+{{StoreTableBottom}}
+|-|
+Fremennik Isles=
+{{StoreTableHead|sellmultiplier=900|buymultiplier=200|delta=20|bucket=No}}
+{{StoreLine|name=Rope|stock=30|restock=3}}
+{{StoreTableBottom}}
+</tabber>
+
+===Dialogue===
+Ned will also sell rope through dialogue for 15 coins, and if the player has completed The Fremennik Isles, he will give them an additional rope for free with each purchase.
+{{StoreTableHead|hidebuy=y|hidestock=y|hiderestock=y|hidecaption=y|bucket=no}}
+{{StoreLine|name=Rope|stock=inf|restock=N/A|buy=N/A|sell=15}}
+{{StoreTableBottom}}
+
+==Products==
+{{Uses facility list|Ned}}
+
+==Treasure Trails==
+*{{CrypticNPC|Ned|easy|Speak to Ned in Draynor Village.}}
+
+==Dialogue==
+{{Hastranscript|npc}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 8 October 2015
+|update = Smoke Battlestaff Buff
+|change = In a specific piece of dialogue which is part of the Dragon Slayer quest; Ned will now be referred to as Captain Ned rather than dragonslayer_ned_ship.
+}}
+{{Subject changes
+|date = 4 June 2015
+|update = Resizable Mode
+|change = Ned is now called "Captain Ned" during Dragon Slayer I when preparing to sail to Crandor in Port Sarim, and after having crashed. Previously he only had this name during the sailing cutscene.
+}}
+{{Subject changes
+|date = 22 February 2005
+|update = Wilderness Capes, and Changes
+|change = The NPC was graphically updated with the rework of Lumbridge and Draynor.
+}}
+{{Subject changes footer}}
+
+===Gallery (historical)===
+{|style="text-align: center" cellpadding="15"
+|[[File:Ned (historical).png|center|300x150px]]
+|[[File:Ned.png|center|300x150px]]
+|-
+|29 March 2004 –<br/>22 February 2005
+|22 February 2005 –<br/>present
+|}
+
+==Trivia==
+* A [[waterlogged book]] written by Ned and titled "Yak Hair and Me: The Captain Ned Story" can be found and [[Sea charting|charted]] floating in the [[Fremennik Strait]], south of [[Jatizso]].
+
+{{Dragon Slayer I}}
+{{Prince Ali Rescue}}
+{{Draynor Village}}
+{{2017 Birthday event}}
+{{2021 Easter event}}

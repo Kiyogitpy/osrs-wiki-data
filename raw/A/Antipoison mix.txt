@@ -1,0 +1,63 @@
+{{External|rs}}
+{{Infobox Item
+|defver = 2
+|version1 = 1 dose
+|version2 = 2 dose
+|bucketname1 = (1)
+|bucketname2 = (2)
+|name1 = Antipoison mix(1)
+|name2 = Antipoison mix(2)
+|image1 = [[File:Antipoison mix(1).png]]
+|image2 = [[File:Antipoison mix(2).png]]
+|release = [[3 July]] [[2007]]
+|update = Barbarian Training
+|members = Yes
+|quest = No
+|tradeable = Yes
+|equipable = No
+|stackable = No
+|noteable = Yes
+|options = Drink, Empty, Drop
+|examine1 = One dose of fishy antipoison potion.
+|examine2 = Two doses of fishy antipoison potion.
+|value1 = 144
+|value2 = 216
+|weight1 = 0.045
+|weight2 = 0.075
+|exchange = Yes
+|id1 = 11435
+|id2 = 11433
+}}
+{{Synced switch
+|version1 = [[File:Antipoison mix(1) detail.png|left|130px]]
+|version2 = [[File:Antipoison mix(2) detail.png|left|130px|class=pageimage]]
+}}
+'''Antipoison mix''' is a [[barbarian potion]] that cures [[poison]], provides immunity to poison for 90 seconds, and heals 3 [[Hitpoints]]. It is made by adding [[roe]] or [[caviar]] to an [[antipoison(2)]], requiring level 6 [[Herblore]] and giving 12 [[experience]]. Adding caviar '''will not''' increase the amount of health restored. This mix can only be created after completing the [[Herblore]] part of [[Barbarian training]] with [[Otto Godblessed]].
+
+Drinking a sip of the potion gives the message {{Mes|You drink the lumpy potion.}}. If the player drinks all doses or empties the potion, it will become an empty [[vial]]. 
+
+==Creation==
+{{Recipe
+|skill1 = Herblore
+|skill1lvl = 6
+|skill1boostable = Yes
+|skill1exp = 12
+|notes = {{SCP|Quest}} Learn [[Barbarian_Training#Barbarian_Herblore| Barbarian Herblore]]
+|members = Yes
+|ticks = 1
+|mat1 = Antipoison(2)
+|mat2 = Roe
+|output1 = Antipoison mix(2)
+}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 15 April 2016
+|update = Bank Placeholder Feedback Changes
+|change = Half full potions could now be turned into bank placeholders.
+}}
+{{Subject changes footer}}
+
+{{Potions}}
+[[Category:Items storable in the potion storage]]

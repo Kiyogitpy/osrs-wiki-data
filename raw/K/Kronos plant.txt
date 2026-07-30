@@ -1,0 +1,99 @@
+{{Infobox Scenery
+|defver = 5
+|version1 = Stage 1
+|version2 = Stage 2
+|version3 = Stage 3
+|version4 = Stage 4
+|version5 = Grown
+|version6 = Withering
+|version7 = Dead
+|name1 = Kronos plant
+|name2 = Kronos plant
+|name3 = Kronos plant
+|name4 = Kronos plant
+|name5 = Kronos plant
+|name6 = Withering Kronos plant
+|name7 = Dead Kronos plant
+|image1 = [[File:Kronos plant (stage 1).png|x300px]]
+|image2 = [[File:Kronos plant (stage 2).png|x300px]]
+|image3 = [[File:Kronos plant (stage 3).png|x300px]]
+|image4 = [[File:Kronos plant (stage 4).png|x300px]]
+|image5 = [[File:Kronos plant (grown).png|x300px]]
+|image6 = [[File:Withering Kronos plant.png|x300px]]
+|image7 = [[File:Dead Kronos plant.png|x300px]]
+|release = [[10 January]] [[2019]]
+|update = The Kebos Lowlands
+|members = Yes
+|quest = No
+|location = [[Anima patch]]
+|options1 = Inspect, Guide
+|options2 = Inspect, Guide
+|options3 = Inspect, Guide
+|options4 = Inspect, Guide
+|options5 = Inspect, Guide
+|options6 = Inspect, Guide
+|options7 = Clear, Inspect, Guide
+|examine1 = A Kronos plant sapling has been planted in this anima patch.
+|examine2 = A Kronos plant is growing in this anima patch.
+|examine3 = A Kronos plant is growing in this anima patch.
+|examine4 = A Kronos plant is growing in this anima patch.
+|examine5 = A fully grown Kronos plant
+|examine6 = This Kronos plant looks like it is almost out of energy.
+|examine7 = This Kronos plant has died.
+|map = No
+|id1 = 33999
+|id2 = 34000
+|id3 = 34001
+|id4 = 34002
+|id5 = 34003
+|id6 = 34004
+|id7 = 34005
+|leagueRegion = Kourend
+}}
+'''Kronos plant''' is a [[Farming]] plant grown at level 76 Farming. Kronos is a type of [[anima seed|anima plant]], which don't provide any crops but activate special effects while the plant is alive. It is grown by planting a [[Kronos seed]] in the [[anima patch]] located in the intermediate tier of the [[Farming Guild]]. The seeds are obtained exclusively from the [[Hespori]]. Planting a Kronos seed gives 100 [[Farming]] [[experience]].
+
+From the moment the seed is planted, the Kronos plant provides a chance for farming patches worldwide (excluding itself) to skip a growth stage during their next [[Farming#Growth timing|growth cycle]]; this chance is shared between all farming patches of that growth cycle. For example, if a 20 minute growth cycle is skipped, both herb and bush patches (which advance a growth stage every 20 minutes) will skip a growth stage. Multiple growth stages can be skipped in the same [[farming tick]]. Every growth stage, including skipped ones, will check for [[Disease (Farming)|disease]] and pause at the stage which the plant was afflicted.
+
+The plant will provide this effect for approximately 3.5 days (8 x 640 mins) before dying. To maximise the duration of the plant's effects, it is recommended to plant it ~10 minutes after the [[farming tick]] occurs in the following times (UTC):
+*Day 1: 12:00 AM, 10:40 AM, 9:20 PM
+*Day 2: 8:00 AM, 6:40 PM
+*Day 3: 5:20 AM, 4:00 PM
+*Day 4: 2:40 AM, 1:20 PM
+The next growth stage will occur in approximately {{#expr:floor((640-floor(({{#time:U}} mod 38400) / 60)) / 60)}} hours and {{#expr:(640-floor(({{#time:U}} mod 38400) / 60)) mod 60}} minutes {{Purge|(refresh)|hover=The timer uses the clock from the site cache. Click to refresh it for a more accurate time.}}.
+
+Once the Kronos plant reaches its eighth growth stage (~74 hours after planting), it will begin to take on a withered appearance, indicating the plant will die in the next growth stage, though the benefits will remain until death. In order to reap the Kronos plant's benefits again, players must clear the anima patch and plant another Kronos seed. The plant cannot be resurrected with the [[Resurrect Crops]] spell.
+
+==Farming info==
+{{Farming info
+|name = Kronos plant
+|level = 76
+|patch = [[Anima patch]]
+|seed = {{plink|Kronos seed}}
+|seedsper = 1
+|payment = No
+|time = 5120 minutes (8x640 minutes)
+|plant = [[Kronos plant]]
+|regrow = No
+|plantxp = 100
+|checkxp = No
+|harvestxp = No
+}}
+
+==Growth stages==
+{{Growth stages
+|stage1 = [[File:Kronos plant (stage 1).png|14px]]
+|stage2 = [[File:Kronos plant (stage 2).png|28px]]
+|stage3 = [[File:Kronos plant (stage 3).png|51px]]
+|stage4 = [[File:Kronos plant (stage 4).png|94px]]
+|stage5 = [[File:Kronos plant (grown).png|120px]]
+|stage6 = [[File:Kronos plant (grown).png|120px]]
+|stage7 = [[File:Kronos plant (grown).png|120px]]
+|stage8 = [[File:Withering Kronos plant.png|120px]]
+|stage9 = [[File:Dead Kronos plant.png|120px]]
+}}
+
+== Trivia ==
+
+* The name of this plant likely refers to {{wp|Chronos}}, a primordial deity and the personification of time in some Ancient Greek literature and myths, or to the Greek ''khronos'', meaning "time."{{refn|https://www.etymonline.com/word/chrono-}}
+{{Reflist}}
+{{Farming plants}}

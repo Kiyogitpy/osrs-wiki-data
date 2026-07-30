@@ -1,0 +1,124 @@
+{{Infobox Item
+|name = Mixed hide top
+|image = [[File:Mixed hide top.png]]
+|release = [[20 March]] [[2024]]
+|update = Varlamore: Part One
+|members = Yes
+|quest = No
+|tradeable = Yes
+|equipable = Yes
+|stackable = No
+|noteable = Yes
+|options = Wear, Drop
+|examine = Made from the hide of a few different creatures.
+|value = 4000
+|alchable = No
+|weight = 3.000
+|exchange = Yes
+|id = 29280
+}}
+[[File:Mixed hide top detail.png|150px|left]]
+A '''mixed hide top''' is a part of the [[mixed hide armour]] set, requiring level 60 [[Ranged]] and 50 [[Defence]] to wear. It provides bonuses that are meant to complement the [[hunter's spear]]. It is the only chestpiece with a stab attack bonus, which can also make it uniquely effective against high defence enemies with a stab weakness, especially considering that it only has two less strength bonus than accessible alternatives like a [[Fighter torso]].
+
+Players with level 72 [[Crafting]] can create the top with a [[mixed hide base]] and two [[sunlight antelope fur]]s, alongside a [[needle]] and [[thread]] (or a [[costume needle]]). Players without the required level may instead pay 20,000 [[coins]] to [[Pellem]] at the [[Hunter Guild]] to make one on their behalf, whilst providing the aforementioned fur (you do not need to provide the mixed hide base).
+
+{{Costume storage|armour case|[[mixed hide armour]] set|set=true}}
+
+==Combat stats==
+{{Infobox Bonuses
+|astab = 4
+|aslash = -2
+|acrush = -3
+|amagic = -15
+|arange = +27
+|dstab = +33
+|dslash = +39
+|dcrush = +43
+|dmagic = +30
+|drange = +32
+|str = +2
+|rstr = 0
+|mdmg = 0
+|prayer = 0
+|slot = body
+|image = [[File:Mixed hide top equipped male.png|130px]]
+|altimage = [[File:Mixed hide top equipped female.png|130px]]
+}}
+
+==Creation==
+{{Tabber
+|tab1 = Needle
+|tab2 = Costume needle
+|tab3 = Pellem
+|tab1content = {{Recipe
+|skill1 = Crafting
+|skill1lvl = 72
+|skill1boostable = Yes
+|skill1exp = 150
+|tools = Needle
+|members = Yes
+|ticks = 3
+|mat1 = Mixed hide base
+|mat1quantity = 1
+|mat2 = Sunlight antelope fur
+|mat2quantity = 2
+|mat3 = Thread
+|mat3quantity = 0.2
+|output1 = Mixed hide top
+|output1subtxt = Needle
+}}
+|tab2content = {{Recipe
+|skill1 = Crafting
+|skill1lvl = 72
+|skill1boostable = Yes
+|skill1exp = 150
+|tools = Costume needle
+|members = Yes
+|ticks = 3
+|mat1 = Mixed hide base
+|mat1quantity = 1
+|mat2 = Sunlight antelope fur
+|mat2quantity = 2
+|output1 = Mixed hide top
+|output1subtxt = Costume needle
+}}
+|tab3content = {{Recipe
+|notes = {{SCP|Quest}} Completion of [[Children of the Sun]]
+|skill1 = Hunter
+|skill1lvl = 46
+|skill1boostable = No
+|skill1exp = 0
+|members = Yes
+|ticks = 0
+|facilities = Pellem
+|mat1 = Sunlight antelope fur
+|mat1quantity = 2
+|mat2 = Coins
+|mat2quantity = 20000
+|mat2cost = 1
+|output1 = Mixed hide top
+|output1subtxt = Pellem
+}}
+}}
+
+==Gallery==
+<gallery heights="250" style="text-align:left">
+Mixed hide armour equipped male.png|Mixed hide armour on body type A.
+Mixed hide armour equipped female.png|Mixed hide armour on body type B.
+</gallery>
+
+==Used in recommended equipment==
+{{Used in recommended equipment|Mixed hide top}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 3 April 2024
+|update = Varlamore Tweaks & Drop Rates
+|change = Mixed hide armour can now be stored in the [[armour case]] of a [[costume room]].
+}}
+{{Subject changes footer}}
+
+{{Hunter Guild}}
+{{Ranged armour}}
+{{Strength_armour}}

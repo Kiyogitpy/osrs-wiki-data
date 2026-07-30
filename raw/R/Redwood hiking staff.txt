@@ -1,0 +1,64 @@
+{{Infobox Item
+|name = Redwood hiking staff
+|image = [[File:Redwood hiking staff.png]]
+|release = [[23 July]] [[2025]]
+|update = Varlamore: The Final Dawn Out Now
+|members = Yes
+|quest = No
+|tradeable = Yes
+|equipable = Yes
+|stackable = No
+|noteable = Yes
+|options = Wield, Drop
+|examine = A decorative staff that provides support when hiking.
+|value = 400
+|weight = 2.267
+|exchange = Yes
+|id = 31049
+}}
+[[File:Redwood hiking staff detail.png|130px|left]]
+A '''redwood hiking staff''' is a one-handed crush weapon made from a [[knife]] and one set of [[redwood logs]]. Despite the fact that it is a staff, the redwood hiking staff has no magical ability and cannot autocast any spells. Its primary use is to be used as a totem decoration during the [[Vale Totems]] [[minigame]].
+
+==Combat stats==
+{{Infobox Bonuses
+|astab = -4
+|aslash = -4
+|acrush = +10
+|amagic = 0
+|arange = 0
+|dstab = 0
+|dslash = 0
+|dcrush = 0
+|dmagic = 0
+|drange = 0
+|str = 0
+|rstr = 0
+|mdmg = 0
+|prayer = 0
+|slot = weapon
+|speed = 5
+|attackrange = 1
+|combatstyle = Blunt
+|image = [[File:Redwood hiking staff equipped male.png]]
+|altimage = [[File:Redwood hiking staff equipped female.png]]
+}}
+
+{{CombatStyles|Blunt|speed=5|attackrange=1}}
+
+==Creation==
+{{Recipe
+|mat1=Redwood logs
+|mat1quantity=1
+|members=yes
+|output1=Redwood hiking staff
+|skill1=Fletching
+|skill1exp=10.5
+|skill1lvl=90
+|skill1boostable = yes
+|ticks=3
+|tools=knife
+}}
+
+==Products==
+{{Uses material list|Redwood hiking staff}}
+{{Fletching}}

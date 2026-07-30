@@ -1,0 +1,44 @@
+<!--Assigns variable named bestoutput to be the most valuable water filled container
+Should probably find a way to do a max(output-input) calculation instead of just max(output)-->
+{{MaxPrice|format=none|coins=y|link=n|var=varbestoutput|Bowl of water|Bucket of water|Cup of water|Jug of water|Vial of water}}
+<!--Assigns variable named bestinput to be the input of bestoutput's item-->
+{{MaxPrice|format=none|coins=y|link=n|var=varbestinput|{{#switch:{{#var:varbestoutput_item}}
+|Bowl of water = Bowl
+|Bucket of water = Bucket
+|Cup of water = Empty cup
+|Jug of water = Jug
+|Vial of water = Vial
+}}}}
+{{Mmgtable
+|Activity = Filling water containers
+|Image = [[File:{{#var:varbestoutput_item}} detail.png|250px]]
+|Skill = None
+|Item = {{Coins|{{#expr:5040*{{GEP|{{#var:varbestinput_item}}}}}}}}
+|Quest = None
+|Other = None
+|Other Benefits = None
+|isperkill = y
+|kph = 5040
+|kph name = Containers per hour
+|Input1 = {{#var:varbestinput_item}}
+|Output1 = {{#var:varbestoutput_item}}
+|Location = [[Hosidius kitchen]]
+|Category = Processing
+|Members = Yes
+|Intensity = Low
+|Details = The [[Hosidius Kitchen]] (located east of the [[Mess]]) contains a [[water source]] right next to a [[bank chest]], allowing instant banking. With enough attention, you can fill and deposit 3 inventories of containers every minute, resulting in 5,040 containers per hour.
+}}
+{| class="wikitable"
+!colspan=2|Item!!Profit
+|-
+|{{plinkt|Bowl of water}}||{{Coins|{{GEP|Bowl of water}}-{{GEP|Bowl}}}}
+|-
+|{{plinkt|Bucket of water}}||{{Coins|{{GEP|Bucket of water}}-{{GEP|Bucket}}}}
+|-
+|{{plinkt|Cup of water}}||{{Coins|{{GEP|Cup of water}}-{{GEP|Empty cup}}}}
+|-
+|{{plinkt|Jug of water}}||{{Coins|{{GEP|Jug of water}}-{{GEP|Jug}}}}
+|-
+|{{plinkt|Vial of water}}||{{Coins|{{GEP|Vial of water}}-{{GEP|Vial}}}}
+|}
+{{Money making}}

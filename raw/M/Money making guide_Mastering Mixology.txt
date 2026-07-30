@@ -1,0 +1,72 @@
+{{Mmgtable
+|Activity=[[Mastering Mixology]]
+|Image=
+{{#switch:{{max|{{#var:barrelprofit}}|{{#var:aldariumprofit}}|format=item|link=n}}
+|{{#var:barrelprofit}}= [[File:Chugging barrel (disassembled) detail.png|200px]]
+|{{#var:aldariumprofit}}= [[File:Aldarium detail.png|200px]]
+}}
+|Skill={{SCP|Herblore|60+}} (81 recommended for access to [[Mixalot]] potions)
+|Item=[[Mox paste|Mox]], [[Lye paste|Lye]], and [[Aga paste]]
+|Quest=[[Children of the sun]]
+|Other=None
+|Experience1 = Herblore
+|Experience1num = 290
+|isperkill=y
+|kph=260
+|kph name=Potions per hour
+|Input1=Mox paste
+|Input1num = 10
+|Input1value = {{#vardefineecho:moxpastevalue|<!--
+-->{{#vardefine:guamprice|{{#expr:{{GEP|Guam leaf}}/10}}}}<!--
+-->{{#vardefine:tarrominprice|{{#expr:{{GEP|Tarromin}}/15}}}}<!--
+-->{{#vardefine:harralanderprice|{{#expr:{{GEP|Harralander}}/20}}}}<!--
+-->{{#vardefine:marrentillprice|{{#expr:{{GEP|Marrentill}}/13}}}}}}<!--
+-->{{min|{{#var:guamprice}}|{{#var:tarrominprice}}|{{#var:harralanderprice}}|{{#var:marrentillprice}}}}
+|Input2=Aga paste
+|Input2num=10
+|Input2value = {{#vardefineecho:agapastevalue|<!--
+-->{{#vardefine:iritprice|{{#expr:{{GEP|Irit leaf}}/30}}}}<!--
+-->{{#vardefine:huascaprice|{{#expr:{{GEP|Huasca}}/20}}}}<!--
+-->{{#vardefine:cadantineprice|{{#expr:{{GEP|Cadantine}}/34}}}}<!--
+-->{{#vardefine:landadymeprice|{{#expr:{{GEP|Lantadyme}}/40}}}}<!--
+-->{{#vardefine:dwarfweedprice|{{#expr:{{GEP|Dwarf weed}}/42}}}}<!--
+-->{{#vardefine:torstolprice|{{#expr:{{GEP|Torstol}}/44}}}}}}<!--
+-->{{min|{{#var:iritprice}}|{{#var:huascaprice}}|{{#var:cadantineprice}}|{{#var:landadymeprice}}|{{#var:dwarfweedprice}}|{{#var:torstolprice}}}}
+|Input3=Lye paste
+|Input3num=10
+|Input3value = {{#vardefineecho:lyepastevalue|<!--
+-->{{#vardefine:ranarrprice|{{#expr:{{GEP|Ranarr weed}}/26}}}}<!--
+-->{{#vardefine:toadflaxprice|{{#expr:{{GEP|Toadflax}}/32}}}}<!--
+-->{{#vardefine:avantoeprice|{{#expr:{{GEP|Avantoe}}/30}}}}<!--
+-->{{#vardefine:kwuarmprice|{{#expr:{{GEP|Kwuarm}}/33}}}}<!--
+-->{{#vardefine:snapdragonprice|{{#expr:{{GEP|Snapdragon}}/40}}}}}}<!--
+-->{{min|{{#var:ranarrprice}}|{{#var:toadflaxprice}}|{{#var:avantoeprice}}|{{#var:kwuarmprice}}|{{#var:snapdragonprice}}}}
+|Output1=
+{{#vardefineecho:lyeresinvalue|
+{{#vardefine:barrelprofit|{{#expr:{{GEP|Chugging barrel (disassembled)}}/18600}}}}
+{{#vardefine:aldariumprofit|{{#expr:{{GEP|Aldarium}}/90}}}}
+{{#switch:{{max|{{#var:barrelprofit}}|{{#var:aldariumprofit}}}}
+|{{#var:barrelprofit}}=Chugging barrel (disassembled)
+|{{#var:aldariumprofit}}=Aldarium
+}}}}
+|Output1num={{#switch:{{max|{{#var:barrelprofit}}|{{#var:aldariumprofit}}}}
+|{{#var:barrelprofit}}=13.33/18600
+|{{#var:aldariumprofit}}=13.33/90
+}}
+|Location=[[Alchemical society]]
+|Category=Skilling
+|SkillCategory=Herblore
+|Members=Yes
+|Intensity=Moderate
+|Details=
+[[Mastering Mixology]] is a herblore minigame located on the island of [[Aldarin]] in the [[Alchemical society]]. Players extract paste from herbs and unfinished potions to refine into new potions which will complete orders for the society. Players are rewarded with one of 3 types of resins for these potions which can be spent on tradeable rewards. The tradeable rewards with the best value are the [[Chugging barrel (disassembled)]] and [[Aldarium]]. The Chugging barrel costs 18,600 {{plink|Lye resin}} and is worth {{Nocoins|{{GEP|Chugging barrel (disassembled)}}}} ({{Nocoins|{{GEP|Chugging barrel (disassembled)}}/18600}} gp per resin), while [[Aldarium]] can be bought for only 90 {{plink|Lye resin}} and sold to other players for {{Nocoins|{{GEP|Aldarium}}}} each ({{Nocoins|{{GEP|Aldarium}}/90}} gp per resin). 
+
+The reward cost for each of these items is unbalanced across the 3 resin types, with the Chugging barrel requiring 18,600 [[Lye resin]] compared to 14,000 [[Aga resin]], for example. More lye resin can be obtained per hour from turning in incorrect lye based potions instead of correct aga based potions, however experience and overall points per hour may be reduced. This guide assumes you turn in each order set correctly in sets of 3, resulting in equal proportions of [[Mox paste]], [[Aga paste]], and [[Lye paste]]s and 40% more points per potion.
+
+Herbs must first be ground into paste at the [[refiner]]. Over 120,000 paste can be ground per hour, or roughly 4 minutes of refining for an hour spent in Mastering Mixology.
+
+[[Digweed]] occasionally spawn in the corners of the room. To maximize points and experience, collect every digweed spawn but only use them on [[Mixalot]] potions when they are ordered.
+
+
+}}
+{{Money making}}

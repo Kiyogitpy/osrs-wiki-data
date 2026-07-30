@@ -1,0 +1,43 @@
+{{External|rs|rsc=Dwarf remains}}
+{{Infobox Item
+|name = Dwarf remains
+|image = [[File:Dwarf remains.png]]
+|release = [[27 May]] [[2003]]
+|update = New Dwarf Cannon Quest
+|members = Yes
+|quest = [[Dwarf Cannon]]
+|tradeable = No
+|equipable = No
+|stackable = No
+|noteable = No
+|options = Destroy
+|destroy = These are the remains of the dwarf who was stationed in the Guard Tower.
+|examine = The body of a Dwarf savaged by Goblins.
+|value = 1
+|weight = 16.000
+|id = 0
+}}
+[[File:Dwarf remains detail.png|left|130x200px]]
+'''Dwarf remains''' are a [[quest items|quest item]] used only in [[Dwarf Cannon]]. The remains are those of [[Gilob]], and are given to [[Captain Lawgof]] after recovering them during the quest. It is found on the {{Floornumber|uk=1}} of the watchtower south of the [[Coal Trucks]].
+
+Duplicates cannot be obtained, as it does not respawn after the player has picked it up for the first time.
+
+==Item sources==
+===Spawns===
+{{ItemSpawnTableHead}}
+{{ItemSpawnLine|name=Dwarf remains|location=Watchtower south of [[Coal Trucks]]|members=Yes|2567,3444|plane=2|leagueRegion=kandarin}}
+{{ItemSpawnTableBottom}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 13 June 2006
+|update = Warriors' Guild
+|change = The "Drop" option was replaced with a "Destroy" option.
+}}
+{{Subject changes footer}}
+
+==Trivia==
+* Dwarf Remains may occasionally appear as a [[null]] object in interfaces. This is because the internal ID representing the item is 0, which may get used as a default value when game data fails to load properly.
+
+{{Dwarf Cannon}}

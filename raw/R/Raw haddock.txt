@@ -1,0 +1,99 @@
+{{Otheruses|raw haddock|the cooked form|Haddock}}
+{{Infobox Item
+|name = Raw haddock
+|image = [[File:Raw haddock.png]]
+|release = [[19 November]] [[2025]]
+|update = Sailing is OUT TODAY!
+|members = Yes
+|quest = No
+|tradeable = Yes
+|equipable = No
+|stackable = No
+|noteable = Yes
+|options = Drop
+|examine = I should try cooking this.
+|value = 170
+|weight = 0.700
+|exchange = Yes
+|id = 32317
+}}
+[[File:Raw haddock detail.png|130px|left]]
+'''Raw haddock''' is a type of [[fish]] caught from [[haddock shoal]]s whilst [[deep sea trawling]], requiring level 73 [[Fishing]] and granting 128.5 experience per successful catch with a [[trawling net]], or 25.7 if caught with a [[fishing rod]]. They can also be caught from [[shimmering shoal]]s, which can yield other deep sea fish alongside haddock.
+
+Cooking haddock requires level 73 in [[Cooking]], resulting in a [[haddock]] and 180 Cooking experience. If unsuccessful, it will result in a [[burnt haddock]] instead.
+
+Raw haddock can also be cut into [[fish offcuts]] by using a [[knife]], with a chance (scaling with [[Cooking]] level) of receiving a [[haddock eye]], a [[Herblore secondaries|herblore secondary]] used to make [[super fishing potion]]s.
+
+==Fishing info==
+{{Fishing info
+|version1 = Deep sea trawling
+|version2 = Fishing rod
+|name = Raw haddock
+|level = 73
+|skill1exp1 = 128.5
+|skill1exp2 = 25.7
+|spot = [[Haddock shoal]], [[Shimmering shoal]]
+|tool1 = None
+|tool2 = {{plink|Fishing rod}}
+|bait1 = None, but using {{plink|Fish offcuts}} or {{plink|Fine fish offcuts}} can increase catch yield.
+|bait2 = {{plink|Fish offcuts}} or {{plink|Fine fish offcuts}}
+}}
+
+===Catch chance===
+A roll for a successful catch is performed every {{Ticks|3}}, indicated by the small amount of [[Sailing]] experience granted whenever this occurs. This can be increased to every 2 ticks (1.2s) by clicking the trawling net every tick. For [[crewmates]], a roll is performed every 5 ticks (3s), giving a flat 4% chance of a successful catch.
+
+If rod fishing, a roll is performed every 5 ticks (3s) - the same as regular fishing.
+
+{{DropLogProject|jagex=yes|success=yes}}
+{{Skilling success chart|label=Haddock catch chance|showbefore=no
+|label1=Trawling net|low1=12|high1=28|req1=73|color1=cyan|image1=Rope trawling net icon.png
+|label2=Fishing rod|low2=7|high2=23|req2=73|color2=saddlebrown|image2=Fishing rod.png
+}}
+
+==Products==
+{{Uses material list|Raw haddock}}
+
+==Item sources==
+{{Drop sources|Raw haddock}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|prerelease = yes
+|date = 3 July 2025
+|update = Introducing a New Renderer for the Official Client!
+|change = Removed from the beta cache with the end of the [[June 2025 Sailing Alpha|Sailing Beta]].
+}}
+{{Subject changes
+|date = 26 June 2025
+|update = Sailing Beta - Available Now On Desktop or Mobile
+|change = Added to the beta cache during the Sailing Beta. The appearance was updated from the alpha version.
+}}
+{{Subject changes
+|date = 26 March 2025
+|update = Poll 83 QoL Changes
+|change = Removed from the beta cache with the end of the [[March 2025 Sailing Alpha|Sailing Alpha]].
+}}
+{{Subject changes
+|date = 20 March 2025
+|update = Sailing Alpha Live Now!
+|change = Added to the beta cache during the Sailing Alpha.
+}}
+{{Subject changes footer}}
+
+===Gallery (historical)===
+{|style="text-align: center" cellpadding="15"
+|[[File:Raw haddock detail (alpha).png|center|300x150px]]
+|[[File:Raw haddock detail.png|center|300x150px]]
+|-
+|[[File:Raw haddock (alpha).png|center]]
+|[[File:Raw haddock.png|center]]
+|-
+|20 March 2025 –<br/>26 March 2025
+|26 June 2025 –<br/>3 July 2025
+|}
+
+{{Fish}}
+{{Herblore secondaries}}
+{{Deep sea fishing}}
+[[Category:Food]]

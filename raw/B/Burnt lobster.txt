@@ -1,0 +1,50 @@
+{{External|rs|rsc=Burnt Lobster}}
+{{Infobox Item
+|name = Burnt lobster
+|image = [[File:Burnt lobster.png]]
+|release = [[11 June]] [[2001]]
+|update = New fishing skill and more cooking
+|members = No
+|quest = No
+|tradeable = Yes
+|equipable = No
+|stackable = No
+|noteable = Yes
+|options = Drop
+|examine = Oops!
+|value = 1
+|weight = 0.300
+|id = 381
+}}
+[[File:Burnt lobster detail.png|left|100px]]
+'''Burnt lobster''' is the result of accidentally [[burnt food|burning]] a [[raw lobster]] while attempting to make a [[lobster]]. The [[burn rate]] while cooking these will decrease as players reach higher Cooking levels, stopping entirely at level 74; wearing [[cooking gauntlets]] will stop them from burning at level 64 instead.
+
+The burnt lobster has no use whatsoever. Like most other burnt food, it is tradeable to other players but not on the [[Grand Exchange]].
+
+==Creation==
+{{Recipe
+|skill1 = Cooking
+|skill1lvl = 40
+|skill1boostable = Yes
+|skill1exp = 0
+|members = No
+|ticks = 4
+|facilities = Cooking range
+|mat1 = Raw lobster
+|output1 = Burnt lobster
+}}
+
+===Cooking chance===
+{{Skilling success chart|label=Lobster burning chance|showbefore=no|failure=y
+|label1=Fire or Range|low1=38|high1=332|req1=40|color1=saddlebrown|image1=Burnt lobster.png
+|label2=Gauntlets|low2=55|high2=368|req2=40|color2=grey|image2=Cooking gauntlets.png
+|label3=Hosidius +5%|low3=50|high3=344|req3=40|color3=red|image3=Burnt lobster.png
+|label4=Hosidius +10%|low4=63|high4=357|req4=79|color4=blue|image4=Burnt lobster.png
+|label5=Hosidius +5%, gauntlets|low5=67|high5=380|req5=40|color5=#ffcccb|image5=Cooking gauntlets.png
+|label6=Hosidius +10%, gauntlets|low6=80|high6=393|req6=79|color6=#ccccff|image6=Cooking gauntlets.png
+}}
+
+==See also==
+*[[Rare black lobster]]
+
+{{Burnt food}}

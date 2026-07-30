@@ -1,0 +1,510 @@
+{{DPL Guide Links}}
+
+==Overview==
+{{Main|Thieving training}}
+[[Thieving]] can be trained using a variety of methods. Traditional methods involve pickpocketing NPCs or stealing from stalls.
+
+[[Civitas illa Fortis]] {{DPIcon|Varlamore}} features several training opportunities:
+* At level 1, [[citizen]]s can be pickpocketed.
+* At level 5, you can start thieving from [[stalls]] in the [[Bazaar]]. This is generally faster xp than pickpocketing, due to greatly accelerated stall respawn rates, and no chance of failure (after trapping the guards).
+* At level 36, [[Chest (Aldarin Villas)|chests]] in [[Aldarin]] can be stolen from. 
+* At level 50, [[wealthy citizen]]s (primarily when they are distracted) in the Bazaar can be pickpocketed for additional [[coins]] and [[house keys]] (which can be used as part of the [[stealing valuables]] activity).
+
+Worthwhile training methods in other regions include:
+* {{DPIcon|Desert}} [[Blackjack]]ing bandits in Pollnivaneach, starting at level 45 Thieving.
+* {{DPIcon|Desert}} [[Pyramid Plunder]], starting at level 21 Thieving.
+* {{DPIcon|Kourend}} [[Stealing artefacts]] in [[Port Piscarilius]], starting at level 49 Thieving.
+* {{DPIcon|Wilderness}} [[Rogues' Castle]] [[Chest (Rogues' Castle)|chests]], requiring level 84 Thieving and offering fast experience and a good number of [[coins]] per hour.
+
+{{ilink|Larcenist (Demonic_Pacts_League)|txt=Larcenist}} gives the player a 100% success rate on all Thieving actions. It also gives the following benefits:
+* Automatically re-[[Thieving#Pickpocketing|pickpocket]] NPCs. Loot obtained from pickpocketing will be noted and increased by 10x, and this boost stacks with the Rogue's Outfit for 20x. The number of [[coin pouch]]es a player can carry is also increased by 10x. 
+** The increased loot includes [[clue scroll]]s but they're unaffected by the Rogue's Outfit.
+* Automatically re-steal from thievable [[stall]]s. Stalls will never deplete and guards will never catch a player. Loot obtained from stalls will be noted and increased by 10x.
+* [[Valuables]] stolen in [[Varlamore]] will be increased by 10x.
+
+==Training==
+===Pickpocketing===
+The following numbers assume the use of the [[Larcenist (Demonic Pacts League)|Larcenist]] relic and 3,000 pickpockets per hour. The coins per hour only includes thieved coins and not any other loot that could be sold to shops or processed.
+{{#vardefine:pph|3000}}{{#vardefine:man_xp|8}}{{#vardefine:man_gp|3}}{{#vardefine:farmer_xp|14.5}}{{#vardefine:farmer_gp|9}}{{#vardefine:warrior_xp|26}}{{#vardefine:warrior_gp|18}}{{#vardefine:villager_xp|8}}{{#vardefine:villager_gp|5}}{{#vardefine:rogue_xp|36.5}}{{#vardefine:rogue_gp|27.76}}{{#vardefine:master_farmer_xp|43}}{{#vardefine:master_farmer_gp|0}}{{#vardefine:guard_xp|46.8}}{{#vardefine:guard_gp|30}}{{#vardefine:fremennik_citizen_xp|65}}{{#vardefine:fremennik_citizen_gp|40}}{{#vardefine:bearded_bandit_xp|65}}{{#vardefine:bearded_bandit_gp|40}}{{#vardefine:wealthy_citizen_xp|96}}{{#vardefine:wealthy_citizen_gp|79}}{{#vardefine:desert_bandit_xp|79.4}}{{#vardefine:desert_bandit_gp|21.43}}{{#vardefine:bandit_xp|84.3}}{{#vardefine:bandit_gp|50}}{{#vardefine:knight_xp|84.3}}{{#vardefine:knight_gp|50}}{{#vardefine:watchman_xp|137.5}}{{#vardefine:watchman_gp|60}}{{#vardefine:menaphite_thug_xp|137.5}}{{#vardefine:menaphite_thug_gp|60}}{{#vardefine:paladin_xp|131.8}}{{#vardefine:paladin_gp|80}}{{#vardefine:gnome_xp|133.3}}{{#vardefine:gnome_gp|70.3125}}{{#vardefine:hero_xp|163.8}}{{#vardefine:hero_gp|205.1}}{{#vardefine:hero_rogue_gp|405.1}}{{#vardefine:vyre_xp|306.9}}{{#vardefine:vyre_gp|225}}{{#vardefine:elf_xp|353.3}}{{#vardefine:elf_gp|258.4}}{{#vardefine:tzhaar_xp|103.4}}{{#vardefine:tzhaar_gp|0}}
+{| class="wikitable sortable"
+! rowspan="3" | Thieving Level
+! rowspan="3" | NPC
+! rowspan="3" | League Region
+! colspan="2" | Coins per Hour
+! colspan="4" | Experience per Hour
+|-
+! rowspan="2" | Standard
+! rowspan="2" | [[Rogue equipment]]
+! 5x
+! 8x
+! 12x
+! 16x
+|-
+| 1
+| [[Man]] / [[Woman]] / [[Citizen (Civitas illa Fortis)]]
+| {{LeagueRegion|Desert,Kourend,Kandarin,Karamja,Asgarnia,Varlamore}}
+| {{Coins|{{#expr: 10 * {{#var:man_gp}} * {{#var:pph}} }} }}
+| {{Coins|{{#expr: 2 * 10 * {{#var:man_gp}} * {{#var:pph}} }} }}
+| {{formatnum: {{#expr: {{#var:man_xp}} * {{#var:pph}} * 5 }} }}
+| {{formatnum: {{#expr: {{#var:man_xp}} * {{#var:pph}} * 8 }} }}
+| {{formatnum: {{#expr: {{#var:man_xp}} * {{#var:pph}} * 12 }} }}
+| {{formatnum: {{#expr: {{#var:man_xp}} * {{#var:pph}} * 16 }} }}
+|-
+| 10
+| [[Farmer]]
+| {{LeagueRegion|Kandarin,Kourend,Varlamore}}
+| {{Coins|{{#expr: 10 * {{#var:farmer_gp}} * {{#var:pph}} }} }}
+| {{Coins|{{#expr: 2 * 10 * {{#var:farmer_gp}} * {{#var:pph}} }} }}
+| {{formatnum: {{#expr: {{#var:farmer_xp}} * {{#var:pph}} * 5 }} }}
+| {{formatnum: {{#expr: {{#var:farmer_xp}} * {{#var:pph}} * 8 }} }}
+| {{formatnum: {{#expr: {{#var:farmer_xp}} * {{#var:pph}} * 12 }} }}
+| {{formatnum: {{#expr: {{#var:farmer_xp}} * {{#var:pph}} * 16 }} }}
+|-
+| 25
+| [[Warrior (Thieving)|Warrior]] / [[Al Kharid warrior]]
+| {{LeagueRegion|Kandarin,Desert}}
+| {{Coins|{{#expr: 10 * {{#var:warrior_gp}} * {{#var:pph}} }} }}
+| {{Coins|{{#expr: 2 * 10 * {{#var:warrior_gp}} * {{#var:pph}} }} }}
+| {{formatnum: {{#expr: {{#var:warrior_xp}} * {{#var:pph}} * 5 }} }}
+| {{formatnum: {{#expr: {{#var:warrior_xp}} * {{#var:pph}} * 8 }} }}
+| {{formatnum: {{#expr: {{#var:warrior_xp}} * {{#var:pph}} * 12 }} }}
+| {{formatnum: {{#expr: {{#var:warrior_xp}} * {{#var:pph}} * 16 }} }}
+|-
+| 30
+| [[Villager]]
+| {{LeagueRegion|Desert}}
+| {{Coins|{{#expr: 10 * {{#var:villager_gp}} * {{#var:pph}} }} }}
+| {{Coins|{{#expr: 2 * 10 * {{#var:villager_gp}} * {{#var:pph}} }} }}
+| {{formatnum: {{#expr: {{#var:villager_xp}} * {{#var:pph}} * 5 }} }}
+| {{formatnum: {{#expr: {{#var:villager_xp}} * {{#var:pph}} * 8 }} }}
+| {{formatnum: {{#expr: {{#var:villager_xp}} * {{#var:pph}} * 12 }} }}
+| {{formatnum: {{#expr: {{#var:villager_xp}} * {{#var:pph}} * 16 }} }}
+|-
+| 32
+| [[Rogue]]
+| {{LeagueRegion|Wilderness}}
+| {{Coins|{{#expr: 10 * {{#var:rogue_gp}} * {{#var:pph}} }} }}
+| {{Coins|{{#expr: 2 * 10 * {{#var:rogue_gp}} * {{#var:pph}} }} }}
+| {{formatnum: {{#expr: {{#var:rogue_xp}} * {{#var:pph}} * 5 }} }}
+| {{formatnum: {{#expr: {{#var:rogue_xp}} * {{#var:pph}} * 8 }} }}
+| {{formatnum: {{#expr: {{#var:rogue_xp}} * {{#var:pph}} * 12 }} }}
+| {{formatnum: {{#expr: {{#var:rogue_xp}} * {{#var:pph}} * 16 }} }}
+|-
+| 38
+| [[Master Farmer]]
+| {{LeagueRegion|Kourend,Varlamore}}
+| {{Coins|{{#expr: 10 * {{#var:master_farmer_gp}} * {{#var:pph}} }} }}
+| {{Coins|{{#expr: 2 * 10 * {{#var:master_farmer_gp}} * {{#var:pph}} }} }}
+| {{formatnum: {{#expr: {{#var:master_farmer_xp}} * {{#var:pph}} * 5 }} }}
+| {{formatnum: {{#expr: {{#var:master_farmer_xp}} * {{#var:pph}} * 8 }} }}
+| {{formatnum: {{#expr: {{#var:master_farmer_xp}} * {{#var:pph}} * 12 }} }}
+| {{formatnum: {{#expr: {{#var:master_farmer_xp}} * {{#var:pph}} * 16 }} }}
+|-
+| 40
+| [[Guard]]
+| {{LeagueRegion|Varlamore,Kandarin,Asgarnia}}
+| {{Coins|{{#expr: 10 * {{#var:guard_gp}} * {{#var:pph}} }} }}
+| {{Coins|{{#expr: 2 * 10 * {{#var:guard_gp}} * {{#var:pph}} }} }}
+| {{formatnum: {{#expr: {{#var:guard_xp}} * {{#var:pph}} * 5 }} }}
+| {{formatnum: {{#expr: {{#var:guard_xp}} * {{#var:pph}} * 8 }} }}
+| {{formatnum: {{#expr: {{#var:guard_xp}} * {{#var:pph}} * 12 }} }}
+| {{formatnum: {{#expr: {{#var:guard_xp}} * {{#var:pph}} * 16 }} }}
+|-
+| 45
+| [[Fremennik citizen]]
+| {{LeagueRegion|Fremennik}}
+| {{Coins|{{#expr: 10 * {{#var:fremennik_citizen_gp}} * {{#var:pph}} }} }}
+| {{Coins|{{#expr: 2 * 10 * {{#var:fremennik_citizen_gp}} * {{#var:pph}} }} }}
+| {{formatnum: {{#expr: {{#var:fremennik_citizen_xp}} * {{#var:pph}} * 5 }} }}
+| {{formatnum: {{#expr: {{#var:fremennik_citizen_xp}} * {{#var:pph}} * 8 }} }}
+| {{formatnum: {{#expr: {{#var:fremennik_citizen_xp}} * {{#var:pph}} * 12 }} }}
+| {{formatnum: {{#expr: {{#var:fremennik_citizen_xp}} * {{#var:pph}} * 16 }} }}
+|-
+| 45
+| [[Bandit (Pollnivneach)|Bearded Pollnivnian Bandit]]
+| {{LeagueRegion|Desert}}
+| {{Coins|{{#expr: 10 * {{#var:bearded_bandit_gp}} * {{#var:pph}} }} }}
+| {{Coins|{{#expr: 2 * 10 * {{#var:bearded_bandit_gp}} * {{#var:pph}} }} }}
+| {{formatnum: {{#expr: {{#var:bearded_bandit_xp}} * {{#var:pph}} * 5 }} }}
+| {{formatnum: {{#expr: {{#var:bearded_bandit_xp}} * {{#var:pph}} * 8 }} }}
+| {{formatnum: {{#expr: {{#var:bearded_bandit_xp}} * {{#var:pph}} * 12 }} }}
+| {{formatnum: {{#expr: {{#var:bearded_bandit_xp}} * {{#var:pph}} * 16 }} }}
+|-
+| 50
+| [[Wealthy citizen]]
+| {{LeagueRegion|Varlamore}}
+| {{Coins|{{#expr: 10 * {{#var:wealthy_citizen_gp}} * {{#var:pph}} }} }}
+| {{Coins|{{#expr: 2 * 10 * {{#var:wealthy_citizen_gp}} * {{#var:pph}} }} }}
+| {{formatnum: {{#expr: {{#var:wealthy_citizen_xp}} * {{#var:pph}} * 5 }} }}
+| {{formatnum: {{#expr: {{#var:wealthy_citizen_xp}} * {{#var:pph}} * 8 }} }}
+| {{formatnum: {{#expr: {{#var:wealthy_citizen_xp}} * {{#var:pph}} * 12 }} }}
+| {{formatnum: {{#expr: {{#var:wealthy_citizen_xp}} * {{#var:pph}} * 16 }} }}
+|-
+| 53
+| [[Desert bandit]]
+| {{LeagueRegion|Desert}}
+| {{Coins|{{#expr: 10 * {{#var:desert_bandit_gp}} * {{#var:pph}} }} }}
+| {{Coins|{{#expr: 2 * 10 * {{#var:desert_bandit_gp}} * {{#var:pph}} }} }}
+| {{formatnum: {{#expr: {{#var:desert_bandit_xp}} * {{#var:pph}} * 5 }} }}
+| {{formatnum: {{#expr: {{#var:desert_bandit_xp}} * {{#var:pph}} * 8 }} }}
+| {{formatnum: {{#expr: {{#var:desert_bandit_xp}} * {{#var:pph}} * 12 }} }}
+| {{formatnum: {{#expr: {{#var:desert_bandit_xp}} * {{#var:pph}} * 16 }} }}
+|-
+| 55
+| [[Bandit (Pollnivneach)|Pollnivnian Bandit]]
+| {{LeagueRegion|Wilderness}}
+| {{Coins|{{#expr: 10 * {{#var:bandit_gp}} * {{#var:pph}} }} }}
+| {{Coins|{{#expr: 2 * 10 * {{#var:bandit_gp}} * {{#var:pph}} }} }}
+| {{formatnum: {{#expr: {{#var:bandit_xp}} * {{#var:pph}} * 5 }} }}
+| {{formatnum: {{#expr: {{#var:bandit_xp}} * {{#var:pph}} * 8 }} }}
+| {{formatnum: {{#expr: {{#var:bandit_xp}} * {{#var:pph}} * 12 }} }}
+| {{formatnum: {{#expr: {{#var:bandit_xp}} * {{#var:pph}} * 16 }} }}
+|-
+| 55
+| [[Knight of Ardougne]] / [[Knight of Varlamore]]
+| {{LeagueRegion|Kandarin,Varlamore}}
+| {{Coins|{{#expr: 10 * {{#var:knight_gp}} * {{#var:pph}} }} }}
+| {{Coins|{{#expr: 2 * 10 * {{#var:knight_gp}} * {{#var:pph}} }} }}
+| {{formatnum: {{#expr: {{#var:knight_xp}} * {{#var:pph}} * 5 }} }}
+| {{formatnum: {{#expr: {{#var:knight_xp}} * {{#var:pph}} * 8 }} }}
+| {{formatnum: {{#expr: {{#var:knight_xp}} * {{#var:pph}} * 12 }} }}
+| {{formatnum: {{#expr: {{#var:knight_xp}} * {{#var:pph}} * 16 }} }}
+|-
+| 65
+| [[Watchman]]
+| {{LeagueRegion|Kandarin}}
+| {{Coins|{{#expr: 10 * {{#var:watchman_gp}} * {{#var:pph}} }} }}
+| {{Coins|{{#expr: 2 * 10 * {{#var:watchman_gp}} * {{#var:pph}} }} }}
+| {{formatnum: {{#expr: {{#var:watchman_xp}} * {{#var:pph}} * 5 }} }}
+| {{formatnum: {{#expr: {{#var:watchman_xp}} * {{#var:pph}} * 8 }} }}
+| {{formatnum: {{#expr: {{#var:watchman_xp}} * {{#var:pph}} * 12 }} }}
+| {{formatnum: {{#expr: {{#var:watchman_xp}} * {{#var:pph}} * 16 }} }}
+|-
+| 65
+| [[Menaphite Thug]]
+| {{LeagueRegion|Desert}}
+| {{Coins|{{#expr: 10 * {{#var:menaphite_thug_gp}} * {{#var:pph}} }} }}
+| {{Coins|{{#expr: 2 * 10 * {{#var:menaphite_thug_gp}} * {{#var:pph}} }} }}
+| {{formatnum: {{#expr: {{#var:menaphite_thug_xp}} * {{#var:pph}} * 5 }} }}
+| {{formatnum: {{#expr: {{#var:menaphite_thug_xp}} * {{#var:pph}} * 8 }} }}
+| {{formatnum: {{#expr: {{#var:menaphite_thug_xp}} * {{#var:pph}} * 12 }} }}
+| {{formatnum: {{#expr: {{#var:menaphite_thug_xp}} * {{#var:pph}} * 16 }} }}
+|-
+| 70
+| [[Paladin]]
+| {{LeagueRegion|Kandarin}}
+| {{Coins|{{#expr: 10 * {{#var:paladin_gp}} * {{#var:pph}} }} }}
+| {{Coins|{{#expr: 2 * 10 * {{#var:paladin_gp}} * {{#var:pph}} }} }}
+| {{formatnum: {{#expr: {{#var:paladin_xp}} * {{#var:pph}} * 5 }} }}
+| {{formatnum: {{#expr: {{#var:paladin_xp}} * {{#var:pph}} * 8 }} }}
+| {{formatnum: {{#expr: {{#var:paladin_xp}} * {{#var:pph}} * 12 }} }}
+| {{formatnum: {{#expr: {{#var:paladin_xp}} * {{#var:pph}} * 16 }} }}
+|-
+| 75
+| [[Gnome]]
+| {{LeagueRegion|Kandarin}}
+| {{Coins|{{#expr: 10 * {{#var:gnome_gp}} * {{#var:pph}} }} }}
+| {{Coins|{{#expr: 2 * 10 * {{#var:gnome_gp}} * {{#var:pph}} }} }}
+| {{formatnum: {{#expr: {{#var:gnome_xp}} * {{#var:pph}} * 5 }} }}
+| {{formatnum: {{#expr: {{#var:gnome_xp}} * {{#var:pph}} * 8 }} }}
+| {{formatnum: {{#expr: {{#var:gnome_xp}} * {{#var:pph}} * 12 }} }}
+| {{formatnum: {{#expr: {{#var:gnome_xp}} * {{#var:pph}} * 16 }} }}
+|-
+| 80
+| [[Hero]]
+| {{LeagueRegion|Kandarin}}
+| {{Coins|{{#expr: 10 * {{#var:hero_gp}} * {{#var:pph}} }} }}
+| {{Coins|{{#expr: 10 * {{#var:hero_rogue_gp}} * {{#var:pph}} }} }}
+| {{formatnum: {{#expr: {{#var:hero_xp}} * {{#var:pph}} * 5 }} }}
+| {{formatnum: {{#expr: {{#var:hero_xp}} * {{#var:pph}} * 8 }} }}
+| {{formatnum: {{#expr: {{#var:hero_xp}} * {{#var:pph}} * 12 }} }}
+| {{formatnum: {{#expr: {{#var:hero_xp}} * {{#var:pph}} * 16 }} }}
+|-
+| 82
+| [[Vyre]]
+| {{LeagueRegion|Morytania}}
+| {{Coins|{{#expr: 10 * {{#var:vyre_gp}} * {{#var:pph}} }} }}
+| {{Coins|{{#expr: 2 * 10 * {{#var:vyre_gp}} * {{#var:pph}} }} }}
+| {{formatnum: {{#expr: {{#var:vyre_xp}} * {{#var:pph}} * 5 }} }}
+| {{formatnum: {{#expr: {{#var:vyre_xp}} * {{#var:pph}} * 8 }} }}
+| {{formatnum: {{#expr: {{#var:vyre_xp}} * {{#var:pph}} * 12 }} }}
+| {{formatnum: {{#expr: {{#var:vyre_xp}} * {{#var:pph}} * 16 }} }}
+|-
+| 85
+| [[Elf (Thieving)|Elf]]
+| {{LeagueRegion|Tirannwn}}
+| {{Coins|{{#expr: 10 * {{#var:elf_gp}} * {{#var:pph}} }} }}
+| {{Coins|{{#expr: 2 * 10 * {{#var:elf_gp}} * {{#var:pph}} }} }}
+| {{formatnum: {{#expr: {{#var:elf_xp}} * {{#var:pph}} * 5 }} }}
+| {{formatnum: {{#expr: {{#var:elf_xp}} * {{#var:pph}} * 8 }} }}
+| {{formatnum: {{#expr: {{#var:elf_xp}} * {{#var:pph}} * 12 }} }}
+| {{formatnum: {{#expr: {{#var:elf_xp}} * {{#var:pph}} * 16 }} }}
+|-
+| 90
+| [[TzHaar-Hur]]
+| {{LeagueRegion|Karamja}}
+| {{Coins|{{#expr: 10 * {{#var:tzhaar_gp}} * {{#var:pph}} }} }}
+| {{Coins|{{#expr: 2 * 10 * {{#var:tzhaar_gp}} * {{#var:pph}} }} }}
+| {{formatnum: {{#expr: {{#var:tzhaar_xp}} * {{#var:pph}} * 5 }} }}
+| {{formatnum: {{#expr: {{#var:tzhaar_xp}} * {{#var:pph}} * 8 }} }}
+| {{formatnum: {{#expr: {{#var:tzhaar_xp}} * {{#var:pph}} * 12 }} }}
+| {{formatnum: {{#expr: {{#var:tzhaar_xp}} * {{#var:pph}} * 16 }} }}
+|}
+
+===Stalls===
+The following numbers assume the use of the [[Larcenist (Demonic Pacts League)|Larcenist]] relic and 3,000 stall steals per hour.
+{{#vardefine:sph|3000}}{{#vardefine:veg_xp|10}}{{#vardefine:bakery_xp|16}}{{#vardefine:tea_xp|16}}{{#vardefine:monkey_food_xp|16}}{{#vardefine:craft_xp|20}}{{#vardefine:monkey_general_xp|25}}{{#vardefine:gutanoth_counter_xp|6.4}}{{#vardefine:silk_xp|24}}{{#vardefine:wine_xp|27}}{{#vardefine:fruit_xp|28.5}}{{#vardefine:seed_xp|10}}{{#vardefine:fur_xp|45}}{{#vardefine:fish_xp|42}}{{#vardefine:crossbow_xp|52}}{{#vardefine:silver_xp|205}}{{#vardefine:spice_xp|92}}{{#vardefine:magic_xp|90}}{{#vardefine:scim_xp|210}}{{#vardefine:gem_xp|408}}{{#vardefine:ore_xp|350}}{{#vardefine:cball_xp|223}}
+{| class="wikitable sortable"
+! rowspan="3" | Thieving Level
+! rowspan="3" colspan="2" | Stall
+! rowspan="3" | League Region
+! colspan="4" | Experience per Hour
+|-
+! 5x
+! 8x
+! 12x
+! 16x
+|-
+| 2
+| {{plinkt|Vegetable stall|pic=Cabbage}}
+| {{LeagueRegion|Fremennik}}
+| {{formatnum: {{#expr: {{#var:veg_xp}} * {{#var:sph}} * 5 }} }}
+| {{formatnum: {{#expr: {{#var:veg_xp}} * {{#var:sph}} * 8 }} }}
+| {{formatnum: {{#expr: {{#var:veg_xp}} * {{#var:sph}} * 12 }} }}
+| {{formatnum: {{#expr: {{#var:veg_xp}} * {{#var:sph}} * 16 }} }}
+|-
+| 5
+| {{plinkt|Bakery stall|pic=Bread}}
+| {{LeagueRegion|Kandarin,Kourend,Varlamore,Fremennik}}
+| {{formatnum: {{#expr: {{#var:bakery_xp}} * {{#var:sph}} * 5 }} }}
+| {{formatnum: {{#expr: {{#var:bakery_xp}} * {{#var:sph}} * 8 }} }}
+| {{formatnum: {{#expr: {{#var:bakery_xp}} * {{#var:sph}} * 12 }} }}
+| {{formatnum: {{#expr: {{#var:bakery_xp}} * {{#var:sph}} * 16 }} }}
+|-
+| 5
+| {{plinkt|Tea stall|pic=Cup of tea}}
+| {{LeagueRegion|Kourend,Misthalin}}
+| {{formatnum: {{#expr: {{#var:tea_xp}} * {{#var:sph}} * 5 }} }}
+| {{formatnum: {{#expr: {{#var:tea_xp}} * {{#var:sph}} * 8 }} }}
+| {{formatnum: {{#expr: {{#var:tea_xp}} * {{#var:sph}} * 12 }} }}
+| {{formatnum: {{#expr: {{#var:tea_xp}} * {{#var:sph}} * 16 }} }}
+|-
+| 5
+| {{plinkt|Food Stall|txt=Monkey food stall|pic=Banana}}
+| {{LeagueRegion|Kandarin}}
+| {{formatnum: {{#expr: {{#var:monkey_food_xp}} * {{#var:sph}} * 5 }} }}
+| {{formatnum: {{#expr: {{#var:monkey_food_xp}} * {{#var:sph}} * 8 }} }}
+| {{formatnum: {{#expr: {{#var:monkey_food_xp}} * {{#var:sph}} * 12 }} }}
+| {{formatnum: {{#expr: {{#var:monkey_food_xp}} * {{#var:sph}} * 16 }} }}
+|-
+| 5
+| {{plinkt|Crafting stall|pic=Chisel}}
+| {{LeagueRegion|Fremennik,Kandarin}}
+| {{formatnum: {{#expr: {{#var:craft_xp}} * {{#var:sph}} * 5 }} }}
+| {{formatnum: {{#expr: {{#var:craft_xp}} * {{#var:sph}} * 8 }} }}
+| {{formatnum: {{#expr: {{#var:craft_xp}} * {{#var:sph}} * 12 }} }}
+| {{formatnum: {{#expr: {{#var:craft_xp}} * {{#var:sph}} * 16 }} }}
+|-
+| 5
+| {{plinkt|Monkey general stall|pic=Pot}}
+| {{LeagueRegion|Kandarin}}
+| {{formatnum: {{#expr: {{#var:monkey_general_xp}} * {{#var:sph}} * 5 }} }}
+| {{formatnum: {{#expr: {{#var:monkey_general_xp}} * {{#var:sph}} * 8 }} }}
+| {{formatnum: {{#expr: {{#var:monkey_general_xp}} * {{#var:sph}} * 12 }} }}
+| {{formatnum: {{#expr: {{#var:monkey_general_xp}} * {{#var:sph}} * 16 }} }}
+|-
+| 15
+| {{plinkt|Counter (Gu'Tanoth)|pic=Rock cake}}
+| {{LeagueRegion|Kandarin}}
+| {{formatnum: {{#expr: {{#var:gutanoth_counter_xp}} * {{#var:sph}} * 5 }} }}
+| {{formatnum: {{#expr: {{#var:gutanoth_counter_xp}} * {{#var:sph}} * 8 }} }}
+| {{formatnum: {{#expr: {{#var:gutanoth_counter_xp}} * {{#var:sph}} * 12 }} }}
+| {{formatnum: {{#expr: {{#var:gutanoth_counter_xp}} * {{#var:sph}} * 16 }} }}
+|-
+| 20
+| {{plinkt|Silk stall|pic=Silk}}
+| {{LeagueRegion|Kourend,Kandarin,Tirannwn,Varlamore}}
+| {{formatnum: {{#expr: {{#var:silk_xp}} * {{#var:sph}} * 5 }} }}
+| {{formatnum: {{#expr: {{#var:silk_xp}} * {{#var:sph}} * 8 }} }}
+| {{formatnum: {{#expr: {{#var:silk_xp}} * {{#var:sph}} * 12 }} }}
+| {{formatnum: {{#expr: {{#var:silk_xp}} * {{#var:sph}} * 16 }} }}
+|-
+| 22
+| {{plinkt|Wine stall|pic=Jug of wine}}
+| {{LeagueRegion|Misthalin}}
+| {{formatnum: {{#expr: {{#var:wine_xp}} * {{#var:sph}} * 5 }} }}
+| {{formatnum: {{#expr: {{#var:wine_xp}} * {{#var:sph}} * 8 }} }}
+| {{formatnum: {{#expr: {{#var:wine_xp}} * {{#var:sph}} * 12 }} }}
+| {{formatnum: {{#expr: {{#var:wine_xp}} * {{#var:sph}} * 16 }} }}
+|-
+| 25
+| {{plinkt|Fruit Stall|pic=Cooking apple}}
+| {{LeagueRegion|Kourend}}
+| {{formatnum: {{#expr: {{#var:fruit_xp}} * {{#var:sph}} * 5 }} }}
+| {{formatnum: {{#expr: {{#var:fruit_xp}} * {{#var:sph}} * 8 }} }}
+| {{formatnum: {{#expr: {{#var:fruit_xp}} * {{#var:sph}} * 12 }} }}
+| {{formatnum: {{#expr: {{#var:fruit_xp}} * {{#var:sph}} * 16 }} }}
+|-
+| 27
+| {{plinkt|Seed stall|pic=Potato seed 5}}
+| {{LeagueRegion|Misthalin}}
+| {{formatnum: {{#expr: {{#var:seed_xp}} * {{#var:sph}} * 5 }} }}
+| {{formatnum: {{#expr: {{#var:seed_xp}} * {{#var:sph}} * 8 }} }}
+| {{formatnum: {{#expr: {{#var:seed_xp}} * {{#var:sph}} * 12 }} }}
+| {{formatnum: {{#expr: {{#var:seed_xp}} * {{#var:sph}} * 16 }} }}
+|-
+| 35
+| {{plinkt|Fur stall|pic=Grey wolf fur}}
+| {{LeagueRegion|Kandarin,Fremennik,Varlamore}}
+| {{formatnum: {{#expr: {{#var:fur_xp}} * {{#var:sph}} * 5 }} }}
+| {{formatnum: {{#expr: {{#var:fur_xp}} * {{#var:sph}} * 8 }} }}
+| {{formatnum: {{#expr: {{#var:fur_xp}} * {{#var:sph}} * 12 }} }}
+| {{formatnum: {{#expr: {{#var:fur_xp}} * {{#var:sph}} * 16 }} }}
+|-
+| 42
+| {{plinkt|Fish stall|pic=Raw salmon}}
+| {{LeagueRegion|Fremennik,Kourend}}
+| {{formatnum: {{#expr: {{#var:fish_xp}} * {{#var:sph}} * 5 }} }}
+| {{formatnum: {{#expr: {{#var:fish_xp}} * {{#var:sph}} * 8 }} }}
+| {{formatnum: {{#expr: {{#var:fish_xp}} * {{#var:sph}} * 12 }} }}
+| {{formatnum: {{#expr: {{#var:fish_xp}} * {{#var:sph}} * 16 }} }}
+|-
+| 49
+| {{plinkt|Crossbow stall|pic=Bronze bolts}}
+| {{LeagueRegion|Fremennik}}
+| {{formatnum: {{#expr: {{#var:crossbow_xp}} * {{#var:sph}} * 5 }} }}
+| {{formatnum: {{#expr: {{#var:crossbow_xp}} * {{#var:sph}} * 8 }} }}
+| {{formatnum: {{#expr: {{#var:crossbow_xp}} * {{#var:sph}} * 12 }} }}
+| {{formatnum: {{#expr: {{#var:crossbow_xp}} * {{#var:sph}} * 16 }} }}
+|-
+| 50
+| {{plinkt|Silver stall|pic=Silver ore}}
+| {{LeagueRegion|Fremennik,Tirannwn,Kandarin,Kourend}}
+| {{formatnum: {{#expr: {{#var:silver_xp}} * {{#var:sph}} * 5 }} }}
+| {{formatnum: {{#expr: {{#var:silver_xp}} * {{#var:sph}} * 8 }} }}
+| {{formatnum: {{#expr: {{#var:silver_xp}} * {{#var:sph}} * 12 }} }}
+| {{formatnum: {{#expr: {{#var:silver_xp}} * {{#var:sph}} * 16 }} }}
+|-
+| 65
+| {{plinkt|Spice stall|pic=Spice}}
+| {{LeagueRegion|Tirannwn,Kandarin,Varlamore}}
+| {{formatnum: {{#expr: {{#var:spice_xp}} * {{#var:sph}} * 5 }} }}
+| {{formatnum: {{#expr: {{#var:spice_xp}} * {{#var:sph}} * 8 }} }}
+| {{formatnum: {{#expr: {{#var:spice_xp}} * {{#var:sph}} * 12 }} }}
+| {{formatnum: {{#expr: {{#var:spice_xp}} * {{#var:sph}} * 16 }} }}
+|-
+| 65
+| {{plinkt|Magic stall|pic=Air rune}}
+| {{LeagueRegion|Kandarin}}
+| {{formatnum: {{#expr: {{#var:magic_xp}} * {{#var:sph}} * 5 }} }}
+| {{formatnum: {{#expr: {{#var:magic_xp}} * {{#var:sph}} * 8 }} }}
+| {{formatnum: {{#expr: {{#var:magic_xp}} * {{#var:sph}} * 12 }} }}
+| {{formatnum: {{#expr: {{#var:magic_xp}} * {{#var:sph}} * 16 }} }}
+|-
+| 65
+| {{plinkt|Scimitar stall|pic=Iron scimitar}}
+| {{LeagueRegion|Kandarin}}
+| {{formatnum: {{#expr: {{#var:scim_xp}} * {{#var:sph}} * 5 }} }}
+| {{formatnum: {{#expr: {{#var:scim_xp}} * {{#var:sph}} * 8 }} }}
+| {{formatnum: {{#expr: {{#var:scim_xp}} * {{#var:sph}} * 12 }} }}
+| {{formatnum: {{#expr: {{#var:scim_xp}} * {{#var:sph}} * 16 }} }}
+|-
+| 75
+| {{plinkt|Gem stall|pic=Sapphire}}
+| {{LeagueRegion|Kandarin,Fremennik,Kourend,Tirannwn,Varlamore}}
+| {{formatnum: {{#expr: {{#var:gem_xp}} * {{#var:sph}} * 5 }} }}
+| {{formatnum: {{#expr: {{#var:gem_xp}} * {{#var:sph}} * 8 }} }}
+| {{formatnum: {{#expr: {{#var:gem_xp}} * {{#var:sph}} * 12 }} }}
+| {{formatnum: {{#expr: {{#var:gem_xp}} * {{#var:sph}} * 16 }} }}
+|-
+| 75
+| {{plinkt|Gem stall (Mor Ul Rek)|pic=Onyx}}
+| {{LeagueRegion|Karamja}}
+| {{formatnum: {{#expr: {{#var:gem_xp}} * {{#var:sph}} * 5 }} }}
+| {{formatnum: {{#expr: {{#var:gem_xp}} * {{#var:sph}} * 8 }} }}
+| {{formatnum: {{#expr: {{#var:gem_xp}} * {{#var:sph}} * 12 }} }}
+| {{formatnum: {{#expr: {{#var:gem_xp}} * {{#var:sph}} * 16 }} }}
+|-
+| 82
+| {{plinkt|Ore stall (Mor Ul Rek)|pic=Runite ore}}
+| {{LeagueRegion|Karamja}}
+| {{formatnum: {{#expr: {{#var:ore_xp}} * {{#var:sph}} * 5 }} }}
+| {{formatnum: {{#expr: {{#var:ore_xp}} * {{#var:sph}} * 8 }} }}
+| {{formatnum: {{#expr: {{#var:ore_xp}} * {{#var:sph}} * 12 }} }}
+| {{formatnum: {{#expr: {{#var:ore_xp}} * {{#var:sph}} * 16 }} }}
+|}
+
+==Temporary boosts==
+{| class="wikitable sortable"
+! colspan=2 | Item !! width=100 | Region !! Notes
+|-
+| align=center | {{plinkp|Poison chalice}} || [[Poison chalice]] ||{{DPL|Kandarin}} || Boosts [[Thieving]] by ±0-1. May inflict damage up to 90% of total HP.
+|-
+| align=center | {{plinkp|Bandit's brew}} || [[Bandit's brew]] ||{{DPL|Desert}} || Boosts [[Thieving]] by 1. Only purchasable from [[The Big Heist Lodge]].
+|-
+| align=center | {{plinkp|Spring sq'irkjuice}} || [[Spring sq'irkjuice]] ||{{DPL|Desert}} || Boosts [[Thieving]] by 1. Obtained with level 25 [[Thieving]] from the [[Sorceress's Garden]] [[minigame]].
+|-
+| align=center | {{plinkp|Autumn sq'irkjuice}} || [[Autumn sq'irkjuice]] ||{{DPL|Desert}} || Boosts [[Thieving]] by 2. Obtained with level 45 [[Thieving]] from the [[Sorceress's Garden]] [[minigame]].
+|-
+| align=center | {{plinkp|Summer sq'irkjuice}} || [[Summer sq'irkjuice]] ||{{DPL|Desert}} || Boosts [[Thieving]] by 3. Obtained with level 65 [[Thieving]] from the [[Sorceress's Garden]] [[minigame]].
+|}
+
+== Other equipment ==
+{| class="wikitable sortable" 
+! colspan=2 | Item !! width=100 | Region !! Notes
+|-
+| align=center | {{plinkp|Lockpick}} || [[Lockpick]] || All || Only obtainable in the starting area from [[young impling]]s with level 22 [[Hunter]]. May also be obtained from [[Rogues]] {{DPIcon|Wilderness}}, the [[Yanille agility dungeon]] {{DPIcon|Kandarin}}, [[Martin Thwait's Lost and Found]] {{DPIcon|Asgarnia}}, [[Scavenger beast]]s {{DPIcon|Kourend}}, or [[Bandit (Bandit Camp)|desert bandits]]{{DPIcon|Desert}}. Required for some chests/doors and improves the success rate on others.
+|-
+| align=center | {{plinkp|Dodgy necklace}} || [[Dodgy necklace]] || All || While equipped, provides a 25% chance to prevent the player from being stunned and damaged while pickpocketing. Has 10 charges. Obtainable with level 16 [[Crafting]] and level 7 [[Magic]].
+|-
+| align=center | {{plinkp|Gloves of silence}} || [[Gloves of silence]] ||{{DPL|Kandarin}} || While equipped, reduces a player's chance of failure while pickpocketing by 5%. Degradable and repairable. Requires 54 [[Hunter]] to equip. Obtainable with level 57 [[Hunter]]. Does not stack with the [[Ardougne cloak]].
+|-
+| align=center | {{plinkp|Ardougne cloak 3}} || [[Ardougne cloak 3]] ||{{DPL|Kandarin}} || 10% increased chance of succeeding when pickpocketing around Gielinor (even if the cloak is not equipped).
+|-
+| align=center | {{plinkp|Rogue mask}} || [[Rogue outfit]] || {{DPL|Asgarnia}} || While wearing pieces of the rogue armour, there is a chance of pickpocketing twice the loot from an NPC, with the full set guaranteeing double loot. Each piece increases the chance of double loot by 20%. Experience drops remain unaffected.
+|}
+
+===Skillcapes===
+{| class="wikitable sortable"
+! colspan=2 | Item !! width=100 | Region !! Master !! Notes
+|-
+| align=center | {{plinkp|Thieving cape}} || [[Thieving cape]] ||{{DPL|Asgarnia}} || [[Martin Thwait]] || While equipped, players pickpocketing NPCs will have an additional 10% chance of being successful. This effect stacks multiplicatively with the [[Ardougne Diary]] {{DPIcon|Kandarin}} or [[gloves of silence]] {{DPIcon|Kandarin}} bonuses.
+|-
+| align=center | {{plinkp|Max cape}} || [[Max cape]] ||{{DPL|Varlamore}} || [[Leagues Tutor]] || While equipped, has the same passive bonus as the [[thieving cape]]: players pickpocketing NPCs will have an additional 10% chance of being successful. This effect stacks multiplicatively with the [[Ardougne Diary]] {{DPIcon|Kandarin}} or [[gloves of silence]] {{DPIcon|Kandarin}} bonuses.
+|}
+
+==Quests==
+{| class="wikitable sortable lighttable"
+|-
+! Quest !! Base XP<br>Reward !! Requirements !! Required Regions !! Autocompleted Regions
+|-
+| [[Tower of Life]] || 500 || {{SCP|Construction|10|link=yes}} || {{DPL|Kandarin}} || 
+|-
+| [[Spirits of the Elid]] || 1,000 || {{SCP|Magic|33|link=yes}}<br>{{SCP|Thieving|37|link=yes}}<br>{{SCP|Ranged|37|link=yes}}<br>{{SCP|Mining|37|link=yes}} || {{DPL|Desert}} || 
+|-
+| [[Biohazard]] || 1,250 || align=center | <nowiki>-</nowiki> || {{DPL|Asgarnia}}<br>{{DPL|Kandarin}} || {{DPL|Fremennik}}<br>{{DPL|Tirannwn}}
+|-
+| [[Hazeel Cult]] || 1,500 || align=center | <nowiki>-</nowiki> || {{DPL|Kandarin}} || {{DPL|Desert}}<br>{{DPL|Fremennik}}
+|-
+| [[Fight Arena]] || 2,175 || align=center | <nowiki>-</nowiki> || {{DPL|Kandarin}} || {{DPL|Desert}}<br>{{DPL|Fremennik}}
+|- 
+| [[The Path of Glouphrie]] || 5,000 || {{SCP|Thieving|56|link=yes}} || {{DPL|Kandarin}} || 
+|-
+| [[Contact!]] || 7,000 || align=center | <nowiki>-</nowiki> || {{DPL|Desert}} || 
+|-
+| [[Death on the Isle]] || 10,000 || {{SCP|Thieving|34|link=yes}}<br>{{SCP|Agility|32|link=yes}} || {{DPL|Varlamore}} || 
+|-
+| [[Grim Tales]] || 25,000 || {{SCP|Agility|59|link=yes}}<br>{{SCP|Farming|45|link=yes}}<br>{{SCP|Herblore|52|link=yes}}<br>{{SCP|Thieving|58|link=yes}}<br>{{SCP|Woodcutting|71|link=yes}} || {{DPL|Asgarnia}} || 
+|}
+
+===XP rewards with skill choice===
+{| class="wikitable sortable lighttable"
+|-
+! Quest !! Base XP<br>Reward !! Requirements !! Required Regions !! Autocompleted Regions
+|-
+| [[In Search of Knowledge]] || 10,000 || align=center | <nowiki>-</nowiki> || {{DPL|Kourend}}
+|-
+| [[Sins of the Father]] || 15,000 6 times || {{SCP|Woodcutting|62|link=yes}}<br>{{SCP|Fletching|60|link=yes}}<br>{{SCP|Crafting|56|link=yes}}<br>{{SCP|Agility|52|link=yes}}<br>{{SCP|Attack|50|link=yes}}<br>{{SCP|Slayer|50|link=yes}}<br>{{SCP|Magic|49|link=yes}} || {{DPL|Morytania}} || 
+|}
+
+{{Demonic Pacts League}}

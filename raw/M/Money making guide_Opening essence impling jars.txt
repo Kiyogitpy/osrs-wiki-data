@@ -1,0 +1,65 @@
+{{Mmgtable
+|Activity = Opening [[essence impling jar]]s
+|Image = [[File:Essence impling.png|300px]]
+|Skill = {{SCP|Construction|42}} recommended<br/>
+{{SCP|Magic|96}} recommended<br/>
+[[Clue scroll (medium)#Skill requirements|Various]] (for clue steps)
+|Item =
+* {{Coins|5000000}}+ recommended
+* [[Spade]]
+* A [[Light sources|light source]]
+* [[Graceful outfit]]
+* [[Stamina potion]]s
+* [[Teleportation]] items
+* [[STASH#Medium|Medium STASH units]] built and filled
+|Quest = [[Clue scroll (medium)#Quest requirements|Various]] (for clue steps)
+|Intensity = High
+|Other =
+* [[Tree Gnome Village]] to use [[Spirit tree]]s
+* Partial completion of [[Fairytale II - Cure a Queen]] to use [[Fairy rings]]
+* [[Ardougne Diary#Easy|Ardougne Easy Diary]] for the [[Ardougne cloak]]
+* [[Kandarin Diary#Easy|Kandarin Easy Diary]] for the [[Kandarin headgear]]
+|Other Benefits = Some {{SCP|Combat}}
+|isperkill = y
+|kph = 20
+|kph name = Clues per hour
+|Input1 = Essence impling jar
+|Input1num = 50
+|Input2 = Stamina potion(4)
+|Input2num = 8
+|Input2isph = y
+|Input3 = Coins
+|Input3num = 80000
+|Input3value = 1
+|Input3isph = y
+|Input3note = Runes and teleport charges
+|Output1 = Impling jar
+|Output1num = 50*0.9
+|Output2 = Essence impling jar
+|Output2num = 50
+|Output2value = {{ImpValue|essence|jar=no}}
+|Output2note = (regular loot)
+|Output3 = Clue scroll (medium)
+|Output3num = 1
+|Output3value = {{#vardefineecho:valmedclue|{{#expr:4*{{MediumClueValue}}}}}}
+|Output4note = Other [[Clue scroll (medium)|medium clue scroll]] loot
+|Location = All over [[Gielinor]] except the [[Wilderness]]
+|Category = Processing
+|Members = Yes
+|Details =
+
+Completing medium clue scrolls is the only way to obtain certain [[Treasure Trails#Medium rewards|cosmetic items]] as well as the very valuable [[ranger boots]] (worth {{NoCoins|{{GEP|Ranger boots}}|c}}). This makes completing medium clues rather profitable, with the average clue reward valued at {{NoCoins|floor({{#var:valmedclue}})|c}}.
+
+While [[Eclectic impling jar]]s are more commonly known for their 1/25 chance to contain a medium clue scroll, [[Essence impling jar]]s can also be opened to obtain medium clue scrolls at a 1/50 rate. This makes them less popular but more cost effective and profitable. At current rates, it would cost on average {{Coins|50*({{ImpValue|essence|jar=yes}}-{{GEP|Essence impling jar}}) round 0}} per medium clue scroll from [[Essence impling jar]]s compared to {{Coins|25*({{ImpValue|eclectic|jar=yes}}-{{GEP|Eclectic impling jar}}) round 0}} if obtained from [[Eclectic impling jar]]s.
+
+Because many [[Essence impling jars]] need to be opened per medium clue, it is important to minimise time spent opening jars by taking advantage of the fact that dropped clues persist for 1 hour before despawning. Start at a convenient bank such as the [[Grand Exchange]] or the [[Crafting Guild]]. Withdraw 15 [[Essence impling jar]]s, and spam click on the last jar in your inventory. When you receive a clue, drop it on the ground. Open your bank, click on the Deposit Inventory button, withdraw 15 more jars and repeat until you have 10+ clues on the ground. Then set up your inventory with teleports and jewellery and start completing your clues. Opening jars with an empty inventory is faster because spam clicking on a jar opens all jars in the inventory almost instantly, enabling the maximum amount of jars opened per tick spent banking.
+
+To maximise profit per hour, it is important to complete each step of the clue as quickly as possible. While using [[Teleportation|teleports]] to get around is expensive, it will save a lot of time. The [[amulet of glory]], [[games necklace]], [[ring of dueling]], [[necklace of passage]], [[Digsite pendant]], and [[Xeric's talisman]] are essential. [[Spellbook Swap]] can be used to cast teleport from every [[spellbook]]. As you need inventory space for these teleportation items, [[STASH#Medium|STASH units]] can be used to save inventory space on [[Treasure Trails/Guide/Emote clues/Items#Level 2 Clues (medium)|clue items]]. Alternatively, building portals in your [[player-owned house]] and carrying a stack of [[Teleport to house|house teletabs]] can save on inventory space, runes and spellbook switching.
+
+[[Clue scroll (master)|Master clue scrolls]] have a drop rate of 1/30, and if completed in an effective manner, in 6-8 minutes, the hourly profit from opening Essence impling jars will increase by approximately {{NoCoins|floor(({{#vardefineecho:valmasterclue|{{#expr:6*{{MasterClueValue}}}}}}*(60.0/7.0))/(30.0))}} gp/h
+
+==References==
+{{Reflist}}
+}}
+{{Money making}}
+[[Category:MMG/Processing]]

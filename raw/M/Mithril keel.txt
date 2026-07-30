@@ -1,0 +1,88 @@
+{{Infobox Ship Part
+|defver = 2
+|version1 = Skiff
+|version2 = Sloop
+|name = Mithril keel
+|image1 = [[File:Mithril keel (skiff).png|280px]]
+|image2 = [[File:Mithril keel (sloop).png|280px]]
+|icon = [[File:Mithril keel icon.png]]
+|type = [[Keel]]
+|release = [[19 November]] [[2025]]
+|update = Sailing is OUT TODAY!
+|members = Yes
+|examine = A durable keel made from mithril keel parts.
+|id1 = 59519
+|id2 = 59526
+|itemid1 = 32187
+|itemid2 = 23188
+}}
+A '''mithril keel''' is a [[core boat part]] that increases the hitpoints and armour of a [[boat]]. It is built via the [[boat schematics]] board at the [[Shipyard]], requiring level 54 [[Sailing]] and 50 [[Construction]], granting a variable amount of Construction experience depending on the type of boat.
+
+==Comparison==
+===Required materials===
+{| class="wikitable"
+!colspan=2| Skiff
+!
+!colspan=2| Sloop
+|-
+|{{plinkt|Mithril keel parts}} x 10
+!
+|{{plinkt|Large mithril keel parts}} x 16
+|-
+|{{plinkt|Lead bar}} x 5
+!
+|{{plinkt|Lead bar}} x 5
+|}
+
+===Keel stats===
+{{Boat Keel Stats}}
+
+==Creation==
+'''Ingredients and requirements are different for each of the three types of boats. Select the type below for accurate information.'''
+{{Switch infobox
+|text1 = Skiff
+|item1 = 
+{{Recipe
+|skill1 = Sailing
+|skill1lvl = 54
+|skill1boostable = Yes
+|skill1exp = 0
+|skill2 = Construction
+|skill2lvl = 50
+|skill2boostable = Yes
+|skill2exp = 511
+|members = Yes
+|ticks = 5
+|facilities = Boat schematics
+|mat1 = Mithril keel parts
+|mat1quantity = 10
+|mat2 = Lead bar
+|mat2quantity = 5
+|output1= Mithril keel
+|output1pic = Mithril keel icon
+|output1subtxt = Skiff
+}}
+|text2 = Sloop
+|item2 = 
+{{Recipe
+|skill1 = Sailing
+|skill1lvl = 54
+|skill1boostable = Yes
+|skill1exp = 0
+|skill2 = Construction
+|skill2lvl = 50
+|skill2boostable = Yes
+|skill2exp = 811
+|members = Yes
+|ticks = 5
+|facilities = Boat schematics
+|mat1 = Large mithril keel parts
+|mat1quantity = 16
+|mat2 = Lead bar
+|mat2quantity = 5
+|output1= Mithril keel
+|output1pic = Mithril keel icon
+|output1subtxt = Sloop
+}}}}
+
+{{Shipbuilding}}

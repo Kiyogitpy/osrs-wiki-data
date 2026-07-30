@@ -1,0 +1,136 @@
+{{Redirect|ROTE|the robes which grant additional runes when runecrafting|Raiments of the Eye}}
+{{Infobox Item
+|version1 = Uncharged
+|version2 = Charged
+|name = Ring of the elements
+|image1 = [[File:Ring of the elements (uncharged).png]]
+|image2 = [[File:Ring of the elements.png]]
+|release = [[23 March]] [[2022]]
+|update = Guardians of the Rift Launch
+|members = Yes
+|quest = No
+|tradeable1 = Yes
+|tradeable2 = No
+|equipable = Yes
+|stackable = No
+|noteable1 = Yes
+|noteable2 = No
+|options1 = Wear, Rub, Drop
+|options2 = Wear, Rub, Last Destination, Uncharge
+|wornoptions1 = None
+|wornoptions2 = Last Destination, Air Altar, Water Altar, Earth Altar, Fire Altar
+|examine = A mystical ring.
+|value = 2000
+|weight = 0.010
+|exchange1 = Yes
+|exchange2 = No
+|id1 = 26815
+|id2 = 26818
+|leagueRegion = Desert
+}}
+{{Synced switch
+|version1 = [[File:Ring of the elements (uncharged) detail.png|left|130px]]
+|version2 = [[File:Ring of the elements detail.png|left|130px]]
+}}
+The '''ring of the elements''' is an item purchased from the [[Guardians of the Rift]] reward [[Temple Supplies|shop]] for 400 [[abyssal pearls]]. It teleports players near the [[Runic altar#Elemental|elemental runic altars]]. It also counts as a piece of [[warm clothing]] at [[Wintertodt]], regardless of charge. When charged, the ring is untradeable.
+
+The ring is charged by using one of each [[Elemental rune|elemental rune]] ([[Air rune|air]], [[Earth rune|earth]], [[Fire rune|fire]], [[Water rune|water]]) and one [[Law rune|law rune]] together on the ring, costing {{Coins|{{GEP|Air rune}} + {{GEP|Water rune}} + {{GEP|Earth rune}} + {{GEP|Fire rune}} + {{GEP|Law rune}}|c}} per teleport. The ring can hold up to 10,000 charges, costing {{Coins|({{GEP|Air rune}} + {{GEP|Water rune}} + {{GEP|Earth rune}} + {{GEP|Fire rune}} + {{GEP|Law rune}}) * 10000|c}} to fully charge. The number of charges is tracked by player, meaning a second ring owned by the player will have the same number of charges as the first. Players can receive the runes back through the ring's right-click "Uncharge" option [[Bank-use item|while at almost any bank]].
+
+==Combat stats==
+{{Infobox Bonuses
+|version1 = Uncharged
+|version2 = Charged
+|astab = 0
+|aslash = 0
+|acrush = 0
+|amagic = 0
+|arange = 0
+|dstab = 0
+|dslash = 0
+|dcrush = 0
+|dmagic = 0
+|drange = 0
+|str = 0
+|rstr = 0
+|mdmg = 0
+|prayer = 0
+|slot = ring
+}}
+
+==Charging==
+{| class="wikitable align-right-2"
+!Resource
+!Cost per charge
+|-
+|1 x {{plink|Air rune}}
+|{{Coins|{{GEP|Air rune}}}}
+|-
+|1 x {{plink|Earth rune}}
+|{{Coins|{{GEP|Earth rune}}}}
+|-
+|1 x {{plink|Fire rune}}
+|{{Coins|{{GEP|Fire rune}}}}
+|-
+|1 x {{plink|Water rune}}
+|{{Coins|{{GEP|Water rune}}}}
+|-
+|1 x {{plink|Law rune}}
+|{{Coins|{{GEP|Law rune}}}}
+|-
+! '''Total cost per charge'''
+| style="text-align:right;" | {{Coins|({{GEP|Air rune}}+{{GEP|Earth rune}}+{{GEP|Fire rune}}+{{GEP|Water rune}}+{{GEP|Law rune}})}}
+|-
+! '''Total cost to fully charge (10,000)'''
+| style="text-align:right;" | {{Coins|(({{GEP|Air rune}}+{{GEP|Earth rune}}+{{GEP|Fire rune}}+{{GEP|Water rune}}+{{GEP|Law rune}}) * 10000)}}
+|}
+
+==Teleportation options==
+{{TeleportLocationTableHead}}
+{{TeleportLocationLine|name=South of the [[Air Altar]] entrance|x=2981|y=3276|r=2}}
+{{TeleportLocationLine|name=West of the [[Water Altar]] entrance|x=3170|y=3155|r=2}}
+{{TeleportLocationLine|name=West of the [[Earth Altar]] entrance|x=3288|y=3468|r=2}}
+{{TeleportLocationLine|name=North of the [[Fire Altar]] entrance|x=3314|y=3279|r=2}}
+{{TableBottom}}
+
+==Shop locations==
+{{Store locations list|Ring of the elements}}
+
+==Used in recommended equipment==
+{{Used in recommended equipment|Ring of the elements}}
+
+==Gallery==
+<gallery mode="packed" heights="150" style="text-align:left">
+Ring of the elements teleport (Air Altar).gif|A player teleports to the [[Air Altar]].
+Ring of the elements teleport (Water Altar).gif|A player teleports to the [[Water Altar]].
+Ring of the elements teleport (Earth Altar).gif|A player teleports to the [[Earth Altar]].
+Ring of the elements teleport (Fire Altar).gif|A player teleports to the [[Fire Altar]].
+</gallery>
+
+==Transcript==
+{{Hastranscript|item}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 31 March 2022
+|update = None
+|type = hotfix
+|change = The ring of elements can no longer be uncharged away from a bank.
+}}
+{{Subject changes
+|date = 30 March 2022
+|update = Guardians of the Rift Improvements
+|change = The "Check" option on the charged ring has been changed to "Uncharge", allowing players to receive the runes used upon doing so.
+}}
+{{Subject changes footer}}
+
+==Trivia==
+* The ring's setting is in the same shape as the head of the [[elemental talisman]].
+* When selecting the "Last Destination" option on the ring without having ever used it before, it will prompt the player with the normal "Rub" options menu.
+
+{{Guardians of the Rift}}
+{{Teleportation items}}
+{{Rings}}
+[[Category:Warm clothing]]
+[[Category:Collection log items]]
+[[Category:Items with charges]]

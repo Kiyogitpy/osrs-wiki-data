@@ -1,0 +1,118 @@
+{{External|rs|rsc}}
+{{Infobox Item
+|version1 = Potato
+|version2 = Meat
+|name = Incomplete stew
+|image = [[File:Incomplete stew.png]]
+|release = [[11 June]] [[2001]]
+|update = New fishing skill and more cooking
+|members = No
+|quest = No
+|tradeable = Yes
+|equipable = No
+|stackable = No
+|noteable = Yes
+|options = Drop
+|examine1 = I need to add some meat too.
+|examine2 = I need to add some potato too.
+|value = 4
+|weight1 = 1.000
+|weight2 = 1.200
+|id1 = 1997
+|id2 = 1999
+}}
+[[File:Incomplete stew detail.png|left|130px]]
+'''Incomplete stew''' is made by using a [[potato]], [[cooked meat]], or a [[cooked chicken]] on a [[bowl of water]], requiring level 25 Cooking. The final product is the same regardless of which of the two types of meat is used. The ingredients can be added in any order. Adding the last ingredient creates an [[uncooked stew]].
+
+==Creation==
+<tabber>
+Meat (meat)=
+{{Recipe
+|skill1 = Cooking
+|skill1lvl = 25
+|skill1boostable = Yes
+|skill1exp = 0
+|members = No
+|ticks = 2
+|mat1 = Cooked meat
+|mat2 = Bowl of water
+|output1 = Incomplete stew#Meat
+|output1pic = Incomplete stew
+|output1cost = No
+}}
+|-|
+Meat (chicken)=
+{{Recipe
+|skill1 = Cooking
+|skill1lvl = 25
+|skill1boostable = Yes
+|skill1exp = 0
+|members = No
+|ticks = 2
+|mat1 = Cooked chicken
+|mat2 = Bowl of water
+|output1 = Incomplete stew#Meat
+|output1pic = Incomplete stew
+|output1cost = No
+}}
+|-|
+Potato=
+{{Recipe
+|skill1 = Cooking
+|skill1lvl = 25
+|skill1boostable = Yes
+|skill1exp = 0
+|members = No
+|ticks = 2
+|mat1 = Potato
+|mat2 = Bowl of water
+|output1 = Incomplete stew#Potato
+|output1pic = Incomplete stew
+|output1cost = No
+}}
+</tabber>
+
+==Products==
+{{Uses material list|Incomplete stew#Meat|Incomplete stew#Potato}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 26 February 2015
+|update = The Grand Exchange
+|change = The item was made untradeable on the [[Trading Post]]/[[Grand Exchange]].
+}}
+{{Subject changes
+|date = 30 January 2006
+|update = Runesquares, Harpie Bugs and new potato recipes!
+|change = The item was graphically updated.
+}}
+{{Subject changes footer}}
+
+===Gallery (historical)===
+{{Switch infobox
+|text1 = Potato
+|item1 =
+|text2 = Meat
+|item2 =
+}}
+{|style="text-align: center" cellpadding="15"
+|[[File:Incomplete stew detail (historical).png|center|300x150px]] 
+|[[File:Incomplete stew detail.png|center|300x150px]]
+|-
+|
+{{Synced switch
+|version1 = [[File:Incomplete stew (potato) (historical).png|center]]
+|version2 = [[File:Incomplete stew (meat) (historical).png|center]] 
+}}
+|[[File:Incomplete stew.png|center]]
+|-
+|29 March 2004 ⁠–<br/>30 January 2006
+|30 January 2006 ⁠–<br/>present
+|}
+
+==Trivia==
+*Making an incomplete stew will give a chatbox message {{mes|You cut up the [meat/potato] and put it into the bowl.}} Despite this, a [[knife]] is not needed to make it.
+*[[Bank]] placeholders for incomplete stews cannot be created.
+
+{{Bowls}}

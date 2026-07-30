@@ -1,0 +1,260 @@
+{{Infobox Item
+|version1 = Charged
+|version2 = Uncharged
+|name1 = Infernal axe
+|name2 = Infernal axe (uncharged)
+|image1 = [[File:Infernal axe.png]]
+|image2 = [[File:Infernal axe (uncharged).png]]
+|release = [[27 August]] [[2015]]
+|update = Cerberus - The Hellhound Boss
+|members = Yes
+|quest = No
+|tradeable = No
+|equipable = Yes
+|stackable = No
+|noteable = No
+|options1 = Wield, Check, Drop
+|options2 = Wield, Drop
+|wornoptions1 = Check
+|wornoptions2 = None
+|examine = A very powerful, fiery hatchet.
+|value1 = 99801
+|value2 = 99800
+|weight = 1.814
+|id1 = 13241
+|id2 = 13242
+}}
+{{Synced switch
+|version1 = [[File:Infernal axe detail.png|left|130px]]
+|version2 = [[File:Infernal axe (uncharged) detail.png|left|130px]]
+}}
+[[File:Smouldering stone.gif|left|frame|A player uses a smouldering stone to create an infernal tool.]]
+The '''infernal axe''' is a special type of [[axe]] that is created by using a [[smouldering stone]] on a [[dragon axe]], requiring 61 [[Woodcutting]]{{Boostable|no}} and 85 [[Firemaking]]{{Boostable|no}} to create. Creating the axe grants 350 Firemaking and 200 Woodcutting experience.
+
+While chopping a tree with the infernal axe in the inventory or equipped, there is a 1/3 chance that the logs will be consumed as they are chopped, giving half of the Firemaking experience that would usually be gained by burning them the normal way. For example, [[redwood logs]] that are burnt by the infernal axe (which does '''not''' require level 90 Firemaking) will grant 175 Firemaking experience rather than the 350 experience that is granted by burning it normally. Experience gained from logs burnt by the infernal axe is increased by the [[Pyromancer outfit]] bonus.
+
+The infernal axe does not consume [[bruma root]]s within the [[Wintertodt]], [[sulliuscep]] mushrooms, or [[celastrus bark]], instead acting as a regular dragon axe when cutting these trees. When chopping [[infected root]]s, it will only consume charges when a log is burned, and will not burn [[demonic tear]]s.
+
+The infernal axe cannot be reverted back to a tradeable dragon axe or smouldering stone. If lost on death in level 20 or higher [[Wilderness]], it is converted to {{NoCoins|11,976}} [[coins]].
+
+==Combat stats==
+{{Infobox Bonuses
+|version1 = Charged
+|version2 = Uncharged
+|astab = -2
+|aslash = +38
+|acrush = +32
+|amagic = 0
+|arange = 0
+|dstab = 0
+|dslash = +1
+|dcrush = 0
+|dmagic = 0
+|drange = 0
+|str = +42
+|rstr = 0
+|mdmg = 0
+|prayer = 0
+|slot = weapon
+|speed = 5
+|attackrange = 1
+|combatstyle = Axe
+|image = [[File:Infernal axe equipped.png|200px]]
+|altimage1 = [[File:Infernal axe equipped female.png|200px]]
+|altimage2 = [[File:Infernal axe (uncharged) equipped female.png|200px]]
+}}
+
+{{CombatStyles|Axe|speed=5|attackrange=1}}
+
+==Special attack ==
+[[File:Lumber Up.gif|frame|A player performs the infernal axe's special attack, ''Lumber Up''.]]
+The infernal axe has a [[special attacks|special attack]], ''Lumber Up'', that it shares with the [[dragon axe|dragon]], [[3rd age axe|3rd age]], and [[crystal axe|crystal axes]] and their variants. It [[Temporary skill boost|temporarily boosts]] the player's [[Woodcutting]] level by 3, consuming 100% of the player's special attack energy. The boost degrades every 60 seconds, with the player's Woodcutting level returning to normal after 3 minutes. Using [[Preserve]] can increase the duration by 50%.
+
+Note that any levels boosted above 99 with the special attack will be treated as 99. Therefore, you will start to receive diminishing returns with the special attack at level 97 and 98,{{CiteTwitter|author=Mod Ash|url=https://twitter.com/JagexAsh/status/1375844352098975753|date=27 March 2021|archiveurl=https://reldo.runescape.wiki/i/98237|archivedate=29 March 2021}} with visible boosts past level 99 only notably influencing the [[clue nest]] chances.{{CiteTwitter|author=Mod Ash|url=https://twitter.com/JagexAsh/status/1573018832998109185|date=22 September 2022|archiveurl=https://reldo.runescape.wiki/i/102590|archivedate=10 June 2023|quote=The formula for dropping clue nests only benefits from visible boosts. So the +7 invisible one won't help, but a visible boost would help beyond 99 if you can get one.}}
+
+==Creation==
+{{Recipe
+|skill1 = Woodcutting
+|skill1lvl = 61
+|skill1boostable = No
+|skill1exp = 200
+|skill2 = Firemaking
+|skill2lvl = 85
+|skill2boostable = No
+|skill2exp = 350
+|members = Yes
+|ticks = 3
+|mat1 = Dragon axe
+|mat2 = Smouldering stone
+|output1 = Infernal axe
+|output1cost = No
+}}
+
+==Products==
+{{Uses material list|Infernal axe}}
+
+==Degradation==
+The infernal axe is able to burn 5,000 logs before degrading. When fully degraded, the infernal axe behaves the same as a dragon axe, including its special attack. The axe's remaining charges can be checked via its right-click menu, and will be displayed as a percentage in the chat window.
+
+Using a [[smouldering stone]] or [[dragon axe]] on a degraded infernal axe will consume the item, restoring 5,000 charges and granting 350 Firemaking and 200 Woodcutting experience.
+{|class="wikitable"
+! colspan="2" |Item
+!Cost
+!Cost per charge
+|-
+|{{plinkt|Smouldering stone}}
+|{{Coins|{{GEP|Smouldering_stone}}}}
+|{{Coins|{{GEP|Smouldering_stone}}/5000}}
+|-
+|{{plinkt|Dragon axe}}
+|{{Coins|{{GEP|Dragon axe}}}}
+|{{Coins|{{GEP|Dragon axe}}/5000}}
+|-
+|}
+
+==Treasure Trails==
+{{EmoteClueHeader}}
+{{EmoteClue|tier=master|emote=Stamp|location=Western side of the [[Enchanted Valley]] ({{Fairycode|bkq}})|item1=Infernal axe|variation=Dragon axe|cost={{GEP|Dragon axe}}+{{GEP|Smouldering stone}}}}
+{{EmoteClueBottom}}
+The Infernal axe is also an item Falo requires players to show him when he sings: "A fiery axe of great inferno, when you use it, you'll wonder where the logs go." 
+
+The uncharged version of the axe can be used.
+
+== Cost analysis ==
+At current Grand Exchange prices, one stone charge costs approximately {{Coins|{{GEP|Smouldering stone}}/5000}} and one axe charge costs approximately {{Coins|{{GEP|Dragon axe}}/5000}}.
+
+{|class="wikitable"
+!colspan="2"|Logs
+!Level
+!{{SCP|Firemaking}} Exp
+!Cost/XP Stone
+!Cost/XP Axe
+|-
+|{{plinkt|Logs}}
+|1
+|20
+|{{Coins|-{{GEP|Smouldering stone}}/5000/20}}
+|{{Coins|-{{GEP|Dragon axe}}/5000/20}}
+|-
+|{{plinkt|Achey tree logs}}
+|1
+|20
+|{{Coins|-{{GEP|Smouldering stone}}/5000/20}}
+|{{Coins|-{{GEP|Dragon axe}}/5000/20}}
+|-
+|{{plinkt|Oak logs}}
+|15
+|30
+|{{Coins|-{{GEP|Smouldering stone}}/5000/30}}
+|{{Coins|-{{GEP|Dragon axe}}/5000/30}}
+|-
+|{{plinkt|Willow logs}}
+|30
+|45
+|{{Coins|-{{GEP|Smouldering stone}}/5000/45}}
+|{{Coins|-{{GEP|Dragon axe}}/5000/45}}
+|-
+|{{plinkt|Teak logs}}
+|35
+|52.5
+|{{Coins|-{{GEP|Smouldering stone}}/5000/52.5}}
+|{{Coins|-{{GEP|Dragon axe}}/5000/52.5}}
+|-
+|{{plinkt|Jatoba logs}}
+|40
+|60
+|{{Coins|-{{GEP|Smouldering stone}}/5000/60}}
+|{{Coins|-{{GEP|Dragon axe}}/5000/60}}
+|-
+|{{plinkt|Maple logs}}
+|45
+|67.5
+|{{Coins|-{{GEP|Smouldering stone}}/5000/77.5}}
+|{{Coins|-{{GEP|Dragon axe}}/5000/77.5}}
+|-
+|{{plinkt|Mahogany logs}}
+|50
+|78.75
+|{{Coins|-{{GEP|Smouldering stone}}/5000/78.75}}
+|{{Coins|-{{GEP|Dragon axe}}/5000/78.75}}
+|-
+|{{plinkt|Arctic pine logs}}
+|54
+|62.5
+|{{Coins|-{{GEP|Smouldering stone}}/5000/62.5}}
+|{{Coins|-{{GEP|Dragon axe}}/5000/62.5}}
+|-
+|{{plinkt|Yew logs}}
+|60
+|101.75
+|{{Coins|-{{GEP|Smouldering stone}}/5000/101.75}}
+|{{Coins|-{{GEP|Dragon axe}}/5000/101.75}}
+|-
+|{{plinkt|Blisterwood logs}}
+|62
+|48
+|{{Coins|-{{GEP|Smouldering stone}}/5000/48}}
+|{{Coins|-{{GEP|Dragon axe}}/5000/48}}
+|-
+|{{plinkt|Camphor logs}}
+|66
+|90
+|{{Coins|-{{GEP|Smouldering stone}}/5000/90}}
+|{{Coins|-{{GEP|Dragon axe}}/5000/90}}
+|-
+|{{plinkt|Magic logs}}
+|75
+|151.9
+|{{Coins|-{{GEP|Smouldering stone}}/5000/151.9}}
+|{{Coins|-{{GEP|Dragon axe}}/5000/151.9}}
+|-
+|{{plinkt|Ironwood logs}}
+|80
+|110.2
+|{{Coins|-{{GEP|Smouldering stone}}/5000/110.2}}
+|{{Coins|-{{GEP|Dragon axe}}/5000/110.2}}
+|-
+|{{plinkt|Redwood logs}}
+|90
+|175
+|{{Coins|-{{GEP|Smouldering stone}}/5000/175}}
+|{{Coins|-{{GEP|Dragon axe}}/5000/175}}
+|-
+|{{plinkt|Rosewood logs}}
+|92
+|134
+|{{Coins|-{{GEP|Smouldering stone}}/5000/134}}
+|{{Coins|-{{GEP|Dragon axe}}/5000/134}}
+|}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 18 June 2020
+|update = Poll 71 and Darkmeyer Updates
+|change = Infernal axe, as well as the [[crystal axe]], can now be used in place of a dragon axe for the [[Clue scroll (master)|master clue]] step in the [[Enchanted Valley]].
+}}
+{{Subject changes
+|date = 22 October 2015
+|update = Abyssal Bludgeon Buff
+|poll = 
+|change = Highlighted the game message for infernal tools running out of charges.
+}}
+{{Subject changes footer}}
+
+==Trivia==
+*The infernal axe in ''Old School RuneScape'' acts in a manner similar to that of the {{RSL|inferno adze}} in ''RuneScape 3''.
+*The infernal axe cannot be used to burn a redwood log for the Sherlock clue step. It doesn't complete the challenge.
+
+==References==
+{{Reflist}}
+
+{{Upgraded equipment}}
+{{Axe}}
+{{Cerberus}}
+[[Category:Warm clothing]]
+[[Category:Weapons with Special attacks]]
+[[Category:Items with charges]]
+[[Category:Upgraded equipment]]
+[[Category:Temporary skill boost]]
+[[Category:Woodcutting boosting items]]

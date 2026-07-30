@@ -1,0 +1,148 @@
+{{Mmgtable
+|Activity = Completing [[The Gauntlet]]
+|Image = [[File:Fighting Crystalline Hunllef.png|300px]]
+|Skill =
+* All [[Song of the Elves]]' quest requirements.
+* {{SCP|Attack|80+}}, {{SCP|Strength|85+}}, {{SCP|Ranged|85+}}, {{SCP|Magic|80+}}, {{SCP|Prayer|77+}}
+|Item = None
+|Quest = [[Song of the Elves]]
+|Intensity = High
+|Experience1 = Combat
+|Experience1num = 2400
+|Experience2 = Hitpoints
+|Experience2num = 800
+|isperkill = y
+|kph = 7
+|Output1 = Crystal shard
+|Output1num = 7
+|Output1value = {{#expr:({{GEP|Divine super combat potion(4)}}-{{GEP|Super combat potion(4)}})*2.5}}
+|Output1note = *
+|Output2 = Enhanced crystal weapon seed
+|Output2num = {{#expr:1*(1/2000)}}
+|Output3 = Crystal armour seed
+|Output3num = {{#expr:1*(1/120)}}
+|Output4 = Crystal weapon seed
+|Output4num = {{#expr:1*(1/120)}}
+|Output5 = Rune full helm
+|Output5num = {{#expr:2*3*(1/24)}}
+|Output6 = Rune chainbody
+|Output6num = {{#expr:2*1.5*(1/24)}}
+|Output7 = Rune platebody
+|Output7num = {{#expr:2*1.5*(1/24)}}
+|Output8 = Rune platelegs
+|Output8num = {{#expr:2*1.5*(1/24)}}
+|Output9 = Rune plateskirt
+|Output9num = {{#expr:2*1.5*(1/24)}}
+|Output10 = Rune halberd
+|Output10num = {{#expr:2*1.5*(1/24)}}
+|Output11 = Rune pickaxe
+|Output11num = {{#expr:2*1.5*(1/24)}}
+|Output12 = Dragon halberd
+|Output12num = {{#expr:2*1*(1/24)}}
+|Output13 = Cosmic rune
+|Output13num = {{#expr:2*200*(1/24)}}
+|Output14 = Nature rune
+|Output14num = {{#expr:2*120*(1/24)}}
+|Output15 = Law rune
+|Output15num = {{#expr:2*110*(1/24)}}
+|Output16 = Chaos rune
+|Output16num = {{#expr:2*240*(1/24)}}
+|Output17 = Death rune
+|Output17num = {{#expr:2*130*(1/24)}}
+|Output18 = Blood rune
+|Output18num = {{#expr:2*110*(1/24)}}
+|Output19 = Mithril arrow
+|Output19num = {{#expr:2*1000*(1/24)}}
+|Output20 = Adamant arrow
+|Output20num = {{#expr:2*500*(1/24)}}
+|Output21 = Rune arrow
+|Output21num = {{#expr:2*250*(1/24)}}
+|Output22 = Dragon arrow
+|Output22num = {{#expr:2*57.5*(1/24)}}
+|Output23 = Uncut sapphire
+|Output23num = {{#expr:2*40*(1/24)}}
+|Output24 = Uncut emerald
+|Output24num = {{#expr:2*30*(1/24)}}
+|Output25 = Uncut ruby
+|Output25num = {{#expr:2*17.5*(1/24)}}
+|Output26 = Uncut diamond
+|Output26num = {{#expr:2*5*(1/24)}}
+|Output27 = Battlestaff
+|Output27num = {{#expr:2*6*(1/24)}}
+|Output28 = Coins
+|Output28num = {{#expr:2*50000*(1/24)}}
+|Output28value = 1
+|Location = [[Prifddinas]]
+|Category = Combat/High
+|Members = Yes
+|Details = '''The profit rate assumes {{#var:kph}} completions per hour. Your actual profits may be higher or lower depending on your speed and luck.'''
+<br>
+Note that the value of the [[crystal shard]]s in this guide is based on using the shards for making [[divine super combat potion]]s, which requires level 97 [[Herblore]].
+<!--vardefine-->
+{{#vardefine:regularLoot|{{#expr:
+5*2.5*({{GEP|Divine super combat potion(4)}}-{{GEP|Super combat potion(4)}}) +
+{{GEP|Adamant arrow}}*500*2/24 +
+{{GEP|Battlestaff}}*6*2/24 +
+{{GEP|Blood rune}}*110*2/24 +
+{{GEP|Chaos rune}}*240*2/24 +
+50000*2/24 +
+{{GEP|Cosmic rune}}*200*2/24 +
+{{GEP|Death rune}}*130*2/24 +
+{{GEP|Dragon arrow}}*57.5*2/24 +
+{{GEP|Dragon halberd}}*1*2/24 +
+{{GEP|Law rune}}*110*2/24 +
+{{GEP|Mithril arrow}}*1000*2/24 +
+{{GEP|Nature rune}}*120*2/24 +
+{{GEP|Rune arrow}}*250*2/24 +
+{{GEP|Rune chainbody}}*1.5*2/24 +
+{{GEP|Rune full helm}}*3*2/24 +
+{{GEP|Rune halberd}}*1.5*2/24 +
+{{GEP|Rune pickaxe}}*1.5*2/24 +
+{{GEP|Rune platebody}}*1.5*2/24 +
+{{GEP|Rune platelegs}}*1.5*2/24 +
+{{GEP|Rune plateskirt}}*1.5*2/24 +
+{{GEP|Uncut diamond}}*5*2/24 +
+{{GEP|Uncut emerald}}*30*2/24 +
+{{GEP|Uncut ruby}}*17.5*2/24 +
+{{GEP|Uncut sapphire}}*40*2/24
+}}}}
+{{#vardefine:regularLootPlus|{{#expr:
+5*2.5*({{GEP|Divine super combat potion(4)}}-{{GEP|Super combat potion(4)}}) +
+{{GEP|Enhanced crystal weapon seed}}*1/2000 +
+{{GEP|Crystal armour seed}}*1/120 +
+{{GEP|Crystal weapon seed}}*1/120 +
+{{GEP|Adamant arrow}}*500*2/24 +
+{{GEP|Battlestaff}}*6*2/24 +
+{{GEP|Blood rune}}*110*2/24 +
+{{GEP|Chaos rune}}*240*2/24 +
+50000*2/24 +
+{{GEP|Cosmic rune}}*200*2/24 +
+{{GEP|Death rune}}*130*2/24 +
+{{GEP|Dragon arrow}}*57.5*2/24 +
+{{GEP|Dragon halberd}}*1*2/24 +
+{{GEP|Law rune}}*110*2/24 +
+{{GEP|Mithril arrow}}*1000*2/24 +
+{{GEP|Nature rune}}*120*2/24 +
+{{GEP|Rune arrow}}*250*2/24 +
+{{GEP|Rune chainbody}}*1.5*2/24 +
+{{GEP|Rune full helm}}*3*2/24 +
+{{GEP|Rune halberd}}*1.5*2/24 +
+{{GEP|Rune pickaxe}}*1.5*2/24 +
+{{GEP|Rune platebody}}*1.5*2/24 +
+{{GEP|Rune platelegs}}*1.5*2/24 +
+{{GEP|Rune plateskirt}}*1.5*2/24 +
+{{GEP|Uncut diamond}}*5*2/24 +
+{{GEP|Uncut emerald}}*30*2/24 +
+{{GEP|Uncut ruby}}*17.5*2/24 +
+{{GEP|Uncut sapphire}}*40*2/24
+}}}}
+[[The Gauntlet]] is a solo [[minigame]] in [[Prifddinas]] in which the player is given a limited amount of time to explore a randomly generated dungeon layout, gather various resources and supplies by skilling and defeating crystalline monsters, all in preparation to defeat the [[Crystalline Hunllef]], which is based upon a deadly wolf-like predator from the elven homeworld of Tarddiad.
+Players '''cannot''' bring any items within The Gauntlet; a chest can be found by the entrance to temporarily store their items before they enter, but are returned once they leave The Gauntlet. In addition, it is classified as a dangerous minigame, despite not requiring any items to participate; rather, it means [[hardcore ironmen]] will lose their hardcore status should they die in The Gauntlet.
+The area contains crystals, roots, herbs and fish obtainable through Mining, Woodcutting, Fishing and other gathering methods, in order to make weapons, armour, potions and food. These various resources will not require a specific skill level to gather. The dungeon will also contain various crystalline monsters, such as bats, unicorns and dark beasts, which can be killed for further supplies. Higher level monsters will offer better drops at the cost of taking more time to defeat.
+
+Completion of The Gauntlet will reward players with various loot, including [[crystal armour seeds]] for crystal armour, the [[enhanced crystal weapon seed]], and [[crystal shard]]s to charge the previous items. Failing to finish, either by death or leaving early, will give a small token reward based upon how well the player performed, but won't grant any chance of unique items.
+
+The average Gauntlet completion is worth {{Nocoins|{{#var:regularLootPlus}} round 0|c}}. While average profit per hour may be high, actual profit per hour depends greatly on whether crystal seeds are received. If the player does not receive a seed (enhanced weapon, armour, or weapon), the average kill is worth only {{Nocoins|{{#var:regularLoot}} round 0|c}}, thus making the profit only {{Nocoins|{{#var:default_kph}}*{{#var:regularLoot}} round 0|c}} per hour.
+}}
+{{Money making}}
+[[Category:MMG/Combat]]

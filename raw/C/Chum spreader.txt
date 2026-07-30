@@ -1,0 +1,60 @@
+{{Infobox Ship Part
+|name = Chum spreader
+|image = [[File:Chum spreader.png|280px]]
+|icon = [[File:Chum spreader icon.png]]
+|release = [[19 November]] [[2025]]
+|update = Sailing is OUT TODAY!
+|members = Yes
+|hotspot = [[Facility hotspot|Facility]]
+|options = Operate
+|examine = Used to spread all types of fish offcuts into the sea.
+|id = 59751,59752,59753,59754
+|itemid = 32227
+}}
+'''Chum spreaders''' are a [[boat facility]] used to bait shoals whilst [[deep sea trawling]]. It can be built at specific [[facility hotspot]]s on the boat, requiring level 82 [[Sailing]] and 74 [[Construction]], granting 2,028 Construction experience. Only one may be built at a time.
+
+Operating a chum spreader will spread [[Fish offcuts|regular]] or [[fine fish offcuts]] that are stored in a [[cargo hold]] into the sea, which acts as optional bait for shoals; doing so gives a 20% chance to catch an extra fish per successful catch, on top of the catch bonus provided by [[trawling net]]s. Additionally, using raw fish (except [[leaping fish]]) on the station will cut them into regular [[fish offcuts]] or [[fine fish offcuts]] at a rate of four fish per tick; this is the only advantage over the [[advanced chum station]], while costing an additional investment of {{Coins|{{GEP|Narwhal horn}}}} for a [[narwhal horn knife]] to build it.
+
+When cutting raw fish with secondary drops at a chum station (such as [[haddock eye]]s and [[squid beak]]s), it will roll the chance of obtaining them per action rather than per fish but give quadruple the yield if successful. For example, cutting one [[raw jumbo squid]] with a [[knife]] gives a 1/512 chance of yielding a squid beak, but cutting four at once with a chum spreader would give a 1/512 chance of yielding four squid beaks rather than rolling the chance for each squid.
+
+[[Crewmates]] with at least level 2 [[Deckhandiness]] can be assigned to operate the chum spreader, provided that fish offcuts are stored in the cargo hold and the player has the required Sailing level. As such, players who used [[Temporary skill boost|temporary boosts]] to build it must maintain the Sailing boost when a crewmate or themselves are using it.
+
+==Creation==
+{{Recipe
+|skill1 = Sailing
+|skill1lvl = 82
+|skill1boostable = Yes
+|skill1exp = 0
+|skill2 = Construction
+|skill2lvl = 74
+|skill2boostable = Yes
+|skill2exp = 2028
+|members = Yes
+|ticks = 5
+|tools = Saw, Hammer
+|mat1 = Ironwood plank
+|mat1quantity = 10
+|mat2 = Rune nails
+|mat2quantity = 40
+|mat3 = Cupronickel bar
+|mat3quantity = 5
+|mat4 = Fishing bait
+|mat4quantity = 10000
+|mat5 = Narwhal horn knife
+|mat5quantity = 1
+|mat5cost = {{GEP|Narwhal horn}}
+|output1 = Chum spreader
+|output1pic = Chum spreader icon
+}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 5 November 2025
+|update = Sailing Technical Pre-Release
+|change = The scenery was added to the game but unobtainable.
+}}
+{{Subject changes footer}}
+
+{{Deep sea trawling}}
+{{Shipbuilding}}

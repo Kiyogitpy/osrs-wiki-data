@@ -1,0 +1,256 @@
+{{External|rs|dw=Crystal Bow}}
+{{Otheruses|def=no|the historical version|Crystal bow (historical)|other uses|Crystal bow (disambiguation)}}
+{{Redirect|Cbow|other weapons frequently shortened to "cbow"|Crossbow (weapon){{L|close}} or {{L|open}}Craw's bow}}
+{{Infobox Item
+|version1 = Active
+|version2 = Inactive
+|version3 = New
+|name1 = Crystal bow
+|name2 = Crystal bow (inactive)
+|name3 = Crystal bow
+|image = [[File:Crystal bow.png]]
+|release = [[25 July]] [[2019]]
+|update = Song of the Elves
+|members = Yes
+|quest = [[Roving Elves]]
+|tradeable = No
+|equipable = Yes
+|stackable = No
+|noteable = No
+|options1 = Wield, Check, Revert, Drop
+|options2 = Wield, Revert, Drop
+|options3 = Wield, Check, Revert, Drop
+|wornoptions1 = Check
+|wornoptions2 = None
+|wornoptions3 = Check
+|examine = A nice sturdy magical bow.
+|value = 300000
+|alchable = No
+|weight = 1.814
+|id1 = 23983
+|id2 = 23985
+|id3 = 24123
+|leagueRegion = Tirannwn
+}}
+[[File:Crystal bow detail.png|left|130px]]
+The '''crystal bow''' is a [[bow]] made from enchanted [[crystal|elven crystal]]. It requires the completion of [[Roving Elves]] to wield, as well as 50 [[Agility]] and 70 [[Ranged]]. The bow benefits from damage and accuracy boosts when [[crystal armour]] is equipped.
+
+A crystal bow is created when an elf sings to a [[crystal weapon seed]] and enchants it into a bow. The most prominent elf with this talent is [[Ilfeen]], who will perform this service for players for a price. However, she can only do this with a weapon seed; partially charged bows should be reverted to their seed form (using the right-click menu in the inventory) to be converted back into a bow. 
+
+[[File:Crystal bow attack.png|thumb|275px|A player attacks a target with a crystal bow.]]
+
+Because it is blessed by the elven goddess [[Seren]], the crystal bow does not require any [[arrows]] to use, as it generates its own when fired. The bow's fired shots are coated in a green aura, similar to [[Craw's bow]], and rolls damage against an NPC's standard ranged defence.
+
+The crystal bow can be considered the penultimate bow in the composite bow family, before the [[bow of Faerdhinen]]. It shares the same 10-square attack range on any style as well as a 4-tick attack speed on rapid, placing it between popular ranged weapons like the shortbow (3-tick) and crossbow (5-tick).
+
+The crystal bow is required to complete the [[Hard Western Provinces Diary]]. It is also used for two [[Clue scroll (master)|Master Clue]] steps: an [[Treasure Trails/Full guide/Master#Emote clues|emote step]] and as a possible item to show [[Falo the Bard]].
+
+==Combat stats==
+{{Infobox Bonuses
+|bucketname = Active
+|astab = 0
+|aslash = 0
+|acrush = 0
+|amagic = 0
+|arange = +100
+|dstab = 0
+|dslash = 0
+|dcrush = 0
+|dmagic = 0
+|drange = 0
+|str = 0
+|rstr = +78
+|mdmg = 0
+|prayer = 0
+|slot = 2h
+|speed = 5
+|attackrange = 10
+|combatstyle = Bow
+|image = [[File:Crystal bow equipped male.png|130px]]
+|altimage = [[File:Crystal bow equipped female.png|130px]]
+}}
+
+{{CombatStyles|Bow|speed=5|attackrange=10}}
+
+==Uses==
+Along with being extremely accurate and providing a Ranged bonus of +100, the crystal bow also has one of the longest [[attack range|attack ranges]] in the game, the same as a [[longbow (weapon)|longbow]], able to hit targets up to 10 tiles away. This makes it ideal for battles which require long-range attacks, such as [[Dagannoth Kings]] or the [[TzHaar Fight Cave]]. The long range can also be advantageous in destroying the respiratory system of [[Abyssal Sire]].
+
+Providing its own ammo, the crystal bow allows the use of a blessing, effectively giving the bow a +1 or +2 prayer bonus compared to other ranged weapons, and can be used effectively without an [[Ava's device]] or [[ranging cape]]. This can make for simpler switching in situations requiring multiple combat styles, such as fighting [[Demonic gorilla]]s. Furthermore, the bow can be brought to Wilderness without having to risk losing any ammo.
+
+While the accuracy and damage bonuses provided by crystal armour can make the bow a very powerful weapon suitable for many high-level situations requiring ranging, it is not very popular to do so due to the armour's high maintenance cost.
+
+==Analysis and strategy==
+Although crystal bows do not require any ammunition, they still have a cost associated with their use, in the form of their recharge cost. When the recharge price is {{NoCoins|900,000|c}}, the cost per shot (at 2,500 shots) is {{NoCoins|360|c}}. However, when the recharge price decreases to {{NoCoins|180,000|c}}, the cost per shot is {{NoCoins|72|c}}. Compare this to [[rune arrow]]s, ({{NoCoins|{{GEP|rune arrow|1}}|c}}), with a +49 bonus to [[Ranged Strength]], whereas the crystal bow has a Ranged Strength of +78. To take attack speed into account, simply divide the cost per arrow by the attack speed to get a comparable number. Using this, the cost per tick of usage with the crystal bow is {{NoCoins|14.4|coins}}, while a [[magic shortbow]] with rune arrows (and an [[Ava's device]]) is {{NoCoins|5.1|coins}}.
+
+The chief disadvantages that crystal bows have, compared to other bows, are the requirements for using them. Crystal equipment has the second shortest lifespan of any equipment in the game (ahead of [[Iban's staff]]). One crystal bow will last for 1 hour and 40 minutes of continuous shooting on Rapid, or 2 hours and 5 minutes on Accurate or Longrange. Players who plan to use crystal bows on extended trips may wish to bring more than one bow. Additionally, players who would normally pick up their ammunition (either manually or through an [[Ava's device]]) may not save money by using a crystal bow, which requires no ammunition and therefore leaves behind no arrows to pick up.
+
+==Creation==
+{{#vardefine:crystalshardvalue|{{#ifexpr:{{#vardefineecho:seedvalue|{{GEP|Enhanced crystal teleport seed}} / 150}} > {{#vardefineecho:divinesupercombatvalue|({{GEP|Divine super combat potion(4)}} - {{GEP|Super combat potion(4)}}) / 0.4}} | {{#var:seedvalue}} | {{#var:divinesupercombatvalue}}}} round 1}}
+{{Tabber
+|tab1 = Crafting
+|tab1content = {{Recipe
+|skill1 = Smithing
+|skill1lvl = 78
+|skill1boostable = Yes
+|skill1exp = 2,000
+|skill2 = Crafting
+|skill2lvl = 78
+|skill2boostable = Yes
+|skill2exp = 2,000
+|notes = {{SCP|Quest}} Completion of [[Song of the Elves]]
+|members = Yes
+|ticks = 3
+|ticksnote = Takes 3 ticks to create an entire inventory
+|facilities = Singing bowl
+|mat1 = Crystal weapon seed
+|mat2 = Crystal shard
+|mat2quantity = 40
+|mat2cost = {{#var:crystalshardvalue}}
+|mat2itemnote = Value based on {{#ifexpr:{{#var:seedvalue}} > {{#var:divinesupercombatvalue}} | the cost of obtaining by exchanging [[enhanced crystal teleport seed]]s with [[Amrod]] | the potential profit of using the crystal shards to create [[divine super combat potion]]s}}
+|output1 = Crystal bow
+|output1cost = No
+|output1subtxt = Crafting
+}}
+|tab2=Ilfeen
+|tab2content={{Recipe
+|notes = {{SCP|Quest}} Completion of [[ Roving Elves]]
+|members = Yes
+|ticks = 0
+|facilities = Ilfeen
+|mat1 = Crystal weapon seed
+|mat2 = Coins
+|mat2quantity = 180000
+|mat2quantitynote = Cost from fifth re-enchantment onwards. Initial enchantment is {{NoCoins|900,000|c}}, decreasing with each re-enchantment.
+|mat2cost = 1
+|output1 = Crystal bow
+|output1cost = No
+|output1subtxt = Ilfeen
+}}
+}}
+
+==Degradation and charging==
+The crystal bow degrades over time. Upon degrading, it reverts into an inactive version of itself, which can then be recharged at a [[singing bowl]], by using [[Crystal shard|crystal shards]], or by having [[Ilfeen]] recharge it for a fee. When uncharged, it can also be converted back into a [[crystal weapon seed]], which can then either be turned back into a bow, a [[crystal halberd|halberd]] or a [[crystal shield|shield]]. This may also be done at a singing bowl or with the assistance of Ilfeen. Ilfeen can either be found inside [[Prifddinas]] (after completing [[Song of the Elves]]), or teleporting back and forth between two clearings in [[Isafdar]].
+
+Initially, Ilfeen charges {{NoCoins|900,000|c}} to re-enchant a crystal seed into a crystal bow. However, the price is decreased by {{NoCoins|180,000|c}} each time Ilfeen re-enchants a seed for a player, in the following manner, until reaching the minimum recharge cost of {{NoCoins|180,000|c}}:
+
+{| class="wikitable align-right-2 align-right-3"
+!Enchantment
+!Cost for re-enchantment
+!Cost per charge
+|-
+|1st
+|{{Coins|900000}}
+|{{Coins|360}}
+|-
+|2nd
+|{{Coins|720000}}
+|{{Coins|288}}
+|-
+|3rd
+|{{Coins|540000}}
+|{{Coins|216}}
+|-
+|4th
+|{{Coins|360000}}
+|{{Coins|144}}
+|-
+|5+
+|{{Coins|180000}}
+|{{Coins|72}}
+|}
+The amount that Ilfeen charges is dependent on the total number of crystal seeds she has re-enchanted, not the number of crystal bows she has recharged. For example, a player who has previously paid Ilfeen to re-enchant a crystal seed into a [[crystal shield]] would only have to pay her {{NoCoins|720,000|c}} to re-enchant a seed into a crystal bow.
+
+For players who have completed [[Song of the Elves]], an alternative way of making crystal weapons is using a crystal weapon seed and 40 crystal shards along with 78 [[Smithing]] and 78 [[Crafting]] on a [[singing bowl]] in [[Prifddinas]]. Players who do not meet the skill requirements can pay a nearby elf to create the weapon for an additional 20 shards. Crystal shards can be used to recharge the weapon to a maximum of 20,000 charges, with each shard providing 100 charges.
+
+However, it can be more cost efficient in the long term to instead use the [[Crystal shard#Value|crystal shards on potions]] and use the money from selling them to re-enchant your crystal equipment, as 40 shards can provide {{NoCoins|({{GEP|Divine super combat potion(4)}}-{{GEP|Super combat potion(4)}})*2.5*40|c}} in profit when making [[divine super combat potions]].
+
+==Obtaining crystal bows==
+A crystal bow is a possible reward for completion of [[Roving Elves]]. However, when obtained through this quest reward, the crystal bow will only begin with '''500 charges'''. Players who chose a [[crystal shield]] can choose to let the shield revert into a seed, then re-enchant that seed into a crystal bow. When the seed is re-enchanted by [[Ilfeen]], it will have '''2,500 charges'''. This will still cost {{NoCoins|900,000|c}}.
+
+Additionally, players can buy new crystal bows from [[Islwyn]] just north of the south-east Prifddinas bank for {{NoCoins|900,000|c}} each. Unlike Ilfeen's recharge price, the price of a new crystal bow does not decrease.
+
+As crystal weapon seeds are tradeable, players can buy them from other players and pay [[Ilfeen]] to re-enchant them into crystal bows. Ilfeen's possible locations are below. 
+
+*[[Isafdar]] (before [[Song of the Elves]]).
+**The clearing just south of the quest start point for Roving Elves.
+**South of the [[Iorwerth Camp]] (just north-east of the leaf trap).
+*During the [[Song of the Elves]], an [[Elven Scout#Ilfeen-replacement|Elven Scout]] replaces Ilfeen at her usual locations in Isafdar and offers to reenchant crystal weapon seeds just like Ilfeen, who is occupied with the effort against [[Lord Iorwerth]].
+*[[Prifddinas]], south of the house portal (after Song of the Elves).
+*[[Lletya]], in the south-west corner (after reaching a certain point in Song of the Elves but before the completion of it).
+With access to [[Prifddinas]] after [[Song of the Elves]], the [[singing bowl]] can be used with 78 Crafting and Smithing and 40 [[Crystal shard|crystal shards]] to turn a crystal weapon seed into a crystal bow. Players without the stat requirements can speak to [[Conwenna]] or [[Reese]] and have them create the crystal bow for you for 20 additional crystal shards. 
+
+==Comparison between other ranged weapons==
+{{Ranged weapons comparison}}
+
+==Treasure Trails==
+{{EmoteClueHeader}}
+{{EmoteClue|tier=master|emote=Bow|location=North-west tent in the [[Iorwerth Camp]]|item1=Crystal bow|cost={{GEP|Crystal weapon seed}}}}
+{{EmoteClueBottom}}
+* {{FaloItem|crystal bow{{efn|Does not have to be fully or partially charged; Falo will accept inactive bows.}}|A bow of elven craft was made, it shimmers bright, but will soon fade.}}
+{{Notelist}}
+
+==Shop locations==
+{{Store locations list|Crystal bow}}
+
+==Sound effects==
+{{SFXTableHead}}
+{{SFXLine|file=Equip fun.wav|desc=Wielding}}
+{{SFXLine|file=Crystal bow attack.wav|desc=Attacking}}
+{{SFXTableBottom}}
+
+==Used in recommended equipment==
+{{Used in recommended equipment|Crystal bow}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 12 March 2025
+|update = Permanent Deadman: World 345 Improvements
+|change = The [[crystal halberd]], crystal bow, and [[crystal shield]] supports a bank item option for changing charges, with all three items sharing the same "Quantity" value, using Crystal charges instead of coins.
+}}
+{{Subject changes
+|date = 30 June 2021
+|update = Phosani's Nightmare
+|poll = Equipment Rebalance: Ranged Meta
+|change = The bow's [[Ranged Strength]] bonus has been increased from +70 to +78.
+}}
+{{Subject changes
+|date = 25 July 2019
+|update = Song of the Elves
+|poll = Song of the Elves rewards
+|change = Crystal equipment stats no longer become gradually lower as the weapon degrades, converting all imbued crystal bows into crystal weapon seeds and removing the ability to imbue them through [[Nightmare Zone]]. The crystal bow can now alternatively be made through crystal shards instead of paying Ilfeen.
+}}
+{{Subject changes
+|date = 16 April 2015
+|update = Clan Wars Game Modes & More
+|change = A "Check" option was added to see the remaining charges.
+}}
+{{Subject changes
+|date = 13 March 2014
+|update = Rejuvenating the Wilderness: More risk, more reward
+|change = Crystal equipment now reverts to a seed when dropped on death.
+}}
+{{Subject changes
+|date = 26 September 2013
+|update = Patch Notes (26 September 2013)
+|poll = Old School feature poll 10: New Rewards
+|change = Crystal bows and shields can be imbued, making them keep their combat stats unchanged as they degrade.
+}}
+{{Subject changes
+|date = 9 May 2005
+|update = Barrows
+|change = The bow's [[attack speed]] was increased from 6 to 5.
+}}
+{{Subject changes footer}}
+
+==Trivia==
+*Attempting to cast [[Low Level Alchemy]] or [[High Level Alchemy]] on a crystal bow results in the message ''"You can't do that to elven crystal!"'' This is due to a [[glitch]] that allowed players to alchemise crystal bows on [[free-to-play]] worlds for {{NoCoins|540,000|c}} each. Players could buy crystal seeds, enchant them into bows for {{NoCoins|180,000|c}}, and alchemise the bows for significant profit. Because of this, Jagex made it impossible to alchemise members' objects on free-to-play worlds, and made it impossible to alchemise crystal equipment.
+*The crystal bow requires 50 Agility to equip, however it is impossible to navigate the forests of [[Tirannwn]] during the required quests without level 56 Agility (or as low as 51 with a [[summer pie]] boost).
+
+{{Ranged weapons}}
+{{Crystal items}}
+{{Nightmare Zone}}
+{{Roving Elves}}
+
+[[Category:Items with charges]]
+[[Category:Quest items]]

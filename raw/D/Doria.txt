@@ -1,0 +1,31 @@
+{{Infobox NPC
+|name = Doria
+|image = [[File:Doria.png|120px]]
+|release = [[19 November]] [[2025]]
+|update = Sailing is OUT TODAY!
+|members = Yes
+|race = [[Human]]
+|location = [[Port Roberts]]
+|shop = [[Port Roberts Silk Stall]]
+|gender = Female
+|options = Talk-to, Trade
+|examine = Often gets wrapped up in her work.
+|map = {{Map|name=Doria|x=1871|y=3295|r=2|mtype=square}}
+|id = 14907
+|leagueRegion = No
+}}
+[[File:Doria chathead.png|left]]
+'''Doria''' is a [[silk trader]] who runs the [[Port Roberts Silk Stall|silk stall]] in [[Port Roberts]].
+
+==Stock==
+{{Incomplete|Needs buy/sell multipliers and delta.}}
+{{StoreTableHead|bucket=No}}
+{{StoreLine|name=Needle|stock=5|restock=5|buy=0}}
+{{StoreLine|name=Thread|stock=100|restock=5|buy=0}}
+{{StoreLine|name=Silk|stock=50|restock=25|sell=15|buy=15}}
+{{StoreTableBottom}}
+
+==Dialogue==
+{{Hastranscript|npc}}
+
+{{Port Roberts}}

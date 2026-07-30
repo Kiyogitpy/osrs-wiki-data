@@ -1,0 +1,48 @@
+{{Infobox Item
+|name = Blue crab meat
+|image = [[File:Blue crab meat.png]]
+|release = [[19 November]] [[2025]]
+|update = Sailing is OUT TODAY!
+|members = Yes
+|quest = No
+|tradeable = Yes
+|equipable = No
+|stackable = No
+|noteable = Yes
+|options = Eat, Drop
+|examine = This looks tricky to eat.
+|value = 320
+|weight = 0.350
+|exchange = Yes
+|id = 31695
+}}
+[[File:Blue crab meat detail.png|130px|left]]
+'''Blue crab meat''' is a type of [[food]] that restores 14 [[Hitpoints]] when eaten. It can be obtained by cooking [[raw blue crab meat]] on a [[fire]] or [[cooking range]], requiring level 48 [[Cooking]] and granting 145 experience when successful.
+
+When cooking there is a chance to fail, resulting in [[burnt crab meat]]. The [[burn rate]] decreases as the player's Cooking level increases, and it will stop burning entirely at level 83, or 77 if using a cooking range.
+
+==Creation==
+{{Recipe
+|skill1 = Cooking
+|skill1lvl = 48
+|skill1boostable = Yes
+|skill1exp = 145
+|members = Yes
+|ticks = 1
+|ticksnote = Increases to 4 with the use of the Make-X functionality.
+|facilities = Cooking range
+|mat1 = Raw blue crab meat
+|output1 = Blue crab meat
+}}
+
+===Cooking chance===
+{{DropLogProject|jagex=yes|success=yes}}
+
+{{Skilling success chart|label=Blue crab meat cooking chance|showbefore=no
+|label1=Fire|low1=-80|high1=320|req1=48|color1=orange|image1=Firemaking icon.png
+|label2=Range|low2=-80|high2=352|req2=48|color2=saddlebrown|image2=Cooking range icon.png
+|label3=Hosidius +5%|low3=-68|high3=364|req3=48|color3=red|image3=Cooking range icon.png
+|label4=Hosidius +10%|low4=-55|high4=377|req4=48|color4=blue|image4=Cooking range icon.png
+}}
+
+{{Crab trapping}}

@@ -1,0 +1,81 @@
+{{Mmgtable
+|Activity = Casting [[Tan Leather]]
+|Category = Skilling
+|Experience1 = Magic
+|Experience1num = 81
+|Image = [[File:Tan Leather.gif]]
+|Input1 = Nature rune
+|Input1num = 1
+|Input2 = Astral rune
+|Input2num = 2
+|Input3 = <!--
+-->{{#vardefineecho:besthide|<!--
+-->{{#vardefine:greenprofit|{{#expr:{{GEP|Green dragon leather}}-{{GEP|Green dragonhide}}}}}}<!--
+ -->{{#vardefine:blueprofit|{{#expr:{{GEP|Blue dragon leather}} -{{GEP|Blue dragonhide}} }}}}<!--
+  -->{{#vardefine:redprofit|{{#expr:{{GEP|Red dragon leather}}  -{{GEP|Red dragonhide}}  }}}}<!--
+-->{{#vardefine:blackprofit|{{#expr:{{GEP|Black dragon leather}}-{{GEP|Black dragonhide}}}}}}<!--
+-->{{#switch:{{max|{{#var:greenprofit}}|{{#var:blueprofit}}|{{#var:redprofit}}|{{#var:blackprofit}}}}<!--
+-->|{{#var:greenprofit}}=Green<!--
+-->|{{#var:blueprofit}} =Blue<!--
+-->|{{#var:redprofit}}  =Red<!--
+-->|{{#var:blackprofit}}=Black}}}} dragonhide
+|Input3num = 5
+|Intensity = Moderate
+|Item =
+* {{Coins|20,000,000}}+
+* [[Fire staff]]
+* [[Astral runes]]
+* [[Nature runes]]
+* [[{{#var:besthide}} dragonhide]]s
+* (Optional) [[Bryophyta's staff]] and [[Tome of fire]], both charged
+|Location = [[Grand Exchange]] or [[bank chest]] recommended
+|Members = Yes
+|Other = [[Lunar Spellbook]]<br/>Completion of the [[Fremennik Diary#Hard|hard Fremennik Diary]]
+|Output1 = {{#var:besthide}} dragon leather
+|Output1num = 5
+|Quest = [[Lunar Diplomacy]]
+|Skill = {{SCP|Magic|78}}
+|SkillCategory = Magic
+|isperkill = y
+|kph = 1600
+|kph name = Spell casts per hour
+|Details = After completion of both [[Lunar Diplomacy]] and the hard [[Fremennik Diary]], players can use the [[Lunar spell]] [[Tan Leather]]. Players can gain a substantial profit depending on [[dragonhide]] prices. This method tans around 8000 hides per hour while also giving the player approximately {{SCP|Magic|130,000}} experience per hour.
+}}
+
+The current cost of the [[Tan Leather]] spell is {{NoCoins|5*{{#vardefineecho:costpercast|{{#expr:{{GEP|Astral rune|0.4}}+{{GEP|Nature rune|0.2}}}}}}}} coins ({{NoCoins|{{#var:costpercast}}}} coins per hide if 5 hides are tanned).
+{| class="wikitable sortable"
+|-
+! colspan="2" |Hide
+!Price
+! colspan="2" |Leather
+!Price
+!Difference
+!Spell cost/Hide
+!Profit/Hide (after tax)
+|-
+|{{plinkt|Green dragonhide}}||{{Coins|{{GEP|Green dragonhide}}}}
+|{{plinkt|Green dragon leather}}||{{Coins|{{GEP|Green dragon leather}}}}
+|{{Coins|{{GEP|Green dragon leather}}-{{GEP|Green dragonhide}}}}
+|{{Coins|{{#var:costpercast}}}}
+|{{Coins|{{GEPT|Green dragon leather}}-{{GEP|Green dragonhide}}-{{#var:costpercast}}}}
+|-
+|{{plinkt|Blue dragonhide}}||{{Coins|{{GEP|Blue dragonhide}}}}
+|{{plinkt|Blue dragon leather}}||{{Coins|{{GEP|Blue dragon leather}}}}
+|{{Coins|{{GEP|Blue dragon leather}}-{{GEP|Blue dragonhide}}}}
+|{{Coins|{{#var:costpercast}}}}
+|{{Coins|{{GEPT|Blue dragon leather}}-{{GEP|Blue dragonhide}}-{{#var:costpercast}}}}
+|-
+|{{plinkt|Red dragonhide}}||{{Coins|{{GEP|Red dragonhide}}}}
+|{{plinkt|Red dragon leather}}||{{Coins|{{GEP|Red dragon leather}}}}
+|{{Coins|{{GEP|Red dragon leather}}-{{GEP|Red dragonhide}}}}
+|{{Coins|{{#var:costpercast}}}}
+|{{Coins|{{GEPT|Red dragon leather}}-{{GEP|Red dragonhide}}-{{#var:costpercast}}}}
+|-
+|{{plinkt|Black dragonhide}}||{{Coins|{{GEP|Black dragonhide}}}}
+|{{plinkt|Black dragon leather}}||{{Coins|{{GEP|Black dragon leather}}}}
+|{{Coins|{{GEP|Black dragon leather}}-{{GEP|Black dragonhide}}}}
+|{{Coins|{{#var:costpercast}}}}
+|{{Coins|{{GEPT|Black dragon leather}}-{{GEP|Black dragonhide}}-{{#var:costpercast}}}}
+|}
+
+{{Money making}}

@@ -1,0 +1,254 @@
+{{External|rs|rsc|dw}}
+{{Infobox Item
+|name = Leather
+|image = [[File:Leather.png]]
+|release = [[23 June]] [[2001]]
+|update = New tailoring ability
+|members = No
+|quest = No
+|tradeable = Yes
+|equipable = No
+|stackable = No
+|noteable = Yes
+|options = Drop
+|examine = It's a piece of leather.
+|value = 1
+|weight = 2.267
+|respawn = 100
+|exchange = Yes
+|id = 1741
+}}
+[[File:Leather_detail.png|120px|left]]
+'''Leather''', or '''soft leather''', is obtained from [[Tanner|tanning]] a [[cowhide]]. Leather can be used with a [[needle]] and [[thread]] to be crafted into [[leather gloves]], [[leather boots]], [[leather cowl]], [[leather vambraces]], [[leather body]], a [[coif]] or [[leather chaps]], granting [[Crafting]] experience. On every fifth piece of leather used, one thread will be consumed, effectively necessitating a 1/5 ratio of thread needed per leather when creating armour.
+
+A single piece of leather can be found on top of a table in the [[Shayzien Encampment]]. You must use telekinetic grab to pick it up.
+
+A [[Crate (Elemental Workshop I, leather)|crate]] in the [[Elemental Workshop]] can be searched for a piece of leather once during [[Elemental Workshop I]].
+
+One piece of leather is required for the quests [[Mourning's End Part I]], [[Cold War]], and [[Elemental Workshop I]].
+
+==Creation==
+===Tanners===
+<tabber>
+Standard=
+{{Recipe
+|members = No
+|ticks = 1
+|ticksnote = A full inventory is processed in 1 tick.
+|facilities = Tannery
+|mat1 = Cowhide
+|mat2 = Coins
+|mat2quantity = 1
+|mat2cost = 1
+|output1 = Leather
+|output1subtxt = Normal tanner
+}}
+|-|
+Sbott=
+{{Recipe
+|members = Yes
+|ticks = 1
+|ticksnote = A full inventory is processed in 1 tick.
+|facilities = Sbott
+|mat1 = Cowhide
+|mat2 = Coins
+|mat2quantity = 3
+|mat2cost = 1
+|output1 = Leather
+|output1subtxt = Sbott
+}}
+|-|
+Eodan=
+{{Switch infobox
+|text1 = No Diary
+|item1 = {{Recipe
+|members = Yes
+|ticks = 1
+|ticksnote = A full inventory is processed in 1 tick.
+|facilities = Eodan
+|mat1 = Cowhide
+|mat2 = Coins
+|mat2quantity = 10
+|mat2cost = 1
+|mat2itemnote = Each tier of [[Kourend & Kebos Diary]] completed reduces price by 20%
+|output1 = Leather
+|output1subtxt = Eodan
+|bucket = No
+}}
+|text2 = Easy
+|item2 = {{Recipe
+|notes = {{SCP|Diary}} Completion of [[Kourend & Kebos Diary#Easy|Easy Kourend & Kebos Diary]]
+|members = Yes
+|ticks = 1
+|ticksnote = A full inventory is processed in 1 tick.
+|facilities = Eodan
+|mat1 = Cowhide
+|mat2 = Coins
+|mat2quantity = 8
+|mat2cost = 1
+|mat2itemnote = Each tier of [[Kourend & Kebos Diary]] completed reduces price by 20%
+|output1 = Leather
+|output1subtxt = Eodan
+|bucket = No
+}}
+|text3 = Medium
+|item3 = {{Recipe
+|notes = {{SCP|Diary}} Completion of [[Kourend & Kebos Diary#Medium|Medium Kourend & Kebos Diary]]
+|members = Yes
+|ticks = 1
+|ticksnote = A full inventory is processed in 1 tick.
+|facilities = Eodan
+|mat1 = Cowhide
+|mat2 = Coins
+|mat2quantity = 6
+|mat2cost = 1
+|mat2itemnote = Each tier of [[Kourend & Kebos Diary]] completed reduces price by 20%
+|output1 = Leather
+|output1subtxt = Eodan
+|bucket = No
+}}
+|text4 = Hard
+|item4 = {{Recipe
+|notes = {{SCP|Diary}} Completion of [[Kourend & Kebos Diary#Hard|Hard Kourend & Kebos Diary]]
+|members = Yes
+|ticks = 1
+|ticksnote = A full inventory is processed in 1 tick.
+|facilities = Eodan
+|mat1 = Cowhide
+|mat2 = Coins
+|mat2quantity = 4
+|mat2cost = 1
+|mat2itemnote = Each tier of [[Kourend & Kebos Diary]] completed reduces price by 20%
+|output1 = Leather
+|output1subtxt = Eodan
+|bucket = No
+}}
+|text5 = Elite
+|item5 = {{Recipe
+|notes = {{SCP|Diary}} Completion of [[Kourend & Kebos Diary#Elite|Elite Kourend & Kebos Diary]]
+|members = Yes
+|ticks = 1
+|ticksnote = A full inventory is processed in 1 tick.
+|facilities = Eodan
+|mat1 = Cowhide
+|mat2 = Coins
+|mat2quantity = 2
+|mat2cost = 1
+|mat2itemnote = Each tier of [[Kourend & Kebos Diary]] completed reduces price by 20%
+|output1 = Leather
+|output1subtxt = Eodan
+|bucket = No
+}}
+}}
+</tabber>
+
+===Tan Leather Spell===
+{{Recipe
+|skill1 = Magic
+|skill1lvl = 78
+|skill1boostable = Yes
+|skill1exp = 81
+|notes = {{SCP|Diary}} Completion of hard [[Fremennik Diary]]
+|members = Yes
+|ticks = 3
+|mat1 = Cowhide
+|mat1quantity = 5
+|mat2 = Nature rune
+|mat3 = Astral rune
+|mat3quantity = 2
+|mat4 = Fire rune
+|mat4quantity = 5
+|output1 = Leather
+|output1quantity = 5
+|output1subtxt = Tan leather spell
+}}
+
+==Uses==
+===Quests===
+*[[Elemental Workshop I]]: 1 × leather to fix [[Bellows (Elemental Workshop)|bellows]]
+*[[Mourning's End Part I]]: 1 × leather to make [[fixed device]]
+*[[Cold War]]: 1 × leather to make [[penguin bongos]]
+
+===Achievement Diary===
+*Medium task, [[Lumbridge & Draynor Diary]] - 1 x leather - Craft a [[coif]] (not [[cowl]]) in the Lumbridge cow pen.
+
+==Products==
+{{Uses material list|Leather}}
+
+==Item sources==
+{{Drop sources|Leather}}
+
+===Item spawns===
+{{ItemSpawnTableHead}}
+{{ItemSpawnLine|name=Leather|location=[[Shayzien Encampment]] (only obtainable with [[Telekinetic Grab]])|members=Yes|1529,3646|leagueRegion=Kourend}}
+{{ItemSpawnTableBottom}}
+
+==Crafting table==
+Leather can be made into leather items, if the player has a [[needle]] and [[thread]].
+{| class="wikitable sortable" style="text-align:center;"
+!{{SCP|Crafting}} Level
+! colspan="2" |Item
+!Members
+!Experience
+!Leathers
+![[GE]] Price
+!GP/XP
+|-
+|1
+|{{plinkt|Leather gloves|txt=Gloves}}
+|{{Members|no}}
+|13.8
+|1
+|{{Coins|{{GEP|Leather gloves}}}}
+|{{Coins|({{GEP|Leather gloves}}-{{GEP|Leather}})/13.7}}
+|-
+|7
+|{{plinkt|Leather boots|txt=Boots}}
+|{{Members|no}}
+|16.2
+|1
+|{{Coins|{{GEP|Leather boots}}}}
+|{{Coins|({{GEP|Leather boots}}-{{GEP|Leather}})/16.2}}
+|-
+|9
+|{{plinkt|Leather cowl|txt=Cowl}}
+|{{Members|no}}
+|18.5
+|1
+|{{Coins|{{GEP|Leather cowl}}}}
+|{{Coins|({{GEP|Leather cowl}}-{{GEP|Leather}})/18.5}}
+|-
+|11
+|{{plinkt|Leather vambraces|txt=Vambraces}}
+|{{Members|no}}
+|22
+|1
+|{{Coins|{{GEP|Leather vambraces}}}}
+|{{Coins|({{GEP|Leather vambraces}}-{{GEP|Leather}})/22}}
+|-
+|14
+|{{plinkt|Leather body|txt=Body}}
+|{{Members|no}}
+|25
+|1
+|{{Coins|{{GEP|Leather body}}}}
+|{{Coins|({{GEP|Leather body}}-{{GEP|Leather}})/25}}
+|-
+|18
+|{{plinkt|Leather chaps|txt=Chaps}}
+|{{Members|no}}
+|27
+|1
+|{{Coins|{{GEP|Leather chaps}}}}
+|{{Coins|({{GEP|Leather chaps}}-{{GEP|Leather}})/27}}
+|-
+|38
+|{{plinkt|Coif|txt=Coif}}
+|{{Members|yes}}
+|37
+|1
+|{{Coins|{{GEP|Coif}}}}
+|{{Coins|({{GEP|Coif}}-{{GEP|Leather}})/38}}
+|}
+
+{{Leather}}

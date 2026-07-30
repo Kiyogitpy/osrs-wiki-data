@@ -1,0 +1,51 @@
+{{Mmgtable
+|Activity = Mining [[gem rocks]]
+|Image = [[File:Shilo Village Gem Mine.png|300px]]
+|Skill = {{SCP|Mining|40}} (61+ strongly recommended)
+|Item =
+* [[Rune pickaxe|Rune]], [[Dragon pickaxe|Dragon]], or [[Crystal pickaxe]]
+* Charged [[Amulet of glory]]
+* [[Karamja gloves 2]], [[Karamja gloves 3|3]], or [[Karamja gloves 4|4]]
+* [[Gem sack]], or [[gem bag]] and [[gem tote]]
+* [[Celestial ring]]
+* [[Tick manipulation]] items (optional)
+|Quest = [[Shilo Village]]
+|Intensity = Moderate
+|Other = Completion of the [[Karamja Diary#Medium|Karamja medium diary tasks]] or above
+|Experience1 = Mining
+|Experience1num = 65
+|isperkill = y
+|kph = 950
+|kph name = Gems mined per hour
+|Output1 = Uncut opal
+|Output1num = 0.4686
+|Output2 = Uncut jade
+|Output2num = 0.2326
+|Output3 = Uncut red topaz
+|Output3num = 0.1176
+|Output4 = Uncut sapphire
+|Output4num = 0.0714
+|Output5 = Uncut emerald
+|Output5num = 0.0394
+|Output6 = Uncut ruby
+|Output6num = 0.0389
+|Output7 = Uncut diamond
+|Output7num = 0.0315
+|Location = [[Shilo Village Mine]]
+|Category = Skilling
+|SkillCategory = Mining
+|Members = Yes
+|Details = Guide is calculated based on {{#var:kph}} gems per hour.
+
+[[Mining]] [[gems]] in [[Shilo Village Mine]] with [[Karamja gloves 2]], [[Karamja gloves 3|3]], or [[Karamja gloves 4|4]] and a [[Dragon pickaxe|Dragon]] or [[Crystal pickaxe]] and a charged amulet of glory can be very profitable. Players can bank in the conveniently located [[Bank Deposit Chest]] in the underground mine. All in all, players can average up to 400-950 gems an hour and get roughly between {{Coins|400*({{GEP|Uncut opal|0.4686}}+{{GEP|Uncut jade|0.2326}}+{{GEP|Uncut red topaz|0.1176}}+{{GEP|Uncut sapphire|0.0714}}+{{GEP|Uncut emerald|0.0394}}+{{GEP|Uncut ruby|0.0389}}+{{GEP|Uncut diamond|0.0315}})}} and {{Coins|950*({{GEP|Uncut opal|0.4686}}+{{GEP|Uncut jade|0.2326}}+{{GEP|Uncut red topaz|0.1176}}+{{GEP|Uncut sapphire|0.0714}}+{{GEP|Uncut emerald|0.0394}}+{{GEP|Uncut ruby|0.0389}}+{{GEP|Uncut diamond|0.0315}})}} profit predicated on levels, efficiency, and luck.
+}}
+
+If a player has obtained the [[gem bag]] from the [[Motherlode Mine]] they can use it to save inventory space by storing standard uncut gems. In the underground section where it is possible to mine continuously, using a gem bag should increase experience and profit by roughly 2% through time saved between inventory deposits without tick manipulation. Also, a player can craft their own [[Gem tote]] to store uncut semi-precious gems, to save even more time between mining and depositing. 
+
+The aforementioned gem bag and gem tote can be combined into a [[gem sack]] (by using an [[immaculate mole skin]]) to save an inventory slot. 
+
+Players who have completed the [[Medium Karamja Diary]] gain access to the underground portion of the gem mine, which has an additional 48 gem rocks, and a [[Bank Deposit Chest]]. With [[tick manipulation]] at high efficiency, mining in the underground section of the mine at 99 Mining can yield 105,000-115,000 Mining experience and up to 1,650 gems per hour, totaling up to {{Coins|1650*({{GEP|Uncut opal|0.4686}}+{{GEP|Uncut jade|0.2326}}+{{GEP|Uncut red topaz|0.1176}}+{{GEP|Uncut sapphire|0.0714}}+{{GEP|Uncut emerald|0.0394}}+{{GEP|Uncut ruby|0.0389}}+{{GEP|Uncut diamond|0.0315}})}} profit.
+
+Mining a [[gem rock]] is worth {{Coins|{{Average drop value|mob=Gem rocks|raw=y}}}} on average. A simple way to determine gp/hour at any given level is to divide the exp/hour by exp per [[gem rock]] (65), and then multiply by the gem rock value.
+{{Tile markers box|Module:Tile markers/Money making guide/Mining gemstones.json|align=left}}
+{{Money making}}

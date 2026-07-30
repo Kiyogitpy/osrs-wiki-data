@@ -1,0 +1,125 @@
+{{Infobox Scenery
+|name = Halibut shoal
+|image = [[File:Halibut shoal.png|290px]]
+|release = [[19 November]] [[2025]]
+|update = Sailing is OUT TODAY!
+|members = Yes
+|location = Varies
+|options = Rod-fish
+|examine = A shoal of halibut.
+|map = No
+|id = 59737
+|leagueRegion = No
+}}
+'''Halibut shoals''' are a type of fish shoal found out at sea. They can be fished for [[raw halibut]] via [[deep sea trawling]], requiring level 83 [[Fishing]] and granting 195.5 experience per successful catch with a [[trawling net]], or 39.1 if caught with a [[fishing rod]].
+
+Unlike coastal fishing spots, players must use a [[boat]] to reach fish shoals and operate a trawling net within range of it, whilst matching the depth the shoal is currently swimming in. Halibut shoals swim at shallow and moderate depths, and as such must be caught with a [[linen trawling net]] or greater to consistently catch them.
+
+While the shoal is moving to the next stop, they will always be at '''moderate''' depths. Upon stopping, they will swim up to '''shallow''' depths, before swimming back down to '''moderate''' depths once the timer reaches the halfway point.
+
+Operating a trawling net is always preferred over rod fishing, as the latter requires the use of one [[fine fish offcut]] per fish, while the former uses it as optional bait to grant a 20% chance of catching an extra fish during a stop.
+
+Regardless of the route chosen, Halibut shoals always stop for {{ticks|80}} at specific points along their path.
+
+==Locations==
+{{ObjectTableHead}}
+{{ObjectLocLine
+|location = [[Port Roberts]]
+|members = Yes
+|1841,3293
+|leagueRegion = N/A
+}}
+{{ObjectLocLine
+|location = [[Southern Expanse]]
+|members = Yes
+|1919,2441
+|leagueRegion = N/A
+}}
+{{LocTableBottom}}Port Roberts shoal is closer to a dock with a crewmember who can bank all the fish, but has aggressive Pygmy Krakens and Amoured Krakens. Southern Expanse is a bit south of Deepfin Point and farther from a dock, but has no aggressive sea creatures. 
+
+==Fishing info==
+{{Fishing info
+|version1 = Deep sea trawling
+|version2 = Fishing rod
+|name = Raw halibut
+|level = 83
+|skill1exp1 = 195.5
+|skill1exp2 = 39.1
+|tool1 = None
+|tool2 = {{plink|Fishing rod}}
+|bait1 = None, but using {{plink|Fine fish offcuts}} can increase catch yield.
+|bait2 = {{plink|Fine fish offcuts}}
+|bucket = No
+}}
+{{DropsTableHead}}
+{{DropsLineSkill|name=Raw halibut|quantity=1|rarity=Always|skill=Fishing|level=83}}
+{{DropsLineSkill|name=Huge halibut|quantity=1|rarity=1/4000|skill=Fishing|level=83}}
+{{DropsLineSkill|name=Angler's paint|quantity=1|rarity=1/18000|raritynotes=<ref group=d>Only when using trawling nets.</ref>|skill=Fishing|level=83}}
+{{DropsTableBottom}}
+
+===Catch chance===
+A roll for a successful catch is performed every 3 ticks (1.8s), indicated by the small amount of [[Sailing]] experience granted whenever this occurs. This can be increased to every 2 ticks (1.2s) by clicking the trawling net every tick. For [[crewmates]], a roll is performed every 5 ticks (3s), giving a flat 4% chance of a successful catch.
+
+If rod fishing, a roll is performed every 5 ticks (3s) - the same as regular fishing.
+
+{{DropLogProject|jagex=yes|success=yes}}
+{{Skilling success chart|label=Halibut catch chance|showbefore=no|xlabel=Fishing Level
+|label1=Trawling net|low1=6|high1=25|req1=83|color1=cyan|image1=Linen trawling net icon.png
+|label2=Fishing rod|low2=1|high2=20|req2=83|color2=saddlebrown|image2=Fishing rod.png
+}}
+
+==Routes==
+===Port Roberts===
+One lap of the Port Roberts route takes 1,198 ticks (11 minutes and 59 seconds). This route has 2 stops near [[pygmy kraken]] and [[armoured kraken]], but they can sometimes be avoided with careful navigation. Try "parking" the boat at the edge of the collection range for these stops, and bring [[repair kits]] in case other players drag the krakens towards you.
+
+This shoal moves clockwise, and is recommended for players without access to [[Fish crate (empty)|empty fish crates]] as it passes directly next to a port.
+{{Tile markers box|Module:Tile markers/Halibut shoal port roberts.json|showpreview=false}}
+{{Map|mtype=dot|align=left|group=PortRoberts|1845,3289|1908,3376|1963,3407|2022,3296|2003,3234|1987,3160|1911,3140|1911,3220|1843,3213|1845,3289|group=routes
+|mtype:line,1963:3408,1965:3378,1968:3371,1979:3363,2001:3363,2012:3357,2016:3349,2016:3326,2022:3313,2022:3296,2019:3289,1998:3277,2006:3255,2004:3234,1994:3233,1981:3240,1971:3234,1986:3206,1988:3160,1994:3148,1994:3140,1984:3130,1979:3131,1970:3140,1911:3140,1907:3142,1908:3148,1933:3164,1928:3179,1935:3189,1935:3210,1923:3220,1910:3220,1894:3212,1879:3198,1857:3198,1843:3214,1845:3237,1873:3256,1872:3261,1868:3263,1860:3263,1849:3257,1834:3257,1831:3264,1843:3278,1845:3290,1847:3317,1861:3329,1883:3336,1900:3372,1903:3376,1908:3376,1913:3377,1916:3383,1906:3399,1915:3408,1963:3408}}
+{{clear}}
+
+===Southern Expanse===
+One lap of the Southern Expanse route takes 1,315 ticks (13 minutes and 9 seconds). This shoal moves counterclockwise and requires an [[adamant helm]] or better in order to sail through [[tangled kelp]].
+
+While this is a winding route with many stops, it contains no enemies and has a few stops right next to each other. The fact that the closest bank is quite far at [[Deepfin Point]] or [[Sunbleak Island]] (if built) does not make too much difference with empty fish crates, as higher level cargo holds will take hours to fill while using them.
+{{Tile markers box|Module:Tile markers/Halibut southern expanse.json|showpreview=false}}
+{{Map|mtype=dot|align=left|group=SouthernExpanse|1912,2438|1905,2358|1931,2329|2000,2292|2038,2374|2064,2436|1986,2413|1960,2404|1984,2470|1923,2463|1912,2438|group=routes
+|mtype:line,1960:2405,1960:2415,1967:2424,1998:2434,2006:2439,2011:2448,2011:2458,2002:2477,1994:2477,1984:2470,1968:2466,1963:2460,1958:2443,1950:2437,1935:2438,1931:2444,1930:2458,1922:2464,1912:2464,1906:2458,1906:2451,1912:2438,1914:2427,1939:2417,1940:2394,1933:2385,1916:2377,1907:2369,1905:2357,1905:2344,1900:2336,1891:2331,1890:2316,1901:2312,1908:2315,1915:2326,1932:2328,1952:2326,1965:2308,2001:2292,2046:2314,2055:2323,2058:2336,2054:2343,2054:2376,2047:2380,2037:2374,2032:2373,2022:2380,2022:2392,2028:2395,2051:2384,2059:2385,2062:2394,2057:2404,2076:2414,2086:2425,2084:2432,2079:2436,2063:2436,2029:2436,2011:2428,2000:2428,1987:2414,1992:2406,2012:2396,2018:2396,2023:2391,2019:2380,2009:2371,1968:2371,1963:2374,1960:2379,1960:2405}}
+{{clear}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 19 November 2025
+|update = Sailing is OUT TODAY!
+|change = The content was released.
+}}
+{{Subject changes
+|prerelease = yes
+|date = 5 November 2025
+|update = Sailing Technical Pre-Release
+|change = The content was added to the game but inaccessible.
+}}
+{{Subject changes
+|date = 3 July 2025
+|update = Introducing a New Renderer for the Official Client!
+|change = Removed from the beta cache with the end of the [[June 2025 Sailing Alpha|Sailing Beta]].
+}}
+{{Subject changes
+|date = 26 June 2025
+|update = Sailing Beta - Available Now On Desktop or Mobile
+|change = Added to the beta cache during the Sailing Beta. The name was updated from ''Halibut Shoal'' to ''Halibut shoal''.
+}}
+{{Subject changes
+|date = 26 March 2025
+|update = Poll 83 QoL Changes
+|change = Removed from the beta cache with the end of the [[March 2025 Sailing Alpha|Sailing Alpha]].
+}}
+{{Subject changes
+|date = 20 March 2025
+|update = Sailing Alpha Live Now!
+|change = Added to the beta cache during the Sailing Alpha with the name ''Halibut Shoal''.
+}}
+{{Subject changes footer}}
+
+{{Deep sea fishing}}

@@ -1,0 +1,166 @@
+{{#ifeq:{{PAGENAME}}|Temporary skill boost|===Attack===|}}
+{| class="wikitable align-center-1"
+! colspan="2" |Boost
+!Level<br/>increase
+!Visibility
+!Other info
+|-
+|{{plinkt|Attack cape}}
+|1
+|Visible
+|Activating the cape's effect will increase the corresponding skill by 1.
+|-
+|{{plinkt|Bandit's brew}}
+|1
+|Visible
+|{{SCP|Hitpoints|link=yes}} 1<br/>{{SCP|Defence|link=yes}} - floor(CurrentLevel * 0.06) - 3<br/>{{SCP|Strength|link=yes}} - floor(CurrentLevel * 0.06) - 3<br/>{{SCP|Thieving|link=yes}} 1
+|-
+|{{plinkt|Cup of tea}}
+|2-3
+|Visible
+|{{SCP|Hitpoints|link=yes}} 3<br/> Up to 5 doses can be stored in a [[tea flask]].
+|-
+|{{plinkt|Jangerberries}}
+|2
+|Visible
+|{{SCP|Defence|link=yes}} - 1<br/>{{SCP|Strength|link=yes}} 1<br/>{{SCP|Prayer|link=yes}} 1
+|-
+|{{plinkt|Kebab}}
+|1-3
+|Visible
+|4% chance to do so. Available to [[free-to-play]] players. See [[kebab]] for details.
+|-
+|{{plinkt|Poison chalice}}
+|1, 4
+|Visible
+|Has a variety of beneficial and disastrous effects. See [[poison chalice]] for details.
+|-
+|{{plinkt|Spicy stew}}<br/>([[red spice]])
+|±0-5
+|Visible
+|{{SCP|Hitpoints|link=yes}} 11<br/>Depending on type of stew, any skill except [[Hitpoints]] can be boosted or reduced by 0 to 5 levels randomly.
+|-
+|{{plinkt|Blood pint}}
+|2-5
+|Visible
+|{{SCP|Attack|link=yes}} 2 + floor(StaticLevel * 0.04)<br/>{{SCP|Strength|link=yes}} 2 + floor(StaticLevel * 0.04)<br/>{{SCP|Magic|link=yes}} - floor(CurrentLevel * 0.04) - 2<br/>{{SCP|Prayer|link=yes}} - floor(CurrentLevel * 0.04) - 2
+|-
+|{{plinkt|Attack potion}}
+|3-12
+|Visible
+|{{SCP|Attack|link=yes}} 3 + floor(StaticLevel * 0.1)
+|-
+|{{plinkt|Attack mix}}
+|3-12
+|Visible
+|{{SCP|Hitpoints|link=yes}} 3 per dose.<br/>{{SCP|Attack|link=yes}} 3 + floor(StaticLevel * 0.1)
+Requires [[Barbarian training]].
+|-
+|{{plinkt|Combat potion}}
+|3-12
+|Visible
+|{{SCP|Attack|link=yes}} 3 + floor(StaticLevel * 0.1)<br/>{{SCP|Strength|link=yes}} 3 + floor(StaticLevel * 0.1)<br/>Provides the boosts of a normal [[Attack potion|attack]] and [[strength potion]] in one potion.
+|-
+|{{plinkt|Combat mix}}
+|3-12
+|Visible
+|{{SCP|Hitpoints|link=yes}} 6 per dose.<br/>{{SCP|Attack|link=yes}} 3 + floor(StaticLevel * 0.1)<br/>{{SCP|Strength|link=yes}} 3 + floor(StaticLevel * 0.1)<br/>Provides the boosts of a normal [[Attack potion|attack]] and [[strength potion]] in one potion.
+|-
+|{{plinkt|Elder (-)}}
+|4-13
+|Visible
+|{{SCP|Attack|link=yes}} 4 + floor(StaticLevel * 0.1)<br/>{{SCP|Defence|link=yes}} 4 + floor(StaticLevel * 0.1)<br/>{{SCP|Strength|link=yes}} 4 + floor(StaticLevel * 0.1)<br/>''Only usable within the [[Chambers of Xeric]].''
+|-
+|{{plinkt|Overload (-)}}
+|4-13
+|Visible
+|Acts as an [[Elder (-)|elder (-)]], [[Twisted (-)|twisted (-)]], and [[Kodai (-)|kodai (-)]] potion in one dose.<br/>{{SCP|Hitpoints|link=yes}} - 50<br/>{{SCP|Attack|link=yes}} 4 + floor(StaticLevel * 0.1)<br/>{{SCP|Defence|link=yes}} 4 + floor(StaticLevel * 0.1)<br/>{{SCP|Strength|link=yes}} 4 + floor(StaticLevel * 0.1)<br/>{{SCP|Ranged|link=yes}} 4 + floor(StaticLevel * 0.1)<br/>{{SCP|Magic|link=yes}} 4 + floor(StaticLevel * 0.1)<br/>The boost is reapplied every 15 seconds for 5 minutes.<br/>(This lost health is refunded after the overload ends).<br/>''Only usable within the [[Chambers of Xeric]].''
+|-
+|{{plinkt|Elder potion}}
+|5-17
+|Visible
+|{{SCP|Attack|link=yes}} 5 + floor(StaticLevel * 0.13)<br/>{{SCP|Defence|link=yes}} 5 + floor(StaticLevel * 0.13)<br/>{{SCP|Strength|link=yes}} 5 + floor(StaticLevel * 0.13)<br/>''Only usable within the [[Chambers of Xeric]].''
+|-
+|{{plinkt|Overload (Chambers of Xeric)}}
+|5-17
+|Visible
+|Acts as an [[Elder potion|elder]], [[Twisted potion|twisted]], and [[Kodai potion|kodai]] potion in one dose.<br/>{{SCP|Hitpoints|link=yes}} - 50<br/>{{SCP|Attack|link=yes}} 5 + floor(StaticLevel * 0.13)<br/>{{SCP|Defence|link=yes}} 5 + floor(StaticLevel * 0.13)<br/>{{SCP|Strength|link=yes}} 5 + floor(StaticLevel * 0.13)<br/>{{SCP|Ranged|link=yes}} 5 + floor(StaticLevel * 0.13)<br/>{{SCP|Magic|link=yes}} 5 + floor(StaticLevel * 0.13)<br/>The boost is reapplied every 15 seconds for 5 minutes.<br/>(This lost health is refunded after the overload ends).<br/>''Only usable within the [[Chambers of Xeric]].''
+|-
+|{{plinkt|Ruby harvest (item)}}
+|4-18
+|Visible
+|{{SCP|Attack|link=yes}} 4 + floor(StaticLevel * 0.15)<br/>Can be used on another player. Boost affects the player it is used on.<br/>Acquired from the [[Hunter]] skill.
+|-
+|{{plinkt|Ruby harvest mix}}
+|4-18
+|Visible
+|{{SCP|Attack|link=yes}} 4 + floor(StaticLevel * 0.15)<br/>Also affects up to three players adjacent to the user, if used in a [[multicombat area]].<br/>Acquired from the [[Hunter]] skill.
+|-
+|{{plinkt|Bandages (Theatre of Blood)}}
+|4-18
+|Visible
+|{{SCP|Hitpoints|link=yes}} 20<br/>{{SCP|Attack|link=yes}} 4 + floor(StaticLevel * 0.15)<br/>{{SCP|Defence|link=yes}} 4 + floor(StaticLevel * 0.15)<br/>{{SCP|Strength|link=yes}} 4 + floor(StaticLevel * 0.15)<br/>{{SCP|Ranged|link=yes}} 4 + floor(StaticLevel * 0.1)<br/>{{SCP|Magic|link=yes}} 4
+|-
+|{{plinkt|Moonlight potion}}
+|3-19
+|Visible
+|{{SCP|Attack|link=yes}} 3 + floor(StaticLevel * 0.1) if 3-44 {{SCP|Herblore|link=yes}}<br/>{{SCP|Attack|link=yes}} 5 + floor(StaticLevel * 0.15) if 45+ {{SCP|Herblore|link=yes}}<br/>{{SCP|Defence|link=yes}} 3 + floor(StaticLevel * 0.1) if 30-65 {{SCP|Herblore|link=yes}}<br/>{{SCP|Defence|link=yes}} 5 + floor(StaticLevel * 0.15) if 66-69 {{SCP|Herblore|link=yes}}<br/>{{SCP|Defence|link=yes}} 7 + floor(StaticLevel * 0.2) if 70+ {{SCP|Herblore|link=yes}}<br/>{{SCP|Strength|link=yes}}  3 + floor(StaticLevel * 0.1) if 12-54 {{SCP|Herblore|link=yes}}<br/>{{SCP|Strength|link=yes}} 5 + floor(StaticLevel * 0.15) if 55+ {{SCP|Herblore|link=yes}}<br/>{{SCP|Prayer|link=yes}} 7 + floor(max(StaticLevel * 0.25, HerbloreLevel * 0.3))<br/>Stat draining for Defence is disabled for 5 minutes if Herblore is 70 or higher.<br/>''Only usable in [[Neypotzli]].''
+|-
+|{{plinkt|Super attack}}
+|5-19
+|Visible
+|{{SCP|Attack|link=yes}} 5 + floor(StaticLevel * 0.15)
+|-
+|{{plinkt|Superattack mix}}
+|5-19
+|Visible
+|{{SCP|Hitpoints|link=yes}} 6 per dose.<br/>{{SCP|Attack|link=yes}} 5 + floor(StaticLevel * 0.15)
+Requires [[Barbarian training]].
+|-
+|{{plinkt|Divine super attack potion}}
+|5-19
+|Visible
+|{{SCP|Attack|link=yes}} 5 + floor(StaticLevel * 0.15)<br/>Stat draining for Attack is disabled for 5 minutes, meaning the player's Attack level will stay fully boosted.<br/>After the 5 minutes are over, Attack level will be restored to its base level.
+|-
+|{{plinkt|Super combat potion}}
+|5-19
+|Visible
+|{{SCP|Attack|link=yes}} 5 + floor(StaticLevel * 0.15)<br/>{{SCP|Defence|link=yes}} 5 + floor(StaticLevel * 0.15)<br/>{{SCP|Strength|link=yes}} 5 + floor(StaticLevel * 0.15)
+|-
+|{{plinkt|Divine super combat potion}}
+|5-19
+|Visible
+|{{SCP|Attack|link=yes}} 5 + floor(StaticLevel * 0.15)<br/>{{SCP|Defence|link=yes}} 5 + floor(StaticLevel * 0.15)<br/>{{SCP|Strength|link=yes}} 5 + floor(StaticLevel * 0.15)<br/>Stat draining for melee combat stats is disabled for 5 minutes, meaning the player's melee combat stats will stay fully boosted.<br/>After the 5 minutes are over, melee combat stats will be restored to their base level.
+|-
+|{{plinkt|Overload (Nightmare Zone)}}
+|5-19
+|Visible
+|Acts as a [[super combat]], [[super ranging]], and [[super magic]] potion in one dose.<br/>{{SCP|Hitpoints|link=yes}} - 50<br/>{{SCP|Attack|link=yes}} 5 + floor(StaticLevel * 0.15)<br/>{{SCP|Defence|link=yes}} 5 + floor(StaticLevel * 0.15)<br/>{{SCP|Strength|link=yes}} 5 + floor(StaticLevel * 0.15)<br/>{{SCP|Ranged|link=yes}} 5 + floor(StaticLevel * 0.15)<br/>{{SCP|Magic|link=yes}} 5 + floor(StaticLevel * 0.15)<br/>The boost is reapplied every 15 seconds for 5 minutes.<br/>(This lost health is refunded after the overload ends).<br/>''Only usable within the [[Nightmare Zone]].''
+|-
+|{{plinkt|Smouldering heart}}
+|?-20
+|Visible
+|{{SCP|Strength|link=yes}} ?-20<br/>{{SCP|Defence|link=yes}} ?-20<br/>{{SCP|Ranged|link=yes}} ?-14<br/>{{SCP|Magic|link=yes}} ?-11<br/>The boost is reapplied continuously for 2 minutes, after which it starts decaying naturally. This stat boost scales at an unknown rate with level and the listed one is the boost received at level 99.
+|-
+|{{plinkt|Zamorak brew}}
+|2-21
+|Visible
+|{{SCP|Hitpoints|link=yes}} - floor(StaticLevel * 0.12)<br/>{{SCP|Attack|link=yes}} 2 + floor(StaticLevel * 0.2)<br/>{{SCP|Defence|link=yes}} - floor(CurrentLevel * 0.1) - 2<br/>{{SCP|Strength|link=yes}} 2 + floor(StaticLevel * 0.12)<br/>{{SCP|Prayer|link=yes}} floor(StaticLevel * 0.1)
+|-
+|{{plinkt|Elder (+)}}
+|6-21
+|Visible
+|{{SCP|Attack|link=yes}} 6 + floor(StaticLevel * 0.16)<br/>{{SCP|Defence|link=yes}} 6 + floor(StaticLevel * 0.16)<br/>{{SCP|Strength|link=yes}} 6 + floor(StaticLevel * 0.16)<br/>''Only usable within the [[Chambers of Xeric]].''
+|-
+|{{plinkt|Overload (+)}}
+|6-21
+|Visible
+|Acts as an [[Elder (+)|elder (+)]], [[Twisted (+)|twisted (+)]], and [[Kodai (+)|kodai (+)]] potion in one dose.<br/>{{SCP|Hitpoints|link=yes}} - 50<br/>{{SCP|Attack|link=yes}} 6 + floor(StaticLevel * 0.16)<br/>{{SCP|Defence|link=yes}} 6 + floor(StaticLevel * 0.16)<br/>{{SCP|Strength|link=yes}} 6 + floor(StaticLevel * 0.16)<br/>{{SCP|Ranged|link=yes}} 6 + floor(StaticLevel * 0.16)<br/>{{SCP|Magic|link=yes}} 6 + floor(StaticLevel * 0.16)<br/>The boost is reapplied every 15 seconds for 5 minutes.<br/>(This lost health is refunded after the overload ends).<br/>''Only usable within the [[Chambers of Xeric]].''
+|-
+|{{plinkt|Smelling salts|pic=Smelling salts (2)}}
+|11-26
+|Visible
+|{{SCP|Attack|link=yes}} 11 + floor(StaticLevel * 0.16)<br/>{{SCP|Defence|link=yes}} 11 + floor(StaticLevel * 0.16)<br/>{{SCP|Strength|link=yes}} 11 + floor(StaticLevel * 0.16)<br/>{{SCP|Ranged|link=yes}} 11 + floor(StaticLevel * 0.16)<br/>{{SCP|Magic|link=yes}} 11 + floor(StaticLevel * 0.16)<br/>Restores [[run energy]] by 25%.<br/>The boost is reapplied every 15 seconds for 8 minutes.<br/>''Only usable within the [[Tombs of Amascut]].''
+|}{{#ifeq:{{PAGENAME}}|Attack||[[Category:Attack]]
+[[Category:Temporary skill boost]]
+}}<!-- categorisation is done by [[Template:Infobox Skill]] -->

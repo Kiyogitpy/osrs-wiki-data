@@ -1,0 +1,111 @@
+{{External|rs}}
+{{Infobox Item
+|version1 = Unwatered
+|version2 = Watered
+|name1 = Yew seedling
+|name2 = Yew seedling (w)
+|image1 = [[File:Yew seedling.png]]
+|image2 = [[File:Yew seedling (w).png]]
+|release = [[11 July]] [[2005]]
+|update = Farming
+|members = Yes
+|quest = No
+|tradeable = No
+|equipable = No
+|stackable = No
+|noteable = No
+|options = Drop
+|examine1 = A yew tree seed has been sown in this plant pot.
+|examine2 = A yew tree seed has been sown and watered in this plant pot.
+|value = 1
+|weight = 0.907
+|id1 = 5361
+|id2 = 5367
+}}
+{{Synced switch
+|version1 = [[File:Yew seedling detail.png|left|120px]]
+|version2 = [[File:Yew seedling (w) detail.png|left|120px]]
+}}
+A '''yew seedling''' is created by sowing a [[yew seed]] in a [[plant pot]] filled with soil with a [[gardening trowel]]. Once watered, it will grow into a [[yew sapling]]. A yew sapling requires level 60 Farming to plant in a [[tree patch]].
+
+==Farming info==
+{{Farming page|Yew tree (Farming)}}
+
+==Creation==
+===Planting===
+{{Recipe
+|skill1 = Farming
+|skill1lvl = 60
+|skill1boostable = Yes
+|skill1exp = 0
+|members = Yes
+|ticks = 0
+|tools = Gardening trowel
+|mat1 = Filled plant pot
+|mat2 = Yew seed
+|output1 = Yew seedling
+|output1cost = No
+}}
+
+===Watering===
+{{Recipe
+|skill1 = Farming
+|skill1lvl = 60
+|skill1boostable = Yes
+|skill1exp = 0
+|members = Yes
+|ticks = 0
+|tools = Watering can
+|mat1 = Yew seedling
+|mat1cost = No
+|output1 = Yew seedling
+|output1pic = Yew seedling (w)
+|output1cost = No
+}}
+
+==Products==
+===Planted===
+{{Uses material list|Yew seedling}}
+
+===Watered===
+{{Uses material list|Yew seedling (w)}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes 
+|date = 10 January 2019
+|update = The Kebos Lowlands
+|change = The watered version was graphically updated to distinguish it from the unwatered version.
+}}
+{{Subject changes
+|date = 30 January 2014
+|update = Patch Notes (30 January 2014)
+|change = The watered version was renamed from "Yew seedling" to "Yew seedling (w)".
+}}
+{{Subject changes
+|date = 11 July 2005
+|update = Farming
+|change = *The items were made obtainable.
+*The items were renamed from "Plant pot" to "Yew seedling".
+*The items' examines were changed from "''Farming skill coming soon!''"
+}}
+{{Subject changes
+|date = 6 June 2005
+|update = Seeds, Bankspace And Advisors
+|change = The items were added to the game cache.
+}}
+{{Subject changes footer}}
+
+===Gallery (historical)===
+{|style="text-align: center" cellpadding="15"
+|[[File:Yew seedling (w) (v1) detail.png|center|300x150px]]
+|[[File:Yew seedling (w) detail.png|center|300x150px]]
+|-
+|[[File:Yew seedling (w) v1.png|center]]
+|[[File:Yew seedling (w).png|center]]
+|-
+|6 June 2005 –<br/>10 January 2019
+|10 January 2019 –<br/>present
+|}
+
+{{Seedling}}

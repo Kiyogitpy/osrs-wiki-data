@@ -1,0 +1,68 @@
+{{MMGWarning|The course is located in the Wilderness, do not bring items you are not willing to lose. Profit per hour may be lower if frequently interrupted by player killers}}{{Mmgtable
+|Activity = Completing [[Wilderness_Agility_Course|Wilderness Agility Course]] with a 61+ lap streak
+|Image = [[File:Wilderness_Agility_Course.png|450px]]
+|Skill =
+* {{SCP|Agility|52+}} required
+|Item =
+* {{Coins|150000}}
+* [[Ring_of_wealth_(i)#(i5)|Ring of wealth (i)]] (optional)
+|Intensity = High
+|Other = None
+
+|Experience1 = Agility
+|Experience1num = 571.4
+
+|isperkill = y
+|kph = 83
+
+|Input1 = Coins
+|Input1note = Dispenser fee
+|Input1num = {{#expr:150000 / 83}}
+|Input1value = 1
+|Output1 =  Rune kiteshield
+|Output1num = 3/10
+|Output2 = Rune chainbody
+|Output2num = 3/10
+|Output3 = Blighted super restore(4)
+|Output3num = {{#expr:6*(7/31) + 1*(1/16)}}
+|Output4= Blighted anglerfish
+|Output4num = {{#expr:17*(8/31) + 1*(5/16)}}
+|Output5 = Blighted manta ray
+|Output5num = {{#expr:17*(8/31) + 1*(5/16)}}
+|Output6 = Blighted karambwan
+|Output6num = {{#expr:17*(8/31) + 1*(5/16)}}
+|Output7 =  Rune med helm
+|Output7num = 1/10
+|Output8 = Adamant platebody
+|Output8num = 1/10
+|Output9= Adamant platelegs
+|Output9num = 1/20
+|Output10 = Adamant full helm
+|Output10num = 1/20
+|Output11 = Mithril plateskirt
+|Output11num = 1/20
+|Output12 = Mithril platelegs
+|Output12num = 1/20
+|Location = [[Wilderness_Agility_Course]]
+|Category = Skilling
+|SkillCategory = Agility
+|Members = Yes
+|Details = 
+{{*}} The above output is calculated based on the player having a 61+ lap streak.
+
+{{*}} Players who pay the 150,000 coin fee will gain access to the [[Agility dispenser|agility dispenser]], which will reward them with items. The amount of loot offered per lap increases at discrete intervals:
+* 1-15 laps, 1x value ({{coins|{{#expr:{{Average drop value|Agility dispenser#Laps 1-15|raw=yes}} round 0}}}})
+* 16 - 30 laps, 2x value ({{coins|{{#expr:{{Average drop value|Agility dispenser#Laps 16-30|raw=yes}} round 0}}}})
+* 31 - 60 laps, 3x value ({{coins|{{#expr:{{Average drop value|Agility dispenser#Laps 31-60|raw=yes}} round 0}}}})
+* 61+ laps, 4x value ({{coins|{{#expr:{{Average drop value|Agility dispenser#Laps 61+|raw=yes}} round 0}}}})
+
+{{*}} The loot will be a split of [[Alchemy spells|alchables]] and noted [[Blighted|blighted items]]. Players with at least one empty inventory slot will also be given one unnoted blighted item. If the player dies or leaves the agility course the lap streak will be reset. If the player logs out inside the course 10 laps will be deducted from their current streak.
+
+{{*}} A [[Wilderness_agility_ticket|Wilderness agility ticket]] will be rewarded per tag even if the player has not paid the 150,000 coin fee. Each ticket provides a base of 200 XP upon redemption which can be increased, up to a maximum of 230 XP if 101+ tickets are turned in. This can result in an additional 18,400 hourly XP from tickets.
+
+{{*}} While building the reward streak from zero to maximum potential, a player would complete 15 laps of value 1, 15 laps of value 2, 30 laps of value 3, and 23 laps of value 4 (assuming 83 laps per hour). This makes the first hour worth {{Coins|{{#expr:(15 * {{Average drop value|Agility dispenser#Laps 1-15|raw=yes}}) + (15 * {{Average drop value|Agility dispenser#Laps 16-30|raw=yes}}) + (30 * {{Average drop value|Agility dispenser#Laps 31-60|raw=yes}}) + (23 * {{Average drop value|Agility dispenser#Laps 61+|raw=yes}}) - 150000 round 0}}}} ('''{{#expr:((15 * {{Average drop value|Agility dispenser#Laps 1-15|raw=yes}}) + (15 * {{Average drop value|Agility dispenser#Laps 16-30|raw=yes}}) + (30 * {{Average drop value|Agility dispenser#Laps 31-60|raw=yes}}) + (23 * {{Average drop value|Agility dispenser#Laps 61+|raw=yes}}) - 150000) / ((83 * {{Average drop value|Agility dispenser#Laps 61+|raw=yes}}) - 150000) * 100 round 2}}%''' compared to the maximum).
+
+|}
+}}
+{{Money making}}
+[[Category:MMG/Skilling]]

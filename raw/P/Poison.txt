@@ -1,0 +1,545 @@
+{{External|rs|rsc=Poison (effect)|dw}}
+{{Otheruses|the status condition|the item needed for several quests|Poison (item)}}
+{{confuse|Venom}}
+[[File:Poisoned.png|thumb|A player taking damage from poison]]
+[[File:Poison hitpoints minimap.png|left]]
+
+'''Poison''' is a status effect that players and monsters suffer when they are attacked by a poisonous [[weapon]]. Many [[NPCs]] are able to inflict poison naturally, whilst players can use weapons laced with weapon poison (or [[smoke spells]] from the [[Ancient Magicks]]) to inflict poison. However, not all monsters can be inflicted with poison; a full list of monsters susceptible to poison can be found [[:Category:Monsters susceptible to poison|here]], whilst a list of monsters immune to poison can be found [[:Category:Monsters immune to poison|here]].
+
+Monsters that can inflict poison may do so regardless of whether or not they inflict any damage, even if [[protection prayers]] are used. Player inflicted poison ''does'' need to deal damage to apply.
+
+Poison damage is dealt based on an internal timer that is unique to each NPC. For certain NPCs, this timer is used for other actions instead, such as [[Cow|cows]] mooing; as a result, they cannot be poisoned, even if [[Monster Examine]] shows they're not immune.
+
+While there is currently no way to be afflicted with poison in free-to-play, players can still take damage if already afflicted from a member's world. As such, hopping to a free-to-play world does not cure poison.
+
+Listed below are examples of the various sources and severities of poison:
+* [[Smoke spells]], capable of inflicting poison starting at 2 ([[Smoke Rush|Rush]]/[[Smoke Burst|Burst]]) or 4 ([[Smoke Blitz|Blitz]]/[[Smoke Barrage|Barrage]]) damage.
+* Various poisoned weapons, starting at 2-6 damage depending on the weapon type; see the [[Poison#Weapon poisoning|section below]] for more details.
+* [[Venom]] converted into poison via a [[Poison#Curing poison|means of curing poison]] - barring those that would also cure venom outright - will start at the same amount of damage the venom would have dealt.
+* Poison applied by enemy NPCs, starting at 1-20 damage depending on the enemy. The aggressive [[Tribesman|tribesmen]] of [[Karamja]], for example, inflict poison starting at 11.
+* Aside from recurring poison, certain NPCs, such as [[Lizardman shaman|lizardman shamans]] and [[Xarpus]], have special attacks that can deal singular hits of potentially lethal amounts of poison damage if not avoided. Such attacks can often be circumvented by moving out of the way of the attack or by wearing certain protective equipment. Depending on the enemy, having active poison immunity may or may not reduce the initial damage taken, however it will still work to protect against their recurring poison.
+* Certain scenery objects may inflict poison and/or simply deal a small amount of non-recurring poison damage to the player when interacted with. Examples of this include opening the [[sinister chest]], failing to cross the [[tripwire]] traps in [[Isafdar]], and attempting to pick [[Nettles (scenery)|nettles]] without gloves.
+
+==Mechanics==
+When a player or monster is poisoned, a number appears with a green [[hitsplat]] ([[File:Poison hitsplat.png]]) instead of a red or blue one, indicating the amount of damage the poison has dealt. Poisonous entities are assigned a "poison severity" value, which determines the amount of intervals the poison will deal damage, calculated using the formula <math>\lfloor \frac{Severity + 4}{5} \rfloor</math>. This starting damage can range from 1 to over 20 depending on the value of the poison severity.
+
+The victim is damaged by this poison once every 30 game ticks (18 seconds) until it is either cured or naturally wears off. Visibly, the starting damage is decreased by 1 for every 5 occurrences of poison damage. In reality, poison severity is decreased by one for every time the player is dealt poison damage, meaning it will wear off once the poison severity value reaches zero.
+
+For example, a [[reanimated kalphite]] has an assigned poison severity of 30. If it successfully inflicts poison, it will deal 6.8 damage, rounded down to 6. The next four times the player is dealt poison damage will also deal 6 damage (as the poison damage calculation continues to round down to 6). Once the poison severity is reduced to 25, poison will deal 5.8 damage, rounded down to 5. This continues until the poison severity value reaches zero, at which point the player will be naturally cured, taking a total of 105 poison damage over the course of 9 minutes.
+
+Poison doesn't do damage (or wear off) when a player has an interface open. It will hit once immediately after the interface is closed, and continue damaging the player every 18 seconds after that (30 game ticks).
+
+==Curing poison==
+Poison can be cured through antidotes in the form of anti-poison potions. Anti-poison potions come in various levels, providing progressively longer immunity to becoming poisoned in addition to curing it. Players who are poisoned can use one of the following remedies, or simply left-click their [[Hitpoints]] orb by the [[minimap]] and they will automatically use a remedy that they have. Curing oneself by clicking the Hitpoints orb does not interrupt combat. Just like how poison does not damage the player with an interface opened, the antipoison timer will not go down until the interface is closed.
+
+Those who don't have any form of cure can simply exit a [[player-owned house]]. 
+
+When curing poisons through the Hitpoints orb, the strongest remedy will be used, starting with potions. If the player is carrying multiple of the cure, it will prioritise the one with the least remaining doses. If dosages are the same, the first one in the inventory will be used. 
+
+{| class="wikitable sortable align-center-1 align-right-3 align-right-4"
+! colspan="2" |Name
+!Immunity
+per dose (minutes)
+!Hourly cost
+!Members
+!Notes
+|-
+|{{plinkt|Antipoison|pic=Antipoison(4)}}
+|1.5
+|{{Coins|{{GEP|Antipoison(4)}}*15/1.5 round 0}}
+|{{members|no}}
+|
+|-
+|{{plinkt|Superantipoison|pic=Superantipoison(4)}}
+|6.0
+|{{Coins|{{GEP|Superantipoison(4)}}*15/6 round 0}}
+|{{members|yes}}
+|
+|-
+|{{plinkt|Sanfew serum|pic=Sanfew serum(4)}}
+|6.0
+|{{Coins|{{GEP|Sanfew serum(4)}}*15/6 round 0}}
+|{{members|yes}}
+|15 minutes immunity to [[disease]]
+|-
+|{{plinkt|Antidote+|pic=Antidote+(4)}}
+|9.0
+|{{Coins|{{GEP|Antidote+(4)}}*15/9 round 0}}
+|{{members|yes}}
+|
+|-
+|{{plinkt|Araxyte venom sac}}
+|11.7
+|{{Coins|{{GEP|Araxyte venom sac}}*60/11.7 round 0}}
+|{{members|yes}}
+|First 1-18 seconds include immunity to [[venom]]
+|-
+|{{plinkt|Antidote++|pic=Antidote++(4)}}
+|12.0
+|{{Coins|{{GEP|Antidote++(4)}}*15/12 round 0}}
+|{{members|yes}}
+|First 18-36 seconds include immunity to [[venom]]
+|-
+|{{plinkt|Anti-venom|pic=Anti-venom(4)}}
+|12.3
+|{{Coins|{{GEP|Anti-venom(4)}}*15/12.3 round 0}}
+|{{members|yes}}
+|First 36-54 seconds include immunity to [[venom]]
+|-
+|{{plinkt|Anti-venom+|pic=Anti-venom+(4)}}
+|15.0
+|{{Coins|{{GEP|Anti-venom+(4)}}*15/15 round 0}}
+|{{members|yes}}
+|First 3.6 minutes include immunity to [[venom]]
+|-
+|{{plinkt|Extended anti-venom+|pic=Extended anti-venom+(4)}}
+|17.7
+|{{Coins|{{GEP|Extended anti-venom+(4)}}*15/17.7 round 0}}
+|{{members|yes}}
+|First 6.3 minutes include immunity to [[venom]]
+|-
+|{{plinkt|Prayer book}}
+|{{NA}}
+|{{NA}}
+|{{members|yes}}
+|Requires prayer points and a [[holy symbol]] or [[hallowed symbol]] equipped
+|-
+|{{plinkt|Strange fruit}}
+|{{NA}}
+|{{NA}}
+|{{members|yes}}
+|Cures [[venom]]
+|-
+|{{plinkt|Cooked moonlight antelope}}
+|{{NA}}
+|{{NA}}
+|{{members|yes}}
+|Reduces [[venom]] to poison
+|-
+|{{plinkt|Guthix rest|pic=Guthix rest(4)}}
+|{{NA}}
+|{{NA}}
+|{{members|yes}}
+|Does not cure, but reduces poison damage per hit by 1. It will downgrade venom to poison if the player is envenomed
+|-
+|{{plinkt|Bottle of elidinis's life water|pic=Bottle of elidinis's life water}}
+|6.0
+|{{NA}}
+|{{members|yes}}
+|Fully restores [[hitpoints]], restores 25 [[prayer]] points and cures [[disease]]. Can only be used once
+|-
+|{{plinkt|Cure Me}}
+|{{NA|rowspan=3}}
+|{{NA|rowspan=3}}
+| rowspan="3" |{{members|yes}}
+| rowspan="3" |Requires completion of [[Lunar Diplomacy]]
+|-
+|{{plinkt|Cure Other}}
+|-
+|{{plinkt|Cure Group}}
+|-
+|{{plinkt|Serpentine helm}}
+|∞
+|{{Coins|{{GEP|Zulrah's scales|11000}}/(16 + 30/60)}}
+|{{members|yes}}
+|Charged with [[Zulrah's scales]]. Provides full immunity to becoming poisoned or envenomed while worn, but does not cure preexisting poison or venom when equipped. Hourly cost assumes a continuous hour of combat.
+|-
+|{{plinkt|Noxious halberd}}
+|{{NA}}
+|{{NA}}
+|{{members|yes}}
+|The special attack cures poison and venom, at the cost of 50% special attack energy.
+|}
+
+==Weapon poisoning==
+[[Members]] can inflict poison by using [[weapon]]s treated with [[weapon poison (disambiguation)|weapon poison]]s, made primarily through the [[Herblore]] skill. There are several types of weapon poisons, which deal progressively more damage. Only [[spear]]s, [[hasta]]e, [[dagger]]s, [[arrow]]s, [[bolts]], [[dart]]s, [[throwing knives]], and [[javelin]]s can be poisoned. The [[abyssal tentacle]] and [[emerald bolts (e)]] are also capable of poisoning players. A weapon poison potion can only be used on five thrown objects before running out (e.g. 5 [[arrows]] or 5 [[dart]]s). Poison can be removed from weapons by making use of a [[cleaning cloth]], obtained by using [[Karamja rum]] with [[silk]], by purchasing it directly from [[Tamayu]] after completing [[Tai Bwo Wannai Trio]], or by purchasing it from the [[Grand Exchange]] for {{Nocoins|{{GEP|cleaning cloth}}|c}}.
+
+A player must land a [[successful hit]] with the poisoned [[weapon]] to have a chance at poisoning their enemy. The chances of inflicting poison are 1/4 for melee and 1/8 for ranged and smoke spells.{{CiteTwitter|author=Mod Ash|url=https://twitter.com/JagexAsh/status/882589673562025984|date=5 July 2017|archiveurl=https://reldo.runescape.wiki/i/98613|archivedate=29 May 2020|quote=1/4 for melee, 1/8 for ranged. [Poison chance is] not material-dependent. Damage must be non-zero.}} Poisons applied with ranged weapons have their Severity lowered by 14, though this reduction does not apply to [[Smoke spells]] and [[Emerald bolts (e)|enchanted emerald bolt]] procs.
+
+{| class="wikitable sortable align-center-1"
+! colspan="2" rowspan="2" |Name
+! colspan="1" rowspan="2" |Severity
+! colspan="2" |Initial damage
+! colspan="2" |Total damage
+|-
+!Melee
+!Ranged
+!Melee
+!Ranged
+|-
+|{{plinkt|Weapon poison}}
+|20
+|4
+|2
+|{{#expr:2.5*4*5}}
+|7
+|-
+|{{plinkt|Weapon poison(+)}}
+|25
+|5
+|3
+|{{#expr:2.5*5*6}}
+|{{#expr:2.5*3*2+3}}
+|-
+|{{plinkt|Weapon poison(++)}}
+|30
+|6
+|4
+|{{#expr:2.5*6*7}}
+|{{#expr:2.5*4*3+4}}
+|-
+|{{plinkt|Karambwan paste (poison)}}<ref group="n">Can only be applied to spears and hastae.</ref>
+|30
+|6
+|{{NA}}
+|105
+|{{NA}}
+|-
+|{{plinkt|Dynamite(p)}}
+|30
+|6
+|{{NA}}
+|105
+|{{NA}}
+|-
+|{{plinkt|Abyssal tentacle}}<ref group="n">Special attack has a 1/2 chance of poisoning the target instead of 1/4.</ref>
+|20
+|4
+|{{NA}}
+|{{#expr:2.5*4*5}}
+|{{NA}}
+|-
+|{{plinkt|Smoke spells|pic=Smoke Barrage}}<ref group="n">If using [[Smoke Blitz]] or [[Smoke Barrage]].</ref>
+|20
+|{{NA}}
+|4
+|{{NA}}
+|50
+|-
+|{{plinkt|Ancient sceptre}}<ref group="n">Any [[Ancient_sceptre#Quartz_upgrades|Ancient sceptre version]] using [[Smoke Blitz]] or [[Smoke Barrage]].</ref>
+|22
+|{{NA}}
+|5
+|{{NA}}
+|60
+|-
+|{{plinkt|Emerald bolts (e)}}
+|25
+|{{NA}}
+|5
+|{{NA}}
+|75
+|-
+|{{plinkt|Emerald bolts (e)}}<ref group="n">If using [[Zaryte crossbow|Zaryte crossbow]].</ref>
+|27
+|{{NA}}
+|6
+|{{NA}}
+|87
+|-
+|{{plinkt|Venom|txt=Venom converted to poison|pic=Serpentine helm}}<ref group="n">When applying venom to a monster that is venom immune but not poison immune, venom will convert to poison</ref>
+|26
+|6
+|6
+|81
+|81
+|}
+<references group="n" />
+
+The total poison damage (Melee: D<sub>M</sub> and Ranged: D<sub>R</sub>) can be calculated by the sum of all numbers (n) up to the max hit (M), times the amount of hits per number (H=5).
+
+<math>\begin{align}
+D_M(M) &= H\cdot\sum_{n=1}^{M}n = H\cdot\frac{1}{2}M(M+1) = 2.5 \cdot M (M+1) \\
+D_R(M) &= H\cdot\sum_{n=1}^{M-1}n + M = H\cdot\frac{1}{2}M(M-1) + M = 2.5 \cdot M(M-1) + M
+\end{align}</math>
+
+==Poisonous monsters==
+{| class="wikitable sortable align-center-1"
+! colspan="2" rowspan="2" |Monster
+! colspan="1" rowspan="2" |Initial damage
+|-
+|[[File:Spider (Ape Atoll).png|64x64px]]
+|[[Spider (Ape Atoll)]]
+|1
+|-
+|[[File:Jungle spider (Ape Atoll).png|64x64px]]
+|[[Jungle spider (Ape Atoll)]]
+|1
+|-
+|[[File:Big Snake.png|64x64px]]
+|[[Big Snake]]
+|1
+|-
+|[[File:Confusion beast.png|64x64px]]
+|[[Confusion beast]]
+|1
+|-
+|[[File:Snake (Ape Atoll).png|64x64px]]
+|[[Snake (Ape Atoll)]]
+|2
+|-
+|[[File:Penance Healer (wave_1).png|64x64px]]
+|[[Penance Healer]]
+|2
+|-
+|[[File:Scarabs.png|64x64px]]
+|[[Scarabs]]
+|3
+|-
+|[[File:Scarab Swarm (Beneath Cursed Sands).png|64x64px]]
+|[[Scarab Swarm (Beneath Cursed Sands)]]
+|3
+|-
+|[[File:Lizardman brute.png|64x64px]]
+|[[Lizardman brute]]
+|3
+|-
+|[[File:Scarab Swarm.png|64x64px]]
+|[[Scarab Swarm]]
+|3
+|-
+|[[File:Poison Scorpion.png|64x64px]]
+|[[Poison Scorpion]]
+|3
+|-
+|[[File:Snake (Mos Le'Harmless).png|64x64px]]
+|[[Snake (Mos Le'Harmless)]]
+|3
+|-
+|[[File:Grimy Lizard.png|64x64px]]
+|[[Grimy Lizard]]
+|3
+|-
+|[[File:Lizardman (level_53).png|64x64px]]
+|[[Lizardman]]
+|3
+|-
+|[[File:Cave slime.png|64x64px]]
+|[[Cave slime]]
+|3
+|-
+|[[File:Fumus.png|64x64px]]
+|[[Fumus]]
+|4
+|-
+|[[File:Hespori (Echo).png|64x64px]]
+|[[Hespori (Echo)]]
+|4
+|-
+|[[File:Hespori (A Night at the Theatre).png|64x64px]]
+|[[Hespori (A Night at the Theatre)]]
+|4
+|-
+|[[File:Kalphite Soldier.png|64x64px]]
+|[[Kalphite Soldier]]
+|4
+|-
+|[[File:Sea Snake Hatchling.png|64x64px]]
+|[[Sea Snake Hatchling]]
+|5
+|-
+|[[File:Poison spider (Level_31).png|64x64px]]
+|[[Poison spider]]
+|6
+|-
+|[[File:Spider (Ungael).png|64x64px]]
+|[[Spider (Ungael)]]
+|6
+|-
+|[[File:Kalphite Guardian.png|64x64px]]
+|[[Kalphite Guardian]]
+|6
+|-
+|[[File:Assassin (While_Guthix_Sleeps,_1).png|64x64px]]
+|[[Assassin (While Guthix Sleeps)]]
+|6
+|-
+|[[File:Scorpia's offspring (monster).png|64x64px]]
+|[[Scorpia's offspring (monster)]]
+|6
+|-
+|[[File:Snakeling.png|64x64px]]
+|[[Snakeling]]
+|6
+|-
+|[[File:Reanimated kalphite.png|64x64px]]
+|[[Reanimated kalphite]]
+|6
+|-
+|[[File:Saradomin wizard.png|64x64px]]
+|[[Saradomin wizard]]
+|6
+|-
+|[[File:Spinolyp.png|64x64px]]
+|[[Spinolyp]]
+|6
+|-
+|[[File:Spitting Scarab.png|64x64px]]
+|[[Spitting Scarab]]
+|6
+|-
+|[[File:Sea Snake Young.png|64x64px]]
+|[[Sea Snake Young]]
+|7
+|-
+|[[File:Jogre Champion.png|64x64px]]
+|[[Jogre Champion]]
+|8
+|-
+|[[File:Cave crawler (1).png|64x64px]]
+|[[Cave crawler]]
+|8
+|-
+|[[File:Bryophyta.png|64x64px]]
+|[[Bryophyta]]
+|8
+|-
+|[[File:Nex.png|64x64px]]
+|[[Nex]]
+|8
+|-
+|[[File:Abyssal Sire.png|64x64px]]
+|[[Abyssal Sire]]
+|8
+|-
+|[[File:King Black Dragon.png|64x64px]]
+|[[King Black Dragon]]
+|8
+|-
+|[[File:Giant Scarab.png|64x64px]]
+|[[Giant Scarab]]
+|9
+|-
+|[[File:Giant Sea Snake.png|64x64px]]
+|[[Giant Sea Snake]]
+|9
+|-
+|[[File:Lizardman_shaman_(1).png|64x64px]]
+|[[Lizardman shaman]]
+|10
+|-
+|[[File:Bush snake.png|64x64px]]
+|[[Bush snake]]
+|11
+|-
+|[[File:Tribesman.png|64x64px]]
+|[[Tribesman]]
+|11
+|-
+|[[File:Tribeswoman (dark_brown).png|64x64px]]
+|[[Tribeswoman]]
+|11
+|-
+|[[File:Lizardman shaman (1).png|64x64px]]
+|[[Lizardman shaman (Chambers of Xeric)]]
+|12
+|-
+|[[File:Chasm Crawler.png|64x64px]]
+|[[Chasm Crawler]]
+|12
+|-
+|[[File:Vespine soldier.png|64x64px]]
+|[[Vespine soldier]]
+|15
+|-
+|[[File:K'ril Tsutsaroth.png|64x64px]]
+|[[K'ril Tsutsaroth]]
+|16
+|-
+|[[File:Vespula.png|64x64px]]
+|[[Vespula]]
+|20
+|-
+|[[File:Scorpia.png|64x64px]]
+|[[Scorpia]]
+|20
+|-
+|[[File:Yama.png|64x64px]]
+|[[Yama]]
+|20
+|-
+|[[File:Corrupt Lizardman.png|64x64px]]
+|[[Corrupt Lizardman]]
+|N/A
+|-
+|[[File:Tolna_(monster).png|64x64px]]
+|[[Tolna]]
+|N/A
+|-
+|[[File:Kolodion.png|64x64px]]
+|[[Kolodion]]
+|N/A
+|-
+|[[File:Kalphite soldier (Construction).png|64x64px]]
+|[[Kalphite soldier (Construction)]]
+|N/A
+|-
+|[[File:Poison spider (Escape Caves).png|64x64px]]
+|[[Poison spider (Escape Caves)]]
+|N/A
+|-
+|[[File:Damien Leucurte.png|64x64px]]
+|[[Damien Leucurte]]
+|N/A
+|-
+|[[File:Ruptura Araxyte.png|64x64px]]
+|[[Ruptura Araxyte]]
+|N/A
+|-
+|[[File:Mirrorback Araxyte.png|64x64px]]
+|[[Mirrorback Araxyte]]
+|N/A
+|-
+|[[File:Hydra.png|64x64px]]
+|[[Hydra]]
+|N/A
+|-
+|[[File:Dagannoth Supreme.png|64x64px]]
+|[[Dagannoth Supreme]]
+|N/A
+|-
+|[[File:Stranger.png|64x64px]]
+|[[Stranger]]
+|N/A
+|-
+|[[File:Great Olm.png|64x64px]]
+|[[Great Olm]]
+|N/A
+|-
+|[[File:Alchemical Hydra (serpentine).png|64x64px]]
+|[[Alchemical Hydra]]
+|N/A
+|}
+
+==Notes== 
+*The poison's duration can be reset while the enemy is poisoned with the same chance as on an unpoisoned enemy.
+*If you poisoned a monster while fighting it, you will not receive experience from the poison damage (you will receive full [[Slayer]] experience, however, even if the poison applied wasn't yours).
+*Many monsters, such as [[wall beast]]s, [[turoth]]s, [[waterfiend]]s, and the [[God Wars Dungeon]] [[bosses]], are immune to poison.
+*Poison interrupts some actions, including most [[skilling]] actions (but not [[Woodcutting]] or [[Fishing]]) and the [[Home Teleport|home]] and [[minigame teleport]]s. Poison does not interrupt [[combat]] in any way.
+*If a poisoned monster goes out of combat (no longer trying to attack) the effect of poison is immediately removed from the monster.
+*The [[swamp lizard]] ([[salamander]] weapon) has a chance of inflicting poison equivalent to weapon poison++ when used in melee mode.
+*Some monsters such as [[Cave slime]]s and [[Saradomin wizard]]s can immediately poison a player when combat is initiated before actually dealing damage to a player.
+
+==Changes ==
+{{Subject changes header}}
+{{Subject changes
+|date = 24 April 2024
+|update = Varlamore Tweaks, GameJam V Commences & More!
+|change = Standard poison attacks will no longer downgrade an inflicted [[venom]] effect on an NPC to a poison effect.
+}}
+{{Subject changes
+|date = 15 March 2023
+|update = The Last of Poll 78
+|poll = New Skill: Community Consultation and Poll 78
+|change = The Poison timer will now only reset after 54 seconds of being out of [[combat]], up from 18 seconds.
+}}
+{{Subject changes footer}}
+
+==Trivia==
+* Poison and [[venom]] are mutually exclusive, but it is possible to be poisoned or envenomed and have [[disease]] at the same time, splitting your health orb in two to signify both applied effects.
+
+==References==
+{{reflist}}
+
+{{Status effects}}
+[[Category:Combat]]

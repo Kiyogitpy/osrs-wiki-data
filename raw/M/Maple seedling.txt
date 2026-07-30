@@ -1,0 +1,114 @@
+{{External|rs}}
+{{Infobox Item
+|version1 = Unwatered
+|version2 = Watered
+|name1 = Maple seedling
+|name2 = Maple seedling (w)
+|image1 = [[File:Maple seedling.png]]
+|image2 = [[File:Maple seedling (w).png]]
+|release = [[11 July]] [[2005]]
+|update = Farming
+|members = Yes
+|quest = No
+|tradeable = No
+|equipable = No
+|stackable = No
+|noteable = No
+|options = Drop
+|examine1 = A maple tree seed has been sown in this plant pot.
+|examine2 = A maple tree seed has been sown and watered in this plant pot.
+|value = 1
+|weight = 0.907
+|id1 = 5360
+|id2 = 5366
+}}
+{{Synced switch
+|version1 = [[File:Maple seedling detail.png|left|120px]]
+|version2 = [[File:Maple seedling (w) detail.png|left|120px]]
+}}
+{{Synced switch
+|version1=A '''maple seedling''' is created by sowing a [[maple seed]] in a [[plant pot]] filled with soil with a [[gardening trowel]]. Once watered, it will grow into a [[maple sapling]]. A maple sapling requires level 45 [[Farming]] to plant in a [[tree patch]].
+|version2=A '''maple seedling (w)''' is created by using a [[watering can]] on a '''maple seedling'''. It will grow into a [[maple sapling]]. A maple sapling requires level 45 [[Farming]] to plant in a [[tree patch]].
+}}
+
+==Farming info==
+{{Farming page|Maple tree (Farming)}}
+
+==Creation==
+===Planting===
+{{Recipe
+|skill1 = Farming
+|skill1lvl = 45
+|skill1boostable = Yes
+|skill1exp = 0
+|members = Yes
+|ticks = 0
+|tools = Gardening trowel
+|mat1 = Filled plant pot
+|mat2 = Maple seed
+|output1 = Maple seedling
+|output1cost = No
+}}
+
+===Watering===
+{{Recipe
+|skill1 = Farming
+|skill1lvl = 45
+|skill1boostable = Yes
+|skill1exp = 0
+|members = Yes
+|ticks = 0
+|tools = Watering can
+|mat1 = Maple seedling
+|mat1cost = No
+|output1 = Maple seedling
+|output1pic = Maple seedling (w)
+|output1cost = No
+}}
+
+==Products==
+===Planted===
+{{Uses material list|Maple seedling}}
+
+===Watered===
+{{Uses material list|Maple seedling (w)}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes 
+|date = 10 January 2019
+|update = The Kebos Lowlands
+|change = The watered version was graphically updated to distinguish it from the unwatered version.
+}}
+{{Subject changes
+|date = 30 January 2014
+|update = Patch Notes (30 January 2014)
+|change = The watered version was renamed from "Maple seedling" to "Maple seedling (w)".
+}}
+{{Subject changes
+|date = 11 July 2005
+|update = Farming
+|change = *The items were made obtainable.
+*The items were renamed from "Plant pot" to "Maple seedling".
+*The items' examines were changed from "''Farming skill coming soon!''"
+}}
+{{Subject changes
+|date = 6 June 2005
+|update = Seeds, Bankspace And Advisors
+|change = The items were added to the game cache.
+}}
+{{Subject changes footer}}
+
+===Gallery (historical)===
+{|style="text-align: center" cellpadding="15"
+|[[File:Maple seedling (w) (v1) detail.png|center|300x150px]]
+|[[File:Maple seedling (w) detail.png|center|300x150px]]
+|-
+|[[File:Maple seedling (w) v1.png|center]]
+|[[File:Maple seedling (w).png|center]]
+|-
+|6 June 2005 –<br/>10 January 2019
+|10 January 2019 –<br/>present
+|}
+
+{{Seedling}}

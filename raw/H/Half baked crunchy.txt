@@ -1,0 +1,56 @@
+{{External|rs|rsc=Gnomecrunchie}}
+{{Infobox Item
+|name = Half baked crunchy
+|image = [[File:Half baked crunchy.png]]
+|release = [[12 December]] [[2002]]
+|update = Agility skill online
+|members = Yes
+|quest = No
+|tradeable = No
+|equipable = No
+|stackable = No
+|noteable = No
+|options = Prepare, Drop
+|examine = This crunchy is in the early stages of preparation.
+|value = 2
+|weight = 0.350
+|id = 2201
+}}
+[[File:Half baked crunchy detail.png|left|130px]]
+A '''half baked crunchy''' is an item created in [[gnome cooking]] by cooking [[raw crunchies]] on a [[range]]. The raw ingredients can be added by selecting prepare and choosing a crunchy type. This creates a [[half made crunchy]].
+[[File:Gnome crunchy preparing interface.png|thumb|400px|left|The interface for preparing a crunchy.]]
+==Creation==
+{{Recipe
+|skill1 = Cooking
+|skill1lvl = 1
+|skill1boostable = 
+|skill1exp = 30
+|members = Yes
+|ticks = 4
+|facilities = Cooking range
+|mat1 = Raw crunchies
+|mat1cost = No
+|output1 = Half baked crunchy
+|output1cost = No
+}}
+
+===Cooking chance===
+{{Skilling success chart|label=Half baked crunchy cooking chance
+|label1=Range|low1=118|high1=492|req1=1|color1=saddlebrown|image1=Half baked crunchy.png
+|label2=Hosidius +5%|low2=130|high2=504|req2=1|color2=red|image2=Half baked crunchy.png
+|label3=Hosidius +10%|low3=143|high3=517|req3=79|color3=blue|image3=Half baked crunchy.png
+}}
+
+==Products==
+{{Uses material list|Half baked crunchy}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 7 August 2006
+|update = Gnome Cuisine
+|change = The "Inspect" option was removed, and replaced with the "Prepare" option.
+}}
+{{Subject changes footer}}
+
+{{Gnome cooking}}

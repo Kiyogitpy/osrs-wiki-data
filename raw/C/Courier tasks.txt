@@ -1,0 +1,1071 @@
+[[File:Sailing courier port task.png|thumb|right|200px|An example courier task.]]
+[[File:Port tasks icon.png|left]]
+'''Courier tasks''' are a type of [[port task]] where players deliver crates of cargo between two ports. A task has the following steps:
+
+#Visit a [[notice board]] to choose a task.
+#Collect cargo from the [[ledger table]] (both hands must be free). Some tasks require more than one crate, so multiple trips to the boat may be required.
+#Load the [[cargo hold]] on a [[boat]] with all the crates of cargo.
+#Sail to the destination.
+#Withdraw all the crates from the cargo hold and deposit them at the ledger table.
+
+At level 1 [[Sailing]], only one port task of either type (courier or [[Bounty tasks|bounty]]) can be accepted at a time, with more slots becoming available at higher levels:
+
+{| class="wikitable" style="text-align:center"
+!Level
+!Tasks
+|-
+|1 || 1
+|-
+|7 || 2
+|-
+|28 || 3
+|-
+|56 || 4
+|-
+|84 || 5
+|}
+
+==Notes==
+* Tasks can be freely cancelled by using a [[port master]]'s cancel-task option, or from the [[captain's log]]. 
+* If a boat carrying cargo is relocated, such as by [[Summon Boat|summoning]] it or by sampling drinks in [[Sealed crate|sealed crates]], all cargo is removed from the boat's cargo holds.
+* Level requirement to accept tasks is not boostable.
+* The selection of tasks available are unique to each [[notice board]].
+* Players are restricted to using their own boat for courier tasks.
+* Players who deposit the final cargo of a task without having enough inventory space for the reward can complete the task using the Claim-rewards option on a [[port master]] after making some space in their inventory.
+
+==Rewards==
+Unloading the cargo at the destination ledger table provides Sailing experience and an equal amount of [[coins]], and rarely, one [[shark paint]].
+
+The experience gained for completing a task is based on distance travelled, such that a round-trip delivery will give double the experience as a one-way trip. For example,
+# accepting a task in Catherby
+# picking up cargo in Port Sarim,  
+# and delivering to Catherby 
+
+will grant double the experience compared to 
+
+# accepting in Port Sarim
+# picking up in Port Sarim
+# and delivering to Catherby.
+
+Since players can teleport themselves and [[Boat#Teleportation|relocate]] their boats before loading them with cargo, tasks where the noticeboard and the cargo are in different locations will offer more experience per hour.
+
+==Crewmates==
+[[Crewmates]] can be ordered to carry crates between the ledger table and the cargo hold. Those with a deckhandiness stat of 3 or 4 can carry 2 crates at a time.
+
+{| class="wikitable sortable align-center-1 align-center-3 align-center-4"
+!class="unsortable" colspan="2" | Crewmate
+!{{SCP|Sailing}}<br>Level
+!Crates
+|-
+|{{chatlp|Jobless Jim}}||[[Jobless Jim]]
+|40
+|2
+|-
+|{{chatlp|Ex-Captain Siad}}||[[Ex-Captain Siad]]
+|50
+|2
+|-
+|{{chatlp|Adventurer Ada}}||[[Adventurer Ada]]
+|55
+|1
+|-
+|{{chatlp|Cabin Boy Jenkins (ghost)}}||[[Cabin Boy Jenkins (ghost)|Cabin Boy Jenkins]]
+|60
+|2
+|-
+|{{chatlp|Oarswoman Olga}}||[[Oarswoman Olga]]
+|65
+|1
+|-
+|{{chatlp|Jittery Jim}}||[[Jittery Jim]]
+|70
+|1
+|-
+|{{chatlp|Bosun Zarah}}||[[Bosun Zarah]]
+|80
+|1
+|-
+|{{chatlp|Jolly Jim}}||[[Jolly Jim]]
+|85
+|2
+|-
+|{{chatlp|Spotter Virginia}}||[[Spotter Virginia]]
+|90
+|1
+|-
+|{{chatlp|Sailor Jakob}}||[[Sailor Jakob]]
+|95
+|1
+|}
+
+==List of tasks==
+Two special deliveries take place during quests:
+{| class="wikitable align-center-1 align-center-2 align-center-8"
+!{{SCP|Sailing}}<br>Level
+!{{SCP|Sailing}}<br>XP
+!Quest
+!Cargo Location
+!Destination
+!colspan=2 | Cargo
+!Qty
+!Map
+|-
+|1
+|100
+|[[Pandemonium]]
+|[[Port Sarim]]
+|[[The Pandemonium]]
+|{{plinkt|Crate of ship parts (Pandemonium)|txt=Ship parts}}
+|1
+|{{Map|mtype=pin|type=maplink|group=599|text=Map|icon:yellowPin,x:3028,y:3194,title:Withdraw cargo|icon:redPin,x:3061,y:2985,title:Deposit cargo}}<!-- task id: 599-->
+|-
+|12
+|150
+|[[Prying Times]]
+|[[Port Sarim]]
+|[[The Pandemonium]]
+|{{plinkt|Crate of looty|txt=Pirate looty}}
+|1
+|{{Map|mtype=pin|type=maplink|group=600|text=Map|icon:yellowPin,x:3028,y:3194,title:Withdraw cargo|icon:redPin,x:3061,y:2985,title:Deposit cargo}}<!-- task id: 600-->
+|}
+
+All standard tasks are listed below. This table can be sorted by multiple columns in succession, by holding shift and clicking the column headers.
+{| class="wikitable lighttable sortable align-center-1 align-center-2 align-center-8 sticky-header"
+!{{SCP|Sailing}}<br>Level
+!{{SCP|Sailing}}<br>XP
+!Notice board
+!Cargo Location
+!Destination
+!colspan=2 | Cargo
+!Qty
+!Map
+|-
+{{CourierTaskLine|level=1|xp=78|noticeBoard=Port Sarim|cargoLocation=Port Sarim|destination=The Pandemonium|item=Crate of platebodies|qty=1|transcript=Pandemonium platebody delivery|taskId=1}}
+|-
+{{CourierTaskLine|level=1|xp=78|noticeBoard=Port Sarim|cargoLocation=Port Sarim|destination=The Pandemonium|item=Crate of battleaxes|qty=1|transcript=Pandemonium battleaxe delivery|taskId=7}}
+|-
+{{CourierTaskLine|level=1|xp=155|noticeBoard=Port Sarim|cargoLocation=The Pandemonium|destination=Port Sarim|item=Crate of spices|qty=1|transcript=Port Sarim spice delivery|taskId=2}}
+|-
+{{CourierTaskLine|level=1|xp=78|noticeBoard=The Pandemonium|cargoLocation=The Pandemonium|destination=Port Sarim|item=Crate of jewellery|qty=1|transcript=Port Sarim jewellery delivery|taskId=20}}
+|-
+{{CourierTaskLine|level=1|xp=78|noticeBoard=The Pandemonium|cargoLocation=The Pandemonium|destination=Port Sarim|item=Crate of fish|qty=1|transcript=Port Sarim fish delivery (The Pandemonium)|taskId=26}}
+|-
+{{CourierTaskLine|level=1|xp=155|noticeBoard=The Pandemonium|cargoLocation=Port Sarim|destination=The Pandemonium|item=Crate of steel bars|qty=1|transcript=Pandemonium steel delivery|taskId=21}}
+|-
+{{CourierTaskLine|level=5|xp=91|noticeBoard=Land's End|cargoLocation=Land's End|destination=Hosidius|item=Crate of rope|qty=1|transcript=Hosidius rope delivery|taskId=229}}
+|-
+{{CourierTaskLine|level=5|xp=91|noticeBoard=Land's End|cargoLocation=Land's End|destination=Hosidius|item=Crate of xerician fabrics|qty=1|transcript=Hosidius fabric delivery|taskId=235}}
+|-
+{{CourierTaskLine|level=5|xp=183|noticeBoard=Land's End|cargoLocation=Hosidius|destination=Land's End|item=Crate of vegetables|qty=1|transcript=Land's End vegetable delivery|taskId=230}}
+|-
+{{CourierTaskLine|level=10|xp=79|noticeBoard=Musa Point|cargoLocation=Musa Point|destination=Port Sarim|item=Crate of coconuts|qty=1|transcript=Port Sarim coconut delivery|taskId=39}}
+|-
+{{CourierTaskLine|level=10|xp=89|noticeBoard=Musa Point|cargoLocation=Musa Point|destination=The Pandemonium|item=Crate of bananas|qty=1|transcript=Pandemonium banana delivery|taskId=41}}
+|-
+{{CourierTaskLine|level=10|xp=158|noticeBoard=Musa Point|cargoLocation=Port Sarim|destination=Musa Point|item=Crate of bananas|qty=1|transcript=Musa Point banana delivery|taskId=40}}
+|-
+{{CourierTaskLine|level=10|xp=178|noticeBoard=Musa Point|cargoLocation=The Pandemonium|destination=Musa Point|item=Crate of eye patches|qty=1|transcript=Musa Point eye patch delivery|taskId=42}}
+|-
+{{CourierTaskLine|level=10|xp=79|noticeBoard=Port Sarim|cargoLocation=Port Sarim|destination=Musa Point|item=Crate of logs|qty=1|transcript=Musa Point logs delivery|taskId=3}}
+|-
+{{CourierTaskLine|level=10|xp=158|noticeBoard=Port Sarim|cargoLocation=Musa Point|destination=Port Sarim|item=Crate of logs|qty=1|transcript=Port Sarim logs delivery (Port Sarim)|taskId=4}}
+|-
+{{CourierTaskLine|level=10|xp=89|noticeBoard=The Pandemonium|cargoLocation=The Pandemonium|destination=Musa Point|item=Crate of rotten bananas|qty=1|transcript=Musa Point rotten banana delivery|taskId=22}}
+|-
+{{CourierTaskLine|level=10|xp=178|noticeBoard=The Pandemonium|cargoLocation=Musa Point|destination=The Pandemonium|item=Crate of rum|qty=1|transcript=Pandemonium rum delivery (The Pandemonium)|taskId=23}}
+|-
+{{CourierTaskLine|level=15|xp=253|noticeBoard=Land's End|cargoLocation=Land's End|destination=Port Piscarilius|item=Crate of planks|qty=1|transcript=Port Piscarilius plank delivery (Land's End)|taskId=231}}
+|-
+{{CourierTaskLine|level=15|xp=506|noticeBoard=Land's End|cargoLocation=Port Piscarilius|destination=Land's End|item=Crate of fish|qty=1|transcript=Land's End fish delivery (Land's End)|taskId=232}}
+|-
+{{CourierTaskLine|level=15|xp=88|noticeBoard=Musa Point|cargoLocation=Musa Point|destination=Port Sarim|item=Crate of logs|qty=1|transcript=Port Sarim logs delivery (Musa Point)|taskId=45}}
+|-
+{{CourierTaskLine|level=15|xp=193|noticeBoard=Port Piscarilius|cargoLocation=Port Piscarilius|destination=Hosidius|item=Crate of fish|qty=2|transcript=Hosidius fish delivery|taskId=257}}
+|-
+{{CourierTaskLine|level=15|xp=264|noticeBoard=Port Piscarilius|cargoLocation=Port Piscarilius|destination=Land's End|item=Crate of fish|qty=2|transcript=Land's End fish delivery (Port Piscarilius)|taskId=248}}
+|-
+{{CourierTaskLine|level=15|xp=385|noticeBoard=Port Piscarilius|cargoLocation=Hosidius|destination=Port Piscarilius|item=Crate of seeds|qty=2|transcript=Port Piscarilius seed delivery|taskId=258}}
+|-
+{{CourierTaskLine|level=15|xp=506|noticeBoard=Port Piscarilius|cargoLocation=Land's End|destination=Port Piscarilius|item=Crate of planks|qty=1|transcript=Port Piscarilius plank delivery (Port Piscarilius)|taskId=249}}
+|-
+{{CourierTaskLine|level=18|xp=110|noticeBoard=Musa Point|cargoLocation=Musa Point|destination=The Pandemonium|item=Crate of rum|qty=2|transcript=Pandemonium rum delivery (Musa Point)|taskId=46}}
+|-
+{{CourierTaskLine|level=18|xp=99|noticeBoard=Port Sarim|cargoLocation=Port Sarim|destination=Musa Point|item=Crate of fish|qty=2|transcript=Musa Point fish delivery|taskId=8}}
+|-
+{{CourierTaskLine|level=18|xp=99|noticeBoard=The Pandemonium|cargoLocation=The Pandemonium|destination=Musa Point|item=Crate of ship parts|qty=1|transcript=Musa Point ship part delivery|taskId=27}}
+|-
+{{CourierTaskLine|level=20|xp=206|noticeBoard=Catherby|cargoLocation=Catherby|destination=Musa Point|item=Crate of lobsters|qty=2|transcript=Musa Point lobster delivery|taskId=73}}
+|-
+{{CourierTaskLine|level=20|xp=289|noticeBoard=Catherby|cargoLocation=Catherby|destination=Port Sarim|item=Crate of flax|qty=1|transcript=Port Sarim flax delivery|taskId=58}}
+|-
+{{CourierTaskLine|level=20|xp=296|noticeBoard=Catherby|cargoLocation=Catherby|destination=The Pandemonium|item=Crate of wax|qty=1|transcript=Pandemonium wax delivery|taskId=69}}
+|-
+{{CourierTaskLine|level=20|xp=413|noticeBoard=Catherby|cargoLocation=Musa Point|destination=Catherby|item=Crate of bananas|qty=2|transcript=Catherby banana delivery|taskId=74}}
+|-
+{{CourierTaskLine|level=20|xp=578|noticeBoard=Catherby|cargoLocation=Port Sarim|destination=Catherby|item=Crate of bait|qty=1|transcript=Catherby bait delivery (Catherby)|taskId=59}}
+|-
+{{CourierTaskLine|level=20|xp=591|noticeBoard=Catherby|cargoLocation=The Pandemonium|destination=Catherby|item=Crate of coconuts|qty=1|transcript=Catherby coconut delivery (Catherby)|taskId=70}}
+|-
+{{CourierTaskLine|level=20|xp=317|noticeBoard=Land's End|cargoLocation=Land's End|destination=Port Piscarilius|item=Crate of furs|qty=1|transcript=Port Piscarilius fur delivery (Land's End)|taskId=236}}
+|-
+{{CourierTaskLine|level=20|xp=193|noticeBoard=Musa Point|cargoLocation=Musa Point|destination=Catherby|item=Crate of coconuts|qty=1|transcript=Catherby coconut delivery (Musa Point)|taskId=48}}
+|-
+{{CourierTaskLine|level=20|xp=413|noticeBoard=Musa Point|cargoLocation=Catherby|destination=Musa Point|item=Crate of honey|qty=2|transcript=Musa Point honey delivery|taskId=49}}
+|-
+{{CourierTaskLine|level=20|xp=330|noticeBoard=Port Piscarilius|cargoLocation=Port Piscarilius|destination=Land's End|item=Crate of meat|qty=2|transcript=Land's End meat delivery (Port Piscarilius)|taskId=254}}
+|-
+{{CourierTaskLine|level=20|xp=990|noticeBoard=Port Piscarilius|cargoLocation=Port Piscarilius|destination=Musa Point|item=Crate of high importance|qty=2|transcript=Musa Point important delivery|taskId=264}}
+|-
+{{CourierTaskLine|level=20|xp=997|noticeBoard=Port Piscarilius|cargoLocation=Port Piscarilius|destination=Port Sarim|item=Crate of books|qty=1|transcript=Port Sarim book delivery|taskId=261}}
+|-
+{{CourierTaskLine|level=20|xp=2022|noticeBoard=Port Piscarilius|cargoLocation=Port Sarim|destination=Port Piscarilius|item=Crate of books|qty=2|transcript=Port Piscarilius book delivery (Port Piscarilius)|taskId=262}}
+|-
+{{CourierTaskLine|level=20|xp=289|noticeBoard=Port Sarim|cargoLocation=Port Sarim|destination=Catherby|item=Crate of bait|qty=1|transcript=Catherby bait delivery (Port Sarim)|taskId=5}}
+|-
+{{CourierTaskLine|level=20|xp=578|noticeBoard=Port Sarim|cargoLocation=Catherby|destination=Port Sarim|item=Crate of honey|qty=1|transcript=Port Sarim honey delivery|taskId=6}}
+|-
+{{CourierTaskLine|level=20|xp=1011|noticeBoard=Port Sarim|cargoLocation=Port Sarim|destination=Port Piscarilius|item=Crate of books|qty=2|transcript=Port Piscarilius book delivery (Port Sarim)|taskId=16}}
+|-
+{{CourierTaskLine|level=20|xp=296|noticeBoard=The Pandemonium|cargoLocation=The Pandemonium|destination=Catherby|item=Crate of grog|qty=1|transcript=Catherby grog delivery|taskId=29}}
+|-
+{{CourierTaskLine|level=20|xp=592|noticeBoard=The Pandemonium|cargoLocation=Catherby|destination=The Pandemonium|item=Crate of arrowtips|qty=1|transcript=Pandemonium arrowtip delivery|taskId=30}}
+|-
+{{CourierTaskLine|level=25|xp=601|noticeBoard=Brimhaven|cargoLocation=The Pandemonium|destination=Brimhaven|item=Crate of spices|qty=2|transcript=Brimhaven spice delivery (The Pandemonium)|taskId=87}}
+|-
+{{CourierTaskLine|level=25|xp=131|noticeBoard=Brimhaven|cargoLocation=Brimhaven|destination=Catherby|item=Crate of pineapples|qty=2|transcript=Catherby pineapple delivery|taskId=88}}
+|-
+{{CourierTaskLine|level=25|xp=185|noticeBoard=Brimhaven|cargoLocation=Brimhaven|destination=Musa Point|item=Crate of cocktails|qty=2|transcript=Musa Point cocktail delivery|taskId=77}}
+|-
+{{CourierTaskLine|level=25|xp=231|noticeBoard=Brimhaven|cargoLocation=Catherby|destination=Brimhaven|item=Crate of compost|qty=1|transcript=Brimhaven compost delivery|taskId=89}}
+|-
+{{CourierTaskLine|level=25|xp=277|noticeBoard=Brimhaven|cargoLocation=Brimhaven|destination=Port Sarim|item=Crate of amulets|qty=2|transcript=Port Sarim amulet delivery|taskId=92}}
+|-
+{{CourierTaskLine|level=25|xp=285|noticeBoard=Brimhaven|cargoLocation=Brimhaven|destination=The Pandemonium|item=Crate of meat|qty=1|transcript=Pandemonium meat delivery|taskId=86}}
+|-
+{{CourierTaskLine|level=25|xp=339|noticeBoard=Brimhaven|cargoLocation=Musa Point|destination=Brimhaven|item=Crate of fish|qty=1|transcript=Brimhaven fish delivery (Musa Point)|taskId=78}}
+|-
+{{CourierTaskLine|level=25|xp=116|noticeBoard=Catherby|cargoLocation=Catherby|destination=Brimhaven|item=Crate of fish|qty=1|transcript=Brimhaven fish delivery (Catherby)|taskId=71}}
+|-
+{{CourierTaskLine|level=25|xp=231|noticeBoard=Catherby|cargoLocation=Brimhaven|destination=Catherby|item=Crate of karambwans|qty=1|transcript=Catherby karambwan delivery|taskId=72}}
+|-
+{{CourierTaskLine|level=25|xp=1078|noticeBoard=Catherby|cargoLocation=Catherby|destination=Port Piscarilius|item=Crate of honey|qty=1|transcript=Port Piscarilius honey delivery|taskId=75}}
+|-
+{{CourierTaskLine|level=25|xp=169|noticeBoard=Musa Point|cargoLocation=Musa Point|destination=Brimhaven|item=Crate of rum|qty=1|transcript=Brimhaven rum delivery|taskId=43}}
+|-
+{{CourierTaskLine|level=25|xp=339|noticeBoard=Musa Point|cargoLocation=Brimhaven|destination=Musa Point|item=Crate of mahogany logs|qty=1|transcript=Musa Point mahogany delivery|taskId=44}}
+|-
+{{CourierTaskLine|level=25|xp=262|noticeBoard=Port Sarim|cargoLocation=Port Sarim|destination=Brimhaven|item=Crate of vodka|qty=1|transcript=Brimhaven vodka delivery|taskId=14}}
+|-
+{{CourierTaskLine|level=25|xp=554|noticeBoard=Port Sarim|cargoLocation=Brimhaven|destination=Port Sarim|item=Crate of nothing sinister|qty=2|transcript=Port Sarim delivery of nothing sinister|taskId=15}}
+|-
+{{CourierTaskLine|level=25|xp=300|noticeBoard=The Pandemonium|cargoLocation=The Pandemonium|destination=Brimhaven|item=Crate of jewellery|qty=2|transcript=Brimhaven jewellery delivery (The Pandemonium)|taskId=24}}
+|-
+{{CourierTaskLine|level=25|xp=601|noticeBoard=The Pandemonium|cargoLocation=Brimhaven|destination=The Pandemonium|item=Crate of pineapples|qty=2|transcript=Pandemonium pineapple delivery|taskId=25}}
+|-
+{{CourierTaskLine|level=26|xp=323|noticeBoard=Catherby|cargoLocation=Catherby|destination=Port Sarim|item=Crate of beer|qty=1|transcript=Port Sarim beer delivery|taskId=64}}
+|-
+{{CourierTaskLine|level=28|xp=69|noticeBoard=Ardougne|cargoLocation=Ardougne|destination=Brimhaven|item=Crate of spices|qty=1|transcript=Brimhaven spice delivery (Ardougne)|taskId=96}}
+|-
+{{CourierTaskLine|level=28|xp=139|noticeBoard=Ardougne|cargoLocation=Brimhaven|destination=Ardougne|item=Crate of gold ore|qty=1|transcript=Ardougne gold delivery|taskId=97}}
+|-
+{{CourierTaskLine|level=28|xp=139|noticeBoard=Ardougne|cargoLocation=Ardougne|destination=Catherby|item=Crate of furs|qty=1|transcript=Catherby fur delivery|taskId=98}}
+|-
+{{CourierTaskLine|level=28|xp=277|noticeBoard=Ardougne|cargoLocation=Catherby|destination=Ardougne|item=Crate of arrowtips|qty=1|transcript=Ardougne arrowtip delivery|taskId=99}}
+|-
+{{CourierTaskLine|level=28|xp=631|noticeBoard=Ardougne|cargoLocation=Port Sarim|destination=Ardougne|item=Crate of runes|qty=2|transcript=Ardougne rune delivery|taskId=114}}
+|-
+{{CourierTaskLine|level=28|xp=69|noticeBoard=Brimhaven|cargoLocation=Brimhaven|destination=Ardougne|item=Crate of fish|qty=1|transcript=Ardougne fish delivery (Brimhaven)|taskId=93}}
+|-
+{{CourierTaskLine|level=28|xp=69|noticeBoard=Catherby|cargoLocation=Catherby|destination=Ardougne|item=Crate of fish|qty=2|transcript=Ardougne fish delivery (Catherby)|taskId=60}}
+|-
+{{CourierTaskLine|level=28|xp=308|noticeBoard=Catherby|cargoLocation=Ardougne|destination=Catherby|item=Crate of arrowtips|qty=2|transcript=Catherby arrowtip delivery (Catherby)|taskId=61}}
+|-
+{{CourierTaskLine|level=28|xp=223|noticeBoard=Musa Point|cargoLocation=Musa Point|destination=Ardougne|item=Crate of bananas|qty=2|transcript=Ardougne banana delivery|taskId=52}}
+|-
+{{CourierTaskLine|level=28|xp=416|noticeBoard=Musa Point|cargoLocation=Ardougne|destination=Musa Point|item=Crate of silk|qty=1|transcript=Musa Point silk delivery|taskId=53}}
+|-
+{{CourierTaskLine|level=28|xp=300|noticeBoard=Port Sarim|cargoLocation=Port Sarim|destination=Ardougne|item=Crate of salamanders|qty=1|transcript=Ardougne salamander delivery|taskId=10}}
+|-
+{{CourierTaskLine|level=28|xp=323|noticeBoard=Port Sarim|cargoLocation=Port Sarim|destination=Catherby|item=Crate of potatoes|qty=1|transcript=Catherby potato delivery|taskId=9}}
+|-
+{{CourierTaskLine|level=28|xp=601|noticeBoard=Port Sarim|cargoLocation=Ardougne|destination=Port Sarim|item=Crate of seeds|qty=1|transcript=Port Sarim seed delivery (Port Sarim)|taskId=11}}
+|-
+{{CourierTaskLine|level=28|xp=130|noticeBoard=The Pandemonium|cargoLocation=The Pandemonium|destination=Ardougne|item=Crate of sand|qty=1|transcript=Ardougne sand delivery (The Pandemonium)|taskId=38}}
+|-
+{{CourierTaskLine|level=30|xp=99|noticeBoard=Ardougne|cargoLocation=Ardougne|destination=Port Khazard|item=Crate of bread|qty=2|transcript=Port Khazard bread delivery|taskId=109}}
+|-
+{{CourierTaskLine|level=30|xp=164|noticeBoard=Ardougne|cargoLocation=Port Khazard|destination=Ardougne|item=Crate of fish|qty=1|transcript=Ardougne fish delivery (Ardougne)|taskId=110}}
+|-
+{{CourierTaskLine|level=30|xp=1051|noticeBoard=Ardougne|cargoLocation=Ardougne|destination=Port Piscarilius|item=Crate of wine|qty=2|transcript=Port Piscarilius wine delivery|taskId=105}}
+|-
+{{CourierTaskLine|level=30|xp=2068|noticeBoard=Ardougne|cargoLocation=Port Piscarilius|destination=Ardougne|item=Crate of furs|qty=1|transcript=Ardougne fur delivery|taskId=106}}
+|-
+{{CourierTaskLine|level=30|xp=107|noticeBoard=Brimhaven|cargoLocation=Brimhaven|destination=Port Khazard|item=Crate of spears|qty=1|transcript=Port Khazard spear delivery|taskId=79}}
+|-
+{{CourierTaskLine|level=30|xp=246|noticeBoard=Brimhaven|cargoLocation=Port Khazard|destination=Brimhaven|item=Crate of iron bars|qty=2|transcript=Brimhaven iron delivery|taskId=80}}
+|-
+{{CourierTaskLine|level=30|xp=197|noticeBoard=Catherby|cargoLocation=Catherby|destination=Port Khazard|item=Crate of bows|qty=2|transcript=Port Khazard bow delivery|taskId=62}}
+|-
+{{CourierTaskLine|level=30|xp=394|noticeBoard=Catherby|cargoLocation=Port Khazard|destination=Catherby|item=Crate of glassmaking supplies|qty=2|transcript=Catherby glassmaking supplies delivery|taskId=63}}
+|-
+{{CourierTaskLine|level=30|xp=960|noticeBoard=Land's End|cargoLocation=Land's End|destination=Port Khazard|item=Crate of chainbodies|qty=1|transcript=Port Khazard chainbody delivery|taskId=245}}
+|-
+{{CourierTaskLine|level=30|xp=541|noticeBoard=Musa Point|cargoLocation=Port Khazard|destination=Musa Point|item=Crate of secret stuff|qty=2|transcript=Musa Point secret delivery|taskId=57}}
+|-
+{{CourierTaskLine|level=30|xp=154|noticeBoard=Port Khazard|cargoLocation=Port Khazard|destination=Ardougne|item=Crate of fish|qty=2|transcript=Ardougne fish delivery (Port Khazard)|taskId=115}}
+|-
+{{CourierTaskLine|level=30|xp=164|noticeBoard=Port Khazard|cargoLocation=Ardougne|destination=Port Khazard|item=Crate of platebodies|qty=1|transcript=Port Khazard platebody delivery|taskId=116}}
+|-
+{{CourierTaskLine|level=30|xp=180|noticeBoard=Port Khazard|cargoLocation=Port Khazard|destination=Catherby|item=Crate of gold ore|qty=1|transcript=Catherby gold delivery|taskId=124}}
+|-
+{{CourierTaskLine|level=30|xp=246|noticeBoard=Port Khazard|cargoLocation=Brimhaven|destination=Port Khazard|item=Crate of herbs|qty=2|transcript=Port Khazard herb delivery|taskId=133}}
+|-
+{{CourierTaskLine|level=30|xp=361|noticeBoard=Port Khazard|cargoLocation=Catherby|destination=Port Khazard|item=Crate of secret stuff|qty=1|transcript=Port Khazard secret delivery|taskId=125}}
+|-
+{{CourierTaskLine|level=30|xp=369|noticeBoard=Port Khazard|cargoLocation=Port Khazard|destination=Port Sarim|item=Crate of swords|qty=2|transcript=Port Sarim sword delivery (Port Khazard)|taskId=119}}
+|-
+{{CourierTaskLine|level=30|xp=738|noticeBoard=Port Khazard|cargoLocation=Port Sarim|destination=Port Khazard|item=Crate of swamp paste|qty=2|transcript=Port Khazard swamp paste delivery (Port Khazard)|taskId=120}}
+|-
+{{CourierTaskLine|level=30|xp=977|noticeBoard=Port Khazard|cargoLocation=Port Khazard|destination=Port Piscarilius|item=Crate of platebodies|qty=2|transcript=Port Piscarilius platebody delivery|taskId=131}}
+|-
+{{CourierTaskLine|level=30|xp=353|noticeBoard=Port Sarim|cargoLocation=Port Sarim|destination=Port Khazard|item=Crate of swamp paste|qty=1|transcript=Port Khazard swamp paste delivery (Port Sarim)|taskId=12}}
+|-
+{{CourierTaskLine|level=30|xp=705|noticeBoard=Port Sarim|cargoLocation=Port Khazard|destination=Port Sarim|item=Crate of swords|qty=1|transcript=Port Sarim sword delivery (Port Sarim)|taskId=13}}
+|-
+{{CourierTaskLine|level=30|xp=377|noticeBoard=The Pandemonium|cargoLocation=The Pandemonium|destination=Port Khazard|item=Crate of kyatt teeth|qty=1|transcript=Port Khazard kyatt teeth delivery|taskId=33}}
+|-
+{{CourierTaskLine|level=30|xp=755|noticeBoard=The Pandemonium|cargoLocation=Port Khazard|destination=The Pandemonium|item=Crate of swamp paste|qty=1|transcript=Pandemonium swamp paste delivery|taskId=34}}
+|-
+{{CourierTaskLine|level=32|xp=180|noticeBoard=Brimhaven|cargoLocation=Brimhaven|destination=Musa Point|item=Crate of meat|qty=1|transcript=Musa Point meat delivery|taskId=83}}
+|-
+{{CourierTaskLine|level=32|xp=147|noticeBoard=Catherby|cargoLocation=Catherby|destination=Ardougne|item=Crate of poison|qty=1|transcript=Ardougne poison delivery|taskId=65}}
+|-
+{{CourierTaskLine|level=32|xp=197|noticeBoard=Musa Point|cargoLocation=Musa Point|destination=Brimhaven|item=Crate of silver ore|qty=2|transcript=Brimhaven silver delivery|taskId=47}}
+|-
+{{CourierTaskLine|level=32|xp=304|noticeBoard=The Pandemonium|cargoLocation=The Pandemonium|destination=Brimhaven|item=Crate of cacti|qty=1|transcript=Brimhaven cacti delivery|taskId=28}}
+|-
+{{CourierTaskLine|level=34|xp=164|noticeBoard=Ardougne|cargoLocation=Ardougne|destination=Catherby|item=Crate of seeds|qty=2|transcript=Catherby seed delivery|taskId=103}}
+|-
+{{CourierTaskLine|level=36|xp=120|noticeBoard=Ardougne|cargoLocation=Ardougne|destination=Brimhaven|item=Crate of beer|qty=3|transcript=Brimhaven beer delivery|taskId=102}}
+|-
+{{CourierTaskLine|level=36|xp=130|noticeBoard=Catherby|cargoLocation=Catherby|destination=Entrana|item=Crate of barley|qty=2|transcript=Entrana barley delivery|taskId=67}}
+|-
+{{CourierTaskLine|level=36|xp=260|noticeBoard=Catherby|cargoLocation=Entrana|destination=Catherby|item=Crate of vials|qty=2|transcript=Catherby vial delivery|taskId=68}}
+|-
+{{CourierTaskLine|level=36|xp=185|noticeBoard=Musa Point|cargoLocation=Musa Point|destination=Entrana|item=Crate of bananas|qty=2|transcript=Entrana banana delivery|taskId=50}}
+|-
+{{CourierTaskLine|level=36|xp=371|noticeBoard=Musa Point|cargoLocation=Entrana|destination=Musa Point|item=Crate of beer glasses|qty=2|transcript=Musa Point beer glass delivery|taskId=51}}
+|-
+{{CourierTaskLine|level=36|xp=260|noticeBoard=Port Khazard|cargoLocation=Port Khazard|destination=Entrana|item=Crate of sand|qty=3|transcript=Entrana sand delivery|taskId=132}}
+|-
+{{CourierTaskLine|level=36|xp=331|noticeBoard=Port Khazard|cargoLocation=Port Khazard|destination=Ardougne|item=Crate of sand|qty=3|transcript=Ardougne sand delivery (Port Khazard)|taskId=121}}
+|-
+{{CourierTaskLine|level=38|xp=1046|noticeBoard=Ardougne|cargoLocation=Ardougne|destination=Civitas illa Fortis|item=Crate of historical artefacts|qty=3|transcript=Civitas illa Fortis artefact delivery|taskId=112}}
+|-
+{{CourierTaskLine|level=38|xp=157|noticeBoard=Brimhaven|cargoLocation=Brimhaven|destination=Port Khazard|item=Crate of fruit|qty=3|transcript=Port Khazard fruit delivery|taskId=84}}
+|-
+{{CourierTaskLine|level=38|xp=945|noticeBoard=Brimhaven|cargoLocation=Brimhaven|destination=Civitas illa Fortis|item=Crate of pineapples|qty=3|transcript=Civitas illa Fortis pineapple delivery (Brimhaven)|taskId=94}}
+|-
+{{CourierTaskLine|level=38|xp=241|noticeBoard=Catherby|cargoLocation=Catherby|destination=Port Khazard|item=Crate of coal|qty=3|transcript=Port Khazard coal delivery|taskId=66}}
+|-
+{{CourierTaskLine|level=38|xp=436|noticeBoard=Civitas illa Fortis|cargoLocation=Civitas illa Fortis|destination=Port Piscarilius|item=Crate of jewellery|qty=2|transcript=Port Piscarilius jewellery delivery (Civitas illa Fortis)|taskId=274}}
+|-
+{{CourierTaskLine|level=38|xp=453|noticeBoard=Civitas illa Fortis|cargoLocation=Civitas illa Fortis|destination=Port Piscarilius|item=Crate of antelope meat|qty=3|transcript=Port Piscarilius meat delivery|taskId=269}}
+|-
+{{CourierTaskLine|level=38|xp=908|noticeBoard=Civitas illa Fortis|cargoLocation=Port Piscarilius|destination=Civitas illa Fortis|item=Crate of vegetables|qty=3|transcript=Civitas illa Fortis vegetable delivery|taskId=270}}
+|-
+{{CourierTaskLine|level=38|xp=417|noticeBoard=Port Khazard|cargoLocation=Port Khazard|destination=Port Sarim|item=Crate of fish|qty=2|transcript=Port Sarim fish delivery (Port Khazard)|taskId=123}}
+|-
+{{CourierTaskLine|level=38|xp=945|noticeBoard=Port Khazard|cargoLocation=Port Khazard|destination=Civitas illa Fortis|item=Crate of pineapples|qty=2|transcript=Civitas illa Fortis pineapple delivery (Port Khazard)|taskId=126}}
+|-
+{{CourierTaskLine|level=38|xp=1926|noticeBoard=Port Khazard|cargoLocation=Civitas illa Fortis|destination=Port Khazard|item=Crate of huasca|qty=3|transcript=Port Khazard huasca delivery|taskId=127}}
+|-
+{{CourierTaskLine|level=40|xp=720|noticeBoard=Brimhaven|cargoLocation=Brimhaven|destination=Corsair Cove|item=Crate of swords|qty=3|transcript=Corsair Cove sword delivery|taskId=81}}
+|-
+{{CourierTaskLine|level=40|xp=1246|noticeBoard=Brimhaven|cargoLocation=Corsair Cove|destination=Brimhaven|item=Crate of gems|qty=2|transcript=Brimhaven gem delivery|taskId=82}}
+|-
+{{CourierTaskLine|level=40|xp=2025|noticeBoard=Civitas illa Fortis|cargoLocation=Civitas illa Fortis|destination=Ardougne|item=Crate of spices|qty=3|transcript=Ardougne spice delivery|taskId=283}}
+|-
+{{CourierTaskLine|level=40|xp=2026|noticeBoard=Civitas illa Fortis|cargoLocation=Civitas illa Fortis|destination=Port Sarim|item=Crate of sunbeam ale|qty=2|transcript=Port Sarim sunbeam ale delivery|taskId=282}}
+|-
+{{CourierTaskLine|level=40|xp=468|noticeBoard=Corsair Cove|cargoLocation=Corsair Cove|destination=Port Khazard|item=Crate of scimitars|qty=3|transcript=Port Khazard scimitar delivery|taskId=134}}
+|-
+{{CourierTaskLine|level=40|xp=655|noticeBoard=Corsair Cove|cargoLocation=Corsair Cove|destination=The Pandemonium|item=Crate of spices|qty=3|transcript=Pandemonium spice delivery|taskId=149}}
+|-
+{{CourierTaskLine|level=40|xp=720|noticeBoard=Corsair Cove|cargoLocation=Corsair Cove|destination=Brimhaven|item=Crate of jewellery|qty=3|transcript=Brimhaven jewellery delivery (Corsair Cove)|taskId=147}}
+|-
+{{CourierTaskLine|level=40|xp=872|noticeBoard=Corsair Cove|cargoLocation=Port Khazard|destination=Corsair Cove|item=Crate of platebodies|qty=2|transcript=Corsair Cove platebody delivery|taskId=135}}
+|-
+{{CourierTaskLine|level=40|xp=1216|noticeBoard=Corsair Cove|cargoLocation=Corsair Cove|destination=Civitas illa Fortis|item=Crate of books|qty=2|transcript=Civitas illa Fortis book delivery|taskId=151}}
+|-
+{{CourierTaskLine|level=40|xp=1309|noticeBoard=Corsair Cove|cargoLocation=The Pandemonium|destination=Corsair Cove|item=Crate of ship parts|qty=3|transcript=Corsair Cove ship part delivery|taskId=150}}
+|-
+{{CourierTaskLine|level=40|xp=1440|noticeBoard=Corsair Cove|cargoLocation=Brimhaven|destination=Corsair Cove|item=Crate of rum|qty=3|transcript=Corsair Cove rum delivery|taskId=148}}
+|-
+{{CourierTaskLine|level=40|xp=1628|noticeBoard=Corsair Cove|cargoLocation=Corsair Cove|destination=Port Piscarilius|item=Crate of jewellery|qty=2|transcript=Port Piscarilius jewellery delivery (Corsair Cove)|taskId=143}}
+|-
+{{CourierTaskLine|level=40|xp=2961|noticeBoard=Corsair Cove|cargoLocation=Port Piscarilius|destination=Corsair Cove|item=Crate of fish|qty=2|transcript=Corsair Cove fish delivery|taskId=144}}
+|-
+{{CourierTaskLine|level=40|xp=2961|noticeBoard=Land's End|cargoLocation=Corsair Cove|destination=Land's End|item=Crate of swords|qty=2|transcript=Land's End sword delivery|taskId=247}}
+|-
+{{CourierTaskLine|level=40|xp=909|noticeBoard=Musa Point|cargoLocation=Musa Point|destination=Corsair Cove|item=Crate of peg legs|qty=2|transcript=Corsair Cove peg leg delivery|taskId=54}}
+|-
+{{CourierTaskLine|level=40|xp=468|noticeBoard=Port Khazard|cargoLocation=Port Khazard|destination=Corsair Cove|item=Crate of daggers|qty=3|transcript=Corsair Cove dagger delivery|taskId=117}}
+|-
+{{CourierTaskLine|level=40|xp=872|noticeBoard=Port Khazard|cargoLocation=Corsair Cove|destination=Port Khazard|item=Crate of vodka|qty=2|transcript=Port Khazard vodka delivery|taskId=118}}
+|-
+{{CourierTaskLine|level=40|xp=655|noticeBoard=The Pandemonium|cargoLocation=The Pandemonium|destination=Corsair Cove|item=Crate of scimitars|qty=3|transcript=Corsair Cove scimitar delivery|taskId=31}}
+|-
+{{CourierTaskLine|level=40|xp=1309|noticeBoard=The Pandemonium|cargoLocation=Corsair Cove|destination=The Pandemonium|item=Crate of gold bars|qty=3|transcript=Pandemonium gold delivery|taskId=32}}
+|-
+{{CourierTaskLine|level=42|xp=358|noticeBoard=Corsair Cove|cargoLocation=Corsair Cove|destination=Cairn Isle|item=Crate of gold bars|qty=2|transcript=Cairn Isle gold delivery|taskId=145}}
+|-
+{{CourierTaskLine|level=42|xp=788|noticeBoard=Corsair Cove|cargoLocation=Cairn Isle|destination=Corsair Cove|item=Crate of gems|qty=3|transcript=Corsair Cove gem delivery|taskId=146}}
+|-
+{{CourierTaskLine|level=42|xp=681|noticeBoard=The Pandemonium|cargoLocation=The Pandemonium|destination=Cairn Isle|item=Crate of secret stuff|qty=3|transcript=Cairn Isle secret delivery|taskId=37}}
+|-
+{{CourierTaskLine|level=44|xp=1147|noticeBoard=Civitas illa Fortis|cargoLocation=Civitas illa Fortis|destination=Sunset Coast|item=Crate of maces|qty=3|transcript=Sunset Coast mace delivery|taskId=280}}
+|-
+{{CourierTaskLine|level=44|xp=2223|noticeBoard=Civitas illa Fortis|cargoLocation=Sunset Coast|destination=Civitas illa Fortis|item=Crate of fish|qty=2|transcript=Civitas illa Fortis fish delivery|taskId=281}}
+|-
+{{CourierTaskLine|level=45|xp=1866|noticeBoard=Ardougne|cargoLocation=Ardougne|destination=The Summer Shore|item=Crate of jewellery|qty=2|transcript=Summer Shore jewellery delivery|taskId=111}}
+|-
+{{CourierTaskLine|level=45|xp=3502|noticeBoard=Brimhaven|cargoLocation=The Summer Shore|destination=Brimhaven|item=Crate of camphor logs|qty=3|transcript=Brimhaven camphor delivery|taskId=95}}
+|-
+{{CourierTaskLine|level=45|xp=2655|noticeBoard=Civitas illa Fortis|cargoLocation=Civitas illa Fortis|destination=The Summer Shore|item=Crate of leather|qty=2|transcript=Summer Shore leather delivery|taskId=284}}
+|-
+{{CourierTaskLine|level=45|xp=577|noticeBoard=Corsair Cove|cargoLocation=Corsair Cove|destination=Port Khazard|item=Crate of gunpowder|qty=3|transcript=Port Khazard gunpowder delivery|taskId=140}}
+|-
+{{CourierTaskLine|level=45|xp=1001|noticeBoard=Musa Point|cargoLocation=Musa Point|destination=The Summer Shore|item=Crate of bananas|qty=2|transcript=Summer Shore banana delivery|taskId=55}}
+|-
+{{CourierTaskLine|level=45|xp=577|noticeBoard=Port Khazard|cargoLocation=Port Khazard|destination=Corsair Cove|item=Crate of khali brews|qty=3|transcript=Corsair Cove khali brew delivery|taskId=122}}
+|-
+{{CourierTaskLine|level=45|xp=1001|noticeBoard=The Summer Shore|cargoLocation=The Summer Shore|destination=The Pandemonium|item=Crate of coral|qty=2|transcript=Pandemonium coral delivery|taskId=195}}
+|-
+{{CourierTaskLine|level=45|xp=1347|noticeBoard=The Summer Shore|cargoLocation=The Summer Shore|destination=Port Sarim|item=Crate of camphor logs|qty=3|transcript=Port Sarim camphor delivery|taskId=200}}
+|-
+{{CourierTaskLine|level=45|xp=1462|noticeBoard=The Summer Shore|cargoLocation=The Summer Shore|destination=Port Khazard|item=Crate of crab paste|qty=2|transcript=Port Khazard crab paste delivery|taskId=207}}
+|-
+{{CourierTaskLine|level=45|xp=2001|noticeBoard=The Summer Shore|cargoLocation=The Pandemonium|destination=The Summer Shore|item=Crate of gems|qty=2|transcript=Summer Shore gem delivery|taskId=196}}
+|-
+{{CourierTaskLine|level=45|xp=2001|noticeBoard=The Summer Shore|cargoLocation=Musa Point|destination=The Summer Shore|item=Crate of pineapples|qty=2|transcript=Summer Shore pineapple delivery|taskId=209}}
+|-
+{{CourierTaskLine|level=45|xp=2616|noticeBoard=The Summer Shore|cargoLocation=Port Sarim|destination=The Summer Shore|item=Crate of shields|qty=2|transcript=Summer Shore shield delivery|taskId=201}}
+|-
+{{CourierTaskLine|level=46|xp=212|noticeBoard=Aldarin|cargoLocation=Aldarin|destination=Sunset Coast|item=Crate of beer|qty=2|transcript=Sunset Coast beer delivery|taskId=286}}
+|-
+{{CourierTaskLine|level=46|xp=424|noticeBoard=Aldarin|cargoLocation=Sunset Coast|destination=Aldarin|item=Crate of furs|qty=2|transcript=Aldarin fur delivery (Sunset Coast)|taskId=287}}
+|-
+{{CourierTaskLine|level=46|xp=1231|noticeBoard=Aldarin|cargoLocation=Aldarin|destination=Civitas illa Fortis|item=Crate of fruit|qty=2|transcript=Civitas illa Fortis fruit delivery|taskId=288}}
+|-
+{{CourierTaskLine|level=46|xp=2406|noticeBoard=Aldarin|cargoLocation=Aldarin|destination=Brimhaven|item=Crate of wine|qty=2|transcript=Brimhaven wine delivery|taskId=302}}
+|-
+{{CourierTaskLine|level=46|xp=2463|noticeBoard=Aldarin|cargoLocation=Civitas illa Fortis|destination=Aldarin|item=Crate of spears|qty=2|transcript=Aldarin spear delivery|taskId=289}}
+|-
+{{CourierTaskLine|level=46|xp=808|noticeBoard=Brimhaven|cargoLocation=Brimhaven|destination=Corsair Cove|item=Crate of beer|qty=3|transcript=Corsair Cove beer delivery|taskId=85}}
+|-
+{{CourierTaskLine|level=46|xp=1270|noticeBoard=Civitas illa Fortis|cargoLocation=Civitas illa Fortis|destination=Aldarin|item=Crate of platebodies|qty=3|transcript=Aldarin platebody delivery|taskId=267}}
+|-
+{{CourierTaskLine|level=46|xp=2463|noticeBoard=Civitas illa Fortis|cargoLocation=Aldarin|destination=Civitas illa Fortis|item=Crate of oranges|qty=2|transcript=Civitas illa Fortis orange delivery|taskId=268}}
+|-
+{{CourierTaskLine|level=46|xp=1751|noticeBoard=Corsair Cove|cargoLocation=Corsair Cove|destination=Aldarin|item=Crate of daggers|qty=3|transcript=Aldarin dagger delivery|taskId=152}}
+|-
+{{CourierTaskLine|level=46|xp=2712|noticeBoard=The Summer Shore|cargoLocation=The Summer Shore|destination=Aldarin|item=Crate of crab paste|qty=3|transcript=Aldarin crab paste delivery|taskId=202}}
+|-
+{{CourierTaskLine|level=46|xp=5348|noticeBoard=The Summer Shore|cargoLocation=Aldarin|destination=The Summer Shore|item=Crate of potions|qty=2|transcript=Summer Shore potion delivery|taskId=203}}
+|-
+{{CourierTaskLine|level=48|xp=982|noticeBoard=Port Khazard|cargoLocation=Port Khazard|destination=Ruins of Unkah|item=Crate of ship parts|qty=3|transcript=Ruin of Unkah ship part delivery (Port Khazard)|taskId=128}}
+|-
+{{CourierTaskLine|level=48|xp=1962|noticeBoard=Port Khazard|cargoLocation=Ruins of Unkah|destination=Port Khazard|item=Crate of angler outfit pieces|qty=3|transcript=Port Khazard angler outfit delivery|taskId=129}}
+|-
+{{CourierTaskLine|level=48|xp=655|noticeBoard=Port Sarim|cargoLocation=Port Sarim|destination=Ruins of Unkah|item=Crate of runes|qty=2|transcript=Ruin of Unkah rune delivery (Port Sarim)|taskId=17}}
+|-
+{{CourierTaskLine|level=48|xp=347|noticeBoard=Ruins of Unkah|cargoLocation=Ruins of Unkah|destination=The Pandemonium|item=Crate of cacti|qty=3|transcript=Pandemonium cacti delivery|taskId=162}}
+|-
+{{CourierTaskLine|level=48|xp=616|noticeBoard=Ruins of Unkah|cargoLocation=The Pandemonium|destination=Ruins of Unkah|item=Crate of cocktails|qty=2|transcript=Ruin of Unkah cocktail delivery (Ruins of Unkah)|taskId=163}}
+|-
+{{CourierTaskLine|level=48|xp=693|noticeBoard=Ruins of Unkah|cargoLocation=Ruins of Unkah|destination=Port Sarim|item=Crate of cacti|qty=3|transcript=Port Sarim cacti delivery|taskId=153}}
+|-
+{{CourierTaskLine|level=48|xp=789|noticeBoard=Ruins of Unkah|cargoLocation=Ruins of Unkah|destination=The Summer Shore|item=Crate of sandstone|qty=2|transcript=Summer Shore sandstone delivery|taskId=155}}
+|-
+{{CourierTaskLine|level=48|xp=1116|noticeBoard=Ruins of Unkah|cargoLocation=Ruins of Unkah|destination=Ardougne|item=Crate of silk|qty=3|transcript=Ardougne silk delivery|taskId=166}}
+|-
+{{CourierTaskLine|level=48|xp=1116|noticeBoard=Ruins of Unkah|cargoLocation=Ruins of Unkah|destination=Catherby|item=Crate of silk|qty=2|transcript=Catherby silk delivery|taskId=169}}
+|-
+{{CourierTaskLine|level=48|xp=1386|noticeBoard=Ruins of Unkah|cargoLocation=Port Sarim|destination=Ruins of Unkah|item=Crate of runes|qty=3|transcript=Ruin of Unkah rune delivery (Ruins of Unkah)|taskId=154}}
+|-
+{{CourierTaskLine|level=48|xp=1655|noticeBoard=Ruins of Unkah|cargoLocation=The Summer Shore|destination=Ruins of Unkah|item=Crate of coral|qty=3|transcript=Ruin of Unkah coral delivery|taskId=156}}
+|-
+{{CourierTaskLine|level=48|xp=1885|noticeBoard=Ruins of Unkah|cargoLocation=Port Khazard|destination=Ruins of Unkah|item=Crate of ship parts|qty=2|transcript=Ruin of Unkah ship part delivery (Ruins of Unkah|taskId=171}}
+|-
+{{CourierTaskLine|level=48|xp=2154|noticeBoard=Ruins of Unkah|cargoLocation=Ardougne|destination=Ruins of Unkah|item=Crate of fishing supplies|qty=2|transcript=Ruin of Unkah fishing supplies delivery|taskId=167}}
+|-
+{{CourierTaskLine|level=48|xp=308|noticeBoard=The Pandemonium|cargoLocation=The Pandemonium|destination=Ruins of Unkah|item=Crate of cocktails|qty=2|transcript=Ruin of Unkah cocktail delivery (The Pandemonium)|taskId=35}}
+|-
+{{CourierTaskLine|level=48|xp=693|noticeBoard=The Pandemonium|cargoLocation=Ruins of Unkah|destination=The Pandemonium|item=Crate of granite|qty=3|transcript=Pandemonium granite delivery|taskId=36}}
+|-
+{{CourierTaskLine|level=48|xp=789|noticeBoard=The Summer Shore|cargoLocation=The Summer Shore|destination=Ruins of Unkah|item=Crate of calquat|qty=2|transcript=Ruin of Unkah calquat delivery (The Summer Shore)|taskId=191}}
+|-
+{{CourierTaskLine|level=48|xp=1577|noticeBoard=The Summer Shore|cargoLocation=Ruins of Unkah|destination=The Summer Shore|item=Crate of rope|qty=2|transcript=Summer Shore rope delivery|taskId=192}}
+|-
+{{CourierTaskLine|level=50|xp=347|noticeBoard=Aldarin|cargoLocation=Aldarin|destination=Sunset Coast|item=Crate of wine|qty=4|transcript=Sunset Coast wine delivery|taskId=292}}
+|-
+{{CourierTaskLine|level=50|xp=1018|noticeBoard=Aldarin|cargoLocation=Aldarin|destination=Void Knights' Outpost|item=Crate of potions|qty=4|transcript=Void Knights' Outpost potion delivery (Aldarin)|taskId=299}}
+|-
+{{CourierTaskLine|level=50|xp=1527|noticeBoard=Aldarin|cargoLocation=Aldarin|destination=Port Roberts|item=Crate of wine|qty=3|transcript=Port Roberts wine delivery|taskId=295}}
+|-
+{{CourierTaskLine|level=50|xp=3055|noticeBoard=Aldarin|cargoLocation=Port Roberts|destination=Aldarin|item=Crate of jewellery|qty=3|transcript=Aldarin jewellery delivery|taskId=296}}
+|-
+{{CourierTaskLine|level=50|xp=4674|noticeBoard=Aldarin|cargoLocation=Void Knights' Outpost|destination=Aldarin|item=Crate of pest remains|qty=4|transcript=Aldarin pest remains delivery|taskId=300}}
+|-
+{{CourierTaskLine|level=50|xp=1204|noticeBoard=Ardougne|cargoLocation=Ardougne|destination=Void Knights' Outpost|item=Crate of platebodies|qty=3|transcript=Void Knights' Outpost platebody delivery|taskId=113}}
+|-
+{{CourierTaskLine|level=50|xp=3147|noticeBoard=Catherby|cargoLocation=Void Knights' Outpost|destination=Catherby|item=Crate of javelins|qty=3|transcript=Catherby javelin delivery|taskId=76}}
+|-
+{{CourierTaskLine|level=50|xp=486|noticeBoard=Civitas illa Fortis|cargoLocation=Civitas illa Fortis|destination=Port Roberts|item=Crate of gems|qty=3|transcript=Port Roberts gem delivery|taskId=271}}
+|-
+{{CourierTaskLine|level=50|xp=1064|noticeBoard=Civitas illa Fortis|cargoLocation=Port Roberts|destination=Civitas illa Fortis|item=Crate of tokens|qty=4|transcript=Civitas illa Fortis token delivery|taskId=272}}
+|-
+{{CourierTaskLine|level=50|xp=509|noticeBoard=Corsair Cove|cargoLocation=Corsair Cove|destination=Void Knights' Outpost|item=Crate of dragonhide|qty=4|transcript=Void Knights' Outpost dragonhide delivery|taskId=136}}
+|-
+{{CourierTaskLine|level=50|xp=926|noticeBoard=Corsair Cove|cargoLocation=Void Knights' Outpost|destination=Corsair Cove|item=Crate of arrowtips|qty=3|transcript=Corsair Cove arrowtip delivery|taskId=137}}
+|-
+{{CourierTaskLine|level=50|xp=810|noticeBoard=Land's End|cargoLocation=Land's End|destination=Port Roberts|item=Crate of berries|qty=4|transcript=Port Roberts berry delivery|taskId=233}}
+|-
+{{CourierTaskLine|level=50|xp=1527|noticeBoard=Land's End|cargoLocation=Port Roberts|destination=Land's End|item=Crate of wine|qty=3|transcript=Land's End wine delivery|taskId=234}}
+|-
+{{CourierTaskLine|level=50|xp=810|noticeBoard=Port Piscarilius|cargoLocation=Port Piscarilius|destination=Port Roberts|item=Crate of fish|qty=3|transcript=Port Roberts fish delivery (Port Piscarilius)|taskId=250}}
+|-
+{{CourierTaskLine|level=50|xp=1619|noticeBoard=Port Piscarilius|cargoLocation=Port Roberts|destination=Port Piscarilius|item=Crate of gin|qty=3|transcript=Port Piscarilius gin delivery|taskId=251}}
+|-
+{{CourierTaskLine|level=50|xp=486|noticeBoard=Port Roberts|cargoLocation=Port Roberts|destination=Civitas illa Fortis|item=Crate of spices|qty=3|transcript=Civitas illa Fortis spice delivery|taskId=307}}
+|-
+{{CourierTaskLine|level=50|xp=810|noticeBoard=Port Roberts|cargoLocation=Port Roberts|destination=Land's End|item=Crate of ores|qty=4|transcript=Land's End ore delivery|taskId=309}}
+|-
+{{CourierTaskLine|level=50|xp=856|noticeBoard=Port Roberts|cargoLocation=Port Roberts|destination=Port Piscarilius|item=Crate of cannonballs|qty=4|transcript=Port Piscarilius cannonball delivery|taskId=305}}
+|-
+{{CourierTaskLine|level=50|xp=1064|noticeBoard=Port Roberts|cargoLocation=Civitas illa Fortis|destination=Port Roberts|item=Crate of antelope fur|qty=4|transcript=Port Roberts fur delivery (Port Roberts)|taskId=308}}
+|-
+{{CourierTaskLine|level=50|xp=1527|noticeBoard=Port Roberts|cargoLocation=Land's End|destination=Port Roberts|item=Crate of seeds|qty=3|transcript=Port Roberts seed delivery|taskId=310}}
+|-
+{{CourierTaskLine|level=50|xp=2175|noticeBoard=Port Roberts|cargoLocation=Port Piscarilius|destination=Port Roberts|item=Crate of fish|qty=3|transcript=Port Roberts fish delivery (Port Roberts)|taskId=306}}
+|-
+{{CourierTaskLine|level=50|xp=2500|noticeBoard=Port Sarim|cargoLocation=Void Knights' Outpost|destination=Port Sarim|item=Crate of pest remains|qty=3|transcript=Port Sarim pest remains delivery|taskId=19}}
+|-
+{{CourierTaskLine|level=50|xp=1088|noticeBoard=Ruins of Unkah|cargoLocation=Ruins of Unkah|destination=Void Knights' Outpost|item=Crate of granite|qty=4|transcript=Void Knights' Outpost granite delivery|taskId=164}}
+|-
+{{CourierTaskLine|level=50|xp=1295|noticeBoard=Ruins of Unkah|cargoLocation=Ruins of Unkah|destination=Brimhaven|item=Crate of sandstone|qty=4|transcript=Brimhaven sandstone delivery|taskId=168}}
+|-
+{{CourierTaskLine|level=50|xp=2175|noticeBoard=Ruins of Unkah|cargoLocation=Void Knights' Outpost|destination=Ruins of Unkah|item=Crate of javelins|qty=4|transcript=Ruin of Unkah javelin delivery|taskId=165}}
+|-
+{{CourierTaskLine|level=50|xp=1226|noticeBoard=The Summer Shore|cargoLocation=The Summer Shore|destination=Void Knights' Outpost|item=Crate of coral|qty=4|transcript=Void Knights' Outpost coral delivery|taskId=193}}
+|-
+{{CourierTaskLine|level=50|xp=1710|noticeBoard=The Summer Shore|cargoLocation=Void Knights' Outpost|destination=The Summer Shore|item=Crate of javelins|qty=3|transcript=Summer Shore javelin delivery (The Summer Shore)|taskId=194}}
+|-
+{{CourierTaskLine|level=50|xp=3078|noticeBoard=The Summer Shore|cargoLocation=The Summer Shore|destination=Port Roberts|item=Crate of coral|qty=3|transcript=Port Roberts coral delivery|taskId=204}}
+|-
+{{CourierTaskLine|level=50|xp=3285|noticeBoard=The Summer Shore|cargoLocation=The Summer Shore|destination=Civitas illa Fortis|item=Crate of coral|qty=4|transcript=Civitas illa Fortis coral delivery|taskId=208}}
+|-
+{{CourierTaskLine|level=50|xp=6155|noticeBoard=The Summer Shore|cargoLocation=Port Roberts|destination=The Summer Shore|item=Crate of meat|qty=3|transcript=Summer Shore meat delivery|taskId=205}}
+|-
+{{CourierTaskLine|level=50|xp=1019|noticeBoard=Void Knights' Outpost|cargoLocation=Corsair Cove|destination=Void Knights' Outpost|item=Crate of potions|qty=4|transcript=Void Knights' Outpost potion delivery (Corsair Cove)|taskId=190}}
+|-
+{{CourierTaskLine|level=50|xp=1180|noticeBoard=Void Knights' Outpost|cargoLocation=Void Knights' Outpost|destination=The Summer Shore|item=Crate of pest remains|qty=3|transcript=Summer Shore pest remains delivery|taskId=174}}
+|-
+{{CourierTaskLine|level=50|xp=1295|noticeBoard=Void Knights' Outpost|cargoLocation=Void Knights' Outpost|destination=Port Sarim|item=Crate of runes|qty=4|transcript=Port Sarim rune delivery|taskId=181}}
+|-
+{{CourierTaskLine|level=50|xp=1574|noticeBoard=Void Knights' Outpost|cargoLocation=Void Knights' Outpost|destination=Catherby|item=Crate of arrowtips|qty=3|transcript=Catherby arrowtip delivery (Void Knights' Outpost)|taskId=189}}
+|-
+{{CourierTaskLine|level=50|xp=2453|noticeBoard=Void Knights' Outpost|cargoLocation=The Summer Shore|destination=Void Knights' Outpost|item=Crate of logs|qty=4|transcript=Void Knights' Outpost logs delivery|taskId=175}}
+|-
+{{CourierTaskLine|level=50|xp=2500|noticeBoard=Void Knights' Outpost|cargoLocation=Port Sarim|destination=Void Knights' Outpost|item=Crate of potions|qty=3|transcript=Void Knights' Outpost potion delivery (Port Sarim)|taskId=182}}
+|-
+{{CourierTaskLine|level=50|xp=2176|noticeBoard=Void Knights' Outpost|cargoLocation=Void Knights' Outpost|destination=Port Roberts|item=Crate of fish|qty=4|transcript=Port Roberts fish delivery (Void Knights' Outpost)|taskId=185}}
+|-
+{{CourierTaskLine|level=50|xp=4258|noticeBoard=Void Knights' Outpost|cargoLocation=Port Roberts|destination=Void Knights' Outpost|item=Crate of seeds|qty=3|transcript=Void Knights' Outpost seed delivery|taskId=186}}
+|-
+{{CourierTaskLine|level=52|xp=1574|noticeBoard=Aldarin|cargoLocation=Aldarin|destination=Civitas illa Fortis|item=Crate of gems|qty=4|transcript=Civitas illa Fortis gem delivery|taskId=293}}
+|-
+{{CourierTaskLine|level=52|xp=1736|noticeBoard=Ardougne|cargoLocation=Ardougne|destination=Red Rock|item=Crate of protective clothing|qty=4|transcript=Red Rock protective clothing delivery|taskId=107}}
+|-
+{{CourierTaskLine|level=52|xp=|noticeBoard=Ardougne|cargoLocation=Red Rock|destination=Ardougne|item=Crate of red coral|qty=4|transcript=Ardougne red coral delivery (Ardougne)|taskId=108}}
+|-
+{{CourierTaskLine|level=52|xp=1597|noticeBoard=Brimhaven|cargoLocation=Brimhaven|destination=Red Rock|item=Crate of karambwans|qty=3|transcript=Red Rock karambwan delivery|taskId=90}}
+|-
+{{CourierTaskLine|level=52|xp=|noticeBoard=Brimhaven|cargoLocation=Red Rock|destination=Brimhaven|item=Crate of machinery parts|qty=4|transcript=Brimhaven machinery delivery|taskId=91}}
+|-
+{{CourierTaskLine|level=52|xp=1528|noticeBoard=Civitas illa Fortis|cargoLocation=Civitas illa Fortis|destination=Aldarin|item=Crate of furs|qty=3|transcript=Aldarin fur delivery (Civitas illa Fortis)|taskId=273}}
+|-
+{{CourierTaskLine|level=52|xp=|noticeBoard=Civitas illa Fortis|cargoLocation=Red Rock|destination=Civitas illa Fortis|item=Crate of red coral|qty=4|transcript=Civitas illa Fortis red coral delivery|taskId=285}}
+|-
+{{CourierTaskLine|level=52|xp=1319|noticeBoard=Red Rock|cargoLocation=Red Rock|destination=Port Khazard|item=Crate of red coral|qty=3|transcript=Port Khazard red coral delivery|taskId=210}}
+|-
+{{CourierTaskLine|level=52|xp=2639|noticeBoard=Red Rock|cargoLocation=Port Khazard|destination=Red Rock|item=Crate of fish|qty=3|"transcript=Red Rock fish delivery (Red Rock| 1)"|taskId=211}}
+|-
+{{CourierTaskLine|level=52|xp=1319|noticeBoard=Red Rock|cargoLocation=Red Rock|destination=Port Sarim|item=Crate of red coral|qty=4|transcript=Port Sarim red coral delivery|taskId=214}}
+|-
+{{CourierTaskLine|level=52|xp=2639|noticeBoard=Red Rock|cargoLocation=Port Sarim|destination=Red Rock|item=Crate of battleaxes|qty=4|transcript=Red Rock battleaxe delivery|taskId=215}}
+|-
+{{CourierTaskLine|level=52|xp=625|noticeBoard=Red Rock|cargoLocation=Red Rock|destination=Void Knights' Outpost|item=Crate of ores|qty=4|transcript=Void Knights' Outpost ore delivery (Red Rock)|taskId=221}}
+|-
+{{CourierTaskLine|level=52|xp=1157|noticeBoard=Red Rock|cargoLocation=Void Knights' Outpost|destination=Red Rock|item=Crate of runes|qty=3|transcript=Red Rock rune delivery (Red Rock)|taskId=222}}
+|-
+{{CourierTaskLine|level=52|xp=1736|noticeBoard=Red Rock|cargoLocation=Red Rock|destination=Ardougne|item=Crate of red coral|qty=4|transcript=Ardougne red coral delivery (Red Rock)|taskId=226}}
+|-
+{{CourierTaskLine|level=52|xp=1805|noticeBoard=Red Rock|cargoLocation=Red Rock|destination=Catherby|item=Crate of jewellery|qty=3|transcript=Catherby jewellery delivery|taskId=227}}
+|-
+{{CourierTaskLine|level=52|xp=926|noticeBoard=Ruins of Unkah|cargoLocation=Ruins of Unkah|destination=Red Rock|item=Crate of granite|qty=3|transcript=Red Rock granite delivery|taskId=157}}
+|-
+{{CourierTaskLine|level=52|xp=1851|noticeBoard=Ruins of Unkah|cargoLocation=Red Rock|destination=Ruins of Unkah|item=Crate of planks|qty=3|transcript=Ruin of Unkah plank delivery|taskId=158}}
+|-
+{{CourierTaskLine|level=52|xp=1250|noticeBoard=The Summer Shore|cargoLocation=The Summer Shore|destination=The Pandemonium|item=Crate of sea shells|qty=3|transcript=Pandemonium sea shell delivery|taskId=199}}
+|-
+{{CourierTaskLine|level=52|xp=625|noticeBoard=Void Knights' Outpost|cargoLocation=Void Knights' Outpost|destination=Red Rock|item=Crate of runes|qty=4|transcript=Red Rock rune delivery (Void Knights' Outpost)|taskId=172}}
+|-
+{{CourierTaskLine|level=52|xp=1250|noticeBoard=Void Knights' Outpost|cargoLocation=Red Rock|destination=Void Knights' Outpost|item=Crate of herbs|qty=4|transcript=Void Knights' Outpost herb delivery|taskId=173}}
+|-
+{{CourierTaskLine|level=52|xp=1018|noticeBoard=Void Knights' Outpost|cargoLocation=Void Knights' Outpost|destination=Port Khazard|item=Crate of arrowtips|qty=4|transcript=Port Khazard arrowtip delivery|taskId=187}}
+|-
+{{CourierTaskLine|level=54|xp=880|noticeBoard=Ruins of Unkah|cargoLocation=Ruins of Unkah|destination=Port Sarim|item=Crate of kebabs|qty=4|transcript=Port Sarim kebab delivery|taskId=159}}
+|-
+{{CourierTaskLine|level=54|xp=1041|noticeBoard=The Summer Shore|cargoLocation=The Summer Shore|destination=Ruins of Unkah|item=Crate of fish|qty=4|transcript=Ruin of Unkah fish delivery|taskId=197}}
+|-
+{{CourierTaskLine|level=55|xp=772|noticeBoard=Civitas illa Fortis|cargoLocation=Civitas illa Fortis|destination=Port Roberts|item=Crate of silk|qty=4|transcript=Port Roberts silk delivery (Civitas illa Fortis)|taskId=275}}
+|-
+{{CourierTaskLine|level=55|xp=670|noticeBoard=Corsair Cove|cargoLocation=Corsair Cove|destination=Void Knights' Outpost|item=Crate of wrath runes|qty=3|transcript=Void Knights' Outpost rune delivery (Corsair Cove)|taskId=141}}
+|-
+{{CourierTaskLine|level=55|xp=1174|noticeBoard=Land's End|cargoLocation=Land's End|destination=Port Roberts|item=Crate of meat|qty=4|transcript=Port Roberts meat delivery|taskId=237}}
+|-
+{{CourierTaskLine|level=55|xp=1174|noticeBoard=Port Piscarilius|cargoLocation=Port Piscarilius|destination=Port Roberts|item=Crate of jewellery|qty=3|transcript=Port Roberts jewellery delivery|taskId=255}}
+|-
+{{CourierTaskLine|level=55|xp=705|noticeBoard=Port Roberts|cargoLocation=Port Roberts|destination=Civitas illa Fortis|item=Crate of ship parts|qty=3|transcript=Civitas illa Fortis ship part delivery|taskId=312}}
+|-
+{{CourierTaskLine|level=55|xp=1174|noticeBoard=Port Roberts|cargoLocation=Port Roberts|destination=Land's End|item=Crate of secret things|qty=4|transcript=Land's End secret delivery|taskId=313}}
+|-
+{{CourierTaskLine|level=55|xp=1703|noticeBoard=Port Roberts|cargoLocation=Port Roberts|destination=Port Piscarilius|item=Crate of jewellery|qty=3|transcript=Port Piscarilius jewellery delivery (Port Roberts)|taskId=311}}
+|-
+{{CourierTaskLine|level=55|xp=8112|noticeBoard=Port Roberts|cargoLocation=Ardougne|destination=Port Roberts|item=Crate of silk|qty=3|transcript=Port Roberts silk delivery (Ardougne)|taskId=323}}
+|-
+{{CourierTaskLine|level=55|xp=1840|noticeBoard=Red Rock|cargoLocation=Red Rock|destination=Port Sarim|item=Crate of fish|qty=3|transcript=Port Sarim fish delivery (Red Rock)|taskId=218}}
+|-
+{{CourierTaskLine|level=55|xp=1710|noticeBoard=The Summer Shore|cargoLocation=The Summer Shore|destination=Void Knights' Outpost|item=Crate of spears|qty=3|transcript=Void Knights' Outpost spear delivery|taskId=198}}
+|-
+{{CourierTaskLine|level=55|xp=2360|noticeBoard=Void Knights' Outpost|cargoLocation=Void Knights' Outpost|destination=The Summer Shore|item=Crate of javelins|qty=3|transcript=Summer Shore javelin delivery (Void Knights' Outpost)|taskId=179}}
+|-
+{{CourierTaskLine|level=55|xp=3218|noticeBoard=Void Knights' Outpost|cargoLocation=Void Knights' Outpost|destination=Civitas illa Fortis|item=Crate of runes|qty=4|transcript=Civitas illa Fortis rune delivery (Void Knights' Outpost)|taskId=183}}
+|-
+{{CourierTaskLine|level=55|xp=6302|noticeBoard=Void Knights' Outpost|cargoLocation=Civitas illa Fortis|destination=Void Knights' Outpost|item=Crate of maces|qty=3|transcript=Void Knights' Outpost mace delivery|taskId=184}}
+|-
+{{CourierTaskLine|level=56|xp=3513|noticeBoard=Red Rock|cargoLocation=Red Rock|destination=Port Roberts|item=Crate of red coral|qty=4|transcript=Port Roberts red coral delivery|taskId=219}}
+|-
+{{CourierTaskLine|level=56|xp=|noticeBoard=Red Rock|cargoLocation=Port Roberts|destination=Red Rock|item=Crate of spices|qty=4|transcript=Red Rock spice delivery|taskId=220}}
+|-
+{{CourierTaskLine|level=56|xp=1509|noticeBoard=Ruins of Unkah|cargoLocation=Ruins of Unkah|destination=The Summer Shore|item=Crate of cacti|qty=4|transcript=Summer Shore cacti delivery|taskId=160}}
+|-
+{{CourierTaskLine|level=58|xp=1907|noticeBoard=Red Rock|cargoLocation=Red Rock|destination=Port Khazard|item=Crate of planks|qty=3|transcript=Port Khazard plank delivery|taskId=216}}
+|-
+{{CourierTaskLine|level=60|xp=4952|noticeBoard=Port Roberts|cargoLocation=Port Roberts|destination=Catherby|item=Crate of silver ore|qty=5|transcript=Catherby silver delivery|taskId=318}}
+|-
+{{CourierTaskLine|level=60|xp=5060|noticeBoard=Port Roberts|cargoLocation=Port Roberts|destination=Port Sarim|item=Crate of seeds|qty=5|transcript=Port Sarim seed delivery (Port Roberts)|taskId=320}}
+|-
+{{CourierTaskLine|level=60|xp=9905|noticeBoard=Port Roberts|cargoLocation=Catherby|destination=Port Roberts|item=Crate of honey|qty=5|transcript=Port Roberts honey delivery|taskId=319}}
+|-
+{{CourierTaskLine|level=60|xp=3837|noticeBoard=Port Roberts|cargoLocation=Port Roberts|destination=Red Rock|item=Crate of herbs|qty=4|transcript=Red Rock herb delivery|taskId=322}}
+|-
+{{CourierTaskLine|level=60|xp=4564|noticeBoard=Red Rock|cargoLocation=Red Rock|destination=Port Piscarilius|item=Crate of red coral|qty=5|transcript=Port Piscarilius red coral delivery|taskId=223}}
+|-
+{{CourierTaskLine|level=60|xp=9129|noticeBoard=Red Rock|cargoLocation=Port Piscarilius|destination=Red Rock|item=Crate of fish|qty=5|"transcript=Red Rock fish delivery (Red Rock| 2)"|taskId=224}}
+|-
+{{CourierTaskLine|level=60|xp=|noticeBoard=Red Rock|cargoLocation=Red Rock|destination=Land's End|item=Crate of fish|qty=4|transcript=Land's End fish delivery (Red Rock)|taskId=225}}
+|-
+{{CourierTaskLine|level=60|xp=|noticeBoard=Ruins of Unkah|cargoLocation=Ruins of Unkah|destination=Red Rock|item=Crate of fish|qty=4|transcript=Red Rock fish delivery (Ruins of Unkah)|taskId=161}}
+|-
+{{CourierTaskLine|level=60|xp=1034|noticeBoard=Void Knights' Outpost|cargoLocation=Void Knights' Outpost|destination=Red Rock|item=Crate of fish|qty=5|transcript=Red Rock fish delivery (Void Knights' Outpost)|taskId=178}}
+|-
+{{CourierTaskLine|level=62|xp=4707|noticeBoard=Aldarin|cargoLocation=Aldarin|destination=Rellekka|item=Crate of wine|qty=4|transcript=Rellekka wine delivery|taskId=303}}
+|-
+{{CourierTaskLine|level=62|xp=5527|noticeBoard=Port Khazard|cargoLocation=Port Khazard|destination=Rellekka|item=Crate of dragon bitter|qty=4|transcript=Rellekka dragon bitter delivery|taskId=130}}
+|-
+{{CourierTaskLine|level=62|xp=2316|noticeBoard=Port Piscarilius|cargoLocation=Port Piscarilius|destination=Rellekka|item=Crate of beer|qty=5|transcript=Rellekka beer delivery|taskId=265}}
+|-
+{{CourierTaskLine|level=62|xp=2636|noticeBoard=Port Roberts|cargoLocation=Port Roberts|destination=Rellekka|item=Crate of ship parts|qty=4|transcript=Rellekka ship part delivery|taskId=321}}
+|-
+{{CourierTaskLine|level=62|xp=6521|noticeBoard=Port Sarim|cargoLocation=Port Sarim|destination=Rellekka|item=Crate of pies|qty=4|transcript=Rellekka pie delivery|taskId=18}}
+|-
+{{CourierTaskLine|level=62|xp=2245|noticeBoard=Rellekka|cargoLocation=Rellekka|destination=Port Piscarilius|item=Crate of furs|qty=4|transcript=Port Piscarilius fur delivery (Rellekka)|taskId=394}}
+|-
+{{CourierTaskLine|level=62|xp=2708|noticeBoard=Rellekka|cargoLocation=Rellekka|destination=Port Roberts|item=Crate of fish|qty=5|transcript=Port Roberts fish delivery (Rellekka)|taskId=390}}
+|-
+{{CourierTaskLine|level=62|xp=4494|noticeBoard=Rellekka|cargoLocation=Port Piscarilius|destination=Rellekka|item=Crate of redwood logs|qty=4|transcript=Rellekka redwood delivery|taskId=395}}
+|-
+{{CourierTaskLine|level=62|xp=4778|noticeBoard=Rellekka|cargoLocation=Rellekka|destination=Sunset Coast|item=Crate of warhammers|qty=5|transcript=Sunset Coast warhammer delivery|taskId=385}}
+|-
+{{CourierTaskLine|level=62|xp=5278|noticeBoard=Rellekka|cargoLocation=Port Roberts|destination=Rellekka|item=Crate of planks|qty=4|transcript=Rellekka plank delivery (Port Roberts)|taskId=391}}
+|-
+{{CourierTaskLine|level=62|xp=9557|noticeBoard=Rellekka|cargoLocation=Sunset Coast|destination=Rellekka|item=Crate of fabrics|qty=5|transcript=Rellekka fabric delivery|taskId=386}}
+|-
+{{CourierTaskLine|level=64|xp=9842|noticeBoard=Rellekka|cargoLocation=Void Knights' Outpost|destination=Rellekka|item=Crate of arrowtips|qty=5|transcript=Rellekka arrowtip delivery|taskId=604}}
+|-
+{{CourierTaskLine|level=64|xp=4921|noticeBoard=Rellekka|cargoLocation=Rellekka|destination=Void Knights' Outpost|item=Crate of clothes|qty=5|transcript=Void Knights' Outpost clothes delivery|taskId=603}}
+|-
+{{CourierTaskLine|level=65|xp=869|noticeBoard=Etceteria|cargoLocation=Etceteria|destination=Rellekka|item=Crate of fish|qty=6|transcript=Rellekka fish delivery|taskId=400}}
+|-
+{{CourierTaskLine|level=65|xp=1581|noticeBoard=Etceteria|cargoLocation=Rellekka|destination=Etceteria|item=Crate of iron ore|qty=5|transcript=Etceteria iron delivery|taskId=401}}
+|-
+{{CourierTaskLine|level=65|xp=2569|noticeBoard=Etceteria|cargoLocation=Etceteria|destination=Port Piscarilius|item=Crate of mahogany logs|qty=5|transcript=Port Piscarilius mahogany delivery|taskId=409}}
+|-
+{{CourierTaskLine|level=65|xp=3004|noticeBoard=Etceteria|cargoLocation=Etceteria|destination=Port Roberts|item=Crate of teak logs|qty=5|transcript=Port Roberts teak delivery|taskId=404}}
+|-
+{{CourierTaskLine|level=65|xp=5294|noticeBoard=Etceteria|cargoLocation=Port Piscarilius|destination=Etceteria|item=Crate of planks|qty=6|transcript=Etceteria plank delivery|taskId=410}}
+|-
+{{CourierTaskLine|level=65|xp=5294|noticeBoard=Etceteria|cargoLocation=Etceteria|destination=Sunset Coast|item=Crate of fabrics|qty=5|transcript=Sunset Coast fabric delivery|taskId=413}}
+|-
+{{CourierTaskLine|level=65|xp=6005|noticeBoard=Etceteria|cargoLocation=Port Roberts|destination=Etceteria|item=Crate of fruit|qty=5|transcript=Etceteria fruit delivery|taskId=405}}
+|-
+{{CourierTaskLine|level=65|xp=10587|noticeBoard=Etceteria|cargoLocation=Sunset Coast|destination=Etceteria|item=Crate of swords|qty=5|transcript=Etceteria sword delivery|taskId=414}}
+|-
+{{CourierTaskLine|level=65|xp=870|noticeBoard=Rellekka|cargoLocation=Rellekka|destination=Etceteria|item=Crate of fish|qty=6|transcript=Etceteria fish delivery|taskId=381}}
+|-
+{{CourierTaskLine|level=65|xp=1738|noticeBoard=Rellekka|cargoLocation=Etceteria|destination=Rellekka|item=Crate of teak logs|qty=6|transcript=Rellekka teak delivery (Rellekka)|taskId=382}}
+|-
+{{CourierTaskLine|level=66|xp=2686|noticeBoard=Aldarin|cargoLocation=Aldarin|destination=Port Tyras|item=Crate of shields|qty=5|transcript=Port Tyras shield delivery|taskId=301}}
+|-
+{{CourierTaskLine|level=66|xp=3635|noticeBoard=Ardougne|cargoLocation=Ardougne|destination=Port Tyras|item=Crate of platebodies|qty=6|transcript=Port Tyras platebody delivery (Ardougne)|taskId=100}}
+|-
+{{CourierTaskLine|level=66|xp=7116|noticeBoard=Ardougne|cargoLocation=Port Tyras|destination=Ardougne|item=Crate of rabbit meat|qty=5|transcript=Ardougne meat delivery|taskId=101}}
+|-
+{{CourierTaskLine|level=66|xp=2252|noticeBoard=Corsair Cove|cargoLocation=Corsair Cove|destination=Port Tyras|item=Crate of herbs|qty=6|transcript=Port Tyras herb delivery|taskId=138}}
+|-
+{{CourierTaskLine|level=66|xp=4349|noticeBoard=Corsair Cove|cargoLocation=Port Tyras|destination=Corsair Cove|item=Crate of bear meat|qty=5|transcript=Corsair Cove meat delivery|taskId=139}}
+|-
+{{CourierTaskLine|level=66|xp=2491|noticeBoard=Land's End|cargoLocation=Land's End|destination=Port Tyras|item=Crate of chinchompas|qty=6|transcript=Port Tyras chinchompa delivery|taskId=238}}
+|-
+{{CourierTaskLine|level=66|xp=4823|noticeBoard=Land's End|cargoLocation=Port Tyras|destination=Land's End|item=Crate of bear meat|qty=5|transcript=Land's End meat delivery (Land's End)|taskId=239}}
+|-
+{{CourierTaskLine|level=66|xp=4191|noticeBoard=Musa Point|cargoLocation=Musa Point|destination=Port Tyras|item=Crate of snakeskin|qty=6|transcript=Port Tyras snakeskin delivery|taskId=56}}
+|-
+{{CourierTaskLine|level=66|xp=2253|noticeBoard=Port Piscarilius|cargoLocation=Port Piscarilius|destination=Port Tyras|item=Crate of furs|qty=5|transcript=Port Tyras fur delivery|taskId=263}}
+|-
+{{CourierTaskLine|level=66|xp=1542|noticeBoard=Port Tyras|cargoLocation=Port Tyras|destination=Port Roberts|item=Crate of furs|qty=5|transcript=Port Roberts fur delivery (Port Tyras)|taskId=345}}
+|-
+{{CourierTaskLine|level=66|xp=2333|noticeBoard=Port Tyras|cargoLocation=Port Tyras|destination=Port Piscarilius|item=Crate of planks|qty=6|transcript=Port Piscarilius plank delivery (Port Tyras)|taskId=356}}
+|-
+{{CourierTaskLine|level=66|xp=2411|noticeBoard=Port Tyras|cargoLocation=Port Tyras|destination=Land's End|item=Crate of furs|qty=5|transcript=Land's End fur delivery (Port Tyras)|taskId=354}}
+|-
+{{CourierTaskLine|level=66|xp=3558|noticeBoard=Port Tyras|cargoLocation=Port Tyras|destination=Ardougne|item=Crate of halberds|qty=5|transcript=Ardougne halberd delivery|taskId=352}}
+|-
+{{CourierTaskLine|level=66|xp=3637|noticeBoard=Port Tyras|cargoLocation=Port Roberts|destination=Port Tyras|item=Crate of platebodies|qty=5|transcript=Port Tyras platebody delivery (Port Roberts)|taskId=346}}
+|-
+{{CourierTaskLine|level=66|xp=3676|noticeBoard=Port Tyras|cargoLocation=Port Tyras|destination=Brimhaven|item=Crate of bear meat|qty=6|transcript=Brimhaven meat delivery|taskId=358}}
+|-
+{{CourierTaskLine|level=66|xp=3748|noticeBoard=Port Tyras|cargoLocation=Ardougne|destination=Port Tyras|item=Crate of swords|qty=6|transcript=Port Tyras sword delivery (Port Tyras)|taskId=353}}
+|-
+{{CourierTaskLine|level=66|xp=4504|noticeBoard=Port Tyras|cargoLocation=Port Piscarilius|destination=Port Tyras|item=Crate of fish|qty=5|transcript=Port Tyras fish delivery|taskId=357}}
+|-
+{{CourierTaskLine|level=66|xp=4823|noticeBoard=Port Tyras|cargoLocation=Land's End|destination=Port Tyras|item=Crate of seeds|qty=5|transcript=Port Tyras seed delivery|taskId=355}}
+|-
+{{CourierTaskLine|level=66|xp=5534|noticeBoard=Port Tyras|cargoLocation=Aldarin|destination=Port Tyras|item=Crate of fruit|qty=6|transcript=Port Tyras fruit delivery|taskId=361}}
+|-
+{{CourierTaskLine|level=66|xp=6716|noticeBoard=Red Rock|cargoLocation=Port Tyras|destination=Red Rock|item=Crate of furs|qty=6|transcript=Red Rock fur delivery|taskId=228}}
+|-
+{{CourierTaskLine|level=66|xp=5376|noticeBoard=Rellekka|cargoLocation=Rellekka|destination=Sunset Coast|item=Crate of fish|qty=6|transcript=Sunset Coast fish delivery|taskId=389}}
+|-
+{{CourierTaskLine|level=66|xp=6953|noticeBoard=Rellekka|cargoLocation=Port Tyras|destination=Rellekka|item=Crate of halberds|qty=6|transcript=Rellekka halberd delivery|taskId=399}}
+|-
+{{CourierTaskLine|level=66|xp=2529|noticeBoard=Void Knights' Outpost|cargoLocation=Void Knights' Outpost|destination=Port Tyras|item=Crate of arrowtips|qty=5|transcript=Port Tyras arrowtip delivery|taskId=188}}
+|-
+{{CourierTaskLine|level=67|xp=1898|noticeBoard=Aldarin|cargoLocation=Aldarin|destination=Deepfin Point|item=Crate of pickaxes|qty=6|transcript=Deepfin Point pickaxe delivery|taskId=290}}
+|-
+{{CourierTaskLine|level=67|xp=3795|noticeBoard=Aldarin|cargoLocation=Deepfin Point|destination=Aldarin|item=Crate of nickel ore|qty=6|transcript=Aldarin nickel delivery|taskId=291}}
+|-
+{{CourierTaskLine|level=67|xp=2175|noticeBoard=Civitas illa Fortis|cargoLocation=Civitas illa Fortis|destination=Deepfin Point|item=Crate of alpaca wool|qty=6|transcript=Deepfin Point wool delivery (Civitas illa Fortis)|taskId=276}}
+|-
+{{CourierTaskLine|level=67|xp=4191|noticeBoard=Civitas illa Fortis|cargoLocation=Deepfin Point|destination=Civitas illa Fortis|item=Crate of ores|qty=5|transcript=Civitas illa Fortis ore delivery|taskId=277}}
+|-
+{{CourierTaskLine|level=67|xp=1819|noticeBoard=Deepfin Point|cargoLocation=Deepfin Point|destination=Port Tyras|item=Crate of mithril ore|qty=6|transcript=Port Tyras mithril delivery|taskId=326}}
+|-
+{{CourierTaskLine|level=67|xp=1819|noticeBoard=Deepfin Point|cargoLocation=Deepfin Point|destination=Aldarin|item=Crate of adamantite ore|qty=5|transcript=Aldarin adamantite delivery|taskId=328}}
+|-
+{{CourierTaskLine|level=67|xp=1954|noticeBoard=Deepfin Point|cargoLocation=Port Tyras|destination=Deepfin Point|item=Crate of logs|qty=6|transcript=Deepfin Point logs delivery (Deepfin Point)|taskId=327}}
+|-
+{{CourierTaskLine|level=67|xp=2094|noticeBoard=Deepfin Point|cargoLocation=Deepfin Point|destination=Port Roberts|item=Crate of nickel ore|qty=6|transcript=Port Roberts nickel delivery|taskId=324}}
+|-
+{{CourierTaskLine|level=67|xp=2094|noticeBoard=Deepfin Point|cargoLocation=Deepfin Point|destination=Civitas illa Fortis|item=Crate of nickel ore|qty=5|transcript=Civitas illa Fortis nickel delivery|taskId=333}}
+|-
+{{CourierTaskLine|level=67|xp=2445|noticeBoard=Deepfin Point|cargoLocation=Port Piscarilius|destination=Deepfin Point|item=Crate of planks|qty=5|transcript=Deepfin Point plank delivery (Deepfin Point)|taskId=336}}
+|-
+{{CourierTaskLine|level=67|xp=3123|noticeBoard=Deepfin Point|cargoLocation=Deepfin Point|destination=Port Piscarilius|item=Crate of coal|qty=5|transcript=Port Piscarilius coal delivery|taskId=335}}
+|-
+{{CourierTaskLine|level=67|xp=3795|noticeBoard=Deepfin Point|cargoLocation=Aldarin|destination=Deepfin Point|item=Crate of fruit|qty=6|transcript=Deepfin Point fruit delivery|taskId=329}}
+|-
+{{CourierTaskLine|level=67|xp=4033|noticeBoard=Deepfin Point|cargoLocation=Port Roberts|destination=Deepfin Point|item=Crate of fabrics|qty=5|"transcript=Deepfin Point fabric delivery (Deepfin Point| 1)"|taskId=325}}
+|-
+{{CourierTaskLine|level=67|xp=4349|noticeBoard=Deepfin Point|cargoLocation=Civitas illa Fortis|destination=Deepfin Point|item=Crate of alpaca wool|qty=6|transcript=Deepfin Point wool delivery (Deepfin Point)|taskId=334}}
+|-
+{{CourierTaskLine|level=67|xp=4662|noticeBoard=Etceteria|cargoLocation=Etceteria|destination=Deepfin Point|item=Crate of mahogany logs|qty=6|transcript=Deepfin Point mahogany delivery|taskId=417}}
+|-
+{{CourierTaskLine|level=67|xp=1956|noticeBoard=Land's End|cargoLocation=Land's End|destination=Deepfin Point|item=Crate of logs|qty=5|transcript=Deepfin Point logs delivery (Land's End)|taskId=244}}
+|-
+{{CourierTaskLine|level=67|xp=1819|noticeBoard=Port Roberts|cargoLocation=Port Roberts|destination=Deepfin Point|item=Crate of planks|qty=5|transcript=Deepfin Point plank delivery (Port Roberts)|taskId=314}}
+|-
+{{CourierTaskLine|level=67|xp=4033|noticeBoard=Port Roberts|cargoLocation=Deepfin Point|destination=Port Roberts|item=Crate of ores|qty=5|transcript=Port Roberts ore delivery|taskId=315}}
+|-
+{{CourierTaskLine|level=67|xp=1441|noticeBoard=Port Tyras|cargoLocation=Deepfin Point|destination=Port Tyras|item=Crate of ores|qty=5|transcript=Port Tyras ore delivery (Deepfin Point)|taskId=348}}
+|-
+{{CourierTaskLine|level=67|xp=2016|noticeBoard=Port Tyras|cargoLocation=Port Tyras|destination=Deepfin Point|item=Crate of planks|qty=6|transcript=Deepfin Point plank delivery (Port Tyras)|taskId=347}}
+|-
+{{CourierTaskLine|level=67|xp=3319|noticeBoard=Red Rock|cargoLocation=Red Rock|destination=Deepfin Point|item=Crate of planks|qty=6|transcript=Deepfin Point plank delivery (Red Rock)|taskId=212}}
+|-
+{{CourierTaskLine|level=67|xp=6479|noticeBoard=Red Rock|cargoLocation=Deepfin Point|destination=Red Rock|item=Crate of ores|qty=5|transcript=Red Rock ore delivery|taskId=213}}
+|-
+{{CourierTaskLine|level=67|xp=4583|noticeBoard=Rellekka|cargoLocation=Rellekka|destination=Deepfin Point|item=Crate of furs|qty=5|transcript=Deepfin Point fur delivery|taskId=398}}
+|-
+{{CourierTaskLine|level=67|xp=3914|noticeBoard=Ruins of Unkah|cargoLocation=Ruins of Unkah|destination=Deepfin Point|item=Crate of granite|qty=5|transcript=Deepfin Point granite delivery|taskId=170}}
+|-
+{{CourierTaskLine|level=67|xp=4230|noticeBoard=The Summer Shore|cargoLocation=The Summer Shore|destination=Deepfin Point|item=Crate of camphor logs|qty=5|transcript=Deepfin Point camphor delivery|taskId=206}}
+|-
+{{CourierTaskLine|level=67|xp=2647|noticeBoard=Void Knights' Outpost|cargoLocation=Void Knights' Outpost|destination=Deepfin Point|item=Crate of javelins|qty=6|transcript=Deepfin Point javelin delivery|taskId=176}}
+|-
+{{CourierTaskLine|level=67|xp=5140|noticeBoard=Void Knights' Outpost|cargoLocation=Deepfin Point|destination=Void Knights' Outpost|item=Crate of ores|qty=5|transcript=Void Knights' Outpost ore delivery (Void Knights' Outpost)|taskId=177}}
+|-
+{{CourierTaskLine|level=68|xp=988|noticeBoard=Etceteria|cargoLocation=Etceteria|destination=Jatizso|item=Crate of fish|qty=5|transcript=Jatizso fish delivery|taskId=402}}
+|-
+{{CourierTaskLine|level=68|xp=1423|noticeBoard=Etceteria|cargoLocation=Etceteria|destination=Neitiznot|item=Crate of mahogany logs|qty=6|transcript=Neitiznot mahogany delivery|taskId=411}}
+|-
+{{CourierTaskLine|level=68|xp=2135|noticeBoard=Etceteria|cargoLocation=Jatizso|destination=Etceteria|item=Crate of adamantite ore|qty=6|transcript=Etceteria adamantite delivery|taskId=403}}
+|-
+{{CourierTaskLine|level=68|xp=2686|noticeBoard=Etceteria|cargoLocation=Neitiznot|destination=Etceteria|item=Crate of yak hair|qty=5|transcript=Etceteria yak hair delivery|taskId=412}}
+|-
+{{CourierTaskLine|level=68|xp=6637|noticeBoard=Etceteria|cargoLocation=Hosidius|destination=Etceteria|item=Crate of onions|qty=5|transcript=Etceteria onion delivery|taskId=418}}
+|-
+{{CourierTaskLine|level=68|xp=1620|noticeBoard=Port Tyras|cargoLocation=Port Tyras|destination=Port Roberts|item=Crate of bows|qty=6|transcript=Port Roberts bow delivery|taskId=350}}
+|-
+{{CourierTaskLine|level=68|xp=1107|noticeBoard=Rellekka|cargoLocation=Rellekka|destination=Jatizso|item=Crate of logs|qty=5|transcript=Jatizso logs delivery|taskId=396}}
+|-
+{{CourierTaskLine|level=68|xp=1265|noticeBoard=Rellekka|cargoLocation=Rellekka|destination=Neitiznot|item=Crate of coal|qty=5|transcript=Neitiznot coal delivery|taskId=383}}
+|-
+{{CourierTaskLine|level=68|xp=2371|noticeBoard=Rellekka|cargoLocation=Jatizso|destination=Rellekka|item=Crate of adamantite ore|qty=6|transcript=Rellekka adamantite delivery|taskId=397}}
+|-
+{{CourierTaskLine|level=68|xp=2529|noticeBoard=Rellekka|cargoLocation=Neitiznot|destination=Rellekka|item=Crate of rope|qty=5|transcript=Rellekka rope delivery|taskId=384}}
+|-
+{{CourierTaskLine|level=70|xp=2037|noticeBoard=Aldarin|cargoLocation=Aldarin|destination=Deepfin Point|item=Crate of machinery parts|qty=7|transcript=Deepfin Point machinery delivery|taskId=294}}
+|-
+{{CourierTaskLine|level=70|xp=4072|noticeBoard=Aldarin|cargoLocation=Aldarin|destination=Prifddinas|item=Crate of potions|qty=7|transcript=Prifddinas potion delivery (Aldarin)|taskId=297}}
+|-
+{{CourierTaskLine|level=70|xp=7082|noticeBoard=Aldarin|cargoLocation=Prifddinas|destination=Aldarin|item=Crate of dyes|qty=7|transcript=Aldarin dye delivery|taskId=298}}
+|-
+{{CourierTaskLine|level=70|xp=2323|noticeBoard=Ardougne|cargoLocation=Ardougne|destination=Port Tyras|item=Crate of swords|qty=6|transcript=Port Tyras sword delivery (Ardougne)|taskId=104}}
+|-
+{{CourierTaskLine|level=70|xp=2078|noticeBoard=Civitas illa Fortis|cargoLocation=Civitas illa Fortis|destination=Prifddinas|item=Crate of clothes|qty=7|transcript=Prifddinas clothes delivery|taskId=278}}
+|-
+{{CourierTaskLine|level=70|xp=4156|noticeBoard=Civitas illa Fortis|cargoLocation=Prifddinas|destination=Civitas illa Fortis|item=Crate of seeds|qty=7|transcript=Civitas illa Fortis seed delivery|taskId=279}}
+|-
+{{CourierTaskLine|level=70|xp=7274|noticeBoard=Corsair Cove|cargoLocation=Corsair Cove|destination=Port Tyras|item=Crate of swords|qty=6|transcript=Port Tyras sword delivery (Corsair Cove)|taskId=142}}
+|-
+{{CourierTaskLine|level=70|xp=1875|noticeBoard=Deepfin Point|cargoLocation=Deepfin Point|destination=Port Tyras|item=Crate of coal|qty=6|transcript=Port Tyras coal delivery|taskId=331}}
+|-
+{{CourierTaskLine|level=70|xp=1956|noticeBoard=Deepfin Point|cargoLocation=Deepfin Point|destination=Aldarin|item=Crate of lead ore|qty=6|transcript=Aldarin lead delivery|taskId=332}}
+|-
+{{CourierTaskLine|level=70|xp=2157|noticeBoard=Deepfin Point|cargoLocation=Deepfin Point|destination=Port Roberts|item=Crate of silver ore|qty=6|transcript=Port Roberts silver delivery|taskId=330}}
+|-
+{{CourierTaskLine|level=70|xp=2853|noticeBoard=Deepfin Point|cargoLocation=Deepfin Point|destination=Hosidius|item=Crate of lead ore|qty=7|transcript=Hosidius lead delivery|taskId=341}}
+|-
+{{CourierTaskLine|level=70|xp=977|noticeBoard=Etceteria|cargoLocation=Etceteria|destination=Rellekka|item=Crate of teak logs|qty=7|transcript=Rellekka teak delivery (Etceteria)|taskId=406}}
+|-
+{{CourierTaskLine|level=70|xp=3175|noticeBoard=Etceteria|cargoLocation=Etceteria|destination=Port Roberts|item=Crate of flax|qty=6|transcript=Port Roberts flax delivery|taskId=408}}
+|-
+{{CourierTaskLine|level=70|xp=2526|noticeBoard=Land's End|cargoLocation=Land's End|destination=Prifddinas|item=Crate of xerician fabrics|qty=7|transcript=Prifddinas fabric delivery|taskId=240}}
+|-
+{{CourierTaskLine|level=70|xp=4374|noticeBoard=Land's End|cargoLocation=Prifddinas|destination=Land's End|item=Crate of gems|qty=7|transcript=Land's End gem delivery (Land's End)|taskId=241}}
+|-
+{{CourierTaskLine|level=70|xp=4156|noticeBoard=Port Piscarilius|cargoLocation=Prifddinas|destination=Port Piscarilius|item=Crate of gems|qty=6|transcript=Port Piscarilius gem delivery|taskId=266}}
+|-
+{{CourierTaskLine|level=70|xp=1221|noticeBoard=Port Tyras|cargoLocation=Port Tyras|destination=Prifddinas|item=Crate of logs|qty=7|transcript=Prifddinas logs delivery (Port Tyras)|taskId=343}}
+|-
+{{CourierTaskLine|level=70|xp=2445|noticeBoard=Port Tyras|cargoLocation=Prifddinas|destination=Port Tyras|item=Crate of vegetables|qty=7|transcript=Port Tyras vegetable delivery|taskId=344}}
+|-
+{{CourierTaskLine|level=70|xp=3637|noticeBoard=Port Tyras|cargoLocation=Port Tyras|destination=Deepfin Point|item=Crate of logs|qty=7|transcript=Deepfin Point logs delivery (Port Tyras)|taskId=351}}
+|-
+{{CourierTaskLine|level=70|xp=|noticeBoard=Port Tyras|cargoLocation=Port Tyras|destination=Red Rock|item=Crate of ship parts|qty=6|transcript=Red Rock ship part delivery|taskId=360}}
+|-
+{{CourierTaskLine|level=70|xp=1141|noticeBoard=Prifddinas|cargoLocation=Prifddinas|destination=Port Tyras|item=Crate of fabrics|qty=6|transcript=Port Tyras fabric delivery|taskId=362}}
+|-
+{{CourierTaskLine|level=70|xp=1671|noticeBoard=Prifddinas|cargoLocation=Prifddinas|destination=Port Roberts|item=Crate of logs|qty=7|transcript=Port Roberts logs delivery|taskId=364}}
+|-
+{{CourierTaskLine|level=70|xp=1996|noticeBoard=Prifddinas|cargoLocation=Prifddinas|destination=Civitas illa Fortis|item=Crate of staffs|qty=6|transcript=Civitas illa Fortis staff delivery|taskId=375}}
+|-
+{{CourierTaskLine|level=70|xp=2279|noticeBoard=Prifddinas|cargoLocation=Port Tyras|destination=Prifddinas|item=Crate of logs|qty=6|transcript=Prifddinas logs delivery (Prifddinas)|taskId=363}}
+|-
+{{CourierTaskLine|level=70|xp=3545|noticeBoard=Prifddinas|cargoLocation=Prifddinas|destination=Aldarin|item=Crate of crystal seeds|qty=7|transcript=Aldarin crystal seed delivery|taskId=373}}
+|-
+{{CourierTaskLine|level=70|xp=3134|noticeBoard=Prifddinas|cargoLocation=Prifddinas|destination=Rellekka|item=Crate of planks|qty=7|transcript=Rellekka plank delivery (Prifddinas)|taskId=378}}
+|-
+{{CourierTaskLine|level=70|xp=3175|noticeBoard=Prifddinas|cargoLocation=Port Roberts|destination=Prifddinas|item=Crate of fish|qty=6|transcript=Prifddinas fish delivery|taskId=365}}
+|-
+{{CourierTaskLine|level=70|xp=4156|noticeBoard=Prifddinas|cargoLocation=Civitas illa Fortis|destination=Prifddinas|item=Crate of spices|qty=7|transcript=Prifddinas spice delivery|taskId=376}}
+|-
+{{CourierTaskLine|level=70|xp=4319|noticeBoard=Prifddinas|cargoLocation=Port Piscarilius|destination=Prifddinas|item=Crate of books|qty=7|transcript=Prifddinas book delivery|taskId=380}}
+|-
+{{CourierTaskLine|level=70|xp=4721|noticeBoard=Prifddinas|cargoLocation=Deepfin Point|destination=Prifddinas|item=Crate of ores|qty=6|transcript=Prifddinas ore delivery|taskId=372}}
+|-
+{{CourierTaskLine|level=70|xp=6247|noticeBoard=Prifddinas|cargoLocation=Prifddinas|destination=Deepfin Point|item=Crate of planks|qty=7|transcript=Deepfin Point plank delivery (Prifddinas)|taskId=371}}
+|-
+{{CourierTaskLine|level=70|xp=7082|noticeBoard=Prifddinas|cargoLocation=Aldarin|destination=Prifddinas|item=Crate of potions|qty=7|transcript=Prifddinas potion delivery (Prifddinas)|taskId=374}}
+|-
+{{CourierTaskLine|level=70|xp=3500|noticeBoard=Red Rock|cargoLocation=Red Rock|destination=Deepfin Point|item=Crate of logs|qty=7|transcript=Deepfin Point logs delivery (Red Rock)|taskId=217}}
+|-
+{{CourierTaskLine|level=70|xp=978|noticeBoard=Rellekka|cargoLocation=Rellekka|destination=Etceteria|item=Crate of warhammers|qty=7|transcript=Etceteria warhammer delivery|taskId=387}}
+|-
+{{CourierTaskLine|level=70|xp=2727|noticeBoard=Void Knights' Outpost|cargoLocation=Void Knights' Outpost|destination=Deepfin Point|item=Crate of pest remains|qty=6|transcript=Deepfin Point pest remains delivery|taskId=180}}
+|-
+{{CourierTaskLine|level=72|xp=4889|noticeBoard=Deepfin Point|cargoLocation=Deepfin Point|destination=Rellekka|item=Crate of lead ore|qty=7|transcript=Rellekka lead delivery|taskId=339}}
+|-
+{{CourierTaskLine|level=72|xp=9605|noticeBoard=Deepfin Point|cargoLocation=Rellekka|destination=Deepfin Point|item=Crate of warhammers|qty=6|transcript=Deepfin Point warhammer delivery|taskId=340}}
+|-
+{{CourierTaskLine|level=72|xp=1182|noticeBoard=Etceteria|cargoLocation=Etceteria|destination=Jatizso|item=Crate of flax|qty=7|transcript=Jatizso flax delivery|taskId=407}}
+|-
+{{CourierTaskLine|level=72|xp=1141|noticeBoard=Port Tyras|cargoLocation=Port Tyras|destination=Prifddinas|item=Crate of halberds|qty=6|transcript=Prifddinas halberd delivery|taskId=349}}
+|-
+{{CourierTaskLine|level=72|xp=3260|noticeBoard=Prifddinas|cargoLocation=Prifddinas|destination=Void Knights' Outpost|item=Crate of runes|qty=6|transcript=Void Knights' Outpost rune delivery (Prifddinas)|taskId=379}}
+|-
+{{CourierTaskLine|level=72|xp=4482|noticeBoard=Prifddinas|cargoLocation=Prifddinas|destination=Ardougne|item=Crate of crystal seeds|qty=7|transcript=Ardougne crystal seed delivery|taskId=366}}
+|-
+{{CourierTaskLine|level=72|xp=8801|noticeBoard=Prifddinas|cargoLocation=Ardougne|destination=Prifddinas|item=Crate of silk|qty=6|transcript=Prifddinas silk delivery|taskId=367}}
+|-
+{{CourierTaskLine|level=72|xp=1386|noticeBoard=Rellekka|cargoLocation=Rellekka|destination=Neitiznot|item=Crate of sand|qty=6|transcript=Neitiznot sand delivery|taskId=388}}
+|-
+{{CourierTaskLine|level=75|xp=10443|noticeBoard=Aldarin|cargoLocation=Piscatoris|destination=Aldarin|item=Crate of monkfish|qty=9|transcript=Aldarin monkfish delivery|taskId=304}}
+|-
+{{CourierTaskLine|level=75|xp=3961|noticeBoard=Deepfin Point|cargoLocation=Deepfin Point|destination=Red Rock|item=Crate of coal|qty=8|transcript=Red Rock coal delivery|taskId=337}}
+|-
+{{CourierTaskLine|level=75|xp=7921|noticeBoard=Deepfin Point|cargoLocation=Red Rock|destination=Deepfin Point|item=Crate of fabrics|qty=8|taskId=338|transcript=Deepfin Point fabric delivery}}
+|-
+{{CourierTaskLine|level=75|xp=4997|noticeBoard=Deepfin Point|cargoLocation=Deepfin Point|destination=The Summer Shore|item=Crate of nickel ore|qty=7|transcript=Summer Shore nickel delivery|taskId=342}}
+|-
+{{CourierTaskLine|level=75|xp=1935|noticeBoard=Etceteria|cargoLocation=Etceteria|destination=Piscatoris|item=Crate of flax|qty=8|transcript=Piscatoris flax delivery|taskId=415}}
+|-
+{{CourierTaskLine|level=75|xp=4051|noticeBoard=Etceteria|cargoLocation=Piscatoris|destination=Etceteria|item=Crate of monkfish|qty=9|transcript=Etceteria monkfish delivery|taskId=416}}
+|-
+{{CourierTaskLine|level=75|xp=2411|noticeBoard=Land's End|cargoLocation=Piscatoris|destination=Land's End|item=Crate of kebbit fur|qty=8|transcript=Land's End fur delivery (Land's End)|taskId=243}}
+|-
+{{CourierTaskLine|level=75|xp=3646|noticeBoard=Land's End|cargoLocation=Land's End|destination=Piscatoris|item=Crate of furs|qty=8|transcript=Piscatoris fur delivery (Land's End)|taskId=242}}
+|-
+{{CourierTaskLine|level=75|xp=2250|noticeBoard=Port Piscarilius|cargoLocation=Port Piscarilius|destination=Piscatoris|item=Crate of fish|qty=8|transcript=Piscatoris fish delivery|taskId=252}}
+|-
+{{CourierTaskLine|level=75|xp=4501|noticeBoard=Port Piscarilius|cargoLocation=Piscatoris|destination=Port Piscarilius|item=Crate of kebbit fur|qty=8|transcript=Port Piscarilius fur delivery (Port Piscarilius)|taskId=253}}
+|-
+{{CourierTaskLine|level=75|xp=1440|noticeBoard=Prifddinas|cargoLocation=Prifddinas|destination=Port Tyras|item=Crate of ores|qty=8|transcript=Port Tyras ore delivery (Prifddinas)|taskId=368}}
+|-
+{{CourierTaskLine|level=75|xp=1846|noticeBoard=Prifddinas|cargoLocation=Prifddinas|destination=Port Roberts|item=Crate of staffs|qty=7|transcript=Port Roberts staff delivery|taskId=369}}
+|-
+{{CourierTaskLine|level=75|xp=1935|noticeBoard=Rellekka|cargoLocation=Rellekka|destination=Piscatoris|item=Crate of furs|qty=8|transcript=Piscatoris fur delivery (Rellekka)|taskId=392}}
+|-
+{{CourierTaskLine|level=75|xp=3691|noticeBoard=Rellekka|cargoLocation=Piscatoris|destination=Rellekka|item=Crate of monkfish|qty=7|transcript=Rellekka monkfish delivery|taskId=393}}
+|-
+{{CourierTaskLine|level=76|xp=3827|noticeBoard=Land's End|cargoLocation=Land's End|destination=Lunar Isle|item=Crate of berries|qty=8|transcript=Lunar Isle berry delivery|taskId=246}}
+|-
+{{CourierTaskLine|level=76|xp=1575|noticeBoard=Lunar Isle|cargoLocation=Lunar Isle|destination=Piscatoris|item=Crate of fabrics|qty=8|transcript=Piscatoris fabric delivery|taskId=421}}
+|-
+{{CourierTaskLine|level=76|xp=2025|noticeBoard=Lunar Isle|cargoLocation=Lunar Isle|destination=Port Piscarilius|item=Crate of fabrics|qty=7|transcript=Port Piscarilius fabric delivery|taskId=419}}
+|-
+{{CourierTaskLine|level=76|xp=2746|noticeBoard=Lunar Isle|cargoLocation=Lunar Isle|destination=Prifddinas|item=Crate of herbs|qty=8|transcript=Prifddinas herb delivery|taskId=423}}
+|-
+{{CourierTaskLine|level=76|xp=2926|noticeBoard=Lunar Isle|cargoLocation=Lunar Isle|destination=Port Roberts|item=Crate of fabrics|qty=7|transcript=Port Roberts fabric delivery|taskId=430}}
+|-
+{{CourierTaskLine|level=76|xp=3150|noticeBoard=Lunar Isle|cargoLocation=Piscatoris|destination=Lunar Isle|item=Crate of kebbit fur|qty=8|transcript=Lunar Isle fur delivery (Piscatoris)|taskId=422}}
+|-
+{{CourierTaskLine|level=76|xp=3781|noticeBoard=Lunar Isle|cargoLocation=Lunar Isle|destination=Civitas illa Fortis|item=Crate of astral runes|qty=8|transcript=Civitas illa Fortis rune delivery (Lunar Isle)|taskId=432}}
+|-
+{{CourierTaskLine|level=76|xp=4636|noticeBoard=Lunar Isle|cargoLocation=Lunar Isle|destination=Deepfin Point|item=Crate of suqah hides|qty=8|transcript=Deepfin Point suqah hide delivery|taskId=428}}
+|-
+{{CourierTaskLine|level=76|xp=4231|noticeBoard=Lunar Isle|cargoLocation=Port Piscarilius|destination=Lunar Isle|item=Crate of fish|qty=8|transcript=Lunar Isle fish delivery (Lunar Isle)|taskId=420}}
+|-
+{{CourierTaskLine|level=76|xp=5491|noticeBoard=Lunar Isle|cargoLocation=Prifddinas|destination=Lunar Isle|item=Crate of potions|qty=8|transcript=Lunar Isle potion delivery (Prifddinas)|taskId=424}}
+|-
+{{CourierTaskLine|level=76|xp=5851|noticeBoard=Lunar Isle|cargoLocation=Port Roberts|destination=Lunar Isle|item=Crate of fish|qty=7|transcript=Lunar Isle fish delivery (Port Roberts)|taskId=431}}
+|-
+{{CourierTaskLine|level=76|xp=9337|noticeBoard=Lunar Isle|cargoLocation=Civitas illa Fortis|destination=Lunar Isle|item=Crate of antelope fur|qty=7|transcript=Lunar Isle fur delivery (Civitas illa Fortis)|taskId=433}}
+|-
+{{CourierTaskLine|level=76|xp=9092|noticeBoard=Lunar Isle|cargoLocation=Deepfin Point|destination=Lunar Isle|item=Crate of coal|qty=7|transcript=Lunar Isle coal delivery|taskId=429}}
+|-
+{{CourierTaskLine|level=76|xp=6571|noticeBoard=Lunar Isle|cargoLocation=Lunar Isle|destination=Red Rock|item=Crate of astral runes|qty=8|transcript=Red Rock rune delivery (Lunar Isle)|taskId=434}}
+|-
+{{CourierTaskLine|level=76|xp=13143|noticeBoard=Lunar Isle|cargoLocation=Red Rock|destination=Lunar Isle|item=Crate of red coral|qty=8|transcript=Lunar Isle red coral delivery|taskId=435}}
+|-
+{{CourierTaskLine|level=76|xp=2025|noticeBoard=Port Piscarilius|cargoLocation=Port Piscarilius|destination=Lunar Isle|item=Crate of fish|qty=7|transcript=Lunar Isle fish delivery (Port Piscarilius)|taskId=259}}
+|-
+{{CourierTaskLine|level=76|xp=4231|noticeBoard=Port Piscarilius|cargoLocation=Lunar Isle|destination=Port Piscarilius|item=Crate of books|qty=8|transcript=Port Piscarilius book delivery (Lunar Isle)|taskId=260}}
+|-
+{{CourierTaskLine|level=76|xp=3015|noticeBoard=Port Roberts|cargoLocation=Port Roberts|destination=Lunar Isle|item=Crate of furs|qty=8|transcript=Lunar Isle fur delivery (Port Roberts)|taskId=316}}
+|-
+{{CourierTaskLine|level=76|xp=6032|noticeBoard=Port Roberts|cargoLocation=Lunar Isle|destination=Port Roberts|item=Crate of runes|qty=8|transcript=Port Roberts rune delivery|taskId=317}}
+|-
+{{CourierTaskLine|level=76|xp=3286|noticeBoard=Port Tyras|cargoLocation=Port Tyras|destination=Lunar Isle|item=Crate of logs|qty=7|transcript=Lunar Isle logs delivery|taskId=359}}
+|-
+{{CourierTaskLine|level=76|xp=2746|noticeBoard=Prifddinas|cargoLocation=Prifddinas|destination=Lunar Isle|item=Crate of crystal seeds|qty=8|transcript=Lunar Isle crystal seed delivery|taskId=377}}
+|-
+{{CourierTaskLine|level=78|xp=2161|noticeBoard=Port Piscarilius|cargoLocation=Port Piscarilius|destination=Piscatoris|item=Crate of vodka|qty=7|transcript=Piscatoris vodka delivery|taskId=256}}
+|-
+{{CourierTaskLine|level=78|xp=5131|noticeBoard=Prifddinas|cargoLocation=Prifddinas|destination=Ardougne|item=Crate of jewellery|qty=9|transcript=Ardougne jewellery delivery|taskId=370}}
+|-
+{{CourierTaskLine|level=80|xp=1760|noticeBoard=Lunar Isle|cargoLocation=Lunar Isle|destination=Piscatoris|item=Crate of potions|qty=8|transcript=Piscatoris potion delivery|taskId=426}}
+|-
+{{CourierTaskLine|level=80|xp=2464|noticeBoard=Lunar Isle|cargoLocation=Lunar Isle|destination=Port Piscarilius|item=Crate of astral runes|qty=9|transcript=Port Piscarilius rune delivery|taskId=425}}
+|-
+{{CourierTaskLine|level=80|xp=3168|noticeBoard=Lunar Isle|cargoLocation=Lunar Isle|destination=Prifddinas|item=Crate of astral runes|qty=9|transcript=Prifddinas rune delivery|taskId=427}}
+|-
+{{CourierTaskLine|level=80|xp=4374|noticeBoard=Lunar Isle|cargoLocation=Lunar Isle|destination=Land's End|item=Crate of gems|qty=9|transcript=Land's End gem delivery (Lunar Isle)|taskId=436}}
+|-
+{{CourierTaskLine|level=80|xp=12671|noticeBoard=Lunar Isle|cargoLocation=Aldarin|destination=Lunar Isle|item=Crate of potions|qty=8|transcript=Lunar Isle potion delivery (Aldarin)|taskId=437}}
+|}
+
+==Transcripts==
+{| role="presentation" class="wikitable mw-collapsible mw-collapsed" width="410"
+!List of courier task transcripts
+|-
+|
+*[[Transcript:Pandemonium ship part delivery|Pandemonium ship part delivery]]
+*[[Transcript:Pandemonium pirate looty delivery|Pandemonium pirate looty delivery]]<!--
+-->{{CourierTaskTranscriptList}}
+|}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 3 June 2026
+|update = New Regional Worlds Launch TODAY!
+|change = Courier Tasks now award 10% more Sailing XP.
+}}
+{{Subject changes
+|date = 20 May 2026
+|update = The Red Reef is Out Today!
+|change = Red Rock courier tasks added to the game.
+}}
+{{Subject changes
+|date = 17 December 2025
+|update = More Sailing and Interface Changes
+|change = You'll no longer run into issues taking a second Port task because it uses the same type of crate as your previous accepted task.
+}}
+{{Subject changes
+|date = 10 December 2025
+|update = Christmas Event 2025
+|change = Cargo crates are now confiscated immediately when you teleport while carrying them.
+}}
+{{Subject changes
+|date = 3 December 2025
+|update = Sailing XP Review & Further Fixes
+|change = The amount of experience given by all courier tasks from level 40 and above has been increased by ~15%.
+}}
+{{Subject changes
+|date = 26 November 2025
+|update = Sailing: Week One Feedback & Fixes
+|change = The [[Mast and sails|sails]] of a player's boat can no longer be trimmed while holding cargo for a courier task.
+}}
+{{Subject changes footer}}
+
+==Trivia==
+* Should players attempt to smuggle cargo outside ports, they will be given the {{mes|colour=#ff3045|You are leaving port with some cargo. If you do not return it, it will be confiscated by the shipwright wizard's autonomous tracking unit.}} message; if they continue to do so, the cargo will be taken from them (and optionally their crew) and will be given the {{mes|colour=#ff0000|Your cargo has been confiscated by the S.W.A.T. team.}} message.
+* There are no direct courier tasks between [[Lunar Isle]] and any of the nearby [[Fremennik]] settlements, likely due to the longstanding rivalry between the [[Moon Clan]] and Fremennik peoples.
+
+{{Port tasks}}
+{{Sailing}}

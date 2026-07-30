@@ -1,0 +1,33 @@
+{{Infobox Relic
+|name = Last Stand
+|image = [[File:Last Stand.png]]
+|release = [[15 October]] [[2025]]
+|update = Grid Master - Out Today!
+|removal = [[12 November]] [[2025]]
+|removalupdate = No
+|members = Yes
+|event = Grid Master
+}}
+[[File:Last Stand detail.png|left]]
+'''Last Stand''' is an unlock in [[Grid Master]], unlocked by obtaining a rare drop from [[Yama]]. It gives the ''Last Stand'' ability, which works as follows:
+* If damage would reduce the player's HP to 0, instead of dying, the player will instead survive with 1 HP.
+* All combat stats are instantly boosted to 255 but begin draining rapidly back down to +15 above their base level.
+* For the next 16 ticks (9.6 seconds) after this ability is activated, the player's HP cannot be reduced to zero.
+* When the effect ends, all incoming damage is nullified and the player is healed based on the damage they dealt over the last 16 ticks.
+
+Once this ability is used, it has a '''three-minute cooldown''' before it can activate again. Dying during the cooldown will be treated like a normal death, but instantly reset the cooldown.
+
+{{Bug|Logging out or hopping worlds during the cooldown will break the cooldown timer, causing Last Stand to never activate even after three minutes pass. The only fix is to die, which will reset the cooldown timer as normal.}}
+
+Players cannot heal above 1 hitpoint by any means for the duration of the Last Stand effect (this includes consuming [[food]] or the passive healing effects from various Combat Masteries). An exception to this is using the [[Crystal of echoes]] gained from the [[Total Recall]] relic, which is able to heal the player even if the Last Stand effect is still active. Damage dealt towards some targets that receive unique [[hitsplat]]s will not build healing for the relic, such as the [[Phantom muspah]] during its Prayer shield phase. A visual indicator in the form of a red bar over the player's head will track how much the player is due to heal at the end of the 16-tick period, with the bar completely filling indicating a complete HP restore.
+
+When the 16-tick Last Stand period ends, player's combat stats will be drained back to +15 over their base level. This drain cannot be slowed down with the [[Preserve]] prayer. If the player is under the effect of an [[Overload]] or [[Smelling salts]] when Last Stand triggers, their stats will briefly drain  below the Overload/Salt level boosts; however, Last Stand will '''not''' clear the 15 second timer to re-boost stats.
+
+Last Stand will not save the player's life if they are killed by an instant-kill mechanism, such as the [[Mind the Gap]] kill, or a [[Volcanic Mine]] collapse, or when succumbing to [[Wintertodt]]'s cold.
+
+==Gallery==
+<gallery mode="packed" heights="250" style="text-align:left">
+Last Stand.gif|Player receiving lethal damage and activating Last Stand
+</gallery>
+
+{{Grid Master}}

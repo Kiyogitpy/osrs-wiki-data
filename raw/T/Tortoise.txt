@@ -1,0 +1,238 @@
+{{External|rs}}
+{{Otheruses|the regular monster|the slayer monster|Warped Tortoise|the NPC on Sunbleak Island|Tortoise (Sunbleak Island)}}
+{{Infobox Monster
+|version1 = No riders
+|version2 = With riders
+|name = Tortoise
+|image1 = [[File:Tortoise.png|240px]]
+|image2 = [[File:Tortoise with riders.png|240px]]
+|release = [[24 April]] [[2006]]
+|update = Wilderness graphical update
+|members = Yes
+|combat1 = 79
+|combat2 = 92
+|size = 3
+|examine1 = A large tortoise.
+|examine2 = Massive beast of War with extra Gnome.
+|xpbonus = 0
+|max hit1 = 10
+|max hit2 = 11
+|aggressive1 = No
+|aggressive2 = No (the gnomes that spawn after tortoise's death are, however)
+|poisonous = No
+|attack style1 = [[Crush]]
+|attack style2 = [[Crush]], [[Magic]], [[Ranged]]
+|attack speed = 4
+|respawn = 50
+|hitpoints1 = 100
+|hitpoints2 = 120
+|att1 = 15
+|att2 = 30
+|str1 = 90
+|str2 = 100
+|def = 80
+|mage1 = 1
+|mage2 = 50
+|range1 = 1
+|range2 = 50
+|attbns = 0
+|strbns = 0
+|amagic = 0
+|mbns = 0
+|arange = 0
+|rngbns = 0
+|dstab = 0
+|dslash = 0
+|dcrush = 0
+|dmagic = 0
+|dlight = 0
+|dstandard = 0
+|dheavy = 0
+|elementalweaknesstype = Earth
+|elementalweaknesspercent = 20
+|poisonresistance = 0
+|venomresistance = 0
+|immunecannon = No
+|immunethrall = No
+|dropversion1 = No riders
+|dropversion2 = With riders
+|id1 = 6075
+|id2 = 6076
+}}
+The '''Tortoise''' (''Testudines giganteus'') are trained tortoises used by the [[Gnome]]s in battle. They can be found north-west of the [[Grand Tree]] in the [[Tree Gnome Stronghold]], just north of the swamp. [[Trainer Nacklepen]] is in charge of their combat development.
+
+==Locations==
+{{LocTableHead}}
+{{LocLine
+|name = Tortoise
+|location = Pen in north [[Tree Gnome Stronghold]]
+|levels = 79, 92
+|members = Yes
+|mapID = 0
+|plane = 0
+|x:2410,y:3528|x:2416,y:3527|x:2424,y:3529
+|mtype = pin
+|dropversion = No riders
+|leagueRegion = Kandarin
+}}
+{{LocLine
+|name = Tortoise
+|location = The [[Battlefield of Khazard]]
+|levels = 92
+|members = Yes
+|mapID = 0
+|plane = 0
+|x:2510,y:3203|x:2519,y:3204
+|mtype = pin
+|dropversion = With riders
+|leagueRegion = Kandarin
+}}
+{{LocTableBottom}}
+
+==Fighting==
+Tortoises with riders carry three gnomes on their back: a level 5 [[Gnome Driver]], [[Gnome Archer]], and [[Gnome Mage]]. While the tortoise is alive, the gnomes will attack one at a time at random: the mage will use a bluish spell, the archer will shoot a steel arrow, and the driver will direct the tortoise to attack with melee. The archer and mage have a max hit of 6 while riding a tortoise, which is significantly higher than their max hit from the ground.
+
+The tortoise will not chase the player unless they move out of ranged/magic range, so standing at a distance and using the [[Protect from Magic]] prayer is the most effective way to reduce damage taken. If using melee, [[Protect from Magic]] should be used except for at extremely low defence levels. In spite of the higher max hit with melee, a player takes more damage from magic at level 35 or above defence (with no equipment bonuses) due to the significantly higher magic accuracy of the mage. Additionally, the tortoise stops attacking with melee when Protect from Melee is on but uses all three styles when the other protection prayers are on. Therefore, using Protect from Melee means the player is always attacked off-style while using Protect from Magic will block the damage from 1/3 of attacks.
+
+When a mounted tortoise is slain, three gnomes spawn and attack the player, corresponding to the three riders. In single-combat areas, the Gnome Driver will attempt to attack first using melee, followed by the Gnome Archer after the driver is killed, and finally the Gnome Mage after the archer is killed. (If the driver cannot immediately reach the player, the archer may attack first.) In multicombat areas, all three are aggressive at once. In either situation, they can prove somewhat dangerous for low-levelled players, as they are more accurate than their low level may indicate. Whether attacked or not, they despawn after 48 seconds.
+
+There are some other quirks to the gnome aggression and spawning mechanics. The gnomes are actually aggressive to ''all'' players, whether they dealt damage to the tortoise or not. In single-combat areas, once the [[Aggressiveness#Notes|aggression timer]] expires, only the Gnome Driver is aggressive to the player, although the archer and mage will still spawn. Finally, if an [[Ironman|ironman account]] and [[main account]] both attack a tortoise, gnomes may not spawn; the conditions under which this occurs are unclear.
+
+After a mounted tortoise is slain, the gnome riders will cry out for "Dobbie", evidently the tortoise's name, and accuse the player of tortoise murder.
+
+==Drops without riders==
+{{DropLogProject|jagex=yes}}
+
+{{Average drop value|mob=Tortoise#No riders|mobname=tortoise}}
+===100%===
+{{DropsTableHead|dropversion=No riders}}
+{{DropsLine|name=Bones|quantity=1|rarity=Always}}
+{{DropsTableBottom}}
+
+===Runes and ammunition===
+{{DropsTableHead|dropversion=No riders}}
+{{DropsLine|name=Nature rune|quantity=1-3|rarity=10/128}}
+{{DropsLine|name=Steel arrow|quantity=12-23|rarity=20/128|raritynotes=<ref group=d>There is a 10/128 chance of steel arrows dropping alone, and a 10/128 chance of steel arrows dropping with the seed drop table.</ref>}}
+{{DropsLine|name=Earth rune|quantity=10-14|rarity=5/128}}
+{{DropsTableBottom}}
+{{Reflist|group=d}}
+
+===Herbs===
+{{HerbDropTableInfo|10/128}}
+{{DropsTableHead|dropversion=No riders}}
+{{HerbDropLines|10/128}}
+{{DropsTableBottom}}
+
+===Seeds===
+<!-- Assume fixed allotment for now, however we need to test more for other seeds -->
+{{GeneralSeedDropTableInfo|10/128|override=There is a 10/128 chance of rolling the [[general seed drop table]], with the exception of one set of cabbage seeds that are also an individual drop. Upon rolling the general seed drop table, steel arrows are always dropped.}}
+{{DropsTableHead|dropversion=No riders}}
+{{DropsLine|name=Cabbage seed|quantity=10-19|rarity=10/128}}
+{{GeneralSeedDropLines|10/128|79}}
+{{DropsTableBottom}}
+
+===Consumables===
+{{DropsTableHead|dropversion=No riders}}
+{{DropsLine|name=Cabbage|quantity=20-59 (noted)|rarity=20/128|raritynotes=<ref group=d>There is a 10/128 chance of cabbage dropping alone, and a 10/128 chance of cabbage dropping with the herb drop table.</ref>}}
+{{DropsLine|name=Pineapple|quantity=1|rarity=10/128}}
+{{DropsLine|name=Worm batta|quantity=1|rarity=8/128}}
+{{DropsTableBottom}}
+{{Reflist|group=d}}
+
+===Other===
+{{DropsTableHead|dropversion=No riders}}
+{{DropsLine|name=Swamp toad (item)|quantity=1|rarity=20/128}}
+{{DropsLine|name=Nothing|rarity=10/128}}
+{{DropsLine|name=Tortoise shell|quantity=1-3|rarity=10/128}}
+{{DropsLine|name=Mahogany logs|quantity=1|rarity=2/128}}
+{{DropsLine|name=Teak logs|quantity=1|rarity=2/128}}
+{{DropsLine|name=Teak logs|quantity=2|rarity=1/128}}
+{{DropsTableBottom}}
+
+==Drops with riders==
+{{DropLogProject|jagex=yes}}
+
+{{Average drop value|mob=Tortoise#With riders|mobname=tortoise with riders}}
+===100%===
+{{DropsTableHead|dropversion=With riders}}
+{{DropsLine|name=Bones|quantity=1|rarity=Always}}
+{{DropsLine|name=Bones|quantity=3|rarity=Always|raritynotes=<ref group=d>Three sets of bones are dropped if killing the three gnomes spawned after killing the tortoise.</ref>}}
+{{DropsTableBottom}}
+{{Reflist|group=d}}
+
+===Armour===
+{{DropsTableHead|dropversion=With riders}}
+{{DropsLine|name=Pink boots|quantity=1|rarity=1/128}}
+{{DropsLine|name=Pink robe bottoms|quantity=1|rarity=1/128}}
+{{DropsLine|name=Pink robe top|quantity=1|rarity=1/128}}
+{{DropsTableBottom}}
+
+===Runes and ammunition===
+{{DropsTableHead|dropversion=With riders}}
+{{DropsLine|name=Earth rune|quantity=10-14|rarity=10/128}}
+{{DropsLine|name=Mithril arrow|quantity=6-11|rarity=20/128|raritynotes=<ref group=d>There is a 10/128 chance of mithril arrows dropping alone, and a 10/128 chance of mithril arrows dropping with the seed drop table.</ref>}}
+{{DropsLine|name=Nature rune|quantity=1-3|rarity=10/128}}
+{{DropsLine|name=Steel arrow|quantity=12-23|rarity=10/128}}
+{{DropsTableBottom}}
+{{Reflist|group=d}}
+
+===Herbs===
+{{HerbDropTableInfo|10/128}}
+{{DropsTableHead|dropversion=With riders}}
+{{HerbDropLines|10/128}}
+{{DropsTableBottom}}
+
+===Seeds===
+<!-- Assume fixed allotment for now, however we need to test more for other seeds -->
+{{GeneralSeedDropTableInfo|10/128|override=There is a 10/128 chance of rolling the [[general seed drop table]], with the exception of one set of cabbage seeds that are also an individual drop. Upon rolling the general seed drop table, mithril arrows are always dropped.}}
+{{DropsTableHead|dropversion=With riders}}
+{{DropsLine|name=Cabbage seed|quantity=10-19|rarity=10/128}}
+{{GeneralSeedDropLines|10/128|92}}
+{{DropsTableBottom}}
+
+===Consumables===
+{{DropsTableHead|dropversion=With riders}}
+{{DropsLine|name=Cabbage|quantity=20-59 (noted)|rarity=20/128|raritynotes=<ref group=d>There is a 10/128 chance of cabbage dropping alone, and a 10/128 chance of cabbage dropping with the herb drop table.</ref>}}
+{{DropsLine|name=Pineapple|quantity=1|rarity=10/128}}
+{{DropsLine|name=Toad crunchies|quantity=1|rarity=10/128}}
+{{DropsLine|name=Worm batta|quantity=1|rarity=4/128}}
+{{DropsLine|name=Blurberry special|quantity=1|rarity=1/128}}
+{{DropsTableBottom}}
+{{Reflist|group=d}}
+
+===Other===
+{{DropsTableHead|dropversion=With riders}}
+{{DropsLine|name=Tortoise shell|quantity=1-3|rarity=8/128}}
+{{DropsLine|name=Swamp toad (item)|quantity=1|rarity=5/128}}
+{{DropsLine|name=Mahogany logs|quantity=2|rarity=2/128}}
+{{DropsLine|name=Perfect shell|quantity=1-3|rarity=2/128|gemw=No}}
+{{DropsLine|name=Teak logs|quantity=2|rarity=2/128}}
+{{DropsLine|name=Teak logs|quantity=4|rarity=1/128}}
+{{DropsTableBottom}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes	
+|date = 25 June 2025
+|update = Summer Sweep Up: Combat
+|change = Tortoises now have a 20% [[elemental weakness]] to [[earth spells]].
+}}
+{{Subject changes
+|date = 22 January 2015
+|update = Zulrah, Bank Space & More
+|change = Battle tortoises no longer block players from walking into them.
+}} 
+{{Subject changes footer}}
+
+==Trivia==
+*The Gnome riders named the tortoise Dobbie.
+
+==See also==
+*[[Battlefield|Battlefield of Khazard]]
+*[[Terrorbird]]
+*[[Gnome Archer]]
+*[[Gnome Mage]]
+*[[Gnome Driver]]
+
+{{Battlefield}}
+[[Category:Seated NPCs]]

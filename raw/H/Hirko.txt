@@ -1,0 +1,56 @@
+{{External|rs}}
+{{Infobox NPC
+|name = Hirko
+|image = [[File:Hirko.png|x300px]]
+|release = [[31 July]] [[2006]]
+|update = Crossbows
+|members = Yes
+|race = [[Dwarf]]
+|location = [[Keldagrim]]
+|shop = [[Crossbow Shop (Keldagrim)]]
+|gender = Male
+|options = Talk-to, Trade
+|examine = A seller of crossbow parts.
+|map = {{Map|name=Hirko|x=2888|y=10202|mapID=10|r=2|mtype=square}}
+|id = 2783
+|leagueRegion = Fremennik
+}}
+[[File:Hirko chathead.png|left]]
+'''Hirko''' is a [[dwarven]] merchant that runs a market [[stall]] on the east side of [[Keldagrim]]. He is one of only three [[crossbow (weapon)|crossbow]] sellers in the game.
+
+Hirko sells a variety of items such as [[crossbow limbs]] and stocks, which can be used to make crossbows using the [[Fletching]] skill. Purchasing parts from Hirko can save time, although he does not sell the much sought after [[Rune limbs|rune]] and [[Yew stock|yew crossbow]] parts, nor does he stock [[sinew]] or [[crossbow string]]s, the final parts needed to make crossbows. However, sinew can be easily obtained in the nearby forest outside of [[Rellekka]] by killing the [[bears]] that roam the woods.
+
+==Stock==
+{{StoreTableHead|sellmultiplier=3000|buymultiplier=600|delta=20|bucket=No}}
+{{StoreLine|name=Wooden stock|stock=5|restock=100}}
+{{StoreLine|name=Oak stock|stock=5|restock=100}}
+{{StoreLine|name=Willow stock|stock=5|restock=100}}
+{{StoreLine|name=Teak stock|stock=5|restock=100}}
+{{StoreLine|name=Maple stock|stock=5|restock=100}}
+{{StoreLine|name=Mahogany stock|stock=5|restock=100}}
+{{StoreLine|name=Yew stock|stock=0|restock=100}}
+{{StoreLine|name=Bronze limbs|stock=5|restock=100}}
+{{StoreLine|name=Iron limbs|stock=5|restock=100}}
+{{StoreLine|name=Steel limbs|stock=5|restock=100}}
+{{StoreLine|name=Mithril limbs|stock=5|restock=100}}
+{{StoreLine|name=Adamantite limbs|stock=5|restock=100}}
+{{StoreLine|name=Runite limbs|stock=0|restock=100}}
+{{StoreLine|name=Bronze crossbow|stock=0|restock=100}}
+{{StoreLine|name=Iron crossbow|stock=0|restock=100}}
+{{StoreLine|name=Steel crossbow|stock=0|restock=100}}
+{{StoreLine|name=Mithril crossbow|stock=0|restock=100}}
+{{StoreLine|name=Adamant crossbow|stock=0|restock=100}}
+{{StoreLine|name=Rune crossbow|stock=0|restock=100}}
+{{StoreTableBottom}}
+
+===Dialogue===
+Hirko also sells [[bolt pouch]]es, which can be used to store up to 10000 each of four types of crossbow [[bolts]], for 1500 [[Coins]] each. This item is not available in his shop: you must speak to Hirko about crossbow ammo in order for him to offer to sell it to you.
+{{StoreTableHead|hidebuy=y|hidestock=y|hiderestock=y|hidecaption=y}}
+{{StoreLine|name=Bolt pouch|stock=inf|restock=N/A|buy=N/A|sell=1500|gemw=no}}
+{{StoreTableBottom}}
+
+==Dialogue==
+{{Hastranscript|npc}}
+
+{{Keldagrim}}
+[[Category:Dwarves]]

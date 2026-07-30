@@ -1,0 +1,120 @@
+{{Infobox Item
+|name = Confliction gauntlets
+|image = [[File:Confliction gauntlets.png]]
+|release = [[23 July]] [[2025]]
+|update = Varlamore: The Final Dawn Out Now
+|members = Yes
+|quest = No
+|tradeable = Yes
+|equipable = Yes
+|stackable = No
+|noteable = Yes
+|options = Wear, Inspect, Drop
+|examine = A finely crafted pair of gloves, infused with magic power.
+|value = 400000
+|weight = 0.226
+|exchange = Yes
+|id = 31106
+}}
+[[File:Confliction gauntlets detail.png|left|130px]]
+The '''confliction gauntlets''' are an upgraded variant of the [[tormented bracelet]] requiring level 90 [[Hitpoints]] to wear, providing best-in-slot magic attack and [[magic damage]] bonuses. They are made with level 83 [[Crafting]] and level 70 [[Smithing]] by attaching the [[Mokhaiotl cloth]], a rare untradeable drop from the [[Doom of Mokhaiotl]], to a [[tormented bracelet]] alongside 10,000 [[demon tear]]s. This process '''must''' be done at a [[bank]] and is not reversible.
+
+Compared to the [[tormented bracelet]], the gauntlets gain +10 magic attack bonus, some defensive bonuses and a +2% magic damage bonus, alongside a [[passive effect]] with one-handed magic weapons.
+
+==Combat stats==
+{{Infobox Bonuses
+|astab = 0
+|aslash = 0
+|acrush = 0
+|amagic = +20
+|arange = -4
+|dstab = +15
+|dslash = +18
+|dcrush = +7
+|dmagic = +5
+|drange = +5
+|str = 0
+|rstr = 0
+|mdmg = 7
+|prayer = 2
+|slot = hands
+|image = [[File:Confliction gauntlets equipped male.png]]
+|altimage = [[File:Confliction gauntlets equipped female.png]]
+}}
+
+==Passive effect==
+The gauntlets have a passive effect that occurs upon a missed magic attack, which causes the next magic attack of that weapon or spell against the same enemy to roll accuracy twice. When using multi-target spells (e.g. [[Blood Barrage]]), the passive effect will only roll accuracy twice against the primary target of the spell; secondary targets will roll accuracy once as normal.{{CiteNews|url=https://secure.runescape.com/m=news/varlamore-the-final-dawn-out-now?oldschool=1|title=Varlamore: The Final Dawn Out Now|newsdate=23 July 2025|quote=[The passive] [o]nly applies to the same spell and the same target - so no funny business!}} However, the passive effect does not apply at all when casting ice spells, including against the primary target.{{CiteVideo|author=Gnomonkey|title=PVM to PVP: My DMM Allstars Experience (OSRS)|url=https://youtu.be/lJexGv6dxu8?si=tgexel1EWUf2M7IY|timestamp=7:40|date=24 june 2026|site=YouTube}}{{CiteDiscord|author=Mod Ash|url=https://discord.com/channels/324132423636090880/434286997360738305/1408017881219862548|date=21 August 2025|quote=Where that's applied in a multi-target spell, it looks to me like it'll apply to ONE player, but not to the rest of the group. Interestingly, I can't actually see it being checked for the ice spells, only for the smoke, shadow & blood ones. This isn't my code, though, and I may simply be missing something.|ctxquote=@JagexAsh probably a question only you can answer lol - in pvp multi situations, does the confliction gauntlets passive effect only work on the player you're targeting or each player individually that's being affected by your ice barrage cast in the 3x3 clump}} This effect is disabled if using a [[Two-handed_slot_table|two-handed weapon]].
+
+===Successful hit chance===
+As the effect of the Confliction gauntlets is variable depending on one's base accuracy, it has virtually no effect when the player's base accuracy is 95% and above, and grows to around +30% with a base accuracy of under 10%. An approximate average of the gauntlets' effects are given by the following formula:
+
+<math>
+\text{Hit Chance} = \text{P}_{base} * (1.3275 - 0.36 \text{P}_{base})
+</math>
+
+The precise average [[Damage_per_second/Magic#Step_six:_Calculate_the_hit_chance|probability]] of landing a successful hit on an opponent can be determined by the following formula:
+
+<math>
+\text{Hit Chance} = \frac{\text{P}_{two}}{(1 + \text{P}_{two} - \text{P}_{one})}\quad 
+</math>
+
+Where <math>\text{P}_{one}</math> is the base hit chance with one accuracy roll and <math>\text{P}_{two}</math> is the hit chance with two accuracy rolls.
+
+Calculating the base hit chance probabilities with one accuracy roll can be done as normal, and with two accuracy rolls following the formulas for [[Osmumten's Fang]] (when used outside the Tombs of Amascut):
+
+<math>
+\text{Hit Chance}_{one} = \begin{cases}
+ \displaystyle 1-\frac{(d+2)}{2 (a+1)}, & \quad \text{when } a \ge d, \text{ and} \\
+ \displaystyle \frac{a}{2 (d+1)}, & \quad \text{when } a < d.
+\end{cases}
+</math>
+
+<math>
+\text{Hit Chance}_{two} = \begin{cases}
+ \displaystyle 1-\frac{(d+2) (2 d+3)}{6 (a+1)^2}, & \quad \text{when } a \ge d, \text{ and} \\
+ \displaystyle \frac{a (4 a+5)}{6 (a+1) (d+1)}, & \quad \text{when } a < d.
+\end{cases}
+</math>
+
+==Creation==
+[[File:Crafting confliction gauntlets.webm|thumb|200px|A player creating confliction gauntlets.]]
+Creating the gauntlets requires being in a bank area.
+{{Recipe
+|skill1 = Crafting
+|skill1lvl = 83
+|skill1boostable = Yes
+|skill1exp = 500
+|skill2 = Smithing
+|skill2lvl = 70
+|skill2boostable = Yes
+|skill2exp = 100
+|members = Yes
+|ticks = 0
+|mat1 = Tormented bracelet
+|mat2 = Mokhaiotl cloth
+|mat3 = Demon tear
+|mat3quantity = 10000
+|output1 = Confliction gauntlets
+}}
+
+==Used in recommended equipment==
+{{Used in recommended equipment|Confliction gauntlets}}
+
+==Transcript==
+{{Hastranscript|item}}
+
+==Gallery==
+<gallery mode="packed" heights="200" style="text-align:left">
+Eye of ayak, Avernic treads, Confliction gauntlets concept art.png|Concept art of rewards from the Doom of Mokhaiotl, by [[Mod Jerv]].
+</gallery>
+
+==Trivia==
+* The passive effect of the confliction gauntlets was initially proposed without any restrictions. However, player concerns of making the [[Tumeken's shadow]] too powerful led to changes to prevent the gauntlets from interacting with it.
+** The first change considered was for the passive to only apply for 4 ticks after a missed attack, but this was iterated upon and changed to its current effect instead, where the passive only functions with one-handed weapons.
+** This restriction has been stated to potentially be removed in the future, if a theoretical rework of the Tumeken's shadow is released.
+
+==References==
+{{Reflist}}
+
+{{Doom of Mokhaiotl}}
+{{Zenyte}}

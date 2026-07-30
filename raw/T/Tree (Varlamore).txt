@@ -1,0 +1,79 @@
+{{Infobox Scenery
+|version1 = 1
+|version2 = 2
+|version3 = 3
+|name = Tree
+|image1 = [[File:Tree (Varlamore, 1).png|x300px]]
+|image2 = [[File:Tree (Varlamore, 2).png|x300px]]
+|image3 = [[File:Tree (Varlamore).png|x300px]]
+|release1 = [[20 March]] [[2024]]
+|release2 = [[20 March]] [[2024]]
+|release3 = [[27 March]] [[2024]]
+|update1 = Varlamore: Part One
+|update2 = Varlamore: Part One
+|update3 = Easter & Varlamore Updates
+|members = Yes
+|quest = No
+|location = Varies
+|options = Chop down
+|icon = [[File:Map icon - Tree 7.png]]
+|examine = Home to many unusual creatures.
+|map = No
+|id1 = 51762
+|id2 = 51764
+|id3 = 53188
+|leagueRegion = varlamore
+}}
+
+'''Trees''' are a smaller variant of common [[tree]]s found in very large quantities in [[Varlamore]] and sparingly on several [[Sailing islands]].
+
+These trees cannot be used to obtain a [[bucket of sap]].
+
+{{Map
+|mtype:pin,1324:3338,1968:3110,1967:3102,1962:3099,1894:2992,1894:2987,3036:2644,3046:2656,3050:2657,3229:2397,3236:2405,3244:2389,3268:2345,3285:2329,3289:2333
+|mtype:rectangle,rectX:650,rectY:300,1541:3052
+|align=left
+|x=2496|y=3000
+|width=400
+|height=240
+|caption=Tree locations (only specific trees outside of the general [[Varlamore]] area are pinned)
+}}
+
+==Woodcutting info==
+{{Woodcutting info
+|name = Tree
+|level = 1
+|xp = 25
+|tool = [[Axe]]
+|time = 35.4 - 58.8 seconds
+}}
+{{DropsTableHead}}
+{{DropsLineSkill|name=Logs|quantity=1|rarity=Always|skill=Woodcutting}}
+{{DropsTableBottom}}
+
+==Mechanics==
+The 'basic' tree category also includes the [[dying tree]], [[dead tree]], [[evergreen tree]], and [[jungle tree]]. Trees in this category give logs when cut and are always downed after one section cut.
+The tree respawns between 36–60 seconds, randomly, and is not influenced by world population.{{CiteTwitter|author=Mod Ash|url=https://twitter.com/JagexAsh/status/1161764474078015490|date=14 August 2019|archiveurl=https://reldo.runescape.wiki/i/107113|archivedate=30 May 2020}}
+The chance to successfully chop is affected by the [[axe]] used and Woodcutting level, better axes and a higher woodcutting level increases the likelihood of successfully receiving a log.
+[[Kandarin headgear 1]] and above gives double logs when cutting any normal tree.
+
+===Cut chance===
+{{Skilling success chart|label=Normal tree cut chance|xlabel=Woodcutting level
+|label1=Bronze|low1=64|high1=200|req1=1|color1=saddlebrown|image1=Bronze axe.png
+|label2=Iron|low2=96|high2=300|req2=1|color2=dimgray|image2=Iron axe.png
+|label3=Steel|low3=128|high3=400|req3=6|color3=lightgray|image3=Steel axe.png
+|label4=Black|low4=144|high4=450|req4=11|color4=black|image4=Black axe.png
+|label5=Mithril|low5=160|high5=500|req5=21|color5=slateblue|image5=Mithril axe.png
+|label6=Adamant|low6=192|high6=600|req6=31|color6=seagreen|image6=Adamant axe.png
+|label7=Rune|low7=224|high7=700|req7=41|color7=steelblue|image7=Rune axe.png
+|label8=Dragon|low8=240|high8=750|req8=61|color8=firebrick|image8=Dragon axe.png
+}}
+
+==Trivia==
+*When [[Varlamore]] was [[Update:Varlamore: Part One|first released]], the dark variant of this tree was actually another type of [[Tree (tropical)#1|tree]] that could not be interacted with. In the [[Update:Easter & Varlamore Updates|following update]], these trees became the current version that could be chopped.
+
+==References==
+{{Reflist}}
+
+{{Trees}}
+[[Category:Woodcutting]]

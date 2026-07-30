@@ -1,0 +1,114 @@
+{{Infobox Item
+|version1 = Deepfin Point
+|version2 = Piscatoris
+|version3 = Port Piscarilius
+|version4 = Port Roberts
+|version5 = Port Tyras
+|version6 = Rellekka
+|version7 = Sunset Coast
+|name = Crate of fabrics
+|image1 = [[File:Crate of fabrics (Deepfin Point).png]]
+|image2 = [[File:Crate of fabrics (Piscatoris).png]]
+|image3 = [[File:Crate of fabrics (Port Piscarilius).png]]
+|image4 = [[File:Crate of fabrics (Port Roberts).png]]
+|image5 = [[File:Crate of fabrics (Port Tyras).png]]
+|image6 = [[File:Crate of fabrics (Rellekka).png]]
+|image7 = [[File:Crate of fabrics (Sunset Coast).png]]
+|release = [[19 November]] [[2025]]
+|update = Sailing is OUT TODAY!
+|members = Yes
+|quest = No
+|tradeable = No
+|equipable = Yes
+|stackable = No
+|noteable = No
+|options = Drop
+|examine1 = A cargo crate of fabrics destined for Deepfin Point.
+|examine2 = A cargo crate of fabrics destined for Piscatoris.
+|examine3 = A cargo crate of fabrics destined for Port Piscarilius.
+|examine4 = A cargo crate of fabrics destined for Port Roberts.
+|examine5 = A cargo crate of fabrics destined for Port Tyras.
+|examine6 = A cargo crate of fabrics destined for Rellekka.
+|examine7 = A cargo crate of fabrics destined for the Sunset Coast.
+|value = 0
+|alchable = No
+|weight = 1.285
+|id1 = 32534,32954
+|id2 = 32606
+|id3 = 32637
+|id4 = 32654
+|id5 = 32696
+|id6 = 32737
+|id7 = 32759
+}}
+{{Synced switch
+|version1 = [[File:Crate of fabrics (Deepfin Point) detail.png|150px|left]]
+|version2 = [[File:Crate of fabrics (Piscatoris) detail.png|150px|left]]
+|version3 = [[File:Crate of fabrics (Port Piscarilius) detail.png|150px|left]]
+|version4 = [[File:Crate of fabrics (Port Roberts) detail.png|150px|left]]
+|version5 = [[File:Crate of fabrics (Port Tyras) detail.png|150px|left]]
+|version6 = [[File:Crate of fabrics (Rellekka) detail.png|150px|left]]
+|version7 = [[File:Crate of fabrics (Sunset Coast) detail.png|150px|left]]
+}}
+A '''crate of fabrics''' is an item that may be obtained from a [[ledger table]] after taking on a [[courier task]], which must then be delivered to the corresponding destination's port by boarding their [[boat]] and sailing to said destination. Players without a crewmate to navigate their boat must store the crate in the [[cargo hold]] before they can man the helm.
+
+Multiple of a crate may be required to be delivered for a courier task, in which case players must board their boat multiple times to store the crates (as they can only carry one at a time) or have a [[crewmate]] assist them, who will automatically take a crate when the player does so. While any crewmate can carry a crate, those with Deckhandiness levels of at least 3 can carry two at once.
+
+Players cannot unequip the crate normally, nor can they teleport or leave the port area with the crate equipped. If the player leaves the area, a game message appears stating {{mes|You're leaving port with some cargo. If you do not return it, it will be confiscated by the shipwright wizard's autonomous tracking unit.|colour=#ff3045}} After 22 ticks (13.2s), the crate will be removed with an accompanying game message stating {{mes|Your cargo has been confiscated by the S.W.A.T. team.|colour=#ff0000}}
+
+
+==Combat stats==
+{{Infobox Bonuses
+|version1 = Deepfin Point
+|version2 = Piscatoris
+|version3 = Port Piscarilius
+|version4 = Port Roberts
+|version5 = Port Tyras
+|version6 = Rellekka
+|version7 = Sunset Coast
+|astab = 0
+|aslash = 0
+|acrush = 0
+|amagic = 0
+|arange = 0
+|dstab = 0
+|dslash = 0
+|dcrush = 0
+|dmagic = 0
+|drange = 0
+|str = 0
+|rstr = 0
+|mdmg = 0
+|prayer = 0
+|slot = 2h
+|speed = 4
+|attackrange = 1
+|combatstyle = Unarmed
+|image1 = [[File:Crate of fabrics (Deepfin Point) equipped male.png|185px]]
+|image2 = [[File:Crate of fabrics (Piscatoris) equipped male.png|185px]]
+|image3 = [[File:Crate of fabrics (Port Piscarilius) equipped male.png|185px]]
+|image4 = [[File:Crate of fabrics (Port Roberts) equipped male.png|185px]]
+|image5 = [[File:Crate of fabrics (Port Tyras) equipped male.png|185px]]
+|image6 = [[File:Crate of fabrics (Rellekka) equipped male.png|185px]]
+|image7 = [[File:Crate of fabrics (Sunset Coast) equipped male.png|185px]]
+|altimage1 = [[File:Crate of fabrics (Deepfin Point) equipped female.png|190px]]
+|altimage2 = [[File:Crate of fabrics (Piscatoris) equipped female.png|190px]]
+|altimage3 = [[File:Crate of fabrics (Port Piscarilius) equipped female.png|190px]]
+|altimage4 = [[File:Crate of fabrics (Port Roberts) equipped female.png|190px]]
+|altimage5 = [[File:Crate of fabrics (Port Tyras) equipped female.png|190px]]
+|altimage6 = [[File:Crate of fabrics (Rellekka) equipped female.png|190px]]
+|altimage7 = [[File:Crate of fabrics (Sunset Coast) equipped female.png|190px]]
+}}
+
+{{CombatStyles|Unarmed|speed=4|attackrange=1}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 17 December 2025
+|update = More Sailing and Interface Changes
+|change = An additional variant of the Deepfin Point crate has been added to address an issue in which players could not take on a courier task that uses the same type of crate as an accepted task. Some crates and tasks were cleared as part of this change.
+}}
+{{Subject changes footer}}
+
+{{Port tasks}}

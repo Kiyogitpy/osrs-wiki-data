@@ -1,0 +1,116 @@
+{{Switch infobox
+|text1= Aggressive
+|item1= 
+{{Infobox Monster
+|name = Tar Monster
+|image = [[File:Tar Monster.png|220px]]
+|release = [[7 September]] [[2017]]
+|update = Fossil Island
+|members = Yes
+|combat = 132
+|size = 2
+|examine = Icky sticky flicky.
+|xpbonus = 0
+|max hit = 9
+|aggressive = Yes
+|poisonous = No
+|attack style = [[Typeless]] [[Ranged]]
+|attack speed = 4
+|slayxp = 
+|hitpoints = 200
+|att = 120
+|str = 80
+|def = 70
+|mage = 1
+|range = 100
+|attbns = 0
+|strbns = 0
+|amagic = 0
+|mbns = 0
+|arange = 0
+|rngbns = 0
+|dstab = 0
+|dslash = 0
+|dcrush = 0
+|dmagic = 0
+|dlight = 0
+|dstandard = 0
+|dheavy = 0
+|poisonresistance = 0
+|venomresistance = 0
+|immunecannon = Yes
+|immunethrall = No
+|id = 7804
+|leagueRegion = Misthalin
+}}
+|text2=Passive
+|item2=
+{{Infobox NPC
+|name = Passive Tar Monster
+|image = [[File:Tar Monster.png|220px]]
+|release = [[7 September]] [[2017]]
+|update = Fossil Island
+|members = Yes
+|location = [[Tar Swamp]]
+|examine = Icky sticky flicky stunned.
+|map = {{Map|mtype=pin|x:3666,y:3792|x:3669,y:3742|x:3676,y:3744|x:3683,y:3746|x:3677,y:3767}}
+|id = 7805
+|leagueRegion = Misthalin
+}}
+|text3=Bubbles
+|item3=
+{{Infobox NPC
+|name = Tar Bubbles
+|image = [[File:Tar Bubbles.png|220px]]
+|release = [[7 September]] [[2017]]
+|update = Fossil Island
+|members = Yes
+|location = [[Tar Swamp]]
+|respawn = 50
+|examine = Bubbly.
+|map = {{Map|mtype=pin|x:3666,y:3792|x:3669,y:3742|x:3676,y:3744|x:3683,y:3746|x:3677,y:3767}}
+|id = 7801
+|leagueRegion = Misthalin
+}}
+
+}}
+
+'''Tar monsters''' reside in the [[Tar Swamp]] area of [[Fossil Island]]. They hide underneath the tar and only appear as '''tar bubbles'''. Once a player steps near, they will emerge and attack using a [[Typeless|typeless Ranged]] attack style. [[Protect from Missiles]] will nevertheless slightly reduce the maximum damage of a tar monster's attack, while higher [[Equipment Stats#Defence bonuses|Ranged defensive bonuses]] make it less likely for those attacks to hit for the maximum amount.{{CiteTwitter|author=Mod Ash|url=https://twitter.com/JagexAsh/status/1378731475475005440|date=4 April 2021|archiveurl=https://archive.ph/1Y65s|archivedate=26 March 2023|quote=Their ranged damage is reduced slightly by the Protect from Missiles prayer. And ranged defence makes them slightly less likely to hit the full possible amount.}}
+
+When attacking with a projectile, tar monsters carry out a Ranged-accuracy-vs-Ranged-defence roll against their primary target, while other players standing on the same tile skip the accuracy roll and receive a guaranteed hit.{{CiteTwitter|author=Mod Ash|url=https://twitter.com/JagexAsh/status/1137325609758187521|date=8 June 2019|archiveurl=https://reldo.runescape.wiki/i/109407|archivedate=19 May 2023|quote=They roll against your ranged defence for their main projectile, then hit everyone else on the tile without any defence roll.}} Likewise, the primary target can benefit from the damage-reducing effects of items like the [[Dinh's bulwark]] and [[elysian spirit shield]], but their passive effects do not function when employed by secondary targets.{{CiteTwitter|author=Mod Ash|url=https://twitter.com/JagexAsh/status/1057233465404518400|date=30 October 2018|archiveurl=https://reldo.runescape.wiki/i/101835|archivedate=13 May 2023|quote=The Fossil Island ones? Their primary target does respect that sort of thing, but their splash damage to nearby players does not, as far as I can tell from the code.}}
+
+Using a [[Hoop snake (item)|hoop snake]] on them will temporarily [[Stun (status)|stun]] them, turning them into a '''passive tar monster''', which makes them unaggressive to all players. This can be done both when they appear as Tar Bubbles and also when they have emerged from the tar.
+
+As Tar Monsters cannot move when they are aggressive, you are able to stand underneath a Tar Monster so that it cannot damage you.
+
+When fighting Tar Monsters, if the Tar Monster hasn't been defeated within 90 seconds, it will hide underneath the tar and then re appear with full health.
+
+==Locations==
+{{LocTableHead}}
+{{LocLine
+|name = Tar Monster
+|location = [[Tar Swamp]]
+|levels = 132
+|members = Yes
+|3666,3792|3669,3742|3676,3744|3677,3767|3683,3746
+|mtype = pin
+|leagueRegion = misthalin
+}}
+{{LocTableBottom}}
+
+==Drops==
+===100%===
+{{DropsTableHead}}
+{{DropsLine|name=Bones|quantity=1|rarity=Always}}
+{{DropsLine|name=Swamp tar|quantity=10|rarity=1/3}}
+{{DropsTableBottom}}
+
+===Fossils===
+{{DropsTableHead}}
+{{FossilDropLines|fossil=5|numulite=10}}
+{{DropsTableBottom}}
+
+==References==
+{{Reflist}}
+
+{{Fossil Island}}

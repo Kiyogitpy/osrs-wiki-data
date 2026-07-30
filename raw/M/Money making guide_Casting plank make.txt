@@ -1,0 +1,201 @@
+{{Mmgtable
+|Define variables =
+{{#vardefine:logfee|70}}
+{{#vardefine:oakfee|175}}
+{{#vardefine:teakfee|350}}
+{{#vardefine:mahoganyfee|1050}}
+{{#vardefine:camphorfee|1750}}
+{{#vardefine:ironwoodfee|3500}}
+{{#vardefine:rosewoodfee|5250}}
+
+{{#vardefine:runecost|{{#expr:{{GEP|Astral rune|2}} + {{GEP|Nature rune}} }} }}
+
+{{#vardefine:logprofit|{{#expr:{{GEP|Plank}} - {{GEP|Logs}} - {{#var:logfee}} - {{#var:runecost}} }} }}
+{{#vardefine:oakprofit|{{#expr:{{GEP|Oak plank}} - {{GEP|Oak logs}} - {{#var:oakfee}} - {{#var:runecost}} }} }}
+{{#vardefine:teakprofit|{{#expr:{{GEP|Teak plank}} - {{GEP|Teak logs}} - {{#var:teakfee}} - {{#var:runecost}} }} }}
+{{#vardefine:mahoganyprofit|{{#expr:{{GEP|Mahogany plank}} - {{GEP|Mahogany logs}} - {{#var:mahoganyfee}} - {{#var:runecost}} }} }}
+{{#vardefine:camphorprofit|{{#expr:{{GEP|Camphor plank}} - {{GEP|Camphor logs}} - {{#var:camphorfee}} - {{#var:runecost}} }} }}
+{{#vardefine:ironwoodprofit|{{#expr:{{GEP|Ironwood plank}} - {{GEP|Ironwood logs}} - {{#var:ironwoodfee}} - {{#var:runecost}} }} }}
+{{#vardefine:rosewoodprofit|{{#expr:{{GEP|Rosewood plank}} - {{GEP|Rosewood logs}} - {{#var:rosewoodfee}} - {{#var:runecost}} }} }}
+
+{{#vardefine:logprofitvoucher|{{#expr:{{GEP|Plank|2}} - {{GEP|Logs}} - {{#var:logfee}} - {{#var:runecost}} - {{GEP|Sawmill voucher}}}} }}
+{{#vardefine:oakprofitvoucher|{{#expr:{{GEP|Oak plank|2}} - {{GEP|Oak logs}} - {{#var:oakfee}} - {{#var:runecost}} - {{GEP|Sawmill voucher}}}} }}
+{{#vardefine:teakprofitvoucher|{{#expr:{{GEP|Teak plank|2}} - {{GEP|Teak logs}} - {{#var:teakfee}} - {{#var:runecost}} - {{GEP|Sawmill voucher}}}} }}
+{{#vardefine:mahoganyprofitvoucher|{{#expr:{{GEP|Mahogany plank|2}} - {{GEP|Mahogany logs}} - {{#var:mahoganyfee}} - {{#var:runecost}} - {{GEP|Sawmill voucher}}}} }}
+{{#vardefine:camphorprofitvoucher|{{#expr:{{GEP|Camphor plank|2}} - {{GEP|Camphor logs}} - {{#var:camphorfee}} - {{#var:runecost}} - {{GEP|Sawmill voucher}}}} }}
+{{#vardefine:ironwoodprofitvoucher|{{#expr:{{GEP|Ironwood plank|2}} - {{GEP|Ironwood logs}} - {{#var:ironwoodfee}} - {{#var:runecost}} - {{GEP|Sawmill voucher}}}} }}
+{{#vardefine:rosewoodprofitvoucher|{{#expr:{{GEP|Rosewood plank|2}} - {{GEP|Rosewood logs}} - {{#var:rosewoodfee}} - {{#var:runecost}} - {{GEP|Sawmill voucher}}}} }}
+
+
+{{#vardefine:bestlog|{{#switch:
+{{max|{{#var:logprofit}}|{{#var:oakprofit}}|{{#var:teakprofit}}|{{#var:mahoganyprofit}}|{{#var:camphorprofit}}|{{#var:ironwoodprofit}}|{{#var:rosewoodprofit}}|{{#var:logprofitvoucher}}|{{#var:oakprofitvoucher}}|{{#var:teakprofitvoucher}}|{{#var:mahoganyprofitvoucher}}|{{#var:camphorprofitvoucher}}|{{#var:ironwoodprofitvoucher}}|{{#var:rosewoodprofitvoucher}}}}
+|{{#var:logprofit}} = Logs
+|{{#var:oakprofit}} = Oak logs
+|{{#var:teakprofit}} = Teak logs
+|{{#var:mahoganyprofit}} = Mahogany logs
+|{{#var:camphorprofit}} = Camphor logs
+|{{#var:ironwoodprofit}} = Ironwood logs
+|{{#var:rosewoodprofit}} = Rosewood logs
+|{{#var:logprofitvoucher}} = Logs
+|{{#var:oakprofitvoucher}} = Oak logs
+|{{#var:teakprofitvoucher}} = Teak logs
+|{{#var:mahoganyprofitvoucher}} = Mahogany logs
+|{{#var:camphorprofitvoucher}} = Camphor logs
+|{{#var:ironwoodprofitvoucher}} = Ironwood logs
+|{{#var:rosewoodprofitvoucher}} = Rosewood logs
+}} }}
+
+{{#vardefine:bestpayment|{{#switch:
+{{max|{{#var:logprofit}}|{{#var:oakprofit}}|{{#var:teakprofit}}|{{#var:mahoganyprofit}}|{{#var:camphorprofit}}|{{#var:ironwoodprofit}}|{{#var:rosewoodprofit}}|{{#var:logprofitvoucher}}|{{#var:oakprofitvoucher}}|{{#var:teakprofitvoucher}}|{{#var:mahoganyprofitvoucher}}|{{#var:camphorprofitvoucher}}|{{#var:ironwoodprofitvoucher}}|{{#var:rosewoodprofitvoucher}}}}
+|{{#var:logprofit}} = {{#var:logfee}}
+|{{#var:oakprofit}} = {{#var:oakfee}}
+|{{#var:teakprofit}} = {{#var:teakfee}}
+|{{#var:mahoganyprofit}} = {{#var:mahoganyfee}}
+|{{#var:camphorprofit}} = {{#var:camphorfee}}
+|{{#var:ironwoodprofit}} = {{#var:ironwoodfee}}
+|{{#var:rosewoodprofit}} = {{#var:rosewoodfee}}
+|{{#var:logprofitvoucher}} = {{#var:logfee}}
+|{{#var:oakprofitvoucher}} = {{#var:oakfee}}
+|{{#var:teakprofitvoucher}} = {{#var:teakfee}}
+|{{#var:mahoganyprofitvoucher}} = {{#var:mahoganyfee}}
+|{{#var:camphorprofitvoucher}} = {{#var:camphorfee}}
+|{{#var:ironwoodprofitvoucher}} = {{#var:ironwoodfee}}
+|{{#var:rosewoodprofitvoucher}} = {{#var:rosewoodfee}}
+}} }}
+
+{{#vardefine:bestplank|{{#switch:
+{{max|{{#var:logprofit}}|{{#var:oakprofit}}|{{#var:teakprofit}}|{{#var:mahoganyprofit}}|{{#var:camphorprofit}}|{{#var:ironwoodprofit}}|{{#var:rosewoodprofit}}|{{#var:logprofitvoucher}}|{{#var:oakprofitvoucher}}|{{#var:teakprofitvoucher}}|{{#var:mahoganyprofitvoucher}}|{{#var:camphorprofitvoucher}}|{{#var:ironwoodprofitvoucher}}|{{#var:rosewoodprofitvoucher}}}}
+|{{#var:logprofit}} = Plank
+|{{#var:oakprofit}} = Oak plank
+|{{#var:teakprofit}} = Teak plank
+|{{#var:mahoganyprofit}} = Mahogany plank
+|{{#var:camphorprofit}} = Camphor plank
+|{{#var:ironwoodprofit}} = Ironwood plank
+|{{#var:rosewoodprofit}} = Rosewood plank
+|{{#var:logprofitvoucher}} = Plank
+|{{#var:oakprofitvoucher}} = Oak plank
+|{{#var:teakprofitvoucher}} = Teak plank
+|{{#var:mahoganyprofitvoucher}} = Mahogany plank
+|{{#var:camphorprofitvoucher}} = Camphor plank
+|{{#var:ironwoodprofitvoucher}} = Ironwood plank
+|{{#var:rosewoodprofitvoucher}} = Rosewood plank
+|#default = Plank
+}} }}
+
+|Activity = Casting [[Plank Make]]
+|Category = Skilling
+|Image = [[File:Plank Make.gif]]
+|isperkill = y
+|kph = 960
+|kph name = Casts per hour
+|Skill = {{SCP|Magic|86}}
+|Item =
+* {{Coins|2000000}}+
+* [[Staff of earth]]
+* [[Rune pouch]]
+|Quest = [[Dream Mentor]] to unlock the [[Plank Make]] [[Lunar spell]]
+|Experience1 = Magic
+|Experience1num = 90
+|Input1 = {{#var:bestlog}}
+|Input1num = 1
+|Input2 = Coins
+|Input2num = {{#var:bestpayment}}
+|Input2value = 1
+|Input3 = Nature rune
+|Input3num = 1
+|Input4 = Astral rune
+|Input4num = 2
+|Input5 = {{#ifexpr: {{GEP|Sawmill voucher}} < {{GEP|{{#var:bestplank}}}} | Sawmill voucher | }}
+|Input5num = {{#ifexpr: {{GEP|Sawmill voucher}} < {{GEP|{{#var:bestplank}}}} | 1 | }}
+|Output1 = {{#var:bestplank}}
+|Output1num = {{#ifexpr: {{GEP|Sawmill voucher}} < {{GEP|{{#var:bestplank}}}} | 2 | 1 }}
+|Other = [[Lunar Spellbook]]
+|Location = [[Grand Exchange]]
+|Members = Yes
+|SkillCategory = Magic
+|Intensity = Low
+|Details = Completing [[Dream Mentor]] unlocks the [[Plank Make]] [[Lunar spell]]. Using an [[elemental staff]] that provides [[earth rune]]s slightly increases profits. A [[rune pouch]] is not required, though it is recommended as it allows for 1 extra inventory space. Additionally, a decent stack of coins is required due to the cost of each processed log. '''The profit margins of Plank Make are relatively thin, so verify the prices of each item first (either by checking their [https://prices.runescape.wiki/osrs/ real-time prices] or by instantly buying and selling the inputs and outputs).'''  
+
+[[Sawmill vouchers]] can be also used to create two planks per cast while using only 1 log, and cost {{NoCoins|{{GEP|Sawmill voucher}}}} coins each, or 15 [[Anima-infused bark]] each from Forestry (150 bark for 10 vouchers). These vouchers are stackable and only take up one inventory slot. These will increase profits if the output plank's price is greater than {{NoCoins|{{GEP|Sawmill voucher}}}} coins.
+
+Auto-casting Plank Make and banking with an inventory of 12 logs, coins, sawmill vouchers, and a rune pouch takes a little over 47 seconds. This results in an average of 940 casts per hour and ~{{SCP|Magic|85,000|link=yes}} [[experience]] per hour.
+
+Manual casting is significantly more click-intensive, but is also significantly faster. With manual casting, a full inventory can be processed in a little under 23 seconds, allowing for around 1895 casts per hour, approximately doubling the rate of auto-casting. 
+
+The rune cost of the Plank Make spell is {{NoCoins|{{#expr:{{GEP|Astral rune|2}} + {{GEP|Nature rune}}}}}} coins when using a staff to replace earth runes. If using a charged [[tome of earth]] and [[Bryophyta's staff]] to save nature runes, the cost is {{NoCoins|{{#expr:{{GEP|Astral rune|2}} + {{GEP|Nature rune|0.93}}}}}} coins. It is not recommended to buy Bryophyta's staff specifically for this method, as it would take ~{{Formatexpr|ceil(15 * {{GEP|Bryophyta's staff (uncharged)}} / {{GEP|Nature rune}}) / {{#var:default_kph}} round 0}} hours for the staff to pay for itself in nature runes saved (assuming {{#var:default_kph}} casts per hour).
+}}
+{| class="wikitable sortable"
+! colspan="2" | Input Log
+! Log Price
+! Spell Fee
+! colspan="2" | Output Plank Type
+! Plank Sell Price
+! Profit/Log
+! Voucher Price
+! Profit w/ Voucher
+|-
+| {{plinkt|Logs}}
+| {{Coins|{{GEP|Logs}}}}
+| {{Coins|{{#var:logfee}}}}
+| {{plinkt|Plank}}
+| {{Coins|{{GEP|Plank}}}}
+| {{Coins|{{#var:logprofit}}}}
+| {{Coins|{{GEP|Sawmill voucher}}}}
+| {{Coins|{{#expr:{{GEP|Plank|2}} - {{GEP|Logs}} - {{#var:logfee}} - {{#var:runecost}} - {{GEP|Sawmill voucher}}}}}}
+|-
+| {{plinkt|Oak logs}}
+| {{Coins|{{GEP|Oak logs}}}}
+| {{Coins|{{#var:oakfee}}}}
+| {{plinkt|Oak plank}}
+| {{Coins|{{GEP|Oak plank}}}}
+| {{Coins|{{#var:oakprofit}}}}
+| {{Coins|{{GEP|Sawmill voucher}}}}
+| {{Coins|{{#expr:{{GEP|Oak plank|2}} - {{GEP|Oak logs}} - {{#var:oakfee}} - {{#var:runecost}} - {{GEP|Sawmill voucher}}}}}}
+|-
+| {{plinkt|Teak logs}}
+| {{Coins|{{GEP|Teak logs}}}}
+| {{Coins|{{#var:teakfee}}}}
+| {{plinkt|Teak plank}}
+| {{Coins|{{GEP|Teak plank}}}}
+| {{Coins|{{#var:teakprofit}}}}
+| {{Coins|{{GEP|Sawmill voucher}}}}
+| {{Coins|{{#expr:{{GEP|Teak plank|2}} - {{GEP|Teak logs}} - {{#var:teakfee}} - {{#var:runecost}} - {{GEP|Sawmill voucher}}}}}}
+|-
+| {{plinkt|Mahogany logs}}
+| {{Coins|{{GEP|Mahogany logs}}}}
+| {{Coins|{{#var:mahoganyfee}}}}
+| {{plinkt|Mahogany plank}}
+| {{Coins|{{GEP|Mahogany plank}}}}
+| {{Coins|{{#var:mahoganyprofit}}}}
+| {{Coins|{{GEP|Sawmill voucher}}}}
+| {{Coins|{{#expr:{{GEP|Mahogany plank|2}} - {{GEP|Mahogany logs}} - {{#var:mahoganyfee}} - {{#var:runecost}} - {{GEP|Sawmill voucher}}}}}}
+|-
+| {{plinkt|Camphor logs}}
+| {{Coins|{{GEP|Camphor logs}}}}
+| {{Coins|{{#var:camphorfee}}}}
+| {{plinkt|Camphor plank}}
+| {{Coins|{{GEP|Camphor plank}}}}
+| {{Coins|{{#var:camphorprofit}}}}
+| {{Coins|{{GEP|Sawmill voucher}}}}
+| {{Coins|{{#expr:{{GEP|Camphor plank|2}} - {{GEP|Camphor logs}} - {{#var:camphorfee}} - {{#var:runecost}} - {{GEP|Sawmill voucher}}}}}}
+|-
+| {{plinkt|Ironwood logs}}
+| {{Coins|{{GEP|Ironwood logs}}}}
+| {{Coins|{{#var:ironwoodfee}}}}
+| {{plinkt|Ironwood plank}}
+| {{Coins|{{GEP|Ironwood plank}}}}
+| {{Coins|{{#var:ironwoodprofit}}}}
+| {{Coins|{{GEP|Sawmill voucher}}}}
+| {{Coins|{{#expr:{{GEP|Ironwood plank|2}} - {{GEP|Ironwood logs}} - {{#var:ironwoodfee}} - {{#var:runecost}} - {{GEP|Sawmill voucher}}}}}}
+|-
+| {{plinkt|Rosewood logs}}
+| {{Coins|{{GEP|Rosewood logs}}}}
+| {{Coins|{{#var:rosewoodfee}}}}
+| {{plinkt|Rosewood plank}}
+| {{Coins|{{GEP|Rosewood plank}}}}
+| {{Coins|{{#var:rosewoodprofit}}}}
+| {{Coins|{{GEP|Sawmill voucher}}}}
+| {{Coins|{{#expr:{{GEP|Rosewood plank|2}} - {{GEP|Rosewood logs}} - {{#var:rosewoodfee}} - {{#var:runecost}} - {{GEP|Sawmill voucher}}}}}}
+|}
+
+{{Money making}}

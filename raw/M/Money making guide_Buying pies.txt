@@ -1,0 +1,58 @@
+{{Mmgtable
+|Activity = Buying pies at the [[Cooks' Guild]]
+|Image = [[File:Romily_Weaklax.png|100px]]
+|Skill =
+* {{SCP|Cooking|32}} (99 recommended for faster banking)
+|Item =
+* A way to enter the [[Cooks' Guild]] such as [[Chef's hat]], [[Cooking cape]], or [[Varrock armour 3]]
+* {{Coins|50000}} recommended
+|Intensity = Moderate
+|Other = None
+|Other Benefits = None
+|isperkill = y
+|kph = 240
+<!--
+60*60/15 = 240. Which is 15 seconds per world on average including banking time-->
+|kph name = Worlds per hour
+|Input1 = Coins
+|Input1value = 1
+|Input1num = 12*5
+|Input2 = Coins
+|Input2value = 1
+|Input2num = 15*4
+|Input3 = Coins
+|Input3value = 1
+|Input3num = 30*3
+|Input4 = Coins
+|Input4value = 1
+|Input4num = 24*2
+|Input5 = Coins
+|Input5value = 1
+|Input5num = 100
+|Output1 = Redberry pie
+|Output1num = 5
+|Output2 = Meat pie
+|Output2num = 4
+|Output3 = Apple pie
+|Output3num = 3
+|Output4 = Garden pie
+|Output4num = 2
+|Output5 = Fish pie
+|Output5num = 1
+|Location = [[Cooks' Guild]]
+|Category = Collecting
+|Members = Yes
+|Details = [[Romily Weaklax]] sells [[Redberry pie]], [[Meat pie]], [[Apple pie]], [[Garden pie]], and [[Fish pie]].  Once the stock is depleted, hop worlds and repeat. There is a bank inside the Cooks' Guild available to players with 99 cooking. Alternatively you can [[Fastest_bank_teleports|bank elsewhere]] such as Castle Wars with a [[Ring of dueling]] and return with a [[Skills necklace]].
+}}
+
+==Stock==
+{{StoreTableHead|sellmultiplier=1000|buymultiplier=550|delta=10|bucket=no}}
+{{StoreLine|name=Redberry pie|stock=5|restock=100}}
+{{StoreLine|name=Meat pie|stock=4|restock=100}}
+{{StoreLine|name=Apple pie|stock=3|restock=100}}
+{{StoreLine|name=Garden pie|stock=2|restock=100}}
+{{StoreLine|name=Fish pie|stock=1|restock=100}}
+{{StoreTableBottom}}
+
+{{Money making}}
+[[Category:MMG/Collecting]]

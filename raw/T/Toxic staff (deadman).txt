@@ -1,0 +1,129 @@
+{{Infobox Item
+|defver = 2
+|version1 = Uncharged
+|version2 = Charged
+|name1 = Toxic staff (uncharged)
+|name2 = Toxic staff (deadman)
+|image1 = [[File:Toxic staff (uncharged, deadman).png]]
+|image2 = [[File:Toxic staff (deadman).png]]
+|release = [[25 February]] [[2026]]
+|update = Cow Boss is Out Today!
+|members = Yes
+|quest = No
+|tradeable = No
+|equipable = Yes
+|stackable = No
+|noteable = No
+|options1 = Wield, Drop
+|options2 = Wield, Check, Uncharge
+|examine1 = It needs to be charged with Zulrah's scales.
+|examine2 = A ghastly weapon with evil origins, with a toxic fang attached.
+|value = 1000006
+|weight = 1.500
+|id1 = 33035
+|id2 = 33036
+}}
+{{Synced switch
+|version1 = [[File:Toxic staff (uncharged, deadman) detail.png|left|150px]]
+|version2 = [[File:Toxic staff (deadman) detail.png|left|150px]]
+}}
+The '''toxic staff of the dead (deadman)''' cosmetic variant of the [[Toxic staff of the dead]] made by taking an [[Annihilation weapon scroll]] and a toxic staff of the dead to [[Nigel]].
+
+Aside from increased stats, the toxic staff shares the same features as the regular [[staff of the dead]], with one extra benefit; players using combat spells when wielding the staff have a 25% chance of inflicting [[venom]] on their opponent. However, if the opponent is an NPC and the [[serpentine helm]] is worn in conjunction with the staff, there is a 100% chance of envenoming them. The player can also envenom opponents using the staff's melee attack.
+
+==Combat stats==
+{{Infobox Bonuses
+|version1 = Uncharged
+|version2 = Charged
+|astab = +55
+|aslash = +70
+|acrush = 0
+|amagic1 = +17
+|amagic2 = +25
+|arange = 0
+|dstab = 0
+|dslash = +3
+|dcrush = +3
+|dmagic = +17
+|drange = 0
+|str = +72
+|rstr = 0
+|mdmg = +15
+|prayer = 0
+|slot = weapon
+|speed = 4
+|attackrange = 1
+|combatstyle = Bladed Staff
+|image1 = [[File:Toxic staff (uncharged, deadman) equipped.png|150px]]
+|image2 = [[File:Toxic staff (deadman) equipped.png|150px]]
+|altimage1 = [[File:Toxic staff (uncharged, deadman) equipped female.png]]
+|altimage2 = [[File:Toxic staff (deadman) equipped female.png]]
+}}
+{{CombatStyles|Bladed Staff|speed=4|attackrange=1}}
+{{Autocasting|standard=yes|arceuus=yes|ancient=no|standard-comment=Includes [[Crumble Undead]], [[Magic Dart]], and [[Flames of Zamorak]].}}
+
+==Creation==
+{{Recipe
+|members = Yes
+|ticks = 
+|facilities = Nigel
+|mat1 = Toxic staff of the dead
+|mat2 = Annihilation weapon scroll
+|output1 = Toxic staff (deadman)
+|output1cost = No
+}}
+
+==Special attack==
+[[File:Power of Death (Deadman).gif|thumb|170px|A player using the toxic staff of the dead's special attack, ''Power of Death''.]]
+The staff has a [[special attack]], ''Power of Death'', that halves all of the opponent's [[melee]] damage, consuming 100% of the player's special attack energy. Upon activating the special attack, a message will appear in the player's chatbox: "''{{Colour|#007f00|Spirits of deceased evildoers offer you their protection.}}''"
+
+The effect lasts for one minute after using the special attack, but is immediately lost if players unequip the staff. In addition, the effect stacks with the PvP damage reduction effect of the [[Protect from Melee]] [[prayer]].
+
+==Charging==
+The staff can always be used to cast spells, however when '''charged''' the staff provides a '''+8 magic attack bonus''' and a '''chance to inflict [[venom]]''' on opponents struck by the staff or by spells cast while wielding it. Similar to [[Serpentine helm]], the staff will immediately use 10 scales when the player enters combat and will use another 10 if the player is still in combat after a minute has passed. A continuous hour of combat uses {{#expr:11000 / (18 + 20/60)}} scales, costing {{NoCoins|{{GEP|Zulrah's scales|11000}}/(18 + 20/60)|c}} per hour or {{NoCoins|{{GEP|Zulrah's scales|10}}|c}} per minute.
+
+{| class="wikitable align-right-2"
+!Resource 
+!Cost per charge
+|-
+|1 x {{plink|Zulrah's scales}}
+|{{Coins|{{GEP|Zulrah's scales}}}}
+|-
+! '''Total cost per charge'''
+| style="text-align:right;" | {{Coins|{{GEP|Zulrah's scales}}}}
+|}
+
+Fully charging the staff with 11,000 [[Zulrah's scales]] costs {{NoCoins|{{GEP|Zulrah's scales|11000}}|c}}. Players can configure the charges while the weapon is in their bank by right-clicking on Configure-Charges, as long as players have the required materials.
+
+Modifying the staff by removing the fang, or trading the staff to other players is only possible while the staff is uncharged. Players may uncharge the staff at any time to recover all unused scales.
+
+If a player dies with the staff in [[Player killing|PvP]] scenarios and it is not protected, any scales that were used to charge it will appear on the floor along with the uncharged staff.
+
+==Used in recommended equipment==
+{{Used in recommended equipment|Toxic staff of the dead}}
+
+==Comparison between other magic weapons==
+{{Magic weapons comparison}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 25 February 2026
+|update = Cow Boss is Out Today!
+|change = The item was made available.
+}}
+{{Subject changes
+|date = 21 January 2026
+|update = Holy Moleys and the Hooded Slayer Helm are Here!
+|change = The item was added to the game, but was unobtainable.
+}}
+{{Subject changes footer}}
+
+{{Upgraded equipment}}
+{{Zulrah}}
+{{Magic weapons}}
+{{God Wars Dungeon}}
+{{Deadman: Annihilation}}
+[[Category:Weapons with Special attacks]]
+[[Category:Items with charges]]
+[[Category:Upgraded equipment]]

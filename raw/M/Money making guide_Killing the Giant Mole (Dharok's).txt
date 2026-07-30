@@ -1,0 +1,169 @@
+{{Mmgtable
+|Activity = Killing the [[Giant Mole]]
+|Image = [[File:Fighting the Giant Mole.png|300px]]
+|Skill = {{SCP|Attack|70+}}, {{SCP|Strength}}, {{SCP|Defence}} recommended<br/>{{SCP|Prayer|43+}} recommended<br/>{{SCP|Hitpoints|92+}}
+|Item =
+* [[Spade]]
+* [[Dharok the Wretched's equipment]]
+* [[Falador shield 3]]+
+* [[Kandarin headgear 1]]+ or other inextinguishable [[light source]]
+* [[Dwarven rock cake]]
+|Quest = None
+|Intensity = Low
+|Other =
+* [[Falador Diary#Hard|Falador Hard Diary]] to use [[Falador shield]] mole locator (required based on this guide)
+* [[Recipe for Disaster/Freeing the Mountain Dwarf|Freeing the Mountain Dwarf]] subquest of [[Recipe for Disaster]] to use [[Dwarven rock cake]], or the [[Locator orb]] from [[Dragon Slayer II]]
+* [[Kandarin Diary#Easy|Kandarin Easy Diary]] to use [[Kandarin headgear]] light source, or [[Making Friends with My Arm]] to build [[Fire of Eternal Light]]
+* {{SCP|Smithing|High}} to repair damaged [[Barrows equipment]]
+|Experience1 = Combat
+|Experience1num = 860
+|Experience2 = Hitpoints
+|Experience2num = 286.65
+|Experience3 = Slayer
+|Experience3num = 215
+|isperkill = y
+|kph = 50
+|Input1 = Super combat potion(4)
+|Input1num = 3
+|Input1isph = y
+|Input2 = Stamina potion(4)
+|Input2num = 6
+|Input2isph = y
+|Input3 = Prayer potion(4)
+|Input3num = 9
+|Input3isph = y
+|Input4 = Dharok's armour set
+|Input4num = {{#expr:floor(166650/15)}}
+|Input4isph = y
+|Input4value = 1
+|Input4note = [[Dharok the Wretched's equipment|repair costs]]
+|Output1 = Mole claw
+|Output1num = {{#expr:1*(1)}}
+|Output2 = Mole skin
+|Output2num = {{#expr:2*(1)}}
+|Output3 = Immaculate mole skin
+|Output3num = {{#expr:1/50}}
+|Output3value = 5*({{Average drop value|Bird nest (Wyson)|raw=y}}*0.72+{{Average drop value|Bird nest (ring)|raw=y}}*0.2+{{GEP|Bird nest (empty)}}*0.08)
+|Output4 = Yew logs
+|Output4num = {{#expr:100*(10/131)}}
+|Output5 = Law rune
+|Output5num = {{#expr:15*(5/131)}}
+|Output6 = Death rune
+|Output6num = {{#expr:7*(3/131)}}
+|Output7 = Blood rune
+|Output7num = {{#expr:15*(19/131)}}
+|Output8 = Fire rune
+|Output8num = {{#expr:105*(11/131)}}
+|Output9 = Air rune
+|Output9num = {{#expr:105*(20/131)}}
+|Output10 = Iron arrow
+|Output10num = {{#expr:690*(10/131)}}
+|Output11 = Rune med helm
+|Output11num = {{#expr:1*(1/131)}}
+|Output12 = Iron ore
+|Output12num = {{#expr:100*(2/131)}}
+|Output13 = Adamant longsword
+|Output13num = {{#expr:1*(10/131)}}
+|Output14 = Mithril platebody
+|Output14num = {{#expr:1*(9/131)}}
+|Output15 = Amulet of strength
+|Output15num = {{#expr:1*(7/131)}}
+|Output16 = Mithril axe
+|Output16num = {{#expr:1*(2/131)}}
+|Output17 = Mithril battleaxe
+|Output17num = {{#expr:1*(1/131)}}
+|Output18 = Shark
+|Output18num = {{#expr:4*(4/131)}}
+|Output19 = Mithril bar
+|Output19num = {{#expr:1*(3/131)}}
+|Output20 = Oyster pearls
+|Output20num = {{#expr:1*(1/131)}}
+|Output21 = Ranarr seed
+|Output21num = {{#expr:1*(3/131)}}
+|Output22 = Rare drop table
+|Output22num = {{#expr:1*(4/131)}}
+|Output22value = {{RDTValue}}
+|Output23 = Gem drop table
+|Output23num = {{#expr:1*(6/131)}}
+|Output23value = {{GDTValue}}
+|Location = [[Falador Mole Lair]]
+|Category = Combat/Mid
+|Members = Yes
+|Details = 
+'''The profit rate assumes {{#var:kph}} kills per hour. Your actual profits may be higher or lower depending on your speed and luck.'''
+
+<!--vardefine-->
+{{#vardefine:onemoleloot|{{#expr:
+ 1*{{GEP|Mole claw}} +
+ 2*{{GEP|Mole skin}} +
+ 1/50*5*({{Average drop value|Bird nest (Wyson)|raw=y}}*0.72+{{Average drop value|Bird nest (ring)|raw=y}}*0.2+{{GEP|Bird nest (empty)}}*0.08) +
+
+ 10/128*100*{{GEP|Yew logs}} +
+ 1/128*100*{{GEP|Iron ore}} +
+ 10/128*690*{{GEP|Iron arrow}} +
+ 1/128*1*{{GEP|Rune med helm}} +
+ 5/128*1*{{GEP|Amulet of strength}} +
+ 4/128*15*{{GEP|Law rune}} +
+ 4/128*7*{{GEP|Death rune}} +
+ 17/128*15*{{GEP|Blood rune}} +
+ 10/128*1*{{GEP|Adamant longsword}} +
+ 9/128*1*{{GEP|Mithril platebody}} +
+ 7/128*1*{{GEP|Amulet of strength}} +
+ 2/128*1*{{GEP|Mithril axe}} +
+ 1/128*1*{{GEP|Mithril battleaxe}} +
+ 20/128*105*{{GEP|Air rune}} +
+ 11/128*105*{{GEP|Fire rune}} +
+ 4/128*4*{{GEP|Shark}} +
+ 3/128*1*{{GEP|Mithril bar}} +
+ 1/128*1*{{GEP|Oyster pearls}} +
+
+ 1/32 * (
+      2.0/128*45*{{GEP|Law rune}} +
+      2.0/128*45*{{GEP|Death rune}} +
+      3.0/128*67*{{GEP|Nature rune}} +
+      2.0/128*150*{{GEP|Steel arrow}} +
+      2.0/128*42*{{GEP|Rune arrow}} +
+      2.0/128*1*{{GEP|Dragonstone}} +
+      5.0/128*1*{{GEP|Runite bar}} +
+      2.0/128*100*{{GEP|Silver ore}} +
+      22.0/128*1*3000 +
+      20.0/128*1*{{GEP|Loop half of key}} +
+      19.0/128*1*{{GEP|Tooth half of key}} +
+      2.0/128*20*{{GEP|Adamant javelin}} +
+      3.0/128*1*{{GEP|Rune 2h sword}} +
+      3.0/128*1*{{GEP|Rune battleaxe}} +
+      2.0/128*1*{{GEP|Rune sq shield}} +
+      1.0/128*1*{{GEP|Rune kiteshield}} +
+      1.0/128*1*{{GEP|Dragon med helm}} +
+      15.0/128*
+        (8.0/128*1*{{GEP|Rune spear}} +
+         3.0/128*1*{{GEP|Shield left half}} +
+         4.0/128*1*{{GEP|Dragon spear}}
+        ) +
+      20.0/128*1000
+    )
+ }} }}
+<!--
+
+-->
+
+The [[Giant Mole]] is a mid-level [[boss]] commonly killed for its [[mole claw]]s and [[mole skin]]s. These can be given to [[Wyson the gardener]] in exchange for [[bird nest]]s containing rare [[seeds]] and [[jewellery]]. The Giant Mole always drops one mole claw and 1-3 (average 2) mole skins per kill, which can be exchanged one-for-one into birds nests. Bird nests are always in demand because they're the secondary [[Herblore]] ingredient to make [[Saradomin brew]]s. An experienced adventurer can get around 150 birds nest per hour by killing the Giant Mole. As birds nests are quite difficult to get through other methods, the Giant Mole is the fastest and most popular source of birds nests in ''[[Old School RuneScape]]'', making it a great mid-level boss to kill.
+
+The average loot per Giant Mole kill is {{Coins|floor({{#var:onemoleloot}})}}. Most of the loot ({{#expr:100*(1*{{GEP|Mole claw}} + 2*{{GEP|Mole skin}})/{{#var:onemoleloot}} round 1}}%) comes from the mole claws and mole skins. Giving these
+mole parts to Wyson the gardener in [[Money making guide/Exchanging mole parts|exchange for birds nests]] can be profitable.
+
+Having the [[Falador Diary#Hard|Falador Hard Diary]] tasks completed gives these two benefits:
+# Noted mole claws and mole skins drops
+# The [[Falador shield]] mole locator, which points an arrow on the minimap to the boss's location at all times.
+
+These perks are essential and will boost kill speed from 20 per hour to 50 per hour. In addition, adventurers should bring an inextinguishable [[light source]] such as the [[Kandarin headgear 1]]+, [[Bullseye lantern]] or either of its' variants. The [[Kandarin headgear]] is recommended as it is very easy to obtain. Players that have completed [[Making Friends with My Arm]] can light the [[Old fire pit]] near the entrance of the mole lair, permanently removing the need for a lightsource.
+
+== Strategy ==
+For equipment, adventurers should wear [[Dharok the Wretched's equipment]] with low [[Hitpoints]] to utilise its [[set effect]] of higher damage at lower hitpoints. A fast way to get to low hitpoints is to use the [[Dwarven rock cake]] from the [[Recipe for Disaster/Freeing the Mountain Dwarf|Freeing the Mountain Dwarf]] subquest of [[Recipe for Disaster]] or a [[Locator orb]] obtained during [[Dragon Slayer II]]. Keep in mind that when camping low hitpoints, the Giant Mole can easily kill you so the [[Protect from Melee]] prayer needs to be enabled.
+
+See the [[Giant Mole]] article for additional information.
+}}
+
+{{Money making}}
+
+[[Category:MMG/Combat]]

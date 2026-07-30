@@ -1,0 +1,277 @@
+'''Lost crates''' or '''lost shipments''' are [[ocean encounters]] found in the water while sailing. The [[Pandemonium]] quest must be completed before crates will appear in the ocean. Opening a crate awards an item and a small amount of [[Sailing]] experience.
+
+There are multiple tiers of crates with increasingly valuable loot. Each crate has a chance to spawn after reaching a minimum Sailing level; for example, at level 5, only wooden crates can spawn, but all tiers can spawn at level 99.
+
+{| class="wikitable align-center-1 align-center-3 align-center-4"
+!colspan=2 | Crate
+!Min. level
+!{{SCP|Sailing}} XP
+!Avg. value
+|-
+|[[File:Lost wooden crate.png|x40px|link=Lost wooden crate]] || [[Lost wooden crate]] || 5 || 25 || {{Coins|{{#expr:floor({{Average drop value|mob=Lost wooden crate|raw=y}})}}}}
+|-
+|[[File:Lost oak crate.png|x40px|link=Lost oak crate]] || [[Lost oak crate]] || 26 || 50 || {{Coins|{{#expr:floor({{Average drop value|mob=Lost oak crate|raw=y}})}}}}
+|-
+|[[File:Lost teak crate.png|x40px|link=Lost teak crate]] || [[Lost teak crate]] || 51 || 150 || {{Coins|{{#expr:floor({{Average drop value|mob=Lost teak crate|raw=y}})}}}}
+|-
+|[[File:Lost mahogany crate.png|x40px|link=Lost mahogany crate]] || [[Lost mahogany crate]] || 71 || 235 || {{Coins|{{#expr:floor({{Average drop value|mob=Lost mahogany crate|raw=y}})}}}}
+|-
+|[[File:Lost camphor crate.png|x40px|link=Lost camphor crate]] || [[Lost camphor crate]] || 86 || 335 || {{Coins|{{#expr:floor({{Average drop value|mob=Lost camphor crate|raw=y}})}}}}
+|-
+|[[File:Lost ironwood crate.png|x40px|link=Lost ironwood crate]] || [[Lost ironwood crate]] || 95 || 450 || {{Coins|{{#expr:floor({{Average drop value|mob=Lost ironwood crate|raw=y}})}}}}
+|}
+
+==Loot==
+There are eight types of loot, each of which has a 1/8 chance to drop from a crate.
+
+===Ammunition===
+{| class="wikitable align-center-4"
+!Crate
+!colspan=2 | Item
+!Quantity
+|-
+|[[Lost wooden crate|Wooden]]
+|{{plinkt|Steel arrow}}
+|40
+|-
+|[[Lost oak crate|Oak]]
+|{{plinkt|Mithril arrow}}
+|40
+|-
+|[[Lost teak crate|Teak]]
+|{{plinkt|Adamant arrow}}
+|40
+|-
+|[[Lost mahogany crate|Mahogany]]
+|{{plinkt|Rune arrow}}
+|30
+|-
+|[[Lost camphor crate|Camphor]]
+|{{plinkt|Amethyst arrow}}
+|25
+|-
+|[[Lost ironwood crate|Ironwood]]
+|{{plinkt|Dragon arrow}}
+|20
+|}
+
+===Construction supplies===
+{| class="wikitable align-center-4"
+!Crate
+!colspan=2 | Item
+!Quantity
+|-
+|[[Lost wooden crate|Wooden]]
+|{{plinkt|Sawmill coupon (wood plank)}}
+|20
+|-
+|[[Lost oak crate|Oak]]
+|{{plinkt|Sawmill coupon (oak plank)}}
+|12
+|-
+|[[Lost teak crate|Teak]]
+|{{plinkt|Teak plank}}
+|1
+|-
+|[[Lost mahogany crate|Mahogany]]
+|{{plinkt|Mahogany plank}}
+|1
+|-
+|[[Lost camphor crate|Camphor]]
+|{{plinkt|Camphor plank}}
+|1
+|-
+|[[Lost ironwood crate|Ironwood]]
+|{{plinkt|Ironwood plank}}
+|1
+|}
+
+===Farming goods===
+{| class="wikitable align-center-4"
+!Crate
+!colspan=2 | Item
+!Quantity
+|-
+|[[Lost wooden crate|Wooden]]
+|{{plinkt|Sweetcorn seed}}
+|6
+|-
+|[[Lost oak crate|Oak]]
+|{{plinkt|Willow seed}}
+|2
+|-
+|[[Lost teak crate|Teak]]
+|{{plinkt|Ranarr seed}}
+|2
+|-
+|[[Lost mahogany crate|Mahogany]]
+|{{plinkt|Watermelon seed}}
+|6
+|-
+|[[Lost camphor crate|Camphor]]
+|{{plinkt|Yew seed}}
+|1
+|-
+|[[Lost ironwood crate|Ironwood]]
+|{{plinkt|Spirit seed}}
+|1
+|}
+
+===Potions===
+{| class="wikitable align-center-4"
+!Crate
+!colspan=2 | Item
+!Quantity
+|-
+|[[Lost wooden crate|Wooden]]
+|{{plinkt|Strength potion(4)}}
+|1
+|-
+|[[Lost oak crate|Oak]]
+|{{plinkt|Superantipoison(2)}}
+|1
+|-
+|[[Lost teak crate|Teak]]
+|{{plinkt|Prayer potion(4)}}
+|1
+|-
+|[[Lost mahogany crate|Mahogany]]
+|{{plinkt|Stamina potion(2)}}
+|1
+|-
+|[[Lost camphor crate|Camphor]]
+|{{plinkt|Super combat potion(2)}}
+|1
+|-
+|[[Lost ironwood crate|Ironwood]]
+|{{plinkt|Prayer regeneration potion(1)}}
+|1
+|}
+
+===Treated animal hides===
+{| class="wikitable align-center-4"
+!Crate
+!colspan=2 | Item
+!Quantity
+|-
+|[[Lost wooden crate|Wooden]]
+|{{plinkt|Leather}}
+|1
+|-
+|[[Lost oak crate|Oak]]
+|{{plinkt|Snakeskin}}
+|1
+|-
+|[[Lost teak crate|Teak]]
+|{{plinkt|Green dragon leather}}
+|1
+|-
+|[[Lost mahogany crate|Mahogany]]
+|{{plinkt|Red dragon leather}}
+|1
+|-
+|[[Lost camphor crate|Camphor]]
+|{{plinkt|Black dragon leather}}
+|1
+|-
+|[[Lost ironwood crate|Ironwood]]
+|{{plinkt|Mixed hide base}}
+|1
+|}
+
+===Weapons===
+{| class="wikitable align-center-4"
+!Crate
+!colspan=2 | Item
+!Quantity
+|-
+|[[Lost wooden crate|Wooden]]
+|{{plinkt|Steel scimitar}}
+|1
+|-
+|[[Lost oak crate|Oak]]
+|{{plinkt|Black warhammer}}
+|1
+|-
+|[[Lost teak crate|Teak]]
+|{{plinkt|Adamant scimitar}}
+|1
+|-
+|[[Lost mahogany crate|Mahogany]]
+|{{plinkt|Rune dagger}}
+|1
+|-
+|[[Lost camphor crate|Camphor]]
+|{{plinkt|Rune battleaxe}}
+|1
+|-
+|[[Lost ironwood crate|Ironwood]]
+|{{plinkt|Dragon sword}}
+|1
+|}
+
+===Metals===
+{| class="wikitable align-center-4"
+!Crate
+!colspan=2 | Item
+!Quantity
+|-
+|[[Lost wooden crate|Wooden]]
+|{{plinkt|Silver bar}}
+|1
+|-
+|[[Lost oak crate|Oak]]
+|{{plinkt|Gold bar}}
+|1
+|-
+|[[Lost teak crate|Teak]]
+|{{plinkt|Mithril bar}}
+|1
+|-
+|[[Lost mahogany crate|Mahogany]]
+|{{plinkt|Adamantite bar}}
+|1
+|-
+|[[Lost camphor crate|Camphor]]
+|{{plinkt|Runite bar}}
+|1
+|-
+|[[Lost ironwood crate|Ironwood]]
+|{{plinkt|Dragon metal sheet}}
+|1
+|}
+
+===Runes===
+{| class="wikitable align-center-4"
+!Crate
+!colspan=2 | Item
+!Quantity
+|-
+|[[Lost wooden crate|Wooden]]
+|{{plinkt|Mind rune}}
+|80
+|-
+|[[Lost oak crate|Oak]]
+|{{plinkt|Law rune}}
+|10
+|-
+|[[Lost teak crate|Teak]]
+|{{plinkt|Chaos rune}}
+|100
+|-
+|[[Lost mahogany crate|Mahogany]]
+|{{plinkt|Nature rune}}
+|100
+|-
+|[[Lost camphor crate|Camphor]]
+|{{plinkt|Blood rune}}
+|85
+|-
+|[[Lost ironwood crate|Ironwood]]
+|{{plinkt|Wrath rune}}
+|20
+|}
+
+{{Ocean encounters}}
+[[Category:Sailing]]
+[[Category:Needs image]]

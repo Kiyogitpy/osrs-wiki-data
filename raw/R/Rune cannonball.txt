@@ -1,0 +1,89 @@
+{{Infobox Item
+|name = Rune cannonball
+|image = [[File:Rune cannonball.png]]
+|release = [[19 November]] [[2025]]
+|update = Sailing is OUT TODAY!
+|members = Yes
+|quest = No
+|tradeable = Yes
+|equipable = No
+|stackable = Yes
+|noteable = No
+|options = Drop
+|examine = Ammo suited for a boat's cannon.
+|value = 1400
+|weight = 0.000
+|exchange = Yes
+|id = 31914
+}}
+[[File:Rune cannonball detail.png|130px|left]]
+'''Rune cannonballs''' are [[ammunition]] used for a [[Cannon (facility)|boat cannon]] during [[boat combat]]. They can be fired from [[rune cannon]]s or stronger.
+
+Four can be made from a single [[runite bar]] with level 90 [[Smithing]], granting 50.5 experience per bar. Smithing cannonballs require the use of an [[ammo mould]], which requires partial completion of [[Dwarf Cannon]] to obtain. Alternatively, a [[double ammo mould]] (requiring [[Foundry Reputation]] to purchase via the [[Giants' Foundry]] minigame) allows players to process two bars into eight cannonballs at the same speed as a regular ammo mould processes one bar into four.
+
+Players with level 87 [[Sailing]] can further speed up smithing cannonballs by using the [[ancient furnace]] in the [[Grimstone Dungeon]], which halves the time it takes to create cannonballs from 8 ticks to 4 ticks. Combining this with a double ammo mould, players can smith cannonballs at four times the normal speed.
+
+==Comparison==
+{{Cannonball Stats}}
+
+==Creation==
+{{tabber
+|tab1=Normal ammo mould
+|tab1content=
+{{Recipe
+|skill1 = Smithing
+|skill1lvl = 90
+|skill1boostable = Yes
+|skill1exp = 50.8
+|notes = {{SCP|Quest}} Partial completion of [[Dwarf Cannon]]
+|members = Yes
+|ticks = 8
+|ticksnote = Make-X is 8, then 10 ticks
+|tools = Ammo mould
+|facilities = Furnace
+|mat1 = Runite bar
+|output1 = Rune cannonball
+|output1quantity = 4
+|output1subtxt = Ammo mould
+}}
+|tab2=Double ammo mould
+|tab2content=
+{{Recipe
+|skill1 = Smithing
+|skill1lvl = 90
+|skill1boostable = Yes
+|skill1exp = 101.6
+|notes = {{SCP|Quest}} Completion of [[Sleeping Giants]]<br/>{{SCP|Minigame}} [[Giants' Foundry]]
+|members = Yes
+|ticks = 8
+|ticksnote = Make-X is 8, then 10 ticks
+|tools = Double ammo mould
+|facilities = Furnace
+|mat1 = Runite bar
+|mat1quantity = 2
+|output1 = Rune cannonball
+|output1quantity = 8
+|output1subtxt = Double ammo mould
+}}
+}}
+
+==Products==
+{{Uses material list|Rune cannonball}}
+
+==Item sources==
+{{Drop sources|Rune cannonball}}
+
+===Shop locations===
+{{Store locations list|Rune cannonball}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 18 March 2026
+|update = Boat Combat Fixes
+|change = The [[Ranged Strength]] bonus of rune cannonballs has been increased from +113 to +201.
+}}
+{{Subject changes footer}}
+
+{{Ship combat}}
+[[Category:Ammunition]]

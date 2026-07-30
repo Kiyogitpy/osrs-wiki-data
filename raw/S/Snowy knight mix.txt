@@ -1,0 +1,195 @@
+{{Infobox Item
+|defver = 2
+|version1 = 1 dose
+|version2 = 2 dose
+|name1 = Snowy knight mix (1)
+|name2 = Snowy knight mix (2)
+|image1 = [[File:Snowy knight mix (1).png]]
+|image2 = [[File:Snowy knight mix (2).png]]
+|release = [[20 March]] [[2024]]
+|update = Varlamore: Part One
+|members = Yes
+|quest = No
+|tradeable = Yes
+|equipable = No
+|stackable = No
+|noteable = Yes
+|options = Drink, Empty, Drop
+|examine = There's a snowy knight butterfly in here.
+|value = 50
+|weight = 0.020
+|exchange = Yes
+|id1 = 29201
+|id2 = 29183
+}}
+{{Synced switch
+|version1 = [[File:Snowy knight mix (1) detail.png|100px|left]]
+|version2 = [[File:Snowy knight mix (2) detail.png|100px|left]]
+}}
+A '''snowy knight mix''' is a type of [[hunter's mix]] that players can drink to restore 8 [[Hitpoints]] per dose (16 hitpoints total). If drunk in a [[multicombat area]], up to three players who are standing within two tiles of the drinker will also be healed, provided that they have [[Accept Aid]] toggled on. 
+
+The snowy knight mix is the only [[hunter's mix]] that has a weaker per-use effect than releasing the [[Butterfly (Hunter)|moth or butterfly]] directly. The jarred [[Snowy knight (item)|snowy knight]] is a single-use item that restores 15 hitpoints in a single action, whereas the hunter mix restores a total of 16 hitpoints across two actions. 
+
+They are made by using a jarred [[Snowy knight (item)|snowy knight]] with certain meats acquired from [[hunter creatures]]; doing so requires a [[pestle and mortar]], and does not appear to have any skill requirements associated to mix them.
+
+==Creation==
+<tabber>
+Wild kebbit =
+{{Recipe
+|skill1 = 
+|skill1lvl = 
+|skill1boostable =
+|skill1exp = 0
+|members = Yes
+|ticks = 3
+|tools = Pestle and mortar
+|mat1 = Snowy knight (item)
+|mat2 = Raw wild kebbit 
+|output1 = Snowy knight mix (2)
+|output1subtxt = Wild kebbit
+}}
+|-|
+Larupia =
+{{Recipe
+|skill1 = 
+|skill1lvl = 
+|skill1boostable =
+|skill1exp = 0
+|members = Yes
+|ticks = 3
+|tools = Pestle and mortar
+|mat1 = Snowy knight (item)
+|mat2 = Raw larupia 
+|output1 = Snowy knight mix (2)
+|output1subtxt = Larupia
+}}
+|-|
+Barb-tailed kebbit =
+{{Recipe
+|skill1 = 
+|skill1lvl = 
+|skill1boostable =
+|skill1exp = 0
+|members = Yes
+|ticks = 3
+|tools = Pestle and mortar
+|mat1 = Snowy knight (item)
+|mat2 = Raw barb-tailed kebbit 
+|output1 = Snowy knight mix (2)
+|output1subtxt = Barb-tailed kebbit
+}}
+|-|
+Graahk =
+{{Recipe
+|skill1 = 
+|skill1lvl = 
+|skill1boostable =
+|skill1exp = 0
+|members = Yes
+|ticks = 3
+|tools = Pestle and mortar
+|mat1 = Snowy knight (item)
+|mat2 = Raw graahk
+|output1 = Snowy knight mix (2)
+|output1subtxt = Graahk
+}}
+|-|
+Kyatt =
+{{Recipe
+|skill1 = 
+|skill1lvl = 
+|skill1boostable =
+|skill1exp = 0
+|members = Yes
+|ticks = 3
+|tools = Pestle and mortar
+|mat1 = Snowy knight (item)
+|mat2 = Raw kyatt
+|output1 = Snowy knight mix (2)
+|output1subtxt = Kyatt
+}}
+|-|
+Pyre fox =
+{{Recipe
+|skill1 = 
+|skill1lvl = 
+|skill1boostable =
+|skill1exp = 0
+|members = Yes
+|ticks = 3
+|tools = Pestle and mortar
+|mat1 = Snowy knight (item)
+|mat2 = Raw pyre fox
+|output1 = Snowy knight mix (2)
+|output1subtxt = Pyre fox
+}}
+|-|
+Sunlight antelope =
+{{Recipe
+|skill1 = 
+|skill1lvl = 
+|skill1boostable =
+|skill1exp = 0
+|members = Yes
+|ticks = 3
+|tools = Pestle and mortar
+|mat1 = Snowy knight (item)
+|mat2 = Raw sunlight antelope
+|output1 = Snowy knight mix (2)
+|output1subtxt = Sunlight antelope
+}}
+|-|
+Dashing kebbit =
+{{Recipe
+|skill1 = 
+|skill1lvl = 
+|skill1boostable =
+|skill1exp = 0
+|members = Yes
+|ticks = 3
+|tools = Pestle and mortar
+|mat1 = Snowy knight (item)
+|mat2 = Raw dashing kebbit 
+|output1 = Snowy knight mix (2)
+|output1subtxt = Dashing kebbit
+}}
+|-|
+Moonlight antelope =
+{{Recipe
+|skill1 = 
+|skill1lvl = 
+|skill1boostable =
+|skill1exp = 0
+|members = Yes
+|ticks = 3
+|tools = Pestle and mortar
+|mat1 = Snowy knight (item)
+|mat2 = Raw moonlight antelope
+|output1 = Snowy knight mix (2)
+|output1subtxt = Moonlight antelope
+}}
+|-|
+</tabber>
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 7 January 2026
+|update = QoL Tweaks & Fixes
+|change = The snowy knight mix will no longer heal the player if they have zero [[hitpoints]].
+}}
+{{Subject changes
+|date = 3 April 2024
+|update = Varlamore Tweaks & Drop Rates
+|change = [[Group Ironmen]] can now correctly share hunter mixes and butterflies with their group.
+}}
+{{Subject changes
+|date = 21 March 2024
+|type = hotfix
+|change = The amount of hitpoints healed per dose has been decreased from 15 to 8.
+}}
+{{Subject changes footer}}
+
+{{Jars}}
+
+[[Category:Potions]]

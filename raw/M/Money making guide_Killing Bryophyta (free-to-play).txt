@@ -1,0 +1,147 @@
+{{MMGWarning|Partially takes place in the [[Wilderness]]; do not bring anything you are not willing to lose if going there. Furthermore, profit is mostly dependent on obtaining [[Bryophyta's essence]], which might take several days.}}{{Mmgtable
+|Activity = Killing [[Bryophyta]] (free-to-play)
+|Image = [[File:Bryophyta.png|350px]]
+|Skill = {{SCP|Attack|50+}}<br/>{{SCP|Strength|50+}}<br/>{{SCP|Defence|50+}}<br/>{{SCP|Prayer|43+}}<br/>{{SCP|Woodcutting|57+}}
+|Item = [[Bronze axe]] or better<br/> Full rune ([[rune chainbody]], [[rune platelegs]], [[rune kiteshield]])<br/> Cheap armour for in wilderness ([[leather chaps]], [[leather cowl]], [[black sq shield]])<br/> [[Rune scimitar]]<br/> [[Amulet of power]]<br/>[[red cape]], [[leather boots]], [[leather gloves]].
+|Quest = None
+|Other = None
+|Experience1 = Strength
+|Experience1num = ((100*60+115+2*3*10)*4) <!-- 100 mossies, 1 bryo and 2*3 growthlings per kill -->
+|Experience2 = Hitpoints
+|Experience2num = ((100*60+115+2*3*10)*1.33)
+|kph = 1.1 <!-- before Dec. 24 update:  1.8 kph (key drop rate 1/60), new key drop rate 1/100 -->
+|isperkill = y
+|Input1 = Swordfish
+|Input1num = 30 <!-- about 4 moss giants per swordfish (so 25 swordfish per key, and 5 swordfish per bryo kill) -->
+|Input2 = Strength potion(4)
+|Input2num = 2/4
+|Output1 = Big bones
+|Output1num = 1
+|Output2 = Clue scroll (beginner)
+|Output2num = 1/6 <!-- because you should do 6kc bryo trips -->
+|Output2value=2*{{Average drop value|mob=Reward casket (beginner)|raw=y}}
+|Output3 = Bryophyta's essence
+|Output3num = 1/118
+|Output4 = Rune longsword
+|Output4num = 1/19.67
+|Output5 = Rune med helm
+|Output5num = 2*(1/19.67) + 1/39.33
+|Output6 = Rune plateskirt
+|Output6num = 1/19.67
+|Output7 = Rune platelegs
+|Output7num = 1/19.67
+|Output8 = Rune sq shield
+|Output8num = 1/19.67
+|Output9 = Rune sword
+|Output9num = 2*(1/23.6)
+|Output10 = Adamant platebody
+|Output10num = 5*(1/39.33)
+|Output11 = Rune full helm
+|Output11num = 1/59
+|Output12 = Adamant kiteshield
+|Output12num = 1/118
+|Output13 = Nature rune
+|Output13num = 100*(1/14.75)
+|Output14 = Cosmic rune
+|Output14num = 100*(1/19.67)
+|Output15 = Law rune
+|Output15num = 100*(1/19.67)
+|Output16 = Chaos rune
+|Output16num = 150 * (1/19.67)
+|Output17 = Death rune
+|Output17num = 100*(1/23.6)
+|Output18 = Adamant arrow
+|Output18num = 100*(1/118)
+|Output19 = Runite bar
+|Output19num = 2*(1/19.67)
+|Output20 = Uncut ruby
+|Output20num = 5*(1/29.5)
+|Output21 = Uncut diamond
+|Output21num = 5*(1/29.5)
+|Output22 = Steel bar
+|Output22num = 25*(1/39.33)
+|Output23 = Coins
+|Output23value = 1
+|Output23num = 10000*(1/23.6) + 8000*(1/59)
+|Output24 = Strength potion(4)
+|Output24num = 15*(1/23.6)
+|Location = Bryophyta's lair, Varrock sewers, Wilderness.
+|Category = Combat/Mid
+|Members = No
+|Intensity = Moderate
+|Details =
+'''The profit rate assumes {{#var:kph}} kills per hour. Your actual profits may be higher or lower depending on your speed, luck and skill with evading pkers.'''
+}}
+{{clear|left}}
+
+==Obtaining keys==
+{| align="right"
+|{{Inventory
+|Bronze axe |Fire rune\120 |Nature rune\20 |Water rune\40
+|Earth rune\40 | | |Swordfish 
+|Swordfish |Swordfish |Swordfish |Swordfish 
+|Swordfish |Swordfish |Swordfish |Swordfish 
+|Swordfish |Swordfish |Swordfish |Swordfish 
+|Swordfish |Swordfish |Swordfish |Swordfish 
+|Swordfish |Swordfish |Swordfish |Swordfish 
+}}
+||
+{{Equipment
+|head = Adamant full helm
+|cape = Red cape
+|neck = Amulet of power
+|weapon = Rune scimitar
+|torso = Rune chainbody
+|legs = Adamant platelegs
+|shield = Adamant kiteshield
+|gloves = Leather gloves
+|boots = Fancy boots
+}}
+|}
+Bryophyta requires one [[mossy key]] to permanently gain access to her lair and subsequent keys can be used to open a chest within. These keys can be most quickly obtained by killing Bryophyta herself, as each kill has a droprate of 1/16, since keys are no longer required to access her lair after being unlocked once.<ref>{{PlainCiteNews|url=https://oldschool.runescape.wiki/w/Update:Summer_Sweep_Up:_Combat|title=Summer Sweep Up: Combat|newsdate=25 June 2025}}</ref>
+
+Alternatively, keys can be acquired in [[free-to-play]] by killing [[moss giants]] in the [[Wilderness]], as these have a 1/100 drop chance as opposed to 1/150 for all other moss giants. Bring as little risk as possible, and be prepared for [[player killers]]. An example setup is shown on the right, which includes some runes for [[High Level Alchemy]] (requires {{SCP|Magic|55}}), and [[Snare]] to evade player killers (requires {{SCP|Magic|50}}). Do not use [[Prayer]] except against player killers.
+
+The moss giants can easily be reached from [[Ferox Enclave]] using the [[canoe]] (requires {{SCP|Woodcutting|57}}) or by using the minigame teleport to last man standing. One should expect 1-3 keys and a beginner clue per trip. One should leave when a player killer starts attacking them or when one has less than 10 swordfish left. Try to walk back to [[Ferox Enclave]], or further towards [[Grand Exchange]] when [[Tele Block|teleblocked]] (and then take the canoe to Ferox Enclave).
+
+The profit calculation does not take any loot other than keys into account from these moss giants. Picking up some loot will increase profit somewhat.
+
+If a player killer is about to kill you it's best to drop the keys. They are untradeable and won't appear for other players. After you've been killed you can return and pick up the keys within 3 minutes.
+
+===Suicide method===
+Another possibility for players with high stats (70+ [[Prayer]], 80+ combat stats) is to set their [[Spawning|respawn point]] to Edgeville or Ferox Enclave, only bring a rune scimitar and bronze axe, and only pick up mossy keys. Return to Edgeville by dying to moss giants or player killers. '''Note''': If you pick up ''anything'' else (e.g. coins), you will ''not'' keep the mossy keys (they are the first thing you lose, and will be ''deleted'').
+
+You can extend your trip by using [[Protect from Melee]], and pick up more keys/a beginner clue/keep your axe by using [[protect item]].
+
+This has the added benefit that pkers don't get anything, which will not make them return for you.
+
+{{Clear}}
+
+==Killing Bryophyta==
+{| align="left"
+| {{Inventory
+|Mossy key\7 |Strength potion(4) |Swordfish |Swordfish
+|Swordfish |Swordfish |Swordfish |Swordfish 
+|Swordfish |Swordfish |Swordfish |Swordfish 
+|Swordfish |Swordfish |Swordfish |Swordfish 
+|Swordfish |Swordfish |Swordfish |Swordfish 
+|Swordfish |Swordfish |Swordfish |Swordfish 
+|Swordfish |Swordfish |Swordfish |Swordfish 
+}}
+||
+{{Equipment
+|head = Rune full helm
+|cape = Red cape
+|neck = Amulet of power
+|weapon = Rune scimitar
+|torso = Rune chainbody
+|legs = Rune plateskirt
+|shield = Rune kiteshield
+|gloves = Leather gloves
+|boots = Leather boots
+}}
+|}
+{{Main|Bryophyta#Strategy}}
+With decent combat stats, one can expect to do 4–7 Bryophyta kills per trip. Equip full [[rune armour]] or [[green d'hide armour]] and a [[rune scimitar]], and fill your inventory with swordfish (optionally, bring one [[strength potion]] and some [[anchovy pizza]]). When the [[growthling]]s appear, take a bronze axe from the [[Logs (Bryophyta)|logs]] in the lair (when required, juggle some food for inventory space). Be conservative with defensive prayers ([[Protect from Magic]]) to increase trip length, and optionally flick offensive prayers ([[Incredible Reflexes]] and/or [[Ultimate Strength]]).
+
+'''Note:''' When not using a slash weapon such as [[rune scimitar]], one requires a [[knife]] or [[bronze axe]] or similar to slash a web before accessing the lair.

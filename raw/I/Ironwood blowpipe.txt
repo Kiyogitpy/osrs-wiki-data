@@ -1,0 +1,88 @@
+{{Infobox Item
+|defver = 2
+|version1 = Empty
+|version2 = Charged
+|name1 = Ironwood blowpipe (empty)
+|name2 = Ironwood blowpipe
+|image1 = [[File:Ironwood blowpipe (empty).png]]
+|image2 = [[File:Ironwood blowpipe.png]]
+|release = [[19 November]] [[2025]]
+|update = Sailing is OUT TODAY!
+|members = Yes
+|quest = No
+|tradeable1 = Yes
+|tradeable2 = No
+|equipable = Yes
+|stackable = No
+|noteable1 = Yes
+|noteable2 = No
+|options1 = Drop
+|options2 = Wield, Check, Unload
+|examine = Breath powered dart delivering system with a hint of ironwood.
+|value = 3600
+|weight1 = 0.300
+|weight2 = 0.500
+|exchange1 = Yes
+|exchange2 = No
+|id1 = 31581
+|id2 = 31579
+}}
+{{Synced switch
+|version1 = [[File:Ironwood blowpipe (empty) detail.png|130px|left]]
+|version2 = [[File:Ironwood blowpipe detail.png|130px|left]]
+}}
+An '''ironwood blowpipe''' is a [[blowpipe]] that requires 55 [[Ranged]] to wield. Able to shoot up to [[adamant dart]]s, it is made with a [[knife]] from two [[ironwood logs]] and a [[squid beak]], requiring 72 [[Fletching]] and granting 170 experience.
+
+As with all blowpipes, the base [[attack speed]] varies; in [[player versus monster]] encounters, its attack speed is '''3''', or equal to darts. During [[player versus player]] combat, its attack speed is '''4''', or equal to a [[Shortbow (weapon)|shortbow]].
+
+Like the [[toxic blowpipe]], it must be charged with darts by using the darts on the blowpipe. Unlike the toxic blowpipe, it does '''not''' need to be charged with [[Zulrah's scales]] to use it. 
+
+{{Bug|It is currently impossible to use only a [[fletching knife]] to fletch a blowpipe. With both a regular [[knife]] and a fletching knife on the player, the fletching action does get sped up by one tick, however.}}
+
+==Combat stats==
+{{Infobox Bonuses
+|version1 = Empty
+|version2 = Charged
+|astab = 0
+|aslash = 0
+|acrush = 0
+|amagic = 0
+|arange = +16
+|dstab = 0
+|dslash = 0
+|dcrush = 0
+|dmagic = 0
+|drange = 0
+|str = 0
+|rstr = +4
+|mdmg = 0
+|prayer = 0
+|slot = 2h
+|speed = 3
+|attackrange = 5
+|combatstyle = Thrown
+|image1 = [[File:Ironwood blowpipe (empty) equipped male.png]]
+|image2 = [[File:Ironwood blowpipe equipped male.png]]
+|altimage1 = [[File:Ironwood blowpipe (empty) equipped female.png]]
+|altimage2 = [[File:Ironwood blowpipe equipped female.png]]
+}}
+
+{{CombatStyles|Thrown|speed=3|attackrange=5}}
+
+==Creation==
+{{Recipe
+|skill1 = Fletching
+|skill1lvl = 72
+|skill1boostable = Yes
+|skill1exp = 170
+|members = Yes
+|ticks = 3
+|tools = Knife
+|mat1 = Ironwood logs
+|mat1quantity = 2
+|mat2 = Squid beak
+|output1 = Ironwood blowpipe (empty)
+}}
+
+{{Ranged weapons}}
+[[Category:Blowpipes]]

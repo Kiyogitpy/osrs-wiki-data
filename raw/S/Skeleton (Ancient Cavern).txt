@@ -1,0 +1,85 @@
+{{External|rs}}
+{{Otheruses|def=no|other uses|Skeleton (disambiguation)}}
+{{Infobox Scenery
+|name = Skeleton
+|image = [[File:Skeleton (Ancient Cavern).png]]
+|release = [[3 July]] [[2007]]
+|update = Barbarian Training
+|members = Yes
+|quest = None
+|location = [[Ancient Cavern]]
+|options = Rummage
+|examine = A pile of old barbarian bones.
+|map = No
+|id = 25362
+}}
+Barbarian '''skeletons''' are interactive [[scenery]] scattered around the {{FloorNumber|uk=0}} of the [[Ancient Cavern]]. They can be searched for [[bones]], [[Ancient page|ancient pages]], and [[mangled bones]], prompting a variety of results. The skeleton will respawn after 2 minutes.
+
+== Rummaging ==
+Rummaging a skeleton will display the message {{Mes|You rummage in the sharp, slimy pile of bones in search of something useful...}}, after which one of these messages will follow:
+{| class="wikitable"
+!Message
+!Result
+!Chance
+|-
+|{{Mes|...you find something and stow it in your pack.}}
+|One of the items will be added to your inventory.
+|rowspan=2|~25.25%
+|-
+|{{Mes|...you find something, but it drops to the floor.}} (with a full inventory)
+|One of the items will be dropped on the ground.
+|-
+|{{Mes|... the bones object.}}
+|An aggressive [[Skeleton heavy]] or [[Skeleton hero]] will spawn.
+|50.00%
+|-
+|{{Mes|...but there's nothing remotely valuable.}}
+|Nothing will happen.
+|~24.75%
+|}
+
+=== Damage ===
+When the skeleton is rummaged through, players have an 8/11 chance to take damage. This damage will be equal to 4 plus a random number between 0% and 19%, inclusive, of their current Hitpoints.{{CiteTwitter|author=Mod Ash|url=https://twitter.com/JagexAsh/status/1637814925258104833|date=20 March 2023|archiveurl=https://reldo.runescape.wiki/i/100192|archivedate=20 March 2023|quote=3/11 chance of no damage. Otherwise it's 4 plus a random percentage of your HP, randomised between 0% and 19%.}} 
+
+With 99 [[Hitpoints]], rummaging can deal up to 22 damage; with 5 Hitpoints, it will only deal up to 4. As such, minimising healing between attempts will use fewer resources. If a [[skeleton heavy]] or [[skeleton hero]] spawns when searching the bones, players can simply flee, as they will disappear when the pile of bones respawns.
+
+==Locations==
+{{ObjectTableHead}}
+{{ObjectLocLine
+|name = Skeleton
+|location = [[Ancient Cavern]]
+|members = Yes
+|mapID = -1
+|plane = 0
+|x:1757,y:5353|x:1763,y:5334|x:1788,y:5338
+|mtype = pin
+|leagueRegion = Kandarin
+}}
+{{ObjectLocLine
+|name = Skeleton
+|location = [[Ancient Cavern]] during [[Dragon Slayer II]]
+|members = Yes
+|mapID = -1
+|plane = 0
+|x:1629,y:5353|x:1635,y:5334|x:1660,y:5338
+|mtype = pin
+|leagueRegion = Kandarin
+}}
+{{ObjectTableBottom}}
+
+==Drops==
+{{DropLogProject|jagex=yes}}
+{{DropsTableHead}}
+{{DropsLineReward|name=Bones|quantity=1|rarity=24/202}}
+{{DropsLineReward|name=Mangled bones|quantity=1|rarity=11/202|Raritynotes = {{CiteTwitter|author=Mod Ash|url=https://twitter.com/JagexAsh/status/1206568755146502144|date=16 December 2019|archiveurl=https://reldo.runescape.wiki/i/98085|archivedate=3 August 2020|group=d}}|gemw=No}}
+{{DropsLineReward|name=Ancient page|quantity=1|rarity=16/202|Raritynotes = <ref name="drop-notes" group="d">Each of the 26 Ancient pages have an equal likelihood of dropping.</ref>|gemw=No}}
+{{DropsLineReward|name=Nothing|quantity=|rarity=50/202|gemw=No}}
+{{DropsLineReward|name=Skeleton heavy|quantity=1|rarity=8/22|bucket=n|image=Skeleton heavy.png{{!}}31x31px}}
+{{DropsLineReward|name=Skeleton hero|quantity=1|rarity=3/22|bucket=n|image=Skeleton hero.png{{!}}31x31px}}
+{{DropsTableBottom}}
+{{Reflist|group=d}}
+
+==References==
+{{Reflist}}
+
+{{Ancient Cavern}}

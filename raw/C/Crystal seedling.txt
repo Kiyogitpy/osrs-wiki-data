@@ -1,0 +1,73 @@
+{{Infobox Item
+|version1 = Unwatered
+|version2 = Watered
+|name1 = Crystal seedling
+|name2 = Crystal seedling (w)
+|image1 = [[File:Crystal seedling.png]]
+|image2 = [[File:Crystal seedling (w).png]]
+|release = [[25 July]] [[2019]]
+|update = Song of the Elves
+|members = Yes
+|quest = No
+|tradeable = No
+|equipable = No
+|stackable = No
+|noteable = No
+|options = Drop
+|examine1 = A crystal acorn has been sown in this plant pot.
+|examine2 = A crystal acorn has been sown and watered in this plant pot.
+|value = 1
+|weight = 0.907
+|id1 = 23655
+|id2 = 23657
+}}
+{{Synced switch
+|version1 = [[File:Crystal seedling detail.png|left|120px]]
+|version2 = [[File:Crystal seedling (w) detail.png|left|120px]]
+}}
+A '''Crystal seedling''' is the result of planting a [[crystal acorn]] in a [[plant pot]] with a [[gardening trowel]], requiring 74 [[Farming]]. Once watered, a seedling can take up to 5 minutes to grow into a [[crystal sapling]].  When it has grown, players may place it in a crystal tree patch to grow a [[crystal tree]].
+
+==Farming info==
+{{Farming page|Crystal tree}}
+
+==Creation==
+===Planting===
+{{Recipe
+|skill1 = Farming
+|skill1lvl = 74
+|skill1boostable = Yes
+|skill1exp = 0
+|members = Yes
+|ticks = 0
+|tools = Gardening trowel
+|mat1 = Filled plant pot
+|mat2 = Crystal acorn
+|mat2cost = No
+|output1 = Crystal seedling
+|output1cost = No
+}}
+
+===Watering===
+{{Recipe
+|skill1 = Farming
+|skill1lvl = 74
+|skill1boostable = Yes
+|skill1exp = 0
+|members = Yes
+|ticks = 0
+|tools = Watering can
+|mat1 = Crystal seedling
+|mat1cost = No
+|output1 = Crystal seedling (w)
+|output1pic = Crystal seedling (w)
+|output1cost = No
+}}
+
+==Products==
+===Planted===
+{{Uses material list|Crystal seedling}}
+
+===Watered===
+{{Uses material list|Crystal seedling (w)}}
+
+{{Seedling}}

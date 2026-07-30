@@ -1,0 +1,180 @@
+{{External|rs|rsc}}
+{{Infobox Item
+|version1 = Unpoisoned
+|version2 = Poison
+|version3 = Poison+
+|version4 = Poison++
+|bucketname1 = (unp)
+|bucketname2 = (p)
+|bucketname3 = (p+)
+|bucketname4 = (p++)
+|name1 = Rune dagger
+|name2 = Rune dagger(p)
+|name3 = Rune dagger(p+)
+|name4 = Rune dagger(p++)
+|image1 = [[File:Rune dagger.png]]
+|image2 = [[File:Rune dagger(p).png]]
+|image3 = [[File:Rune dagger(p+).png]]
+|image4 = [[File:Rune dagger(p++).png]]
+|release1 = [[13 August]] [[2001]]
+|release2 = [[27 February]] [[2002]]
+|release3 = [[11 July]] [[2005]]
+|release4 = [[11 July]] [[2005]]
+|update1 = Wilderness system online
+|update2 = Latest RuneScape News (27 February 2002)
+|update3 = Farming
+|update4 = Farming
+|members1 = No
+|members2 = Yes
+|members3 = Yes
+|members4 = Yes
+|quest = No
+|tradeable = Yes
+|equipable = Yes
+|stackable = No
+|noteable = Yes
+|options = Wield, Drop
+|examine1 = A powerful dagger.
+|examine2 = The blade is covered with a nasty poison.
+|examine3 = The blade is covered with a nasty poison.
+|examine4 = The blade is covered with a nasty poison.
+|value = 8000
+|weight = 0.453
+|exchange = Yes
+|id1 = 1213
+|id2 = 1229
+|id3 = 5678
+|id4 = 5696
+}}
+{{Synced switch
+|version1 = [[File:Rune dagger detail.png|left|120px]]
+|version2 = [[File:Rune dagger(p) detail.png|left|120px]]
+|version3 = [[File:Rune dagger(p+) detail.png|left|120px]]
+|version4 = [[File:Rune dagger(p++) detail.png|left|120px]]
+}}
+The '''rune dagger''' is a [[dagger]] made from [[rune equipment|rune]]. Rune daggers can be made from a single [[rune bar]] at level 85 [[Smithing]]. Each rune dagger created grants 75 experience. Rune daggers are the third-strongest daggers, behind the [[dragon dagger]] and the [[abyssal dagger]]. Like most rune weapons they require 40 [[Attack]] to wield. As with most daggers, this weapon can be [[Poison#Weapon poisoning|poisoned]].
+
+==Combat stats==
+{{Infobox Bonuses
+|version1 = Unpoisoned
+|version2 = Poison
+|version3 = Poison+
+|version4 = Poison++
+|bucketname1 = (unp)
+|bucketname2 = (p)
+|bucketname3 = (p+)
+|bucketname4 = (p++)
+|astab = +25
+|aslash = +12
+|acrush = -4
+|amagic = +1
+|arange = 0
+|dstab = 0
+|dslash = 0
+|dcrush = 0
+|dmagic = +1
+|drange = 0
+|str = +24
+|rstr = 0
+|mdmg = 0
+|prayer = 0
+|slot = weapon
+|speed = 4
+|attackrange = 1
+|combatstyle = Stab Sword
+|image1 = [[File:Rune dagger equipped male.png|100px]]
+|image2 = [[File:Rune dagger(p) equipped male.png|100px]]
+|image3 = [[File:Rune dagger(p+) equipped male.png|100px]]
+|image4 = [[File:Rune dagger(p++) equipped male.png|100px]]
+|altimage1 = [[File:Rune dagger equipped female.png|100px]]
+|altimage2 = [[File:Rune dagger(p) equipped female.png|100px]]
+|altimage3 = [[File:Rune dagger(p+) equipped female.png|100px]]
+|altimage4 = [[File:Rune dagger(p++) equipped female.png|100px]]
+}}
+
+{{CombatStyles|Stab Sword|speed=4|attackrange=1}}
+
+==Creation==
+{{Switch infobox
+|text1 = Unpoisoned
+|item1 = {{Recipe
+|skill1 = Smithing
+|skill1lvl = 85
+|skill1boostable = Yes
+|skill1exp = 75
+|members = No
+|ticks = 5
+|tools = Hammer
+|facilities = Anvil
+|mat1 = Runite bar
+|output1 = Rune dagger
+}}
+|text2 = Poison
+|item2 = {{Recipe
+|members = Yes
+|ticks = 0
+|mat1 = Rune dagger
+|mat1quantity = 1
+|mat2 = Weapon poison
+|mat2quantity = 1
+|output1 = Rune dagger(p)
+|output1quantity = 1
+}}
+|text3 = Poison+
+|item3 = {{Recipe
+|members = Yes
+|ticks = 0
+|mat1 = Rune dagger
+|mat1quantity = 1
+|mat2 = Weapon poison(+)
+|mat2quantity = 1
+|output1 = Rune dagger(p+)
+|output1quantity = 1
+}}
+|text4 = Poison++
+|item4 = {{Recipe
+|members = Yes
+|ticks = 0
+|mat1 = Rune dagger
+|mat1quantity = 1
+|mat2 = Weapon poison(++)
+|mat2quantity = 1
+|output1 = Rune dagger(p++)
+|output1quantity = 1
+}}
+}}
+
+==Item sources==
+===Rune dagger===
+{{Drop sources|Rune dagger}}
+
+====Shop locations====
+{{Store locations list|Rune dagger}}
+
+===Rune dagger(p+)===
+{{Drop sources|Rune dagger(p+)}}
+
+===Rune dagger(p++)===
+{{Drop sources|Rune dagger(p++)}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 7 July 2021
+|update = Small Changes & Tweaks
+|poll =
+|change = The position of the weapon and its variants on female players has been adjusted so that they appear to be equipped properly.
+}}
+{{Subject changes
+|date = 22 August 2006
+|update = Naming conventions
+|change =
+*The extra strong poisoned variant was renamed from "Rune dagger(+)" to "Rune dagger(p+)".
+*The super strong poisoned variant was renamed from "Rune dagger(s)" to "Rune dagger(p++)".
+}}
+{{Subject changes footer}}
+
+{{Stab weapons}}
+{{Rune equipment}}
+
+[[Category:Weapons that inflict poison]]

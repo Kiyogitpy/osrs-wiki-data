@@ -1,0 +1,45 @@
+{{External|rs}}
+[[File:Music tab.png|frame|right|{{mes|Red|color=#ff0000|bg=#332B21|shadow=no}} indicates that the track has not been unlocked.<br/>{{mes|Green|color=#0dc10d|bg=#332B21|shadow=no}} indicates that the track has been unlocked.<br/>{{mes|Grey|color=#9f9f9f|bg=#332B21|shadow=no}} indicates that the track is unavailable to unlock.<br/>{{mes|Blue|color=#3ce6e6|bg=#332B21|shadow=no}} indicates that the track is currently playing.]]
+[[File:Music.png|left|The music player interface icon.]]
+
+The '''Music Player''' tab displays what [[music]] track is playing at the moment. Music tracks are unlocked as you play the game, exploring new places and content.
+
+Players can choose between Area Mode, playing a selection of songs for the current area the player is in; Shuffle Mode, playing songs randomly; or Single Mode, playing a chosen song on loop indefinitely. When in Shuffle Mode clicking the Skip Track button will stop playback and start a new randomly chosen song.
+
+By default, track titles in '''{{Colour|#1FAA00|green|#332B21}}''' have been unlocked by the player, those in '''{{Colour|#BF0000|red|#332B21}}''' have not been unlocked (and thus cannot be played) and the track title in '''{{Colour|#3CE6E6|blue|#332B21}}''' is the track currently playing. These colours can be configured in the Music Player tab of [[Settings#Music Player|Settings]]. Up to 100 unlocked music tracks can be added to each of the three playlists by right-clicking and selecting "Add to playlist <number>". Playlists can be selected and played from by selecting them from the drop down menu at the top of the music tab.
+
+There are a total of {{Globals|music tracks}} music tracks.
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 18 February 2026
+|update = 25th Anniversary Event: 25 Years, 25 Mementos!
+|change =
+* The name of the song currently playing is now highlighted in a configurable colour.
+* Mobile and Desktop clients now remember their volume settings seperately.
+}}
+{{Subject changes
+|date = 11 February 2026
+|update = Music System Improvements & Deadman Tweaks
+|change =
+* Visually reworked the music player tab, replacing all text buttons with icons.
+* Added the ability to create up to three custom playlists of music to play.
+* Added a "Skip Track" button, usable when playing in Shuffle Mode or from a playlist.
+}}
+{{Subject changes
+|date = 14 June 2023
+|update = Ruinous Powers Beta v2
+|change = The "LOOP" option has been replaced with a "Rand" option, which plays a random music track that the player has unlocked. The LOOP option has been moved to the Audio settings.
+}}
+{{Subject changes
+|date = 27 February 2014
+|update = Trident, pouches and roots
+|poll = Old School feature poll 16
+|change = The Music Loop button now remembers its setting over logout.
+}}
+{{Subject changes footer}}
+
+{{Music}}
+{{Interface}}
+[[Category:Interface]]

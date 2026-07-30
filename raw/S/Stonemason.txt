@@ -1,0 +1,35 @@
+{{External|rs}}
+{{otheruses|the construction supplies seller in Keldagrim|the construction supplies seller in Varlamore|Metla|the npc in Sophanem|Stonemason (Sophanem)}}
+{{Infobox NPC
+|name = Stonemason
+|image = [[File:Stonemason.png|110px]]
+|release = [[31 May]] [[2006]]
+|update = PLAYER-OWNED HOUSES!
+|members = Yes
+|race = [[Dwarf]]
+|location = [[Keldagrim]]
+|shop = [[Keldagrim Stonemason]]
+|gender = Male
+|options = Talk-to, Trade
+|examine = Someone has to get rid of all the stone they dug Keldagrim out of.
+|map = {{Map|name=Stonemason|x=2849|y=10185|mapID=10|r=4|mtype=square}}
+|id = 3098
+|leagueRegion = Fremennik
+}}
+[[File:Stonemason chathead.png|left]]
+The '''Stonemason''' resides in western [[Keldagrim]], south-east of the pub, and sells mineral-related [[construction]] materials in his [[Keldagrim Stonemason|store]].
+
+==Stock==
+{{StoreTableHead|sellmultiplier=1300|buymultiplier=500|delta=30|bucket=No}}
+{{StoreLine|name=Limestone brick|stock=1000|restock=100}}
+{{StoreLine|name=Marble block|stock=20|restock=100}}
+{{StoreLine|name=Gold leaf|stock=20|restock=100}}
+{{StoreLine|name=Magic stone|stock=10|restock=100}}
+{{StoreLine|name=Condensed gold|stock=10|restock=100}}
+{{StoreTableBottom}}
+
+==Dialogue==
+{{hastranscript|NPC}}
+
+{{Keldagrim}}
+[[Category:Dwarves]]

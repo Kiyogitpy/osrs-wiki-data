@@ -1,0 +1,54 @@
+{{Otheruses|Herblore secondary|cooked yellowfin|yellowfin}}
+{{Infobox Item
+|name = Yellow fin
+|image = [[File:Yellow fin.png]]
+|release = [[19 November]] [[2025]]
+|update = Sailing is OUT TODAY!
+|members = Yes
+|quest = No
+|tradeable = Yes
+|equipable = No
+|stackable = Yes
+|noteable = Yes
+|options = Drop
+|examine = High fin!
+|value = 500
+|weight = 0.000
+|exchange = Yes
+|id = 32360
+}}
+[[File:Yellow fin detail.png|130px|left]]
+A '''yellow fin''' is a [[Herblore secondaries|Herblore secondary]] used to make [[extreme energy potion]]s, requiring one fin per dose. It can be obtained by using a knife on a [[raw yellowfin]] from [[deep sea trawling]], yielding three yellow fins per yellowfin upon success, whose chance scales with the player's [[Cooking]] level.
+
+If cutting on a [[chum facility]], players will receive yellow fins equal to three times the number of yellowfin cut on that tick, assuming a successful cut. For example, a [[chum spreader]] can cut 4 yellowfin per tick, yielding a potential 12 yellow fins per tick.
+
+==Creation==
+{{Recipe
+|members = Yes
+|ticks = 3 
+|ticksnote = When done automatically. Processing similar to Aerial Fishing is not possible
+|tools = Knife
+|mat1 = Raw yellowfin
+|output1 = Yellow fin
+|output1quantity=3
+|output2 = Fine fish offcuts
+|output2quantity = 1
+|skill1 = cooking
+|skill1lvl = 1
+|skill1exp = 2
+}}
+
+===Cut chance===
+{{DropLogProject|jagex=yes|success=yes}}
+{{Skilling success chart|label=Yellow fin success rate
+|label1=Yellow fin|low1=50|high1=255|req1=1|color1=green|image1=Yellow fin.png
+}}
+
+==Money making==
+{{Mmgsection|Cutting raw yellowfin}}
+
+==Products==
+{{Uses material list|Yellow fin}}
+
+{{Herblore secondaries}}
+{{Deep sea fishing}}

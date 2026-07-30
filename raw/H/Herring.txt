@@ -1,0 +1,104 @@
+{{External|rs|rsc}}
+{{Otheruses|cooked herring|the raw version|Raw herring}}
+{{Infobox Item
+|name = Herring
+|image = [[File:Herring.png]]
+|release = [[11 June]] [[2001]]
+|update = New fishing skill and more cooking
+|members = No
+|quest = No
+|tradeable = Yes
+|equipable = No
+|stackable = No
+|noteable = Yes
+|edible = Yes
+|options = Eat, Drop
+|examine = Some nicely cooked herring.
+|value = 10
+|weight = 0.500
+|respawn = 100
+|exchange = Yes
+|id = 347
+}}
+[[File:Herring detail.png|left|100px]]
+'''Herring''' is a type of [[fish]] that restores 5 [[Hitpoints]] when eaten. It can be obtained by cooking [[raw herring]] on a [[fire]] or [[cooking range]], requiring level 5 [[Cooking]] and granting 50 [[experience]] when successful. When cooking there is a chance to fail, resulting in a [[Burnt fish (herring)|burnt herring]]. The [[burn rate]] decreases as the player's Cooking level increases. Herring is one of a number of foods with a reduced burn rate while using the [[Cooking range (Lumbridge Castle)|Lumbridge Castle range]] with [[Cook's Assistant]] completed. It will stop burning entirely at Cooking level 41, or 38 when using the Lumbridge range.
+
+==Creation==
+===Regular===
+{{Recipe
+|skill1 = Cooking
+|skill1lvl = 5
+|skill1boostable = Yes
+|skill1exp = 50
+|members = No
+|ticks = 4
+|facilities = Cooking range
+|mat1 = Raw herring
+|output1 = Herring
+}}
+===Red herring===
+{{Recipe
+|ticks = 2
+|members = Yes
+|mat1 = Red herring
+|mat1cost = No
+|output1 = Herring
+|output2 = Sticky red goop
+|output2cost = No
+}}
+
+===Cooking chance===
+{{Skilling success chart|label=Herring cooking chance
+|label1=Fire or Range|low1=108|high1=472|req1=5|color1=gray|image1=Herring.png
+|label2=Lumbridge range|low2=118|high2=492|req2=5|color2=green|image2=Lumbridge Teleport.png
+|label3=Hosidius +5%|low3=120|high3=484|req3=5|color3=red|image3=Herring.png
+|label4=Hosidius +10%|low4=133|high4=497|req4=79|color4=blue|image4=Herring.png
+}}
+
+==Item sources==
+{{Drop sources|Herring}}
+
+===Spawns===
+{{ItemSpawnTableHead}}
+{{ItemSpawnLine|name=Herring|location=[[Yanille Agility Dungeon]]|members=Yes|mapID=27
+|2563,9511|leagueRegion=kandarin}}
+{{ItemSpawnTableBottom}}
+
+===Shop locations===
+{{Store locations list|Herring}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 29 May 2025
+|update = Yama CAs & More!
+|change = Herring has been exempted from the [[Grand Exchange#Convenience fee and item sink|Grand Exchange convenience fee]].
+}}
+{{Subject changes
+|date = 20 September 2018
+|update = Deadman Experience Cap Increase and Quality of Life Changes
+|poll =
+|change = The [[value]] was changed from 15 to 10.
+}}
+{{Subject changes footer}}
+
+==Trivia==
+*One of ''Old School RuneScape''{{'}}s Monty Python references is revealed if players use a herring (cooked or raw) with almost any tree in ''Gielinor''. The chatbox will state {{mes|''This is not the mightiest tree in the forest''}}, in reference to one of the lines in ''{{WP|Monty Python and the Holy Grail}}''.
+**If used with a [[Redwood tree (Farming)|redwood tree]] that has fully grown in the [[Farming Guild]], the chatbox will state {{mes|''This is not the mightiest tree in the forest; it is fairly mighty though.''}}
+**If used with the [[Grand Tree]], the chatbox will state {{mes|''It can't be done!''}} in reference to another line in the movie.
+**If used with the [[blisterwood tree]], the chatbox will state {{mes|''This is indeed a mighty tree. But alas, it is not the mightiest tree in the forest.''}}
+**The [[Bloodwood tree]] has no herring messages.
+**The [[Christmas Tree]] has no herring messages.
+***During the [[2020 Christmas event]], the message was indeterminable. The chatbox may state: ''I can't reach that!'' or have no message at all where the player may step towards the tree and step back again.
+***During the [[2021 Christmas event]], the chatbox states: ''Nothing interesting happens.''
+**Several other [[Woodcutting|ungatherable]] trees do not have any herring messages:
+***[[Evergreen (2021 Halloween event)|Evergreen tree]] from the [[2021 Halloween event]]
+***[[Evergreen tree (Mac)|Mac's evergreen]]
+***[[Strong Yew]]
+***[[Tree (Draynor guard)]]
+***[[Tree (tropical)]]
+***[[Spirit tree]] (Includes fully grown spirit trees)
+***[[Darkwood tree]]
+
+{{Fish}}
+[[Category:Items exempt from Grand Exchange tax]]

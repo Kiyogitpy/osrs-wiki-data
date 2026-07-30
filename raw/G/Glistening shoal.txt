@@ -1,0 +1,59 @@
+{{Infobox Scenery
+|name = Glistening shoal
+|image = [[File:Glistening shoal.png|290px]]
+|release = [[19 November]] [[2025]]
+|update = Sailing is OUT TODAY!
+|members = Yes
+|location = Varies
+|options = Rod-fish
+|examine = A mixed shoal of glistening fish.
+|map = No
+|id = 59741
+|leagueRegion = No
+}}
+'''Glistening shoals''' are a type of mixed shoal requiring level 76 [[Fishing]] to fish from, which have a 10% chance to spawn in place of a [[yellowfin shoal]] or [[halibut shoal]] whilst [[deep sea trawling]]. Like the aforementioned shoals, glistening shoals swim at shallow and moderate depths, and as such must be caught with a [[linen trawling net]] or greater to consistently catch them.
+
+Glistening shoals will appear once a shoal begins moving again, and will last for two stops before reverting back to the original shoal. Their movements and stop timer are also identical to the original shoal.
+
+Glistening shoals have better chances for a successful catch, and will also yield [[raw bluefin]] and [[Raw marlin|marlin]] in addition to [[raw yellowfin]] and [[Raw halibut|halibut]].
+[[File:Glistening shoal fish.png|thumb|left|250px|A glistening shoal can be spotted by the sight of bluefin swimming around.]]
+
+==Fishing info==
+
+===Catch chance===
+A roll for a successful catch is performed every 3 ticks (1.8s), indicated by the small amount of [[Sailing]] experience granted whenever this occurs. This can be increased to every 2 ticks (1.2s) by clicking the trawling net every tick. For [[crewmates]], a roll is performed every 5 ticks (3s), giving a flat 4% chance of a successful catch.
+
+If rod fishing, a roll is performed every 5 ticks (3s) - the same as regular fishing.
+
+{{DropLogProject|jagex=yes|success=yes}}
+{{Skilling success chart|label=Glistening shoal catch chance|showbefore=no|xlabel=Fishing Level
+|label1=Trawling net|low1=8|high1=32|req1=76|color1=cyan|image1=Linen trawling net icon.png
+|label2=Fishing rod|low2=3|high2=27|req2=76|color2=saddlebrown|image2=Fishing rod.png
+}}
+
+===Fish distribution===
+{{DropLogProject|jagex=yes}}
+
+Upon a successful roll for a catch from a glistening shoal, the game will roll a 1/2,000 chance for the rare fish table, then perform another roll to determine the type of fish the player will receive.
+
+Below lists the effective drop rates upon a successful catch.
+
+{{DropsTableHead}}
+{{DropsLineSkill|name=Raw yellowfin|quantity=1-7|rarity=45/100|skill=Fishing|level=76}}
+{{DropsLineSkill|name=Raw halibut|quantity=1-7|rarity=40/100|skill=Fishing|level=76}}
+{{DropsLineSkill|name=Raw bluefin|quantity=1-7|rarity=10/100|skill=Fishing|level=76}}
+{{DropsLineSkill|name=Raw marlin|quantity=1-7|rarity=5/100|skill=Fishing|level=76}}
+{{DropsLineSkill|name=Orangefin|quantity=1|rarity=45/200000|skill=Fishing|level=76|gemw=no}}
+{{DropsLineSkill|name=Huge halibut|quantity=1|rarity=40/200000|skill=Fishing|level=76|gemw=no}}
+{{DropsLineSkill|name=Purplefin|quantity=1|rarity=10/200000|skill=Fishing|level=76|gemw=no}}
+{{DropsLineSkill|name=Swift marlin|quantity=1|rarity=5/200000|skill=Fishing|level=76|gemw=no}}
+{{DropsTableBottom}}
+
+===Other items===
+Upon a successful roll for a catch from a glistening shoal, the game will also roll for the angler's paint for a better chance than normal shoals.
+
+{{DropsTableHead}}
+{{DropsLineSkill|name=Angler's paint|quantity=1|rarity=1/16200|raritynotes=<ref group=d>Only when using trawling nets.</ref>|skill=Fishing|level=76}}
+{{DropsTableBottom}}
+
+{{Deep sea fishing}}

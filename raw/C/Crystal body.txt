@@ -1,0 +1,258 @@
+{{External|rs}}
+{{otheruses|the crystal body}}
+{{Infobox Item
+|version1 = Active
+|version2 = Inactive
+|name1 = Crystal body
+|name2 = Crystal body (inactive)
+|image1 = [[File:Crystal body.png]]
+|image2 = [[File:Crystal body (inactive).png]]
+|release = [[25 July]] [[2019]]
+|update = Song of the Elves
+|members = Yes
+|quest = No
+|tradeable = No
+|equipable = Yes
+|stackable = No
+|noteable = No
+|options1 = Wear, Check, Revert, Drop
+|options2 = Wear, Revert, Drop
+|wornoptions1 = Check
+|wornoptions2 = None
+|examine = Sturdier than it looks.
+|value = 1500000
+|alchable = No
+|weight = 2.000
+|id1 = 23975
+|id2 = 23977
+|leagueRegion = Tirannwn
+}}
+{{Synced switch
+|version1=[[File:Crystal body detail.png|left|180px]]
+|version2=[[File:Crystal body (inactive) detail.png|left|180px]]
+}}
+A '''crystal body''' is a piece of [[crystal armour]] requiring 70 [[Defence]] and 50 [[Agility]] to equip. When equipped, a 7.5% damage bonus and 15% accuracy bonus is applied to the [[crystal bow]] or [[Bow of Faerdhinen]] when either is equipped. This bonus stacks additively with the [[crystal legs]] and [[crystal helm]]'s bonuses, for a total of 15% damage and 30% accuracy. The bonus also stacks with the [[slayer helmet (i)]] and is useful for bosses similar to the [[Abyssal Sire]]. 
+
+Players can create a crystal body via a [[singing bowl]] by combining 150 [[crystal shard]]s and three [[crystal armour seed]]s. Doing so requires level 74 [[Smithing]] and [[Crafting]] to [[crystal singing|sing]] the crystal (the levels can be [[Temporary skill boost|boosted]]), and grants 7,500 experience in both skills. Players can configure the charges while the crystal body is in their bank by right-clicking on Configure-Charges, as long as players have the required materials. If the player does not meet the Smithing and Crafting requirements, they can have [[Conwenna]] or [[Reese]] sing the crystal for them for an extra 60 crystal shards, for a total of 210.
+
+The body's colours may also be changed to other colours of the [[Elven Clans]] by buying crystals from [[Lliann's Wares]] in [[Prifddinas]], which cost 500,000 coins each. It can also be reverted to its original colour by using the [[crystal of Meilyr]] on any variant of the body.
+
+If lost to another player in a dangerous PVP death, the crystal body will revert to 3 crystal armour seeds, which will then be dropped for the killer. All crystal shards will be lost should this happen. If the crystal body is protected on death, the body will be kept, and will not lose any charges- similar to a blowpipe or trident.
+	
+When combined with an [[slayer helmet (i)|imbued slayer helmet]], the damage bonus from crystal armour pieces is multiplied by the 15% ranged damage boost from the helmet. Assuming players are wearing both the crystal body and legs, this results in a damage bonus of approximately 29.375%.
+
+==Combat stats==
+{{Infobox Bonuses
+|version1 = Active
+|version2 = Inactive
+|astab = 0
+|aslash = 0
+|acrush = 0
+|amagic1 = -18
+|amagic2 = 0
+|arange1 = +31
+|arange2 = 0
+|dstab1 = +46
+|dstab2 = 0
+|dslash1 = +38
+|dslash2 = 0
+|dcrush1 = +48
+|dcrush2 = 0
+|dmagic1 = +44
+|dmagic2 = 0
+|drange1 = +68
+|drange2 = 0
+|str = 0
+|rstr = 0
+|mdmg = 0
+|prayer1 = +3
+|prayer2 = 0
+|slot = body
+|image1 = [[File:Crystal body equipped male.png|135px]]
+|image2 = [[File:Crystal body (inactive) equipped male.png|135px]]
+|altimage1 = [[File:Crystal body equipped female.png|120px]]
+|altimage2 = [[File:Crystal body (inactive) equipped female.png|120px]]
+}}
+
+==Creation==
+===Armour seed===
+{{#vardefine:crystalshardvalue|{{#ifexpr:{{#vardefineecho:seedvalue|{{GEP|Enhanced crystal teleport seed}} / 150}} > {{#vardefineecho:divinesupercombatvalue|({{GEP|Divine super combat potion(4)}} - {{GEP|Super combat potion(4)}}) / 0.4}} | {{#var:seedvalue}} | {{#var:divinesupercombatvalue}}}}}}
+{{Recipe
+|skill1 = Smithing
+|skill1lvl = 74
+|skill1boostable = Yes
+|skill1exp = 7,500
+|skill2 = Crafting
+|skill2lvl = 74
+|skill2boostable = Yes
+|skill2exp = 7,500
+|members = Yes
+|ticks = 5
+|ticksnote = Takes 5 ticks to create an entire inventory
+|facilities = Singing bowl
+|mat1 = Crystal armour seed
+|mat1quantity = 3
+|mat2 = Crystal shard
+|mat2quantity = 150
+|mat2cost = {{#var:crystalshardvalue}}
+|mat2itemnote = Value based on {{#ifexpr:{{#var:seedvalue}} > {{#var:divinesupercombatvalue}} | the cost of obtaining by exchanging [[enhanced crystal teleport seed]]s with [[Amrod]] | the potential profit of using the crystal shards to create [[divine super combat potion]]s}}
+|output1 = Crystal body
+|output1cost = No
+|output1subtxt = Creation
+}}
+
+===Recolour===
+{{Tabber
+|tab1 = Amlodd
+|tab1content = {{Recipe
+|members = Yes
+|ticks = 0
+|mat1 = Crystal body (Amlodd)
+|mat1cost = No
+|mat2 = Crystal of meilyr
+|mat2cost = 500,000
+|output1 = Crystal body
+|output1cost = No
+|output1subtxt = Recolour (Amlodd)
+}}
+|tab2 = Cadarn
+|tab2content = {{Recipe
+|members = Yes
+|ticks = 0
+|mat1 = Crystal body (Cadarn)
+|mat1cost = No
+|mat2 = Crystal of meilyr
+|mat2cost = 500,000
+|output1 = Crystal body
+|output1cost = No
+|output1subtxt = Recolour (Cadarn)
+}}
+|tab3 = Crwys
+|tab3content = {{Recipe
+|members = Yes
+|ticks = 0
+|mat1 = Crystal body (Crwys)
+|mat1cost = No
+|mat2 = Crystal of meilyr
+|mat2cost = 500,000
+|output1 = Crystal body
+|output1cost = No
+|output1subtxt = Recolour (Crwys)
+}}
+|tab4 = Hefin
+|tab4content = {{Recipe
+|members = Yes
+|ticks = 0
+|mat1 = Crystal body (Hefin)
+|mat1cost = No
+|mat2 = Crystal of meilyr
+|mat2cost = 500,000
+|output1 = Crystal body
+|output1cost = No
+|output1subtxt = Recolour (Hefin)
+}}
+|tab5 = Iorwerth
+|tab5content = {{Recipe
+|members = Yes
+|ticks = 0
+|mat1 = Crystal body (Iorwerth)
+|mat1cost = No
+|mat2 = Crystal of meilyr
+|mat2cost = 500,000
+|output1 = Crystal body
+|output1cost = No
+|output1subtxt = Recolour (Iorwerth)
+}}
+|tab6 = Ithell
+|tab6content = {{Recipe
+|members = Yes
+|ticks = 0
+|mat1 = Crystal body (Ithell)
+|mat1cost = No
+|mat2 = Crystal of meilyr
+|mat2cost = 500,000
+|output1 = Crystal body
+|output1cost = No
+|output1subtxt = Recolour (Ithell)
+}}
+|tab7 = Trahaearn
+|tab7content = {{Recipe
+|members = Yes
+|ticks = 0
+|mat1 = Crystal body (Trahaearn)
+|mat1cost = No
+|mat2 = Crystal of meilyr
+|mat2cost = 500,000
+|output1 = Crystal body
+|output1cost = No
+|output1subtxt = Recolour (Trahaearn)
+}}
+}}
+
+==Degradation==
+When created, the crystal body starts off at 2,500 charges and degrades like all [[crystal equipment]], with one charge being depleted for each successful hit that is received from combat (protection prayers can prevent the loss of a charge); once the body's charges have been fully depleted, it will no longer have its set effect and stat bonuses until more charges are added to it. The damage from poison or venom will not deplete charges. Wearing an [[elven signet]] while using crystal equipment will provide a 10% chance to not consume charges.
+
+In order to add charges to the crystal body, [[crystal shard]]s must be used on it (this can be done before it is inactive as well), with each shard granting 100 charges, up to a maximum of 20,000. Dismantling a crystal body will return the crystal armour seeds to the player and doing so will lose all crystal shard charges that were previously loaded.
+
+==Products==
+{{Uses material list|Crystal body}}
+
+==Used in recommended equipment==
+{{Used in recommended equipment|Crystal body}}
+
+==Gallery==
+{{Tabber
+|tab1 = Active
+|tab1content = 
+<gallery heights="250" style="text-align:left">
+Crystal armour equipped male.png|The full crystal armour set on body type A.
+Crystal armour equipped female.png|The full crystal armour set on body type B.
+</gallery>
+|tab2 = Inactive
+|tab2content = 
+<gallery heights="250" style="text-align:left">
+Crystal armour (inactive) equipped male.png|The inactive crystal armour set on body type A.
+Crystal armour (inactive) equipped female.png|The inactive crystal armour set on body type B.
+</gallery>
+}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 5 March 2025
+|update = Game Jam: Charges QoL
+|change = The Crystal body supports a bank item option for changing charges.
+}}
+{{Subject changes
+|date = 24 May 2023
+|update = Bounty Hunter is Back!
+|change = Players can no longer cast [[alchemy]] spells on the Crystal body.
+}}
+{{Subject changes
+|date = 8 February 2023
+|update = Poll 78 Updates & More
+|poll = New Skill: Community Consultation and Poll 78
+|change = Crystals from [[Lliann's Wares]] can now be used to recolour the body.
+}}
+{{Subject changes
+|date = 30 June 2021
+|update = Phosani's Nightmare
+|poll = Equipment Rebalance: Ranged Meta
+|change = The crystal body has received the following changes:
+* Weight decreased from 9.979 kg to 2.000 kg.
+* Ranged Attack bonus increased from +30 to +31.
+* Stab Defence bonus increased from +34 to +46.
+* Slash Defence bonus increased from +24 to +38.
+* Crush Defence bonus increased from +32 to +48.
+* Ranged Defence bonus increased from +53 to +68.
+* The set bonuses when wearing crystal armour with the crystal bow has been removed, instead redistributed among each piece of the set. As a result...
+** The accuracy bonus has been increased from 6% to 15%.
+** The damage bonus has been increased from 3% to 7.5%.
+}}
+{{Subject changes footer}}
+
+{{Ranged armour}}
+{{Crystal items}}
+
+[[Category:Items with charges]]
+[[Category:Lliann's Wares]]

@@ -1,0 +1,71 @@
+{{Infobox Item
+|name = Stony basalt
+|image = [[File:Stony basalt.png]]
+|release = [[6 September]] [[2018]]
+|update = Making Friends With My Arm, Deadman Autumn Finals and Full Mobile Launch
+|members = Yes
+|quest = No
+|tradeable = Yes
+|equipable = No
+|stackable = Yes
+|noteable = No
+|options = Troll Stronghold, Troll Stronghold entrance, Troll Stronghold roof, Toggle, Drop
+|examine = The crushed rock seems to glow and is warm to the touch.
+|value = 90
+|weight = 0.000
+|exchange = Yes
+|id = 22601
+}}
+[[File:Stony basalt detail.png|left|180px]]
+'''Stony basalt''' is an item that can be used to teleport to the [[Troll Stronghold (location)|Troll Stronghold]] entrance, below the climbing rocks [[Rocks (Troll Stronghold)|shortcut]]. The stony basalt is consumed when it is used to teleport. It may only be used after completing [[Making Friends with My Arm]].
+
+To create stony basalt, players must use 1 [[basalt]] with 3 [[urt salt]] and 1 [[te salt]].
+[[File:Stony basalt teleport.gif|left|thumb|160px|A player teleporting to the Troll Stronghold via the use of stony basalt.]]
+With level 73 [[Agility]] and the completion of the [[Hard Fremennik Diary]], an option to teleport to the Stronghold roof is unlocked, past the climbing rocks [[Rocks (Troll Stronghold)|shortcut]]. This alternate destination works like all Agility shortcuts, you may boost to pass the check, although being drained when you otherwise meet the requirement will still put you on the roof.
+
+This teleport can be incorporated into a [[Troll Stronghold Portal|portal]] within a [[Portal Chamber]] using 100 times the required resources (300 urt salt, 100 te salt, and 100 basalt), or in a [[Portal Nexus]] using 1,000 times the required resources (3,000 urt salt, 1,000 te salt, and 1,000 basalt).
+
+'''Note:''' The resources for Stony basalt (urt salt, te salt, and basalt) '''must''' be used for the portal chamber, '''not''' the created item.
+
+==Creation==
+{{Recipe
+|notes = {{SCP|Quest}} Completion of [[Making Friends with My Arm]]
+|members = Yes
+|ticks = 1
+|ticksnote = All are created in 1 tick
+|mat1 = Basalt
+|mat2 = Urt salt
+|mat2quantity = 3
+|mat3 = Te salt
+|output1 = Stony basalt
+}}
+
+==Destination==
+{{TeleportLocationTableHead}}
+{{TeleportLocationLine|name=[[Troll Stronghold (location)|Troll Stronghold]]|x=2845|y=3694|mtype=square|r=2}}
+{{TeleportLocationLine|name=[[Troll Stronghold (location)|Troll Stronghold]] roof|x=2837|y=3695|mtype=square|r=2|note={{Efn|After level 73 [[Agility]] and completion of the [[Hard Fremennik Diary]].|group=L}}}}
+{{TableBottom}}
+{{Notelist|group=L}}
+
+==Sound effects==
+{{SFXTableHead}}
+{{SFXLine|file=Fire lit.wav|desc=Teleporting}}
+{{SFXTableBottom}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 17 December 2025
+|update = More Sailing and Interface Changes
+|change =
+* Stony basalt now has right-click "Troll Stronghold entrance" and "Troll Stronghold roof" options.
+* The left-click option on stony basalt can now be toggled between the Troll Stronghold roof and entrance. Previously, left-clicking the basalt would always teleport the player to the roof if they had 73 [[Agility]] and completed the [[Hard Fremennik Diary]].
+}}
+{{Subject changes footer}}
+
+==Trivia==
+* Attempting to use the item whilst standing at the teleport destination will result in a game message stating {{mes|You are already here. You don't want to burn to ashes then reconstitute, just to travel to the same place do you?}}
+
+{{Magic tablet}}
+{{Making Friends with My Arm}}
+{{Teleportation items}}

@@ -1,0 +1,130 @@
+{{Switch infobox
+|text1 = Golem
+|item1 =
+{{Infobox Monster
+|name = Runite Golem
+|image = [[File:Runite Golem.png|180px]]
+|release = [[13 March]] [[2014]]
+|update = Rejuvenating the Wilderness: More risk, more reward
+|members = Yes
+|combat = 165
+|size = 1
+|examine = Runite that's come alive!
+|attributes = Golem
+|xpbonus = 0
+|flatarmour = 4
+|max hit = 16
+|aggressive = No
+|poisonous = No
+|attack style = [[Crush]]
+|attack speed = 4
+|respawn = 500
+|hitpoints = 120
+|att = 140
+|str = 150
+|def = 165
+|mage = 1
+|range = 1
+|attbns = 0
+|strbns = 0
+|amagic = 0
+|mbns = 0
+|arange = 0
+|rngbns = 0
+|dstab = 0
+|dslash = 0
+|dcrush = 0
+|dmagic = 0
+|dlight = 0
+|dstandard = 0
+|dheavy = 0
+|elementalweaknesstype = Earth
+|elementalweaknesspercent = 60
+|poisonresistance = 0
+|venomresistance = 0
+|immunecannon = No
+|immunethrall = No
+|id = 6600
+|leagueRegion = Wilderness
+}}
+|text2 = Rock
+|item2 =
+{{Infobox NPC
+|name = Runite rocks
+|image = [[File:Runite rocks (golem).png|180px]]
+|release = [[13 March]] [[2014]]
+|update = Rejuvenating the Wilderness: More risk, more reward
+|members = Yes
+|race = [[Golem (attribute)|Golem]]
+|location = [[Resource Area]]
+|options = Mine
+|examine = A rocky outcrop.
+|map = No
+|id = 6601
+|leagueRegion = Wilderness
+}}
+}}
+'''Runite golems''' can be found in the [[Wilderness]] [[Resource Area]] east of the [[Deserted Keep]]. When one is killed, its head becomes a [[runite rock]], which can be mined by anyone with 85 [[Mining]] for 1 minute before despawning. The golem will respawn 5 minutes afterward, and there are only two of them in each world.
+
+The player's [[Mining]] skill modifies the [[accuracy]] and [[maximum hit]] possible while in combat against the golem. 
+
+The equation for this modifier is approximately
+
+<math>\text{base stats} \times \left( \frac{\text{mining level}}{90} \right)</math>
+
+This means that players can expect to miss frequently and hit for low amounts if they're killing a runite golem with a mining level below 90. Players can also expect a 10% damage and accuracy bonus with a mining level of 99. Using a pickaxe specifically to deal damage does not seem to grant any additional benefits.
+
+The [[expert mining gloves]] '''do not''' prevent ore depletion when mining a runite golem head despite working on other [[runite ore]] sources.
+
+Mining a runite golem head is a required step for a task in the [[elite Wilderness Diary]]. 
+
+{{bug|If the golem takes another hit after it is killed, it will cause the runite rock to despawn (for example, the second arrow of a [[dark bow]]).}}
+
+[[File:Mining runite golem.png|thumb|left|A player mining the runite rock, after the runite golem has been slain.]]
+
+==Locations==
+{{LocTableHead}}
+{{LocLine
+|name = Runite Golem
+|location = [[Resource Area]]
+|levels = 178
+|members = y
+|mapID = 0
+|plane = 0
+|x:3178,y:3938|x:3191,y:3934
+|mtype = pin
+|leagueRegion = wilderness
+}}
+{{LocTableBottom}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 25 June 2025
+|update = Summer Sweep Up: Combat
+|change = 
+* Runite golem's [[combat level]] was decreased from 170 to 165.
+* Runite golem's [[Hitpoints]] were decreased from 170 to 120.
+* Runite golem's [[flat armour]] was increased from 0 to 4.
+* Runite golems now have a 60% [[elemental weakness]] to [[earth spells]].
+}}
+{{Subject_changes
+|date = 14 April 2021
+|update = Below Ice Mountain
+|change = The runite golem was assigned the [[Golem (attribute)|golem]] attribute.
+}}
+{{Subject changes
+|date = 30 April 2015
+|update = Mutagens, Mo & Much More
+|change =
+*Runite golems no longer remain poisoned when transforming into a runite rock on death.
+*Varrock armour mining benefits now apply when mining runite golem corpses.
+}}
+{{Subject changes footer}}
+
+==Trivia==
+*It is based on the [[Rock golem (monster)|rock golem]], with a very similar appearance.
+*Killing the golem with a multi-hit weapon (such as the [[twinflame staff]]) can cause the runite rocks it leaves behind to take damage. The runite rocks only have 1 hp, and leave normal [[bones]] when killed
+
+
+{{Wilderness content}}

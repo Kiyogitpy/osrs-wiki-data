@@ -1,0 +1,106 @@
+{{External|rs|rsc=Meat Pizza|dw=Meat Pizza}}
+{{Infobox Item
+|version1 = Full
+|version2 = Half
+|name1 = Meat pizza
+|name2 = 1/2 meat pizza
+|image1 = [[File:Meat pizza.png]]
+|image2 = [[File:1-2 meat pizza.png]]
+|release = [[11 June]] [[2001]]
+|update = New fishing skill and more cooking
+|members = No
+|quest = No
+|tradeable = Yes
+|equipable = No
+|stackable = No
+|noteable = Yes
+|edible = Yes
+|options = Eat, Drop
+|examine1 = A pizza with bits of meat on it.
+|examine2 = Half of this meat pizza has been eaten.
+|value1 = 50
+|value2 = 25
+|weight1 = 0.900
+|weight2 = 0.450
+|exchange1 = Yes
+|exchange2 = No
+|id1 = 2293
+|id2 = 2295
+}}
+{{Synced switch
+|version1 = [[File:Meat pizza detail.png|left|130px]]
+|version2 = [[File:1-2 meat pizza detail.png|left|110px]]
+}}
+'''Meat pizza''' is a type of [[pizza]] that restores 16 [[Hitpoints]] in total, 2 bites each healing for 8. It can be obtained by using [[cooked meat]] or [[cooked chicken]] on a [[plain pizza]], requiring 45 [[Cooking]] and granting 26 experience.
+
+When the first bite is eaten, the message {{Mes|You eat half of the meat pizza.}}is displayed. The second bite gives the message {{Mes|You eat the remaining meat pizza.}}.
+
+==Creation==
+{{Recipe
+|skill1 = Cooking
+|skill1lvl = 45
+|skill1boostable = Yes
+|skill1exp = 26
+|members = No
+|ticks = 2
+|mat1 = Plain pizza
+|mat2 = Cooked meat
+|output1 = Meat pizza
+}}
+
+{{Recipe
+|skill1 = Cooking
+|skill1lvl = 45
+|skill1boostable = Yes
+|skill1exp = 26
+|members = No
+|ticks = 2
+|mat1 = Plain pizza
+|mat2 = Cooked chicken
+|output1 = Meat pizza
+}}
+
+{{Instructions
+|step1 = Use a [[pot of flour]] with either a [[bucket of water]], [[bowl of water]], or [[jug of water]] to create a [[pizza base]]
+|step2 = Add a [[tomato]] to the [[pizza base]] to create an [[incomplete pizza]]
+|step3 = Add a [[cheese]] to the [[incomplete pizza]] to create an [[uncooked pizza]]
+|step4 = Use the [[uncooked pizza]] on a [[range]] to create a [[plain pizza]] (or, if burnt, a [[burnt pizza]])
+|step5 = Use [[cooked meat]] or [[cooked chicken]] on the [[plain pizza]] to make a meat pizza
+}}
+
+==Item sources==
+{{Drop sources|Meat pizza}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 13 August 2015
+|update = Zoom & The Herb Sack
+|poll = Old School Content Poll 35: The Max Cape
+|change = Pizza will now remain in the same inventory slot after the first half is eaten.
+}}
+{{Subject changes
+|date = 26 February 2015
+|update = The Grand Exchange
+|change = The half eaten version was made untradeable on the [[Trading Post]]/[[Grand Exchange]].
+}}
+{{Subject changes
+|daterange = 3 September 2014 - 14 April 2015
+|update = 
+|poll = Old School feature poll - Content Poll 24
+|change = Pizza halves can be combined to create a full pizza.
+}}
+{{Subject changes
+|date = 22 May 2006
+|update = Royal Trouble
+|change = The half eaten version's examine was changed from "''Half of this pizza has been eaten.''" to "''Half of this meat pizza has been eaten.''"
+}}
+{{Subject changes footer}}
+
+==Trivia==
+* Though the whole pizza weighs 0.83&nbsp;kg, half the pizza is only 0.25&nbsp;kg, which is 30% less. This is the same for [[anchovy pizza]] and [[pineapple pizza]].
+* Eating a meat pizza results in less healing than eating its ingredients separately. Eating a whole plain pizza (14 hitpoints) and cooked meat or chicken (3 hitpoints) heals a total of 17 hitpoints.
+* [[Cooked chicken (undead)]] and [[cooked meat (undead)]] '''cannot''' be used to make a meat pizza. Attempting to do so results in ''Nothing interesting happens.''
+
+{{Pizza}}
+[[Category:Food]]

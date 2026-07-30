@@ -1,0 +1,133 @@
+{{Otheruses|the ship part}}
+{{Infobox Ship Part
+|defver = 3
+|version1 = Raft
+|version2 = Skiff
+|version3 = Sloop
+|name = Helm
+|image1 = [[File:Adamant helm (raft).png|120px]]
+|image2 = [[File:Adamant helm (skiff).png|200px]]
+|image3 = [[File:Adamant helm (sloop).png|230px]]
+|icon = [[File:Adamant helm icon.png]]
+|type = [[Helm]]
+|release = [[19 November]] [[2025]]
+|update = Sailing is OUT TODAY!
+|members = Yes
+|options = Navigate, Escape
+|examine = I should hold onto this when sailing.
+|id1 = 59567,59568
+|id2 = 59589,59590
+|id3 = 59611,59612
+|itemid1 = 32151
+|itemid2 = 32152
+|itemid3 = 32153
+}}
+An '''adamant helm''' is a [[core boat part]] used to navigate the ocean. It is built via the [[boat schematics]] board at the [[Shipyard]], requiring level 72 [[Sailing]] and 59 [[Construction]], granting a variable amount of Construction experience depending on the type of [[boat]].
+
+An adamant helm or better is required to resist the [[tangled kelp]] found in the southern part of the [[Shrouded Ocean]].
+
+==Comparison==
+===Required materials===
+{| class="wikitable"
+!colspan=2| Raft
+!
+!colspan=2| Skiff
+!
+!colspan=2| Sloop
+|-
+|{{plinkt|Camphor plank}} x 2
+!
+|{{plinkt|Camphor plank}} x 3
+!
+|{{plinkt|Camphor plank}} x 4
+|-
+|{{plinkt|Adamantite bar}} x 4
+!
+|{{plinkt|Adamantite bar}} x 6
+!
+|{{plinkt|Adamantite bar}} x 8
+|}
+
+===Helm stats===
+{{Boat Helm Stats}}
+
+==Creation==
+'''Ingredients and requirements are different for each of the three types of boats. Select the type below for accurate information.'''
+{{Switch infobox
+|text1 = Raft
+|item1 = 
+{{Recipe
+|skill1 = Sailing
+|skill1lvl = 72
+|skill1boostable = Yes
+|skill1exp = 0
+|skill2 = Construction
+|skill2lvl = 59
+|skill2boostable = Yes
+|skill2exp = 480
+|members = Yes
+|ticks = 5
+|facilities = Boat schematics
+|mat1 = Camphor plank
+|mat1quantity = 2
+|mat2 = Adamantite bar
+|mat2quantity = 4
+|output1= Adamant helm
+|output1subtxt = Raft
+|output1pic = Adamant helm icon
+}}
+|text2 = Skiff
+|item2 = 
+{{Recipe
+|skill1 = Sailing
+|skill1lvl = 72
+|skill1boostable = Yes
+|skill1exp = 0
+|skill2 = Construction
+|skill2lvl = 59
+|skill2boostable = Yes
+|skill2exp = 720
+|members = Yes
+|ticks = 5
+|facilities = Boat schematics
+|mat1 = Camphor plank
+|mat1quantity = 3
+|mat2 = Adamantite bar
+|mat2quantity = 6
+|output1= Adamant helm
+|output1subtxt = Skiff
+|output1pic = Adamant helm icon
+}}
+|text3 = Sloop
+|item3 = 
+{{Recipe
+|skill1 = Sailing
+|skill1lvl = 72
+|skill1boostable = Yes
+|skill1exp = 0
+|skill2 = Construction
+|skill2lvl = 59
+|skill2boostable = Yes
+|skill2exp = 960
+|members = Yes
+|ticks = 5
+|facilities = Boat schematics
+|mat1 = Camphor plank
+|mat1quantity = 4
+|mat2 = Adamantite bar
+|mat2quantity = 8
+|output1= Adamant helm
+|output1subtxt = Sloop
+|output1pic = Adamant helm icon
+}}}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 5 November 2025
+|update = Sailing Technical Pre-Release
+|change = The object was added to the game but unobtainable.
+}}
+{{Subject changes footer}}
+
+{{Shipbuilding}}

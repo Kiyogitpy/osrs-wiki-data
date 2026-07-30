@@ -1,0 +1,268 @@
+{{External|rs|rsc|dw}}
+{{otheruses|the gem|the bank teller|Jade (Warriors' Guild)}}
+{{Infobox Item
+|name = Jade
+|image = [[File:Jade.png]]
+|release = [[27 January]] [[2003]]
+|update = Shilo Village Quest online
+|members = Yes
+|quest = No
+|tradeable = Yes
+|equipable = No
+|stackable = No
+|noteable = Yes
+|options = Drop
+|examine = A semi precious stone.
+|value = 150
+|weight = 0.002
+|exchange = Yes
+|id = 1611
+}}
+[[File:Jade detail.png|left|130px]]
+'''Jade''' is a semi-precious [[gem]] used mainly in [[Crafting]]. It can be cut from an [[uncut jade]] with a [[chisel]] at level 13 Crafting, yielding 20 [[experience]]. There is a chance to unsuccessfully cut the jade, resulting in a [[crushed gem]] and 5 experience.
+
+One jade is used in the [[Legends' Quest]].
+
+==Creation==
+{{Recipe
+|skill1 = Crafting
+|skill1lvl = 13
+|skill1boostable =yes 
+|skill1exp = 20
+|members = Yes
+|ticks = 2
+|tools = Chisel
+|mat1 = Uncut jade
+|output1 = Jade
+}}
+
+===Cutting chance===
+The chance to successfully cut a jade is: <math>\frac{\lfloor(\text{level}-1)*145/98+101\rfloor}{256}</math>{{CiteTwitter|author=Mod Ash|url=https://twitter.com/JagexAsh/status/1084600993038389248|date=13 January 2019|archiveurl=https://reldo.runescape.wiki/i/101000|archivedate=14 June 2019}}
+
+{{Skilling success chart|label=Gem cutting rates
+|label1=Opal|low1=128|high1=250|req1=1|color1=gray|image1=Opal.png
+|label2=Jade|low2=100|high2=245|req2=13|color2=green|image2=Jade.png
+|label3=Red topaz|low3=90|high3=240|req3=16|color3=red|image3=Red topaz.png
+}}
+{{Var|Breakeven|{{GemBreakeven
+| uncut = {{GEP|Uncut jade}}
+| cut = {{GEP|Jade}}
+| r = 1.4795918367
+| beta = 101
+| gamma = 256}}}}
+Based on this probability formula, the price of uncut jade {{Coins|{{GEP|Uncut jade}}}} and the price of jade {{Coins|{{GEP|Jade}}}}, the minimum Crafting level to break even or better when cutting jade is {{#if: Breakeven < 14|13|Breakeven}}.
+
+==Products==
+{{Uses material list|Jade}}
+
+==Training==
+===Crafting===
+Jades can be [[Crafting|crafted]] into jewellery at a [[furnace]] by using a [[silver bar]] and the appropriate crafting [[mould]].
+{|class="wikitable sortable" style="text-align: center;"
+|-
+!{{SCP|Crafting}} Level
+!Input
+!Material Cost<ref group="t">Cost calculated assuming all inputs are purchased from the [[Grand Exchange]].</ref>
+!Output
+!Sell Price
+!Profit / loss
+!{{SCP|Crafting}} XP/Craft
+!XP/Hour
+!Coins/XP
+!High Alch
+|-
+|13
+|{{plink|Jade}} {{plink|Silver bar}}
+|{{Coins|{{GEP|Jade}}+{{GEP|Silver bar}}}}
+|{{plink|Jade ring}}
+|{{Coins|{{GEP|Jade ring}}}}
+|{{Coins|{{GEP|Jade ring}}-{{GEP|Silver bar}}-{{GEP|Jade}}}}
+|32
+|<span title="XP rates based on an assumed 650 crafted items per hour" style="cursor:help; border-bottom:1px dotted;">20,800</span>
+|{{Coins|({{GEP|Jade ring}}-{{GEP|Silver bar}}-{{GEP|Jade}})/32}}
+|{{Coins|{{Alch|Jade ring}}}}
+|-
+|25
+|{{plink|Jade}} {{plink|Silver bar}}
+|{{Coins|{{GEP|Jade}}+{{GEP|Silver bar}}}}
+|{{plink|Jade necklace}}
+|{{Coins|{{GEP|Jade necklace}}}}
+|{{Coins|{{GEP|Jade necklace}}-{{GEP|Silver bar}}-{{GEP|Jade}}}}
+|54
+|<span title="XP rates based on an assumed 650 crafted items per hour" style="cursor:help; border-bottom:1px dotted;">35,100</span>
+|{{Coins|({{GEP|Jade necklace}}-{{GEP|Silver bar}}-{{GEP|Jade}})/54}}
+|{{Coins|{{Alch|Jade necklace}}}}
+|-
+|29
+|{{plink|Jade}} {{plink|Silver bar}}
+|{{Coins|{{GEP|Jade}}+{{GEP|Silver bar}}}}
+|{{plink|Jade bracelet}}
+|{{Coins|{{GEP|Jade bracelet}}}}
+|{{Coins|{{GEP|Jade bracelet}}-{{GEP|Silver bar}}-{{GEP|Jade}}}}
+|60
+|<span title="XP rates based on an assumed 650 crafted items per hour" style="cursor:help; border-bottom:1px dotted;">39,000</span>
+|{{Coins|({{GEP|Jade bracelet}}-{{GEP|Silver bar}}-{{GEP|Jade}})/60}}
+|{{Coins|{{Alch|Jade bracelet}}}}
+|-
+|34
+|{{plink|Jade}} {{plink|Silver bar}}
+|{{Coins|{{GEP|Jade}}+{{GEP|Silver bar}}}}
+|{{plink|Jade amulet (u)}}
+|{{Coins|{{GEP|Jade amulet (u)}}}}
+|{{Coins|{{GEP|Jade amulet (u)}}-{{GEP|Silver bar}}-{{GEP|Jade}}}}
+|70
+|<span title="XP rates based on an assumed 650 crafted items per hour" style="cursor:help; border-bottom:1px dotted;">45,500</span>
+|{{Coins|({{GEP|Jade amulet (u)}} - {{GEP|Silver bar}} -{{GEP|Jade}})/70}}
+|{{Coins|{{Alch|Jade amulet (u)}}}}
+|-
+|34
+|{{plink|Jade amulet (u)}} {{plink|Ball of wool}}
+|{{Coins|{{GEP|Jade amulet (u)}}+{{GEP|Ball of wool}}}}
+|{{plink|Jade amulet}}
+|{{Coins|{{GEP|Jade amulet}}}}
+|{{Coins|{{GEP|Jade amulet}}-{{GEP|Ball of wool}}-{{GEP|Jade amulet (u)}}}}
+|4
+|<span title="XP rates based on an assumed 2000 strung amulets per hour" style="cursor:help; border-bottom:1px dotted;">8,000</span>
+|{{Coins|({{GEP|Jade amulet}}-{{GEP|Ball of wool}}-{{GEP|Jade amulet (u)}})/4}}
+|{{Coins|{{Alch|Jade amulet}}}}
+|}
+{{Reflist|group="t"}}
+
+===Fletching===
+{|class="wikitable sortable" style="text-align: center;"
+|-
+!{{SCP|Fletching}} Level
+!Input
+!Material Cost<ref>Cost calculated assuming all inputs are purchased from the [[Grand Exchange]].</ref>
+!Output
+!Sell Price
+!Profit/Loss
+!{{SCP|Fletching}} XP/Fletch
+!XP/Hour
+!Coins/XP
+|-
+|26
+|{{plink|Jade}}
+|{{Coins|{{GEP|Uncut jade}}}}
+|{{plink|Jade bolt tips}} x12
+|{{Coins|{{GEP|Jade bolt tips|12}}}}
+|{{Coins|{{GEP|Jade bolt tips|12}}-{{GEP|Jade}}}}
+|2
+|N/A
+|{{Coins|({{GEP|Jade bolt tips|12}}-{{GEP|Jade}})/2}}
+|-
+|}
+{{Reflist|group="c"}}
+
+===Magic===
+Jade jewellery can be enchanted using [[Lvl-2 Enchant]], requiring level 27 [[Magic]]. The spell requires 1 [[cosmic rune]], 3 [[air rune]]s and the piece of jade [[jewellery]] that is to be enchanted.
+{|class="wikitable sortable" style="text-align: center;"
+|-
+!Unenchanted
+!Cost of Unenchanted Jewellery
+!Material Cost<ref group="t">Cost calculated using a [[staff of air]] (provides unlimited [[air rune]]s) and includes costs of [[cosmic runes]].</ref>
+!Enchanted
+!Sell price
+!Profit/Loss
+!{{SCP|Magic}} XP/Cast
+!XP/Hour
+!Coins/XP
+|-
+|{{plink|Jade ring}}
+|{{Coins|{{GEP|Jade ring}}}}
+|{{Coins|{{GEP|Cosmic rune}}+{{GEP|Jade ring}}}}
+|{{plink|Ring of returning}}
+|{{Coins|{{GEP|Ring of returning(5)}}}}
+|{{Coins|{{GEP|Ring of returning(5)}}-{{GEP|Cosmic rune}}-{{GEP|Jade ring}}}}
+|37
+|<span title="XP rates based on an assumed 1600 casts per hour" style="cursor:help; border-bottom:1px dotted;">59,200</span>
+|{{Coins|({{GEP|Ring of returning(5)}}-{{GEP|Cosmic rune}}-{{GEP|Jade ring}})/37}}
+|-
+|{{plink|Jade necklace}}
+|{{Coins|{{GEP|Jade necklace}}}}
+|{{Coins|{{GEP|Cosmic rune}}+{{GEP|Jade necklace}}}}
+|{{plink|Necklace of passage}}
+|{{Coins|{{GEP|Necklace of passage(5)}}}}
+|{{Coins|{{GEP|Necklace of passage(5)}}-{{GEP|Cosmic rune}}-{{GEP|Jade necklace}}}}
+|37
+|<span title="XP rates based on an assumed 1600 casts per hour" style="cursor:help; border-bottom:1px dotted;">59,200</span>
+|{{Coins|({{GEP|Necklace of passage(5)}}-{{GEP|Cosmic rune}}-{{GEP|Jade necklace}})/37}}
+|-
+|{{plink|Jade bracelet}}
+|{{Coins|{{GEP|Jade bracelet}}}}
+|{{Coins|{{GEP|Cosmic rune}}+{{GEP|Jade bracelet}}}}
+|{{plink|Flamtaer bracelet}}
+|{{Coins|{{GEP|Flamtaer bracelet}}}}
+|{{Coins|{{GEP|Flamtaer bracelet}}-{{GEP|Jade bracelet}}-{{GEP|Cosmic rune}}}}
+|37
+|<span title="XP rates based on an assumed 1600 casts per hour" style="cursor:help; border-bottom:1px dotted;">59,200</span>
+|{{Coins|({{GEP|Flamtaer bracelet}}-{{GEP|Jade bracelet}}-{{GEP|Cosmic rune}})/37}}
+|-
+|{{plink|Jade amulet}}
+|{{Coins|{{GEP|Jade amulet}}}}
+|{{Coins|{{GEP|Cosmic rune}}+{{GEP|Jade amulet}}}}
+|{{plink|Amulet of chemistry}}
+|{{Coins|{{GEP|Amulet of chemistry}}}}
+|{{Coins|{{GEP|Amulet of chemistry}}-{{GEP|Jade amulet}}-{{GEP|Cosmic rune}}}}
+|37
+|<span title="XP rates based on an assumed 1600 casts per hour" style="cursor:help; border-bottom:1px dotted;">59,200</span>
+|{{Coins|({{GEP|Amulet of chemistry}}-{{GEP|Jade amulet}}-{{GEP|Cosmic rune}})/37}}
+|}
+{{Reflist|group="t"}}
+
+===Combined===
+Requires 27 Magic; for experience rates and Crafting requirements, see above tables. Assumes a [[staff of air]] is wielded for enchantment.
+{|class="wikitable sortable" style="text-align: center;"
+! Materials
+! Material cost
+! Product
+! Product value
+! Profit
+! Product value (HA)
+! Profit (HA)
+|-
+|{{plink|Jade}} {{plink|Silver bar}} {{plink|Cosmic rune}}
+|{{Coins|{{GEP|Jade}}+{{GEP|Silver bar}}+{{GEP|Cosmic rune}}}}
+|{{plink|Ring of returning}}
+|{{Coins|{{GEP|Ring of returning(5)}}}}
+|{{Coins|{{GEP|Ring of returning(5)}}-{{GEP|Jade}}-{{GEP|Silver bar}}-{{GEP|Cosmic rune}}}}
+|{{Coins|{{HA|Ring of returning(5)}}}}
+|{{Coins|{{HA|Ring of returning(5)}}-{{GEP|Jade}}-{{GEP|Gold bar}}-{{GEP|Nature rune}}-{{GEP|Cosmic rune}}}}
+|-
+|{{plink|Jade}} {{plink|Silver bar}} {{plink|Cosmic rune}}
+|{{Coins|{{GEP|Jade}}+{{GEP|Silver bar}}+{{GEP|Cosmic rune}}}}
+|{{plink|Necklace of passage}}
+|{{Coins|{{GEP|Necklace of passage(5)}}}}
+|{{Coins|{{GEP|Necklace of passage(5)}}-{{GEP|Jade}}-{{GEP|Silver bar}}-{{GEP|Cosmic rune}}}}
+|{{Coins|{{HA|Necklace of passage(5)}}}}
+|{{Coins|{{HA|Necklace of passage(5)}}-{{GEP|Jade}}-{{GEP|Gold bar}}-{{GEP|Nature rune}}-{{GEP|Cosmic rune}}}}
+|-
+|{{plink|Jade}} {{plink|Silver bar}} {{plink|Cosmic rune}}
+|{{Coins|{{GEP|Jade}}+{{GEP|Silver bar}}+{{GEP|Cosmic rune}}}}
+|{{plink|Flamtaer bracelet}}
+|{{Coins|{{GEP|Flamtaer bracelet}}}}
+|{{Coins|{{GEP|Flamtaer bracelet}}-{{GEP|Jade}}-{{GEP|Silver bar}}-{{GEP|Cosmic rune}}}}
+|{{Coins|{{HA|Flamtaer bracelet}}}}
+|{{Coins|{{HA|Flamtaer bracelet}}-{{GEP|Jade}}-{{GEP|Gold bar}}-{{GEP|Nature rune}}-{{GEP|Cosmic rune}}}}
+|-
+|{{plink|Jade}} {{plink|Silver bar}} {{plink|Cosmic rune}} {{plink|Ball of wool}}
+|{{Coins|{{GEP|Jade}}+{{GEP|Silver bar}}+{{GEP|Cosmic rune}}+{{GEP|Ball of wool}}}}
+|{{plink|Amulet of chemistry}}
+|{{Coins|{{GEP|Amulet of chemistry}}}}
+|{{Coins|{{GEP|Amulet of chemistry}}-{{GEP|Jade}}-{{GEP|Silver bar}}-{{GEP|Cosmic rune}}-{{GEP|Ball of wool}}}}
+|{{Coins|{{HA|Amulet of chemistry}}}}
+|{{Coins|{{HA|Amulet of chemistry}}-{{GEP|Jade}}-{{GEP|Gold bar}}-{{GEP|Ball of wool}}-{{GEP|Nature rune}}-{{GEP|Cosmic rune}}}}
+|}
+
+==Item sources==
+{{Drop sources|Jade}}
+
+===Shop locations===
+{{Store locations list|Jade}}
+
+==References==
+{{Reflist}}
+
+{{Jade}}
+{{Gems}}
+[[Category:Crafting items]]

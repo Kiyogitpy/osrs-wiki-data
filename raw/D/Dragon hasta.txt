@@ -1,0 +1,234 @@
+{{External|rs}}
+{{Infobox Item
+|version1 = Unpoisoned
+|version2 = Poison
+|version3 = Poison+
+|version4 = Poison++
+|version5 = Karambwan poison
+|bucketname1 = (unp)
+|bucketname2 = (p)
+|bucketname3 = (p+)
+|bucketname4 = (p++)
+|bucketname5 = (kp)
+|name1 = Dragon hasta
+|name2 = Dragon hasta(p)
+|name3 = Dragon hasta(p+)
+|name4 = Dragon hasta(p++)
+|name5 = Dragon hasta(kp)
+|image1 = [[File:Dragon hasta.png]]
+|image2 = [[File:Dragon hasta(p).png]]
+|image3 = [[File:Dragon hasta(p+).png]]
+|image4 = [[File:Dragon hasta(p++).png]]
+|image5 = [[File:Dragon hasta(kp).png]]
+|release = [[10 January]] [[2019]]
+|update = The Kebos Lowlands
+|aka = Dhasta
+|members = Yes
+|quest = No
+|tradeable1 = Yes
+|tradeable2 = Yes
+|tradeable3 = Yes
+|tradeable4 = Yes
+|tradeable5 = No
+|equipable = Yes
+|stackable = No
+|noteable1 = Yes
+|noteable2 = Yes
+|noteable3 = Yes
+|noteable4 = Yes
+|noteable5 = No
+|options = Wield, Drop
+|examine1 = A one-handed dragon hasta.
+|examine2 = A poison-tipped, one-handed dragon hasta.
+|examine3 = A poison-tipped, one-handed dragon hasta.
+|examine4 = A poison-tipped, one-handed dragon hasta.
+|examine5 = A karambwan poison-tipped, one-handed dragon hasta.
+|value = 62400
+|weight = 2.267
+|exchange1 = Yes
+|exchange2 = Yes
+|exchange3 = Yes
+|exchange4 = Yes
+|exchange5 = No
+|id1 = 22731
+|id2 = 22734
+|id3 = 22737
+|id4 = 22740
+|id5 = 22743
+|leagueRegion = Kourend
+}}
+{{Synced switch
+|version1 = [[File:Dragon hasta detail.png|left|130px]]
+|version2 = [[File:Dragon hasta(p) detail.png|left|130px]]
+|version3 = [[File:Dragon hasta(p+) detail.png|left|130px]]
+|version4 = [[File:Dragon hasta(p++) detail.png|left|130px]]
+|version5 = [[File:Dragon hasta(kp) detail.png|left|130px]]
+}}
+The '''dragon hasta''' is a one-handed [[melee]] [[weapon]] that requires 60 [[Attack]] and completion of the [[Barbarian Training#Smithing|Smithing]] section of the [[Barbarian Training]] [[miniquest]] to be wielded. Like [[spears]], the dragon hasta can be [[Poison#Weapon poisoning|poisoned]].
+
+Dragon hastae are obtained as loot from the [[brimstone chest]], which requires a [[brimstone key]] to open. The dragon hasta is obtained in [[Broken dragon hasta|broken]] form and can be repaired for free by showing it to [[Otto Godblessed]] (the repair does '''not''' require Barbarian Smithing).
+
+Like most hastae, it provides negative defensive bonuses, but when equipped with a shield, the combined defence bonuses will be higher than those provided by the [[dragon spear]].
+
+As with most [[dragon equipment]], the dragon hasta '''cannot''' be made from raw materials using the [[Smithing]] skill.
+
+==Combat stats==
+{{Infobox Bonuses
+|version1 = Unpoisoned
+|version2 = Poison
+|version3 = Poison+
+|version4 = Poison++
+|version5 = Karambwan poison
+|bucketname1 = (unp)
+|bucketname2 = (p)
+|bucketname3 = (p+)
+|bucketname4 = (p++)
+|bucketname5 = (kp)
+|astab = +55
+|aslash = +55
+|acrush = +55
+|amagic = 0
+|arange = 0
+|dstab = -15
+|dslash = -15
+|dcrush = -12
+|dmagic = 0
+|drange = -15
+|str = +60
+|rstr = 0
+|mdmg = 0
+|prayer = 0
+|slot = weapon
+|speed = 4
+|attackrange = 1
+|combatstyle = Spear
+|image1 = [[File:Dragon hasta equipped male.png|130px]]
+|image2 = [[File:Dragon hasta(p) equipped male.png|130px]]
+|image3 = [[File:Dragon hasta(p+) equipped male.png|130px]]
+|image4 = [[File:Dragon hasta(p++) equipped male.png|130px]]
+|image5 = [[File:Dragon hasta(kp) equipped male.png|130px]]
+|altimage1 = [[File:Dragon hasta equipped female.png|120px]]
+|altimage2 = [[File:Dragon hasta(p) equipped female.png|120px]]
+|altimage3 = [[File:Dragon hasta(p+) equipped female.png|120px]]
+|altimage4 = [[File:Dragon hasta(p++) equipped female.png|120px]]
+|altimage5 = [[File:Dragon hasta(kp) equipped female.png|120px]]
+}}
+
+{{CombatStyles|Spear|speed=4|attackrange=1}}
+
+==Special attack==
+[[File:Unleash.gif|frame|A player performs the dragon hasta's special attack, ''Unleash''.]]
+The dragon hasta has a [[special attack]] called ''Unleash'', which drains the player's special attack bar and attacks with a 5% boost in accuracy and a 2.5% boost in damage for every 5% of special attack energy used. Notably, it ignores the 40% damage reduction from [[Protect from Melee]] if the opponent has the prayer active.{{CiteTwitter|author=Mod Ash|url=https://twitter.com/JagexAsh/status/1581996752193789952|date=17 October 2022|archiveurl=https://reldo.runescape.wiki/i/27964055|archivedate=26 May 2026|quote=It [Unleash] ignores the damage reduction effect [of Protect from Melee], unlike most attacks.}} This special rolls off of the opponents stab defence regardless of which mode it is in.
+
+For example, a player with 100% special attack energy who performs the special attack will have 100% increased accuracy (meaning the accuracy is doubled) and a damage boost of 50%.
+
+==Creation==
+{{Switch infobox
+|text1 = Unpoisoned
+|item1 = {{Recipe
+|members = Yes
+|ticks = 0
+|facilities = Otto Godblessed
+|mat1 = Broken dragon hasta
+|output1 = Dragon hasta
+}}
+|text2 = Poison
+|item2 = {{Recipe
+|members = Yes
+|ticks = 0
+|mat1 = Dragon hasta
+|mat1quantity = 1
+|mat2 = Weapon poison
+|mat2quantity = 1
+|output1 = Dragon hasta(p)
+|output1quantity = 1
+}}
+|text3 = Poison+
+|item3 = {{Recipe
+|members = Yes
+|ticks = 0
+|mat1 = Dragon hasta
+|mat1quantity = 1
+|mat2 = Weapon poison(+)
+|mat2quantity = 1
+|output1 = Dragon hasta(p+)
+|output1quantity = 1
+}}
+|text4 = Poison++
+|item4 = {{Recipe
+|members = Yes
+|ticks = 0
+|mat1 = Dragon hasta
+|mat1quantity = 1
+|mat2 = Weapon poison(++)
+|mat2quantity = 1
+|output1 = Dragon hasta(p++)
+|output1quantity = 1
+}}
+|text5 = Karambwan poison
+|item5 = {{Recipe
+|members = Yes
+|ticks = 0
+|mat1 = Dragon hasta
+|mat1quantity = 1
+|mat2 = Karambwan paste (poison)
+|mat2txt = Karambwan paste
+|mat2quantity = 1
+|mat2cost = No
+|output1 = Dragon hasta(kp)
+|output1quantity = 1
+|output1cost = No
+}}
+}}
+
+==Used in recommended equipment==
+{{Used in recommended equipment|Dragon hasta}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 19 March 2025
+|update = Clan Events Improvements
+|change = The dragon hasta [[special attack]] will now work correctly in [[PvP]] when the player's opponent is not using the [[Protect from Melee]] [[protection prayer]].
+}}
+{{Subject changes
+|date = 7 August 2024
+|update = Poll 82 Changes
+|change = The red glow from the special attack animation has been updated to use a unique one rather than reuse that of the [[dragon sword]].
+}}
+{{Subject changes
+|date = 7 July 2021
+|update = Small Changes & Tweaks
+|poll =
+|change = The position of the weapon and its variants on female players has been adjusted so that they appear to be equipped properly.
+}}
+{{Subject changes
+|date = 14 February 2019
+|update = Boss Heads and Chambers of Xeric
+|change = The examine text of the dragon hasta(kp) variant was changed. The text was changed from "A poison-tipped, one-handed dragon hasta." to "A karambwan poison-tipped, one-handed dragon hasta." for consistency with other karambwan poison-tipped hastae.
+}}
+{{Subject changes
+|date = 24 January 2019
+|update = Boxing Mechanics and Lots of Fixes
+|change = The Karambwan poison variant is no longer tradeable. [[Noted]] variants of the dragon hasta(kp) that remain in the player's possession were converted into the item [[Fake dragon hasta(kp)]].
+}}
+{{Subject changes
+|date = 17 January 2019
+|update = Kebos Graphical Changes and Other Fixes
+|change = Item [[value]] decreased from 100,000 to 62,400 [[coins]].
+}}
+{{Subject changes
+|date = 14 January 2019
+|update = Konar Loot Table Balancing
+|type = hotfix
+|change = The Dragon hasta no longer deals full damage to the [[Corporeal Beast]].{{CiteTwitter|author=Old School RuneScape|url=https://twitter.com/OldSchoolRS/status/1084834960543043585|date=14 January 2019|archiveurl=https://reldo.runescape.wiki/i/103571|archivedate=25 May 2020}}
+}}
+{{Subject changes footer}}
+
+==References==
+{{Reflist}}
+
+{{Stab weapons}}
+{{Dragon equipment}}
+[[Category:Weapons with Special attacks]]
+[[Category:Weapons that inflict poison]]

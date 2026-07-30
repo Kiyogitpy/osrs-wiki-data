@@ -1,0 +1,214 @@
+{{Infobox Item
+|defver = 4
+|version1 = 1 dose
+|version2 = 2 dose
+|version3 = 3 dose
+|version4 = 4 dose
+|bucketname1 = (1)
+|bucketname2 = (2)
+|bucketname3 = (3)
+|bucketname4 = (4)
+|name1 = Tears of elidinis (1)
+|name2 = Tears of elidinis (2)
+|name3 = Tears of elidinis (3)
+|name4 = Tears of elidinis (4)
+|image1 = [[File:Tears of elidinis (1).png]]
+|image2 = [[File:Tears of elidinis (2).png]]
+|image3 = [[File:Tears of elidinis (3).png]]
+|image4 = [[File:Tears of elidinis (4).png]]
+|release = [[24 August]] [[2022]]
+|update = Tombs of Amascut
+|members = Yes
+|quest = No
+|tradeable = Yes
+|equipable = No
+|stackable = No
+|noteable = Yes
+|options = Drink, Drop
+|examine = Restores combat abilities and prayer for you and for nearby allies.
+|value = 30
+|weight = 0.453
+|id1 = 27333
+|id2 = 27331
+|id3 = 27329
+|id4 = 27327
+}}
+{{Synced switch
+|version1 = [[File:Tears of elidinis (1) detail.png|left|140px]]
+|version2 = [[File:Tears of elidinis (2) detail.png|left|110px]]
+|version3 = [[File:Tears of elidinis (3) detail.png|left|110px]]
+|version4 = [[File:Tears of elidinis (4) detail.png|left|110px]]
+}}
+'''Tears of Elidinis''' is an item that can be obtained from the [[Supplies (Tombs of Amascut)|supplies bag]] within the [[Tombs of Amascut]].
+
+Drinking it restores combat stats and [[prayer points]]. In addition, party members within one tile of the player who drinks it will also have some prayer points restored, though slightly less than the player who drank the tears.
+
+==Effects==
+===Stat restore===
+Stat level restoration is calculated with: <math>\lfloor \frac{BaseLevel}{4} + 3\rfloor</math>
+{| class="wikitable" style="text-align:center;"
+!{{SCP}} Level
+!Boost
+!{{SCP}} Level
+!Boost
+!{{SCP}} Level
+!Boost
+|-
+|'''1-3'''||+8||'''36-39'''||+17||'''72-75'''||+26
+|-
+|'''4-7'''||+9||'''40-43'''||+18||'''76-79'''||+27
+|-
+|'''8-11'''||+10||'''44-47'''||+19||'''80-83'''||+28
+|-
+|'''12-15'''||+11||'''48-51'''||+20||'''84-87'''||+29
+|-
+|'''16-19'''||+12||'''52-55'''||+21||'''88-91'''||+30
+|-
+|'''20-23'''||+13||'''56-59'''||+22||'''92-95'''||+31
+|-
+|'''24-27'''||+14||'''60-63'''||+23||'''96-99'''||+32
+|-
+|'''28-31'''||+15||'''64-67'''||+24
+|-
+|'''32-35'''||+16||'''68-71'''||+25
+|}
+
+===Prayer points===
+Prayer restoration is calculated with: <math>\lfloor BaseLevel \times \frac{1}{4} \rfloor + 10</math>
+
+{| class="wikitable" style="text-align:center;"
+!{{SCP|Prayer}} Level
+!Boost
+!{{SCP|Prayer}} Level
+!Boost
+!{{SCP|Prayer}} Level
+!Boost
+|-
+|'''1-3'''||+10||'''36-39'''||+19||'''72-75'''||+28
+|-
+|'''4-7'''||+11||'''40-43'''||+20||'''76-79'''||+29
+|-
+|'''8-11'''||+12||'''44-47'''||+21||'''80-83'''||+30
+|-
+|'''12-15'''||+13||'''48-51'''||+22||'''84-87'''||+31
+|-
+|'''16-19'''||+14||'''52-55'''||+23||'''88-91'''||+32
+|-
+|'''20-23'''||+15||'''56-59'''||+24||'''92-95'''||+33
+|-
+|'''24-27'''||+16||'''60-63'''||+25||'''96-99'''||+34
+|-
+|'''28-31'''||+17||'''64-67'''||+26
+|-
+|'''32-35'''||+18||'''68-71'''||+27
+|}
+
+===Prayer points (receiver)===
+Prayer restoration for nearby party members is calculated with: <math>\lfloor BaseLevel \times \frac{1}{10} \rfloor + 10</math>
+
+{| class="wikitable" style="text-align:center;"
+!{{SCP|Prayer}} Level
+!Boost
+!{{SCP|Prayer}} Level
+!Boost
+|-
+|'''1-9'''||+10||'''50-59'''||+15
+|-
+|'''10-19'''||+11||'''60-69'''||+17
+|-
+|'''20-29'''||+12||'''70-79'''||+18
+|-
+|'''30-39'''||+13||'''80-89'''||+18
+|-
+|'''40-49'''||+14||'''90-99'''||+19
+|}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 1 September 2022
+|update = Tombs of Amascut: Balancing & Bugfixes
+|change = The 1-dose variant of Tears of Elidinis are now more visually distinct.
+}}
+{{Subject changes footer}}
+
+===Gallery (historical)===
+{{Switch infobox
+|text1 = 1 dose
+|item1 =
+|text2 = 2 dose
+|item2 =
+|text3 = 3 dose
+|item3 =
+|text4 = 4 dose
+|item4 =
+}}
+{|style="text-align: center" cellpadding="15"
+|
+{{Synced switch
+|version1 = [[File:Tears of elidinis (1) detail (pre-release).png|center|300x150px]]
+|version2 = [[File:Tears of elidinis (2) detail (pre-release).png|center|300x150px]]
+|version3 = [[File:Tears of elidinis (3) detail (pre-release).png|center|300x150px]]
+|version4 = [[File:Tears of elidinis (4) detail (pre-release).png|center|300x150px]]
+}}
+|
+{{Synced switch
+|version1 = [[File:Tears of elidinis (1) detail v1.png|center|300x150px]]
+|version2 = [[File:Tears of elidinis (2) detail.png|center|300x150px]]
+|version3 = [[File:Tears of elidinis (3) detail.png|center|300x150px]]
+|version4 = [[File:Tears of elidinis (4) detail.png|center|300x150px]]
+}}
+|
+{{Synced switch
+|version1 = [[File:Tears of elidinis (1) detail.png|center|300x150px]]
+|version2 = [[File:Placeholder.png|center|link=]]
+|version3 = [[File:Placeholder.png|center|link=]]
+|version4 = [[File:Placeholder.png|center|link=]]
+}}
+|-
+|
+{{Synced switch
+|version1 = [[File:Tears of elidinis (1) (pre-release).png|center]]
+|version2 = [[File:Tears of elidinis (2) (pre-release).png|center]]
+|version3 = [[File:Tears of elidinis (3) (pre-release).png|center]]
+|version4 = [[File:Tears of elidinis (4) (pre-release).png|center]]
+}}
+|
+{{Synced switch
+|version1 = [[File:Tears of elidinis (1) v1.png|center]]
+|version2 = [[File:Tears of elidinis (2).png|center]]
+|version3 = [[File:Tears of elidinis (3).png|center]]
+|version4 = [[File:Tears of elidinis (4).png|center]]
+}}
+|
+{{Synced switch
+|version1 = [[File:Tears of elidinis (1).png|center]]
+|version2 = [[File:Placeholder.png|center|link=]]
+|version3 = [[File:Placeholder.png|center|link=]]
+|version4 = [[File:Placeholder.png|center|link=]]
+}}
+|-
+|
+{{Synced switch
+|version1 = Pre-release
+|version2 = Pre-release
+|version3 = Pre-release
+|version4 = Pre-release
+}}
+|
+{{Synced switch
+|version1 = 24 August 2022 –<br/>1 September 2022
+|version2 = 24 August 2022 –<br/>present
+|version3 = 24 August 2022 –<br/>present
+|version4 = 24 August 2022 –<br/>present
+}}
+|
+{{Synced switch
+|version1 = 1 September 2022 –<br/>present
+|version2 = [[File:Placeholder.png|center|link=]]
+|version3 = [[File:Placeholder.png|center|link=]]
+|version4 = [[File:Placeholder.png|center|link=]]
+}}
+|}
+
+{{Tombs of Amascut}}

@@ -1,0 +1,54 @@
+{{External|rs}}
+{{Infobox Scenery
+|name = Ticket Dispenser
+|image = [[File:Ticket Dispenser (darts).png|125px]]
+|release = [[27 July]] [[2004]]
+|update = Agility, Potions and Parties!
+|members = Yes
+|quest = None
+|location = [[Brimhaven Agility Arena]]
+|options = Tag
+|examine = Releases a ticket when the flashing arrow is above it.
+|map = {{Map|name=Ticket Dispenser (darts)|x:2772,y:9568|x:2783,y:9557|x:2783,y:9568|x:2794,y:9557|x:2794,y:9568|x:2794,y:9579|plane=0|mapID=10025|mtype=pin}}
+|id = 3581
+}}
+The '''ticket dispensers with darts''' are [[Ticket Dispenser|Ticket Dispensers]] found inside the [[Brimhaven Agility Arena]] where it will distribute [[Agility arena ticket]]s and [[Brimhaven voucher]]s to players that tag the correct dispenser in time, and are also an obstacle within the arena. Tagging the marked dispenser awards [[Agility]] [[experience]] scaled to the player's Agility level, and will display the message {{Mes|You have received an Agility Arena Ticket and Brimhaven Voucher!}}. 
+
+Attempting to touch a marked pillar after having touched it and claimed experience already will not award additional experience or tickets, and will display the message {{Mes|You can only get one ticket at a time, wait till the arrow moves again.}}.
+
+Attempting to touch an unmarked pillar will display the message {{Mes|You can only get a ticket when the flashing arrow is above the pillar.}}, and will award no experience or tickets.
+
+Failing to dodge the obstacle will cause the player to take damage, and will lower their Agility by 2. With 99 Agility the player will no longer fail the obstacle. When failing to dodge the obstacle, the message {{Mes|You were hit by some darts, something on them makes you feel dizzy!}} will be displayed.
+
+The amount of damage dealt by the darts is based on the player's current health, according to the formula below.{{CiteTwitter|author=Mod Ash|url=https://twitter.com/JagexAsh/status/707860724291411969|date=10 March 2016|archiveurl=https://web.archive.org/web/20200430184728/https://twitter.com/JagexAsh/status/707860724291411969|archivedate=30 April 2020|quote=[(...) while on the subject whats the math behind the damage the obstacles deal? it seems to decrease w/ hp] ((HP * 5) / 100) + 2}}
+
+<math>\left\lfloor \frac{ \text{Hitpoints} \cdot 5}{100} \right\rfloor + 2</math>
+
+==Agility info==
+{{Agility info
+|version1 = Tagging
+|version2 = Darts
+|version3 = Darts (Karamja gloves)
+|name = Ticket Dispenser
+|level1 = 1
+|xp1 = Varies
+|level2 = 40
+|xp2 = 30
+|level3 = 40
+|xp3 = 33
+|course = [[Brimhaven Agility Arena]]
+|type = Obstacle
+}}
+
+===Success rate===
+{{DropLogProject|success=yes|kills=53970}}
+
+{{Skilling success chart|label=Dart dodge success rate|showbefore=no
+|label1=|low1=131|high1=255|req1=40|color1=#f07c15|image1=Agility icon.png
+}}
+
+==References==
+{{Reflist}}
+
+{{Brimhaven Agility Arena}}
+{{Agility course obstacles}}

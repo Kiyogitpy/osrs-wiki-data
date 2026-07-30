@@ -1,0 +1,103 @@
+{{Infobox Item
+|name = Soulflame horn
+|image = [[File:Soulflame horn.png]]
+|release = [[14 May]] [[2025]]
+|update = Yama, the Master of Pacts: Out Today
+|members = Yes
+|quest = No
+|tradeable = Yes
+|bankable = Yes
+|equipable = Yes
+|stackable = No
+|noteable = Yes
+|options = Wield, Configure (-> Max Players), Drop
+|wornoptions = Configure (-> Radius, Max Players)
+|examine = A horn sculpted in the depths of the earth. Its violent reverbrations{{sic}} fan the flames of the soul.
+|value = 220000
+|weight = 0.375
+|exchange = Yes
+|id = 30759
+|leagueRegion = Kourend
+}}
+[[File:Soulflame horn detail.png|130px|left]]
+The '''soulflame horn''' is a weapon obtained as a rare drop from [[Yama]] that requires level 80 [[Magic]] to equip. It is a guaranteed drop when defeating him in a [[contract of harmony acquisition]] fight. The horn's main appeal is its special attack, which empowers nearby players' next melee attack, allowing its user to fill a support role in group content.
+
+==Combat stats==
+{{Infobox Bonuses
+|astab = +2
+|aslash = 0
+|acrush = +21
+|amagic = 0
+|arange = 0
+|dstab = 0
+|dslash = +7
+|dcrush = +3
+|dmagic = +11
+|drange = 0
+|str = +23
+|rstr = 0
+|mdmg = +1
+|prayer = 0
+|slot = weapon
+|speed = 5
+|attackrange = 1
+|combatstyle = Spiked
+|image = [[File:Soulflame horn equipped male.png]]
+|altimage = [[File:Soulflame horn equipped female.png]]
+}}
+
+{{CombatStyles|Spiked|speed=5|attackrange=1}}
+
+==Special attack==
+[[File:Entice.gif|thumb|left|200px|A player performing the soulflame horn's special attack, ''Entice'', with another player receiving its effect.]]
+The soulflame horn has a [[special attack]], ''Entice'', which is applied to up to 3 other players within a 3 tile radius of the user, costing 25% special attack energy per other player affected. The soulflame horn is only usable when in range of at least one other player but will also apply the ''Entice'' effect to the user, regardless of the number of affected players and without impacting the cost. The player may configure (while equipped) the radius and maximum number of allies affected by right clicking the horn.
+
+When under the effects of ''Entice'', the player's next melee attack within 10 ticks (6 seconds) is always a [[successful hit]]; this also applies to melee special attacks. For multi-hitting attacks (such as the [[dual macuahuitl]], [[Scythe of Vitur]], or [[dragon dagger]] special attack), this effect only applies to the ''first'' [[hitsplat]]. However, due to the intricacies surrounding the special attacks of the [[dragon claws]] and [[burning claws]], those will have their ''second'' accuracy check affected instead, and follow the corresponding damage patterns.
+
+If attacking another player, the effect is replaced by a 50% accuracy increase for their next melee attack.
+
+The special is primarily used with defence-draining specials such as the [[elder maul]], as this helps conserve special attack energy for more damaging attacks after the target's Defence has been reduced as much as possible.
+
+Inside [[Nightmare]], [[Nex]], all [[Raids]], [[Royal Titans]], and [[Yama]], all players, including [[Ironmen]], can receive the effects of ''Entice''. Outside of these areas, [[Main account#Experienced|main accounts]] must have [[Accept Aid]] turned on to receive the special attack's effect. [[Group ironmen]] can receive its effects outside of the aforementioned content if another member of the group uses it.
+
+If no other player is in radius and eligible of receiving ''Entice'', you will receive a message that says, "{{mes|colour=red|You blow your horn into the wind. No-one nearby is able to listen.}}". No effect will take place, the flame effect around the mouth of the horn will not appear, and no special attack energy will be used.
+
+The special attack has a cooldown of 4 ticks which is independent of [[Attack speed|weapons' attack speeds]].
+
+
+==Item sources==
+{{Drop sources|Soulflame horn}}
+
+==Used in recommended equipment==
+{{Used in recommended equipment|Soulflame horn}}
+
+==Gallery==
+<gallery mode="packed" heights="200" style="text-align:left">
+Soulflame horn concept art.png|Concept art of the soulflame horn, by [[Mod Grub]].
+</gallery>
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 22 July 2026
+|update = Summer Sweep-Up Gear & PvM Changes
+|change = The soulflame horn's special attack in PvP now increases the next melee attack's accuracy by 50%, down from 100%.
+}}
+{{Subject changes
+|date = 2 July 2025
+|update = Stackable Clues are here!
+|change = The soulflame horn can no longer be used for skilling [[tick manipulation]].
+}}
+{{Subject changes
+|date = 29 May 2025
+|update = Yama CAs & More!
+|change = 
+* Effects granted by the soulflame horn are no longer removed when players are healed by the [[phoenix necklace]].
+* A bug in which the [[burning claws|burning]] and [[dragon claws]] did not have their second hit from their special attacks guaranteed has been fixed.
+}}
+{{Subject changes footer}}
+
+{{Magic weapons}}
+{{Yama}}
+[[Category:Weapons with Special attacks]]
+[[Category:Collection log items]]

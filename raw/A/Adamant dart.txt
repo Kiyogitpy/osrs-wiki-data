@@ -1,0 +1,179 @@
+{{External|rsc=Adamantite Throwing Dart|rs}}
+{{Infobox Item
+|version1 = Unpoisoned
+|version2 = Poison
+|version3 = Poison+
+|version4 = Poison++
+|bucketname1 = (unp)
+|bucketname2 = (p)
+|bucketname3 = (p+)
+|bucketname4 = (p++)
+|name1 = Adamant dart
+|name2 = Adamant dart(p)
+|name3 = Adamant dart(p+)
+|name4 = Adamant dart(p++)
+|image1 = [[File:Adamant dart.png]]
+|image2 = [[File:Adamant dart(p).png]]
+|image3 = [[File:Adamant dart(p+).png]]
+|image4 = [[File:Adamant dart(p++).png]]
+|release1 = [[14 April]] [[2003]]
+|release2 = [[14 April]] [[2003]]
+|release3 = [[11 July]] [[2005]]
+|release4 = [[11 July]] [[2005]]
+|update1 = New Throwing Weapons!
+|update2 = New Throwing Weapons!
+|update3 = Farming
+|update4 = Farming
+|members = Yes
+|quest = No
+|tradeable = Yes
+|equipable = Yes
+|stackable = Yes
+|noteable = No
+|options = Wield, Drop
+|examine1 = A deadly throwing dart with an adamant tip.
+|examine2 = A deadly poisoned dart with an adamant tip.
+|examine3 = A deadly poisoned dart with an adamant tip.
+|examine4 = A deadly poisoned dart with an adamant tip.
+|value = 65
+|weight = 0.000
+|exchange = Yes
+|id1 = 810
+|id2 = 816
+|id3 = 5633
+|id4 = 5640
+}}
+{{Synced switch
+|version1 = [[File:Adamant dart detail.png|left|100px]]
+|version2 = [[File:Adamant dart(p) detail.png|left|100px]]
+|version3 = [[File:Adamant dart(p+) detail.png|left|100px]]
+|version4 = [[File:Adamant dart(p++) detail.png|left|100px]]
+}}
+'''Adamant darts''' are [[Ranged]] throwing weapons. To wield the player must have at least 30 Ranged. They can be obtained by either using the [[Smithing]] and [[Fletching]] skills or trading with another player. Adamant darts can be [[Poison#Weapon poisoning|poisoned]] and can be wielded with a [[shield]] or [[god book]] for protection.
+
+To make adamant darts, the player must have completed the [[Tourist Trap]] quest and have at least 74 Smithing and 67 Fletching. Each [[adamant bar]] will create 10 [[adamant dart tip]]s and the player will receive 62.5 Smithing experience. When [[feather]]s are added the player will receive 10 adamant darts and 15 Fletching experience per adamant dart. 
+
+==Combat stats==
+{{Infobox Bonuses
+|version1 = Unpoisoned
+|version2 = Poison
+|version3 = Poison+
+|version4 = Poison++
+|bucketname1 = (unp)
+|bucketname2 = (p)
+|bucketname3 = (p+)
+|bucketname4 = (p++)
+|astab = 0
+|aslash = 0
+|acrush = 0
+|amagic = 0
+|arange = 0
+|dstab = 0
+|dslash = 0
+|dcrush = 0
+|dmagic = 0
+|drange = 0
+|str = 0
+|rstr = +17
+|mdmg = 0
+|prayer = 0
+|slot = weapon
+|speed = 3
+|attackrange = 3
+|combatstyle = Thrown
+|image1 = [[File:Adamant dart equipped.png|100px]]
+|image2 = [[File:Adamant dart(p) equipped.png|100px]]
+|image3 = [[File:Adamant dart(p) equipped.png|100px]]
+|image4 = [[File:Adamant dart(p) equipped.png|100px]]
+|altimage1 = [[File:Adamant dart equipped female.png|70px]]
+|altimage2 = [[File:Adamant dart(p) equipped female.png|70px]]
+|altimage3 = [[File:Adamant dart(p) equipped female.png|70px]]
+|altimage4 = [[File:Adamant dart(p) equipped female.png|70px]]
+}}
+
+{{CombatStyles|Thrown|speed=3|attackrange=3}}
+
+==Creation==
+{{Switch infobox
+|text1 = Unpoisoned
+|item1 = {{Recipe
+|skill1 = Fletching
+|skill1lvl = 67
+|skill1boostable = Yes
+|skill1exp = 150
+|members = Yes
+|ticks = 0
+|mat1 = Adamant dart tip
+|mat1quantity = 10
+|mat2 = Feather
+|mat2quantity = 10
+|output1 = Adamant dart
+|output1quantity = 10
+}}
+|text2 = Poison
+|item2 = {{Recipe
+|members = Yes
+|ticks = 0
+|mat1 = Adamant dart
+|mat1quantity = 5
+|mat2 = Weapon poison
+|mat2quantity = 1
+|output1 = Adamant dart(p)
+|output1quantity = 5
+}}
+|text3 = Poison+
+|item3 = {{Recipe
+|members = Yes
+|ticks = 0
+|mat1 = Adamant dart
+|mat1quantity = 5
+|mat2 = Weapon poison(+)
+|mat2quantity = 1
+|output1 = Adamant dart(p+)
+|output1quantity = 5
+}}
+|text4 = Poison++
+|item4 = {{Recipe
+|members = Yes
+|ticks = 0
+|mat1 = Adamant dart
+|mat1quantity = 5
+|mat2 = Weapon poison(++)
+|mat2quantity = 1
+|output1 = Adamant dart(p++)
+|output1quantity = 5
+}}
+}}
+
+==Item sources==
+===Adamant dart===
+{{Drop sources|Adamant dart}}
+
+===Adamant dart(p)===
+{{Drop sources|Adamant dart(p)}}
+
+==Used in recommended equipment==
+{{Used in recommended equipment|Adamant dart}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 30 June 2021
+|update = Phosani's Nightmare
+|change = The adamant dart's ranged bonuses has been changed:
+* Ranged Attack bonus decreased from +11 to 0.
+* Ranged Strength bonus increased from +10 to +17.
+}}
+{{Subject changes
+|date = 22 August 2006
+|update = Naming conventions
+|change =
+*The extra strong poisoned variant was renamed from "Adamant dart(+)" to "Adamant dart(p+)".
+*The super strong poisoned variant was renamed from "Adamant dart(s)" to "Adamant dart(p++)".
+}}
+{{Subject changes footer}}
+
+{{Ranged weapons}}
+{{Adamant equipment}}
+[[Category:Darts]]
+[[Category:Weapons that inflict poison]]

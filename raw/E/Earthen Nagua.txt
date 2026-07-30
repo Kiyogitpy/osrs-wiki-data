@@ -1,0 +1,160 @@
+{{HasTask|Lesser Nagua}}
+{{Infobox Monster
+|version1 = Normal
+|version2 = Reinforced
+|version3 = Weakened
+|name = Earthen Nagua
+|image1 = [[File:Earthen Nagua.png|180px]]
+|image2 = [[File:Earthen Nagua (reinforced).png|180px]]
+|image3 = [[File:Earthen Nagua (weakened).png|180px]]
+|release = [[23 July]] [[2025]]
+|update = Varlamore: The Final Dawn Out Now
+|members = Yes
+|combat = 128
+|size = 2
+|examine = Strong, sharp and dangerous.
+|attributes = spectral
+|xpbonus = 7.5
+|flatarmour = -4
+|max hit = 13 total, [7+6]
+|aggressive = Yes
+|poisonous = No
+|attack style = Stab
+|attack speed = 4
+|slaylvl = 48
+|slayxp = 165
+|cat = Lesser Nagua
+|assignedby = chaeldar,konar
+|hitpoints = 160
+|att = 120
+|str = 120
+|def = 40
+|mage = 40
+|range = 1
+|attbns = 100
+|strbns = 0
+|amagic = 0
+|mbns = 0
+|arange = 0
+|rngbns = 0
+|dstab1 = 30
+|dstab2 = 50
+|dstab3 = 0
+|dslash1 = 50
+|dslash2 = 70
+|dslash3 = 0
+|dcrush1 = 50
+|dcrush2 = 10
+|dcrush3 = 0
+|dmagic = 60
+|dlight = 150
+|dstandard = 150
+|dheavy = 150
+|elementalweaknesstype = Air
+|elementalweaknesspercent = 15
+|poisonresistance = 0
+|venomresistance = 0
+|id1 = 14420
+|id2 = 14421
+|id3 = 14420
+}}
+'''Earthen nagua''' are [[Slayer monster|Slayer monsters]] that require level 48 [[Slayer]] to kill. They are found in the [[Tonali Cavern]] after completion of the [[The Final Dawn]] quest. As with [[Sulphur Nagua|sulphur]] and [[Frost Nagua|frost nagua]], earthen nagua have -4 [[flat armour]], so all successful hits will do an extra 4 damage to them. Because of this, it is useful to bring a [[Multi-hit weapons|multi-hit weapon]] such as the [[glacial temotli]], since each hit separately benefits from the flat armour.
+
+==Mechanics==
+When an earthen nagua is damaged after falling below 60% health, they enter a reinforced form, shifting their defences to be more resistant to [[Slash weapons|slash]] while being weaker to [[Crush weapons|crush]]. When they do so, a message in the chatbox states {{Mes|The nagua reinforces its outer body to protect itself.}} If a neutral damage type (such as [[poison]] or [[burn]]) lowers their health to below 60%, this effect will only activate after they are attacked with regular damage. Entering their reinforced form also clears burns but does not prevent a new instance of burning.
+
+Once an earthen nagua has entered its reinforced state, hitting it with a [[Special attacks|special attack]] while the weapon is set to crush causes their armour to shatter and become weakened, reducing all of their melee defence bonuses to 0, as well as restoring a small amount of prayer points. This mechanic '''cannot''' be triggered by the special attacks of the [[dual macuahuitl]] and [[blue moon spear]], despite having crush combat styles.
+
+Because earthen nagua can only be weakened after damaging them over 40% of their health, doing so is generally a less efficient usage of special attack energy than starting a kill by hitting it with a single multi-hitting special attack like that of the [[dragon dagger]]; the increased damage from hitting multiple times against negative [[flat armour]] will generally outweigh the effect of removing their defensive bonuses. However, the prayer restoration effect can be used to extend trips and reduce the need for supplies.
+
+If this weakened state needs to be triggered, using a [[dragon hasta]] special attack can be the cheapest way to do this, by using it while having only 5% energy remaining. The [[dragon mace]] can also be effective for this purpose. Alternatively, the [[Dinh's bulwark]] can be used to trigger the weakened state in multiple naguas at the same time.
+
+==Location==
+{{LocTableHead}}
+{{LocLine
+|name = Earthen Nagua
+|location = [[Tonali Cavern]] - Southern Cavern (middle floor)
+|levels = 128
+|members = Yes
+|mapID = -1
+|plane = 1
+|x:1286,y:9420|x:1293,y:9420|x:1289,y:9418|x:1295,y:9416|x:1286,y:9415|x:1291,y:9415|x:1288,y:9411|x:1293,y:9412
+|mtype = pin
+|leagueRegion = Varlamore
+}}
+{{LocLine
+|name = Earthen Nagua
+|location = [[Tonali Cavern]] - Southern Cavern (bottom floor)
+|levels = 128
+|members = Yes
+|mapID = -1
+|plane = 0
+|x:1290,y:9372|x:1291,y:9368|x:1295,y:9370|x:1307,y:9388|x:1304,y:9381|x:1337,y:9382|x:1333,y:9378|x:1327,y:9369|x:1322,y:9371
+|mtype = pin
+|leagueRegion = Varlamore
+}}
+{{LocLine
+|Name = Earthen Nagua
+|location = [[Tonali Cavern]] - Sun Chamber
+|levels = 128
+|members = Yes
+|mapID = -1
+|plane = 1
+|x:1326,y:9450|x:1330,y:9451|x:1333,y:9450|x:1335,y:9445|x:1333,y:9440|x:1330,y:9441|x:1326,y:9443|x:1324,y:9446
+|mtype = pin
+|leagueRegion = Varlamore
+}}
+{{LocTableBottom}}
+
+== Prayer Info ==
+{{Prayer info|level=40|xp=32|type=spectral}}
+
+==Drops==
+{{DropLogProject|kills=3361334}}
+
+===Runes===
+''There is a 6/32 (18.75%) chance to receive earth runes.''
+{{DropsTableHead}}
+{{DropsLine|name=Chaos rune|quantity=8-20|rarity=3/32}}
+{{DropsLine|name=Nature rune|quantity=8-15|rarity=2/32}}
+{{DropsLine|name=Death rune|quantity=8-13|rarity=2/32}}
+{{DropsLine|name=Earth rune|quantity=10-19|rarity=75/1264}} <!-- 6/32 * 25/79 -->
+{{DropsLine|name=Earth rune|quantity=20-30|rarity=111/1264}} <!-- 6/32 * 37/79 -->
+{{DropsLine|name=Earth rune|quantity=31-50|rarity=51/1264}} <!-- 6/32 * 17/79 -->
+{{DropsTableBottom}}
+
+===Ores===
+{{DropsTableHead}}
+{{DropsLine|name=Iron ore|quantity=8-15 (noted)|rarity=4/32}}
+{{DropsLine|name=Coal|quantity=8-15 (noted)|rarity=3/32}}
+{{DropsLine|name=Gold ore|quantity=4-8 (noted)|rarity=2/32}}
+{{DropsLine|name=Adamantite ore|quantity=1-2 (noted)|rarity=2/32}}
+{{DropsTableBottom}}
+
+===Other===
+{{DropsTableHead}}
+{{DropsLine|name=Soft clay|quantity=5-10 (noted)|rarity=3/32}}
+{{DropsLine|name=Blessed bone shards|quantity=20-40|rarity=2/32|gemw=no}}
+{{DropsLine|name=Earth orb|quantity=1-2 (noted)|rarity=1/32}}
+{{DropsLine|name=Earth talisman|quantity=1|rarity=1/32}}
+{{DropsTableBottom}}
+
+===Gem drop table===
+{{GemDropTable|1/32|naturetalisman=yes}}
+
+===Tertiary===
+{{DropsTableHead}}
+{{DropsLine|name=Clue scroll (elite)|quantity=1|rarity=Always|raritynotes=<ref name='elite' group="d">Elite clue scrolls and reward caskets are only dropped when completing an elite clue scroll asking you to kill an earthen nagua.</ref>|gemw=No|bucket=No}}
+{{DropsLine|name=Reward casket (elite)|quantity=1|rarity=Always|raritynotes=<ref name='elite' group="d" />|gemw=No|bucket=No}}
+{{DropsLine|name=Earthbound tecpatl|quantity=1|rarity=1/400}}
+{{DropsLineClue|type=hard|rarity=1/128|approx=yes}} <!-- for sure more common than 1/200 but idk -->
+{{DropsLine|name=Brimstone key|quantity=1|rarity={{Brimstone rarity|128|bonus=yes}}|raritynotes=<ref group=d>Brimstone keys are only dropped if killed on a [[Slayer task]] given by [[Konar quo Maten]].</ref>|gemw=No}}
+{{DropsTableBottom}}
+
+==Gallery==
+<gallery mode="packed" heights="200" style="text-align:left">
+Earthen Nagua concept art.png|Concept art for the Earthen Nagua, by [[Mod Jerv]].
+Earthen Nagua - reinforce and weaken animations.gif|Animations for an Earthen Nagua reinforcing its body and becoming weakened, by [[Mod Hend]].
+</gallery>
+
+{{Slayer monsters}}

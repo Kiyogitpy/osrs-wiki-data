@@ -1,0 +1,125 @@
+{{External|rs}}
+{{HasTask|Ogres|Skeletons}}
+{{Infobox Monster
+|version1 = 1
+|version2 = 2
+|version3 = 3
+|name = Skogre
+|image1 = [[File:Skogre (1).png|x300px]]
+|image2 = [[File:Skogre (2).png|x300px]]
+|image3 = [[File:Skogre (3).png|x300px]]
+|release = [[17 May]] [[2005]]
+|update = Zogre Flesh Eaters
+|members = Yes
+|combat = 44
+|size = 2
+|examine1 = It's falling apart!
+|examine2 = A partially decomposing zombie ogre.
+|examine3 = A skeletal ogre.
+|attributes = undead
+|xpbonus = 0
+|max hit = 5
+|aggressive = Yes
+|poisonous = [[Disease]] (10)
+|attack style = [[Crush]]
+|attack speed = 6
+|respawn = 50
+|slayxp = 71
+|cat1 = Ogres, Skeletons
+|cat2 = Ogres, Zombies
+|cat3 = Ogres, Skeletons
+|assignedby = turael,spria,vannaka
+|hitpoints = 71
+|att = 20
+|str = 36
+|def = 35
+|mage = 1
+|range = 1
+|attbns = 0
+|strbns = 0
+|amagic = 0
+|mbns = 0
+|arange = 0
+|rngbns = 0
+|dstab = 0
+|dslash = 0
+|dcrush = 0
+|dmagic = 0
+|dlight = 0
+|dstandard = 0
+|dheavy = 0
+|poisonresistance = 0
+|venomresistance = 0
+|immunecannon = No
+|immunethrall = No
+|id1 = 872
+|id2 = 878
+|id3 = 879
+}}
+'''Skogres''' are skeletal ogres encountered during the [[Zogre Flesh Eaters]] quest, and can be found in [[Jiggig]] and [[Jiggig Dungeon]] south-east of [[Castle Wars]]. An aggressive skogre may also appear when you bury [[zogre bones]] inside [[Jiggig]].
+
+==Locations==
+{{LocTableHead}}
+{{LocLine
+|name = Skogre
+|location = [[Jiggig]]
+|levels = 44
+|members = Yes
+|mapID = 0
+|plane = 0
+|x:2461,y:3047|x:2466,y:3052|x:2469,y:3039|x:2480,y:3046
+|mtype = pin
+|leagueRegion = Kandarin
+}}
+{{LocLine
+|name = Skogre
+|location = [[Jiggig Dungeon]]
+|levels = 44
+|members = Yes
+|mapID = 10084
+|plane = 2
+|x:2483,y:9413|x:2472,y:9460|x:2470,y:9435|x:2464,y:9380|x:2458,y:9413|x:2453,y:9393|x:2461,y:9403|x:2485,y:9447|x:2442,y:9436
+|mtype = pin
+|leagueRegion = Kandarin
+}}
+{{LocTableBottom}}
+
+==Strengths and weaknesses==
+Skogres are almost immune to normal weapons (you will hit just as often, but damage is reduced by 75%).{{CiteTwitter|author=Mod Ash|url=https://twitter.com/JagexAsh/status/1747570723487461880|date=17 January 2024|archiveurl=https://reldo.runescape.wiki/i/99577|archivedate=18 January 2024|quote=Damage divided by 4. I didn't see any sign of a floor.}} [[Brutal arrows]] are effective against them, as is the [[Crumble Undead]] spell (however, damage is halved, for a maximum of 7). The [[salve amulet]] and its variants are effective against Skogres as they are undead.
+
+Skogres are also capable of infecting the player with [[disease]]. Disease can be cured with [[Sanfew serum]] or [[Relicym's balm]], the latter of which may be bought from [[Uglug Nar]] outside Jiggig for {{Coins|200}}. An [[inoculation bracelet]] will prevent damage taken from disease, but will not grant immunity to becoming diseased. 
+
+When you attempt to bury their bones after killing them, a new one may spawn and attack you.
+
+==Money making==
+{{Mmgsection|Killing skogres and zogres}}
+
+==Drops==
+===100%===
+{{DropsTableHead}}
+{{DropsLine|name=Zogre bones|quantity=1|rarity=Always}}
+{{DropsLine|name=Ogre coffin key|quantity=1|rarity=Always}}
+{{DropsTableBottom}}
+
+===Tertiary===
+{{DropsTableHead}}
+{{DropsLine|name=Skeleton champion scroll|quantity=1|rarity=1/5000|raritynotes={{refn|group=d|Skeleton champion scrolls are only dropped by skogres with the examine text {{mes|A skeletal ogre.}} {{CiteTwitter|author=Mod Ash|url=https://twitter.com/JagexAsh/status/1032238765098586113|date=22 August 2018|archiveurl=https://web.archive.org/web/20200430113017/https://twitter.com/JagexAsh/status/1032238765098586113|archivedate=30 April 2020|quote=[I just got a zombie champion scroll from Zogres, can I get a skeleton scroll from Skogres?] The ones with a description of "A skeletal ogre" give that. The other two types give the zombie one.|name=skogreslotmachine}}}}|gemw=No}}
+{{DropsLine|name=Zombie champion scroll|quantity=1|rarity=1/5000|raritynotes={{refn|group=d|Zombie champion scrolls are dropped by the skogre playing the drums in western Jiggig, and by skogres with the examine text {{mes|It's falling apart!}} {{NamedRef|skogreslotmachine}}}}|gemw=No}}
+{{DropsLine|name=Zogre bone|quantity=1|rarity=1/4|raritynotes=<ref group=d>Zogre bones are only dropped during [[Rag and Bone Man II]]. Rate is most probably 1/4, like all the other bones. Possibly only dropped by Skogres that drop the zombie champion scroll.</ref>|gemw=No}}
+{{DropsTableBottom}}
+{{Reflist|group=d}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|daterange = 12 – 19 December 2005
+|change = The drumming variant of the NPC was renamed from "Zogre" to "Skogre".
+}}
+{{Subject changes footer}}
+
+==References==
+{{Reflist}}
+
+{{Zogre Flesh Eaters}}
+[[Category:Ogres]]
+[[Category:Undead]]

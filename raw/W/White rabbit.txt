@@ -1,0 +1,83 @@
+{{External|rs}}
+{{Infobox NPC
+|name = White rabbit
+|image = [[File:White rabbit dashing.png|160px]]
+|release = [[28 November]] [[2006]]
+|update = Eagles' Peak
+|members = Yes
+|race = Bunny
+|location = [[Piscatoris Hunter area]]
+|examine = ''Cannot be examined''
+|map = No
+|id = No
+|leagueRegion = Kandarin
+}}
+[[File:White rabbit icon.png|left]]
+The '''white rabbit''' is a rabbit that players can capture with the [[Hunter]] skill at level 27 or above, granting 144 Hunter experience. Completion of the [[Eagles' Peak]] quest is also required.
+
+When caught, they drop a [[rabbit foot]], which can be made into a [[strung rabbit foot]] at level 37 [[Crafting]] by using a [[ball of wool]] on it. A strung rabbit foot will increase the chance of a bird nest containing a [[bird's egg]].
+
+==Hunter info==
+{{Hunter info
+|name = White rabbit
+|level = 27
+|xp = 144
+|trap = {{plink|Rabbit snare}}
+|bait = {{plink|Ferret}}
+|retaliation = No
+}}
+
+{{DropsTableHead}}
+{{DropsLineSkill|name=Bones|quantity=1|rarity=Always|skill=Hunter}}
+{{DropsLineSkill|name=Raw rabbit|quantity=1|rarity=Always|skill=Hunter}}
+{{DropsLineSkill|name=Rabbit foot|quantity=1|rarity=Always|skill=Hunter}}
+{{DropsTableBottom}}
+
+==Hunting spot location==
+{{Map|align=left|width=250|height=250|zoom=0|mtype=rectangle
+|2332:3609,rectX:14,rectY:10
+|2317:3633,rectX:19,rectY:13
+|2331:3531,rectX:17,rectY:14
+|caption=Location of the white rabbits in the [[Piscatoris Hunter area]] ({{Fairycode|AKQ}}).}}
+{{clear}}
+==Hunting technique==
+[[File:White rabbit caught.png|thumb|right|200px|A rabbit caught in a rabbit snare.]]
+The hunting technique is unique for this creature. First off, it requires a [[ferret]], which can be caught in the same area by using a [[box trap]]. Additionally, a couple of [[rabbit snare]]s are needed.
+
+Upon flushing a [[rabbit hole]], with a ferret in the inventory, a rabbit will leave a random hole and flee into one of the other holes. In order to catch the rabbit, the player has to set up rabbit snares along the paths between the holes, so that the rabbit will run into the snare and get caught.
+
+===Multiple traps===
+Rabbit snaring can be done with multiple traps at once, with the maximum amount of traps depending on the player's Hunter level.
+
+{| class="wikitable align-center-2"
+! {{SCP|Hunter}}
+! Traps
+|-
+| 1 || 1
+|-
+| 20 || 2
+|-
+| 40 || 3
+|-
+| 60 || 4
+|-
+| 80 || 5
+|}
+
+===Ferret preservation chance===
+The chance of keeping one's ferret after it flushes a rabbit out of its hole scales with Hunter level, ranging from around an 80.9% chance at level 27, up to a 100% chance at level 99.{{CiteTwitter|author=Mod Ash|url=https://twitter.com/JagexAsh/status/1387030889624899586|date=27 April 2021|archiveurl=https://web.archive.org/web/20210427131834/https://twitter.com/JagexAsh/status/1387030889624899586|archivedate=27 April 2021|quote=Your chance of keeping it is 75% at level 1, 100% at level 99. Interpolate linearly between those.}}
+{{Skilling success chart|label=Ferret preservation chance|xlabel=Hunter level|showbefore=no
+|label1=Flushing a rabbit hole|low1=190|high1=255|req1=27|color1=#645750|image1=Ferret.png
+}}
+
+==Trivia==
+* Despite being called 'white rabbits', their fur appears to be light brown or beige.
+* The white rabbit cannot be examined, unlike virtually all other creatures.
+
+==References==
+{{Reflist}}
+
+{{Hunter creatures}}
+{{Bird nest}}
+
+[[Category:Needs skilling success chart]]

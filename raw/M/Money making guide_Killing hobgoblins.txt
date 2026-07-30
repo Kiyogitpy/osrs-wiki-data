@@ -1,0 +1,45 @@
+{{mmgtable
+|Activity = Killing [[hobgoblin]]s
+|Image = [[File:Hobgoblin.png|x300px]]
+|Members = No
+|Category = Combat/Mid
+|Intensity = Moderate
+|Skill = 50+ {{SCP|Defence}}{{SCP|Attack}}{{SCP|Strength}}
+|Other = None
+|Item = [[Rune armour]], [[rune scimitar]], [[amulet of strength]]
+|Quest = None
+|Location = [[Edgeville Dungeon]]
+|Experience1 = Combat
+|Experience1num = (29+49)/2 * 4<!-- assuming you kill the two types in a 1:1 ratio-->
+|Experience2 = Hitpoints
+|Experience2num = (29+49)/2 *(4/3)
+|isperkill = y
+|kph = {{#vardefineecho:killperhour|200}}
+|Input1 = Tuna
+|Input1num = 30/{{#var:killperhour}}<!-- idk lets say you use like 30 lol-->
+|Output1 = Law rune
+|Output1num = 2*(3/128)
+|Output2 = Chaos rune
+|Output2num = 3*(2/128)
+|Output3 = Nature rune
+|Output3num = 4*(2/128)
+|Output4 = Cosmic rune
+|Output4num = 2*(1/128)
+|Output5 = Limpwurt root
+|Output5num = 1*(22/128)<!-- the ones with spears are 21/128 but it wont make much difference -->
+|Output6 = Goblin mail
+|Output6num = 1*(5/128)
+|Output7 = Uncut sapphire
+|Output7num = 1*(2/128)*(32/128)
+|Output8 = Uncut emerald
+|Output8num = 1*(2/128)*(16/128)
+|Output9 = Uncut ruby
+|Output9num = 1*(2/128)*(8/128)
+|Output10 = Uncut diamond
+|Output10num = 1*(2/128)*(2/128)
+|Details = [[File:Hobgoblin (Edgeville Dungeon) safespot.png|thumb|A potential [[safespot]] for ranged/magic combat.|right|x300px]]
+'''The profit rate assumes {{#var:kph}} kills per hour. Your actual profits may be higher or lower depending on your speed and luck.'''
+
+[[Hobgoblin]]s can be found in the [[Edgeville Dungeon]] (north of the [[hill giants]]) and on the peninsula west of the [[Crafting Guild]]. They primarily drop [[limpwurt root]]s, but have a few [[rune]] and [[gem]] drops that are worth picking up. After filling up an inventory with loot, players can use a [[brass key]] as a shortcut to bank at the [[Grand Exchange]].
+}}
+{{Money making}}

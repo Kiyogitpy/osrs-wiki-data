@@ -1,0 +1,56 @@
+{{3pc}}
+[[File:HDOS icon.png|left|x100px]]
+[[File:Login screen hdos.png|thumb|The login screen for HDOS]]
+'''HDOS''', or '''High-Detail Old School''', is a closed-source third-party client for ''[[Old School RuneScape]]''. It is one of two non-Jagex clients on the [[Update:Third Party Client Guidelines|approved client list]] that players are permitted to use, along with [[RuneLite]]. When installed, HDOS can be launched as a standalone client or through the official [[Jagex Launcher]].
+
+The stated goal of HDOS is to emulate the era of [[rsw:RuneScape High Detail|RuneScape HD]] that was originally released [[1 July]] [[2008]].{{CiteGeneral|url=https://www.hdos.dev|title=Frequently Asked Questions: Why HDOS?|accessdate=2022-07-08|archiveurl=https://archive.ph/3ExUG|archivedate=8 July 2022|quote=For many RuneScape players, the 2007-era graphics do not resonate with them as it was before the time they were truly immersed by RuneScape. The HDOS client allows players that enjoyed the look and feel of 2009-2011 RuneScape to experience that era while playing Old School RuneScape today.}}
+
+== History ==
+Development of HDOS had officially begun by [[8 May]] [[2020]].
+
+On [[17 June]] [[2022]], [[Jagex]] made an announcement regarding third-party clients, stating that only clients listed in the [[Update:Third Party Client Guidelines|approved client list]] shall be allowable for players' use. HDOS received Jagex's approval alongside [[RuneLite]] and, at the time, [[OSBuddy]].
+
+HDOS was built on a [[rsw:Build number|530 revision]] client. The engine is primarily written in [[Java]], although [https://en.wikipedia.org/wiki/Kotlin%20(programming%20language) Kotlin] is also used for a variety of applications.
+
+== Features ==
+[[File:HDOS Client.png|thumb|alt=A player using the HDOS client.|A player using the HDOS client.]]
+HDOS is an entirely standalone client, as opposed to other third-party clients that work via "client injection" — modifying the binary code of the official [[Jagex]] client. Modifications to the game engine can be performed because the HDOS client is written independently from the official ''Old School RuneScape'' client, allowing for unique capabilities and features.
+
+=== Increased performance ===
+HDOS is capable of utilising multiple CPU cores at a time and introduces a rendering pipeline that uses more up to date technology than the original game engine, resulting in much higher 3D rendering performance. As a result, HDOS maintains stable framerates on a larger range of hardware.{{CiteGeneral|url=https://hdos.dev/dev-blog/blog-introduction|title=Developer Blog 1: Introduction|author=|date=|accessdate=2025-01-13|publisher=|archiveurl=https://web.archive.org/web/20240313134712/https://hdos.dev/dev-blog/blog-introduction|archivedate=13 March 2024|quote=}}
+
+=== Plugins ===
+Similarly to [[RuneLite]], HDOS features support for plugins which extend the functionality of the client. The first client revision to feature plugin support was released on [[28 April]] [[2022]]. Although the first batch included a set amount of user-voted plugins, as of early 2023 the plugins are handled in a subsystem within the client, which supports direct forking of RuneLite plugins as well as further modifications for HDOS's engine.{{CiteGeneral|url=https://hdos.dev/dev-blog/blog-plugins|title=Developer Blog: Plugin Beta is here!|author=Brainfree|date=2023-07-01|accessdate=2023-07-03|publisher=HDOS|archiveurl=https://reldo.runescape.wiki/i/105855|archivedate=2023-07-03|quote=}}
+
+=== Increased view distance ===
+{| class="floatright"
+|[[File:HDOS View distance 6.png|alt=Lumbridge (before)|thumb|260px|Unrestored [[Lumbridge]] (view distance: 6)]]
+|[[File:HDOS View distance 12.png|alt=Lumbridge (after)|thumb|260px|Restored Lumbridge (view distance: 12)]]
+|}
+In ''Old School RuneScape'', the player is normally able to see up to 111 tiles away. In the HDOS client, the player is now able to render up to 200 tiles.
+
+==== Rendering NPCs in distance ====
+Using the official client, NPCs are only rendered up to a certain view distance, as it was never intended for the player to see further than 111 tiles.
+
+HDOS includes an option to render NPCs further away, to account for the increased view distance of the client. To accomplish this effect, the client will load the data of the region the player is in, as well as the regions they are able to view depending on their set view distance. For NPCs that extend past the normal range of 56 tiles, the HDOS client will detect where those NPCs would be and instead spawn "fake NPCs". Because this effect is client-sided, NPCs past the normal range are not able to be interacted with.
+
+=== Map restoration ===
+Shortly after the RuneScape High Detail update in 2008, Jagex made an effort to overhaul and modernise many areas in RuneScape utilising the new features [[RuneTek|RuneTek 4]] had to offer. A significant part of the HDOS project is to restore areas of the ''Old School RuneScape'' map to reflect the look and feel they had during their post-HD update era. This is done by making modifications to maps in compliance with ''Old School RuneScape's'' server-side rules. To achieve this, the HDOS client also leverages the ability to remove or add entities that are not actually present in the ''Old School RuneScape''.
+
+=== Map region filtering ===
+{| class="floatright"
+|[[File:HDOS Map Region Filtering off.png|alt=Fire Altar (no map filter)|thumb|260px|[[Fire Altar]] (Map Region Filtering off)]]
+|[[File:HDOS Map Region Filtering on.png|alt=Fire Altar (with map filter)|thumb|260px|Fire Altar (Map Region Filtering on)]]
+|}
+''Old School RuneScape'' maps are loaded in "regions" — 64x64 tile areas comprised of several 8x8 "chunks" — which are organized on a grid that Jagex uses to produce the world map. 
+
+Underground areas and certain other instances are kept separate from the mainland map of the game. Because of this, extending the view distance resulted in revealing areas that were never intended to be seen from certain positions. Map Region Filtering is able to correct this and filter out areas that were not intended for player view.
+
+== References ==
+{{reflist}}
+
+==External links==
+* [https://www.hdos.dev/ HDOS website]
+* [https://gitlab.com/hdos/ HDOS GitLab repository]
+
+{{mechanics}}

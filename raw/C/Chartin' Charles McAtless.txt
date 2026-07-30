@@ -1,0 +1,105 @@
+{{Infobox NPC
+|version1 = Talk-to
+|version2 = Get-training
+|name = Chartin' Charles McAtless
+|image = [[File:Chartin' Charles McAtless.png|120px]]
+|release = [[19 November]] [[2025]]
+|update = Sailing is OUT TODAY!
+|members = Yes
+|race = [[Human]]
+|location = [[Pandemonium Cave]]
+|gender = Male
+|options1 = Talk-to
+|options2 = Talk-to, Get-training
+|examine = A mappy chappy.
+|map = {{Map|mapID=-1|x=3046|y=9387|mtype=pin}}
+|id1 = 288
+|id2 = 1554
+|leagueRegion = No
+}}
+[[File:Chartin' Charles McAtless chathead.png|left]]
+'''Chartin' Charles McAtless''' is a blind mapmaker with a mute seeing eye parrot named Spot. He is the target of a [[spyglass]] [[Sea charting]] task. He is located inside the [[Pandemonium Cave|cave on The Pandemonium]], next to the [[Bank Crab]].
+
+For completely charting an ocean, he awards the player bonus [[Sailing]] experience and the ability to purchase various Sailing-related ales that provide unique boosts and effects. Each has an additional unique effect when stored in a [[Keg (facility)|keg]] onboard a [[player-owned ship]]. Charles does not have a shop interface and all drinks are purchased through dialogue. 
+
+==Training==
+'''Note:''' '''You must have the captain's log in your inventory to receive the bonus XP.''' If the player boosted their Sailing level to finish charting an area, they must boost it again before talking to Charles in order to receive the bonus experience. For example, if the player charted the Western Ocean by boosting to 66 Sailing, they must boost to 66 again before claiming the experience. 
+
+{| class="wikitable sortable lighttable"
+|-
+! Ocean !! {{SCP|Sailing}} Bonus Sailing XP
+|-
+| [[Sunset Ocean]] || 2,000
+|-
+| [[Ardent Ocean]] || 5,000
+|-
+| [[Unquiet Ocean]] || 6,000
+|-
+| [[Western Ocean]] || 20,000
+|-
+| [[Shrouded Ocean]] || 30,000
+|-
+| [[Northern Ocean]] || 35,000
+|-
+| Miscellaneous || 15,000
+|-
+|100% Completion Bonus
+|100,000
+|-
+! '''Total''' || 213,000
+|}
+
+==Ales==
+Charles will sell single ales for 300 coins or 25 noted ales (enough to fill a keg) for 7,500 coins once the unlock requirements have been met. There does not appear to be a limit on how much ale can be purchased.
+
+To purchase any of the ales after speaking with Charles, select "What do I get from charting the sea?", then "Can you tell me about these drinks?"
+
+For the purposes of Charles's calculations, the [[Sea_charting/By_oceans#Miscellaneous_2|miscellaneous]] categories (Bonus Drinks, Bonus Currents, Bonus Dives, and Bonus Weather) each count as a "sea," so in total there are 74 "seas" &ndash; 70 proper seas and 4 miscellaneous categories.
+{| class="wikitable"
+|+
+! colspan="2" |Ale
+! style="min-width: 105px;" | Drunk effect
+!Keg effect
+!Unlock Requirement
+!Effective requirement
+!Minimum level seas
+|-
+|{{Plinkt|Kraken ink stout}}
+| {{SCP|Sailing|+1|link=yes}}<br>{{SCP|Magic|+2|link=yes}}
+|Increases the likelihood of [[ocean encounters]] by 4%.
+|Completely [[Sea charting|charting]] 5 seas in the [[Ardent Ocean]], and 5 seas in the [[Unquiet Ocean]].
+|{{SCP|Sailing|38}}
+| [[Kharidian Sea]], [[Bay of Sarim]], [[Lumbridge Basin]], [[Mudskipper Sound]], [[Catherby Bay]]; [[Red Reef]], [[Anglerfish's Light]], [[Bay of Elidinis]], [[Pearl Bank]], [[The Lonely Sea]]
+|-
+|{{Plinkt|Perildance bitter}}
+| {{SCP|Sailing|+1|link=yes}}<br>{{SCP|Ranged|+2|link=yes}}<br>{{SCP|Strength|+2|link=yes}}<br>{{SCP|Magic|-2|link=yes}}
+|Increases the max hit of [[Cannon (facility)|cannons]] by one.
+|Completely [[Sea charting|charting]] 8 seas in the [[Western Ocean]], and 5 seas in the [[Shrouded Ocean]].
+|{{SCP|Sailing|38}}
+| [[Great Sound]], [[Crabclaw Bay]], [[Gulf of Kourend]], [[Hosidian Sea]], [[Pilgrims' Passage]], [[Litus Lucis]], [[Crystal Sea]], [[Moonshadow]]; any five of [[Fortis Bay]], [[Aureum Coast]], [[Wyrm's Waters]], [[The Skullhorde]], [[Sapphire Sea]], [[Western Gate]]
+|-
+|{{Plinkt|Trawler's trust}}
+| {{SCP|Sailing|+2|link=yes}}<br>{{SCP|Fishing|+2|link=yes}}
+|Grants a 5% chance to catch an extra fish while [[deep sea trawling]].
+|Completely [[Sea charting|charting]] 50 seas across all oceans.
+| {{SCP|Sailing|57}}
+| Any 50 seas outside of the [[Northern Ocean]], the crystal-flecked waters of the [[Western Ocean]], and the tangled kelp region of the [[Shrouded Ocean]].
+|-
+|{{Plinkt|Horizon's lure}}
+| {{SCP|Sailing|+4|link=yes}}<br>{{SCP|Thieving|-2|link=yes}}
+|Boosts all sources of Sailing experience by 2.5%.
+|Completely [[Sea charting|charting]] 70 seas across all oceans. At the time of Sailing's release, this is all the seas available.
+| {{SCP|Sailing|78}} and {{SCP|Construction|72}} ([[Eternal brazier]])
+| All seas.
+|}
+
+==Dialogue==
+{{Hastranscript|npc}}
+
+==Trivia==
+*Spot, the mute parrot on Charles' shoulder, may be a reference to ''{{wp|Pirates of the Caribbean: Curse of the Black Pearl}}'' in which a mute pirate named Cotton has a parrot to talk for him.
+*When purchasing drinks from Charles, if you do not have enough coins, he will claim you do not have enough space to hold it all. You only need one inventory space as he will give you the drinks in noted form.
+*This NPC is a reference to the real-life bodybuilder {{wp|Charles Atlas}}.
+* Charles had a festive override wearing a [[Santa hat]] during the [[2025 Christmas event/Gallery|2025]] Christmas event.
+
+{{Sea charting}}

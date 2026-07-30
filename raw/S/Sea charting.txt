@@ -1,0 +1,544 @@
+[[File:Captain's log sea charting interface.png|thumb|right|The [[Captain's log]] displaying some sea charting tasks for the Port of Sarim.]]
+[[File:Sea charting icon.png|left]]
+'''Sea charting''' is a [[Sailing]] activity in which players perform tasks around the sea to receive one-time rewards of experience and items. The [[Captain's log]] contains records of completed charting tasks and hints for where to find incomplete ones. These tasks vary from simple exploration to puzzles and even data collection, many of which require specific tools to complete.
+
+Charting tools can be collected from your ship's cargo hold or from the associated task NPC. The [[crowbar]] is rewarded upon completion of the quest [[Prying Times]], and the [[current duck]] is rewarded upon completion of [[Current Affairs]].
+
+Completing every charting task requires 78 Sailing{{Boostable|yes}} or higher, as well as an [[eternal brazier]] to navigate through [[icy seas]] and a [[adamant helm]] or better to navigate through [[tangled kelp]] and [[crystal-flecked waters]].
+
+For all experience rewards from charting, categorised into lists of seas and tasks, see [[Sea charting/By oceans|this page]].
+
+Upon completing all charting tasks for a location, [[rapids]] will appear. Players with the appropriate [[helm]] built on their boat can gain a small speed boost by navigating through these rapids.
+
+==Tools==
+Charting tools are used to complete various charting tasks. Each type of task grants a certain amount of [[Sailing]] experience upon completion, and the required levels for these activities can be [[temporary skill boost|boosted]].
+[[File:Spyglass location bubbles.png|thumb|right|A location where the [[spyglass]] can be used.]]
+[[File:Current duck location ripples.png|thumb|right|A location where the [[current duck]] can be used.]]
+
+The below charting tools can be withdrawn from the [[cargo hold]] interface on a [[boat]], as long as the tools are not already kept in the [[inventory]] or the [[bank]]. Charting tools that are lost or destroyed can always be retrieved from this cargo hold. Players can withdraw these tools separately or right-click to "Take all".
+
+{| class="wikitable qc-active align-center-4 align-center-5"
+!style="width:65px" data-sort-value='level'|Level
+!colspan="2" |Tool
+!style="width:80px"|Task type
+!XP
+!Description
+|-
+|{{SCP|Sailing|1}}
+|{{plinkt|Captain's log}}
+|Generic
+|35
+|Click a scenery object with a 'Chart' option. Some objects are on land.
+|-
+|{{SCP|Sailing|1}}
+|{{plinkt|Spyglass}}
+|Spyglass
+|50
+|Observe notable areas when your ship is positioned upon a group of bubbles, or "glowing spots", on the ocean surface. Some of these spots are on land.<br/>''NPCs can still attack you during spyglass cutscenes.''
+|-
+|{{SCP|Sailing|12}}
+|{{plinkt|Crowbar}}
+|Crates
+|75
+|Pry open [[sealed crate]]s found at sea and choose whether you want to drink what you find inside. The quest [[Prying Times]] teaches the player how to use the crowbar.
+|-
+|{{SCP|Sailing|22}}
+|{{plinkt|Current duck}}
+|[[Sea charting/Current|Current]]
+|125
+|Track the currents of the sea when your ship is positioned upon a ripple on the ocean surface by placing and following the duck. The quest [[Current Affairs]] teaches the player how to use the [[current duck]].
+|-
+|rowspan="2"|{{SCP|Sailing|38}}
+|{{plinkt|Fishbowl helmet}}
+|rowspan="2"|Diving
+|rowspan="2"|175
+|rowspan="2"|Gather sea depth data after assisting a [[mermaid guide]]. It requires partial completion of the [[Freeing Pirate Pete]] subquest of the [[Recipe for Disaster]] quest.
+
+{{plink|Medallion of the deep}} can also be used in place of the [[fishbowl helmet]] & [[diving apparatus]].
+|-
+|{{plinkt|Diving apparatus}}
+|-
+|{{SCP|Sailing|57}}
+|{{plinkt|Portable weather station}}
+|[[Sea charting/Weather|Weather]]
+|250
+|Help a [[Meaty Aura Logist|troll meteorologist]] document local weather by using the [[portable weather station]] they provide, take readings and sail accordingly before returning the [[Data_filled_portable_weather_station|portable weather station]] back to them.
+|-
+|}
+
+==Charting experience==
+Charting rewards various amounts of [[Sailing]] experience, with significant bonus experience for completing every charting task in any given sea or ocean. Furthermore, full completion of all 358 charting tasks grants an additional 100,000 experience. Altogether, players are able to earn a total of 691,270 [[Sailing]] experience from these tasks. It is therefore worthwhile to complete these tasks between [[port tasks]] and [[Barracuda Trials]].
+
+Experience bonuses for completing individual seas and oceans can be found in detail on [[Sea charting/By oceans|this page]]. Tasks are also separated by oceans on that page, for easier visible milestones. Experience bonus rewards for fully charting oceans must be claimed from [[Chartin' Charles McAtless]] in the [[Pandemonium Cave]].
+
+The Sailing [[pet]], [[Soup]], has a 1/30,000 chance of dropping from each charting task. The cumulative chance of obtaining Soup by completely charting all oceans is approximately 1/84.3.
+
+==Tile markers==
+Tile markers for where to collect weather data can be found here.
+{{Tile markers box|align=left|Module:Tile markers/Meaty Aura Logist.json}}
+{{clear|left}}
+==All tasks==
+You can enter your username below to highlight and hide the tasks that you've finished. You can also see the [[Sailing/Map|'''interactive map''']] of all the sea charting tasks, with your completed tasks automatically highlighted.
+
+{{Sync}}
+
+{| class="wikitable lighttable sortable sticky-header sea-charting-table qc-active align-center-1 align-center-2 align-center-7 {{#if:{{{collapsible|}}}|mw-collapsible|}}"
+! style="width: 0px;" data-sort-value='level' | Level
+! style="width: 110px;" | Type
+! | Task
+! style="width: 150px;" | Sea
+! style="width: 130px;" | Ocean
+!class="unsortable"|Location
+! style="width: 65px;" | <span style="cursor:help; border-bottom:1px dotted;" title="Estimated percentage of players who have completed each task, based on wiki crowdsourcing">Comp%</span>
+{{SeaChartRow|Find a [[Crashed glider (Sea charting)|crashed glider]] south of the [[Karamja]] Shipyard.|id=7|level=1|type=Generic|hazard=|sea=Kharidian Sea|ocean=Ardent Ocean|location=2987,3010}}
+{{SeaChartRow|Find the [[wreck of the Pandemonium II]] west of [[the Pandemonium]].|id=15|level=1|type=Generic|hazard=|sea=Kharidian Sea|ocean=Ardent Ocean|location=2973,2994}}
+{{SeaChartRow|Find the [[wreck of the Pandemonium III]] west of the [[Kharidian Bandit Camp]].|id=16|level=1|type=Generic|hazard=|sea=Kharidian Sea|ocean=Ardent Ocean|location=3143,2979}}
+{{SeaChartRow|Use your [[spyglass]] to admire [[Chartin' Charles McAtless]] in the cave on [[the Pandemonium]].|id=357|level=1|type=Spyglass|hazard=|sea=Kharidian Sea|ocean=Ardent Ocean|location=3051,9388}}
+{{SeaChartRow|Use your [[spyglass]] to get a good view of [[the Pandemonium]] from the cave entrance on the island.|id=14|level=1|type=Spyglass|hazard=|sea=Kharidian Sea|ocean=Ardent Ocean|location=3045,2995}}
+{{SeaChartRow|Find a [[Sealed crate]] near [[the Pandemonium]] and sample the contents.|id=11|level=12|type=Crate|hazard=|sea=Kharidian Sea|ocean=Bonus charts|location=3013,2998}}
+{{SeaChartRow|Test the currents south west of the [[Kharidian Bandit Camp]].|id=13|level=22|type=Current|hazard=|sea=Kharidian Sea|ocean=Bonus charts|location=3145,2963|location2=3049,2962}}
+{{SeaChartRow|With help from a [[mermaid guide]], document the water depth south west of [[the Pandemonium]].<br/>''Answer to the riddle: [[Willow stock]]''|id=12|level=38|type=Diving|hazard=|sea=Kharidian Sea|ocean=Bonus charts|location=2988,2949}}
+{{SeaChartRow|Find a [[treacherous rock]] formation near [[Draynor Village]].|id=4|level=1|type=Generic|hazard=|sea=Bay of Sarim|ocean=Ardent Ocean|location=3079,3231}}
+{{SeaChartRow|Find the [[wreck of the Grandyozenaym]] north east of the [[Wizards' Tower]].|id=5|level=1|type=Generic|hazard=|sea=Bay of Sarim|ocean=Ardent Ocean|location=3126,3202}}
+{{SeaChartRow|Interact with the [[salvaging station]] in [[Port Sarim]].|id=1|level=1|type=Generic|hazard=|sea=Bay of Sarim|ocean=Ardent Ocean|location=3029,3207}}
+{{SeaChartRow|Look at the [[port task board]] in [[Port Sarim]].|id=0|level=1|type=Generic|hazard=|sea=Bay of Sarim|ocean=Ardent Ocean|location=3030,3198}}
+{{SeaChartRow|Use your [[spyglass]] to get a good view of the [[Wizards' Tower]] from the north.|id=2|level=1|type=Spyglass|hazard=|sea=Bay of Sarim|ocean=Bonus charts|location=3104,3181}}
+{{SeaChartRow|Test the currents south of the small island in the [[Bay of Sarim]].|id=3|level=22|type=Current|hazard=|sea=Bay of Sarim|ocean=Bonus charts|location=3082,3201|location2=3033,3152}}
+{{SeaChartRow|Find a [[treacherous rock]] formation south of [[Lumbridge Swamp]].|id=18|level=1|type=Generic|hazard=|sea=Lumbridge Basin|ocean=Ardent Ocean|location=3182,3136}}
+{{SeaChartRow|Find an [[Corpse (Sailing)|unfortunate corpse]] on a small island south east of [[Tutorial Island]].|id=17|level=1|type=Generic|hazard=|sea=Lumbridge Basin|ocean=Ardent Ocean|location=3133,3053}}
+{{SeaChartRow|Use your [[spyglass]] to get a good view of the western mine in [[Lumbridge Swamp]] from the south.|id=19|level=1|type=Spyglass|hazard=|sea=Lumbridge Basin|ocean=Ardent Ocean|location=3145,3134}}
+{{SeaChartRow|Find a [[Sealed crate]] in the [[Lum Lagoon]] and sample the contents.<br/>''Note: A raft is recommended but not required to reach this location.''|id=39|level=12|type=Crate|hazard=|sea=Lumbridge Basin|ocean=Bonus charts|location=3277,3135}}
+{{SeaChartRow|Test the currents west of the [[Lum Lagoon]].|id=20|level=22|type=Current|hazard=|sea=Lumbridge Basin|ocean=Bonus charts|location=3209,3134|location2=3158,3020}}
+{{SeaChartRow|Find a [[Stone tablet (Sailing)|strange stone tablet]] south east of [[Musa Point]].|id=6|level=1|type=Generic|hazard=|sea=Mudskipper Sound|ocean=Ardent Ocean|location=2944,3138}}
+{{SeaChartRow|Find the [[wreck of the Salty Grouper]] south west of [[Tutorial Island]].|id=8|level=1|type=Generic|hazard=|sea=Mudskipper Sound|ocean=Ardent Ocean|location=3054,3051}}
+{{SeaChartRow|Use your [[spyglass]] to get a good view of the [[Karamja Shipyard]] from the east.|id=10|level=1|type=Spyglass|hazard=|sea=Mudskipper Sound|ocean=Ardent Ocean|location=3008,3049}}
+{{SeaChartRow|Find a [[Sealed crate]] near [[Mudskipper Point]] and sample the contents.|id=38|level=12|type=Crate|hazard=|sea=Mudskipper Sound|ocean=Bonus charts|location=2994,3134}}
+{{SeaChartRow|Test the currents at the mouth of the [[River Amja]] south of [[Musa Point]].|id=9|level=22|type=Current|hazard=|sea=Mudskipper Sound|ocean=Bonus charts|location=2890,3121|location2=2967,3065}}
+{{SeaChartRow|With help from a [[mermaid guide]], document the water depth south of [[Mudskipper Point]].<br/>''Answer to the riddle: [[Pie dish]], [[pot of flour]], and [[cooking apple]]|id=44|level=38|type=Diving|hazard=|sea=Mudskipper Sound|ocean=Bonus charts|location=2979,3085}}
+{{SeaChartRow|Find a [[treacherous rock]] formation west of the [[Crafting Guild]].|id=21|level=1|type=Generic|hazard=|sea=Rimmington Strait|ocean=Ardent Ocean|location=2905,3281}}
+{{SeaChartRow|Find a [[Dragon activity marker|warning about dragons]] east of Crandor.|id=22|level=1|type=Generic|hazard=|sea=Rimmington Strait|ocean=Ardent Ocean|location=2873,3260}}
+{{SeaChartRow|Use your [[spyglass]] to get a good view of the [[Karamja Volcano]] from the north.|id=23|level=1|type=Spyglass|hazard=|sea=Rimmington Strait|ocean=Ardent Ocean|location=2839,3210}}
+{{SeaChartRow|Test the currents south west of the [[Makeover Mage]]'s home.|id=24|level=22|type=Current|hazard=|sea=Rimmington Strait|ocean=Bonus charts|location=2902,3317|location2=2872,3273}}
+{{SeaChartRow|Help the [[Meaty Aura Logist|meteorologist]] document the local weather on a small island west of [[Rimmington]].|id=42|level=57|type=Weather|hazard=|sea=Rimmington Strait|ocean=Bonus charts|location=2912,3213|location2=2840,3315}}
+{{SeaChartRow|Find [[Megashrimp droppings|evidence of megashrimp activity]] east of the [[Legends' Guild]].|id=26|level=1|type=Generic|hazard=|sea=Catherby Bay|ocean=Ardent Ocean|location=2760,3364}}
+{{SeaChartRow|Find some [[Thorns|odd aquatic plant life]] west of the [[Dark Wizards' Tower]].|id=25|level=1|type=Generic|hazard=|sea=Catherby Bay|ocean=Ardent Ocean|location=2897,3335}}
+{{SeaChartRow|Use your [[spyglass]] to get a good view of [[Keep le Faye]] from the east.|id=27|level=1|type=Spyglass|hazard=|sea=Catherby Bay|ocean=Ardent Ocean|location=2784,3401}}
+{{SeaChartRow|Find a [[Sealed crate]] near [[Entrana]] and sample the contents.|id=40|level=12|type=Crate|hazard=|sea=Catherby Bay|ocean=Ardent Ocean|location=2869,3378}}
+{{SeaChartRow|Test the currents south west of the [[Obelisk of Water]].|id=28|level=22|type=Current|hazard=|sea=Catherby Bay|ocean=Bonus charts|location=2835,3417|location2=2802,3322}}
+{{SeaChartRow|With help from a [[mermaid guide]], document the water depth west of the entrance to [[Taverley Dungeon]].<br/>''Answer to the riddle: [[Iron med helm]] and [[bronze chainbody]]''|id=45|level=38|type=Diving|hazard=|sea=Catherby Bay|ocean=Bonus charts|location=2873,3397}}
+{{SeaChartRow|Find a [[Charts in a bottle|set of someone else's charts]] south of the [[Fishing Platform]] and copy them.|id=30|level=1|type=Generic|hazard=|sea=Brimhaven Passage|ocean=Ardent Ocean|location=2769,3267}}
+{{SeaChartRow|Find the [[wreck of the Shelled Snail]] east of [[Witchaven]].|id=29|level=1|type=Generic|hazard=|sea=Brimhaven Passage|ocean=Ardent Ocean|location=2741,3270}}
+{{SeaChartRow|Use your [[spyglass]] to get a good view of the [[Fishing Platform]] from the south.|id=31|level=1|type=Spyglass|hazard=|sea=Brimhaven Passage|ocean=Ardent Ocean|location=2779,3265}}
+{{SeaChartRow|Test the currents south east of [[Ardougne Zoo]].|id=32|level=22|type=Current|hazard=|sea=Brimhaven Passage|ocean=Ardent Ocean|location=2648,3244|location2=2743,3215}}
+{{SeaChartRow|Find a [[notice from General Khazard]] south east of [[Port Khazard]].|id=35|level=1|type=Generic|hazard=|sea=Strait of Khazard|ocean=Ardent Ocean|location=2681,3134}}
+{{SeaChartRow|Find a [[Row boat (Sea charting)|rowboat]] off the west coast of [[Karamja]] near [[Port Khazard]].|id=33|level=1|type=Generic|hazard=|sea=Strait of Khazard|ocean=Ardent Ocean|location=2702,3151}}
+{{SeaChartRow|Find [[Rock of Colbansea|what remains of Colbansea Island]] in the middle of the [[Strait of Khazard]].|id=34|level=1|type=Generic|hazard=|sea=Strait of Khazard|ocean=Ardent Ocean|location=2720,3103}}
+{{SeaChartRow|Use your [[spyglass]] to get a good view of the [[Tower of Life (building)|Tower of Life]] from the east.|id=36|level=1|type=Spyglass|hazard=|sea=Strait of Khazard|ocean=Ardent Ocean|location=2664,3219}}
+{{SeaChartRow|Find a [[Sealed crate]] near the [[Yanille Chain]] and sample the contents.|id=41|level=12|type=Crate|hazard=|sea=Strait of Khazard|ocean=Ardent Ocean|location=2674,3103}}
+{{SeaChartRow|Test the currents west of the trawler in [[Port Khazard]].|id=37|level=22|type=Current|hazard=|sea=Strait of Khazard|ocean=Ardent Ocean|location=2664,3172|location2=2640,3095}}
+{{SeaChartRow|With help from a [[mermaid guide]], document the water depth south west of [[Brimhaven]].<br/>''Answer to the riddle: 5 [[cabbage seed]]s''|id=46|level=38|type=Diving|hazard=|sea=Strait of Khazard|ocean=Bonus charts|location=2757,3138}}
+{{SeaChartRow|Help the [[Meaty Aura Logist|meteorologist]] document the local weather on a small island north of [[Port Khazard]].|id=43|level=57|type=Weather|hazard=|sea=Strait of Khazard|ocean=Bonus charts|location=2656,3195|location2=2742,3100}}
+{{SeaChartRow|Find the [[Wreck of the Floaty Boaty|wreck of an ogre ship]] in [[Gu'tanoth Bay]].|id=135|level=1|type=Generic|hazard=|sea=Gu'tanoth Bay|ocean=Ardent Ocean|location=2633,3039}}
+{{SeaChartRow|Use your [[spyglass]] to get a good view of the island in [[Gu'tanoth Bay]] from the east.|id=108|level=1|type=Spyglass|hazard=|sea=Gu'tanoth Bay|ocean=Ardent Ocean|location=2597,3027}}
+{{SeaChartRow|Find a [[Sealed crate]] near [[Yanille]] and sample the contents.|id=115|level=12|type=Crate|hazard=|sea=Gu'tanoth Bay|ocean=Ardent Ocean|location=2624,3069}}
+{{SeaChartRow|With help from a [[mermaid guide]], document the water depth south of the [[Yanille Chain]].<br/>''Answer to the riddle: [[Earth impling jar]]''|id=125|level=38|type=Diving|hazard=|sea=Gu'tanoth Bay|ocean=Ardent Ocean|location=2676,3035}}
+{{SeaChartRow|Help the [[Meaty Aura Logist|meteorologist]] document the local weather north east of [[Rantz's cave]].|id=104|level=57|type=Weather|hazard=|sea=Gu'tanoth Bay|ocean=Bonus charts|location=2638,3009|location2=2618,2879}}
+{{SeaChartRow|Find an [[Mid Feldip Ridge|odd geological phenomenon]] in the middle of the [[Feldip Gulf]].|id=136|level=1|type=Generic|hazard=|sea=Feldip Gulf|ocean=Ardent Ocean|location=2695,2981}}
+{{SeaChartRow|Find a [[Sealed crate]] in the middle of the [[Feldip Gulf]] and sample the contents.|id=116|level=12|type=Crate|hazard=|sea=Feldip Gulf|ocean=Ardent Ocean|location=2691,2940}}
+{{SeaChartRow|Test the currents south east of [[Rantz's cave]].|id=130|level=22|type=Current|hazard=|sea=Feldip Gulf|ocean=Ardent Ocean|location=2645,2974|location2=2749,2971}}
+{{SeaChartRow|Find a [[Crashed glider (Sailing)|crashed glider]] north of [[Ape Atoll]].|id=90|level=1|type=Generic|hazard=|sea=Kharazi Strait|ocean=Ardent Ocean|location=2781,2815}}
+{{SeaChartRow|Find a [[Map in a bottle|map]] south west of the [[Kharazi Jungle]] and copy it.|id=92|level=1|type=Generic|hazard=|sea=Kharazi Strait|ocean=Ardent Ocean|location=2798,2891}}
+{{SeaChartRow|Find some [[Rapids?|curious rapids]] west of [[Rock Island Prison]].|id=93|level=1|type=Generic|hazard=|sea=Kharazi Strait|ocean=Ardent Ocean|location=2843,2837}}
+{{SeaChartRow|Test the currents off the south western coast of the [[Kharazi Jungle]].|id=70|level=22|type=Current|hazard=|sea=Kharazi Strait|ocean=Ardent Ocean|location=2767,2895|location2=2764,2994}}
+{{SeaChartRow|Find a [[Sealed crate]] near [[Rock Island Prison]] and sample the contents.|id=63|level=12|type=Crate|hazard=|sea=Kharazi Strait|ocean=Ardent Ocean|location=2888,2857}}
+{{SeaChartRow|Use your [[spyglass]] to get a good view of a cave in the [[Kharazi Jungle]] from the south.|id=78|level=24|type=Spyglass|hazard=Stormy seas|sea=Kharazi Strait|ocean=Ardent Ocean|location=2945,2878}}
+{{SeaChartRow|Find the [[Enormous skeleton|corpse of a sea monster]] north east of [[Corsair Cove]].|id=137|level=1|type=Generic|hazard=|sea=Oo'glog Channel|ocean=Ardent Ocean|location=2634,2882}}
+{{SeaChartRow|Find the wreck of the [[bananaless boat]] west of [[Ape Atoll]].|id=85|level=1|type=Generic|hazard=|sea=Oo'glog Channel|ocean=Ardent Ocean|location=2693,2793}}
+{{SeaChartRow|Use your [[spyglass]] to get a good view of the throne in [[Corsair Cove]] from the east.|id=109|level=1|type=Spyglass|hazard=|sea=Oo'glog Channel|ocean=Ardent Ocean|location=2605,2867}}
+{{SeaChartRow|Find a [[Sealed crate]] south of [[Corsair Cove]] and sample the contents.|id=117|level=12|type=Crate|hazard=|sea=Oo'glog Channel|ocean=Ardent Ocean|location=2595,2787}}
+{{SeaChartRow|With help from a [[mermaid guide]], document the water depth south west of [[Corsair Cove]].<br/>''Answer to the riddle: [[Coal]]''<br/>''Note: To be able to do this task at 38 Sailing, one must board another player's boat, provided that they have an [[innoculation station]] to stand the fetid waters.''|id=126|level=38|type=Diving|hazard=|sea=Oo'glog Channel|ocean=Ardent Ocean|location=2529,2829}}
+{{SeaChartRow|Find some [[Tiny briny shrimp|interesting aquatic life]] north west of [[Crash Island]].|id=91|level=1|type=Generic|hazard=|sea=Arrow Passage|ocean=Ardent Ocean|location=2881,2750}}
+{{SeaChartRow|Use your [[spyglass]] to get a good view of the temple on [[Ape Atoll]] from the east.|id=77|level=1|type=Spyglass|hazard=|sea=Arrow Passage|ocean=Ardent Ocean|location=2828,2785}}
+{{SeaChartRow|Find a [[Sealed crate]] off the eastern coast of [[Ape Atoll]] and sample the contents.|id=62|level=12|type=Crate|hazard=|sea=Arrow Passage|ocean=Ardent Ocean|location=2816,2733}}
+{{SeaChartRow|With help from a [[mermaid guide]], document the water depth north of [[Crash Island]].<br/>''Answer to the riddle: [[Harralander potion (unf)]]''|id=49|level=38|type=Diving|hazard=|sea=Arrow Passage|ocean=Ardent Ocean|location=2917,2765}}
+{{SeaChartRow|Help the [[Meaty Aura Logist|meteorologist]] document the local weather on a small island south of [[Crash Island]].|id=56|level=57|type=Weather|hazard=|sea=Arrow Passage|ocean=Bonus charts|location=2903,2698|location2=2869,2805}}
+{{SeaChartRow|Find some [[Sand pit (Sea charting)|collected sand]] on an island west of [[Menaphos]].|id=193|level=1|type=Generic|hazard=|sea=Menaphite Sea|ocean=Ardent Ocean|location=3143,2770}}
+{{SeaChartRow|Use your [[spyglass]] to get a good view of the pyramid in [[Menaphos]] from the west.|id=191|level=1|type=Spyglass|hazard=|sea=Menaphite Sea|ocean=Ardent Ocean|location=3145,2734}}
+{{SeaChartRow|Find a [[Sealed crate]] near [[Menaphos]] and sample the contents.|id=195|level=12|type=Crate|hazard=|sea=Menaphite Sea|ocean=Ardent Ocean|location=3190,2706}}
+{{SeaChartRow|Test the currents north of the island south of [[Menaphos]].|id=194|level=22|type=Current|hazard=|sea=Menaphite Sea|ocean=Ardent Ocean|location=3185,2654|location2=3146,2599}}
+{{SeaChartRow|With help from a [[mermaid guide]], document the water depth in the middle of the [[Menaphite Sea]].<br/>''Answer to the riddle: [[Sandwich lady bottom]]''|id=192|level=38|type=Diving|hazard=|sea=Menaphite Sea|ocean=Ardent Ocean|location=3044,2722}}
+{{SeaChartRow|Find a [[Atoll cape flag|makeshift flag]] near [[Cape Atoll]].|id=84|level=1|type=Generic|hazard=|sea=The Simian Sea|ocean=Ardent Ocean|location=2681,2714}}
+{{SeaChartRow|Use your [[spyglass]] to get a good view of the [[Void Knights' Outpost]] from the north.|id=76|level=1|type=Spyglass|hazard=|sea=The Simian Sea|ocean=Ardent Ocean|location=2654,2682}}
+{{SeaChartRow|Find a [[Sealed crate]] near the [[Void Knights' Outpost]] and sample the contents.|id=60|level=12|type=Crate|hazard=|sea=The Simian Sea|ocean=Ardent Ocean|location=2677,2654}}
+{{SeaChartRow|Test the currents south of the pest-filled island near the [[Void Knights' Outpost]].|id=69|level=22|type=Current|hazard=|sea=The Simian Sea|ocean=Ardent Ocean|location=2665,2560|location2=2654,2610}}
+{{SeaChartRow|Test the currents south west of [[Cape Atoll]].|id=68|level=22|type=Current|hazard=|sea=The Simian Sea|ocean=Ardent Ocean|location=2691,2703|location2=2807,2700}}
+{{SeaChartRow|Find [[Lightning rod|something trying to leech power]] from [[the Storm Tempor]].|id=97|level=24|type=Generic|hazard=Stormy seas|sea=The Storm Tempor|ocean=Ardent Ocean|location=3065,2885}}
+{{SeaChartRow|Find the [[wreck of the Desert Trout]] south of [[Tempoross Cove]].|id=96|level=24|type=Generic|hazard=Stormy seas|sea=The Storm Tempor|ocean=Ardent Ocean|location=3033,2796}}
+{{SeaChartRow|Test the currents west of [[Tempoross Cove]].|id=72|level=24|type=Current|hazard=Stormy seas|sea=The Storm Tempor|ocean=Ardent Ocean|location=3001,2847|location2=3058,2833}}
+{{SeaChartRow|Use your [[spyglass]] to get a good view of the [[Ruins of Unkah]] from north of the docks.|id=80|level=24|type=Spyglass|hazard=Stormy seas|sea=The Storm Tempor|ocean=Ardent Ocean|location=3144,2854}}
+{{SeaChartRow|Help the [[Meaty Aura Logist|meteorologist]] document the local weather on a small island east of the [[Kharazi Jungle]].|id=57|level=57|type=Weather|hazard=Stormy seas|sea=The Storm Tempor|ocean=Bonus charts|location=2979,2905|location2=3058,2866}}
+{{SeaChartRow|Find a [[Treasure chest (Sea charting)|treasure chest]] south east of [[Dognose Island]].|id=94|level=1|type=Generic|hazard=|sea=Turtle Belt|ocean=Unquiet Ocean|location=3075,2601}}
+{{SeaChartRow|Find a [[Sealed crate]] near [[Dognose Island]] and sample the contents.|id=64|level=12|type=Crate|hazard=|sea=Turtle Belt|ocean=Unquiet Ocean|location=3046,2665}}
+{{SeaChartRow|Test the currents south west of the remote island in the [[Turtle Belt]].|id=266|level=22|type=Current|hazard=|sea=Turtle Belt|ocean=Unquiet Ocean|location=2947,2584|location2=2969,2610}}
+{{SeaChartRow|With help from a [[mermaid guide]], document the water depth in the middle of the [[Turtle Belt]].<br/>''Answer to the riddle: [[Papaya fruit]]''|id=50|level=38|type=Diving|hazard=|sea=Turtle Belt|ocean=Unquiet Ocean|location=3014,2556}}
+{{SeaChartRow|Use your [[spyglass]] to get a good view of the surrounding sea from [[Dognose Island]].|id=79|level=40|type=Spyglass|hazard=|sea=Turtle Belt|ocean=Unquiet Ocean|location=3050,2656}}
+{{SeaChartRow|Find the [[Bird nest (Sea charting)|nest of a fearless bird]] on [[the Onyx Crest]].|id=275|level=47|type=Generic|hazard=|sea=Sea of Shells|ocean=Unquiet Ocean|location=2963,2264}}
+{{SeaChartRow|Use your [[spyglass]] to get a good view of the [[Summer Shore]] from the cliffs above it on the [[Great Conch]].<br/>''Note: Accessing the [[Great Conch]] requires partial completion of [[Troubled Tortugans]].''|id=81|level=45|type=Spyglass|hazard=|sea=Sea of Shells|ocean=Unquiet Ocean|location=3187,2430}}
+{{SeaChartRow|Find a [[Sealed crate]] off the western coast of [[the Great Conch]] and sample the contents.|id=65|level=12|type=Crate|hazard=|sea=Sea of Shells|ocean=Unquiet Ocean|location=3098,2458}}
+{{SeaChartRow|Test the currents near the [[Summer Shore]] docks on the [[Great Conch]].|id=73|level=22|type=Current|hazard=|sea=Sea of Shells|ocean=Unquiet Ocean|location=3204,2367|location2=3279,2398}}
+{{SeaChartRow|With help from a [[mermaid guide]], document the water depth south of [[the Onyx Crest]].<br/>''Answer to the riddle: [[Nose peg]]''|id=271|level=38|type=Diving|hazard=|sea=Sea of Shells|ocean=Unquiet Ocean|location=2963,2203}}
+{{SeaChartRow|Find the [[Shifter corpse|corpse of a wayward shifter]] on a small island south of [[Red Rock]].|id=86|level=1|type=Generic|hazard=|sea=Red Reef|ocean=Unquiet Ocean|location=2804,2460}}
+{{SeaChartRow|Find a [[Sealed crate]] near [[Red Rock]] and sample the contents.|id=278|level=12|type=Crate|hazard=|sea=Red Reef|ocean=Unquiet Ocean|location=2778,2523}}
+{{SeaChartRow|Test the currents north east of [[Red Rock]].|id=71|level=22|type=Current|hazard=|sea=Red Reef|ocean=Unquiet Ocean|location=2902,2548|location2=2906,2494}}
+{{SeaChartRow|With help from a [[mermaid guide]], document the water depth north of [[Red Rock]].<br/>''Answer to the riddle: 10 [[watermelon]]s|id=47|level=38|type=Diving|hazard=|sea=Red Reef|ocean=Unquiet Ocean|location=2788,2548}}
+{{SeaChartRow|Find an [[Ominous sea light|odd light]] south west of [[Last Light]].|id=103|level=1|type=Generic|hazard=|sea=Anglerfish's Light|ocean=Unquiet Ocean|location=2719,2296}}
+{{SeaChartRow|Use your [[spyglass]] to get a good view of [[Last Light]] from the east.|id=83|level=1|type=Spyglass|hazard=|sea=Anglerfish's Light|ocean=Unquiet Ocean|location=2895,2326}}
+{{SeaChartRow|Find a [[Sealed crate]] near [[Last Light]] and sample the contents.|id=67|level=12|type=Crate|hazard=|sea=Anglerfish's Light|ocean=Unquiet Ocean|location=2840,2280}}
+{{SeaChartRow|With help from a [[mermaid guide]], document the water depth in the middle of [[Anglerfish's Light]].<br/>''Answer to the riddle: [[Barley]]''|id=53|level=38|type=Diving|hazard=|sea=Anglerfish's Light|ocean=Unquiet Ocean|location=2766,2382}}
+{{SeaChartRow|Help the [[Meaty Aura Logist|meteorologist]] document the local weather on a small island south of [[Last Light]].|id=59|level=57|type=Weather|hazard=|sea=Anglerfish's Light|ocean=Bonus charts|location=2864,2311|location2=2789,2193}}
+{{SeaChartRow|Find a [[Golem corpse|damaged golem]] east of [[Menaphos]].|id=276|level=1|type=Generic|hazard=|sea=Bay of Elidinis|ocean=Unquiet Ocean|location=3243,2702}}
+{{SeaChartRow|Use your [[spyglass]] to get a good view of the [[Abalone Cliffs]] from the north east.|id=82|level=1|type=Spyglass|hazard=|sea=Bay of Elidinis|ocean=Unquiet Ocean|location=3154,2548}}
+{{SeaChartRow|Find a [[Sealed crate]] south of [[Menaphos]] and sample the contents.|id=279|level=12|type=Crate|hazard=|sea=Bay of Elidinis|ocean=Unquiet Ocean|location=3239,2598}}
+{{SeaChartRow|Test the currents to the south west of the [[Elid Delta]].|id=267|level=22|type=Current|hazard=|sea=Bay of Elidinis|ocean=Unquiet Ocean|location=3248,2703|location2=3275,2748}}
+{{SeaChartRow|With help from a [[mermaid guide]], document the water depth in the south east of the [[Bay of Elidinis]].<br/>''Answer to the riddle: [[Charcoal]]''|id=272|level=38|type=Diving|hazard=|sea=Bay of Elidinis|ocean=Unquiet Ocean|location=3338,2622}}
+{{SeaChartRow|Find a [[The Minor Conch|notable small shell]] north east of the [[Great Conch]].|id=98|level=1|type=Generic|hazard=|sea=Tortugan Sea|ocean=Unquiet Ocean|location=3284,2514}}
+{{SeaChartRow|Find a [[Crab apple tree|strange apple tree]] somewhere on the [[Great Conch]].<br/>''Note: Accessing the [[Great Conch]] requires partial completion of [[Troubled Tortugans]].''|id=99|level=45|type=Generic|hazard=|sea=Tortugan Sea|ocean=Unquiet Ocean|location=3216,2466}}
+{{SeaChartRow|Use your [[spyglass]] to get a good view of the coast of the [[Great Conch]] from the north east.|id=270|level=1|type=Spyglass|hazard=|sea=Tortugan Sea|ocean=Unquiet Ocean|location=3261,2506}}
+{{SeaChartRow|Test the currents to the east of the eastern pier on the [[Great Conch]].|id=268|level=22|type=Current|hazard=|sea=Tortugan Sea|ocean=Unquiet Ocean|location=3279,2463|location2=3403,2509}}
+{{SeaChartRow|With help from a [[mermaid guide]], document the water depth east of [[the Great Conch]].<br/>''Answer to the riddle: [[Ashes]], or any [[demonic ashes]]|id=51|level=38|type=Diving|hazard=|sea=Tortugan Sea|ocean=Unquiet Ocean|location=3282,2445}}
+{{SeaChartRow|Find a [[ship in a bottle]] south of [[the Little Pearl]].|id=277|level=1|type=Generic|hazard=|sea=Pearl Bank|ocean=Unquiet Ocean|location=3375,2135}}
+{{SeaChartRow|Find a [[Sealed crate]] south west of [[the Little Pearl]] and sample the contents.|id=280|level=12|type=Crate|hazard=|sea=Pearl Bank|ocean=Unquiet Ocean|location=3301,2146}}
+{{SeaChartRow|Test the currents to the south west of [[the Little Pearl]].|id=269|level=22|type=Current|hazard=|sea=Pearl Bank|ocean=Unquiet Ocean|location=3337,2179|location2=3414,2134}}
+{{SeaChartRow|With help from a [[mermaid guide]], document the water depth in the south of the [[Pearl Bank]].<br/>''Answer to the riddle: 2 [[Woad leaf|woad leaves]] and 2 [[onion]]s|id=273|level=38|type=Diving|hazard=|sea=Pearl Bank|ocean=Unquiet Ocean|location=3276,2130}}
+{{SeaChartRow|Help the [[Meaty Aura Logist|meteorologist]] document the local weather at the south east tip of [[Cape Conch]].|id=58|level=57|type=Weather|hazard=|sea=Pearl Bank|ocean=Bonus charts|location=3321,2327|location2=3177,2456}}
+{{SeaChartRow|Find some [[dragon scales]] on [[Charred Island]]. It is not necessary to dock onto the island to chart this.|id=102|level=1<!--This one does not require level 60-->|type=Generic|hazard=|sea=The Lonely Sea|ocean=Unquiet Ocean|location=2634,2392}}
+{{SeaChartRow|Find a [[Sealed crate]] near some shipwrecks in [[the Lonely Sea]] and sample the contents.|id=281|level=12|type=Crate|hazard=|sea=The Lonely Sea|ocean=Unquiet Ocean|location=2522,2248}}
+{{SeaChartRow|Test the currents west of [[Charred Island]].|id=75|level=22|type=Current|hazard=|sea=The Lonely Sea|ocean=Unquiet Ocean|location=2624,2415|location2=2534,2515}}
+{{SeaChartRow|With help from a [[mermaid guide]], document the water depth in the far south of [[the Lonely Sea]].<br/>''Answer to the riddle: [[Swamp weed]]''|id=274|level=38|type=Diving|hazard=|sea=The Lonely Sea|ocean=Unquiet Ocean|location=2528,2149}}
+{{SeaChartRow|Find a [[Seagull Nest|nest]] on [[Vatrachos Island]].|id=297|level=1|type=Generic|hazard=|sea=Fortis Bay|ocean=Shrouded Ocean|location=1896,2994}}
+{{SeaChartRow|Use your [[spyglass]] to get a good view of the [[Fortis Colosseum]] from the south.|id=285|level=1|type=Spyglass|hazard=|sea=Fortis Bay|ocean=Shrouded Ocean|location=1823,3046}}
+{{SeaChartRow|Find a [[Sealed crate]] east of [[Stonecutter Outpost]] and sample [[Bottle_of_alco-sol|the contents]].|id=290|level=12|type=Crate|hazard=|sea=Fortis Bay|ocean=Shrouded Ocean|location=1826,2957}}
+{{SeaChartRow|Test the currents north east of [[Stonecutter Outpost]].|id=303|level=22|type=Current|hazard=|sea=Fortis Bay|ocean=Shrouded Ocean|location=1779,2988|location2=1900,2984}}
+{{SeaChartRow|With help from a [[mermaid guide]], document the water depth north of [[Vatrachos Island]].<br/>''Answer to the riddle: [[Stripy feather]]''|id=307|level=38|type=Diving|hazard=|sea=Fortis Bay|ocean=Shrouded Ocean|location=1898,3048}}
+{{SeaChartRow|Find the [[wreck of the Counterweight]] north west of [[Deepfin Point]].|id=298|level=1|type=Generic|hazard=|sea=Aureum Coast|ocean=Shrouded Ocean|location=1845,2824}}
+{{SeaChartRow|Use your [[spyglass]] to get a good view of the south eastern temple in the [[Avium Savannah]] from the south.|id=286|level=1|type=Spyglass|hazard=|sea=Aureum Coast|ocean=Shrouded Ocean|location=1737,2907}}
+{{SeaChartRow|Find a [[Sealed crate]] in the middle of the [[Aureum Coast]] and sample the contents.|id=291|level=12|type=Crate|hazard=|sea=Aureum Coast|ocean=Shrouded Ocean|location=1762,2854}}
+{{SeaChartRow|With help from a [[mermaid guide]], document the water depth south of [[Vatrachos Island]].<br/>''Answer to the riddle: 2 [[tomato]]es, and one each of [[equa leaves]], [[batta tin]], [[cheese]], [[dwellberries]], [[onion]], [[cabbage]], and [[gianne dough]]''|id=308|level=38|type=Diving|hazard=|sea=Aureum Coast|ocean=Shrouded Ocean|location=1889,2882}}
+{{SeaChartRow|Help the [[Meaty Aura Logist|meteorologist]] document the local weather south east of [[Stonecutter Outpost]].|id=282|level=57|type=Weather|hazard=|sea=Aureum Coast|ocean=Bonus charts|location=1779,2940|location2=1802,2808}}
+{{SeaChartRow|Find an [[Dictionary|interesting book]] on the [[Shimmering Atoll]].|id=299|level=1|type=Generic|hazard=|sea=Wyrm's Waters|ocean=Shrouded Ocean|location=1593,2755}}
+{{SeaChartRow|Use your [[spyglass]] to get a good view of the [[Colossal Wyrm Remains]] from the south.|id=287|level=1|type=Spyglass|hazard=|sea=Wyrm's Waters|ocean=Shrouded Ocean|location=1634,2883}}
+{{SeaChartRow|Find a [[Sealed crate]] near the [[Shimmering Atoll]] and sample the contents.|id=292|level=12|type=Crate|hazard=|sea=Wyrm's Waters|ocean=Shrouded Ocean|location=1570,2808}}
+{{SeaChartRow|Test the currents within the [[Shimmering Atoll]].|id=304|level=22|type=Current|hazard=|sea=Wyrm's Waters|ocean=Shrouded Ocean|location=1543,2785|location2=1583,2773}}
+{{SeaChartRow|With help from a [[mermaid guide]], document the water depth east of the [[Shimmering Atoll]].<br/>''Answer to the riddle: [[Lime]]''|id=309|level=38|type=Diving|hazard=|sea=Wyrm's Waters|ocean=Shrouded Ocean|location=1711,2818}}
+{{SeaChartRow|Find a [[Sealed crate]] west of the [[Void Knights' Outpost]] and sample the contents.|id=118|level=12|type=Crate|hazard=|sea=Mythic Sea|ocean=Shrouded Ocean|location=2556,2664}}
+{{SeaChartRow|Find an [[Old camp|abandoned camp]] on [[Anglers' Retreat]].|id=138|level=51|type=Generic|hazard=Fetid waters|sea=Mythic Sea|ocean=Shrouded Ocean|location=2476,2707}}
+{{SeaChartRow|Test the currents east of [[Anglers' Retreat]].|id=131|level=40|type=Current|hazard=Fetid waters|sea=Mythic Sea|ocean=Shrouded Ocean|location=2495,2708|location2=2533,2736}}
+{{SeaChartRow|With help from a [[mermaid guide]], document the water depth south of the [[Myths' Guild]].<br/>''Answer to the riddle: [[Cabbage]], [[onion]], and [[tomato]]|id=127|level=40|type=Diving|hazard=Fetid waters|sea=Mythic Sea|ocean=Shrouded Ocean|location=2446,2784}}
+{{SeaChartRow|Find a [[chest of equipment]] north of the Myths' Guild.|id=140|level=40|type=Generic|hazard=Fetid waters|sea=Breakbone Strait|ocean=Shrouded Ocean|location=2460,2881}}
+{{SeaChartRow|Find a [[Sealed crate]] near the [[Tear of the Soul]] and sample the contents.|id=119|level=40|type=Crate|hazard=Fetid waters|sea=Breakbone Strait|ocean=Shrouded Ocean|location=2334,2781}}
+{{SeaChartRow|Test the currents off the eastern coast of the [[Isle of Souls]].|id=132|level=40|type=Current|hazard=Fetid waters|sea=Breakbone Strait|ocean=Shrouded Ocean|location=2340,2896|location2=2456,2895}}
+{{SeaChartRow|Use your [[spyglass]] to get a good view of the [[Myths' Guild]] from the west.|id=110|level=40|type=Spyglass|hazard=Fetid waters|sea=Breakbone Strait|ocean=Shrouded Ocean|location=2429,2852}}
+{{SeaChartRow|Help the [[Meaty Aura Logist|meteorologist]] document the local weather on the eastern coast of the [[Isle of Souls]].|id=105|level=57|type=Weather|hazard=Fetid waters|sea=Breakbone Strait|ocean=Bonus charts|location=2335,2921|location2=2473,2725}}
+{{SeaChartRow|Find a [[Sealed crate]] off the north eastern coast of the [[Isle of Souls]] and sample the contents.|id=120|level=40|type=Crate|hazard=Fetid waters|sea=Backwater|ocean=Shrouded Ocean|location=2318,2966}}
+{{SeaChartRow|Find a [[Sealed crate]] off the western coast of the [[Feldip Hills]] and sample the contents.|id=121|level=40|type=Crate|hazard=Fetid waters|sea=Backwater|ocean=Shrouded Ocean|location=2476,2969}}
+{{SeaChartRow|Find some [[Diseased coral|interesting coral]] south east of the [[Poison Waste]].|id=141|level=40|type=Generic|hazard=Fetid waters|sea=Backwater|ocean=Shrouded Ocean|location=2300,3043}}
+{{SeaChartRow|Test the currents at the mouth of the [[River Dougne]] west of [[Chompy Marsh]].|id=134|level=40|type=Current|hazard=Fetid waters|sea=Backwater|ocean=Shrouded Ocean|location=2318,3057|location2=2233,3028}}
+{{SeaChartRow|Use your [[spyglass]] to get a good view of [[Chompy Marsh]] from the south.|id=112|level=40|type=Spyglass|hazard=Fetid waters|sea=Backwater|ocean=Shrouded Ocean|location=2399,3027}}
+{{SeaChartRow|With help from a [[mermaid guide]], document the water depth south of [[Jiggig]].<br/>''Answer to the riddle: [[Grimy kwuarm]]''|id=128|level=40|type=Diving|hazard=Fetid waters|sea=Backwater|ocean=Shrouded Ocean|location=2469,3006}}
+{{SeaChartRow|Use your [[spyglass]] to get a good view of the ruined tower on the [[Isle of Souls]] from the south.|id=113|level=1|type=Spyglass|hazard=|sea=Zul-Egil|ocean=Shrouded Ocean|location=2128,2983}}
+{{SeaChartRow|Find a [[Sealed crate]] south of the [[poison waste]] and sample the contents.|id=124|level=40|type=Crate|hazard=Fetid waters|sea=Zul-Egil|ocean=Shrouded Ocean|location=2279,3036}}
+{{SeaChartRow|Find a [[Poison spill|toxic hazard]] in the middle of [[Zul-Egil]].|id=144|level=40|type=Generic|hazard=Fetid waters|sea=Zul-Egil|ocean=Shrouded Ocean|location=2165,3030}}
+{{SeaChartRow|Use your [[spyglass]] to get a good view of [[Zul-Andra]] from the south.|id=114|level=40|type=Spyglass|hazard=Fetid waters|sea=Zul-Egil|ocean=Shrouded Ocean|location=2199,3036}}
+{{SeaChartRow|Find the [[wreck of the Balanced Ballast]] south west of the [[Void Knights' Outpost]].|id=87|level=1|type=Generic|hazard=|sea=The Skullhorde|ocean=Shrouded Ocean|location=2587,2593}}
+{{SeaChartRow|Find a [[Sealed crate]] in the middle of [[the Skullhorde]] and sample the contents.|id=293|level=12|type=Crate|hazard=|sea=The Skullhorde|ocean=Shrouded Ocean|location=2387,2477}}
+{{SeaChartRow|Test the currents west of the [[Isle of Bones]].|id=305|level=22|type=Current|hazard=|sea=The Skullhorde|ocean=Shrouded Ocean|location=2488,2530|location2=2367,2521}}
+{{SeaChartRow|With help from a [[mermaid guide]], document the water depth south west of the [[Isle of Bones]].<br/>''Answer to the riddle: [[Fedora]]''|id=310|level=38|type=Diving|hazard=|sea=The Skullhorde|ocean=Shrouded Ocean|location=2460,2449}}
+{{SeaChartRow|Help the [[Meaty Aura Logist|meteorologist]] document the local weather on the [[Isle of Bones]].|id=54|level=57|type=Weather|hazard=|sea=The Skullhorde|ocean=Bonus charts|location=2542,2541|location2=2732,2641}}
+{{SeaChartRow|Find the [[wreck of the Soul Searcher]] south west of the [[Tear of the Soul]].|id=139|level=1|type=Generic|hazard=|sea=Sea of Souls|ocean=Shrouded Ocean|location=2289,2712}}
+{{SeaChartRow|Find a [[Sealed crate]] off the southern coast of the [[Isle of Souls]] and sample the contents.|id=123|level=12|type=Crate|hazard=|sea=Sea of Souls|ocean=Shrouded Ocean|location=2221,2765}}
+{{SeaChartRow|With help from a [[mermaid guide]], document the water depth east of the shipyard in the [[Sea of Souls]].<br/>''Answer to the riddle: [[Common tench]]''|id=311|level=38|type=Diving|hazard=|sea=Sea of Souls|ocean=Shrouded Ocean|location=2118,2716}}
+{{SeaChartRow|Use your [[spyglass]] to get a good view of the surrounding sea from the [[Tear of the Soul]].|id=111|level=61|type=Spyglass|hazard=Fetid waters|sea=Sea of Souls|ocean=Shrouded Ocean|location=2342,2768}}
+{{SeaChartRow|Find [[Jellyfish|some interesting sea life]] in the middle of [[Soul Bay]].|id=143|level=1|type=Generic|hazard=|sea=Soul Bay|ocean=Shrouded Ocean|location=2089,2797}}
+{{SeaChartRow|Find a [[Sealed crate]] off the western coast of the [[Isle of Souls]] and sample the contents.|id=122|level=12|type=Crate|hazard=|sea=Soul Bay|ocean=Shrouded Ocean|location=2086,2882}}
+{{SeaChartRow|Test the currents off the western coast of the [[Isle of Souls]].|id=133|level=22|type=Current|hazard=|sea=Soul Bay|ocean=Shrouded Ocean|location=2080,2859|location2=2102,2816}}
+{{SeaChartRow|With help from a [[mermaid guide]], document the water depth west of the [[Isle of Souls]].<br/>''Answer to the riddle: [[Dwellberries]]''|id=129|level=38|type=Diving|hazard=|sea=Soul Bay|ocean=Shrouded Ocean|location=2012,2874}}
+{{SeaChartRow|Help the [[Meaty Aura Logist|meteorologist]] document the local weather on the south western coast of the [[Isle of Souls]].|id=106|level=57|type=Weather|hazard=|sea=Soul Bay|ocean=Shrouded Ocean|location=2140,2806|location2=2021,2681}}
+{{SeaChartRow|Find a spool of [[Barracuda grade rope]] east of [[Wintumber Island]].|id=88|level=1|type=Generic|hazard=|sea=Barracuda Belt|ocean=Shrouded Ocean|location=2149,2615}}
+{{SeaChartRow|Find an [[Crab monument|odd statue]] on [[Wintumber Island]].|id=95|level=1<!--This one does not require level 63-->|type=Generic|hazard=|sea=Barracuda Belt|ocean=Shrouded Ocean|location=2066,2608}}
+{{SeaChartRow|Find the [[wreck of a Barracuda ship]] north east of [[Sunbleak Island]].|id=89|level=1|type=Generic|hazard=|sea=Barracuda Belt|ocean=Shrouded Ocean|location=2281,2447}}
+{{SeaChartRow|Find a [[Sealed crate]] near the bank boat in the [[Barracuda Belt]] and sample the contents.|id=61|level=12|type=Crate|hazard=|sea=Barracuda Belt|ocean=Shrouded Ocean|location=2282,2506}}
+{{SeaChartRow|With help from a [[mermaid guide]], document the water depth north of the bank boat in the [[Barracuda Belt]].<br/>''Answer to the riddle:''[[Vial]], [[avantoe]], [[snape grass]], and [[caviar]]''|id=48|level=38|type=Diving|hazard=|sea=Barracuda Belt|ocean=Shrouded Ocean|location=2276,2598}}
+{{SeaChartRow|Help the [[Meaty Aura Logist|meteorologist]] document the local weather on a small island south east of [[Wintumber Island]].|id=55|level=57|type=Weather|hazard=|sea=Barracuda Belt|ocean=Shrouded Ocean|location=2082,2590|location2=2154,2440}}
+{{SeaChartRow|Find an [[Lurking Shadow|odd shadow]] south of [[Deepfin Point]].|id=300|level=1|type=Generic|hazard=|sea=The Everdeep|ocean=Shrouded Ocean|location=1976,2680}}
+{{SeaChartRow|Use your [[spyglass]] to get a good view of [[Deepfin Point]] from the south.|id=288|level=1|type=Spyglass|hazard=|sea=The Everdeep|ocean=Shrouded Ocean|location=1943,2737}}
+{{SeaChartRow|Find a [[Sealed crate]] west of [[Deepfin Point]] and sample the contents.|id=294|level=12|type=Crate|hazard=|sea=The Everdeep|ocean=Shrouded Ocean|location=1854,2771}}
+{{SeaChartRow|With help from a [[mermaid guide]], document the water depth in the far south east of [[the Everdeep]].<br/>''Answer to the riddle: Any [[Plank]]''|id=312|level=38|type=Diving|hazard=|sea=The Everdeep|ocean=Shrouded Ocean|location=1942,2650}}
+{{SeaChartRow|Help the [[Meaty Aura Logist|meteorologist]] document the local weather on the western coast of [[Deepfin Point]].|id=283|level=57|type=Weather|hazard=|sea=The Everdeep|ocean=Shrouded Ocean|location=1928,2791|location2=1895,2665}}
+{{SeaChartRow|Find [[Horde of tiny sea creatures|some odd sea life]] in the middle of the [[Sapphire Sea]].|id=301|level=1|type=Generic|hazard=|sea=Sapphire Sea|ocean=Shrouded Ocean|location=1762,2580}}
+{{SeaChartRow|Use your [[spyglass]] to get a good view of [[the Crown Jewel]] from the east.|id=289|level=1|type=Spyglass|hazard=|sea=Sapphire Sea|ocean=Shrouded Ocean|location=1796,2664}}
+{{SeaChartRow|Find a [[Sealed crate]] where three waters meet in the [[Sapphire Sea]] and sample the contents.|id=295|level=12|type=Crate|hazard=|sea=Sapphire Sea|ocean=Shrouded Ocean|location=1675,2478}}
+{{SeaChartRow|Test the currents west of [[the Crown Jewel]].|id=306|level=22|type=Current|hazard=|sea=Sapphire Sea|ocean=Shrouded Ocean|location=1745,2662|location2=1695,2662}}
+{{SeaChartRow|With help from a [[mermaid guide]], document the water depth south of [[the Crown Jewel]].<br/>''Answer to the riddle: [[Vial]], [[coconut milk]], [[toadflax]], and [[yew roots]]|id=155|level=38|type=Diving|hazard=|sea=Sapphire Sea|ocean=Shrouded Ocean|location=1762,2611}}
+{{SeaChartRow|Find [[Sharhai's purse|evidence of the Sharhai]] east of [[Vatrachos Island]].|id=157|level=1|type=Generic|hazard=|sea=Western Gate|ocean=Shrouded Ocean|location=1947,2985}}
+{{SeaChartRow|Find some [[Floating eggs|some interesting sea life]] in the middle of the [[Western Gate]].|id=142|level=1|type=Generic|hazard=|sea=Western Gate|ocean=Shrouded Ocean|location=1996,2947}}
+{{SeaChartRow|Find a [[Sealed crate]] in the middle of the [[Western Gate]] and sample the contents.|id=162|level=12|type=Crate|hazard=|sea=Western Gate|ocean=Shrouded Ocean|location=1993,2972}}
+{{SeaChartRow|Test the currents east of [[Minotaurs' Rest]].|id=147|level=22|type=Current|hazard=|sea=Western Gate|ocean=Shrouded Ocean|location=1978,3106|location2=1951,3046}}
+{{SeaChartRow|With help from a [[mermaid guide]], document the water depth in the middle of the [[Western Gate]].<br/>''Answer to the riddle: [[Black flowers]]''|id=152|level=38|type=Diving|hazard=|sea=Western Gate|ocean=Shrouded Ocean|location=2041,3023}}
+{{SeaChartRow|Find [[Gnome the ball|a lost friend]] on [[Rainbow's End]].|id=100|level=72|type=Generic|hazard=Tangled kelp|sea=Rainbow Reef|ocean=Shrouded Ocean|location=2336,2267}}
+{{SeaChartRow|Find [[Empty rowboat|a rowboat]] to the far south of [[Rainbow's End]].|id=101|level=72|type=Generic|hazard=Tangled kelp|sea=Rainbow Reef|ocean=Shrouded Ocean|location=2334,2118}}
+{{SeaChartRow|Find a [[Sealed crate]] near [[Sunbleak Island]] and sample the contents.|id=66|level=72|type=Crate|hazard=Tangled kelp|sea=Rainbow Reef|ocean=Shrouded Ocean|location=2205,2303}}
+{{SeaChartRow|Test the currents north of [[Rainbow's End]].|id=74|level=72|type=Current|hazard=Tangled kelp|sea=Rainbow Reef|ocean=Shrouded Ocean|location=2335,2286|location2=2330,2285}}
+{{SeaChartRow|With help from a [[mermaid guide]], document the water depth in the middle of [[Rainbow Reef]].<br/>''Answer to the riddle: [[Bucket of sap]] and [[raw slimy eel]]''|id=52|level=72|type=Diving|hazard=Tangled kelp|sea=Rainbow Reef|ocean=Shrouded Ocean|location=2256,2312}}
+{{SeaChartRow|Find a [[Sealed crate]] near the [[Isle of Serpents]] and sample the contents.|id=296|level=72|type=Crate|hazard=Tangled kelp|sea=Southern Expanse|ocean=Shrouded Ocean|location=1821,2439}}
+{{SeaChartRow|Find a useful sign to the far south of the [[Isle of Serpents]].|id=302|level=72|type=Generic|hazard=Tangled kelp|sea=Southern Expanse|ocean=Shrouded Ocean|location=1828,2138}}
+{{SeaChartRow|Help the [[Meaty Aura Logist|meteorologist]] document the local weather on a small islands{{sic}} east of the [[Isle of Serpents]].|id=284|level=72|type=Weather|hazard=Tangled kelp|sea=Southern Expanse|ocean=Shrouded Ocean|location=1881,2445|location2=1809,2184}}
+{{SeaChartRow|With help from a [[mermaid guide]], document the water depth west of [[Sunbleak Island]].<br/>''Answer to the riddle: [[Ghrazi rapier]]''|id=313|level=72|type=Diving|hazard=Tangled kelp|sea=Southern Expanse|ocean=Shrouded Ocean|location=2057,2317}}
+{{SeaChartRow|Find a [[Prop shipwreck|wrecked shiplike thing]] south of [[Villa Lucens]].|id=351|level=1|type=Generic|hazard=|sea=Sunset Bay|ocean=Sunset Ocean|location=1448,2896}}
+{{SeaChartRow|Use your [[spyglass]] to get a good view of [[Sunset Coast]] from the west.|id=343|level=1|type=Spyglass|hazard=|sea=Sunset Bay|ocean=Sunset Ocean|location=1470,2980}}
+{{SeaChartRow|Find a [[Sealed crate]] near [[Mistrock]] and sample the contents.|id=354|level=12|type=Crate|hazard=|sea=Sunset Bay|ocean=Sunset Ocean|location=1426,2865}}
+{{SeaChartRow|Test the currents at the mouth of the [[River Varla]].<br/>''Note: A raft is recommended but not required to reach this location.''|id=346|level=22|type=Current|hazard=|sea=Sunset Bay|ocean=Sunset Ocean|location=1422,3046|location2=1387,3148}}
+{{SeaChartRow|With help from a [[mermaid guide]], document the water depth west of the [[Colossal Wyrm Remains]].<br/>''Answer to the riddle: [[Ring mould]]''|id=348|level=38|type=Diving|hazard=|sea=Sunset Bay|ocean=Sunset Ocean|location=1575,2942}}
+{{SeaChartRow|Find some [[Tangle of fishing nets|discarded fishing equipment]] in the middle of the [[Misty Sea]].|id=352|level=1|type=Generic|hazard=|sea=Misty Sea|ocean=Sunset Ocean|location=1439,2716}}
+{{SeaChartRow|Use your [[spyglass]] to get a good view of [[Mistrock]] from the south.|id=344|level=1|type=Spyglass|hazard=|sea=Misty Sea|ocean=Sunset Ocean|location=1387,2840}}
+{{SeaChartRow|Find a [[Sealed crate]] near some shipwrecks in the [[Misty Sea]] and sample the contents.|id=355|level=12|type=Crate|hazard=|sea=Misty Sea|ocean=Sunset Ocean|location=1561,2655}}
+{{SeaChartRow|With help from a [[mermaid guide]], document the water depth in the south west of the [[Misty Sea]].<br/>''Answer to the riddle: [[Bob's blue shirt]] and [[Bob's purple shirt]]''|id=349|level=38|type=Diving|hazard=|sea=Misty Sea|ocean=Sunset Ocean|location=1322,2628}}
+{{SeaChartRow|Find a [[Collapsed crab hole|collapsed cave]] on a small island south west of the [[Tlati Rainforest]].|id=353|level=1|type=Generic|hazard=|sea=Dusk's Maw|ocean=Sunset Ocean|location=1232,3005}}
+{{SeaChartRow|Find a [[Sealed crate]] in the far west of [[Dusk's Maw]] and sample the contents.|id=356|level=12|type=Crate|hazard=|sea=Dusk's Maw|ocean=Sunset Ocean|location=1050,2886}}
+{{SeaChartRow|Test the currents south west of the [[Darkmoon Ravine]].|id=347|level=22|type=Current|hazard=|sea=Dusk's Maw|ocean=Sunset Ocean|location=1259,2876|location2=1104,2900}}
+{{SeaChartRow|With help from a [[mermaid guide]], document the water depth north of the [[Darkmoon Ravine]].<br/>''Answer to the riddle: [[Tarromin]]''|id=350|level=38|type=Diving|hazard=|sea=Dusk's Maw|ocean=Sunset Ocean|location=1314,2931}}
+{{SeaChartRow|Help the [[Meaty Aura Logist|meteorologist]] document the local weather on a small island north of [[Laguna Aurorae]].|id=345|level=57|type=Weather|hazard=|sea=Dusk's Maw|ocean=Bonus charts|location=1188,2822|location2=1180,2994}}
+{{SeaChartRow|Use your [[spyglass]] to get a good view of [[Auburnvale]] from the north.|id=316|level=1|type=Spyglass|hazard=|sea=Great Sound|ocean=Western Ocean|location=1413,3394}}
+{{SeaChartRow|Find an [[advert]] on a small island north east of [[Salvager Overlook]].|id=337|level=1|type=Generic|hazard=|sea=Great Sound|ocean=Western Ocean|location=1656,3304}}
+{{SeaChartRow|Find an [[Sign (Sea charting)|interesting sign]] south east of Land's End.|id=336|level=1|type=Generic|hazard=|sea=Great Sound|ocean=Western Ocean|location=1529,3405}}
+{{SeaChartRow|Find a [[Sealed crate]] west of [[Land's End]] and sample the contents.|id=331|level=12|type=Crate|hazard=|sea=Great Sound|ocean=Bonus charts|location=1437,3430}}
+{{SeaChartRow|Test the currents south of [[Lacerta Falls]].|id=327|level=22|type=Current|hazard=|sea=Great Sound|ocean=Bonus charts|location=1384,3465|location2=1492,3448}}
+{{SeaChartRow|Find a [[sabotaged mooring point]] on [[Crabclaw Island]].|id=338|level=1|type=Generic|hazard=|sea=Crabclaw Bay|ocean=Western Ocean|location=1789,3401}}
+{{SeaChartRow|Use your [[spyglass]] to get a good view of [[Salvager Overlook]] from the west.|id=317|level=1|type=Spyglass|hazard=|sea=Crabclaw Bay|ocean=Western Ocean|location=1600,3310}}
+{{SeaChartRow|Use your [[spyglass]] to get a good view of [[Crabclaw Island]] from the south west.|id=318|level=1|type=Spyglass|hazard=|sea=Crabclaw Bay|ocean=Western Ocean|location=1744,3405}}
+{{SeaChartRow|With help from a [[mermaid guide]], document the water depth in the south of [[Crabclaw Bay]].<br/>''Answer to the riddle: 3 [[air rune]]s, and one each of [[silver ore]], [[chisel]], [[uncut jade]], [[ring mould]], and [[cosmic rune]]''|id=321|level=38|type=Diving|hazard=|sea=Crabclaw Bay|ocean=Bonus charts|location=1681,3380}}
+{{SeaChartRow|Help the [[Meaty Aura Logist|meteorologist]] document the local weather on a small island south of the [[Woodcutting Guild]].|id=314|level=57|type=Weather|hazard=|sea=Crabclaw Bay|ocean=Bonus charts|location=1651,3461|location2=1579,3365}}
+{{SeaChartRow|Find [[Broken crane|something in desperate need of repair]] north east of [[Port Piscarilius]].|id=189|level=1|type=Generic|hazard=|sea=Gulf of Kourend|ocean=Western Ocean|location=1847,3796}}
+{{SeaChartRow|Use your [[spyglass]] to get a good view of [[Port Piscarilius]] from north of the [[Foodhall]].|id=179|level=1|type=Spyglass|hazard=|sea=Gulf of Kourend|ocean=Western Ocean|location=1846,3769}}
+{{SeaChartRow|Find a [[Sealed crate]] in the middle of the [[Gulf of Kourend]] and sample the contents.|id=183|level=12|type=Crate|hazard=|sea=Gulf of Kourend|ocean=Western Ocean|location=1934,3742}}
+{{SeaChartRow|Test the currents north west of [[the Dibber]].|id=175|level=22|type=Current|hazard=|sea=Gulf of Kourend|ocean=Western Ocean|location=1813,3664|location2=1831,3697}}
+{{SeaChartRow|With help from a [[mermaid guide]], document the water depth north of [[the Dibber]].<br/>''Answer to the riddle: 2 [[malicious ashes]]''|id=172|level=38|type=Diving|hazard=|sea=Gulf of Kourend|ocean=Bonus charts|location=1851,3668}}
+{{SeaChartRow|Find some [[Discarded plough|discarded farming equipment]] east of [[Hosidius]].|id=188|level=1|type=Generic|hazard=|sea=Hosidian Sea|ocean=Western Ocean|location=1855,3586}}
+{{SeaChartRow|Use your [[spyglass]] to get a good view of the [[Tithe Farm]] from the north east.|id=178|level=1|type=Spyglass|hazard=|sea=Hosidian Sea|ocean=Western Ocean|location=1861,3528}}
+{{SeaChartRow|Find a [[Sealed crate]] off the eastern coast of [[Hosidius]] and sample the contents.|id=182|level=12|type=Crate|hazard=|sea=Hosidian Sea|ocean=Western Ocean|location=1887,3556}}
+{{SeaChartRow|With help from a [[mermaid guide]], document the water depth in the east of the [[Hosidian Sea]].<br/>''Answer to the riddle: [[Potato]] and [[potato cactus]]''|id=322|level=38|type=Diving|hazard=|sea=Hosidian Sea|ocean=Bonus charts|location=1969,3597}}
+{{SeaChartRow|Find [[Charred remains of a table|evidence of an experiment]] on [[Chinchompa Island]].|id=339|level=1|type=Generic|hazard=|sea=Pilgrims' Passage|ocean=Western Ocean|location=1887,3424}}
+{{SeaChartRow|Find a [[Sealed crate]] in the middle of [[Pilgrims' Passage]] and sample the contents.|id=332|level=12|type=Crate|hazard=|sea=Pilgrims' Passage|ocean=Western Ocean|location=1926,3394}}
+{{SeaChartRow|Test the currents west of [[Chinchompa Island]].|id=174|level=22|type=Current|hazard=|sea=Pilgrims' Passage|ocean=Western Ocean|location=1871,3430|location2=1791,3414}}
+{{SeaChartRow|With help from a [[mermaid guide]], document the water depth north of [[Port Roberts]].<br/>''Answer to the riddle: [[Sandstone (2kg)]], [[sandstone (1kg)]], and [[sandstone (10kg)]]''|id=323|level=38|type=Diving|hazard=|sea=Pilgrims' Passage|ocean=Bonus charts|location=1880,3372}}
+{{SeaChartRow|Help the [[Meaty Aura Logist|meteorologist]] document the local weather on a small island south east of the [[Tithe Farm]]. <br/>''Note: A raft or skiff is recommended but not required to reach this location..''|id=168|level=57|type=Weather|hazard=|sea=Pilgrims' Passage|ocean=Bonus charts|location=1867,3458|location2=1852,3532}}
+{{SeaChartRow|Find a [[Spiny kraken corpse|strange corpse]] north east of [[Civitas illa Fortis]].|id=340|level=1|type=Generic|hazard=|sea=Litus Lucis|ocean=Western Ocean|location=1871,3177}}
+{{SeaChartRow|Find a [[Sealed crate]] in the middle of [[Litus Lucis]] and sample the contents.|id=333|level=12|type=Crate|hazard=|sea=Litus Lucis|ocean=Western Ocean|location=1783,3252}}
+{{SeaChartRow|Test the currents east of the [[Twilight Temple]].|id=328|level=22|type=Current|hazard=|sea=Litus Lucis|ocean=Western Ocean|location=1721,3237|location2=1785,3197}}
+{{SeaChartRow|With help from a [[mermaid guide]], document the water depth north of the [[Fortis Colosseum]].<br/>''Answer to the riddle: [[Dark bow tie]]''|id=324|level=38|type=Diving|hazard=|sea=Litus Lucis|ocean=Western Ocean|location=1821,3166}}
+{{SeaChartRow|Help the [[Meaty Aura Logist|meteorologist]] document the local weather on a small island north of [[Civitas illa Fortis]].|id=315|level=57|type=Weather|hazard=|sea=Litus Lucis|ocean=Bonus charts|location=1714,3193|location2=1895,3178}}
+{{SeaChartRow|Find a [[Sealed crate]] off the western coast of [[Isafdar]] and sample the contents.|id=164|level=66|type=Crate|hazard=Crystal-flecked waters|sea=Porth Neigwl|ocean=Western Ocean|location=2161,3203}}
+{{SeaChartRow|Find [[Barrel of halberd poles|some lost cargo]] south east of [[Lledrith Island]].|id=159|level=66|type=Generic|hazard=Crystal-flecked waters|sea=Porth Neigwl|ocean=Western Ocean|location=2118,3158}}
+{{SeaChartRow|Help the [[Meaty Aura Logist|meteorologist]] document the local weather on a small island west of [[Zul-Andra]].|id=107|level=66|type=Weather|hazard=Crystal-flecked waters|sea=Porth Neigwl|ocean=Western Ocean|location=2149,3068|location2=2253,2987}}
+{{SeaChartRow|Help the [[Meaty Aura Logist|meteorologist]] document the local weather on a small island west of the [[Tyras Camp]].|id=146|level=66|type=Weather|hazard=Crystal-flecked waters|sea=Porth Neigwl|ocean=Western Ocean|location=2118,3159|location2=2028,3220}}
+{{SeaChartRow|Test the currents west of [[Lledrith Island]].|id=148|level=66|type=Current|hazard=Crystal-flecked waters|sea=Porth Neigwl|ocean=Western Ocean|location=2071,3186|location2=2161,3150}}
+{{SeaChartRow|Use your [[spyglass]] to get a good view of the [[Tyras Camp]] from the west.|id=150|level=66|type=Spyglass|hazard=Crystal-flecked waters|sea=Porth Neigwl|ocean=Western Ocean|location=2160,3155}}
+{{SeaChartRow|With help from a [[mermaid guide]], document the water depth west of [[Port Tyras]].<br/>''Answer to the riddle: 2 [[calquat keg]]s, an [[ale yeast]], one pair of [[oak roots]], and 2 [[barley malt]]''|id=154|level=66|type=Diving|hazard=Crystal-flecked waters|sea=Porth Neigwl|ocean=Western Ocean|location=2113,3123}}
+{{SeaChartRow|Find a [[Elven river mine|deadly trap]] west of the [[Iorwerth Camp]].|id=160|level=66|type=Generic|hazard=Crystal-flecked waters|sea=Tirannwn Bight|ocean=Western Ocean|location=2157,3274}}
+{{SeaChartRow|Find a [[Sealed crate]] near [[Mynydd]] and sample the contents.|id=166|level=66|type=Crate|hazard=Crystal-flecked waters|sea=Tirannwn Bight|ocean=Western Ocean|location=2120,3418}}
+{{SeaChartRow|Help the [[Meaty Aura Logist|meteorologist]] document the local weather south west of [[Mynydd]].|id=145|level=66|type=Weather|hazard=Crystal-flecked waters|sea=Tirannwn Bight|ocean=Western Ocean|location=2130,3395|location2=2041,3328}}
+{{SeaChartRow|Test the currents at the mouth of the [[Afon Ganol]] west of the [[Iorwerth Camp]].|id=149|level=66|type=Current|hazard=Crystal-flecked waters|sea=Tirannwn Bight|ocean=Western Ocean|location=2165,3260|location2=2163,3367}}
+{{SeaChartRow|Use your [[spyglass]] to get a good view of [[Prifddinas]]' western gates from the south west.|id=151|level=66|type=Spyglass|hazard=Crystal-flecked waters|sea=Tirannwn Bight|ocean=Western Ocean|location=2163,3318}}
+{{SeaChartRow|With help from a [[mermaid guide]], document the water depth in the middle of the [[Tirannwn Bight]].<br/>''Answer to the riddle: [[Soiled page]]''|id=156|level=66|type=Diving|hazard=Crystal-flecked waters|sea=Tirannwn Bight|ocean=Western Ocean|location=2120,3345}}
+{{SeaChartRow|Find an [[Wreck of the Last Song|elven shipwreck]] in the middle of the [[Crystal Sea]].|id=158|level=1|type=Generic|hazard=|sea=Crystal Sea|ocean=Western Ocean|location=1980,3232}}
+{{SeaChartRow|Find the [[Port roberts jail visitors book|visitors book]] for the [[Port Roberts]] jail.|id=341|level=1|type=Generic|hazard=|sea=Crystal Sea|ocean=Western Ocean|location=1890,3271}}
+{{SeaChartRow|Use your [[spyglass]] to get a good view of [[Port Roberts]] from the south.|id=319|level=1|type=Spyglass|hazard=|sea=Crystal Sea|ocean=Western Ocean|location=1886,3266}}
+{{SeaChartRow|Find a [[Sealed crate]] in the middle of the [[Crystal Sea]] and sample [[Bottle of slippery snake skins in possibly gravy|the contents]].|id=163|level=12|type=Crate|hazard=|sea=Crystal Sea|ocean=Western Ocean|location=2008,3261}}
+{{SeaChartRow|Test the currents east of [[Port Roberts]].|id=329|level=22|type=Current|hazard=|sea=Crystal Sea|ocean=Western Ocean|location=1920,3296|location2=2059,3299}}
+{{SeaChartRow|With help from a [[mermaid guide]], document the water depth in the middle of the [[Crystal Sea]].<br/>''Answer to the riddle: [[Butterfly jar]]''|id=153|level=38|type=Diving|hazard=|sea=Crystal Sea|ocean=Western Ocean|location=1979,3211}}
+{{SeaChartRow|Find a [[Sealed crate]] near [[Ynysdail]] and sample the contents.|id=165|level=66|type=Crate|hazard=Crystal-flecked waters|sea=Porth Gwenith|ocean=Western Ocean|location=2206,3484}}
+{{SeaChartRow|Find an [[Crystal dinghy|unusual boat]] north of [[Gwenith]].|id=185|level=66|type=Generic|hazard=Crystal-flecked waters|sea=Porth Gwenith|ocean=Western Ocean|location=2210,3445}}
+{{SeaChartRow|Help the [[Meaty Aura Logist|meteorologist]] document the local weather on a small island north west of [[Eagles' Peak (mountain)|Eagles' Peak]].|id=167|level=66|type=Weather|hazard=Crystal-flecked waters|sea=Porth Gwenith|ocean=Western Ocean|location=2283,3520|location2=2118,3587}}
+{{SeaChartRow|Test the currents north of [[Gwenith]].|id=173|level=66|type=Current|hazard=Crystal-flecked waters|sea=Porth Gwenith|ocean=Western Ocean|location=2220,3429|location2=2205,3462}}
+{{SeaChartRow|With help from a [[mermaid guide]], document the water depth north of [[Gorlah]].<br/>''Answer to the riddle: [[Thatch spar dense]]''<br/>''Note: A skiff is necessary to reach this location.''|id=170|level=66|type=Diving|hazard=Crystal-flecked waters|sea=Porth Gwenith|ocean=Western Ocean|location=2283,3459}}
+{{SeaChartRow|Find [[Kraken slime|evidence of kraken activity]] south west of the [[Piscatoris Fishing Colony]].|id=187|level=1|type=Generic|hazard=|sea=Piscatoris Sea|ocean=Western Ocean|location=2300,3662}}
+{{SeaChartRow|Use your [[spyglass]] to get a good view of the [[Piscatoris Fishing Colony]] from the north west.|id=177|level=1|type=Spyglass|hazard=|sea=Piscatoris Sea|ocean=Western Ocean|location=2303,3700}}
+{{SeaChartRow|Find a [[Sealed crate]] north west of the [[Piscatoris Fishing Colony]] and sample the contents.|id=334|level=12|type=Crate|hazard=|sea=Piscatoris Sea|ocean=Western Ocean|location=2248,3744}}
+{{SeaChartRow|With help from a [[mermaid guide]], document the water depth south west of [[Kraken Cove]].<br/>''Answer to the riddle: [[Gold ore]]''|id=171|level=66|type=Diving|hazard=Crystal-flecked waters|sea=Piscatoris Sea|ocean=Western Ocean|location=2236,3593}}
+{{SeaChartRow|Find a [[Box of outfits|crate of discarded goods]] north of [[Drumstick Isle]].|id=186|level=1<!--This one does not require level 66 or an adamant hull-->|type=Generic|hazard=|sea=Vagabonds Rest|ocean=Western Ocean|location=2133,3589}}
+{{SeaChartRow|Find a [[Partial ship|half-built ship]] west of [[Buccaneers' Haven]].|id=161|level=1|type=Generic|hazard=|sea=Vagabonds Rest|ocean=Western Ocean|location=2026,3669}}
+{{SeaChartRow|Use your [[spyglass]] to get a good view of [[Buccaneers' Haven]] from the north.|id=320|level=1|type=Spyglass|hazard=|sea=Vagabonds Rest|ocean=Western Ocean|location=2101,3702}}
+{{SeaChartRow|Find a [[Sealed crate]] near [[Buccaneers' Haven]] and sample the contents.|id=181|level=12|type=Crate|hazard=|sea=Vagabonds Rest|ocean=Western Ocean|location=2079,3655}}
+{{SeaChartRow|With help from a [[mermaid guide]], document the water depth west of [[Buccaneers' Haven]].<br/>''Answer to the riddle: [[Double eye patch]]''|id=325|level=38|type=Diving|hazard=|sea=Vagabonds Rest|ocean=Western Ocean|location=2018,3705}}
+{{SeaChartRow|Find the [[wreck of the Lunar Longship]] south west of [[Pirates' Cove]].|id=342|level=1|type=Generic|hazard=|sea=Moonshadow|ocean=Western Ocean|location=2170,3773}}
+{{SeaChartRow|Find a [[Sealed crate]] south west of [[Lunar Isle]] and sample the contents.|id=335|level=12|type=Crate|hazard=|sea=Moonshadow|ocean=Western Ocean|location=2030,3829}}
+{{SeaChartRow|Test the currents west of [[Pirates' Cove]].|id=330|level=22|type=Current|hazard=|sea=Moonshadow|ocean=Western Ocean|location=2122,3796|location2=2167,3682}}
+{{SeaChartRow|With help from a [[mermaid guide]], document the water depth in the south west of [[Lunar Isle]].<br/>''Answer to the riddle: [[Bucket helm (g)]]''|id=326|level=38|type=Diving|hazard=|sea=Moonshadow|ocean=Western Ocean|location=2044,3792}}
+{{SeaChartRow|Find some [[suspicious eyes]] west of [[Rellekka]].|id=196|level=1|type=Generic|hazard=|sea=Fremensund|ocean=Northern Ocean|location=2587,3657}}
+{{SeaChartRow|Use your [[spyglass]] to get a good view of the market in [[Rellekka]] from the north.|id=228|level=1|type=Spyglass|hazard=|sea=Fremensund|ocean=Northern Ocean|location=2636,3707}}
+{{SeaChartRow|Find a [[Sealed crate]] north of [[Rellekka]] and sample the contents.|id=253|level=12|type=Crate|hazard=|sea=Fremensund|ocean=Northern Ocean|location=2689,3732}}
+{{SeaChartRow|Test the currents north of [[Rower's Arm]].|id=209|level=22|type=Current|hazard=|sea=Fremensund|ocean=Northern Ocean|location=2561,3626|location2=2484,3628}}
+{{SeaChartRow|With help from a [[mermaid guide]], document the water depth south of [[Waterbirth Island]].<br/>''Answer to the riddle: [[Kharyrll teleport (tablet)]]''|id=241|level=38|type=Diving|hazard=|sea=Fremensund|ocean=Northern Ocean|location=2518,3690}}
+{{SeaChartRow|Help the [[Meaty Aura Logist|meteorologist]] document the local weather on a small island south west of [[Rellekka]].|id=220|level=57|type=Weather|hazard=|sea=Fremensund|ocean=Northern Ocean|location=2594,3644|location2=2513,3738}}
+{{SeaChartRow|Find the [[Tree roots|roots of the Grand Tree]] in [[Grandroot Bay]].|id=197|level=1|type=Generic|hazard=|sea=Grandroot Bay|ocean=Northern Ocean|location=2479,3546}}
+{{SeaChartRow|Use your [[spyglass]] to get a good view of the lighthouse on [[Rower's Arm]] from the south.|id=229|level=1|type=Spyglass|hazard=|sea=Grandroot Bay|ocean=Northern Ocean|location=2504,3612}}
+{{SeaChartRow|Find a [[Sealed crate]] in the middle of [[Grandroot Bay]] and sample the contents.|id=254|level=12|type=Crate|hazard=|sea=Grandroot Bay|ocean=Northern Ocean|location=2453,3597}}
+{{SeaChartRow|Test the currents in the [[River Crannmor]]. <br/>''Note: A raft is necessary to reach this location.''|id=210|level=22|type=Current|hazard=|sea=Grandroot Bay|ocean=Northern Ocean|location=2369,3507|location2=2404,3591}}
+{{SeaChartRow|With help from a [[mermaid guide]], document the water depth west of the [[Barbarian Outpost]].<br/>''Answer to the riddle: [[Raw cod]]''|id=242|level=38|type=Diving|hazard=|sea=Grandroot Bay|ocean=Northern Ocean|location=2513,3571}}
+{{SeaChartRow|Help the [[Meaty Aura Logist|meteorologist]] document the local weather west of the [[Barbarian Outpost]].|id=221|level=57|type=Weather|hazard=|sea=Grandroot Bay|ocean=Northern Ocean|location=2498,3546|location2=2439,3625}}
+{{SeaChartRow|Find an [[Polite notice|informative sign]] on a small island south of [[Miscellania]].|id=198|level=1|type=Generic|hazard=|sea=V's Belt|ocean=Northern Ocean|location=2528,3818}}
+{{SeaChartRow|Use your [[spyglass]] to get a good view of the castle on [[Miscellania]] from the west.|id=230|level=1|type=Spyglass|hazard=|sea=V's Belt|ocean=Northern Ocean|location=2477,3862}}
+{{SeaChartRow|Find a [[Sealed crate]] in the middle of [[V's Belt]] and sample the contents.|id=255|level=12|type=Crate|hazard=|sea=V's Belt|ocean=Northern Ocean|location=2474,3798}}
+{{SeaChartRow|Test the currents north east of [[Jatizso]].|id=211|level=22|type=Current|hazard=|sea=V's Belt|ocean=Northern Ocean|location=2428,3831|location2=2520,3771}}
+{{SeaChartRow|With help from a [[mermaid guide]], document the water depth north west of [[Miscellania]].<br/>''Answer to the riddle: Bronze Limbs''|id=243|level=78|type=Diving|hazard=Icy seas|sea=V's Belt|ocean=Northern Ocean|location=2506,3893}}
+{{SeaChartRow|Find a [[Waterlogged book|discarded book]] south of [[Jatizso]].|id=199|level=1|type=Generic|hazard=|sea=Fremennik Strait|ocean=Northern Ocean|location=2383,3769}}
+{{SeaChartRow|Use your [[spyglass]] to get a good view of the towers on the [[Fremennik Isles]] from the south.|id=231|level=1|type=Spyglass|hazard=|sea=Fremennik Strait|ocean=Northern Ocean|location=2366,3890}}
+{{SeaChartRow|Find a [[Sealed crate]] north west of the [[Piscatoris Fishing Colony]] and sample the contents.|id=256|level=12|type=Crate|hazard=|sea=Fremennik Strait|ocean=Northern Ocean|location=2273,3745}}
+{{SeaChartRow|Test the currents west of [[Neitiznot]].|id=212|level=22|type=Current|hazard=|sea=Fremennik Strait|ocean=Northern Ocean|location=2305,3795|location2=2340,3875}}
+{{SeaChartRow|Help the [[Meaty Aura Logist|meteorologist]] document the local weather on the southern coast of [[Neitiznot]].|id=222|level=57|type=Weather|hazard=|sea=Fremennik Strait|ocean=Northern Ocean|location=2341,3790|location2=2426,3841}}
+{{SeaChartRow|Use your [[spyglass]] to get a good view of the castle on [[Etceteria]] from the east.|id=232|level=1|type=Spyglass|hazard=|sea=Idestia Strait|ocean=Northern Ocean|location=2636,3874}}
+{{SeaChartRow|Find a [[Sealed crate]] south east of [[Etceteria]] and sample the contents.|id=257|level=12|type=Crate|hazard=|sea=Idestia Strait|ocean=Northern Ocean|location=2651,3811}}
+{{SeaChartRow|Test the currents west of the hunter area near [[Trollweiss Mountain]].|id=213|level=22|type=Current|hazard=|sea=Idestia Strait|ocean=Northern Ocean|location=2695,3828|location2=2716,3757}}
+{{SeaChartRow|Find a [[Safe kebbit burrow|hunter free haven]] on a small island west of [[Trollweiss Mountain]].|id=200|level=78|type=Generic|hazard=Icy seas|sea=Idestia Strait|ocean=Northern Ocean|location=2726,3855}}
+{{SeaChartRow|Help the [[Meaty Aura Logist|meteorologist]] document the local weather on a small island north of [[Etceteria]].|id=223|level=78|type=Weather|hazard=Icy seas|sea=Idestia Strait|ocean=Northern Ocean|location=2600,3910|location2=2625,3795}}
+{{SeaChartRow|With help from a [[mermaid guide]], document the water depth south of the [[Iceberg]].<br/>''Answer to the riddle: Onion''|id=244|level=78|type=Diving|hazard=Icy seas|sea=Idestia Strait|ocean=Northern Ocean|location=2664,3954}}
+{{SeaChartRow|Find [[Magical wards|evidence of some strong magical spells]] east of [[Lunar Isle]].|id=201|level=1|type=Generic|hazard=|sea=Lunar Bay|ocean=Northern Ocean|location=2225,3892}}
+{{SeaChartRow|Use your [[spyglass]] to get a good view of the pirate galleon docked at [[Lunar Isle]] from the east.|id=233|level=1|type=Spyglass|hazard=|sea=Lunar Bay|ocean=Northern Ocean|location=2160,3901}}
+{{SeaChartRow|Find a [[Sealed crate]] near the [[Lunar Isle]] docks and sample [[Bottle of exile's welcome|the contents]].<br/>''Note: A raft is recommended but not required to reach this location.''|id=258|level=12|type=Crate|hazard=|sea=Lunar Bay|ocean=Northern Ocean|location=2142,3874}}
+{{SeaChartRow|Test the currents south of the [[Astral Altar]] on [[Lunar Isle]].|id=214|level=22|type=Current|hazard=|sea=Lunar Bay|ocean=Northern Ocean|location=2159,3849|location2=2202,3799}}
+{{SeaChartRow|With help from a [[mermaid guide]], document the water depth north east of [[Pirates' Cove]].<br/>''Answer to the riddle: [[Torstol]]''|id=245|level=38|type=Diving|hazard=|sea=Lunar Bay|ocean=Northern Ocean|location=2221,3833}}
+{{SeaChartRow|Use your [[spyglass]] to get a good view of the town on [[Lunar Isle]] from the west.|id=234|level=1|type=Spyglass|hazard=|sea=Winter's Edge|ocean=Northern Ocean|location=2051,3913}}
+{{SeaChartRow|Find a [[Sealed crate]] near [[Brittle Isle]] and sample the contents.|id=184|level=78|type=Crate|hazard=Icy seas|sea=Winter's Edge|ocean=Northern Ocean|location=1898,4069}}
+{{SeaChartRow|Find an [[Dead magical plant|odd dead plant]] on a small island north west of [[Lunar Isle]].|id=202|level=78|type=Generic|hazard=Icy seas|sea=Winter's Edge|ocean=Northern Ocean|location=2083,3953}}
+{{SeaChartRow|Help the [[Meaty Aura Logist|meteorologist]] document the local weather on a small island north of the [[River of Souls]].|id=169|level=78|type=Weather|hazard=Icy seas|sea=Winter's Edge|ocean=Northern Ocean|location=1817,3965|location2=1866,3826}}
+{{SeaChartRow|Test the currents north east of the [[River of Souls]].|id=176|level=78|type=Current|hazard=Icy seas|sea=Winter's Edge|ocean=Northern Ocean|location=1866,3911|location2=2054,3889}}
+{{SeaChartRow|With help from a [[mermaid guide]], document the water depth in the middle of [[Winter's Edge]].<br/>''Answer to the riddle: Needle''|id=246|level=78|type=Diving|hazard=Icy seas|sea=Winter's Edge|ocean=Northern Ocean|location=1970,3966}}
+{{SeaChartRow|Find a [[Sealed crate]] in the far north of the Lunar Sea and sample the contents.|id=259|level=78|type=Crate|hazard=Icy seas|sea=Lunar Sea|ocean=Northern Ocean|location=2113,4142}}
+{{SeaChartRow|Find [[Floating brooms|some cleaning supplies]] north of [[Lunar Isle]].|id=203|level=78|type=Generic|hazard=Icy seas|sea=Lunar Sea|ocean=Northern Ocean|location=2144,4067}}
+{{SeaChartRow|Use your [[spyglass]] to get a good view of [[Ungael]] from the west.|id=235|level=78|type=Spyglass|hazard=Icy seas|sea=Lunar Sea|ocean=Northern Ocean|location=2237,4064}}
+{{SeaChartRow|With help from a [[mermaid guide]], document the water depth in the north west of the [[Lunar Sea]].<br/>''Answer to the riddle: Clockwork''|id=247|level=78|type=Diving|hazard=Icy seas|sea=Lunar Sea|ocean=Northern Ocean|location=2061,4118}}
+{{SeaChartRow|Find a [[Sealed crate]] in the far north of the [[Everwinter Sea]] and sample the contents.|id=260|level=78|type=Crate|hazard=Icy seas|sea=Everwinter Sea|ocean=Northern Ocean|location=1757,4150}}
+{{SeaChartRow|Find some [[Toad spawn|odd eggs]] north east of the [[Fishing Hamlet]].|id=190|level=78|type=Generic|hazard=Icy seas|sea=Everwinter Sea|ocean=Northern Ocean|location=1762,4005}}
+{{SeaChartRow|Help the [[Meaty Aura Logist|meteorologist]] document the local weather on [[Brittle Isle]].|id=224|level=78|type=Weather|hazard=Icy seas|sea=Everwinter Sea|ocean=Northern Ocean|location=1958,4065|location2=2045,4128}}
+{{SeaChartRow|Test the currents near the shipwrecks in the [[Everwinter Sea]].|id=215|level=78|type=Current|hazard=Icy seas|sea=Everwinter Sea|ocean=Northern Ocean|location=1792,4137|location2=1783,4086}}
+{{SeaChartRow|Use your [[spyglass]] to get a good view of the area north of the [[River of Souls]] from the east.|id=180|level=78|type=Spyglass|hazard=Icy seas|sea=Everwinter Sea|ocean=Northern Ocean|location=1793,3978}}
+{{SeaChartRow|With help from a [[mermaid guide]], document the water depth north of the [[River of Souls]].<br/>''Answer to the riddle: Shield left half''|id=248|level=78|type=Diving|hazard=Icy seas|sea=Everwinter Sea|ocean=Northern Ocean|location=1823,4018}}
+{{SeaChartRow|Find a [[Sealed crate]] in the waters of the [[Fremennik Isles]] and sample the contents.<br/>''Note: A raft is necessary to reach this location.''|id=261|level=12|type=Crate|hazard=|sea=Kannski Tides|ocean=Northern Ocean|location=2359,3878}}
+{{SeaChartRow|Find the [[wreck of the Fearless Fremennik]] south west of the [[Island of Stone]].|id=204|level=78|type=Generic|hazard=Icy seas|sea=Kannski Tides|ocean=Northern Ocean|location=2426,3961}}
+{{SeaChartRow|Test the currents north of the western cave on the [[Fremennik Isles]].|id=216|level=78|type=Current|hazard=Icy seas|sea=Kannski Tides|ocean=Northern Ocean|location=2316,3903|location2=2277,4028}}
+{{SeaChartRow|Use your [[spyglass]] to get a good view of the ice trolls of the [[Fremennik Isles]] from the north.|id=236|level=78|type=Spyglass|hazard=Icy seas|sea=Kannski Tides|ocean=Northern Ocean|location=2351,3904}}
+{{SeaChartRow|With help from a [[mermaid guide]], document the water depth north of the [[Fremennik Isles]].<br/>''Answer to the riddle: [[Vial of blood]], [[cadantine]], and [[wine of zamorak]]''|id=249|level=78|type=Diving|hazard=Icy seas|sea=Kannski Tides|ocean=Northern Ocean|location=2357,3977}}
+{{SeaChartRow|Find a [[Sealed crate]] in the middle of [[Weissmere]] and sample the contents.|id=262|level=78|type=Crate|hazard=Icy seas|sea=Weissmere|ocean=Northern Ocean|location=2775,3935}}
+{{SeaChartRow|Find some [[Floating sled|missing mountaineering equipment]] north of [[Trollweiss Mountain]].|id=205|level=78|type=Generic|hazard=Icy seas|sea=Weissmere|ocean=Northern Ocean|location=2783,3882}}
+{{SeaChartRow|Test the currents north west of [[Weiss]].|id=217|level=78|type=Current|hazard=Icy seas|sea=Weissmere|ocean=Northern Ocean|location=2833,3960|location2=2801,3887}}
+{{SeaChartRow|Use your [[spyglass]] to get a good view of the large rock formations in [[Weissmere]] from their centre.|id=237|level=78|type=Spyglass|hazard=Icy seas|sea=Weissmere|ocean=Northern Ocean|location=2781,3987}}
+{{SeaChartRow|With help from a [[mermaid guide]], document the water depth north west of [[Weiss]].<br/>''Answer to the riddle: Dragon Bitter''|id=250|level=78|type=Diving|hazard=Icy seas|sea=Weissmere|ocean=Northern Ocean|location=2816,3975}}
+{{SeaChartRow|Find a [[Sealed crate]] in the far north of the [[Stoneheart Sea]] and sample the contents.|id=263|level=78|type=Crate|hazard=Icy seas|sea=Stoneheart Sea|ocean=Northern Ocean|location=2612,4146}}
+{{SeaChartRow|Find a [[shark corpse]] on a small island north west of [[Etceteria]].|id=206|level=78|type=Generic|hazard=Icy seas|sea=Stoneheart Sea|ocean=Northern Ocean|location=2587,3919}}
+{{SeaChartRow|Help the [[Meaty Aura Logist|meteorologist]] document the local weather on a small island south west of the [[Island of Stone]].|id=225|level=78|type=Weather|hazard=Icy seas|sea=Stoneheart Sea|ocean=Northern Ocean|location=2447,3995|location2=2371,4058}}
+{{SeaChartRow|Test the currents west of the [[Island of Stone]].|id=218|level=78|type=Current|hazard=Icy seas|sea=Stoneheart Sea|ocean=Northern Ocean|location=2433,4006|location2=2459,3996}}
+{{SeaChartRow|Use your [[spyglass]] to get a good view of the [[Penguin Agility Course|KGP training area]] from the west.|id=238|level=78|type=Spyglass|hazard=Icy seas|sea=Stoneheart Sea|ocean=Northern Ocean|location=2620,4059}}
+{{SeaChartRow|With help from a [[mermaid guide]], document the water depth north of the [[Island of Stone]].<br/>''Answer to the riddle: [[Rain bow]]''|id=251|level=78|type=Diving|hazard=Icy seas|sea=Stoneheart Sea|ocean=Northern Ocean|location=2475,4133}}
+{{SeaChartRow|Find a [[Sealed crate]] near the large rock formations in [[Weissmere]] and sample the contents.|id=264|level=78|type=Crate|hazard=Icy seas|sea=Shiverwake Expanse|ocean=Northern Ocean|location=2785,4046}}
+{{SeaChartRow|Find [[Periscope|evidence of spying]] north east of the [[Iceberg]].|id=207|level=78|type=Generic|hazard=Icy seas|sea=Shiverwake Expanse|ocean=Northern Ocean|location=2709,4124}}
+{{SeaChartRow|Help the [[Meaty Aura Logist|meteorologist]] document the local weather on the large rock formations in [[Weissmere]].|id=226|level=78|type=Weather|hazard=Icy seas|sea=Shiverwake Expanse|ocean=Northern Ocean|location=2793,4020|location2=2784,4108}}
+{{SeaChartRow|Use your [[spyglass]] to get a good view of [[Grimstone]] from the west.|id=239|level=78|type=Spyglass|hazard=Icy seas|sea=Shiverwake Expanse|ocean=Northern Ocean|location=2879,4078}}
+{{SeaChartRow|With help from a [[mermaid guide]], document the water depth in the east of the [[Shiverwake Expanse]].<br/>''Answer to the riddle: [[Royal crown]]''|id=252|level=78|type=Diving|hazard=Icy seas|sea=Shiverwake Expanse|ocean=Northern Ocean|location=2824,4092}}
+{{SeaChartRow|Find a [[Boat shaped ice|failing boat]] north east of [[Weiss]].|id=208|level=78|type=Generic|hazard=Icy seas|sea=Weiss Melt|ocean=Northern Ocean|location=2902,3965}}
+{{SeaChartRow|Find a [[Sealed crate]] north of [[Grimstone]] and sample the contents.|id=265|level=78|type=Crate|hazard=Icy seas|sea=Weiss Melt|ocean=Northern Ocean|location=2912,4154}}
+{{SeaChartRow|Help the [[Meaty Aura Logist|meteorologist]] document the local weather on a small island north of the [[Frozen Waste Plateau]].|id=227|level=78|type=Weather|hazard=Icy seas|sea=Weiss Melt|ocean=Northern Ocean|location=2951,3962|location2=2866,4020}}
+{{SeaChartRow|Test the currents north of [[Weiss]].|id=219|level=78|type=Current|hazard=Icy seas|sea=Weiss Melt|ocean=Northern Ocean|location=2880,3985|location2=2919,4058}}
+{{SeaChartRow|Use your [[spyglass]] to get a good view of the [[Wilderness Agility Course|agility course]] in the [[Wilderness]] from the north.|id=240|level=78|type=Spyglass|hazard=Icy seas|sea=Weiss Melt|ocean=Northern Ocean|location=2990,3971}}
+|}
+
+==Additional rewards==
+Aside from various amounts of experience for doing tasks and completing seas and oceans, players unlock access to [[Rapids|rapid]] shortcuts with the completion of certain seas. To learn more about the experience earned from charting, head over to [[Sea charting/By oceans|this page]].
+
+===Alcohol===
+After completely charting certain amounts of [[sea|seas]], players can speak to [[Chartin'_Charles_McAtless|Charles]] in [[Pandemonium Cave]] for alcoholic beverages with temporary effects when consumed. These can also be stored in a [[Keg (facility)|keg]] on a [[player-owned ship]] for different longer-lasting benefits. Players require certain [[Sailing]] levels to be able to meet these requirements.
+
+{|class="wikitable lighttable"
+! colspan="2"|Alcohol || Level || Requirements || Temporary effects || [[Keg (facility)|Keg]] benefits
+|-
+|{{Plinkt|Kraken ink stout}} || {{SCP|Sailing|38}} || Completely chart 5 seas in the [[Ardent Ocean]], and 5 seas in the [[Unquiet Ocean]] ||
+*+1 [[Sailing]]
+*+2 [[Magic]]
+|Increases the likelihood of [[ocean encounters]] by 4%
+|-
+|{{Plinkt|Perildance bitter}} || {{SCP|Sailing|38}} || Completely chart 8 seas in the [[Western Ocean]], and 5 seas in the [[Shrouded Ocean]] ||
+*+1 [[Sailing]]
+*+2 [[Ranged]] and [[Strength]]
+*-2 [[Magic]]
+|Increases the max hit of [[Cannon (facility)|cannons]] by one
+|-
+|{{Plinkt|Trawler's trust}} || {{SCP|Sailing|51}} || Completely chart 50 seas across all oceans ||
+*+2 [[Sailing]] and [[Fishing]]
+|Grants a 5% chance to catch an extra fish while [[deep sea trawling]]
+|-
+|{{Plinkt|Horizon's lure}} || {{SCP|Sailing|78}} || Completely chart 70 seas across all oceans ||
+*+4 [[Sailing]]
+*-2 [[Thieving]]
+|Increases all Sailing experience gained by 2.5%
+|}
+
+===Boat paint===
+After completely charting certain oceans, players can speak to [[Gerardus]] in [[Port Roberts]] with the [[Captain's log]] in their inventory to acquire certain items used to retrieve [[Boat paint]].
+
+{|class="wikitable lighttable"
+! colspan="2"|Boat paint || Level || Requirements
+|-
+|{{Plinkt|Saradominist paint}} || {{SCP|Sailing|38}} || Fully chart the [[Ardent Ocean]] to get the [[holy sheet]] from [[Gerardus]]. Then give the sheet to [[High Priest (Entrana)|High Priest]] on [[Entrana]].
+|-
+|{{Plinkt|Zamorakian paint}} || {{SCP|Sailing|60}} || Fully chart the [[Unquiet Ocean]] to get the [[charred key]] from [[Gerardus]]. Then use the key to open the [[old chest]] on [[Charred Island]].
+|-
+|{{Plinkt|Guthixian paint}} || {{SCP|Sailing|72}} || Fully chart the [[Shrouded Ocean]] to get the [[void orb]] from [[Gerardus]]. Then give the orb to the [[Elite Void Knight]].
+|-
+|{{Plinkt|Armadylean paint}} || {{SCP|Sailing|78}} || Fully chart the [[Northern Ocean]] to get the [[book about lighthouses]] from [[Gerardus]]. Then talk to [[Larrissa]] with the book.
+''<small>Note: This requires completion of [[Horror from the Deep]].</small>''
+|-
+|}
+
+===Experience===
+Chartin' Charles also provides training that gives experience rewards upon completing entire oceans.  To claim bonus XP, the player must have their Captain's log in their inventory. Except for [[Mooring point|Mooring Points]], all of the requirements below are [[Temporary skill boost|boostable]], but at each charting instance the level requirement needs to be met. Therefore, realistically, boosting can be done using [[Beer glass|Beer Glasses]]  on the [[Keg (facility)|Keg facility]] loaded with [[Whirlpool surprise]], for a consistent +3 Sailing level boost. To receive the experience from Chartin' Charles the maximum level requirement for the specific ocean must also be met.
+
+{| class="wikitable lighttable"
+! Ocean || {{SCP|Sailing}} Bonus Sailing XP || Requirements
+|-
+| [[Sunset Ocean]] || 2,000 || {{SCP|Sailing|38}} to solve [[Mermaid guide]] riddles
+|-
+| [[Ardent Ocean]] || 5,000 || {{SCP|Sailing|38}} to solve [[Mermaid guide]] riddles
+|-
+| [[Unquiet Ocean]] || 6,000 || {{SCP|Sailing|47}} to use the [[Mooring point]] at the [[The Onyx Crest]]
+|-
+| [[Western Ocean]] || 20,000 || {{SCP|Sailing|66}} to build an [[Adamant keel]] to protect against [[Crystal-flecked waters]]
+|-
+| [[Shrouded Ocean]] || 30,000 || {{SCP|Sailing|72}} to build an [[Adamant helm]] to protect against [[Tangled kelp]]
+|-
+| [[Northern Ocean]] || 35,000 || {{SCP|Sailing|78}} to build the [[Eternal brazier]] to protect against [[Sailing_hazards#Icy_seas|Icy Seas]] in the [[Northern Ocean]]
+|-
+| Miscellaneous || 15,000 || {{SCP|Sailing|57}} to measure [[Sea charting/Weather|Weather]] for the [[Meaty Aura Logist|meteorologist]]
+|-
+! '''Subtotal''' || 113,000 || {{SCP|Sailing|38}} to {{SCP|Sailing|78}}
+|-
+|100% Completion Bonus || 100,000 || {{SCP|Sailing|78}} to build the [[Eternal brazier]] to protect against [[Sailing_hazards#Icy_seas|Icy Seas]] in the [[Northern Ocean]]
+|-
+! '''Total''' || 213,000 || {{SCP|Sailing|78}}
+|}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 10 December 2025
+|update = Christmas Event 2025
+|change =
+* The Sailing level requirements for sea charting can now be boosted.
+* Updated the requirement met filter in the sea charting interface to include quest requirements.
+}}
+{{Subject changes footer}}
+
+==See also==
+* [[Sea charting/By oceans]] for categorised lists of oceans and seas, as well as all completion experience rewards from charting.
+* [[Sailing/Map]] for an interactive map of all charting tasks.
+* [[June 2025 Sailing Beta#Sea charting|Sailing Beta § Sea charting]] for information on Sea charting development history.
+
+{{Sea charting}}
+{{Sailing}}

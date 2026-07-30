@@ -1,0 +1,151 @@
+{{otheruses|def=no|other types of Beehives|Beehive (disambiguation)}}
+{{Infobox Activity
+|name = Beehive
+|image = [[File:Forestry - bee hives.png|250px]]
+|release = [[25 October]] [[2023]]
+|update = Forestry: Part Two
+|type = Forestry
+|members = Yes
+|location = Various
+|skills = [[Woodcutting]], [[Construction]]
+|currency = [[Anima-infused bark]]
+|map = No
+|leagueRegion = General
+|dropversion = Unfinished,Complete
+}}
+'''Beehive''' is a [[Forestry#Forestry events|Forestry event]] where a [[Bee keeper (Forestry)|Bee keeper]] appears asking for help in constructing [[Beehive (Forestry)|beehives]] to rehome [[Friendly Bees]] from a [[Wild Beehive|wild beehive]].  
+
+==Overview==
+Players must use logs from their inventory or [[Log basket]] to construct livable beehives from unfinished beehives within a certain period. Upon donating logs to these unfinished beehives, players receive [[Woodcutting]] and [[Construction]] experience as well as [[anima-infused bark]], based on the log they provide. The Bee keeper will spawn as many unfinished beehives within the given period, increasing the chance for players to receive sturdy beehive parts and bonus Woodcutting experience and anima-bark if the unfinished beehives are fully built.
+
+==How to play==
+[[Unfinished Beehive]]s will spawn constantly throughout the event for 250 ticks (or 2 minutes and 30 seconds), or until the player(s) build all six unfinished beehives during the event, whichever comes first. Note that a [[hammer]] and [[saw]] are '''not''' needed for this event whilst building the beehive as it collects logs and builds itself. These unfinished beehives require different amounts of logs, depending on how many eligible players triggered the event. Like the invisible Woodcutting bonus, up to 10 people are factored into the equation on how many logs are required to build a beehive. 
+
+The equation that determines the amount of logs (labeled L) is:
+
+<math>L = x \times 5, x \leq 10</math>, where x is the number of players cutting the same tree that spawned the event. The highest amount of logs needed for a beehive is 50. 
+
+Players receive a scaled amount of Woodcutting and Construction experience based on the logs deposited into the beehive, as explained below. To receive Construction experience during the event, players must already own a [[player-owned house]].
+{{#vardefine:wc|99}}
+{{#vardefine:con|99}}
+{| class="wikitable sortable"
+|+
+! Logs
+! Woodcutting Experience
+! Construction Experience
+! Anima Bark
+! GP / WC XP <ref group=a>Assuming 99 Woodcutting</ref>
+! GP / Con XP<ref group=a>Assuming 99 Construction</ref>
+|-
+| [[File:Logs.png|link=Logs]] [[Logs|Regular]]
+| rowspan="2" |40% of Woodcutting Level
+| rowspan="2" |20% of Construction Level
+| rowspan="2" |2–3
+| {{Coins|-{{#expr: {{GEP|Logs}} / (0.40 * {{#var:wc}}) round 2}}}}
+| {{Coins|-{{#expr: {{GEP|Logs}} / (0.20 * {{#var:con}}) round 2}}}}
+|-
+| [[File:Achey tree logs.png|link=Achey tree logs]] [[Achey tree logs|Achey]]
+| {{Coins|-{{#expr: {{GEP|Achey tree logs}} / (0.40 * {{#var:wc}}) round 2}}}}
+| {{Coins|-{{#expr: {{GEP|Achey tree logs}} / (0.20 * {{#var:con}}) round 2}}}}
+|-
+| [[File:Oak logs.png|link=Oak logs]] [[Oak logs|Oak]]
+| rowspan="6" |55–60% of Woodcutting Level
+| rowspan="6" |30% of Construction Level
+| rowspan="6" |4–5
+| {{Coins|-{{#expr: {{GEP|Oak logs}} / (0.60 * {{#var:wc}}) round 2}}}}
+| {{Coins|-{{#expr: {{GEP|Oak logs}} / (0.30 * {{#var:con}}) round 2}}}}
+|-
+| [[File:Willow logs.png|link=Willow logs]] [[Willow logs|Willow]]
+| {{coins|-{{#expr: {{GEP|Willow logs}} / (0.60 * {{#var:wc}}) round 2}}}}
+| {{Coins|-{{#expr: {{GEP|Willow logs}} / (0.30 * {{#var:con}}) round 2}}}}
+|-
+| [[File:Teak logs.png|link=Teak logs]] [[Teak logs|Teak]]
+| {{Coins|-{{#expr: {{GEP|Teak logs}} / (0.60 * {{#var:wc}}) round 2}}}}
+| {{Coins|-{{#expr: {{GEP|Teak logs}} / (0.30 * {{#var:con}}) round 2}}}}
+|-
+| [[File:Maple logs.png|link=Maple logs]] [[Maple logs|Maple]]
+| {{Coins|-{{#expr: {{GEP|Maple logs}} / (0.60 * {{#var:wc}}) round 2}}}}
+| {{Coins|-{{#expr: {{GEP|Maple logs}} / (0.30 * {{#var:con}}) round 2}}}}
+|-
+| [[File:Jatoba logs.png|link=Jatoba logs]] [[Jatoba logs|Jatoba]]
+| N/A
+| N/A
+|-
+| [[File:Mahogany logs.png|link=Mahogany logs]] [[Mahogany logs|Mahogany]]
+| {{Coins|-{{#expr: {{GEP|Mahogany logs}} / (0.60 * {{#var:wc}}) round 2}}}}
+| {{Coins|-{{#expr: {{GEP|Mahogany logs}} / (0.30 * {{#var:con}}) round 2}}}}
+|-
+| [[File:Arctic pine logs.png|link=Arctic pine logs]] [[Arctic pine logs|Arctic]]
+| rowspan="7" |75–80% of Woodcutting Level
+| rowspan="7" |40% of Construction Level
+| rowspan="7" |5–6
+| {{Coins|-{{#expr: {{GEP|Arctic pine logs}} / (0.80 * {{#var:wc}}) round 2}}}}
+| {{Coins|-{{#expr: {{GEP|Arctic pine logs}} / (0.40 * {{#var:con}}) round 2}}}}
+|-
+| [[File:Yew logs.png|link=Yew logs]] [[Yew logs|Yew]]
+| {{Coins|-{{#expr: {{GEP|Yew logs}} / (0.80 * {{#var:wc}}) round 2}}}}
+| {{Coins|-{{#expr: {{GEP|Yew logs}} / (0.40 * {{#var:con}}) round 2}}}}
+|-
+| [[File:Camphor logs.png|link=Camphor logs]] [[Camphor logs|Camphor]]
+| {{Coins|-{{#expr: {{GEP|Camphor logs}} / (0.80 * {{#var:wc}}) round 2}}}}
+| {{Coins|-{{#expr: {{GEP|Camphor logs}} / (0.40 * {{#var:con}}) round 2}}}}
+|-
+| [[File:Ironwood logs.png|link=Ironwood logs]] [[Ironwood logs|Ironwood]]
+| {{Coins|-{{#expr: {{GEP|Ironwood logs}} / (0.80 * {{#var:wc}}) round 2}}}}
+| {{Coins|-{{#expr: {{GEP|Ironwood logs}} / (0.40 * {{#var:con}}) round 2}}}}
+|-
+| [[File:Magic logs.png|link=Magic logs]] [[Magic logs|Magic]]
+| {{Coins|-{{#expr: {{GEP|Magic logs}} / (0.80 * {{#var:wc}}) round 2}}}}
+| {{Coins|-{{#expr: {{GEP|Magic logs}} / (0.40 * {{#var:con}}) round 2}}}}
+|-
+| [[File:Redwood logs.png|link=Redwood logs]] [[Redwood logs|Redwood]]
+| {{Coins|-{{#expr: {{GEP|Redwood logs}} / (0.80 * {{#var:wc}}) round 2}}}}
+| {{Coins|-{{#expr: {{GEP|Redwood logs}} / (0.40 * {{#var:con}}) round 2}}}}
+|-
+| [[File:Rosewood logs.png|link=Rosewood logs]] [[Rosewood logs|Rosewood]]
+| {{Coins|-{{#expr: {{GEP|Rosewood logs}} / (0.80 * {{#var:wc}}) round 2}}}}
+| {{Coins|-{{#expr: {{GEP|Rosewood logs}} / (0.40 * {{#var:con}}) round 2}}}}
+|}
+{{reflist|group=a}}
+Note that the amount of Woodcutting experience during and after building the beehives may be higher than the values in the table. This is only possible if a player is wearing a piece or set of either the [[Forestry outfit|Forestry]] or [[Lumberjack outfit]], at [[Seers' Village|Seer's Village]] with the [[Kandarin Diary#Rewards 2|Medium Diary]] completed, or with a group of other players on the tree that spawned this event.
+
+==Rewards==
+{{DropLogProject|kills=3115927}}
+
+Upon finishing building a beehive, players who contributed at least one log will receive between 25-30 anima bark and the following amount of Woodcutting experience, per beehive they contributed a log to:
+
+Bonus Experience = <math>5.45x - 0.02x^2</math>, where x is the player's Woodcutting level.
+
+There is a 2/3 chance of a receiving a set of [[sturdy beehive parts]] upon building a complete beehive.{{CiteReddit|author=JagexSarnie|url=https://www.reddit.com/r/2007scape/comments/1aqk1we/barbarian_training_forestry_changes_more/kqdbkdl/?rdt=55437|title=Barbarian Training, Forestry Changes & More|date=14 February 2024|archiveurl=https://reldo.runescape.wiki/i/99125|archivedate=14 February 2024}} Upon receiving one, it will be placed in the inventory (or on the ground if it is full), and a game message in the chatbox will state {{mes|The temporary beehive was made so well you take some parts for building a permanent hive.|colour=#ff2b3b}} Ten beehive parts are required to build a [[Beehive (Construction)|beehive]] in both the [[garden]] and [[formal garden]] rooms in a [[player-owned house]].
+
+===When adding a log to an unfinished hive===
+{{DropsTableHead|dropversion=Unfinished|leagueRegion=General}}
+{{DropsLineReward|name=Anima-infused bark|quantity=2-6|rarity=Always|raritynotes={{Refn|group=d|Adding higher tier logs yields more bark.}}|gemw=no}}
+{{DropsTableBottom}}
+
+===When completing a hive===
+{{DropsTableHead|dropversion=Complete|leagueRegion=General}}
+{{DropsLineReward|name=Anima-infused bark|quantity=26|rarity=3/5|gemw=no}}
+{{DropsLineReward|name=Anima-infused bark|quantity=25|rarity=2/5|gemw=no}}
+{{DropsTableBottom}}
+
+====Tertiary====
+{{DropsTableHead|dropversion=Complete|leagueRegion=General}}
+{{DropsLineReward|name=Sturdy beehive parts|quantity=1|rarity=2/3|gemw=no}}
+{{DropsTableBottom}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 14 February 2024
+|update = Barbarian Training, Forestry Changes & More
+|change = * [[Smoker canister]]s are no longer required to trigger the event.
+* Players who are not present when an event spawns will now only receive 1 Woodcutting experience, and are no longer eligible for any rewards, even if they were on the same world.
+* The drop rate for sturdy beehive parts was made a flat 2/3. Previously, it was 1/3 if players did not have the now-removed [[smoker canister]] and 2/3 if they did.
+}}
+{{Subject changes footer}}
+
+==References==
+{{Reflist}}
+
+{{Forestry}}

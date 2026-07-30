@@ -1,0 +1,107 @@
+{{External|rs|rsc=Nightshade}}
+{{otheruses|nightshade found in the [[Skavid caves]]|nightshade obtained via the [[Farming]] skill|Nightshade}}
+{{Infobox Item
+|name = Cave nightshade
+|image = [[File:Cave nightshade.png]]
+|release = [[7 May]] [[2003]]
+|update = New - Watch Tower Quest!
+|members = Yes
+|quest = No
+|tradeable = No
+|equipable = No
+|stackable = No
+|noteable = No
+|options = Eat, Drop
+|examine = Deadly.
+|value = 30
+|weight = 0.015
+|respawn = 100
+|id = 2398
+}}
+[[File:Cave nightshade detail.png|left|150px]]
+'''Cave nightshade''', also known as cave '''belladonna''', is used in [[Herblore]] to make [[weapon poison(++)]] or as an addition to [[dynamite]] for [[Dynamite(p)|poison dynamite]].
+
+Players can eat nightshade, but this is not recommended in most situations. When eaten, the player will say, "Ahhhh! What have I done!" and take up to 15 damage (damage taken scales with the player's current [[Hitpoints]]). Like most self-damaging items, it is impossible for the player to kill themselves with it. ('''Note:''' It is possible for players to eat this without losing health; if the player were to accidentally eat the nightshade, they can teleport away to avoid losing any hitpoints, provided they don't click "Continue" on the dialogue text.)
+
+Damage taken is given by the following formula:
+
+<math>Damage(Hitpoints) = \begin{cases} 15, & \text{if }Hitpoints \geq 20 \\ \left\lfloor \frac{Hitpoints}{2}\right\rfloor & \text{if }Hitpoints < 20 \end{cases}</math>
+{| class="wikitable"
+!{{SCP|Hitpoints}} Hitpoints
+!Damage
+taken
+|-
+|'''1'''||0
+|-
+|'''2&ndash;3'''||1
+|-
+|'''4-5'''||2
+|-
+|'''6-7'''||3
+|-
+|'''8-9'''||4
+|-
+|'''10-11'''||5
+|-
+|'''12-13'''||6
+|-
+|'''14-15'''||7
+|-
+|'''16&ndash;17'''|| 8
+|-
+|'''18-19'''||9
+|-
+|'''20-99'''||15
+|}
+
+There are two spawns in the [[Skavid caves]] by the ogre city [[Gu'Tanoth]] south of [[Yanille]]: the northern-most cave entrance, just south of the western entrance to Yanille, and the southern-most cave entrance within the city of Gu'Tanoth across a bridge. The [[skavid map]] (obtained during the [[Watchtower]] [[Quests|quest]]) and a [[Light sources|light source]] are needed to enter these caves. These spawns can be picked up without wearing gloves or gauntlets and respawn about every 54 seconds. Collecting a cave nightshade from one of these spawns is a task in the [[Ardougne Diary#Medium|medium Ardougne Diary]]. The [[Reagent pouch]] does NOT hold Cave nightshade, saying "You can't possibly put that in there. It would spoil your pouch."
+
+Cave nightshade may also be grown using the [[Farming]] skill, though this yields a stackable variant of [[nightshade]] instead. 
+
+Although cave nightshade is untradeable, it is an ingredient to make a tradeable potion; therefore, it has a theoretical value of {{NoCoins|({{GEP|Weapon poison(++)}}-{{GEP|Coconut milk}}-{{GEP|Poison ivy berries}})|c}} when buying [[coconut milk]] and [[poison ivy berries]] and selling the resulting weapon poison(++).
+
+==Products==
+{{Uses material list|Cave nightshade}}
+
+==Item sources==
+{{ItemSpawnTableHead}}
+{{ItemSpawnLine|name=Cave nightshade|location=[[Skavid Caves]]|members=Yes|mapID=10140
+|2528,9415|2530,9462|leagueRegion=Kandarin}}
+{{ItemSpawnTableBottom}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 15 February 2023
+|update = More Poll 78 Changes!
+|poll = New Skill: Community Consultation and Poll 78
+|change = The quantity of nightshade received when harvesting has been increased and made into an untradeable, stackable [[Nightshade|version]].
+}}
+{{Subject changes
+|date = 5 December 2006
+|update = Treasure Trails, spiders and sheep
+|change = *The item was renamed from "Nightshade" to "Cave nightshade".
+*The "Eat" option was made right-click.
+}}
+{{Subject changes
+|date = 11 July 2005
+|update = Farming
+|change = The item was graphically updated with the release of [[Farming]].
+}}
+{{Subject changes footer}}
+
+===Gallery (historical)===
+{|style="text-align: center" cellpadding="15"
+|[[File:Cave nightshade detail (historical).png|center|300x150px]]
+|[[File:Cave nightshade detail.png|center|300x150px]]
+|-
+|[[File:Cave nightshade (historical).png|center]]
+|[[File:Cave nightshade.png|center]]
+|-
+|29 March 2004 ⁠–<br/>11 July 2005
+|11 July 2005 ⁠–<br/>present
+|}
+
+{{Items that can damage oneself}}
+{{Farming produce}}
+{{Herblore secondaries}}

@@ -1,0 +1,225 @@
+{{External|rs}}
+{{Infobox Item
+|defver = 8
+|version1 = 1
+|version2 = 2
+|version3 = 3
+|version4 = 4
+|version5 = 5
+|version6 = 6
+|version7 = 7
+|version8 = 8
+|name1 = Games necklace(1)
+|name2 = Games necklace(2)
+|name3 = Games necklace(3)
+|name4 = Games necklace(4)
+|name5 = Games necklace(5)
+|name6 = Games necklace(6)
+|name7 = Games necklace(7)
+|name8 = Games necklace(8)
+|image1 = [[File:Games necklace(1).png]]
+|image2 = [[File:Games necklace(2).png]]
+|image3 = [[File:Games necklace(3).png]]
+|image4 = [[File:Games necklace(4).png]]
+|image5 = [[File:Games necklace(5).png]]
+|image6 = [[File:Games necklace(6).png]]
+|image7 = [[File:Games necklace(7).png]]
+|image8 = [[File:Games necklace(8).png]]
+|release = [[24 November]] [[2004]]
+|update = Burthorpe Games Room
+|members = Yes
+|quest = No
+|tradeable = Yes
+|equipable = Yes
+|stackable = No
+|noteable = Yes
+|options = Wear, Rub, Drop
+|wornoptions = Burthorpe, Barbarian Outpost, Corporeal Beast, Tears of Guthix, Wintertodt Camp
+|examine = An enchanted necklace.
+|value = 1050
+|weight = 0.010
+|exchange1 = No
+|exchange2 = No
+|exchange3 = No
+|exchange4 = No
+|exchange5 = No
+|exchange6 = No
+|exchange7 = No
+|exchange8 = Yes
+|id1 = 3867
+|id2 = 3865
+|id3 = 3863
+|id4 = 3861
+|id5 = 3859
+|id6 = 3857
+|id7 = 3855
+|id8 = 3853
+}}
+[[File:Games necklace detail.png|left|140px]]
+A '''games necklace''' is a [[sapphire necklace]] which has been enchanted using the [[Lvl-1 Enchant]] spell. It has 8 charges which can teleport the player to [[Burthorpe]],  [[Barbarian Outpost]],  [[Corporeal Beast]], [[Tears of Guthix (minigame)|Tears of Guthix]], and the [[Wintertodt Camp]]. After all 8 charges are used, the necklace will be destroyed.
+
+When teleporting using the necklace, the message {{Mes|You rub the necklace...}} will be displayed, followed by a message with the number of charges remaining, ex. {{Mes|Your games necklace has three uses left.|colour=Purple}} If using the last charge on the necklace, the message {{Mes|Your games necklace crumbles to dust.|colour=Purple}} will be displayed instead. 
+
+When a games necklace has one charge remaining, it is recommended not to use the last charge, but instead to save it and cast [[High Level Alchemy]] on it, as the necklace's alchemy value is irrespective of its charge.
+
+==Combat stats==
+{{Infobox Bonuses
+|version1 = 1
+|version2 = 2
+|version3 = 3
+|version4 = 4
+|version5 = 5
+|version6 = 6
+|version7 = 7
+|version8 = 8
+|astab = 0
+|aslash = 0
+|acrush = 0
+|amagic = 0
+|arange = 0
+|dstab = 0
+|dslash = 0
+|dcrush = 0
+|dmagic = 0
+|drange = 0
+|str = 0
+|rstr = 0
+|mdmg = 0
+|prayer = 0
+|slot = neck
+|image = [[File:Games necklace equipped male.png|130px]]
+|altimage = [[File:Games necklace equipped female.png|150px]]
+}}
+
+==Creation==
+{{Recipe
+|skill1 = Magic
+|skill1lvl = 7
+|skill1boostable = Yes
+|skill1exp = 17.5
+|members = Yes
+|ticks = 1
+|ticksnote = Manual casting is 3 ticks, auto-casting is 7 ticks
+|mat1 = Sapphire necklace
+|mat2 = Cosmic rune
+|mat3 = Water rune
+|output1 = Games necklace(8)
+}}
+
+==Teleportation options==
+{{TeleportLocationTableHead}}
+{{TeleportLocationLine|name=[[Barbarian Outpost]]|x=2520|y=3571|r=2}}
+{{TeleportLocationLine|name=[[Burthorpe Games Room]]|x=2899|y=3553|r=3}}
+{{TeleportLocationLine|name=[[Corporeal Beast|Corporeal Beast's Lair]]|x=2967|y=4254|r=2|mapID=10031}}
+{{TeleportLocationLine|name=[[Tears of Guthix (minigame)|Tears of Guthix Minigame]]|note={{Efn|Requires completion of [[Tears of Guthix]] quest|group=L}}|x=3245|y=9500|mapID=10146|mtype=pin}}
+{{TeleportLocationLine|name=[[Wintertodt Camp]]|note={{Efn|Must have visited [[Zeah]] at least once|group=L}}|x=1631|y=3940|r=4}}
+{{TableBottom}}
+{{Notelist|group=L}}
+
+===Price per teleport===
+Because the high alchemy value is the same regardless of the number of charges, some of the cost of usage can be reclaimed by alching when one charge remains.
+
+{| class="wikitable align-center-1"
+! colspan="2" |Item
+!Necklace Cost
+!Cost Per Teleport
+!Cost if Alching<ref group="n">Assuming a [[staff of fire]] or variant is used.</ref>
+|-
+|{{plinkp|Games necklace|pic=Games necklace(8)}}||Games necklace(8)
+|{{Coins|{{GEP|Games necklace(8)}}}}
+|{{Coins|(- {{GEP|Games necklace(8)}}) / 8 round 0}}
+|{{Coins|(630 - ({{GEP|Games necklace(8)}} + {{GEP|Nature rune}})) / 7 round 0}}
+|}
+<references group="n" />
+
+==Products==
+{{Uses material list|Games necklace(8)}}
+
+==Item sources==
+===Games necklace(2)===
+{{Drop sources|Games necklace(2)}}
+
+==Used in recommended equipment==
+{{Used in recommended equipment|Games necklace}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 29 May 2025
+|update = Yama CAs & More!
+|change = The games necklace(8) has been exempted from the [[Grand Exchange#Convenience fee and item sink|Grand Exchange convenience fee]].
+}}
+{{Subject changes
+|date = 31 August 2017
+|update = Fossil Island Kudos Display, the Champion's Cape, and much more.
+|change = Partially charged versions of the item could now be turned into bank placeholders.
+}}
+{{Subject changes
+|date = 24 September 2015
+|update = New Animations & Barbarian Assault Changes
+|change = The games necklace teleport menu now lists Burthorpe rather than Burthorpe games room, to reflect the recent change in teleport location.
+}}
+{{Subject changes
+|date = 25 June 2015
+|update = Boss Room Counters & Platinum Tokens
+|poll = Old School Content Poll 34: XP droplets & Slayer
+|change = The destinations of the games room minigame teleport and games necklace teleport have been switched.
+}}
+{{Subject changes
+|date = 21 May 2015
+|update = World Switcher & RotG (i)
+|change = Games necklace worn interface options no longer refer to the Barbarian Outpost as Barbarian Assault.
+}}
+{{Subject changes
+|date = 26 February 2015
+|update = The Grand Exchange
+|change = Partially charged versions of the item were made untradeable on the [[Trading Post]]/[[Grand Exchange]].
+}}
+{{Subject changes
+|change = A teleport to [[Tears of Guthix (minigame)|Tears of Guthix]] was added to the games necklace.
+|date = 13 November 2014
+|update = Time Played & Plenty More
+}}
+{{Subject changes
+|change = A teleport to the [[Corporeal Beast]]'s lair was added to the games necklace.
+|date = 16 October 2014
+|update = Corporeal Beast
+}}
+{{Subject changes
+|date = 30 April 2007
+|update = 24 Carat Update
+|change = The item was graphically updated.
+}}
+{{Subject changes
+|daterange = 29 November 2004 –<br/>17 January 2005
+|change = The item was made members-only.
+}}
+{{Subject changes footer}}
+
+===Gallery (historical)===
+{|style="text-align: center" cellpadding="15"
+|[[File:Games necklace detail (historical).png|center|300x150px]]
+|[[File:Games necklace detail.png|center|300x150px]]
+|-
+|[[File:Games necklace (historical).png|center]]
+|[[File:Games necklace.png|center]]
+|-
+|24 November 2004 ⁠–<br/>30 April 2007
+|30 April 2007 ⁠–<br/>present
+|}
+
+==Trivia==
+*Only the fully charged games necklace can be traded on the [[Grand Exchange]].
+*The in-game price checker can still calculate the price of partially charged necklace as a fraction of the GE price of a fully charged necklace.
+*The internal name for the games necklace is the "necklace of minigames".{{CiteDiscord|author=Mod Lykos|url=https://discord.com/channels/177206626514632704/269673599554551808/1355293135168868392|date=28 March 2025|quote=the internal name for the games necklace is "necklace of minigames"|image=Lykos necklace of minigames.png|archiveurl=https://reldo.runescape.wiki/i/27962777#chat-messages-269673599554551808-1355293135168868392|archivedate=2026-03-07}}
+
+==References==
+{{Reflist}}
+
+{{Necklace}}
+{{Sapphire}}
+{{Teleportation items}}
+
+[[Category:Items with charges]]
+[[Category:Sapphire]]
+[[Category:Items exempt from Grand Exchange tax]]

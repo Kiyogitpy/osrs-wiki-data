@@ -1,0 +1,39 @@
+{{External|rs|rsc}}
+{{Infobox Item
+|name = Brandy
+|image = [[File:Brandy.png]]
+|release = [[12 December]] [[2002]]
+|update = Agility skill online
+|members = Yes
+|quest = No
+|tradeable = Yes
+|equipable = No
+|stackable = No
+|noteable = Yes
+|edible = Yes
+|options = Drink, Drop
+|examine = A strong spirit best served in a large glass.
+|value = 5
+|weight = 1.000
+|exchange = Yes
+|id = 2021
+}}
+[[File:Brandy detail.png|left|100px]]
+'''Brandy''' is an alcoholic drink which can be purchased at [[Jossik]]'s store in the [[Lighthouse]], at the [[Tree Gnome Stronghold]] in [[Heckel Funch]]'s store or at [[the Asp & Snake Bar]] at [[Pollnivneach]]. It is an ingredient in the gnome cocktail [[Blurberry special]]. It heals 5 [[hitpoints]], increases a player's [[Strength]] by 5% + 1 and decreases [[Attack]] by 2% - 3 when drunk. Unlike the other types of alcoholic drinks bought from stores, brandy has a cone-shaped bottle.
+==Products==
+{{Uses material list|Brandy}}
+==Effects==
+*Increases [[Strength]] by <code>1 + floor(Strength Level * 0.05)</code>
+*Lowers [[Attack]] by <code>floor(Current Attack Level * 0.02) - 3</code>
+*Restores 5 [[Hitpoints]]
+
+
+==Item sources==
+{{Drop sources|Brandy}}
+===Shop locations===
+{{Store locations list|Brandy}}
+
+{{Gnome cooking}}
+{{Alcoholic beverages}}
+[[Category:Temporary skill boost]]
+[[Category:Strength boosting items]]

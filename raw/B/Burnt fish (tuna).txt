@@ -1,0 +1,61 @@
+{{External|rs|rsc}}
+{{Infobox Item
+|name = Burnt fish
+|image = [[File:Burnt fish (tuna).png]]
+|release = [[11 June]] [[2001]]
+|update = New fishing skill and more cooking
+|members = No
+|quest = No
+|tradeable = Yes
+|equipable = No
+|stackable = No
+|noteable = Yes
+|options = Drop
+|examine = Oops!
+|value = 1
+|weight = 0.300
+|id = 367
+}}
+[[File:Burnt fish (tuna) detail.png|left|100px]]
+'''Burnt fish''' is the result of accidentally [[burnt food|burning]] [[raw tuna]] or [[raw bass]]. The [[burn rate]] while cooking these will decrease as players reach higher Cooking levels. [[Tuna]] requires 30 [[Cooking]] to attempt to cook and stops being burnt at level 63, while [[bass]] requires 43 Cooking and stops being burnt at level 80.
+
+The burnt fish has no use whatsoever. Like most other burnt food, it is tradeable to other players but not on the [[Grand Exchange]].
+
+==Creation==
+<tabber>
+Tuna=
+{{Recipe
+|skill1 = Cooking
+|skill1lvl = 30
+|skill1boostable = Yes
+|skill1exp = 0
+|members = No
+|ticks = 4
+|facilities = Cooking range
+|mat1 = Raw tuna
+|output1 = Burnt fish (tuna)
+|output1txt = Burnt fish
+}}
+|-|
+Bass=
+{{Recipe
+|skill1 = Cooking
+|skill1lvl = 43
+|skill1boostable = Yes
+|skill1exp = 0
+|members = Yes
+|ticks = 4
+|facilities = Cooking range
+|mat1 = Raw bass
+|output1 = Burnt fish (tuna)
+|output1txt = Burnt fish
+}}
+</tabber>
+===Cooking chance===
+{{Skilling success chart|label=Fish burning chance|showbefore=no|failure=y
+|label1=Tuna (Fire or Range)|low1=58|high1=372|req1=30|color1=grey|image1=Tuna.png
+|label2=Tuna (Hosidius)|low2=70|high2=384|req2=30|color2=red|image2=Tuna.png
+|label3=Bass (Fire or Range)|low3=33|high3=312|req3=43|color3=grey|image3=Bass.png
+|label4=Bass (Hosidius)|low4=45|high4=324|req4=43|color4=red|image4=Bass.png
+}}
+{{Burnt food}}

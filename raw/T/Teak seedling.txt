@@ -1,0 +1,95 @@
+{{Infobox Item
+|version1 = Unwatered
+|version2 = Watered
+|name1 = Teak seedling
+|name2 = Teak seedling (w)
+|image1 = [[File:Teak seedling.png]]
+|image2 = [[File:Teak seedling (w).png]]
+|release = [[7 September]] [[2017]]
+|update = Fossil Island
+|members = Yes
+|quest = No
+|tradeable = No
+|equipable = No
+|stackable = No
+|noteable = No
+|options = Drop
+|examine1 = A teak tree seed has been sown in this plant pot.
+|examine2 = A teak tree seed has been sown and watered in this plant pot.
+|value = 1
+|weight = 0.907
+|id1 = 21469
+|id2 = 21473
+}}
+{{Synced switch
+|version1 = [[File:Teak seedling detail.png|left|120px]]
+|version2 = [[File:Teak seedling (w) detail.png|left|120px]]
+}}
+A '''teak seedling''' is created by sowing a [[teak seed]] in a [[plant pot]] filled with soil with a [[gardening trowel]]. Once watered, it will grow into a [[teak sapling]]. A teak sapling requires level 35 Farming to plant in a [[tree patch]].
+
+Planting the sapling in a [[Farming/Patch locations#Hardwood%20tree%20patch|hardwood tree patch]], with a spade in your inventory, will give 35 Farming experience. It will grow into a [[teak]] tree after 3,840 minutes (2 days, 17 hours, and 20 minutes), which gives 7,290 Farming experience.  [[Squirrel]]s will protect the trees for 15 [[limpwurt root]]s each tree.
+
+==Farming info==
+{{Farming page|Teak tree (Farming)}}
+
+==Creation==
+===Planting===
+{{Recipe
+|skill1 = Farming
+|skill1lvl = 35
+|skill1boostable = Yes
+|skill1exp = 0
+|members = Yes
+|ticks = 0
+|tools = Gardening trowel
+|mat1 = Filled plant pot
+|mat2 = Teak seed
+|output1 = Teak seedling
+|output1cost = No
+}}
+
+===Watering===
+{{Recipe
+|skill1 = Farming
+|skill1lvl = 35
+|skill1boostable = Yes
+|skill1exp = 0
+|members = Yes
+|ticks = 0
+|tools = Watering can
+|mat1 = Teak seedling
+|mat1cost = No
+|output1 = Teak seedling
+|output1pic = Teak seedling (w)
+|output1cost = No
+}}
+
+==Products==
+===Planted===
+{{Uses material list|Teak seedling}}
+
+===Watered===
+{{Uses material list|Teak seedling (w)}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes 
+|date = 10 January 2019
+|update = The Kebos Lowlands
+|change = The watered version was graphically updated to distinguish it from the unwatered version.
+}}
+{{Subject changes footer}}
+
+===Gallery (historical)===
+{|style="text-align: center" cellpadding="15"
+|[[File:Teak seedling (w) (v1) detail.png|center|300x150px]]
+|[[File:Teak seedling (w) detail.png|center|300x150px]]
+|-
+|[[File:Teak seedling (w) v1.png|center]]
+|[[File:Teak seedling (w).png|center]]
+|-
+|7 September 2017 –<br/>10 January 2019
+|10 January 2019 –<br/>present
+|}
+
+{{Seedling}}

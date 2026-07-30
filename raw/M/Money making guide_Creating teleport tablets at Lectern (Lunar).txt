@@ -1,0 +1,200 @@
+{{Mmgtable
+|Activity = Creating teleport tablets at [[Lectern (Lunar)]]
+|Category = Skilling
+|Experience1 = Magic
+|Experience1num = <!--
+-->{{#vardefineecho:xp_per_cast|<!--
+-->{{#vardefine:moonclan_profit|{{#expr:{{GEP|Moonclan teleport (tablet)}}- 1*{{GEP|Law rune}} - 2*{{GEP|Astral rune}}}}}}<!--
+-->{{#vardefine:ourania_profit|{{#expr:{{GEP|Ourania teleport (tablet)}}- 1*{{GEP|Law rune}} - 2*{{GEP|Astral rune}}}}}}<!--
+-->{{#vardefine:waterbirth_profit|{{#expr:{{GEP|Waterbirth teleport (tablet)}}- 1*{{GEP|Law rune}} - 2*{{GEP|Astral rune}}}}}}<!--
+-->{{#vardefine:barbarian_profit|{{#expr:{{GEP|Barbarian teleport (tablet)}}- 2*{{GEP|Law rune}} - 2*{{GEP|Astral rune}}}}}}<!--
+-->{{#vardefine:khazard_profit|{{#expr:{{GEP|Khazard teleport (tablet)}}- 2*{{GEP|Law rune}} - 2*{{GEP|Astral rune}}}}}}<!--
+-->{{#vardefine:fishing_guild_profit|{{#expr:{{GEP|Fishing guild teleport (tablet)}}- 3*{{GEP|Law rune}} - 3*{{GEP|Astral rune}}}}}}<!--
+-->{{#vardefine:catherby_profit|{{#expr:{{GEP|Catherby teleport (tablet)}}- 3*{{GEP|Law rune}} - 3*{{GEP|Astral rune}}}}}}<!--
+-->{{#vardefine:ice_plateau_profit|{{#expr:{{GEP|Ice plateau teleport (tablet)}}- 3*{{GEP|Law rune}} - 3*{{GEP|Astral rune}}}}}}<!--
+-->{{#switch:{{max|{{#var:moonclan_profit}}|{{#var:ourania_profit}}|{{#var:waterbirth_profit}}|{{#var:barbarian_profit}}|{{#var:khazard_profit}}|{{#var:fishing_guild_profit}}|{{#var:catherby_profit}}|{{#var:ice_plateau_profit}}}}<!--
+-->|{{#var:moonclan_profit}}=66<!--
+-->|{{#var:ourania_profit}}=69<!--
+-->|{{#var:waterbirth_profit}}=71<!--
+-->|{{#var:barbarian_profit}}=72<!--
+-->|{{#var:khazard_profit}}=76<!--
+-->|{{#var:fishing_guild_profit}}=80<!--
+-->|{{#var:catherby_profit}}=89<!--
+-->|{{#var:ice_plateau_profit}}=92}}}}
+|Image = [[File:Lectern (Lunar).png|150px]]
+|Input1 = Soft clay
+|Input1num = 1
+|Input2 = Law rune
+|Input2num = <!--
+-->{{#vardefineecho:law_rune_input|<!--
+-->{{#vardefine:moonclan_profit|{{#expr:{{GEP|Moonclan teleport (tablet)}}- 1*{{GEP|Law rune}} - 2*{{GEP|Astral rune}}}}}}<!--
+-->{{#vardefine:ourania_profit|{{#expr:{{GEP|Ourania teleport (tablet)}}- 1*{{GEP|Law rune}} - 2*{{GEP|Astral rune}}}}}}<!--
+-->{{#vardefine:waterbirth_profit|{{#expr:{{GEP|Waterbirth teleport (tablet)}}- 1*{{GEP|Law rune}} - 2*{{GEP|Astral rune}}}}}}<!--
+-->{{#vardefine:barbarian_profit|{{#expr:{{GEP|Barbarian teleport (tablet)}}- 2*{{GEP|Law rune}} - 2*{{GEP|Astral rune}}}}}}<!--
+-->{{#vardefine:khazard_profit|{{#expr:{{GEP|Khazard teleport (tablet)}}- 2*{{GEP|Law rune}} - 2*{{GEP|Astral rune}}}}}}<!--
+-->{{#vardefine:fishing_guild_profit|{{#expr:{{GEP|Fishing guild teleport (tablet)}}- 3*{{GEP|Law rune}} - 3*{{GEP|Astral rune}}}}}}<!--
+-->{{#vardefine:catherby_profit|{{#expr:{{GEP|Catherby teleport (tablet)}}- 3*{{GEP|Law rune}} - 3*{{GEP|Astral rune}}}}}}<!--
+-->{{#vardefine:ice_plateau_profit|{{#expr:{{GEP|Ice plateau teleport (tablet)}}- 3*{{GEP|Law rune}} - 3*{{GEP|Astral rune}}}}}}<!--
+-->{{#switch:{{max|{{#var:moonclan_profit}}|{{#var:ourania_profit}}|{{#var:waterbirth_profit}}|{{#var:barbarian_profit}}|{{#var:khazard_profit}}|{{#var:fishing_guild_profit}}|{{#var:catherby_profit}}|{{#var:ice_plateau_profit}}}}<!--
+-->|{{#var:moonclan_profit}}=1<!--
+-->|{{#var:ourania_profit}}=1<!--
+-->|{{#var:waterbirth_profit}}=1<!--
+-->|{{#var:barbarian_profit}}=2<!--
+-->|{{#var:khazard_profit}}=2<!--
+-->|{{#var:fishing_guild_profit}}=3<!--
+-->|{{#var:catherby_profit}}=3<!--
+-->|{{#var:ice_plateau_profit}}=3}}}}
+|Input3 = Astral rune
+|Input3num = <!--
+-->{{#vardefineecho:astral_rune_input|<!--
+-->{{#switch:{{max|{{#var:moonclan_profit}}|{{#var:ourania_profit}}|{{#var:waterbirth_profit}}|{{#var:barbarian_profit}}|{{#var:khazard_profit}}|{{#var:fishing_guild_profit}}|{{#var:catherby_profit}}|{{#var:ice_plateau_profit}}}}<!--
+-->|{{#var:moonclan_profit}}=2<!--
+-->|{{#var:ourania_profit}}=2<!--
+-->|{{#var:waterbirth_profit}}=2<!--
+-->|{{#var:barbarian_profit}}=2<!--
+-->|{{#var:khazard_profit}}=2<!--
+-->|{{#var:fishing_guild_profit}}=3<!--
+-->|{{#var:catherby_profit}}=3<!--
+-->|{{#var:ice_plateau_profit}}=3}}}}
+|Intensity = Low
+|Item =
+* {{Coins|1,000,000}}
+* [[Seal of passage]] (if [[Dream Mentor]] or [[Fremennik elite diary]] not completed)
+* {{plink|Staff of fire}}
+* {{plink|Staff of earth}}
+* {{plink|Staff of water}}
+* {{plink|Rune pouch}} ('''optional''' to hold runes and save an inventory space)
+|Location = [[Lunar Isle]]
+|Members = Yes
+|Other = {{plink|Lunar spellbook}}
+|Output1 = <!-- for w/e reason it needs to be defined twice for the MMG page to display the profit correctly
+-->{{#vardefineecho:best_tablet|<!--
+-->{{#vardefine:moonclan_profit|{{#expr:{{GEP|Moonclan teleport (tablet)}}- 1*{{GEP|Law rune}} - 2*{{GEP|Astral rune}}}}}}<!--
+-->{{#vardefine:ourania_profit|{{#expr:{{GEP|Ourania teleport (tablet)}}- 1*{{GEP|Law rune}} - 2*{{GEP|Astral rune}}}}}}<!--
+-->{{#vardefine:waterbirth_profit|{{#expr:{{GEP|Waterbirth teleport (tablet)}}- 1*{{GEP|Law rune}} - 2*{{GEP|Astral rune}}}}}}<!--
+-->{{#vardefine:barbarian_profit|{{#expr:{{GEP|Barbarian teleport (tablet)}}- 2*{{GEP|Law rune}} - 2*{{GEP|Astral rune}}}}}}<!--
+-->{{#vardefine:khazard_profit|{{#expr:{{GEP|Khazard teleport (tablet)}}- 2*{{GEP|Law rune}} - 2*{{GEP|Astral rune}}}}}}<!--
+-->{{#vardefine:fishing_guild_profit|{{#expr:{{GEP|Fishing guild teleport (tablet)}}- 3*{{GEP|Law rune}} - 3*{{GEP|Astral rune}}}}}}<!--
+-->{{#vardefine:catherby_profit|{{#expr:{{GEP|Catherby teleport (tablet)}}- 3*{{GEP|Law rune}} - 3*{{GEP|Astral rune}}}}}}<!--
+-->{{#vardefine:ice_plateau_profit|{{#expr:{{GEP|Ice plateau teleport (tablet)}}- 3*{{GEP|Law rune}} - 3*{{GEP|Astral rune}}}}}}<!--
+-->{{#switch:{{max|{{#var:moonclan_profit}}|{{#var:ourania_profit}}|{{#var:waterbirth_profit}}|{{#var:barbarian_profit}}|{{#var:khazard_profit}}|{{#var:fishing_guild_profit}}|{{#var:catherby_profit}}|{{#var:ice_plateau_profit}}}}<!--
+-->|{{#var:moonclan_profit}}=Moonclan<!--
+-->|{{#var:ourania_profit}}=Ourania<!--
+-->|{{#var:waterbirth_profit}}=Waterbirth<!--
+-->|{{#var:barbarian_profit}}=Barbarian<!--
+-->|{{#var:khazard_profit}}=Khazard<!--
+-->|{{#var:fishing_guild_profit}}=Fishing guild<!--
+-->|{{#var:catherby_profit}}=Catherby<!--
+-->|{{#var:ice_plateau_profit}}=Ice plateau}}}} teleport (tablet)
+|Output1num = 1
+|Quest = [[Lunar Diplomacy]]
+|Skill = {{SCP|Magic|69}} (89 recommended)
+|SkillCategory = Magic
+|isperkill = y
+|kph = 1100
+|kph name = Tablets created per hour
+|Details = After completion of [[Lunar Diplomacy]], players can use the [[Lectern (Lunar)]] to create teleport tablets.
+}}
+
+It is recommended to create a small batch of tablets first to test profitability before committing to a larger number.
+
+Players can expect to create 1100-1150 teleport tablets per hour with an inventory of 26 clay tablets, banking at the [[Lunar Isle bank]], and auto-creating tablets at the [[Lectern (Lunar)]].
+
+All calculations on this page assume the player uses the appropriate [[Staves|Staff]].
+
+{| class="wikitable sortable"
+|-
+!{{SCP|Magic}} Level
+! colspan="2" |Tablet
+!Runes
+! colspan="2" |Staff
+!Spell cost
+!Price
+!Profit
+!Xp
+!Daily Volume
+|-
+|69
+|{{plinkt|Moonclan teleport (tablet)}}
+|{{RuneReq|Law=1|Astral=2}}
+|{{plinkt|Staff of earth}}
+|{{Coins|1*{{GEP|Law rune}} + 2*{{GEP|Astral rune}} + {{GEP|Soft clay}}}}
+|{{Coins|{{GEP|Moonclan teleport (tablet)}}}}
+|{{Coins|{{GEP|Moonclan teleport (tablet)}} - 1*{{GEP|Law rune}} - 2*{{GEP|Astral rune}} - {{GEP|Soft clay}}}}
+|66
+|{{GEInfo|Moonclan teleport (tablet)|volume}}
+|-
+|71
+|{{plinkt|Ourania teleport (tablet)}}
+|{{RuneReq|Law=1|Astral=2}}
+|{{plinkt|Staff of earth}}
+|{{Coins|1*{{GEP|Law rune}} + 2*{{GEP|Astral rune}} + {{GEP|Soft clay}}}}
+|{{Coins|{{GEP|Ourania teleport (tablet)}}}}
+|{{Coins|{{GEP|Ourania teleport (tablet)}} - 1*{{GEP|Law rune}} - 2*{{GEP|Astral rune}} - {{GEP|Soft clay}}}}
+|69
+|{{GEInfo|Ourania teleport (tablet)|volume}}
+|-
+|72
+|{{plinkt|Waterbirth teleport (tablet)}}
+|{{RuneReq|Law=1|Astral=2}}
+|{{plinkt|Staff of water}}
+|{{Coins|1*{{GEP|Law rune}} + 2*{{GEP|Astral rune}} + {{GEP|Soft clay}}}}
+|{{Coins|{{GEP|Waterbirth teleport (tablet)}}}}
+|{{Coins|{{GEP|Waterbirth teleport (tablet)}} - 1*{{GEP|Law rune}} - 2*{{GEP|Astral rune}} - {{GEP|Soft clay}}}}
+|71
+|{{GEInfo|Waterbirth teleport (tablet)|volume}}
+|-
+|75
+|{{plinkt|Barbarian teleport (tablet)}}
+|{{RuneReq|Law=2|Astral=2}}
+|{{plinkt|Staff of fire}}
+|{{Coins|2*{{GEP|Law rune}} + 2*{{GEP|Astral rune}} + {{GEP|Soft clay}}}}
+|{{Coins|{{GEP|Barbarian teleport (tablet)}}}}
+|{{Coins|{{GEP|Barbarian teleport (tablet)}} - 2*{{GEP|Law rune}} - 2*{{GEP|Astral rune}} - {{GEP|Soft clay}}}}
+|72
+|{{GEInfo|Barbarian teleport (tablet)|volume}}
+|-
+|78
+|{{plinkt|Khazard teleport (tablet)}}
+|{{RuneReq|Law=2|Astral=2}}
+|{{plinkt|Staff of water}}
+|{{Coins|2*{{GEP|Law rune}} + 2*{{GEP|Astral rune}} + {{GEP|Soft clay}}}}
+|{{Coins|{{GEP|Khazard teleport (tablet)}}}}
+|{{Coins|{{GEP|Khazard teleport (tablet)}} - 2*{{GEP|Law rune}} - 2*{{GEP|Astral rune}} - {{GEP|Soft clay}}}}
+|76
+|{{GEInfo|Khazard teleport (tablet)|volume}}
+|-
+|85
+|{{plinkt|Fishing guild teleport (tablet)}}
+|{{RuneReq|Law=3|Astral=3}}
+|{{plinkt|Staff of water}}
+|{{Coins|3*{{GEP|Law rune}} + 3*{{GEP|Astral rune}} + {{GEP|Soft clay}}}}
+|{{Coins|{{GEP|Fishing guild teleport (tablet)}}}}
+|{{Coins|{{GEP|Fishing guild teleport (tablet)}} - 3*{{GEP|Law rune}} - 3*{{GEP|Astral rune}} - {{GEP|Soft clay}}}}
+|80
+|{{GEInfo|Fishing guild teleport (tablet)|volume}}
+|-
+|87
+|{{plinkt|Catherby teleport (tablet)}}
+|{{RuneReq|Law=3|Astral=3}}
+|{{plinkt|Staff of water}}
+|{{Coins|3*{{GEP|Law rune}} + 3*{{GEP|Astral rune}} + {{GEP|Soft clay}}}}
+|{{Coins|{{GEP|Catherby teleport (tablet)}}}}
+|{{Coins|{{GEP|Catherby teleport (tablet)}} - 3*{{GEP|Law rune}} - 3*{{GEP|Astral rune}} - {{GEP|Soft clay}}}}
+|89
+|{{GEInfo|Catherby teleport (tablet)|volume}}
+|-
+|89
+|{{plinkt|Ice plateau teleport (tablet)}}
+|{{RuneReq|Law=3|Astral=3}}
+|{{plinkt|Staff of water}}
+|{{Coins|3*{{GEP|Law rune}} + 3*{{GEP|Astral rune}} + {{GEP|Soft clay}}}}
+|{{Coins|{{GEP|Ice plateau teleport (tablet)}}}}
+|{{Coins|{{GEP|Ice plateau teleport (tablet)}} - 3*{{GEP|Law rune}} - 3*{{GEP|Astral rune}} - {{GEP|Soft clay}}}}
+|92
+|{{GEInfo|Ice plateau teleport (tablet)|volume}}
+|}
+
+Low volume tablets can be volatile, and may take a long time to sell.
+
+{{Money making}}

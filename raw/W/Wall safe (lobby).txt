@@ -1,0 +1,78 @@
+{{external|rs}}
+{{Otheruses|def=no|the wall safes at the end of the maze|Wall safe}}
+{{Infobox Scenery
+|name = Wall safe
+|image = [[File:Wall safe (lobby).png|125px]]
+|release = [[22 June]] [[2005]]
+|update = Rogues Den + Tweaks
+|members = Yes
+|quest = No
+|location = [[Rogues' Den]]
+|options = Crack
+|examine = I wonder what's inside.
+|map = {{Map|x=3052|y=4975|x:3055,y:4977|x:3057,y:4977|x:3055,y:4970|x:3057,y:4970|mapID=10137|zoom=3|mtype=pin}}
+|id = 7236
+|leagueRegion = Asgarnia
+}}
+Four '''wall safes''' are found in the lobby of the [[Rogues' Den]], which can be cracked with 50 [[Thieving]]. Successfully cracking a safe rewards 70 Thieving [[experience]] and loot in the form of [[coins]] or [[uncut gems]]. Failure to crack a safe can trigger a trap, dealing between 2 and 6 damage.{{NamedRef|T}}
+
+The chance of getting loot is increased if the player has a [[stethoscope]] in their inventory, which can be purchased from [[Martin Thwait's Lost and Found|Martin Thwait]] nearby. Accesssing his shop requires level 50 [[Agility]]. Note that you do not need to "Use" the stethoscope on the safes, it just has to be in your inventory.{{CiteTwitter|author=Mod Ash|url=https://twitter.com/JagexAsh/status/1173856457655246848|date=17 September 2019|archiveurl=https://reldo.runescape.wiki/i/100894|archivedate=30 May 2020|quote=It'd be detected and applied automatically just for being in your inventory.}}
+
+Failing to crack the safe will spawn a [[Floor (Rogues' Den)#Spikes|floor trap]] under the player with a right-click "Search" option. However, it is best to ignore the traps entirely, as searching them will lower the player's Thieving level by 1 if selected, and does not appear to significantly affect the player's chance of successfully cracking the safe. Considering the floor traps are identical to the ones in the maze, it is possible this is a functionality unintentionally left-over from the minigame.
+
+Cracking a wall safe is a required task for the [[Falador Hard Diary]].
+
+==Thieving info==
+{{Thieving info
+|name = Wall safe
+|level = 50
+|xp = 70
+|type = Chest
+|tool = [[Stethoscope]]
+}}
+
+===Success chance===
+The chance of successfully opening a wall safe is 33.2% at level 50, scaling up to a 62.9% chance at level 99. Carrying a stethoscope increases the rate of success to 41% at level 50, and up to 75.4% at level 99.{{CiteTwitter|author=Mod Ash|url=https://twitter.com/JagexAsh/status/1260283458795995138|date=12 May 2020|archiveurl=https://reldo.runescape.wiki/i/98620|archivedate=30 May 2020|name=T}}
+
+{{Skilling success chart|label=Wall safe thieving chance|showbefore=no
+|label1=Normal|low1=8|high1=160|req1=50|color1=black|image1=Thieving icon.png
+|label2=Stethoscope|low2=16|high2=192|req2=50|color2=gray|image2=Stethoscope.png
+}}
+
+===Drops===
+{{DropLogProject|kills=3230}}
+
+{{Average drop value|killname=crack}}
+
+{{DropsTableHead}}{{DropsLineReward|name=Coins|quantity=10|rarity=25/128|gemw=No}}
+{{DropsLineReward|name=Coins|quantity=20|rarity=56/128|gemw=No}}
+{{DropsLineReward|name=Coins|quantity=40|rarity=21/128|gemw=No}}
+{{DropsLineReward|name=Uncut sapphire|quantity=1|rarity=12/128}}
+{{DropsLineReward|name=Uncut emerald|quantity=1|rarity=9/128}}
+{{DropsLineReward|name=Uncut ruby|quantity=1|rarity=4/128}}
+{{DropsLineReward|name=Uncut diamond|quantity=1|rarity=1/128}}
+{{DropsTableBottom}}
+
+It should be noted the success rates shown in the above graph represent the chance of successfully cracking the safe on the first attempt (roughly 2 seconds after clicking the safe). Overall success rates will be higher, as the player will automatically make another attempt to crack the safe every 4 ticks (2.4 seconds) until they either crack the safe or trigger a trap. Altogether, cracking the safe or triggering a trap can take anywhere from 2 seconds to upwards of 18 seconds, with a success rate estimated between 49% at level 50 and 77% at level 99 (or 58% to 86% using a stethoscope).<!-- Per-click success rates calculated using the first attempt success rates provided by Mod Ash cross-referenced with measured in-game rates for 4,780 attempts at varying levels between 71 and 80. The chance of triggering a trap per attempt appears to be (100% - success chance) ÷ 2. -->
+
+==Strategy==
+It is recommended to bring some cheap food, e.g. [[jug of wine]] or [[cake]] to heal the damage taken from failed attempt. A bank is located nearby, as well as an everlasting [[fire]], so the player can bring raw food and cook it or buy cooked food from other players who are training [[Cooking]] at this location. Players may also want to consider wearing the [[regen bracelet]] to lengthen their stay at the safes, or a [[Hitpoints cape]] if available. [[Rapid Heal]] can also be used to the same effect, in which case equipment with a high Prayer bonus is recommended.
+
+As uncut gems are rewarded so frequently, it's a good idea to bring along a [[gem bag]] to cut down on bank trips.
+
+Without using [[tick manipulation]], the safe can theoretically be looted every 8 ticks, granting up to 52,500 experience per hour, assuming no failures; realistically it is usually significantly less, around 30-40k xp per hour.
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 15 October 2015
+|update = The Max Cape
+|poll = 
+|change = The Rogues' Den wall safes have been added to the Thieving skill guide.
+}}
+{{Subject changes footer}}
+
+==References==
+{{Reflist}}
+
+{{Rogues' Den}}

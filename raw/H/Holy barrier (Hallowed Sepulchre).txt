@@ -1,0 +1,90 @@
+{{Infobox Scenery
+|version1 = Sealed
+|version2 = Inactive
+|version3 = Active
+|name = Holy barrier
+|image1 = [[File:Holy barrier (Hallowed Sepulchre, sealed).png|120px]]
+|image2 = [[File:Holy barrier (Hallowed Sepulchre, inactive).png|120px]]
+|image3 = [[File:Holy barrier (Hallowed Sepulchre, active).png|120px]]
+|release = [[4 June]] [[2020]]
+|update = Darkmeyer
+|members = Yes
+|quest = [[Sins of the Father]]
+|location = [[Hallowed Sepulchre]]
+|options1 = None
+|options2 = None
+|options3 = Pass-through
+|examine1 = A holy barrier currently impassable.
+|examine2 = A holy barrier currently impassable, perhaps those braziers are a clue?
+|examine3 = A holy barrier.
+|map = {{map|3654,3385|r=3|mtype=square}}
+|id1 = 38803
+|id2 = 38804
+|id3 = 38805
+}}
+
+A '''holy barrier''' is a magical force-field that can be found deep within the [[Hallowed Sepulchre]]. The holy barriers were conjured by [[Saradomin|Saradominist]] mages during the [[Third Age]] in order to protect the [[Coffin_(Hallowed_Sepulchre)|coffins]] of the fallen [[justiciar]] from the [[vampyres]] that hunted them. In order to activate the barrier and be permitted to pass through, one must sacrifice two piles of [[vampyre dust]] at a [[Saradomin brazier]] (or just one pile if wearing a [[hallowed symbol]]).
+
+==Agility info==
+Agility experience is only awarded on the first crossing and return.
+{{Agility info
+|version1 = Floor 2
+|version2 = Floor 3
+|version3 = Floor 4
+|name = Saradomin brazier
+|level = 52
+|xp1 = 50
+|xp2 = 75
+|xp3 = 75
+|course = [[Hallowed Sepulchre]]
+|type = Obstacle
+}}
+
+==Locations==
+{{ObjectTableHead}}
+{{ObjectLocLine
+|name = Holy barrier
+|location = [[Hallowed Sepulchre]] floor 2, upper level
+|members = 001
+|mapID = -1
+|plane = 1
+|x:2520,y:5961|x:2528,y:5958|x:2520,y:5958|x:2528,y:5961
+|mtype = pin
+|version = 38799, 38802
+|leagueRegion = morytania
+}}
+{{ObjectLocLine
+|name = Holy barrier
+|location = [[Hallowed Sepulchre]] floor 3, upper level
+|members = Yes
+|mapID = -1
+|plane = 1
+|x:2414,y:5826|x:2414,y:5829
+|mtype = pin
+|version = 38799
+|leagueRegion = morytania
+}}
+{{ObjectLocLine
+|name = Holy barrier
+|location = [[Hallowed Sepulchre]] floor 4, lower level
+|members = Yes
+|mapID = -1
+|plane = 0
+|x:2538,y:5843|x:2538,y:5840
+|mtype = pin
+|version = 38799, 38802
+|leagueRegion = morytania
+}}
+{{ObjectTableBottom}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 24 June 2020
+|update = Death Changes
+|change = The XP rates for completing a treasure encounter have been adjusted. Floors 3 and 4 changed from 50 to 75.
+}}
+{{Subject changes footer}}
+
+{{Hallowed Sepulchre}}
+{{Agility course obstacles}}

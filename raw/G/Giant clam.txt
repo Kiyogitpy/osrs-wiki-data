@@ -1,0 +1,198 @@
+{{Has calculator|Calculator:Sailing/Giant clam rewards}}
+{{Infobox NPC
+|version1 = Open
+|version2 = Closed
+|version3 = Pearl
+|name = Giant clam
+|image1 = [[File:Giant clam (open).png|220px]]
+|image2 = [[File:Giant clam (closed).png|220px]]
+|image3 = [[File:Giant clam (pearl).png|220px]]
+|release = [[19 November]] [[2025]]
+|update = Sailing is OUT TODAY!
+|members = Yes
+|location = Varies
+|options1 = Inspect
+|options2 = Inspect
+|options3 = Take-from
+|examine1 = A pearl-making machine.
+|examine2 = Snacking on something.
+|examine3 = It's created a pearl!
+|map = No
+|id1 = 15120
+|id2 = 15121
+|id3 = 15122
+|leagueRegion = No
+}}
+The '''giant clam''' is an [[ocean encounters|ocean encounter]] that can appear anywhere on the ocean while the boat is moving, starting at level 40 [[Sailing]]. It is possible to interact with them before level 40 as a passenger on the [[boat]] of a player who does have the level.
+
+When you feed it a tradeable item, it keeps that item and will attempt to transform the item into a pearl which you can take the next time you encounter the clam, alongside experience equal to 15 times your Sailing level. The pearl given is based on the [[value]] of the item you last put into the clam. If you do not take the pearl from the clam, the clam will still have the same pearl the next time you encounter it, meaning that there is no risk of losing a pearl due to missing the encounter.
+
+If a stack of items is used on the clam, it will only take one item from the stack. [[Bank note|Noted]] items are accepted. They must be tradeable.
+
+After claiming a pearl, the clam will accept a new item immediately – no need to wait for another encounter. Pearls rewarded from clams cannot be placed into one. '''The clam disappears after one minute without player interaction.'''
+
+There is a cooldown of at least an hour before the clam can produce a pearl on a following encounter after placing an item in it.<!--Got a clam at 4:17PM and a second one at 5:17PM and it was still closed. I didn't log off, unsure if it's affected by offline time as well. More testing needed-->
+
+==Rewards==
+{{Hatnote|The known [[value]]s given below are based on trial and error by editors of the wiki and may not be a continuous range due to missing data.}}
+
+The pearl that is rewarded is determined by the true item value of the deposited item, upon which the shop value and alchemy values are based. In the below table the high alchemy values are listed instead of the true item values, as this is always 60% of the item value, and high alchemy values are more commonly known than true item values. The trading value on the [[Grand Exchange]] is ''not'' considered. 
+
+Each pearl is on the collection log, and at most one pearl can be obtained per encounter.
+{{Sync}}<!-- Adding the collection log syncing by adding the {{Sync}} template, then adding "qc-active" and "collection-log" classes to the table, and then adding the "data-item-id=id" for each row which corresponds to the item id in the collection log data: https://oldschool.runescape.wiki/w/Module:Collection_log/data.json-->
+{| class="wikitable lighttable sticky-header qc-active collection-log"
+|+
+!Pearl
+!Pearl High Alch value
+!Item High Alch Min
+!Item High Alch Max
+|- data-item-id=31770
+|{{plink|Tiny pearl}}||{{Coins|{{Alch|Tiny pearl}}}}||1||199
+|- data-item-id=31773
+|{{plink|Small pearl}}||{{Coins|{{Alch|Small pearl}}}}||202||996
+|- data-item-id=31776
+|{{plink|Shiny pearl}}||{{Coins|{{Alch|Shiny pearl}}}}||1,005||1,920
+|- data-item-id=31779
+|{{plink|Bright pearl}}||{{Coins|{{Alch|Bright pearl}}}}||2,040||4,800
+|- data-item-id=31782
+|{{plink|Big pearl}}||{{Coins|{{Alch|Big pearl}}}}||5,400||9,984
+|- data-item-id=31785
+|{{plink|Huge pearl}}||{{Coins|{{Alch|Huge pearl}}}}||10,200||19,200
+|- data-item-id=31788
+|{{plink|Enormous pearl}}||{{Coins|{{Alch|Enormous pearl}}}}||20,400||49,800
+|- data-item-id=31791
+|{{plink|Shimmering pearl}}||{{Coins|{{Alch|Shimmering pearl}}}}||50,000||96,000
+|- data-item-id=31794
+|{{plink|Glistening pearl}}||{{Coins|{{Alch|Glistening pearl}}}}||102,000||183,000
+|- data-item-id=31797
+|{{plink|Brilliant pearl}}||{{Coins|{{Alch|Brilliant pearl}}}}||240,000||480,000
+|- data-item-id=31800
+|{{plink|Radiant pearl}}||{{Coins|{{Alch|Radiant pearl}}}}||540,000||{{NA}}
+|}
+
+==Strategy==
+{{See also|RuneScape:Grand Exchange Market Watch/Alchemy}}
+
+===Efficient items===
+The following are some relatively efficient items which are easy to obtain for each type of pearl.
+
+{| class="wikitable lighttable sticky-header"
+|+
+!Pearl
+!Example Item
+!Profit{{efn|Approximate profit if item is purchased from the Grand Exchange}}
+|-
+|{{plink|Tiny pearl}}||{{plink|Coins|pic=Coins 1}}||{{Coins | {{Alch|Tiny pearl}} - 1 }}
+|-
+|{{plink|Small pearl}}||{{plink|Rune arrow|pic=Rune arrow 1}}||{{Coins|600 - {{GEP|Rune arrow}}}}
+|-
+|{{plink|Shiny pearl}}||{{plink|Dragon javelin tips}}||{{Coins|3000- {{GEP|Dragon javelin tips}}}}
+|-
+|{{plink|Bright pearl}}||{{plink|Red spiky vambraces}}  > {{plink|Camphor repair kit}} > {{plink|Diamond necklace}}||{{Coins|6000-{{GEP|Red spiky vambraces}}}}
+|-
+|{{plink|Big pearl}}||{{plink|Red d'hide body}}||{{Coins|15000-{{GEP|Red d'hide body}}}}
+|-
+|{{plink|Huge pearl}}||{{plink|Amulet of glory}} (6) > {{plink|Ring of wealth}} > {{plink|Dragonstone amulet}}||{{Coins|30000-{{GEP|Amulet of glory(6)}}}}
+|-
+|{{plink|Enormous pearl}}||{{plink|Rune full helm}} > {{plink|Rune sq shield}} > {{plink|Rune battleaxe}}||{{Coins|60000-{{GEP|Rune full helm}}}}
+|-
+|{{plink|Shimmering pearl}}||{{plink|Dragon med helm}} > {{plink|Ancient staff}} > {{plink|Dragon longsword}} /{{plink|Dragon scimitar}}||{{Coins|150000-{{GEP|Dragon med helm}}}}
+|-
+|{{plink|Glistening pearl}}||{{plink|Dragon battleaxe}}||{{Coins|300000-{{GEP|Dragon battleaxe}}}}
+|-
+|{{plink|Brilliant pearl}}||{{Plink|Dragon sq shield}}||{{Coins|600000-{{GEP|Dragon sq shield}}}}
+|-
+|{{plink|Radiant pearl}}||{{plink|Heavy ballista}} /{{plink|Ancient totem}} /{{Plink|Blessed spirit shield}}||{{Coins|1500000-{{GEP|Heavy ballista}}}}{{efn|Items are low volume and should be manually checked for the best price. Profit for each is listed below in the [[Giant clam#Money_making|Money making]] section.}}
+|}
+{{notelist}}
+
+===Ironman alternatives===
+The following are alternative items for [[Ironman]] players that can be bought from shops.
+{| class="wikitable lighttable sticky-header"
+|+
+!Pearl
+!Example Item
+!Alch Profit{{efn|Approximate profit from purchasing item then high alching the resulting pearl}}
+|-
+|{{plink|Tiny pearl}}||{{plink|Coins|pic=Coins 1}}||{{Coins |{{Alch|Tiny pearl}} - 1}}
+|-
+|{{plink|Small pearl}}||{{plink|Rune arrow|pic=Rune arrow 1}}||{{Coins|{{Alch|Small pearl}} - 400}}
+|-
+|{{plink|Shiny pearl}}||{{plink|Adamant sword}}||{{Coins|{{Alch|Shiny pearl}} - 2080}}
+|-
+|{{plink|Bright pearl}}||{{Plink|Mithril platebody}}||{{Coins|{{Alch|Bright pearl}} - 5200}}
+|-
+|{{plink|Big pearl}}||{{plink|Mystic boots}}||{{Coins|{{Alch|Big pearl}} - 10000}}
+|-
+|{{plink|Huge pearl}}||{{plink|Rune pickaxe}}||{{Coins|{{Alch|Huge pearl}} - 32000}}
+|-
+|{{plink|Enormous pearl}}||{{plink| Meat tenderiser}}||{{Coins|{{Alch|Enormous pearl}} - 43160}}
+|-
+|{{plink|Shimmering pearl}}||{{plink|Dragon longsword}} / {{plink|Dragon scimitar}}||{{Coins|{{Alch|Shimmering pearl}} - 100000}}
+|-
+|{{plink|Glistening pearl}}||{{plink|Dragon battleaxe}}||{{Coins|{{Alch|Glistening pearl}} - 200000}}
+|-
+|{{plink|Brilliant pearl}}||{{Plink|Shield right half}}||{{Coins|{{Alch|Brilliant pearl}} - 750000}}
+|-
+|{{plink|Radiant pearl}}||{{Plink|Dragon metal shard}}||{{Coins|{{Alch|Radiant pearl}} - 1800000}}
+|}
+{{notelist}}
+
+===Money making===
+Casting [[High Level Alchemy]] on the resulting pearl can be profitable depending on what item was given to the clam. [[RuneScape:Grand_Exchange_Market_Watch/Alchemy|Alchables]] are good candidates and often profitable for less capital investment. However, typical alchables don't have a high enough value to return the best pearls, which can be more profitable.
+
+{| class="wikitable sortable sticky-header"
+! colspan="2" | Item 
+! Item GE price
+! Pearl
+! Pearl High Alch
+! Profit
+|-
+| {{plinkt|Ancient totem}}
+| {{Coins|{{GEP|Ancient totem}}}}
+| {{plink|Radiant pearl}}
+| {{Coins|{{Alch|Radiant pearl}}}}
+| {{Coins|{{Alch|Radiant pearl}} - {{GEP|Ancient totem}} - {{GEP|Nature rune}} }}
+|-
+| {{plinkt|Blessed spirit shield}}
+| {{Coins|{{GEP|Blessed spirit shield}}}}
+| {{plink|Radiant pearl}}
+| {{Coins|{{Alch|Radiant pearl}}}}
+| {{Coins|{{Alch|Radiant pearl}} - {{GEP|Blessed spirit shield}} - {{GEP|Nature rune}} }}
+|-
+| {{plinkt|Heavy ballista}}
+| {{Coins|{{GEP|Heavy ballista}}}}
+| {{plink|Radiant pearl}}
+| {{Coins|{{Alch|Radiant pearl}}}}
+| {{Coins|{{Alch|Radiant pearl}} - {{GEP|Heavy ballista}} - {{GEP|Nature rune}} }}
+|-
+| {{plinkt|Dragon sq shield}}
+| {{Coins|{{GEP|Dragon sq shield}}}}
+| {{plink|Brilliant pearl}}
+| {{Coins|{{Alch|Brilliant pearl}}}}
+| {{Coins|{{Alch|Brilliant pearl}} - {{GEP|Dragon sq shield}} - {{GEP|Nature rune}} }}
+|-
+| {{plinkt|Dragon battleaxe}}
+| {{Coins|{{GEP|Dragon battleaxe}}}}
+| {{plink|Glistening pearl}}
+| {{Coins|{{Alch|Glistening pearl}}}}
+| {{Coins|{{Alch|Glistening pearl}} - {{GEP|Dragon battleaxe}} - {{GEP|Nature rune}} }}
+|}
+
+===Spawning clams===
+[[File:Giant clam force spawn.png|thumb|A route that can be used to spawn giant clams.]]
+Players wishing to complete [[collection log]] slots can use a low-intensity method to spawn giant clams. This involves sailing back-and-forth over a long stretch of sea, ideally one with no aggressive NPCs on the route. One such route lies on the southern edge of the game world, running east-west from the [[Merchant shipwreck|merchant shipwrecks]] in the [[Southern Expanse]] to the [[Large shipwreck|large shipwrecks]] south of [[The Little Pearl]]. If set up correctly, the player's ship will collide with a shipwreck at each end. This method allows 5-10 minutes of AFK time in which clams (and other [[ocean encounters]]) may spawn. As long as a boat is moving, its speed does not influence the spawn chance or duration between spawns.
+
+==Transcript==
+{{Hastranscript|transclude=yes}}
+
+== Changes ==
+{{Subject changes header}}
+{{Subject changes
+|date = 10 December 2025
+|update = Christmas Event 2025
+|change = Non-alchable items can no longer be fed to the Giant Clam.
+}}
+{{Subject changes footer}}
+
+{{Ocean encounters}}

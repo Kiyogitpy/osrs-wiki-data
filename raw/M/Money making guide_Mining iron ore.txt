@@ -1,0 +1,52 @@
+{{#vardefine:ironoreperhour|1700}}
+{{confuse|Money making guide/Mining iron ore (free-to-play)}}
+{{Mmgtable
+|Activity = Mining [[iron ore]]
+|Image = [[File:Iron_ore_detail.png|300px]]
+|Skill = {{SCP|Mining|15+}} (60+ for access to the [[Mining Guild]])
+|Item =
+* [[Rune pickaxe|Rune]] or [[Dragon pickaxe]]
+* [[Varrock armour 1]] 
+* [[Celestial ring]] (Optional, [[elven signet]] or [[celestial signet]] for crystal shard method only)
+* Charged [[amulet of glory]] (Optional, recommended for increased gem rates but slight ore rate reduction)
+* [[Gem bag]] (Optional)
+|Quest = None
+|Experience1 = Mining
+|Experience1num = 35
+|isperkill = y
+|kph = {{#var:ironoreperhour}}
+|kph name = Ore per hour
+|Output1 = Iron ore
+|Output2 = Unidentified minerals
+|Output2num = {{#expr:1*(1/100)}}
+|Output2value = {{#vardefineecho:clayorgems|<!--
+-->{{#vardefine:clayprofit|{{GEP|Soft clay|10}}}}<!--
+-->{{#vardefine:gemprofit|{{#expr:{{Average drop value|Bag full of gems|raw=y}} / 20}}}}}}<!--
+-->{{max|{{#var:clayprofit}}|{{#var:gemprofit}}}}
+|Output2note = *    
+|Output3 = Uncut sapphire
+|Output3num = 1/257
+|Output4 = Uncut emerald
+|Output4num = 1/514
+|Output5 = Uncut ruby
+|Output5num = 1/1027
+|Output6 = Uncut diamond
+|Output6num = 1/4108
+|Location = [[Mining Guild]]
+|Category = Skilling
+|SkillCategory = Mining
+|Intensity = Moderate
+|Members = Yes
+|Details = [[Iron ore]] is an [[ore]] always in demand, due to its use in producing [[Iron bar|iron]] and [[steel bars]] via [[Smithing]]. There are many [[Iron rocks#Locations|locations to mine iron ore]], but the [[Mining Guild]] features several advantages; a trio set of iron ore rocks that are extremely close to a deposit box, an invisible +7 boost to mining, a 50% reduced ore respawn timer (which means you never have downtime between ores respawning), and a 1/100 chance per iron ore to acquire [[Unidentified minerals]]. Unidentified minerals can be exchanged for increased profits, or for [[Mining gloves]] and their variants. Mining iron is the fastest way to acquire unidentified minerals in the game.
+
+Optimal rates are achieved by utilizing [[Varrock Armour 1]] or higher. A [[Celestial ring]] provides more ore per hour, but not enough to cover the time spent acquiring [[stardust]]. Gems provide more profit than an iron ore, so therefore profit rates for the Mining guild are calculated for wearing a charged amulet of glory. 
+
+The primary alternative to the Mining Guild location for iron ore is the [[Trahaearn Mine]]. You will not get unidentified materials, but you will get [[crystal shard]]s, which will be rewarded at a 1/65 chance for each ore acquired, including bonus ores from [[mining enhancers]]{{CiteTwitter|author=Mod Ash|url=https://twitter.com/JagexAsh/status/1250149976338038792|date=14 April 2020|archiveurl=https://reldo.runescape.wiki/i/96357|archivedate=15 April 2019|quote=I believe that's 1/127 from any type of ore. And it looks like the Varrock bonus would give you a second shard roll if you got a second ore.|name=Crystal shard tweet about mining}}. This is {{#expr:( {{#var:ironoreperhour}}/65) round 1}} crystal shards per hour on average (Varrock armour assumed). Each shard obtained can be worth as much as {{Coins|({{GEP|Divine super combat potion(4)}}-{{GEP|Super combat potion(4)}})/0.4 round 0}} coins; this may be enough to make the celestial ring worth using, since it increases ore yield by 10%, meaning using it will yield {{#expr:( {{#var:ironoreperhour}}/10/65) round 1}} extra crystal shards per hour. If you wish to mine here, intentionally not using the amulet of glory to increase the amount of actual ore per hour may result in more profit via more crystal shards as well. The overall profit in the Trahaearn mine per hour will be around {{Coins|{{#expr:(((({{GEP|Divine super combat potion(4)}}-{{GEP|Super combat potion(4)}})/0.4) * ({{#var:ironoreperhour}}/64)) + ({{#var:ironoreperhour}} * {{GEP|iron ore}})) round 0}}}} coins.
+
+The Mining Guild is located in [[Falador]] and can be most easily accessed using a [[Skills necklace]]. The Trahaearn mine is located within [[Prifddinas]] and can be accessed with a ([[Eternal teleport crystal|eternal]]) [[teleport crystal]] or via the [[spirit tree]] network after completing [[Song of the Elves]].
+
+}}
+
+==References==
+{{Reflist}}
+{{Money making}}

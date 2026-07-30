@@ -1,0 +1,48 @@
+{{Infobox Scenery
+|version1 = Normal
+|version2 = Damaged
+|name1 = Mast
+|name2 = Damaged mast
+|image1 = [[File:Mast (Tempoross).png|130px]]
+|image2 = [[File:Damaged mast.png|130px]]
+|release = [[24 March]] [[2021]]
+|update = Fishing Skill Boss and Easter Event
+|members = Yes
+|quest = No
+|location = [[Tempoross Cove]]
+|options1 = Tether, Untether (if tethered)
+|options2 = Repair
+|examine1 = A sturdy mast supporting the sails.
+|examine2 = Looks like it needs fixing before it can be tethered to.
+|map = {{Map|name=Mast|3036,2849|3058,2849|mtype=pin}}
+|id1 = 40998,40999
+|id2 = 40996,40997
+}}
+The '''mast''' can be found on two ships at [[Tempoross Cove]]. Similar to how the [[totem pole]] works, it is used to tether the player down during the colossal wave attack from [[Tempoross]]. Repairing the mast when damaged from the wave grants [[Construction]] experience equal to 4 times the player's level.
+
+Each mast has between a 15% and 25% chance of breaking when a wave sweeps over them, scaling with the current intensity of the storm.{{CiteTwitter|author=Mod Ash|url=https://twitter.com/JagexAsh/status/1638489323510063104|date=22 March 2023|archiveurl=https://archive.ph/NJ24N|archivedate=22 March 2023|quote=Between 15% and 25%, depending on the storm intensity at the time. Rolled independently for each tether site.}}
+
+==Construction info==
+{{Skill info
+|name = Mast
+|version = Damaged
+|skill1name = Construction
+|skill1lvl = 1
+|skill1exp = 4{{X}}Construction Level
+|tool = [[Hammer]]
+|loc = [[Tempoross Cove]]
+}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 29 March 2021
+|type = Hotfix
+|change = Players without a house will no longer gain Construction experience when repairing the mast or totem pole.
+}}
+{{Subject changes footer}}
+
+==References==
+{{Reflist}}
+
+{{Tempoross}}

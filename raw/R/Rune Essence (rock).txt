@@ -1,0 +1,112 @@
+{{External|rs=Rune essence (rock)|dw=Rune Essence (Rock)}}
+{{Infobox Scenery
+|name = Rune Essence
+|image = [[File:Rune Essence (rock).png|220px]]
+|release = [[29 March]] [[2004]]
+|update = RS2 Launched!
+|members = No
+|quest = [[Rune Mysteries]]
+|location = [[Rune essence mine]]
+|options = Mine
+|examine = The source of all runes.
+|map = No
+|id = 34773
+}}
+'''Rune Essence''' is a rock that is mined to gather [[rune essence]]. There are no requirements to mine the rocks, however, in members' worlds, players with at least 30 [[Mining]] will instead mine [[pure essence]]. Free players may mine rune essence in the [[rune essence mine]], unlocked after completing the [[Rune Mysteries]] quest. To reach these mines, players need to be teleported by one of [[Rune_essence_mine#Teleportation_and_accessing_the_mine|several NPCs]]. Each essence gives 5 Mining experience. The rocks have an unlimited supply of essence and never deplete. A [[pickaxe]] is needed to mine essence from the rock. The speed at which you mine rune essence is only dependent on the pickaxe you use and not the mining level.
+
+==Mining speed==
+Unlike other rocks, every attempt to mine an essence is successful regardless of Mining level. Nevertheless, attempts still happen at the [[Pickaxe#Standard pickaxes|typical speeds]] (shown below), so better pickaxes yield more essence in a given timeframe.{{CiteTwitter|author=Mod Ash|url=https://twitter.com/JagexAsh/status/1325832971455258624|date=9 November 2020|archiveurl=https://reldo.runescape.wiki/i/102470|archivedate=10 September 2021|quote=The essence rock doesn't have a random roll based on your stat like other rocks do - it's like everyone gets a 100% chance at any level. But a better pickaxe can let you roll more frequently than a basic pickaxe.}}
+{| class="wikitable"
+!colspan=2 | Pickaxe
+!Speed (ticks)
+|-
+|{{plinkt|Bronze pickaxe}}
+|8
+|-
+|{{plinkt|Iron pickaxe}}
+|7
+|-
+|{{plinkt|Steel pickaxe}}
+|6
+|-
+|{{plinkt|Black pickaxe}}
+|5
+|-
+|{{plinkt|Mithril pickaxe}}
+|5
+|-
+|{{plinkt|Adamant pickaxe}}
+|4
+|-
+|{{plinkt|Rune pickaxe}}
+|3
+|-
+|{{plinkt|Dragon pickaxe}}
+|2.83{{efn|3 ticks by default, 1/6 chance to be 2 ticks.}}
+|-
+|{{plinkt|Crystal pickaxe}}
+|2.75{{efn|3 ticks by default, 1/4 chance to be 2 ticks.}}
+|}
+{{Notelist}}
+
+==Locations==
+{{ObjectTableHead}}
+{{ObjectLocLine
+|name = Rune Essence
+|location = [[Lunar Isle mine]]
+|members = Yes
+|x:2336,y:10338
+|mtype = pin
+|plane = 2
+|mapID = -1
+|leagueRegion = fremennik
+}}
+{{ObjectLocLine
+|name = Rune Essence
+|location = [[Rune essence mine]]
+|members = No
+|x:2925,y:4848|x:2891,y:4847|x:2927,y:4814|x:2893,y:4812
+|mtype = pin
+|mapID = -1
+|leagueRegion = misthalin,kandarin
+}}
+{{ObjectTableBottom}}
+
+==Mining info==
+{{Mining info
+|name = Rune Essence
+|level = 1
+|xp = 5
+|tool = [[Pickaxe]]
+|time = N/A
+}}
+{{DropsTableHead}}
+{{DropsLineSkill|name=Rune essence|quantity=1|rarity=Always|skill=Mining|raritynotes={{DropNote|On free-to-play worlds, and members' worlds for players with less than level 30 Mining.}}}}
+{{DropsLineSkill|name=Pure essence|members=Yes|quantity=1|rarity=Always|skill=Mining|raritynotes={{DropNote|On members' worlds for players with at least level 30 Mining.}}}}
+{{DropsTableBottom}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 15 March 2023
+|update = The Last of Poll 78
+|poll= New Skill: Community Consultation and Poll 78
+|change = The "Prospect" option has been removed.
+}}
+{{Subject changes
+|date = 23 March 2022
+|update = Guardians of the Rift Launch
+|change = The examine text has been changed; previously, it was "The source of all Rune Stones."
+}}
+{{Subject changes
+|date = 8 April 2020
+|update = Poll 70 Improvements
+|poll =
+|change = The Rune Essence's clickbox size has been increased.
+}}
+{{Subject changes footer}}
+
+==References==
+{{Reflist}}
+
+{{Mining}}

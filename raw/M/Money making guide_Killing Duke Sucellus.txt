@@ -1,0 +1,137 @@
+{{Mmgtable
+|Activity = Killing [[Duke Sucellus]]
+|Image = [[File:Fighting Duke Sucellus.png|300px]]
+|Skill = {{SCP|Strength|90+}}<br/>{{SCP|Attack|90+}}<br/>{{SCP|Defence|90+}}<br/>{{SCP|Prayer|70+}} recommended for [[Piety]]
+|Item =
+* Weapons: [[Scythe of vitur]], [[bandos godsword]]
+* Armour: [[Oathplate body]], [[Oathplate legs]], [[Oathplate helm]], [[Amulet of rancour]], [[Infernal cape]], [[Avernic defender (l)]], [[Bellator ring]], [[Avernic treads (max)]], [[Ferocious gloves]], [[Rada's blessing 4]], [[Lightbearer]] (as a switch for prep phase)
+* Food & Potions: [[Shark]] or better, [[Divine super combat potion]]s, [[Super restore]]s, [[Stamina potion]]s
+|Quest = [[Desert Treasure II]] 
+|Other = [[Book of the dead]] and runes to cast both [[thralls]] and [[death charge]].
+If you can get a [[Duke Sucellus]] task from [[Konar quo Maten]], [[Nieve]], or [[Duradel]] wear the [[slayer helmet]].
+|Experience1 = Combat
+|Experience1num = {{#expr:440*1.675*4}}
+|Experience2 = Hitpoints
+|Experience2num = {{#expr:440*1.675*4/3}}
+|isperkill = y
+|kph = 34
+|Input1 = Divine super combat potion(4)
+|Input1num = 0.15
+|Input2 = Stamina potion(4)
+|Input2num = 0.2
+|Input3 = Super restore(4)
+|Input3num = 0.4
+|Input4 = Scythe of vitur
+|Input4num = 14.5
+|Input4value = {{GEP|Vial of blood|1/100}} + {{GEP|Blood rune|2}}
+|Input4note = (Charges)
+|Input5 = Resurrect Greater Ghost
+|Input5num = 1
+|Input5value = {{GEP|Blood rune|5}} + {{GEP|Cosmic rune|1}} + {{GEP|Fire rune|10}}
+|Input6 = Death Charge
+|Input6num = 1
+|Input6value = {{GEP|Blood rune|1}} + {{GEP|Soul rune|1}} + {{GEP|Death rune|1}}
+|Input7 = {{Cheap food}}
+|Input7num = 1.5
+
+{{#vardefine:iceQuartzValue|{{#expr:
+  {{GEP|Dragon platelegs|1}}*(1/5) +
+  {{GEP|Dragon arrowtips|100}}*(1/5) +
+  {{GEP|Mist rune|500}}*(1/5) +
+  {{GEP|Raw sea turtle|100}}*(1/5) +
+  {{GEP|Runite ore|20}}*(1/5)
+}}}}
+
+
+
+|Output1 = Magus ring
+|Output1num = {{#expr:1*(1/720)}}
+|Output1value = {{#expr:{{GEP|Magus ring}} - 3*{{GEP|Chromium ingot}} - 500*{{GEP|Blood rune}} - {{GEP|Seers icon}}}}
+|Output2 = Eye of the duke
+|Output2num = {{#expr:1*(1/720)}}
+|Output2value = {{#expr:({{GEP|Soulreaper axe}} - 500*{{GEP|Blood rune}})/4 }}
+|Output3 = Chromium ingot
+|Output3num = {{#expr:1*(1/240)}}
+|Output4 = Virtus mask
+|Output4num = {{#expr:1*(1/2160)}}
+|Output5 = Virtus robe top
+|Output5num = {{#expr:1*(1/2160)}}
+|Output6 = Virtus robe bottom
+|Output6num = {{#expr:1*(1/2160)}}
+|Output7 = Awakener's orb
+|Output7num = {{#expr:1*(1/48.5)}}
+|Output8 = Ice quartz
+|Output8num = {{#expr:1*(1/206.6)}}
+|Output8value = {{#var:iceQuartzValue}}
+|Output8note = <ref name="iceQuartz">Assumes you are using the Ice quartz to open the [[Chest (Ancient Vault)|chest]] in the [[Ancient Vault]].</ref>
+|Output9 = Pineapple pizza
+|Output9num = {{#expr:3.5*(1/5.4)}}
+|Output10 = Prayer potion(3)
+|Output10num = {{#expr:1*(1/5.4)}}
+|Output11 = Super combat potion(2)
+|Output11num = {{#expr:1*(1/5.4)}}
+|Output12 = Bronze chainbody
+|Output12num = {{#expr:17*(1/100)}}
+|Output13 = Mithril chainbody
+|Output13num = {{#expr:7*(1/100)}}
+|Output14 = Adamant chainbody
+|Output14num = {{#expr:10*(1/100)}}
+|Output15 = Dragon platelegs
+|Output15num = {{#expr:7*(1/100)}}
+|Output16 = Coal
+|Output16num = {{#expr:325*(8/100)}}
+|Output17 = Adamantite ore
+|Output17num = {{#expr:112*(8/100)}}
+|Output18 = Rune javelin tips
+|Output18num = {{#expr:90*(8/100)}}
+|Output19 = Dragon javelin tips
+|Output19num = {{#expr:90*(8/100)}}
+|Output20 = Uncut ruby
+|Output20num = {{#expr:62*(1/20)}}
+|Output21 = Uncut diamond
+|Output21num = {{#expr:62*(1/20)}}
+|Output22 = Runite ore
+|Output22num = {{#expr:45*(1/50)}}
+|Output23 = Dragon arrowtips
+|Output23num = {{#expr:250*(1/50)}}
+|Output24 = Pure essence
+|Output24num = {{#expr:300*(1/100)}}
+|Output25 = Iron ore
+|Output25num = {{#expr:95*(1/100)}}
+|Output26 = Mithril ore
+|Output26num = {{#expr:50*(1/100)}}
+|Output27 = Sapphire
+|Output27num = {{#expr:42*(1/100)}}
+|Output28 = Emerald
+|Output28num = {{#expr:42*(1/100)}}
+|Output29 = Ruby
+|Output29num = {{#expr:42*(1/100)}}
+|Output30 = Bronze bar
+|Output30num = {{#expr:95*(1/100)}}
+|Output31 = Raw sea turtle
+|Output31num = {{#expr:300*(1/100)}}
+|Output32 = Chaos rune
+|Output32num = {{#expr:150*(9/100)}}
+|Output33 = Mist rune
+|Output33num = {{#expr:150*(8/100)}}
+|Output34 = Soul rune
+|Output34num = {{#expr:1000*(1/50)}}
+|Output35 = Air rune
+|Output35num = {{#expr:300*(1/100)}}
+|Output36 = Gold ring
+|Output36num = {{#expr:1*(2/720)}}
+|Location = [[Ghorrock dungeon]]
+|Category = Combat/High
+|Intensity = High
+|Members = Yes
+|Details = '''The profit rate assumes you are killing [[Duke Sucellus]] with melee and averaging {{#var:kph}} kills per hour. This calculator's default estimate assumes the player is using excellent equipment, has maximum combat stats and will not take unnecessary damage to get the additional 50% loot from the standard drop table. Your actual profits will likely vary depending on your speed, luck and how often you take avoidable damage or die.'''
+
+[[Duke Sucellus]]' most valuable drops include the [[awakener's orb]], [[Virtus mask]], [[Virtus robe top]], [[Virtus robe bottom]], [[magus vestige]], and [[Eye of the duke]].
+
+'''Note:''' The profit per hour assumes the player crafts the [[Soulreaper axe]] using the [[Eye of the duke]], which requires one to obtain a similarly rare drop from each of three other bosses. If the player does not complete the axe, they can expect much lower profits.
+
+===Strategy===
+See the [[Duke Sucellus]] article and the [[Duke Sucellus/Strategies|strategy guide]] for additional information.
+}}
+{{Money making}}
+[[Category:MMG/Combat]]

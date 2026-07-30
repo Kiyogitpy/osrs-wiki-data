@@ -1,0 +1,67 @@
+{{Infobox Shop
+|name = Petrified Pete's Ore Shop
+|image = [[File:Petrified Pete's Ore Shop.png|300px]]
+|release = [[7 September]] [[2017]]
+|update = Fossil Island
+|members = Yes
+|icon = No
+|location = [[Volcanic Mine]]
+|owner = [[Petrified Pete]]
+|special = Mining shop
+|map = {{Map|name=Petrified Pete's Ore Shop|x=3817|y=3810|r=3|mtype=square}}
+|leagueRegion = Misthalin
+}}
+'''Petrified Pete's Ore Shop''' is a shop found by the entrance of the [[Fossil Island Volcano]]'s [[Volcanic Mine|mine]]. It uses points earned from the mine to exchange wares. The shop consists of ores, the [[prospector kit]], and other mining byproducts.
+
+Players cannot sell items to this shop.
+
+The maximum amount of points a player can have is {{Formatexpr|2^21-1}}; a warning message will be given when nearing the points cap.
+
+==Stock==
+All ores are sold in [[Bank note|noted]] form.
+{{StoreTableHead|sellmultiplier=1000|buymultiplier=0|hidebuy=yes|hidecaption=yes|hidestock=yes|hiderestock=yes|currency=Volcanic Mine points|column1=GP/Point}}
+{{StoreLine|name=Iron ore|stock=inf|sell=30|buy=N/A|column1={{Coins|{{GEP|Iron ore}}/30}}}}
+{{StoreLine|name=Silver ore|stock=inf|sell=55|buy=N/A|column1={{Coins|{{GEP|Silver ore}}/55}}}}
+{{StoreLine|name=Coal|stock=inf|sell=60|buy=N/A|column1={{Coins|{{GEP|Coal}}/60}}}}
+{{StoreLine|name=Gold ore|stock=inf|sell=150|buy=N/A|column1={{Coins|{{GEP|Gold ore}}/150}}}}
+{{StoreLine|name=Mithril ore|stock=inf|sell=150|buy=N/A|column1={{Coins|{{GEP|Mithril ore}}/150}}}}
+{{StoreLine|name=Adamantite ore|stock=inf|sell=300|buy=N/A|column1={{Coins|{{GEP|Adamantite ore}}/300}}}}
+{{StoreLine|name=Runite ore|stock=inf|sell=855|buy=N/A|column1={{Coins|{{GEP|Runite ore}}/855}}}}
+{{StoreLine|name=Volcanic ash|stock=inf|sell=40|buy=N/A|column1={{Coins|{{GEP|Volcanic ash}}/40}}}}
+{{StoreLine|name=Calcite|stock=inf|sell=70|buy=N/A|column1={{Coins|{{GEP|Calcite}}/70}}}}
+{{StoreLine|name=Pyrophosphite|stock=inf|sell=70|buy=N/A|column1={{Coins|{{GEP|Pyrophosphite}}/70}}}}
+{{StoreLine|name=Volcanic mine teleport|stock=inf|sell=200|buy=N/A|gemw=no|column1=N/A}}
+{{StoreLine|name=Heat-proof vessel|displayname=Large water container|stock=inf|sell=10000|buy=N/A|gemw=no|column1=N/A}}
+{{StoreLine|name=Ash covered tome|stock=inf|sell=40000|buy=N/A|gemw=no|column1=N/A}}
+{{StoreLine|name=Ore pack (Volcanic Mine)|displayname=Ore pack|stock=inf|sell=4000|buy=N/A|gemw=no|column1=N/A}}
+{{StoreLine|name=Prospector helmet#Volcanic Mine|image=Prospector helmet.png|displayname=Prospector helmet|stock=inf|sell=26,000|buy=N/A|gemw=no|column1=N/A}}
+{{StoreLine|name=Prospector jacket#Volcanic Mine|image=Prospector jacket.png|displayname=Prospector jacket|stock=inf|sell=39,000|buy=N/A|gemw=no|column1=N/A}}
+{{StoreLine|name=Prospector legs#Volcanic Mine|image=Prospector legs (Volcanic Mine).png|displayname=Prospector legs|stock=inf|sell=34,000|buy=N/A|gemw=no|column1=N/A}}
+{{StoreLine|name=Prospector boots#Volcanic Mine|image=Prospector boots.png|displayname=Prospector boots|stock=inf|sell=21,000|buy=N/A|gemw=no|column1=N/A}}
+{{StoreTableBottom}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 8 May 2024
+|update = Project Rebalance: Skilling & Poll 81 MTA Changes
+|change = The [[prospector kit]] has been added to Petrified Pete's Ore Shop.
+}}
+{{Subject changes
+|date = 25 January 2023
+|update = Wilderness Boss Rework
+|poll = Wilderness Boss Rework rewards
+|change = Added [[Ore pack (Volcanic Mine)|Ore packs]] to Petrified Pete's shop at Volcanic Mine. These have a chance at rewarding the player with a [[Dragon pickaxe (broken)|broken Dragon pickaxe]] when opened.
+}}
+{{Subject changes
+|date = 28 September 2017
+|update = Volcanic Mine Tweaks & Make All Preview
+|change = 
+* Players can now purchase a heat-proof vessel [[Large water container|container]] capacity upgrade for 10,000 points from Petrified Pete.
+* The Volcanic Mine's shop has had many of its items reduced by ~30%.
+}}
+{{Subject changes footer}}
+
+{{Shops}}
+{{Fossil Island}}
+[[Category:Volcanic Mine]]

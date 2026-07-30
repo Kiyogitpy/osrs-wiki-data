@@ -1,0 +1,97 @@
+{{Infobox Item
+|version1 = Closed
+|version2 = Open
+|name1 = Gem satchel
+|name2 = Open gem satchel
+|image1 = [[File:Gem satchel.png]]
+|image2 = [[File:Open gem satchel.png]]
+|release = [[13 May]] [[2026]]
+|update = Sailing Changes and Gem Bag Expansion
+|members = Yes
+|quest = No
+|tradeable = No
+|placeholder = Yes
+|equipable = No
+|stackable = No
+|noteable = No
+|options1 = Fill, Open, Check, Empty, Destroy
+|options2 = Fill, Close, Check, Empty, Destroy
+|destroy = You will have to craft another gem satchel.
+|examine = You can carry uncut gems in here.
+|value = 100
+|alchable = No
+|weight = 1.000
+|id1 = 33387
+|id2 = 33389
+}}
+{{Synced switch
+|version1 = [[File:Gem satchel detail.png|left|155px]]
+|version2 = [[File:Open gem satchel detail.png|left|160px]]
+}}
+The '''gem satchel''' is a [[Gem containers|gem container]] created with level 39 [[Crafting]] by combining a [[gem pouch]], [[bolt of canvas]], and [[silk]] using a [[needle]] and [[thread]], or just the [[costume needle]]. It can hold 10 of each (30 total) '''uncut''' [[gems]] of the following types:
+
+* [[Uncut opal]]
+* [[Uncut jade]]
+* [[Uncut red topaz]]
+
+A full gem satchel is worth {{Coins|10*({{GEP|Uncut opal}} + {{GEP|Uncut jade}} + {{GEP|Uncut red topaz}})}}. At level 81 [[Crafting]], players can upgrade the satchel to a [[gem tote]], which holds up to 20 of the aforementioned gems.
+
+==Creation==
+{{Tabber
+|tab1 = Needle
+|tab2 = Costume needle
+|tab1content = {{Recipe
+|skill1 = Crafting
+|skill1lvl = 39
+|skill1boostable = 
+|skill1exp = 50
+|tools = Needle
+|members = yes
+|ticks = 0
+|mat1 = Bolt of canvas
+|mat1quantity = 1
+|mat2 = Silk
+|mat2quantity = 1
+|mat3 = Thread
+|mat3quantity = 1
+|mat4 = Gem pouch
+|mat4quantity = 1
+|mat4cost = {{GEP|Bolt of linen}}+{{GEP|Silk}}+{{GEP|Thread}}
+|output1 = Gem satchel
+|output1cost = no
+|output1subtxt = Needle
+}}
+|tab2content = {{Recipe
+|skill1 = Crafting
+|skill1lvl = 39
+|skill1boostable = 
+|skill1exp = 50
+|tools = Costume needle
+|members = yes
+|ticks = 0
+|mat1 = Bolt of canvas
+|mat1quantity = 1
+|mat2 = Silk
+|mat2quantity = 1
+|mat4 = Gem pouch
+|mat4quantity = 1
+|mat4cost = {{GEP|Bolt of linen}}+{{GEP|Silk}}
+|output1 = Gem satchel
+|output1cost = no
+|output1subtxt = Costume needle
+}}
+}}
+
+==Products==
+{{Uses material list|Gem satchel}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 3 June 2026
+|update = New Regional Worlds Launch TODAY!
+|change = You can now combine any required component with another to create the gem satchel, instead of being required to specifically use a needle, thread, or silk on the bolt of canvas.
+}}
+{{Subject changes footer}}
+
+{{Storage Items}}

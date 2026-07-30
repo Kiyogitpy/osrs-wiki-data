@@ -1,0 +1,96 @@
+{{Mmgtable
+|Define variables =
+{{#vardefine:Mithrillongsword|300/2440}}
+{{#vardefine:Adamantlongsword|200/2440}}
+{{#vardefine:Amuletofpower|200/2440}}
+{{#vardefine:Adamand2hsword|100/2440}}
+{{#vardefine:Greendhidebody|100/2440}}
+{{#vardefine:Runelongsword|10/2440}}
+{{#vardefine:facilitybottle|1/700}}
+{{#vardefine:alch|{{#expr:{{#var:Mithrillongsword}} + {{#var:Adamantlongsword}} + {{#var:Amuletofpower}} + {{#var:Adamand2hsword}} + {{#var:Greendhidebody}} + {{#var:Runelongsword}} + {{#var:facilitybottle}} }} }}
+|Activity = Salvaging [[Mercenary shipwreck]]s
+|Image = [[File:Mercenary shipwreck.png|150px]]
+|Skill = 
+* {{SCP|Sailing|73}}
+* {{SCP|Construction|59}}
+* {{SCP|Magic|55}}
+|Item =
+* [[Sloop]] with 2 [[Adamant salvaging hook]]s
+* [[Salvaging station (facility)]]
+* [[Adamant helm]] for navigating [[tangled kelp]]
+|Quest =
+* {{SCP|Quest}} [[Pandemonium]]
+|Intensity = Low
+|Other = 
+*{{SCP|Sailing|74}} and {{SCP|Construction|66}} for the [[rune salvaging hook]]
+*[[Seed box]] to store seeds and frags
+|Experience1 = Sailing
+|Experience1num = (138*(1/2)+138*(0.35)*(1/2))+63.5 <!--Find + Sort xp, If 1/2 of salvages are done by crew on salvaging hooks for 35% experience-->
+|Experience2 = Magic
+|Experience2num = {{#var:alch}}*65
+|isperkill = y
+|kph = 315
+|kph name = Salvage per hour
+|Input1 = High Level Alchemy
+|Input1value = {{GEP|Fire rune|5}}+{{GEP|Nature rune}}
+|Input1num = {{#var:alch}}
+|Output1 = Mithril dart tip
+|Output1num = {{#expr:3*(300/2440)}}
+|Output2 = Mithril longsword
+|Output2num = {{#var:Mithrillongsword}}
+|Output2value = {{HA|Mithril longsword}}
+|Output3 = Adamant arrowtips
+|Output3num = {{#expr:3*(300/2440)}}
+|Output4 = Adamant arrow
+|Output4num = {{#expr:2*(200/2440)}}
+|Output5 = Adamant longsword
+|Output5num = {{#var:Adamantlongsword}}
+|Output5value = {{HA|Adamant longsword}}
+|Output6 = Adamant dart tip
+|Output6num = {{#expr:2*(200/2440)}}
+|Output7 = Amulet of power
+|Output7num = {{#var:Amuletofpower}}
+|Output7value = {{HA|Amulet of power}}
+|Output8 = Adamant cannonball
+|Output8num = {{#expr:3.5*(100/2440)}}
+|Output9= Adamant 2h sword
+|Output9num = {{#var:Adamand2hsword}}
+|Output9value = {{HA|Adamant 2h sword}}
+|Output10= Adamant bolts(unf)
+|Output10num = {{#expr:2*(100/2440)}}
+|Output11= Rune arrow
+|Output11num = {{#expr:2*(100/2440)}}
+|Output12= Green d'hide body
+|Output12num = {{#var:Greendhidebody}}
+|Output12value = {{HA|Green d'hide body}}
+|Output13= Adamantite nails
+|Output13num = {{#expr:2*(50/2440)}}
+|Output14= Rune cannonball
+|Output14num = {{#expr:3*(50/2440)}}
+|Output15= Camphor seed
+|Output15num = {{#expr:1*(10/2440)}}
+|Output16= Rune longsword
+|Output16num = {{#var:Runelongsword}}
+|Output16value = {{HA|Rune longsword}}
+|Output17 = Umbral frag
+|Output17num = {{#expr:1*(10/2440)}}
+|Output18 = Ironwood seed
+|Output18num = {{#expr:1*(1/2440)}}
+|Output19 = Dragon cannonball
+|Output19num = {{#expr:2.5*(1/3000)}}
+|Output20 = Salvor's paint
+|Output20num = {{#expr:1*(1/24000)}}
+|Output21 = Facility bottle (empty)
+|Output21num = {{#var:facilitybottle}}
+|Output21value = {{HA|Facility bottle (empty)}}
+|Location = [[The ocean]]
+|Category = Skilling
+|SkillCategory = Sailing
+|Members = Yes
+|Details = 
+[[Mercenary shipwreck]]s are located in the [[Shrouded Ocean]] and south of [[Deepfin Point]]. Salvage and profit assume minimal banking; casting [[High Level Alchemy]] on [[mithril longsword]]s, [[adamant longsword]]s, [[rune longsword]]s, [[amulet of power|amulets of power]], [[Adamant 2h sword]]s, [[green d'hide body|green d'hide bodies]], and [[facility bottle]]s; storing the seeds in a seed box; and sorting salvage on your boat with the [[Salvaging station (facility)|salvaging station boat facility]].
+
+Experience rates assume you hook 1/2 of the salvage yourself. Salvage and experience per hour can be increased by using tick-manipulation, using higher tier salvaging hooks, and using the [[crystal extractor]] when available.
+<!--Alchables per salvage: {{#expr:{{#var:alch}} round 2}}-->
+}}
+{{Money making}}

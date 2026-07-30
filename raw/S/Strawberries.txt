@@ -1,0 +1,121 @@
+{{External|rs}}
+{{otheruses|a basket of strawberries|the individual fruit itself|strawberry}}
+{{Infobox Item
+|defver = 5
+|version1 = (1)
+|version2 = (2)
+|version3 = (3)
+|version4 = (4)
+|version5 = (5)
+|name1 = Strawberries(1)
+|name2 = Strawberries(2)
+|name3 = Strawberries(3)
+|name4 = Strawberries(4)
+|name5 = Strawberries(5)
+|image1 = [[File:Strawberries(1).png]]
+|image2 = [[File:Strawberries(2).png]]
+|image3 = [[File:Strawberries(3).png]]
+|image4 = [[File:Strawberries(4).png]]
+|image5 = [[File:Strawberries(5).png]]
+|release = [[11 July]] [[2005]]
+|update = Farming
+|members = Yes
+|quest = No
+|tradeable = Yes
+|equipable = No
+|stackable = No
+|noteable = Yes
+|options1 = Fill, Empty, Drop
+|options2 = Fill, Remove-one, Empty, Drop
+|options3 = Fill, Remove-one, Empty, Drop
+|options4 = Fill, Remove-one, Empty, Drop
+|options5 = Fill, Remove-one, Empty, Drop
+|examine = A fruit basket filled with strawberries.
+|value = 1
+|weight1 = 0.056
+|weight2 = 0.085
+|weight3 = 0.113
+|weight4 = 0.141
+|weight5 = 0.170
+|exchange1 = No
+|exchange2 = No
+|exchange3 = No
+|exchange4 = No
+|exchange5 = Yes
+|id1 = 5398
+|id2 = 5400
+|id3 = 5402
+|id4 = 5404
+|id5 = 5406
+}}
+{{Synced switch
+|version1 = [[File:Strawberries(1) detail.png|left|90px]]
+|version2 = [[File:Strawberries(2) detail.png|left|90px]]
+|version3 = [[File:Strawberries(3) detail.png|left|90px]]
+|version4 = [[File:Strawberries(4) detail.png|left|90px]]
+|version5 = [[File:Strawberries(5) detail.png|left|90px]]
+}}
+
+A basket of '''strawberries''' is a [[basket]] containing 1 to 5 [[strawberry|strawberries]]. Three baskets full of strawberries is the payment for a farmer to watch over a [[dwellberry]] bush or an [[orange tree]] in the [[Farming]] skill. They can be obtained either by filling a basket or as a 1/100 drop from [[gourmet impling]]s.
+
+When eaten a strawberry heals 1-6 [[hitpoints]] (1 + 6% of the player's maximum hitpoints). Up to 5 strawberries may be put in a fruit [[basket]]. A basket full of strawberries has the ability to hold 30 hitpoints of food, making it fourth to [[Purple sweets]], [[Saradomin brew]]s, and the [[Reward token (Gnome Restaurant)]] when it comes to the amount of hitpoints of food that can be held in one inventory slot.
+
+==Health restoration==
+{| class="wikitable" style="text-align:center;"
+! rowspan="2" |{{SCP|Hitpoints}} Level
+! colspan="2" |Heal per
+! rowspan="2" |GP per HP
+|-
+!Strawberry
+!Basket
+|-
+|≤16||1||5||{{Coins|{{GEP|Strawberries(5)}}/5}}
+|-
+|17–33||2||10||{{Coins|{{GEP|Strawberries(5)}}/10}}
+|-
+|34–50||3||15||{{Coins|{{GEP|Strawberries(5)}}/15}}
+|-
+|51–66||4||20||{{Coins|{{GEP|Strawberries(5)}}/20}}
+|-
+|67–83||5||25||{{Coins|{{GEP|Strawberries(5)}}/25}}
+|-
+|84–99||6||30||{{Coins|{{GEP|Strawberries(5)}}/30}}
+|}
+
+==Creation==
+{{Recipe
+|members = Yes
+|ticks = 0
+|mat1 = Basket
+|mat2 = Strawberry
+|mat2quantity = 5
+|output1 = Strawberries(5)
+}}
+
+==Item sources==
+===Strawberries(5)===
+{{Drop sources|Strawberries(5)}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 22 March 2018
+|update = Upcoming Changes and Fake XP Drop Improvements
+|change = 
+*The "Empty" option was added, while the "Remove-one" option was removed for baskets only containing one.
+*Shift-clicking now empties the contents into the inventory.
+}}
+{{Subject changes
+|date = 11 July 2005
+|update = Farming
+|change = The item was made obtainable.
+}}
+{{Subject changes
+|date = 6 June 2005
+|update = Seeds, Bankspace And Advisors
+|change = The item was added to the game cache.
+}}
+{{Subject changes footer}}
+
+{{Farming produce}}
+{{Farming_tools}}

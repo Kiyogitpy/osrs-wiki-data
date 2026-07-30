@@ -1,0 +1,33 @@
+{{Infobox NPC
+|name = Filamina
+|image = [[File:Filamina.png|x300px]]
+|release = [[12 May]] [[2016]]
+|update = Necromancy Teleport Tablets
+|members = Yes
+|race = [[Citizen of Arceuus]]
+|location = [[Arceuus]]
+|shop = [[Filamina's Wares]]
+|gender = Female
+|options = Talk-to, Trade
+|examine = Trades in staves.
+|map = {{Map|name=Filamina|1669,3726|mtype=pin}}
+|id = 7204
+|leagueRegion = Kourend
+}}
+[[File:Filamina chathead.png|left]]
+'''Filamina''' is the owner of [[Filamina's Wares]] in [[Arceuus]], which sells an assortment of [[staves]].
+
+==Dialogue==
+{{Hastranscript|npc}}
+
+==Stock==
+{{StoreTableHead|sellmultiplier=1000|buymultiplier=600|delta=1|bucket=No}}
+{{StoreLine|name=Staff|stock=5|restock=100}}
+{{StoreLine|name=Magic staff|stock=5|restock=200}}
+{{StoreLine|name=Staff of air|stock=2|restock=1000}}
+{{StoreLine|name=Staff of water|stock=2|restock=1000}}
+{{StoreLine|name=Staff of earth|stock=2|restock=1000}}
+{{StoreLine|name=Staff of fire|stock=2|restock=1000}}
+{{StoreTableBottom}}
+
+{{Arceuus}}

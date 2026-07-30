@@ -1,0 +1,97 @@
+{{External|rs=Wig (blonde)|rsc}}
+{{Infobox Item
+|version1 = Grey
+|version2 = Dyed
+|name = Wig
+|image1 = [[File:Wig.png]]
+|image2 = [[File:Wig (dyed).png]]
+|release = [[28 February]] [[2001]]
+|update = Yet another new quest, and new options menu
+|members = No
+|quest = [[Prince Ali Rescue]]
+|tradeable = No
+|equipable = No
+|stackable = No
+|noteable = No
+|options = Destroy
+|destroy = Ned should be able to make you another.
+|examine1 = A grey woollen wig.
+|examine2 = A wig that has been dyed blonde.
+|value = 30
+|alchable = No
+|weight1 = 0.010
+|weight2 = 0.453
+|id1 = 2421
+|id2 = 2419
+}}
+{{Synced switch
+|version1 = [[File:Wig detail.png|120px|left]]
+|version2 = [[File:Wig (dyed) detail.png|120px|left]]
+}}
+The '''wig''' is an item used in the [[Prince Ali Rescue]] [[quest]]. [[Ned]] creates it if three [[ball of wool|balls of wool]] are given to him. A [[yellow dye]] can be used on a grey wig to turn it blonde. The player may ask Ned to create as many as they want.
+
+The wig is one of the necessary items to disguise [[Prince Ali]] as [[Lady Keli]], as part of the rescue operation.
+
+The wig is removed from the inventory after talking to [[Prince Ali]].
+==Creation==
+===Undyed wig===
+{{Recipe
+|notes = {{SCP|Quest}} Partial completion of [[Prince Ali Rescue]]
+|members = No
+|ticks = 0
+|facilities = Ned
+|mat1 = Ball of wool
+|mat1quantity = 3
+|output1 = Wig
+|output1cost = No
+}}
+
+===Dyed wig===
+{{Recipe
+|notes = {{SCP|Quest}} Partial completion of [[Prince Ali Rescue]]
+|members = No
+|ticks = 1
+|mat1 = Wig
+|mat1cost = No
+|mat2 = Yellow dye
+|output1 = Wig#Dyed
+|output1pic = Wig (dyed)
+|output1cost = No
+}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 24 August 2022
+|update = Tombs of Amascut
+|poll = 
+|change = The dyed wig has been recoloured again.
+}}
+{{Subject changes
+|date = 27 April 2022
+|update = Beneath Cursed Sands
+|poll = 
+|change = 
+* The item now has a "Destroy" option instead of "Drop".
+* The item's [[value]] was increased from 1 to 30.
+* The dyed wig has been recoloured.
+* The dyed wig's examine text has been changed; previously, it was "''A wig that has been dyed slightly blonde.''"
+}}
+{{Subject changes footer}}
+
+===Gallery (historical)===
+{|style="text-align: center" cellpadding="15"
+|[[File:Wig (dyed) detail v1.png|center|300x150px]]
+|[[File:Wig (dyed) detail v2.png|center|300x150px]]
+|[[File:Wig (dyed) detail.png|center|300x150px]]
+|-
+|[[File:Wig (dyed) v1.png|center]]
+|[[File:Wig (dyed) v2.png|center]]
+|[[File:Wig (dyed).png|center]]
+|-
+|28 February 2001 ⁠–<br/>27 April 2022
+|27 April 2022 ⁠–<br/>24 August 2022
+|24 August 2022 ⁠–<br/>present
+|}
+
+{{Prince Ali Rescue}}

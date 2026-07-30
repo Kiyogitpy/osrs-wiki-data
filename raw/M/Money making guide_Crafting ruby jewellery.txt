@@ -1,0 +1,53 @@
+{{Mmgtable
+|Activity = Crafting ruby jewellery
+|Image = {{#switch:{{MaxPrice|Ruby ring|Ruby necklace|Ruby amulet (u)|format=item|link=n}}
+|Ruby ring = [[File:Ruby ring detail.png|250px]]
+|Ruby necklace = [[File:Ruby necklace detail.png|250px]]
+|Ruby amulet (u) = [[File:Ruby amulet (u) detail.png|250px]]
+}}
+|Skill = {{SCP|Crafting|34+}}
+|Item = {{#switch:{{MaxPrice|Ruby ring|Ruby necklace|Ruby amulet (u)|format=item|link=n}}
+|Ruby ring = [[Ring mould]]
+|Ruby necklace = [[Necklace mould]]
+|Ruby amulet (u) = [[Amulet mould]]
+}}<br/>{{Coins|{{#expr:ceil(1200*({{GEP|Gold bar}}+{{GEP|Ruby}})/30000)}}*10000}}+
+|Quest = None
+|Other = None
+|Experience1 = Crafting
+|Experience1num = {{#switch:{{MaxPrice|Ruby ring|Ruby necklace|Ruby amulet (u)|format=item|link=n}}
+|Ruby ring = 70
+|Ruby necklace = 75
+|Ruby amulet (u) = 85
+}}
+|isperkill = y
+|kph = 1200
+|kph name = {{#switch:{{MaxPrice|Ruby ring|Ruby necklace|Ruby amulet (u)|format=item|link=n}}
+|Ruby ring = Rings
+|Ruby necklace = Necklaces
+|Ruby amulet (u) = Unstrung amulets
+}} per hour
+|Input1 = Gold bar
+|Input2 = Ruby
+|Output1 = {{MaxPrice|var=item|Ruby ring|Ruby necklace|Ruby amulet (u)|format=item|link=n}}
+|Location = [[Edgeville]]
+|Category = Skilling
+|SkillCategory = Crafting
+|Members = No
+|Intensity = Low
+|Details =
+This guide assumes {{#var:kph}} pieces crafted each hour. Each [[Gold bar]] costs {{Coins|{{GEP|Gold bar}}}}, each [[Ruby]] costs {{Coins|{{GEP|Ruby}}}}.
+
+It is recommended to use the [[Edgeville furnace]], as it is the closest one to a bank without requirements. Each inventory takes approximately 40 seconds to complete, for an hourly rate of around 80-100 trips. Ideally one should only turn sprint on when returning to the bank to save up on stamina, as the outputs are noticeably lighter than the inputs. It is also recommended to have no armour equipped, as the extra weight severely increases stamina drain.
+
+[[High Level Alchemy]] can be cast on the jewellery, requiring 55 [[Magic]] and [[nature rune]]s.
+}}
+{| class="wikitable"
+!colspan=2|Item!!{{SCP|Crafting}} Level!!Profit!![[File:High Level Alchemy.png]][[High Level Alchemy|HA]] Profit
+|-
+|{{plinkt|Ruby ring}}||34||{{Coins|{{GEP|Ruby ring}}-{{GEP|Gold bar}}-{{GEP|Ruby}}}}||{{Coins|{{HA|Ruby ring}}-{{GEP|Gold bar}}-{{GEP|Ruby}}-{{GEP|Nature rune}}}}
+|-
+|{{plinkt|Ruby necklace}}||40||{{Coins|{{GEP|Ruby necklace}}-{{GEP|Gold bar}}-{{GEP|Ruby}}}}||{{Coins|{{HA|Ruby necklace}}-{{GEP|Gold bar}}-{{GEP|Ruby}}-{{GEP|Nature rune}}}}
+|-
+|{{plinkt|Ruby amulet (u)}}||50||{{Coins|{{GEP|Ruby amulet (u)}}-{{GEP|Gold bar}}-{{GEP|Ruby}}}}||{{Coins|{{HA|Ruby amulet (u)}}-{{GEP|Gold bar}}-{{GEP|Ruby}}-{{GEP|Nature rune}}}}
+|}
+{{Money making}}

@@ -1,0 +1,64 @@
+{{otheruses|def=no|the corresponding chest|Elven Crystal Chest}}
+{{Infobox Item
+|name = Enhanced crystal key
+|image = [[File:Enhanced crystal key.png]]
+|release = [[25 July]] [[2019]]
+|update = Song of the Elves
+|members = Yes
+|quest = No
+|tradeable = No
+|equipable = No
+|stackable = No
+|noteable = No
+|options = Drop
+|examine = A mysterious key with some added crystal to embellish it.
+|value = 500
+|alchable = No
+|weight = 0.010
+|id = 23951
+}}
+[[File:Enhanced crystal key detail.png|left|150px]]
+The '''enhanced crystal key''' is an upgraded version of the regular [[crystal key]] that is used to open the [[Elven Crystal Chest]] in the upper level of the [[Tower of Voices]] in [[Prifddinas]].
+
+Players can create an enhanced crystal key via a [[singing bowl]] by combining a [[crystal key]] and 10 [[crystal shard]]s. Doing so requires level 80 [[Smithing]] and [[Crafting]] to [[crystal singing|sing]] the crystal (the levels can be [[Temporary skill boost|boosted]]), and grants 500 experience in both skills. If the player does not meet the Smithing and Crafting requirements, they can have [[Conwenna]] or [[Reese]] sing the crystal for them for an extra 5 crystal shards, for a total of 15.
+
+The rewards from the [[Elven Crystal Chest]] include one [[uncut dragonstone]] and various other items that are generally worth more than the rewards from the regular [[crystal chest]] in [[Taverley]].
+
+''The average drop value of the Elven Crystal Chest is {{NoCoins|{{Average drop value|Elven Crystal Chest|raw=yes|round=y}}}}, not including the value of crystal shards received from the chest. If buying shards using the cheapest option, [[Enhanced crystal teleport seed]], a crystal shard is worth'' {{Coins|{{GEP|Enhanced crystal teleport seed}}/150}} ''and the profit from opening the chest is expected to be'' {{Coins|{{Average drop value|Elven Crystal Chest|raw=y}} - {{GEP|Crystal key}} - {{GEP|Enhanced crystal teleport seed|(10-966/256)/150}}}}, taking into consideration the received crystal shards. If also growing the received [[Crystal acorn|crystal acorns]] into [[Crystal tree|crystal trees]] with [[ultracompost]], the expected profit is {{Coins|{{Average drop value|Elven Crystal Chest|raw=y}} - {{GEP|Crystal key}} - {{GEP|Enhanced crystal teleport seed|(10-966/256-((35*30)/256))/150}} - {{GEP|Ultracompost|35/256}}}} instead.
+
+==Creation==
+{{#vardefine:crystalshardvalue|{{#ifexpr:{{#vardefineecho:seedvalue|{{GEP|Enhanced crystal teleport seed}} / 150}} > {{#vardefineecho:divinesupercombatvalue|({{GEP|Divine super combat potion(4)}} - {{GEP|Super combat potion(4)}}) / 0.4}} | {{#var:seedvalue}} | {{#var:divinesupercombatvalue}}}} round 1}}
+{{Recipe
+|skill1 = Smithing
+|skill1lvl = 80
+|skill1boostable = Yes
+|skill1exp = 500
+|skill2 = Crafting
+|skill2lvl = 80
+|skill2boostable = Yes
+|skill2exp = 500
+|members = Yes
+|ticks = 3
+|ticksnote = Takes 3 ticks to create an entire inventory
+|facilities = Singing bowl
+|mat1 = Crystal key
+|mat2 = Crystal shard
+|mat2quantity = 10
+|mat2cost = {{#var:crystalshardvalue}}
+|mat2itemnote = Value based on {{#ifexpr:{{#var:seedvalue}} > {{#var:divinesupercombatvalue}} | the cost of obtaining by exchanging [[enhanced crystal teleport seed]]s with [[Amrod]] | the potential profit of using the crystal shards to create [[divine super combat potion]]s}}
+|output1 = Enhanced crystal key
+|output1cost = No
+}}
+'''Note:''' Crystal shards are an untradeable item, and can only be obtained by exchanging crystal seeds or from various skilling or PVM actions in Prifddinas.
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 24 May 2023
+|update = Bounty Hunter is Back!
+|change = Players can no longer cast alchemy spells on the enhanced crystal key.
+}}
+{{Subject changes footer}}
+
+{{Crystal items}}
+{{Keys}}

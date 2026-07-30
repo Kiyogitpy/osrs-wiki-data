@@ -1,0 +1,98 @@
+{{Infobox Item
+|name = Bottle of sorodamin's bru
+|image = [[File:Bottle of sorodamin's bru.png]]
+|release = [[19 November]] [[2025]]
+|update = Sailing is OUT TODAY!
+|members = Yes
+|quest = No
+|tradeable = No
+|equipable = No
+|stackable = No
+|noteable = No
+|options = Drink, Destroy
+|destroy = You can get another from a sealed crate in the sea.
+|examine = Some subtle defects might lead the discerning drinker to the conclusion this is a knock off product.
+|value = 50
+|alchable = No
+|weight = 0.003
+|id = 31832
+}}
+[[File:Bottle of sorodamin's bru detail.png|130px|left]]
+A '''bottle of sorodamin's bru''' is an alcoholic drink acquired by prying open a [[sealed crate]] in [[Lum Lagoon]]. Doing so requires a [[crowbar]] in the inventory, which in turn requires completion of [[Prying Times]] to obtain. A raft is recommended to reach this crate, although it is possible to fit a skiff through the channel to get to it.
+
+Drinking the bottle grants 75 Sailing experience, and will deal 5 damage, as well as drain the player's [[Defence]] by 2 + 20% of their current level, and the player's [[Attack]], [[Strength]], [[Ranged]], and [[Magic]] by 2 + 10% of their current level.
+
+==Location==
+{{Map|3277,3135|width=300|height=300|mtype=pin|align=left}}{{clear|left}}
+
+==Effects==
+===Stat drain by level===
+Defence drain is calculated with: <math>\lfloor DefenceLevel \times \frac{2}{20} \rfloor + 2</math>
+{| class="wikitable" style="text-align:center;"
+!{{SCP|Defence}} Level
+! Boost
+!{{SCP|Defence}} Level
+!Boost
+|-
+|'''1'''||-1|| '''65-69'''||-15
+|-
+|'''2-4'''||-2||'''70-74'''||-16
+|-
+|'''5-9'''||-3||'''75-79'''||-17
+|-
+|'''10-14'''||-4||'''80-84'''||-18
+|-
+|'''15-19'''||-5||'''85-89'''||-19
+|-
+|'''20-24'''||-6||'''90-94'''||-20
+|-
+|'''25-29'''||-7||'''95-99'''||-21
+|-
+|'''30-34'''||-8||'''100-104'''||-22
+|-
+|'''35-39'''||-9||'''105-109'''||-23
+|-
+|'''40-44'''||-10||'''110-114'''||-24
+|-
+|'''45-49'''||-11|| '''115-119'''||-25
+|-
+|'''50-54'''||-12|| '''120-124'''||-26
+|-
+|'''55-59'''||-13|| '''125'''||-27
+|-
+|'''60-64'''||-14||||
+|}
+
+Attack/Strength/Ranged/Magic drain is calculated with: <math display="inline">\left\lfloor\text{(Current Stat Level)} \times \frac{1}{10}\right\rfloor + 2</math>.
+
+{| class="wikitable" style="text-align:center;"
+!{{SCP|Overall}} Level
+! Boost
+!{{SCP|Overall}} Level
+!Boost
+|-
+|'''1'''||-1|| '''60-69'''||-8
+|-
+|'''2-9'''||-2||'''70-79'''||-9
+|-
+|'''10-19'''||-3||'''80-89'''||-10
+|-
+|'''20-29'''||-4||'''90-99'''||-11
+|-
+|'''30-39'''||-5||'''100-109'''||-12
+|-
+|'''40-49'''||-6|| '''110-119'''||-13
+|-
+|'''50-59'''||-7|| '''120-125'''||-14
+|}
+
+==Dialogue==
+{{Hastranscript|transclude=yes}}
+
+==Trivia==
+* The drink's effects, name, and examine text reference it being a counterfeit [[Saradomin brew]]. Unlike Saradomin brews, the sorodamin's bru drains the player's Defence instead of boosting it.
+** The sorodamin's bru additionally gives the message "{{mes|The bru tastes foul. It makes your stomach feel holey.}}" when drunk, which is both a play on the Saradomin brew's drink message ("{{mes|You drink some of the foul liquid.}}") and a pun on how "holey" is a homophone of the word "holy", a term commonly associated with Saradomin.
+
+{{Sea charting}}
+
+[[Category:Sealed crate drink]]

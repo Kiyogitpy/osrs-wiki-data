@@ -1,0 +1,108 @@
+{{External|rs=Headhunter's thrill}}
+{{Infobox Item
+|name = Bracelet of slaughter
+|image = [[File:Bracelet of slaughter.png]]
+|release = [[2 February]] [[2017]]
+|update = Silver Jewellery, Tournament World & QoL!
+|members = Yes
+|quest = No
+|tradeable = Yes
+|equipable = Yes
+|stackable = No
+|noteable = Yes
+|options = Wear, Check, Break, Drop
+|wornoptions = Check
+|examine = Occasionally prevents slayer kill count being decremented.
+|value = 2500
+|weight = 0.250
+|exchange = Yes
+|id = 21183
+}}
+[[File:Bracelet of slaughter detail.png|left|140px]]
+A '''bracelet of slaughter''' is a [[topaz bracelet]] enchanted via the [[Lvl-3 Enchant]] spell.
+
+When worn, there is a 25% chance for a [[Slayer task]] kill to not count as a kill towards it, but still granting the appropriate Slayer experience (excluding [[TzTok-Jad]] and [[TzKal-Zuk]]). This results in Slayer tasks lasting 33.3% longer on average. This effect is the inverse of the [[expeditious bracelet]]s effect. Note that the bracelet needs to be worn '''only''' for the [[tick]] the [[Slayer]] XP drop appears for the effect to occur. This means that for the rest of the fight, other bracelets or gloves can be worn such as the [[Barrows gloves]]. The effects of the bracelet make it an ideal switch choice when completing desirable tasks, primarily [[boss]]es when inventory space is not an issue.
+
+All bracelets of slaughter share the same pool of 30 charges, with a charge consumed every time the worn effect is activated. When the last charge is consumed, the number of charges will reset to 30, and the worn bracelet will disappear. Dropping or [[Alchemy spells|alching]] a bracelet will ''not'' reset the shared charges; the only way to reset the charges at will is to use the right-click "break" option to sacrifice a bracelet early. In addition, the elite [[Combat Achievements]] rewards add a 10% chance for the bracelet to regenerate rather than disappearing, allowing it to be used for another set of charges.
+
+On average, you will need 1 charge per 3 assigned monsters. So, an estimate of the number of charges can be calculated as <math>C = \frac{x}{3}</math> , where C is the charges required and x is the assigned slayer count. For example, an assigned slayer count of 132 results in: <math>C = \frac{132}{3} = 44</math>.
+
+Players can estimate the number of bracelets required per task by dividing the number of charges required by 30 and rounding up. In this example, the number of bracelets required is <math>\left \lceil{\frac{44}{30}}\right \rceil = \left \lceil{1.46}\right \rceil = 2</math>, so the player will need 2 bracelets of slaughter. You can also simply divide the assigned slayer count by 90 to receive the same answer.
+
+At the current price of the bracelet, the price per extra kill is about {{Coins|{{GEP|bracelet of slaughter|1/30|round=2}}}}.
+
+==Combat stats==
+{{Infobox Bonuses
+|astab = 0
+|aslash = 0
+|acrush = 0
+|amagic = 0
+|arange = 0
+|dstab = 0
+|dslash = 0
+|dcrush = 0
+|dmagic = 0
+|drange = 0
+|str = 0
+|rstr = 0
+|mdmg = 0
+|prayer = 0
+|slot = hands
+|image = [[File:Topaz bracelet equipped.png|140px]]
+|altimage = [[File:Bracelet of slaughter equipped female.png|140px]]
+}}
+
+==Creation==
+{{Recipe
+|skill1 = Magic
+|skill1lvl = 49
+|skill1boostable = Yes
+|skill1exp = 59
+|members = Yes
+|ticks = 1
+|ticksnote = Manual casting is 3 ticks, auto-casting is 7 ticks
+|mat1 = Topaz bracelet
+|mat2 = Cosmic rune
+|mat3 = Fire rune
+|mat3quantity = 5
+|output1 = Bracelet of slaughter
+}}
+
+==Used in recommended equipment==
+{{Used in recommended equipment|Bracelet of slaughter}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 6 August 2020
+|update = PVP Changes
+|change = Some grammar has been adjusted on the Bracelet of Slaughter.
+}}
+{{Subject changes 
+|date = 16 February 2017
+|update = Party Pete's Birthday Bash
+|change = The item's inventory sprite was rotated, so that unenchanted silver jewellery now has non-standard angles instead.
+}}
+{{Subject changes
+|date = 9 February 2017
+|update = Colourful Golems & Graphical Improvements
+|change = The "Break" option was added.
+}}
+{{Subject changes footer}}
+
+===Gallery (historical)===
+{|style="text-align: center" cellpadding="15"
+|[[File:Bracelet of slaughter (v1) detail.png|center|300x150px]]
+|[[File:Bracelet of slaughter detail.png|center|300x150px]]
+|-
+|[[File:Bracelet of slaughter v1.png|center]]
+|[[File:Bracelet of slaughter.png|center]]
+|-
+|2 February 2017 –<br/>16 February 2017
+|16 February 2017 –<br/>present
+|}
+
+{{Bracelet}}
+{{Red topaz}}
+
+[[Category:Items with charges]]

@@ -1,0 +1,65 @@
+{{Infobox Item
+|name = Anti-odour salt
+|image = [[File:Anti-odour salt.png]]
+|release = [[19 November]] [[2025]]
+|update = Sailing is OUT TODAY!
+|members = Yes
+|quest = No
+|tradeable = Yes
+|equipable = No
+|stackable = Yes
+|noteable = No
+|options = Drop
+|examine = A special salt used by experienced hunters to remove their sent{{Sic}} from traps.
+|value = 11
+|weight = 0.000
+|exchange = Yes
+|id = 31712
+}}
+[[File:Anti-odour salt detail.png|left|140px]]
+'''Anti-odour salt''' is an item that is automatically consumed when setting up hunter traps to [[Hunter#Bait and smoking traps|smoke]] them (rather than having to manually use a [[lit torch]] on the trap), which increases catch rates by 2%.{{CiteTwitter|author=Mod Ash|url=https://twitter.com/JagexAsh/status/793829284288851968|date=2 November 2016|archiveurl=https://reldo.runescape.wiki/i/105762|archivedate=29 May 2020|quote=+2% for the smoke, +3% for the bait.}}{{clarify|Is the increase additive or multiplicative (i.e. with a catch rate of 50%, would it be 52% or 51% with salts)?}}
+
+It can be made with 49 [[Herblore]] by combining [[elkhorn coral]] and [[crab paste]] while having a [[pestle and mortar]] in the inventory; five crab paste is required per coral, giving 15 salt.
+
+Anti-odour salt cannot be stored in the [[huntsman's kit]].
+
+==Creation==
+{{Bug|
+* The first one you create will not give 11 Herblore experience.
+* Make-All does one too few given the materials.
+}}
+{{Recipe
+|skill1 = Herblore
+|skill1lvl = 49
+|skill1boostable = Yes
+|skill1exp = 11
+|members = Yes
+|ticks = 1
+|ticksnote = Make-X is first 1 tick, then 3 ticks.
+|mat1 = Elkhorn coral
+|mat2 = Crab paste
+|mat2quantity = 5
+|tools = Pestle and mortar
+|output1 = Anti-odour salt
+|output1quantity = 15
+}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 19 November 2025
+|update = Sailing is OUT TODAY!
+|change = The item was released.
+}}
+{{Subject changes
+|prerelease = yes
+|date = 5 November 2025
+|update = Sailing Technical Pre-Release
+|change = The item was added to the game but unobtainable.
+}}
+{{Subject changes footer}}
+
+==References==
+{{reflist}}
+
+{{Hunter}}

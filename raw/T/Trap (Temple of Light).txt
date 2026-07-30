@@ -1,0 +1,79 @@
+{{External|rs}}
+{{Infobox Scenery
+|name = Trap
+|image = [[File:Trap (Temple of Light).png|300px]]
+|release = [[17 October]] [[2005]]
+|update = Mourning's Ends Pt II
+|members = Yes
+|quest = [[Mourning's End Part II]]
+|location = [[Temple of Light]]
+|options = None
+|examine = An ancient trap.
+|map = No
+|id = 10034
+}}
+Multiple '''traps''' are mounted to walls of the [[Temple of Light]], which the player has to jump past while solving the light puzzles during the events of [[Mourning's End Part II]]. The traps do not have an interact option, but instead are activated by stepping on the square in front of them, in which case the player character will automatically attempt to dodge the rotating sawblade that extends outwards.
+
+Successfully evading the incoming sawblade does not require a certain [[Agility]] level, although 56 Agility is required as a prerequisite for the [[Regicide]] quest prior to gaining access to the temple. The trap will award 5 Agility [[experience]] upon a successful dodge, while also allowing the player to move past the obstacle. If the attempt is failed, the player will be pushed back one square, taking five damage in the process. No experience will be granted in such a case.
+
+Players can expect to consistently dodge the sawblade trap at around level 66 Agility or higher.{{CiteTwitter|author=Mod Ash|url=https://twitter.com/JagexAsh/status/1419559731849482240|date=26 July 2021|archiveurl=https://reldo.runescape.wiki/i/97213|archivedate=7 February 2023|quote=I reckon you'd be safe with a level of 66+, or thereabouts.}}
+
+The traps are not marked with an icon on either the [[world map]] or [[minimap]], but they can be visually identified by a two-square wide slit in the walls they protrude out from.
+
+==Locations==
+{{ObjectTableHead}}
+{{ObjectLocLine
+|name = Trap
+|location = [[Temple of Light]], {{FloorNumber|uk=0}}
+|members = Yes
+|mapID = -1
+|plane = 0
+|x=1888|y=4639|1872,4657|1869,4659
+|mtype=pin
+|ptype=object
+|leagueRegion = Tirannwn
+}}
+{{ObjectLocLine
+|name = Trap
+|location = [[Temple of Light]], {{FloorNumber|uk=1}}
+|members = Yes
+|mapID = -1
+|plane = 1
+|x=1888|y=4639|1899,4654|1882,4663|1864,4663|1874,4653|1869,4656|1858,4649|1861,4632|1863,4625|1868,4621|1863,4614|1870,4611|1882,4614|1882,4663
+|mtype=pin
+|ptype=object
+|leagueRegion = Tirannwn
+}}
+{{ObjectLocLine
+|name = Trap
+|location = [[Temple of Light]], {{FloorNumber|uk=2}}
+|members = Yes
+|mapID = -1
+|plane = 2
+|x=1888|y=4639|1879,4651|1869,4654|1866,4657|1888,4623|1874,4626|1869,4623|1866,4620
+|mtype=pin
+|ptype=object
+|leagueRegion = Tirannwn
+}}
+{{ObjectTableBottom}}
+
+==Agility info==
+{{Agility info
+|name = Trap
+|level = 1
+|xp = 5
+|failxp = 0
+|type = Obstacle
+}}
+
+===Success chance===
+{{DropLogProject|success=yes|jagex=yes}}
+
+{{Skilling success chart|xlabel=Agility level|showbefore=no
+|label1=Avoiding the trap|low1=32|high1=352|req1=56|image1=Agility icon.png
+}}
+
+==References==
+{{Reflist}}
+
+{{Mourning's End Part II}}

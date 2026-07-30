@@ -1,0 +1,523 @@
+{{Dangerous|irs=yes}}
+{{Infobox Activity
+|name = Volcanic Mine
+|image = [[File:Volcanic Mine.png|300px]]
+|release = [[7 September]] [[2017]]
+|update = Fossil Island
+|type = Minigame
+|members = Yes
+|location = [[Fossil Island Volcano]]
+|players = 1-50
+|skills = [[Mining]]
+|currency = Points
+|tutorial = No
+|music = [[Lava is Mine]]
+|map = {{Map|name=Volcanic Mine|x=3814|y=3807|zoom=3}}
+|leagueRegion = Misthalin
+}}
+The '''Volcanic Mine''' is a large volcanic chamber found underneath the [[Fossil Island Volcano]]. The mine entrance is located in the north-east corner of the volcano, with [[Petrified Pete]] guarding its entrance. Players can participate in the eponymous [[minigame]] inside the mine.
+
+To enter the mine, players must have level 50 [[Mining]]. In addition, players must pay Petrified Pete 30 [[numulite]] each time to enter the mine. A one-time fee of 3,000 numulite can also be paid for permanent access.
+
+==Transportation==
+As there is no grouping teleport for this minigame, the fastest methods are:
+
+* [[Volcanic mine teleport]] (purchased at [[Petrified Pete's Ore Shop]])
+* [[Digsite pendant]] to the [[Digsite]], travel to [[Fossil Island]] via the barge, then go East and climb up the [[Rope anchor]] (requires {{SCP|Agility|64}})
+* [[Digsite pendant]] to [[House on the Hill]], then [[Mycelium Transportation System]] to [[Verdant Valley]], then run east below the lava, then run north
+
+==Official world==
+The following [[Server#Themed servers/worlds|official world]] is assigned to the Volcanic Mine:
+
+{| class="wikitable sortable" style="text-align: left;"
+!World
+!Location
+!Members
+!Activity
+{{WorldLine|323|United States (west)|mems=yes|Volcanic Mine}}
+|}
+
+==Gameplay==
+===Lobby===
+[[Petrified Pete]] guards the mine entrance. There is a [[Fossil Storage]] for players to store fossils obtained in the mine and a [[bank chest]] which players can use to prepare and bank rewards. The bank chest is also very close to the [[volcanic mine teleport]] location, but due to the point cost of the tablet, it's recommended to use a different bank if simply looking for [[Fastest bank teleports|one close to a teleport]].
+
+===Preparation===
+Players who enter the volcanic mine are automatically given a [[heat-proof vessel]]. Players have 30 seconds to prepare upon entering the mine, after which the volcano will rumble, signaling the start of the game. Once the game starts, players have ten minutes to mine the boulder and leave. After 10 minutes have elapsed, the volcano will erupt and anyone still in the volcano will die.
+
+===Boulder===
+{{Main|Boulder (Volcanic Mine)}}
+
+The primary goal of the minigame is to mine the [[Boulder (Volcanic Mine)|boulder]] in the lava channel, which yields ore fragments and points for [[Petrified Pete's Ore Shop]], among other resources.
+
+If fewer than ten players are participating, one boulder will spawn in the central channel.  If there are ten or more players, another boulder will spawn in the western channel. If twenty or more are present, a third boulder will spawn in the eastern channel. It starts as a giant boulder attached to the cavern, then each time it is mined it shrinks slightly and floats north until coming to a rest, at which point it can be mined again.
+
+Should players manage to completely mine the boulder, it will fall into a lava vortex at the northern end of the mine, and all players will earn an additional 100 points.
+
+On a successful mining attempt, the boulder grants [[Mining]] [[experience]], reward points for [[Petrified Pete's Ore Shop]], and either one ore fragment or just the [[game message]] {{Mes|You chip off a part of the boulder.}} The chance to receive an ore fragment increases as the boulder becomes smaller, increasing the number of points and experience obtained. If there is no available inventory space when an ore fragment is rolled, only 1 point and 5 experience will be awarded.
+
+While mining the boulder, players may also obtain [[calcite]], [[pyrophosphite]], [[numulite]], [[unidentified fossils]], or the [[rock golem]] pet.
+
+{| class="wikitable align-center-2"
+!Size
+!Fragment<br>chance
+|-
+|Giant (attached)
+|class="table-bg-orange" | 1/20
+|-
+|Giant (unattached)
+|class="table-bg-yellow" | 1/12
+|-
+|Large
+|class="table-bg-yellow" |1/8
+|-
+|Medium
+|class="table-bg-green" |1/5
+|-
+|Small
+|class="table-bg-green" | 1/3
+|}
+
+{| class="wikitable align-left-2" style="text-align:center;"
+!colspan=2|Ore fragment
+!Mining level<br/>to obtain
+!Points
+!Experience
+|-
+|{{plinkp|Nothing|pic=Bank filler}}
+|"Part of the boulder"
+|50
+|1
+|5
+|-
+|{{plinkt|Iron ore fragment}}
+|50
+|15
+|10
+|-
+|{{plinkt|Silver ore fragment}}
+|50
+|20
+|20
+|-
+|{{plinkt|Coal fragment}}
+|50
+|25
+|30
+|-
+|{{plinkt|Gold ore fragment}}
+|50
+|34
+|40
+|-
+|{{plinkt|Mithril ore fragment}}
+|55
+|44
+|60
+|-
+|{{plinkt|Adamantite ore fragment}}
+|70
+|55
+|100
+|-
+|{{plinkt|Runite ore fragment}}
+|85
+|70
+|150
+|}
+
+When an ore fragment is rolled, the likelihood of obtaining each fragment type varies with Mining level:
+{{Skilling success chart|label=Volcanic Mine ore fragments|xlabel=Mining level|cascade=yes|showbefore=no
+|label1=Runite ore fragment|low1=-10|high1=80|req1=85|color1=steelblue|image1=Runite ore fragment.png
+|label2=Adamantite ore fragment|low2=-90|high2=90|req2=70|color2=seagreen|image2=Adamantite ore fragment.png
+|label3=Mithril ore fragment|low3=-75|high3=150|req3=55|color3=slateblue|image3=Mithril ore fragment.png
+|label4=Gold ore fragment|low4=-40|high4=160|req4=50|color4=goldenrod|image4=Gold ore fragment.png
+|label5=Coal fragment|low5=-20|high5=170|req5=50|color5=black|image5=Coal fragment.png
+|label6=Silver ore fragment|low6=0|high6=185|req6=50|color6=silver|image6=Silver ore fragment.png
+|label7=Iron ore fragment|low7=0|high7=510|req7=50|color7=maroon|image7=Iron ore fragment.png <!-- default roll when all other rolls fail -->
+}}
+
+===Navigating the mine===
+Upon entering the lower level of the mine, [[lava beast]]s will begin to appear and attack players. Pray [[Protect from Missiles]] to reduce their max hit to 1.
+
+To move around the lower level, players must harden the lava by pouring water on it from the heat-proof vessel. This canteen has 35 uses per game, or 70 if the player has unlocked the larger capacity for 10,000 points. Water can only be thrown while the player is facing north, east, south, or west.
+
+The vessel can be activated in three ways:
+*'''Throw-water''' is the default left-click option which will throw water in whichever direction the player is facing.
+*'''Throw-water direction''' will open a dialogue box to throw water in a selected direction.
+*Water can be thrown in front of the player or in a specified direction via the vessel's right-click menu while it is equipped in the weapon slot.
+
+Lava hardened by the vessel will melt away after 90 seconds. It will turn orange when it is 45 seconds away from melting and bright white when it is 10 ticks (6 seconds) away from melting. If a player remains on the hardened lava when it melts, they will fall into the lava resulting in large damage taken (max hit of 55 or more) and moving downstream.
+
+===Mine stability===
+[[File:Volcanic Mine gas vent.png|thumb|left|206x206px|One of the gas vents in the mine]]
+[[File:Volcanic Mine map.png|thumb|270px|A map of the mine, displaying important locations the player should be familiar with.]]
+Throughout the duration of the minigame, volcanic gas will flow into the mine through three [[volcanic chamber]]s. Players can [[Blocked volcanic chamber|block]] the gas chambers with a [[large rock]] to increase gas pressure, or remove the large rock to decrease gas pressure. The pressure of each chamber should be kept around 40-60%, or else the mine stability will start to decrease.
+
+The gas levels present within the mine affect the mine stability. As mine stability drops, meteorites and earthquakes will occur more frequently. If mine stability reaches 0%, the volcano will erupt, instantly killing any players in the mine.
+
+Earthquakes occur more often the more players are in the mine. The beginning of an earthquake is indicated by the screen shaking and the message {{mes|A sudden earthquake strikes the cavern!}}, and stalactites will start falling from the ceiling which will damage any players they land on for upwards of 25 damage. They fall rapidly, and although they can be dodged, it is not generally possible to react to them.
+
+Waves of meteorites occur at random and deal similar damage to stalactites, but they also deal damage in a 3x3 radius around where they land. However, they also move slowly in the air, giving ample opportunity to dodge them before they land. Players should be aware of the risk of getting stacked out by a combination of meteorites and stalactites, as it is possible to take upwards of 60-70 damage in quick succession.
+
+[[File:Volcanic Mine gas chamber.png|thumb|left|208x208px|The gas chamber, blocked by a large rock.]]
+Players must check the volcanic vents to determine how much volcanic gas is flowing into the mine. Once a vent is investigated, the gas pressure of the corresponding gas chamber will be revealed to all players on the overlay at the bottom right of the screen. After 5 minutes have passed, the mine will shift. This randomizes the pressure of each gas chamber and players will need to investigate the vents again to reveal the gas pressure of each chamber.
+
+Notably, there are two sets of vents for each chamber, with one set on the downstream and upstream sides of the lava channels. The gas chambers are marked on the minigame overlay as A, B, and C.
+
+===Gas holes===
+There are several gas holes scattered throughout the volcanic mine. Players can "feel" them, upon which they are shot to the other side of the lava channel. Although this causes a small amount of damage, using the gas holes can be useful as they provide a shortcut for players low on water.
+
+===Eruption===
+[[File:Volcano collapsing in.png|thumb|250px|The mine collapsing in due to the mine's stability being too low.]]
+At the end of the 10 minute timer, or if the mine stability reaches 0%, the volcano will erupt and instantly kill anyone who remains inside the mine. Thus, it is recommended to run for the exit when there are ~40 seconds remaining. Players are unable to mine the boulder or fix chambers with less than 30 seconds remaining, so players should run to the exit then at the latest. Additionally, at 30 seconds left on the timer, mine stability will instantly drop to 5% and stop decreasing regardless of the status of the vents, meaning that the mine will not collapse until the timer hits 0 seconds.
+
+Should the player die, [[Petrified Pete]] will collect the player's lost items and return them for a fee of 150 [[numulite]]. If the player lost numulite when they died, Pete can use them to pay for the fee. Like other item retrieval services such as those at [[Zulrah]] and [[Vorkath]], Pete will lose all items he was holding for the player if they die '''anywhere''' before retrieving them.
+
+==Strategy==
+"Fixing" refers to blocking or unblocking a chamber so that the pressure goes closer to 50%. For example, if the pressure is at 30% and the chamber is unblocked (pressure going down), the player should block the chamber in order to fix it.
+
+"Capping" refers to blocking and unblocking a chamber for points. Each action gives 50 points, and the point limit for capping is 300 per player. Players who are doing A or B/C roles should do this at the start of a game, other players can do this in between the 4th and the last boulder, or in the end of the game.
+
+If the percentage is dropping too low (below ~30%), block the chamber. If it's rising too high (above ~70%), unblock.
+
+'''Tip:''' Regardless of strategy, mining the boulder at the final stage is a large portion of a player's points. The boulder will degrade much faster if not everyone who entered the game is mining it — therefore you should ensure everyone is mining it at the same time. If someone falls into the lava while mining it, make a path to the north-east platform so they can quickly return.
+
+As the mine scales to the number of players, it negatively affects the rest of the team if a player dies, disconnects, or logs out. It is considered good etiquette to only start a game if you are confident you can finish it and to inform others in advance when you are leaving so that reassigning roles or finding replacements is easier.
+
+If using a [[dragon pickaxe]] special attack, it is the most effective at the start of the second and final part. It has no effect past 99 Mining.
+
+<tabber>
+|-|
+3 players =
+In teams consisting of three players, each player has a dedicated role. With very well coordinated teamplay, the team may finish the last boulder in time; however, in most cases, the players need to run to the exit before the last boulder has been finished.
+
+===A===
+#Start at the western entrance.
+#Go to the A chamber to the west, cap it once, and check the southern A vent. 
+#Cap A chamber until you reach 250 or 300 points, leave it fixed, and head to the main boulder.
+#At start of the third boulder, fix A again if needed and head back to the main boulder.
+#After the third boulder has been mined, run north and use the gas hole to go to the eastern side of the central channel.
+#Continue mining the main boulder until the end of the game.
+
+===B check, C fix===
+#Start at the eastern entrance.
+#Check the southern B vent at the start, then mine the main boulder.
+#Once the player with the B/C role has arrived to the boulder, head a little bit north and mine the boulder next to that player.
+#At the five-minute mark, after C has been re-checked after the reset, fix C to the east if needed.
+#Continue mining the main boulder until the end of the game.
+
+===B fix, B/C check (B/C in short)===
+#Start at the eastern entrance.
+#Go north to the B chamber, cap it until you reach 250 or 300 points, and leave it fixed.
+#Head south and mine the main boulder.
+#At the third boulder and at 5:20 mark, run north to check the C vent followed by the B vent.
+#Head back to the boulder, fix B on the way back if needed.
+#Continue mining the main boulder until the end of the game.
+
+|-|
+4-5 players =
+In teams consisting of 4 or 5 players, four dedicated roles are needed. This strategy is also viable with teams consisting of up to seven people; however, having more than five is not optimal due to the decrease in experience rates and thus not recommended. Should the team have a fifth player, that player only needs to mine the boulder and cap the B chamber for extra points.
+
+With sufficiently coordinated teamplay, the team should rarely have issues finishing the last boulder in time, and usually have spare time for capping the B chamber in the end.
+
+===A===
+#Start at the western entrance.
+#Go to the A chamber to the west, cap it once, and check the southern A vent.
+#Cap A chamber until you reach 250 or 300 points, leave it fixed, and head to the main boulder.
+#At start of the third main boulder, fix A again if needed and head back to the main boulder.
+#After the third boulder has been mined, run north and use the gas hole to go to the eastern side of the central channel.
+#Continue mining the boulder until the end of the game.
+
+===B check===
+#Start at the western entrance.
+#Check the southern B vent at the start and mine the main boulder.
+#After the third boulder has been mined, run north and use the gas hole to go to the eastern side of the central channel.
+#Continue mining the main boulder until the end of the game.
+
+===C fix===
+#Start at the eastern entrance.
+#Mine the main boulder normally until the five-minute mark.
+#After C has been re-checked after the reset, fix C to the east if needed.
+#If C doesn't need to be fixed, fix B at the fourth boulder if needed.
+#Continue mining the main boulder until the end of the game.
+
+===B fix, B/C check (B/C in short)===
+#Start at the eastern entrance.
+#Go north to the B chamber, cap it until you reach 250 or 300 points, and leave it fixed.
+#Head south and mine the main boulder.
+#At the third boulder and at 5:20 mark, run north to check the C vent followed by the B vent.
+#Head back to the boulder, fix B on the way back if needed.
+#Continue mining the main boulder until the end of the game.
+
+|-|
+Solo (Capping)=
+Players can earn points quickly by capping one of the vents and then leaving without mining the boulder. This is useful for those who don't want to find a team. A single run takes about 1 minute and 47 seconds and gives 406 points,{{efn|It is possible though less convenient to go out of your way to toss water two more times, resulting in 408 points.}} so players can earn around 13,600 points per hour using this method, as well as 45,000-50,000 Mining exp per hour, depending on level.
+
+#Enter via the east staircase.
+#Run north to Gas Chamber B and take the large rock nearby.
+#Continue north, running on the east side of the pathway, by creating lava bridges using the water container. First check the northern Vent B, then backtrack and continue east to check the northern Vent C.
+#Afterwards, go back to Gas Chamber B, take another rock, then block and unblock the chamber repeatedly until at 406 points.
+#Leave via the exit.
+
+Players with level 90 [[Agility]] or higher using the recommended solo equipment don't need to bring stamina potions for this method as long as they walk instead of running from the entrance to the staircase at the start of the game. This loses no time since there is a 30 second wait before the game begins.
+
+(Just blocking and unblocking will net you 300 points per run and does NOT require stamina potions. It is around 10% less xp and points per hour than the 406 method, but may still be preferred by players with limited access to stamina potions.)
+
+{{Notelist}}
+
+|-|
+Solo (Fixing)=
+Alternatively, if not using the "capping" strategy, the player has to check and fix two vents and chambers, namely B and A, fixing them if needed. This requires a few more [[stamina potion]]s since the player will be running around a lot, and the upgraded [[canteen]] is recommended.
+
+===B/A check, A/B fix===
+#Start at the western entrance.
+#Check the southern B vent.
+#Go west and then north along the path to the A vent. Fix A if needed.
+#If B needs fixing, retrace the path, run north from the B vent and use the gas hole to go to the eastern side of the central channel. Fix B, use the gas hole again to get back to the western side, and follow the path back to the boulder.
+#Mine until the five-minute mark, at which point recheck the vents, fix if needed, and continue mining the boulder to the end of the game.
+
+===B/C check, B/C fix===
+#Start at the eastern entrance.
+#Check the northern B vent.
+#Go east and check the northern C vent.
+#Retrace steps and head south, fixing B and/or C as needed.
+#Head south and mine rock until position 2 is complete and it begins to move to the third position.
+#Build a five tile bridge on the east side of the rock by going 1 tile west, red clicking the exit staircase, and 5 tiles north. This leaves 1 empty tile to the north.
+#Mine on your bridge until the timer hits 5:20, at which point place the missing tile north, recheck the vents, fix if needed, and continue mining the boulder to the end of the game.
+</tabber>
+===Inventory and equipment===
+A good equipment setup consists of the full [[prospector kit]] for the 2.5% extra Mining XP, whilst maximizing prayer bonus for [[Protect from Missiles]].
+<tabber>
+Group= 
+{{Recommended equipment
+| style = Group
+| head1 = {{plink|Prospector helmet}}
+| head2 = {{plink|Sunfire fanatic helm}}
+| head3 = {{plink|Mitre|pic=Zamorak mitre}}
+| head4 = {{plink|Proselyte sallet}}
+| neck1 = {{plink|Dragonbone necklace}} / {{plink|Bonecrusher necklace}}
+| neck2 = {{plink|Stole|pic=Saradomin stole}}
+| neck3 = {{plink|Holy symbol}} / {{plink|Unholy symbol}}
+| neck4 = {{plink|Amulet of fury}}
+| neck5 = {{plink|Amulet of glory}}
+| cape1 = {{plink|Max cape}}
+| cape2 = {{plink|Hitpoints cape(t)}} > {{plink|Hitpoints cape}}
+| cape3 = {{plink|Soul cape}}
+| cape4 = {{plink|Ardougne cloak 4}}
+| cape5 = {{plink|Ardougne cloak 3}}
+| body1 = {{plink|Prospector jacket}} / {{plink|Varrock armour 4}}
+| body2 = {{plink|Sunfire fanatic cuirass}}
+| body3 = {{plink|Proselyte hauberk}}
+| body4 = {{plink|Monk's robe top}}
+| legs1 = {{plink|Prospector legs}}
+| legs2 = {{plink|Sunfire fanatic chausses}}
+| legs3 = {{plink|Proselyte cuisse}} / {{plink|Proselyte tasset}}
+| legs4 = {{plink|Monk's robe}}
+| weapon1 = {{plink|Crozier|pic=Ancient crozier}}{{efn|name=ancient|The ancient variant weighs less than the others, at 0.005kg instead of 2kg}} > {{plink|Void knight mace}}
+| weapon2 = {{plinkp|Ivandis flail}}{{plinkp|Blisterwood flail}}[[Ivandis flail|Silver flail]] > {{plink|Wolfbane}}
+| weapon3 = {{plink|Silver sickle (b)}} /{{plinkp|Dragon mace}}[[Mace]]s / {{plink|Rolling pin}}
+| weapon4 = {{plink|Keris}} > {{plink|Blessed axe}}
+| weapon5 = {{plink|Hunter's spear}}{{efn|name=hunter|While the hunter's spear only gives +1 prayer, it also weighs nothing}}
+| shield1 = {{plink|Falador shield 4}} / [[Falador shield 3|3]]
+| shield2 = {{plink|Elysian spirit shield}}
+| shield3 = {{plink|God book|pic=Book of balance}} / {{plink|Broodoo shield|pic=Broodoo shield (combat)}}
+| shield4 = {{plink|Damaged book|pic=Damaged book (Ancient)}}
+| ammo1 = {{plink|Ghommal's lucky penny}}
+| ammo2 = {{plink|Rada's blessing 4}}
+| ammo3 = {{plink|God blessing|pic=Peaceful blessing}} /</br>{{plink|Rada's blessing 3}} / [[Rada's blessing 2|2]]
+| hands1 = {{plink|Regen bracelet}}
+| hands2 = {{plink|Holy wraps}}
+| hands3 = {{plink|Tormented bracelet}}
+| hands4 = {{plink|Blessed vambraces|pic=Ancient bracers}} / {{plink|White gloves}}
+| feet1 = {{plink|Prospector boots}}
+| feet2 = {{plink|Devout boots}}
+| feet3 = {{plink|Holy sandals}}
+| feet4 = {{plink|Guardian boots}}
+| ring1 = {{plink|Celestial ring}} / {{plink|Celestial signet|txt=Celestial signet (if using crystal pickaxe)}}{{efn|name=celestial|The celestial ring and signet do not need to be charged, as that effect does not work in the Volcanic mine.}}
+| ring2 = {{plink|Ring of the gods (i)}}
+| ring3 = {{plink|Ring of suffering (i)}}
+| ring4 = {{plink|Ring of shadows}}
+| ring5 = {{plink|Explorer's ring 4}} / [[Explorer's ring 3|3]] / [[Explorer's ring 2|2]] / [[Explorer's ring 1|1]]
+}}
+|-|
+Solo=
+{{Recommended equipment
+| style = Solo
+| head1 = {{plink|Graceful hood}}
+| head2 = {{plink|Sunfire fanatic helm}}
+| head3 = {{plink|Mitre|pic=Zamorak mitre}}
+| head4 = {{plink|Proselyte sallet}}
+| head5 = {{plink|Prospector helmet}}
+| neck1 = {{plink|Dragonbone necklace}} / {{plink|Bonecrusher necklace}}
+| neck2 = {{plink|Stole|pic=Saradomin stole}}
+| neck3 = {{plink|Holy symbol}} / {{plink|Unholy symbol}}
+| neck4 = {{plink|Amulet of fury}}
+| neck5 = {{plink|Amulet of glory}}
+| cape1 = {{plink|Max cape}}
+| cape2 = {{plink|Hitpoints cape(t)}}
+| cape3 = {{plink|Graceful cape}}
+| cape4 = {{plink|Soul cape}}
+| cape5 = {{plink|Ardougne cloak 4}} / {{plink|Ardougne cloak 3}}
+| body1 = {{plink|Graceful top}}
+| body2 = {{plink|Prospector jacket}} / {{plink|Varrock armour 4}}
+| body3 = {{plink|Sunfire fanatic cuirass}}
+| body4 = {{plink|Proselyte hauberk}}
+| body5 = {{plink|Monk's robe top}}
+| legs1 = {{plink|Graceful legs}}
+| legs2 = {{plink|Prospector legs}}
+| legs3 = {{plink|Sunfire fanatic chausses}}
+| legs4 = {{plink|Proselyte cuisse}} / {{plink|Proselyte tasset}}
+| legs5 = {{plink|Monk's robe}}
+| weapon1 = {{plink|Crozier|pic=Ancient crozier}}{{efn|name=ancient|The ancient variant weighs less than the others, at 0.005kg instead of 2kg}} > {{plink|Void knight mace}}
+| weapon2 = {{plinkp|Ivandis flail}}{{plinkp|Blisterwood flail}}[[Ivandis flail|Silver flail]] > {{plink|Wolfbane}}
+| weapon3 = {{plink|Silver sickle (b)}} /{{plinkp|Dragon mace}}[[Mace]]s / {{plink|Rolling pin}}
+| weapon4 = {{plink|Keris}} > {{plink|Blessed axe}}
+| weapon5 = {{plink|Hunter's spear}}{{efn|name=hunter|While the hunter's spear only gives +1 prayer, it also weighs nothing}}
+| shield1 = {{plink|Falador shield 4}} / [[Falador shield 3|3]]
+| shield2 = {{plink|Elysian spirit shield}}
+| shield3 = {{plink|God book|pic=Book of balance}} / {{plink|Broodoo shield|pic=Broodoo shield (combat)}}
+| shield4 = {{plink|Damaged book|pic=Damaged book (Ancient)}}
+| ammo1 = {{plink|Ghommal's lucky penny}}
+| ammo2 = {{plink|Rada's blessing 4}}
+| ammo3 = {{plink|God blessing|pic=Peaceful blessing}} /</br>{{plink|Rada's blessing 3}} / [[Rada's blessing 2|2]]
+| hands1 = {{plink|Graceful gloves}}
+| hands2 = {{plink|Regen bracelet}}
+| hands3 = {{plink|Holy wraps}}
+| hands4 = {{plink|Tormented bracelet}}
+| hands5 = {{plink|Blessed vambraces|pic=Ancient bracers}} / {{plink|White gloves}}
+| feet1 = {{plink|Graceful boots}}
+| feet2 = {{plink|Prospector boots}}
+| feet3 = {{plink|Devout boots}}
+| feet4 = {{plink|Holy sandals}}
+| feet5 = {{plink|Guardian boots}}
+| ring1 = {{plink|Celestial ring}} / {{plink|Celestial signet|txt=Celestial signet (if using crystal pickaxe)}}{{efn|name=celestial|The celestial ring and signet do not need to be charged, as that effect does not work in the Volcanic mine.}}
+| ring2 = {{plink|Ring of the gods (i)}}
+| ring3 = {{plink|Ring of suffering (i)}}
+| ring4 = {{plink|Ring of shadows}}
+| ring5 = {{plink|Explorer's ring 4}} / [[Explorer's ring 3|3]] / [[Explorer's ring 2|2]] / [[Explorer's ring 1|1]]
+}}
+</tabber>
+{{notelist}}
+Your inventory per game should consist of the following:
+{{Inventory|align=right
+|Monkfish|Monkfish|Monkfish|Monkfish
+|Monkfish|Monkfish|Monkfish|Monkfish
+|Monkfish|Monkfish|Monkfish|Monkfish
+| | | |
+| | | |
+| | |Prayer potion(4)|Crystal pickaxe
+|Stamina potion(4)|Numulite|Teleport to house (tablet)|Volcanic mine teleport
+}}
+*12-16 pieces of [[food]] ([[monkfish]] or better recommended)
+*1 [[prayer potion]] (not needed if the player has 91+ [[Prayer]] and 30+ prayer bonus)
+*A [[pickaxe]] 
+*[[Stamina potion]] (if solo)
+*[[Numulite]] (not needed if the player has permanent access)
+*[[Desert amulet 4]] or [[Teleport to house tablet]]s/[[Construct. cape|Construction cape]]  (if the player has an [[ornate rejuvenation pool]] in their POH)
+*[[Volcanic mine teleport]]s
+
+==Rewards==
+{{Main|Petrified Pete's Ore Shop}}
+
+Should the player leave the mine alive '''via the rope exit''', they will gain participation points based on their performance in the minigame. Ore fragments obtained will automatically be given to [[Petrified Pete]]. In return, he will grant the player a chunk of [[Mining]] experience and reward points that can be spent at his [[Petrified Pete's Ore Shop|Ore Shop]]. [[Calcite]], [[pyrophosphite]], [[Fossil Island fossil|fossils]], and [[numulite]] earned from mining the rock will be kept. At the end of each game, Pete grants the player 3.8 Mining experience for each point earned (3.895 with the [[prospector kit]] bonus). Including the experience earned during the game, approximately 5.5 Mining experience is earned per point. Players who die or teleport out will have their fragments disintegrate into nothing and will not receive any points or bonus experience.
+
+The experience rates scale per level. At 50 Mining, the expected maximum is approximately 40,000 experience per hour (around 7200 points) and at 99 Mining, players can expect to get upwards of 85,000–95,000 experience per hour (around 15,400–17,200 points) with well-coordinated gameplay. This scaling is not entirely linear, as it is affected by the quality of the ore fragments mined, with the highest being runite unlocked at level 85.
+
+{| class="wikitable"
+!{{SCP|Mining}} Level
+!{{plinkp|Rune pickaxe}} XP/h
+!{{plinkp|Dragon pickaxe}} XP/h
+!{{plinkp|Crystal pickaxe}} XP/h
+|-
+|70
+|64,200
+|68,000
+|{{NA}}
+|-
+|75
+|65,200
+|69,000
+|75,000
+|-
+|80
+|68,000
+|72,000
+|81,000
+|-
+|85
+|71,800
+|76,000
+|86,000
+|-
+|90
+|74,700
+|79,000
+|90,000
+|-
+|95
+|76,500
+|81,000
+|91,000
+|-
+|99
+|79,300
+|84,000
+|94,000
+|}
+
+The maximum amount of points that the player can have is {{formatexpr|2^21-1}}. A warning message will be given when nearing the points cap. [[Runite ore]] typically gives the most value per point and each point has a maximum value of {{Coins|{{Max|{{GEP|Iron ore}}/30|{{GEP|Silver ore}}/55|{{GEP|Coal}}/60|{{GEP|Gold ore}}/150|{{GEP|Mithril ore}}/150|{{GEP|Adamantite ore}}/300|{{GEP|Runite ore}}/855|{{GEP|Volcanic ash}}/40|{{GEP|Calcite}}/70|{{GEP|Pyrophosphite}}/70}}}} at current GE prices. [[Volcanic ash]] is also somewhat valuable and useful for [[Ironman Mode|Ironmen]].
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 8 May 2024
+|update = Project Rebalance: Skilling & Poll 81 MTA Changes
+|change = 
+* Solo runs now have reduced variants on vent destabilisation.
+* The [[prospector kit]] has been added to the [[Petrified Pete's Ore Shop]].
+* The [[kudos]] and [[unidentified small fossil]] reward claim requirements to enter Volcanic Mine have been removed.
+}}
+{{Subject changes
+|date = 21 June 2023
+|update = More Poll 79 Changes
+|poll = Old School Content Poll 79: Quality of Life
+|change = Players can now pay [[Petrified Pete]] 3,000 numulites to permanently access the mine uninterrupted.
+}}
+{{Subject changes
+|date = 1 March 2023
+|update = Theatre of Blood: Entry Mode Improvements
+|poll = New Skill: Community Consultation and Poll 78
+|change = There is now a [[Fossil Storage]] crate at the Volcanic Mine bank.
+}}
+{{Subject changes
+|date = 14 October 2020
+|update = Volcanic Mine and Ava's Devices Changes
+|poll = Old School Content Poll 73: The :Joy: of Polls
+|change = 
+* The maximum amount of points that can be stored has been increased from 65,535 to 2,097,151.
+* A countdown timer has been added to the HUD in the upper level of the volcano to inform players when a game starts.
+}}
+{{Subject changes
+|date = 19 April 2018
+|update = Tale of the Righteous and Kourend Favour
+|poll = Old School Content Poll 58: More QoL and a Quest
+|change = The requirement to enter the Volcanic mine has been lowered from 180 to 150 [[Kudos]], provided the player has built the [[Museum Camp]] and claimed the rewards for doing so.
+}}
+{{Subject changes
+|date = 28 September 2017
+|update = Volcanic Mine Tweaks & Make All Preview
+|change = 
+* If the Volcanic Mine is particularly stable, the amount of meteorites and earthquakes will now be much lower.
+* Players are now able to unlock the upgraded version of the [[Fertile Soil]] spell on the lunar spellbook for the cost of 40,000 points from the Volcanic Mine.
+* Players can now purchase a heat-proof vessel [[Large water container|container]] capacity upgrade for 10,000 points from Petrified Pete.
+* Fragments are now given more in the earlier stages within the Volcanic mine to prevent players from leeching until the final stage.
+* The chance of obtaining a [[fossil]] while mining the boulders found within the Volcanic Mine has been increased.
+* Mining a boulder to the whirlpool in the volcanic mine will now award all players with an additional 100 points.
+* The experience in the Volcanic Mine has been increased by 10%.
+* The Volcanic Mine's shop has had many of its items reduced by ~30%.
+}}
+{{Subject changes footer}}
+
+{{Activities}}
+{{Fossil Island}}
+[[Category:Volcanic Mine| ]]

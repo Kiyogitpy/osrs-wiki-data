@@ -1,0 +1,74 @@
+{{Infobox Scenery
+|version1 = Active
+|version2 = Inactive
+|name = Daeyalt Essence
+|image1 = [[File:Daeyalt Essence (rock, active).png|200px]]
+|image2 = [[File:Daeyalt Essence (rock, inactive).png|200px]]
+|release = [[4 June]] [[2020]]
+|update = Darkmeyer
+|members = Yes
+|quest = Sins of the Father
+|location = [[Daeyalt essence mine]]
+|options1 = Mine
+|options2 = None
+|examine = It gives off a strange magical power.
+|map = No
+|id1 = 39095
+|id2 = 39094
+}}
+'''Daeyalt Essence''' is a rock from which [[Daeyalt shard|Daeyalt shards]] can be [[Mining|mined]]. There are three rocks in the [[Daeyalt essence mine]] with only one active at a time. The active rock switches every 55.2-66 seconds. Inactive rocks cannot be mined.
+
+==Locations==
+{{ObjectTableHead}}
+{{ObjectLocLine
+|name = Daeyalt Essence
+|location = [[Daeyalt essence mine]]
+|members = Yes
+|mapID = 10038
+|3674,9765|3687,9755|3671,9750
+|mtype = pin
+|leagueRegion = Morytania
+}}
+{{ObjectTableBottom}}
+
+==Mining info==
+{{Mining info
+|name = Daeyalt Essence
+|level = 60
+|xp = 5
+|tool = [[Pickaxe]]
+|time = NA
+}}
+
+===Pre roll drops===
+A gem table rolls before the main drop table.{{CiteTwitter|author=Mod Ash|url=https://twitter.com/JagexAsh/status/1227166090603778048|date=11 February 2020|archiveurl=https://reldo.runescape.wiki/i/106144|archivedate=27 November 2020|quote=It adds a gem roll before each ore roll, and if you receive a gem you don't get the ore roll.}} There's a chance to receive nothing here so that players can receive no items from a rock even if they are guaranteed to receive an ore in the main drop table.{{CiteTwitter|author=Mod Ash|url=https://twitter.com/JagexAsh/status/1280254444513435648|date=6 July 2020|archiveurl=https://reldo.runescape.wiki/i/99458|archivedate=27 November 2020|quote=Yes, [the mining gem table has] got [...] chance of giving no gem.}} The table gets more likely to be rolled if the player has a [[glory amulet]] equipped: the probability grows from 1/256 to 1/86.{{CiteTwitter|author=Mod Ash|url=https://twitter.com/JagexAsh/status/830809149210521601|date=7 Feb 2017|archiveurl=https://reldo.runescape.wiki/i/98499|archivedate=18 Jun 2019|quote=[the actual increase when wearing the Amulet of Glory while mining is] 1/86 rather than 1/256 for a gem.}}
+
+{{DropsTableHead}}
+{{DropsLineSkill|name=Nothing|quantity=1|rarity=70/32768|altrarity=70/11008|raritynotes=<ref group="d" name="row">The drop rate is increased while wearing a charged [[amulet of glory]].</ref>|skill=Mining}}
+{{DropsLineSkill|name=Uncut sapphire|quantity=1|rarity=32/32768|altrarity=32/11008|raritynotes=<ref group="d" name="row" />}}
+{{DropsLineSkill|name=Uncut emerald|quantity=1|rarity=16/32768|altrarity=16/11008|raritynotes=<ref group="d" name="row" />}}
+{{DropsLineSkill|name=Uncut ruby|quantity=1|rarity=8/32768|altrarity=8/11008|raritynotes=<ref group="d" name="row" />}}
+{{DropsLineSkill|name=Uncut diamond|quantity=1|rarity=2/32768|altrarity=2/11008|raritynotes=<ref group="d" name="row" />}}
+{{DropsTableBottom}}
+{{Reflist|group=d}}
+
+===Main drops===
+{{DropsTableHead}}
+{{DropsLineSkill|name=Daeyalt shard|quantity=2-3|rarity=Always|skill=Mining}}
+{{DropsTableBottom}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 15 March 2023
+|update = The Last of Poll 78
+|poll= New Skill: Community Consultation and Poll 78
+|change = The "Prospect" option has been removed.
+}}
+{{Subject changes footer}}
+
+==References==
+{{Reflist}}
+
+{{Mining}}
+[[Category:Needs skilling success chart]]

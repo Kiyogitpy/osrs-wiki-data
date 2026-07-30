@@ -1,0 +1,106 @@
+{{External|rs}}
+{{Infobox Item
+|name = Nettle tea
+|image = [[File:Nettle tea.png]]
+|release = [[15 February]] [[2005]]
+|update = Ghosts Ahoy and Slayer Update
+|members = Yes
+|quest = [[Ghosts Ahoy]]
+|tradeable = No
+|equipable = No
+|stackable = No
+|noteable = No
+|edible = Yes
+|options = Drink, Empty, Drop
+|examine = It's a bowl of nettle tea.
+|value = 4
+|weight = 0.907
+|id = 4239
+}}
+[[File:Nettle tea detail.png|left|120px]]
+'''Nettle tea''' is a hot drink that can be obtained by cooking [[nettle-water]] on a [[fire]] or [[cooking range]], requiring level 20 [[Cooking]] and granting 52 experience when successful. Players may accidentally let the water boil over, returning an empty bowl; the [[burn rate|rate]] of success while making these will increase as players reach higher Cooking levels. It will stop boiling over entirely at [[Cooking]] level 54 on both ranges and fires.
+
+Drinking the tea heals 3 [[hitpoints]]. If you are not at full health, the tea will also refresh some run [[energy]] (5%), but if you are already at full hitpoints, run energy will not be restored. This item is used during the [[Ghosts Ahoy]] [[quest]], as well as the [[Miniquests|miniquest]] [[Skippy and the Mogres]]. This item also can be used to bribe [[Panning guide]] to unlock panning instead of [[Cup of tea]].
+
+This particular kind of tea '''cannot''' be added to a [[tea flask]].
+
+==Custom teas==
+A [[bucket of milk]] may be added to the finished tea to create [[milky nettle tea]], and both versions of the tea can be added to an empty cup to create a [[Cup of tea (nettle)|cup of tea]] or a [[Cup of tea (milky nettle)|cup of milky tea]]. None of these variants change the effects of the drink, and they '''cannot''' be added to a [[tea flask]].
+==How to make nettle tea==
+You will need [[nettles]] and a [[bowl of water]]. To pick nettles you will need some kind of [[gloves]].
+
+#Fill a [[bowl]] with [[water]].
+#Put some picked [[nettles]] into the bowl of water.
+#Boil the [[nettle-water]] by using it with a fire or range.
+#Optional: Use the bowl of nettle-water with an [[empty cup]].
+#Optional: Lastly add a [[bucket of milk]] to create a milky [[Milky nettle tea|bowl]]/[[Cup of milky tea|cup]] of tea.
+
+==Creation==
+===Facility===
+<tabber>
+Cooking range=
+{{Recipe
+|skill1 = Cooking
+|skill1lvl = 20
+|skill1boostable = Yes
+|skill1exp = 52
+|members = Yes
+|ticks = 
+|facilities = Cooking range
+|mat1 = Nettle-water
+|mat1cost = No
+|output1 = Nettle tea
+|output1cost = No
+}}
+|-|
+Fire=
+{{Recipe
+|skill1 = Cooking
+|skill1lvl = 20
+|skill1boostable = Yes
+|skill1exp = 52
+|members = Yes
+|ticks = 
+|facilities = Fire
+|mat1 = Nettle-water
+|mat1cost = No
+|output1 = Nettle tea
+|output1cost = No
+}}
+</tabber>
+
+===Cooking chance===
+{{Skilling success chart|label=Nettle tea cooking chance|xlabel=Cooking level
+|label1=Fire or Range|low1=78|high1=412|req1=20|color1=gray|image1=Nettle tea.png
+|label2=Hosidius +5%|low2=90|high2=424|req2=20|color2=red|image2=Nettle tea.png
+|label3=Hosidius +10%|low3=103|high3=437|req3=79|color3=blue|image3=Nettle tea.png
+}}
+
+==Products==
+{{Uses material list|Nettle tea}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 30 January 2006
+|update = Runesquares, Harpie Bugs and new potato recipes!
+|change = The item was graphically updated.
+}}
+{{Subject changes footer}}
+
+===Gallery (historical)===
+{|style="text-align: center" cellpadding="15"
+|[[File:Nettle tea detail (historical).png|center|300x150px]]
+|[[File:Nettle tea detail.png|center|300x150px]]
+|-
+|[[File:Nettle tea (historical).png|center]]
+|[[File:Nettle tea.png|center]]
+|-
+|15 February 2005 ⁠–<br/>30 January 2006
+|30 January 2006 ⁠–<br/>present
+|}
+
+{{Tea}}
+{{Ghosts Ahoy}}
+{{Bowls}}
+[[Category:Drinks]]

@@ -1,0 +1,46 @@
+{{External|rs}}
+{{Infobox Scenery
+|version1 = Cross
+|version2 = Jump
+|name = Gap
+|image1 = [[File:Agility Pyramid (6).png]]
+|image2 = [[File:Agility Pyramid (7).png]]
+|release = [[16 January]] [[2006]]
+|update = Agility Pyramid
+|members = Yes
+|location = [[Agility Pyramid]]
+|options1 = Cross
+|options2 = Jump
+|examine = A gap.
+|map1 = {{Map|3360,2849|3370,2831,icon:greyPin,desc:{{FloorNumber|uk=1}}|3356,2837|plane=2|mapID=-1|mtype=pin|group=1}}
+|map2 = {{Map|3356,2847|3370,2841,icon:greyPin,desc:{{FloorNumber|uk=3}}|3364,2833|plane=2|mapID=-1|mtype=pin|group=2}}
+|id1 = 10861,10882,10884
+|id2 = 10859
+}}
+The '''gap''' is an [[Agility]] obstacle found within the [[Agility Pyramid]]. An Agility level of 30 is required to pass the obstacle, which will then grant the player Agility experience. Failing the obstacle will send the player to a lower level.
+
+==Agility info==
+{{Agility info
+|version1 = Cross
+|version2 = Jump
+|name1 = Gap (Cross)
+|name2 = Gap (Jump)
+|level = 30
+|xp1 = 56.4
+|xp2 = 22
+|course = [[Agility Pyramid]]
+|type = Obstacle
+}}
+
+===Success chance===
+{{DropLogProject|success=yes|jagex=yes}}
+{{Skilling success chart|label=Crossing the gap|xlabel=Agility level|ylabel=Success chance|showbefore=no
+|label1=Normal|low1=180|high1=308|req1=30|image1=Pyramid top.png
+}}
+
+{{Skilling success chart|label=Jumping the gap|xlabel=Agility level|ylabel=Success chance|showbefore=no
+|label1=Normal|low1=185|high1=329|req1=30|image1=Pyramid top.png
+}}
+
+
+{{Agility course obstacles}}

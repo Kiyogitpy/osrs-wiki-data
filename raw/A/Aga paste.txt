@@ -1,0 +1,299 @@
+{{Infobox Item
+|name = Aga paste
+|image = [[File:Aga paste.png]]
+|release = [[25 September]] [[2024]]
+|update = Varlamore: The Rising Darkness is OUT NOW
+|members = Yes
+|quest = No
+|tradeable = No
+|equipable = No
+|stackable = Yes
+|noteable = No
+|options = Drop
+|examine = A sticky, green, sour-smelling substance.
+|value = 30
+|alchable = No
+|weight = 0.510
+|id = 30007
+}}
+[[File:Aga paste detail.png|150px|left]]
+'''Aga paste''' is a reagent used to make Varlamorian potions in [[Mastering Mixology]]. It can be obtained by using high-level herbs or unfinished potions made with said herbs on the [[refiner]].
+
+The [[mixology lab notes]] (found at [[lab books]]helf near the bank) can be referenced for combinations used for each potion.
+
+==Creation==
+===Herbs===
+<tabber>
+Irit leaf=
+{{Recipe
+|skill1 = Herblore
+|skill1lvl = 1
+|skill1boostable = 
+|skill1exp = 6
+|members = Yes
+|ticks = 1
+|facilities = Refiner
+|mat1 = Irit leaf
+|mat1quantity = 1
+|output1 = Aga paste
+|output1quantity = 30
+}}
+|-|
+Cadantine=
+{{Recipe
+|skill1 = Herblore
+|skill1lvl = 1
+|skill1boostable = 
+|skill1exp = 6
+|members = Yes
+|ticks = 1
+|facilities = Refiner
+|mat1 = Cadantine
+|mat1quantity = 1
+|output1 = Aga paste
+|output1quantity = 34
+}}
+|-|
+Lantadyme=
+{{Recipe
+|skill1 = Herblore
+|skill1lvl = 1
+|skill1boostable = 
+|skill1exp = 6
+|members = Yes
+|ticks = 1
+|facilities = Refiner
+|mat1 = Lantadyme
+|mat1quantity = 1
+|output1 = Aga paste
+|output1quantity = 40
+}}
+|-|
+Dwarf weed=
+{{Recipe
+|skill1 = Herblore
+|skill1lvl = 60
+|skill1boostable = Yes
+|skill1exp = 6
+|members = Yes
+|ticks = 1
+|facilities = Refiner
+|mat1 = Dwarf weed
+|mat1quantity = 1
+|output1 = Aga paste
+|output1quantity = 42
+}}
+|-|
+Torstol=
+{{Recipe
+|skill1 = Herblore
+|skill1lvl = 1
+|skill1boostable = 
+|skill1exp = 6
+|members = Yes
+|ticks = 1
+|facilities = Refiner
+|mat1 = Torstol
+|mat1quantity = 1
+|output1 = Aga paste
+|output1quantity = 44
+}}
+|-|
+Huasca=
+{{Recipe
+|skill1 = Herblore
+|skill1lvl = 60
+|skill1boostable = Yes
+|skill1exp = 6
+|members = Yes
+|ticks = 1
+|facilities = Refiner
+|mat1 = Huasca
+|mat1quantity = 1
+|output1 = Aga paste
+|output1quantity = 20
+}}
+</tabber>
+===Unfinished Potions===
+<tabber>
+Irit leaf=
+{{Recipe
+|skill1 = Herblore
+|skill1lvl = 1
+|skill1boostable = 
+|skill1exp = 6
+|members = Yes
+|ticks = 1
+|facilities = Refiner
+|mat1 = Irit potion (unf)
+|mat1quantity = 1
+|output1 = Aga paste
+|output1quantity = 30
+}}
+|-|
+Cadantine=
+{{Recipe
+|skill1 = Herblore
+|skill1lvl = 1
+|skill1boostable = 
+|skill1exp = 6
+|members = Yes
+|ticks = 1
+|facilities = Refiner
+|mat1 = Cadantine potion (unf)
+|mat1quantity = 1
+|output1 = Aga paste
+|output1quantity = 34
+}}
+{{Recipe
+|skill1 = Herblore
+|skill1lvl = 60
+|skill1boostable = Yes
+|skill1exp = 6
+|members = Yes
+|ticks = 1
+|facilities = Refiner
+|mat1 = Cadantine blood potion (unf)
+|mat1quantity = 1
+|mat1itemnote = You can only process this by using it on the [[Refiner]]
+|output1 = Aga paste
+|output1quantity = 34
+}}
+|-|
+Lantadyme=
+{{Recipe
+|skill1 = Herblore
+|skill1lvl = 1
+|skill1boostable = 
+|skill1exp = 6
+|members = Yes
+|ticks = 1
+|facilities = Refiner
+|mat1 = Lantadyme potion (unf)
+|mat1quantity = 1
+|output1 = Aga paste
+|output1quantity = 40
+}}
+|-|
+Dwarf weed=
+{{Recipe
+|skill1 = Herblore
+|skill1lvl = 60
+|skill1boostable = Yes
+|skill1exp = 6
+|members = Yes
+|ticks = 1
+|facilities = Refiner
+|mat1 = Dwarf weed potion (unf)
+|mat1quantity = 1
+|output1 = Aga paste
+|output1quantity = 42
+}}
+|-|
+Torstol=
+{{Recipe
+|skill1 = Herblore
+|skill1lvl = 1
+|skill1boostable = 
+|skill1exp = 6
+|members = Yes
+|ticks = 1
+|facilities = Refiner
+|mat1 = Torstol potion (unf)
+|mat1quantity = 1
+|output1 = Aga paste
+|output1quantity = 44
+}}
+|-|
+Huasca=
+{{Recipe
+|skill1 = Herblore
+|skill1lvl = 60
+|skill1boostable = Yes
+|skill1exp = 6
+|members = Yes
+|ticks = 1
+|facilities = Refiner
+|mat1 = Huasca potion (unf)
+|mat1quantity = 1
+|output1 = Aga paste
+|output1quantity = 20
+}}
+</tabber>
+
+==Creation cost==
+
+{| class="wikitable sortable align-center-1 align-center-4 align-right-5 align-right-6"
+! rowspan="2" colspan="2" |Herb
+! colspan="2" |Paste
+! colspan="2" |Cost/paste
+! colspan="4" |Opportunity cost{{efn|Calculates the amount of experience typically gained when using the herb in the normal potion granting the highest experience.}}
+|-
+!Type
+!Qty
+!Herb
+!(unf)
+! colspan="2"| Potion
+! XP
+! XP / Paste
+|-
+| {{plinkt|Irit leaf}}
+| {{plink|Aga paste|txt=Aga}}
+|30
+| {{Coins|{{GEP|Irit leaf}}/30}}
+| {{Coins|{{GEP|Irit potion (unf)}}/30}}
+| {{plinkt|Superantipoison(3)}}
+| 106.3
+| {{#expr:106.3 / 30 round 1}}
+|-
+| {{plinkt|Huasca}}
+| {{plink|Aga paste|txt=Aga}}
+|20
+|{{Coins|{{GEP|Huasca}}/20}}
+|{{Coins|{{GEP|Huasca potion (unf)}}/20}}
+| {{plinkt|Prayer regeneration potion(3)}}
+| 132
+| {{#expr:132 / 20 round 1}}
+|-
+| {{plinkt|Cadantine}}
+| {{plink|Aga paste|txt=Aga}}
+|34
+| {{Coins|{{GEP|Cadantine}}/34}}
+| {{Coins|{{GEP|Cadantine potion (unf)}}/34}}
+| {{plinkt|Super defence(3)}}
+| 150
+| {{#expr:150 / 34 round 1}}
+|-
+| {{plinkt|Lantadyme}}
+| {{plink|Aga paste|txt=Aga}}
+|40
+| {{Coins|{{GEP|Lantadyme}}/40}}
+| {{Coins|{{GEP|Lantadyme potion (unf)}}/40}}
+| {{plinkt|Magic potion(3)}}
+| 172.5
+| {{#expr:172.5 / 40 round 1}}
+|-
+| {{plinkt|Dwarf weed}}
+| {{plink|Aga paste|txt=Aga}}
+|42
+| {{Coins|{{GEP|Dwarf weed}}/42}}
+| {{Coins|{{GEP|Dwarf weed potion (unf)}}/42}}
+| {{plinkt|Ranging potion(3)}}
+| 162.5
+| {{#expr:162.5 / 42 round 1}}
+|-
+| {{plinkt|Torstol}}
+| {{plink|Aga paste|txt=Aga}}
+|44
+| {{Coins|{{GEP|Torstol}}/44}}
+| {{Coins|{{GEP|Torstol potion (unf)}}/44}}
+| {{plinkt|Super combat potion(4)}}
+| 150
+| {{#expr:150 / 44 round 1}}
+|}
+{{notelist}}
+
+==Products==
+{{Uses material list|Aga paste}}
+
+{{Mastering Mixology}}

@@ -1,0 +1,55 @@
+{{External|rs}}
+{{Infobox Item
+|name = Roast bird meat
+|image = [[File:Roast bird meat.png]]
+|release = [[21 November]] [[2006]]
+|update = HUNTER SKILL!
+|members = Yes
+|quest = No
+|tradeable = Yes
+|equipable = No
+|stackable = No
+|noteable = Yes
+|edible = Yes
+|options = Eat, Drop
+|examine = A nicely roasted bird.
+|value = 17
+|weight = 0.150
+|exchange = Yes
+|id = 9980
+}}
+[[File:Roast bird meat detail.png|left|120px]]
+'''Roast bird meat''' are a type of [[food]] that can be obtained by cooking [[skewered bird meat]] on a [[fire]], requiring level 11 [[Cooking]] and granting 62.5 experience when successful. Cooking the skewered bird meat also requires level 20 [[Firemaking]], though it does not give any Firemaking experience.
+
+Players may burn the meat while cooking one, resulting in [[burnt bird meat]]; the [[burn rate]] while cooking these will decrease as players reach higher Cooking levels. It will stop burning entirely at [[Cooking]] level 99.
+
+When eaten, roast bird meat heals 6 hitpoints.
+
+==Creation==
+{{Recipe
+|skill1 = Cooking
+|skill1lvl = 11
+|skill1boostable = Yes
+|skill1exp = 62.5
+|skill2 = Firemaking
+|skill2lvl = 20
+|skill2boostable = Yes
+|skill2exp = 0
+|members = Yes
+|ticks = 3
+|facilities = Fire
+|mat1 = Skewered bird meat
+|mat1cost = {{GEP|Raw bird meat}}
+|mat1costnote = Value of raw bird meat
+|output1 = Roast bird meat
+|output2 = Iron spit
+|output2cost = No
+}}
+
+===Cooking chance===
+{{Skilling success chart|label=Roast bird meat cooking chance
+|label1=Fire|low1=155|high1=255|req1=11|color1=orange|image1=Firemaking icon.png
+}}
+
+{{Meat}}
+[[Category:Meat]]

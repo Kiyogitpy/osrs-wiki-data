@@ -1,0 +1,37 @@
+{{external|rs}}
+{{Infobox Shop
+|name = General Store
+|image = [[File:General Store (Canifis).png|300px]]
+|release = [[29 June]] [[2004]]
+|update = Priest In Peril Quest
+|members = Yes
+|icon = [[File:General store icon.png]]
+|location = [[Canifis]]
+|owner = [[Fidelio]]
+|special = General store
+|map = {{Map|name=General Store (Canifis)|mtype=polygon|3474,3500|3474,3491|3481,3491|3481,3501|3477,3501|3476,3500}}
+|leagueRegion = Morytania
+}}
+'''The Canifis General Store''' is located in north-western [[Canifis]] and is owned by [[Fidelio]]. Its wares are double the price of other general stores, and it always offers to buy items at the lowest price (as if the store has a full stock of the item). However, unlike other stores, the Canifis General Store also sells [[needle]]s and [[thread]].
+
+==Stock==
+{{StoreTableHead|sellmultiplier=2000|buymultiplier=100|delta=30}}
+{{StoreLine|name=Needle|stock=2|restock=100}}
+{{StoreLine|name=Thread|stock=50|restock=100}}
+{{StoreLine|name=Pot|stock=3|restock=100}}
+{{StoreLine|name=Bucket|stock=2|restock=100}}
+{{StoreLine|name=Empty bucket pack|stock=15|restock=10|gemw=no}}
+{{StoreLine|name=Jug|stock=2|restock=100}}
+{{StoreLine|name=Empty jug pack|stock=6|restock=15|gemw=No}}
+{{StoreLine|name=Tinderbox|stock=2|restock=100}}
+{{StoreLine|name=Chisel|stock=2|restock=100}}
+{{StoreLine|name=Hammer|stock=5|restock=100}}
+{{StoreLine|name=Sample bottle|stock=10|restock=100|gemw=no}}
+{{StoreLine|name=Knife|stock=2|restock=100}}
+{{StoreTableBottom}}
+
+=== Demonic Pacts League ===
+The [[blood talisman]] is only available from this store on a [[Demonic Pacts League]] world.
+{{StoreTableHead|buymultiplier=400|delta=20|hidecaption=y|hiderestock=y|namenotes=Demonic Pacts League|sellmultiplier=1300}}{{StoreLine|name=Blood talisman|stock=1|restock=0|sell=8|buy=0}}{{StoreTableBottom}}{{Canifis}}
+{{General stores}}
+{{Shops}}

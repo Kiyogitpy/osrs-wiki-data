@@ -1,0 +1,74 @@
+{{#ifeq:{{PAGENAME}}|Temporary skill boost|===Mining===|}}
+{| class="wikitable align-center-1"
+! colspan="2" |Boost
+!Level<br/>increase
+!Visibility
+!Other info
+|-
+|{{plinkt|Mining cape}}
+|1
+|Visible
+|When worn, grants a 5% chance of receiving an extra [[ore]] while mining ore, up to [[adamantite]] (with some exceptions).
+|-
+|{{plinkt|Steamforge brew}}
+|1
+|Visible
+|{{SCP|Hitpoints|link=yes}} 1<br/>{{SCP|Magic|link=yes}} 1<br/>{{SCP|Attack|link=yes}} - floor(CurrentLevel * 0.05) - 2 <br/>{{SCP|Defence|link=yes}} - floor(CurrentLevel * 0.05) - 2
+|-
+|{{plinkt|Braindeath 'rum'}}
+|1
+|Visible
+|{{SCP|Attack|link=yes}} - floor(Currentlevel * 0.06) - 1<br/>{{SCP|Defence|link=yes}} - floor(Currentlevel * 0.08) - 2<br/>{{SCP|Ranged|link=yes}} - floor(Currentlevel * 0.06) - 1<br/>{{SCP|Magic|link=yes}} - floor(Currentlevel * 0.05) - 1<br/>{{SCP|Prayer|link=yes}} - floor(StaticLevel * 0.06) - 1<br/>{{SCP|Agility|link=yes}} - floor(Currentlevel * 0.09) - 3<br/>{{SCP|Herblore|link=yes}} - floor(Currentlevel * 0.06) - 1
+|-
+|{{plinkt|Dwarven stout}}
+|1
+|Visible
+|{{SCP|Hitpoints|link=yes}} 1<br/>{{SCP|Smithing|link=yes}} 1<br/>{{SCP|Attack|link=yes}} - floor(CurrentLevel * 0.04) - 2<br/>{{SCP|Defence|link=yes}} - floor(CurrentLevel * 0.04) - 2<br/>{{SCP|Strength|link=yes}} - floor(CurrentLevel * 0.04) - 2<br/> Available to [[free-to-play]] players.
+|-
+|{{plinkt|Dwarven stout(m)|txt=Mature dwarven stout}}
+|2
+|Visible
+|{{SCP|Hitpoints|link=yes}} 2<br/>{{SCP|Smithing|link=yes}} 2<br/>{{SCP|Attack|link=yes}} - floor(CurrentLevel * 0.04) - 3<br/>{{SCP|Defence|link=yes}} - floor(CurrentLevel * 0.04) - 3<br/>{{SCP|Strength|link=yes}} - floor(CurrentLevel * 0.04) - 3
+|-
+|{{plinkt|Dragon pickaxe}}
+|3
+|Visible
+|[[Special attacks|Special attack]], consumes 100% of the player's special attack energy. Requires 60 [[Attack]] to wield.
+|-
+|{{plinkt|Infernal pickaxe}}
+|3
+|Visible
+|Special attack, consumes 100% of the player's special attack energy. Requires 60 Attack to wield.<br/>Requires 61 [[Mining]] and 85 [[Smithing]] to create.
+|-
+|{{plinkt|3rd age pickaxe}}
+|3
+|Visible
+|Special attack, consumes 100% of the player's special attack energy. Requires 65 Attack to wield.
+|-
+|{{plinkt|Crystal pickaxe}}
+|3
+|Visible
+|Special attack, consumes 100% of the player's special attack energy. Requires 70 Attack and 50 [[Agility]] to wield.
+|-
+|{{plinkt|Celestial ring}}
+|4
+|Invisible
+|Boost applies for both the charged and uncharged ring.<br/>Stacks with visible boosts. Does not allow you to mine rocks you would otherwise not be able to mine (e.g. 81 Mining does not allow you to mine [[runite rocks]]).
+|-
+|{{plinkt|Celestial signet}}
+|4
+|Invisible
+|Boost applies for both the charged and uncharged signet.<br/>Stacks with visible boosts. Does not allow you to mine rocks you would otherwise not be able to mine (e.g. 81 Mining does not allow you to mine runite rocks).
+|-
+|{{plinkt|Spicy stew}}<br/>([[brown spice]])
+|±0-5
+|Visible
+|{{SCP|Hitpoints|link=yes}} 11<br/>Depending on type of stew, any skill except [[Hitpoints]] can be boosted or reduced by 0 to 5 levels randomly.
+|-
+|{{plinkt|Mining Guild|pic=Mining icon}}
+|7
+|Invisible
+|The boost takes effect while the player is within the [[members]]-only area of the [[Mining Guild]].<br/>Stacks with visible boosts. Doesn't allow mining of rocks beyond your true mining level (e.g. 78 Mining does not allow you to mine runite rocks).
+|}{{#ifeq:{{PAGENAME}}|Mining||[[Category:Mining]]
+[[Category:Temporary skill boost]]
+}}<!-- categorisation is done by [[Template:Infobox Skill]] -->

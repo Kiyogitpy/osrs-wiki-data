@@ -1,0 +1,227 @@
+{{External|rs|rsc=Mithril Spear}}
+{{Infobox Item
+|version1 = Unpoisoned
+|version2 = Poison
+|version3 = Poison+
+|version4 = Poison++
+|version5 = Karambwan poison
+|bucketname1 = (unp)
+|bucketname2 = (p)
+|bucketname3 = (p+)
+|bucketname4 = (p++)
+|bucketname5 = (kp)
+|name1 = Mithril spear
+|name2 = Mithril spear(p)
+|name3 = Mithril spear(p+)
+|name4 = Mithril spear(p++)
+|name5 = Mithril spear(kp)
+|image1 = [[File:Mithril spear.png]]
+|image2 = [[File:Mithril spear(p).png]]
+|image3 = [[File:Mithril spear(p+).png]]
+|image4 = [[File:Mithril spear(p++).png]]
+|image5 = [[File:Mithril spear(kp).png]]
+|release1 = [[14 April]] [[2003]]
+|release2 = [[14 April]] [[2003]]
+|release3 = [[11 July]] [[2005]]
+|release4 = [[11 July]] [[2005]]
+|release5 = [[14 September]] [[2004]]
+|update1 = New Throwing Weapons!
+|update2 = New Throwing Weapons!
+|update3 = Farming
+|update4 = Farming
+|update5 = Tai Bwo Wannai Trio
+|members = Yes
+|quest = No
+|tradeable1 = Yes
+|tradeable2 = Yes
+|tradeable3 = Yes
+|tradeable4 = Yes
+|tradeable5 = No
+|equipable = Yes
+|stackable = No
+|noteable1 = Yes
+|noteable2 = Yes
+|noteable3 = Yes
+|noteable4 = Yes
+|noteable5 = No
+|options = Wield, Drop
+|examine1 = A mithril tipped spear.
+|examine2 = A poisoned mithril tipped spear.
+|examine3 = A poisoned mithril tipped spear.
+|examine4 = A poisoned mithril tipped spear.
+|examine5 = A Karambwan poisoned mithril tipped spear.
+|value = 845
+|weight = 1.814
+|exchange1 = Yes
+|exchange2 = Yes
+|exchange3 = Yes
+|exchange4 = Yes
+|exchange5 = No
+|id1 = 1243
+|id2 = 1257
+|id3 = 5710
+|id4 = 5724
+|id5 = 3173
+}}
+{{Synced switch
+|version1 = [[File:Mithril spear detail.png|left|100px]]
+|version2 = [[File:Mithril spear(p) detail.png|left|100px]]
+|version3 = [[File:Mithril spear(p+) detail.png|left|100px]]
+|version4 = [[File:Mithril spear(p++) detail.png|left|100px]]
+|version5 = [[File:Mithril spear(kp) detail.png|left|100px]]
+}}
+The '''mithril spear''' is a [[Two-handed slot table|two-handed]] [[melee]] [[weapon]] made from [[mithril equipment|mithril]] requiring 20 [[Attack]] to wield. Mithril spears are a [[members]]-only weapon. It can be bought from the [[Mount Karuulm Weapon Shop]] or [[Fortis Blacksmith]], or obtained as a drop from monsters. Using the [[Smithing]] [[skill]], players can create mithril spears on one of the [[Barbarian anvil|barbarian anvils]] in either [[Otto's Grotto]] or [[Barbarian Village]]. However, players must have begun [[Barbarian Smithing]] training to be able to smith these spears. Like most spears, the mithril spear can be [[Poison#Weapon poisoning|poisoned]].
+
+==Combat stats==
+{{Infobox Bonuses
+|version1 = Unpoisoned
+|version2 = Poison
+|version3 = Poison+
+|version4 = Poison++
+|version5 = Karambwan poison
+|bucketname1 = (unp)
+|bucketname2 = (p)
+|bucketname3 = (p+)
+|bucketname4 = (p++)
+|bucketname5 = (kp)
+|astab = 17
+|aslash = 17
+|acrush = 17
+|amagic = 0
+|arange = 0
+|dstab = 1
+|dslash = 1
+|dcrush = 0
+|dmagic = 0
+|drange = 0
+|str = 18
+|rstr = 0
+|mdmg = 0
+|prayer = 0
+|slot = 2h
+|speed = 4
+|attackrange = 1
+|combatstyle = Spear
+|image1 = [[File:Mithril spear equipped male.png|100px]]
+|image2 = [[File:Mithril spear(p) equipped male.png|100px]]
+|image3 = [[File:Mithril spear(p+) equipped male.png|100px]]
+|image4 = [[File:Mithril spear(p++) equipped male.png|100px]]
+|image5 = [[File:Mithril spear(kp) equipped male.png|100px]]
+|altimage1 = [[File:Mithril spear equipped female.png|100px]]
+|altimage2 = [[File:Mithril spear(p) equipped female.png|100px]]
+|altimage3 = [[File:Mithril spear(p+) equipped female.png|100px]]
+|altimage4 = [[File:Mithril spear(p++) equipped female.png|100px]]
+|altimage5 = [[File:Mithril spear(kp) equipped female.png|100px]]
+}}
+
+{{CombatStyles|Spear|speed=4|attackrange=1}}
+
+==Creation==
+{{Switch infobox
+|text1 = Unpoisoned
+|item1 = {{Recipe
+|skill1 = Smithing
+|skill1lvl = 55
+|skill1boostable = Yes
+|skill1exp = 100
+|notes = {{SCP|Quest}} Learn [[Barbarian Training#Barbarian Smithing|Barbarian Smithing]]
+|members = Yes
+|ticks = 4
+|tools = Hammer
+|facilities = Barbarian anvil
+|mat1 = Mithril bar
+|mat2 = Maple logs
+|output1 = Mithril spear
+}}
+|text2 = Poison
+|item2 = {{Recipe
+|members = Yes
+|ticks = 0
+|mat1 = Mithril spear
+|mat1quantity = 1
+|mat2 = Weapon poison
+|mat2quantity = 1
+|output1 = Mithril spear(p)
+|output1quantity = 1
+}}
+|text3 = Poison+
+|item3 = {{Recipe
+|members = Yes
+|ticks = 0
+|mat1 = Mithril spear
+|mat1quantity = 1
+|mat2 = Weapon poison(+)
+|mat2quantity = 1
+|output1 = Mithril spear(p+)
+|output1quantity = 1
+}}
+|text4 = Poison++
+|item4 = {{Recipe
+|members = Yes
+|ticks = 0
+|mat1 = Mithril spear
+|mat1quantity = 1
+|mat2 = Weapon poison(++)
+|mat2quantity = 1
+|output1 = Mithril spear(p++)
+|output1quantity = 1
+}}
+|text5 = Karambwan poison
+|item5 = {{Recipe
+|members = Yes
+|ticks = 0
+|mat1 = Mithril spear
+|mat1quantity = 1
+|mat2 = Karambwan paste (poison)
+|mat2txt = Karambwan paste
+|mat2quantity = 1
+|mat2cost = No
+|output1 = Mithril spear(kp)
+|output1quantity = 1
+|output1cost = No
+}}
+}}
+
+==Item sources==
+===Mithril spear===
+{{Drop sources|Mithril spear}}
+
+====Shop locations====
+{{Store locations list|Mithril spear}}
+
+===Mithril spear(p)===
+{{Drop sources|Mithril spear(p)}}
+
+===Mithril spear(kp)===
+====Shop locations====
+{{Store locations list|Mithril spear(kp)}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 21 April 2021
+|update = Fishing Trawler Improvements and Equipment Rebalance: Part One
+|change = The spear's [[attack speed]] has been increased from 5 (every 3.0 seconds) to 4 (every 2.4 seconds).
+}}
+{{Subject changes
+|date = 22 August 2006
+|update = Naming conventions
+|change =
+*The extra strong poisoned variant was renamed from "Mithril spear(+)" to "Mithril spear(p+)".
+*The super strong poisoned variant was renamed from "Mithril spear(s)" to "Mithril spear(p++)".
+}}
+{{Subject changes
+|date = 9 May 2005
+|update = Barrows
+|change = The spear's attack speed was increased to 5 ticks (3.0 seconds).
+}}
+{{Subject changes
+|daterange = 20 July –<br/>7 September 2004
+|change = The poisoned version's examine was changed from "''A mithril tipped spear.''" to "''A poisoned mithril tipped spear.''"
+}}
+{{Subject changes footer}}
+
+{{Stab weapons}}
+{{Mithril equipment}}
+
+[[Category:Weapons that inflict poison]]

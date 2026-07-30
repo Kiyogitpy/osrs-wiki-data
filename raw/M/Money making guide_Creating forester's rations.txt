@@ -1,0 +1,29 @@
+{{Mmgtable
+|Activity = Creating [[forester's ration]]s
+|Image = [[File:Forester's ration detail.png|150px]]
+|Skill = {{SCP|Cooking|35}} {{SCP|Woodcutting|35}}
+|Item =
+* {{plink|{{#invoke:RationProfitCalculator|best_food}}}}
+* {{plink|{{#invoke:RationProfitCalculator|best_leaf}}}}
+|Quest = None
+|Category = Skilling
+|SkillCategory = Cooking
+|Members = Yes
+|Intensity = Low
+|Other = None
+|Experience1 = Cooking
+|Experience1num = 1379.7
+|isperkill = y
+|kph name = Sets of rations created per hour
+|kph = 70.6
+|Input1 = {{#invoke:RationProfitCalculator|best_food}}
+|Input1num = 27
+|Input2 = {{#invoke:RationProfitCalculator|best_leaf}}
+|Input2num = 27
+|Output1 = Forester's ration
+|Output1num = {{#vardefineecho:bestRations|{{#expr:27*{{#invoke:RationProfitCalculator|best_rations}}}}}}
+|Details = It takes 3 ticks to make a set of rations. Assuming you keep a stack of {{lc:{{#invoke:RationProfitCalculator|best_leaf}}}} in your inventory as they are stackable, you can withdraw 27 {{lc:{{#invoke:RationProfitCalculator|best_food}}}} to make {{#var:bestRations}} rations, open your bank to deposit your rations, withdraw more {{lc:{{#invoke:RationProfitCalculator|best_food}}}}, and repeat for each set. Assuming that each significant bank action takes a full tick, it takes 85 ticks per cycle, allowing for around 70.6 cycles per hour on average. Over time, this equates to ~{{#vardefineecho:maxBestRations|{{#expr:floor((32400/17)*{{#invoke:RationProfitCalculator|best_rations}})}}}} rations created per hour.<br />
+[[Calculator:Woodcutting/Making Forester's rations|This table]] provides a full list of other profitable combinations of meats/fish with leaves in case the trade volume of the best fish is lower than expected.
+}}
+
+{{Money making}}

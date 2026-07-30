@@ -1,0 +1,53 @@
+{{Mmgtable
+|Activity = Crafting diamond jewellery
+|Image = {{#switch:{{MaxPrice|Diamond ring|Diamond necklace|Diamond amulet (u)|format=item|link=n}}
+|Diamond ring = [[File:Diamond ring detail.png|250px]]
+|Diamond necklace = [[File:Diamond necklace detail.png|250px]]
+|Diamond amulet (u) = [[File:Diamond amulet (u) detail.png|250px]]
+}}
+|Skill = {{SCP|Crafting|56}}
+|Item = {{#switch:{{MaxPrice|Diamond ring|Diamond necklace|Diamond amulet (u)|format=item|link=n}}
+|Diamond ring = [[Ring mould]]
+|Diamond necklace = [[Necklace mould]]
+|Diamond amulet (u) = [[Amulet mould]]
+}}<br/>{{Coins|{{#expr:ceil(1200*({{GEP|Gold bar}}+{{GEP|Diamond}})/30000)}}*10000}}+
+|Quest = None
+|Other = None
+|Experience1 = Crafting
+|Experience1num = {{#switch:{{MaxPrice|Diamond ring|Diamond necklace|Diamond amulet (u)|format=item|link=n}}
+|Diamond ring = 85
+|Diamond necklace = 90
+|Diamond amulet (u) = 100
+}}
+|isperkill = y
+|kph = 1200
+|kph name = {{#switch:{{MaxPrice|Diamond ring|Diamond necklace|Diamond amulet (u)|format=item|link=n}}
+|Diamond ring = Rings
+|Diamond necklace = Necklaces
+|Diamond amulet (u) = Unstrung amulets
+}} per hour
+|Input1 = Gold bar
+|Input2 = Diamond
+|Output1 = {{MaxPrice|var=item|Diamond ring|Diamond necklace|Diamond amulet (u)|format=item|link=n}}
+|Location = [[Edgeville]]
+|Category = Skilling
+|SkillCategory = Crafting
+|Members = No
+|Intensity = Low
+|Details =
+This guide assumes {{#var:kph}} pieces crafted each hour. Each [[gold bar]] costs {{Coins|{{GEP|Gold bar}}}}, each diamond costs {{Coins|{{GEP|Diamond}}}}. 
+
+It is recommended to use the [[Edgeville furnace]], as it is the closest one to a bank without requirements. Each inventory takes approximately 40 seconds to complete, for an hourly rate of around 80-100 trips. Ideally one should only turn sprint on when returning to the bank to save up on stamina, as the outputs are noticeably lighter than the inputs. It is also recommended to have no armour equipped, as the extra weight severely increases stamina drain.
+
+[[High Level Alchemy]] can be cast on the jewellery, requiring 55 [[Magic]] and [[nature rune]]s.
+}}
+{| class="wikitable"
+!colspan=2|Item!!{{SCP|Crafting}} Level!!Profit!![[File:High Level Alchemy.png]][[High Level Alchemy|HA]] Profit
+|-
+|{{plinkt|Diamond ring}}||43||{{Coins|{{GEP|Diamond ring}}-{{GEP|Gold bar}}-{{GEP|Diamond}}}}||{{Coins|{{HA|Diamond ring}}-{{GEP|Gold bar}}-{{GEP|Diamond}}-{{GEP|Nature rune}}}}
+|-
+|{{plinkt|Diamond necklace}}||56||{{Coins|{{GEP|Diamond necklace}}-{{GEP|Gold bar}}-{{GEP|Diamond}}}}||{{Coins|{{HA|Diamond necklace}}-{{GEP|Gold bar}}-{{GEP|Diamond}}-{{GEP|Nature rune}}}}
+|-
+|{{plinkt|Diamond amulet (u)}}||70||{{Coins|{{GEP|Diamond amulet (u)}}-{{GEP|Gold bar}}-{{GEP|Diamond}}}}||{{Coins|{{HA|Diamond amulet (u)}}-{{GEP|Gold bar}}-{{GEP|Diamond}}-{{GEP|Nature rune}}}}
+|}
+{{Money making}}

@@ -1,0 +1,77 @@
+{{External|rs}}
+{{Infobox NPC
+|version1 = Healthy
+|version2 = Afflicted
+|name1 = Razmire Keelgan
+|name2 = Afflicted(Razmire)
+|image1 = [[File:Razmire Keelgan.png|120px]]
+|image2 = [[File:Afflicted(Razmire).png|120px]]
+|release = [[18 October]] [[2004]]
+|update = Mortton Shades and Mage Armour
+|members = Yes
+|race1 = [[Human]]
+|race2 = [[Afflicted]]
+|quest = [[Shades of Mort'ton]]
+|location = [[Mort'ton]]
+|shop = {{*}} [[Razmire General Store.]]<br/>{{*}} [[Razmire Builders Merchants.]]
+|gender = Male
+|options1 = Talk-to, Trade-General-Store, Trade-Builders-Store
+|options2 = Talk-to
+|examine = A local villager of Mort'ton.
+|map = {{Map|name=Razmire Keelgan|3489,3296|r=4|mtype=square}}
+|id1 = 1290
+|id2 = 1289
+|leagueRegion = Morytania
+}}
+{{Synced switch
+|version1 = [[File:Razmire Keelgan chathead.png|left]]
+|version2 = [[File:Afflicted(Razmire) chathead.png|left]]
+}}
+'''Razmire Keelgan''' is located at [[Mort'ton]] and runs both the [[Razmire General Store|general store]] and the [[Razmire Builders Merchants|building supplies]]. He is afflicted at first, but he can be cured either by using [[Serum 207]] (temporarily) or [[Serum 208]] (permanently) on him. He also plays a role in the [[Shades of Mort'ton]] [[quest]].
+
+==General Store==
+{{StoreTableHead|sellmultiplier=1300|buymultiplier=400|delta=30|bucket=No}}
+{{StoreLine|name=Pot|stock=3|restock=100}}
+{{StoreLine|name=Jug|stock=2|restock=100}}
+{{StoreLine|name=Empty jug pack|stock=5|restock=15|gemw=No}}
+{{StoreLine|name=Shears|stock=2|restock=100}}
+{{StoreLine|name=Bucket|stock=2|restock=100}}
+{{StoreLine|name=Empty bucket pack|stock=10|restock=10|gemw=no}}
+{{StoreLine|name=Tinderbox|stock=2|restock=100}}
+{{StoreLine|name=Chisel|stock=2|restock=100}}
+{{StoreLine|name=Hammer|stock=5|restock=100}}
+{{StoreLine|name=Olive oil(4)|stock=150|restock=10}}
+{{StoreLine|name=Olive oil pack|stock=20|gemw=no|restock=100}}
+{{StoreLine|name=Vial of water|stock=100|restock=100}}
+{{StoreLine|name=Water-filled vial pack|stock=50|restock=100|gemw=no}}
+{{StoreLine|name=Pot of flour|stock=100|restock=10}}
+{{StoreLine|name=Flamtaer hammer|stock=3|restock=10}}
+{{StoreTableBottom}}
+
+==Builders' Merchants==
+{{StoreTableHead|sellmultiplier=1050|buymultiplier=950|delta=40|bucket=No}}
+{{StoreLine|name=Limestone|stock=1000|restock=10}}
+{{StoreLine|name=Limestone brick|stock=1000|restock=10}}
+{{StoreLine|name=Timber beam|stock=1000|restock=10}}
+{{StoreLine|name=Swamp paste|stock=1000|restock=10}}
+{{StoreLine|name=Plank|stock=10|restock=1000}}
+{{StoreTableBottom}}
+
+==Dialogue==
+{{Hastranscript|npc}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 28 January 2026
+|update = Deadman: Annihilation Drops This Friday!
+|change = The stock of Razmire Builders Merchants is now completely separate for ironmen and mains.
+}}
+{{Subject changes footer}}
+
+==Trivia==
+*Even if players have used [[Serum 208]] on Razmire, Razmire will appear afflicted after a short period of time. Once the player talks to him again, he will revert to his healthy appearance.
+*If players use a Serum 207 that was made by another player Razmire will revert to a human long enough to tell the player that the potion isn't "fresh" and will last longer if the player made one. After the conversation dialogue he will turn afflicted again and players will be unable to trade with him until the player uses a potion they created on Razmire.
+
+{{Shades of Mort'ton}}
+{{Mort'ton}}

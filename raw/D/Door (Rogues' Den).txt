@@ -1,0 +1,54 @@
+{{Infobox Scenery
+|name = Door
+|image = [[File:Door (Rogues' Den).png|x300px]]
+|release = [[22 June]] [[2005]]
+|update = Rogues Den + Tweaks
+|members = Yes
+|quest = No
+|location = [[Rogues' Den]]
+|options = Open
+|examine = Not your average door...
+|map = No
+|id = 7231,7232,7233,7234
+|leagueRegion = Asgarnia
+}}
+'''Doors''' are scenery found in the [[Rogues' Den]] minigame. Opening a door presents a puzzle that must be solved before progressing through the maze.
+
+The mosaic door is located along the medium length path, and is therefore typically only encountered by players with less than 80 [[Thieving]]. Opening the door opens an interface showing a mosiac with options to insert a [[Tiles (Rogues' Den)|tile]]. Only tiles currently in the inventory will be shown in the interface. The correct tile is always in the same position in the room and will appear on the bottom right of the interface. Selecting an incorrect tile will trigger a floor trap and cause the player to exit the maze.
+
+The gear door is located on the longest path which is never recommended to follow, and is therefore rarely visited by players. Opening the door shows an interface with 9 dials which can be rotated either clockwise or anticlockwise. The door opens when all 9 dials are pointing upwards. When the door is first opened a short animation will show 3 rotations of the dials, which can then be entered in the reverse order to easily open the door. There is no way to fail the gear door.
+
+The game cache contains unused [[Gear (unobtainable item)|gear]] items, but these are not obtained when crossing the gear door.
+
+==Gallery==
+<gallery>
+File:Rogues' Den Mosaic Door empty.png|Mosaic door interface while holding no tiles
+File:Rogues' Den Mosaic Door.png|Mosaic door interface while holding all tiles
+File:Rogues' Den Gear Door.png|Gear door interface
+</gallery>
+
+==Locations==
+{{ObjectTableHead}}
+{{ObjectLocLine
+|name = Door (gear)
+|location = [[Rogues' Den]] gear door
+|leagueRegion = Asgarnia
+|members = Yes
+|mapID = -1
+|plane = 1
+|3046,5014,icon:redPin
+|mtype = pin
+}}
+{{ObjectLocLine
+|name = Door (tiles)
+|location = [[Rogues' Den]] tiles door
+|leagueRegion = Asgarnia
+|members = Yes
+|mapID = -1
+|plane = 1
+|3023,5082,icon:bluePin
+|mtype = pin
+}}
+{{ObjectTableBottom}}
+
+{{Rogues' Den}}

@@ -1,0 +1,146 @@
+{{MMGWarning|Callisto is located in Wilderness, do not bring items you are not willing to lose}}{{Mmgtable
+|Activity = Killing [[Callisto]]
+|Image = [[File:Callisto.png|300px]]
+|Skill =
+* {{SCP|Combat|90}} (95+ Recommended)
+* {{SCP|Hitpoints|60}} (90+ Recommended)
+* {{SCP|Ranged|70}} (90+ Recommended)
+* {{SCP|Magic|94 Recommended}}
+* {{SCP|Defence|70}} (90+ Recommended)
+|Item =
+* Weapons: [[Craw's bow]]
+* Armour: [[Black dragonhide armour]]
+* Food & Potions: [[Shark]]s, [[Cooked Karambwan|Karambwans]], [[Divine ranging potion]]s, [[Prayer potion]]s, [[Stamina potion]]
+|Quest = [[Monkey Madness II]] for [[Royal seed pod]] if you choose not to use an amulet of glory.
+|Experience1 = Combat
+|Experience1num = 1249.5
+|Experience2 = Hitpoints
+|Experience2num = 416.5
+|isperkill = y
+|kph = 25
+|Input1 = Blighted ancient ice sack
+|Input1num = 80
+|Input1isph = y
+|Input2 = Divine ranging potion(4)
+|Input2num = 2
+|Input2isph = y
+|Input3 = Blighted super restore(4)
+|Input3num = 6
+|Input3isph = y
+|Input4 = Stamina potion(4)
+|Input4num = 5
+|Input4isph = y
+|Input5 = Antidote++(4)
+|Input5num = 2
+|Input5isph = y
+|Input6 = Blighted manta ray
+|Input6num = 150
+|Input6isph = y
+|Input7 = Blighted karambwan
+|Input7num = 60
+|Input7isph = y
+|Input8 = Revenant ether
+|Input8num = 2000
+|Input8isph = y
+
+|Output1 = Claws of callisto
+|Output1num = {{#expr:1*(1/196)}}
+|Output2= Dragon 2h sword
+|Output2num = {{#expr:1*(1/256)}}
+|Output3 = Dragon pickaxe
+|Output3num = {{#expr:1*(1/256)}}
+|Output4 = Voidwaker hilt
+|Output4num = {{#expr:1*(1/360)}}
+|Output5 = Tyrannical ring
+|Output5num = {{#expr:1*(1/512)}}
+|Output6 = Rune pickaxe
+|Output6num = {{#expr:5*(8/126)}}
+|Output7= Rune 2h sword
+|Output7num = {{#expr:3*(3/126)}}
+|Output8= Mystic earth staff
+|Output8num = {{#expr:4*(2/126)}}
+|Output9= Mystic robe top
+|Output9num = {{#expr:4*(2/126)}}
+|Output10= Mystic robe bottom
+|Output10num = {{#expr:4*(2/126)}}
+|Output11= Rune kiteshield
+|Output11num = {{#expr:4*(2/126)}}
+|Output12= Rune platebody
+|Output12num = {{#expr:4*(2/126)}}
+|Output13 = Blood rune
+|Output13num = {{#expr:500*(7/126)}}
+|Output14 = Death rune
+|Output14num = {{#expr:700*(7/126)}}
+|Output15 = Chaos rune
+|Output15num = {{#expr:900*(7/126)}}
+|Output16 = Soul rune
+|Output16num = {{#expr:450*(5/126)}}
+|Output17 = Steel cannonball
+|Output17num = {{#expr:600*(4/126)}}
+|Output18 = Mahogany logs
+|Output18num = {{#expr:600*(6/126)}}
+|Output19 = Limpwurt root
+|Output19num = {{#expr:100*(5/126)}}
+|Output20 = Magic logs
+|Output20num = {{#expr:225*(5/126)}}
+|Output21 = Uncut ruby
+|Output21num = {{#expr:50*(4/126)}}
+|Output22 = Uncut diamond
+|Output22num = {{#expr:25*(3/126)}}
+|Output23 = Red dragonhide
+|Output23num = {{#expr:170*(3/126)}}
+|Output24 = Uncut dragonstone
+|Output24num = {{#expr:5*(2/126)}}
+|Output25 = Coconut
+|Output25num = {{#expr:135*(2/126)}}
+|Output26 = Grimy toadflax
+|Output26num = {{#expr:100*(1/126)}}
+|Output27 = Grimy dwarf weed
+|Output27num = {{#expr:45*(1/126)}}
+|Output28 = Grimy ranarr weed
+|Output28num = {{#expr:45*(1/126)}}
+|Output29 = Grimy snapdragon
+|Output29Num = {{#expr:45*(1/126)}}
+|Output30 = Ranarr seed
+|Output30num = {{#expr:11*(5/126)}}
+|Output31 = Snapdragon seed
+|Output31num = {{#expr:5*(5/126)}}
+|Output32 = Coins
+|Output32num = {{#expr:50000*(10/126)}}
+|Output32value = 1
+|Output33 = Dark crab
+|Output33num = {{#expr:50*(5/126)}}
+|Output34 = Super restore(4)
+|Output34num = {{#expr:10*(5/126)}}
+|Output35 = Supercompost
+|Output35num = {{#expr:225*(4/126)}}
+|Output36 = Dragon bones
+|Output36num = {{#expr:75*(3/126)}}
+|Output37 = Wilderness crabs teleport
+|Output37num = {{#expr:4*(1/42)}}
+|Output38 = Blighted anglerfish
+|Output38num = {{#expr:100*(1/126)+(5+(6-5)/2)*(1/18)}}
+|Output39 = Super combat potion(2)
+|Output39num = {{#expr:(2+(3-2)/2)*(1/18)}}
+|Output40 = Blighted super restore(4)
+|Output40num = {{#expr:(3+(4-3)/2)*(1/18)}}
+|Output41 = Ranging potion(2)
+|Output41num = {{#expr:(2+(3-2)/2)*(1/18)}}
+|Output42 = Blighted karambwan
+|Output42num = {{#expr:(5+(6-5)/2)*(1/18)}}
+
+|Location = [[Wilderness]]
+|Category = Combat/High
+|Intensity = High
+|Members = Yes
+|Details = '''The profit rate assumes {{#var:kph}} kills per hour. Your actual profits may be higher or lower depending on your speed and luck.'''
+}}
+
+[[Callisto]] drops the [[Voidwaker hilt]] which is heavily sought after. At 1/360 it is a very attainable drop for its demanding price. The Voidwaker hilt is sold for around {{Coins|floor({{GEP|Voidwaker hilt}})}}.
+
+Callisto is also located in the Wilderness, which means you will have to look out for PKers and dying is a very real possibility which may cut into your profits. For these reasons, players seeking consistent profit often prefer to kill other bosses such as [[Money making guide/Killing Zulrah|Zulrah]] or [[Money making guide/Killing Vorkath|Vorkath]].
+
+===Strategy===
+See the [[Callisto]] article and the [[Callisto/Strategies|strategy guide]] for additional information.
+{{Money making}}
+[[Category:MMG/Combat]]

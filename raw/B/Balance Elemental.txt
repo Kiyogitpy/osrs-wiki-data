@@ -1,0 +1,148 @@
+{{External|rs}}
+{{Otheruses|the quest monster|the game played in player-owned houses|Elemental balance space}}
+{{Infobox Monster
+|version1 = Ranged
+|version2 = Melee
+|version3 = Magic
+|name = Balance Elemental
+|image1 = [[File:Balance Elemental.png|x300px]]
+|image2 = [[File:Balance Elemental (melee).png|x300px]]
+|image3 = [[File:Balance Elemental (magic).png|x300px]]
+|release = [[10 July]] [[2024]]
+|update = While Guthix Sleeps
+|members = Yes
+|combat = 524
+|size = 3
+|examine = Elementally balanced.
+|xpbonus = 
+|max hit = 40 (standard)<br>89 (stat-draining)
+|aggressive = Yes
+|poisonous = No
+|attack style1 = [[Ranged]]
+|attack style2 = [[Crush]]
+|attack style3 = [[Magic]]
+|attack speed = 6
+|slayxp = 
+|cat = 
+|assignedby = 
+|hitpoints = 750
+|att = 275
+|str = 286
+|def = 275
+|mage = 275
+|range = 275
+|attbns = 0
+|strbns = 22
+|amagic = 0
+|mbns = 22
+|arange = 0
+|rngbns = 22
+|dstab = 5
+|dslash = 0
+|dcrush = -40
+|dmagic = -40
+|dlight = 5
+|dstandard = 0
+|dheavy = -40
+|poisonresistance = 100
+|venomresistance = 100
+|immunecannon = Yes
+|immunethrall = No
+|id1 = 13528
+|id2 = 13529
+|id3 = 13530
+}}
+[[File:Balance Elemental chathead.png|left]]
+The '''Balance Elemental''' is [[Guthix]]'s guardian of the [[Stone of Jas]], which he created to keep the Stone safe after the [[God Wars]]. It is encountered as the penultimate boss in [[While Guthix Sleeps]] in the [[Ancient Guthixian Temple]] as the [[Player character|player]] touches the Stone. The Elemental is given form by the four elements, and appears to be familiar with the player, knowing their name before having met them and apparently being aware of their past, present, and future.
+
+==Fight==
+The Balance Elemental has 750 hitpoints and attacks with all three combat styles. It follows a predictable pattern: a special drain attack, followed by four normal attacks, then repeats. Getting hit by the special attack without praying against it will result in the player's combat stats and prayer being drained. The first attack after each style change will always be a stat-lowering attack before returning to normal attacks. It also makes use of routefinding to avoid being [[safespot|safe-spotted]] in its melee form.
+
+The appearance of its head determines its combat style. The correct overhead prayer must be active before the drain attack animation begins to negate it. '''Immediately''' switch prayers when the elemental changes appearance—you have approximately 2 ticks to react before taking damage. Note that when the head is white (airy), it's still a melee attack despite the projectile-like animation.
+
+{| class="wikitable" style="text-align: center;"
+|-
+! style="text-align: left;" |Appearance
+|[[File:Balance_Elemental.png|180px]]
+|[[File:Balance_Elemental_(melee).png|120px]]
+|[[File:Balance_Elemental_(magic).png|110px]]
+|-
+! style="text-align: left;" |Colour
+|Fiery (orange)
+|Airy (white)
+|Watery (blue)
+|-
+! style="text-align: left;" |Attacks with
+|Ranged
+|Melee
+|Magic
+|-
+! style="text-align: left;" |Prays against (<550 HP)
+|[[File:Protect from Melee overhead.png]]
+|[[File:Protect from Magic overhead.png]]
+|[[File:Protect from Missiles overhead.png]]
+|}
+
+After reaching certain Hitpoint thresholds, it will begin to speed up its attacks and use protection prayers:
+
+{| class="wikitable"
+!Health
+!Attack speed
+!Mechanics
+|-
+|<750
+|6
+|Standard attacks
+|-
+|<550
+|5
+|Standard attacks plus one protection prayers (see table above)
+|-
+|<200
+|2
+|Standard attacks plus two protection prayers
+|}
+
+Players should be careful not to get overwhelmed by the fast attack speed and focus on keeping prayer up. Changing prayers to match the elemental's attacks should take priority over changing one's attack style. If the speed becomes overwhelming, use the pillars for cover while switching prayers and weapons, then heal or restore stats with a [[super restore]] or [[Menaphite remedy]].
+
+Upon death, a gravestone will be placed by [[Movario]] and [[Darve]] on the northern ledge of [[Chasm of Tears]], where you initially attract the [[light creatures]] and enter the [[Ancient Guthixian Temple]]. The [[sapphire lantern]] is always kept on death, and it is not required to reach your gravestone to re-obtain items lost.
+
+==Dialogue==
+{{hastranscript|speaksin}}
+
+==Gallery==
+<gallery heights="300" widths="200">
+Balance Elemental wallpaper.png|A [[wallpaper]] depicting the Balance Elemental's appearance in ''{{RSL|RuneScape}}''.
+Balance Elemental appears.webp|The Balance Elemental appears.
+Balance Elemental death.webp|The Balance Elemental's death animation.
+</gallery>
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 24 July 2024
+|update = Deadman: Armageddon & While Guthix Sleeps Tweaks
+|change = The Balance Elemental's magic form was recoloured to improve accessibility for colourblind players.
+}}
+{{Subject changes
+|date = 11 July 2024
+|type = hotfix
+|change = 
+* The Balance Elemental's max hit was drastically increased.
+* The Balance Elemental's stat-lowering attack now also drains prayer points.
+* The Balance Elemental now requires all three combat styles to be defeated, as it will no longer change its protection prayers after a certain amount of time.
+}}
+{{Subject changes footer}}
+
+===Gallery (historical)===
+{|style="text-align: center" cellpadding="15"
+|[[File:Balance Elemental (magic) v1.png|center|300x150px]]
+|[[File:Balance Elemental (magic).png|300x150px]]
+|-
+|10 July 2024 –<br/>24 July 2024
+|24 July 2024 –<br/>present
+|}
+
+{{While Guthix Sleeps}}
+[[Category:Guthixians]]
+[[Category:Quest monsters]]

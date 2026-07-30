@@ -1,0 +1,78 @@
+{{#vardefine:loom_kph|1100}}
+{{Mmgtable
+|Activity = Crafting  [[Bolt of canvas]]s
+|Image = [[File:Loom.png|300px]]
+|Skill =
+* {{SCP|Crafting|39}}
+* {{SCP|Construction|29}} for building the [[loom]] and [[bank]] on [[Fossil Island]] (highly recommended)
+|Item =
+* [[Jute fibre]] at [[Loom]] (39 [[Crafting]] required)
+|Quest = [[Bone Voyage]] (recommended, for a shorter distance to nearest bank)
+|Other = High [[Agility]] levels and [[weight-reducing clothing]] are recommended
+|Experience1 = Crafting
+|Experience1num = 75
+|isperkill = y
+|kph = {{#var:loom_kph}}
+|kph name = Canvases per hour
+|Input1 = Hemp yarn
+|Input1num = 2
+|Output1 = Bolt of canvas
+|Location = [[Fossil Island]], [[Falador]], [[Prifddinas]], [[Iorwerth Camp]] or [[Hosidius]]
+|Category = Skilling
+|SkillCategory = Crafting
+|Members = Yes
+|Intensity = Moderate
+|Details = [[Bolt of canvas]]s can be crafted by using two [[Hemp yarn]]s on a [[loom]], which currently profits {{coins|{{GEP|Bolt of canvas}}-{{GEP|Hemp yarn|2}}}} per canvas. When paying attention, up to 1,100 bolts of canvas can be crafted per hour.
+
+The loom on [[Fossil Island]] is closest to a bank, therefore it is recommended to use this loom for this method, however it comes with a few additional requirements:
+*Access to Fossil Island requires completion of the [[Bone Voyage]] quest.
+*Crafting bolts of canvas on Fossil Island requires the player to first craft a [[loom]] and [[bank chest]] on the island, requiring: 4x [[Oak plank]], 1x [[Rope]], 1x [[Iron bar]] 10x [[Nails]] as well as a [[hammer]] (which is not consumed) and {{SCP|Construction|29}}.
+
+This method is one of the few skilling methods which yield a decent profit and experience rate.
+Going from level 39 all the way to 99 would yield a theoretical profit of {{coins|{{GEP|Bolt of canvas|173344}}-{{GEP|Hemp yarn|346688}}}}, given the current [[grand Exchange]] prices.
+}}
+
+{{Map|name=Fossil Island loom|x=3733|y=3812|plane=0|zoom=3}}
+
+==Other loom products==
+{| class="wikitable sortable"
+|-
+!colspan="2" | Raw material
+!colspan="2" | Product
+!Crafting Level
+!Experience
+!Profit/hr (at {{#var:loom_kph}})
+|-
+|{{Plinkp|Linen yarn}}
+|2 [[Linen yarn]]
+|{{Plinkp|Bolt of linen}}
+|[[Bolt of linen]]
+|12
+|20
+|{{Coins|{{GEP|Bolt of linen|{{#var:loom_kph}}}}-{{GEP|Linen yarn|{{#expr:2*{{#var:loom_kph}}}}}}}}
+|-
+| {{plinkp|Jute fibre}} || 2 [[Jute fibre]]s
+| {{plinkp|Drift net}} || [[Drift net]]
+|26
+|55
+|{{Coins|{{GEP|Drift net|{{#var:loom_kph}}}}-{{GEP|Jute fibre|{{#expr:2*{{#var:loom_kph}}}}}}}}
+|-
+|{{Plinkp|Hemp yarn}}
+|2 [[Hemp yarn]]
+|{{Plinkp|Bolt of canvas}}
+|[[Bolt of canvas]]
+|39
+|75
+|{{Coins|{{GEP|Bolt of canvas|{{#var:loom_kph}}}}-{{GEP|Hemp yarn|{{#expr:2*{{#var:loom_kph}}}}}}}}
+|-
+|{{Plinkp|Cotton yarn}}
+|2 [[Cotton yarn]]
+|{{Plinkp|Bolt of cotton}}
+|[[Bolt of cotton]]
+|73
+|132
+|{{Coins|{{GEP|Bolt of cotton|{{#var:loom_kph}}}}-{{GEP|Cotton yarn|{{#expr:2*{{#var:loom_kph}}}}}}}}
+|}
+
+{{Money making}}
+[[Category:MMG/Skilling]]

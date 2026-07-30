@@ -1,0 +1,123 @@
+{{Infobox Item
+|version1 = Closed
+|version2 = Open
+|name1 = Gem sack
+|name2 = Open gem sack
+|image1 = [[File:Gem sack.png]]
+|image2 = [[File:Open gem sack.png]]
+|release = [[13 May]] [[2026]]
+|update = Sailing Changes and Gem Bag Expansion
+|members = Yes
+|quest = No
+|tradeable = No
+|placeholder = Yes
+|equipable = No
+|stackable = No
+|noteable = No
+|options1 = Fill, Open, Check, Empty, Destroy
+|options2 = Fill, Close, Check, Empty, Destroy
+|destroy = You will have to buy another gem bag from Prospector Percy, obtain an immaculate moleskin from the Giant Mole and craft another gem tote.
+|examine = You can carry uncut gems in here.
+|value = 100
+|alchable = No
+|weight = 1.000
+|id1 = 33393
+|id2 = 33395
+}}
+{{Synced switch
+|version1 = [[File:Gem sack detail.png|left|x150px]]
+|version2 = [[File:Open gem sack detail.png|left|x150px]]
+}}
+The '''gem sack''' is a [[Gem containers|gem container]] created with level 81 [[Crafting]] by combining a [[gem tote]], [[gem bag]], and [[immaculate mole skin]] using a [[needle]] and [[thread]]. It can hold 60 of each (480 total) '''uncut''' [[gems]] of the following types: 
+
+* [[Uncut opal]]
+* [[Uncut jade]]
+* [[Uncut red topaz]]
+* [[Uncut sapphire]]
+* [[Uncut emerald]]
+* [[Uncut ruby]]
+* [[Uncut diamond]]
+* [[Uncut dragonstone]]
+
+A full gem sack is worth {{Coins|60*({{GEP|Uncut opal}} + {{GEP|Uncut jade}} + {{GEP|Uncut red topaz}} + {{GEP|Uncut sapphire}} + {{GEP|Uncut emerald}} + {{GEP|Uncut ruby}} + {{GEP|Uncut diamond}} + {{GEP|Uncut dragonstone}})}}. Players can empty the bag via a right-click option or by shift-clicking the bag (if they have shift-click item dropping enabled) in their inventory or whilst their bank is open. Its contents can be deposited directly into the bank using the [[empty containers]] button.
+
+The total required materials to make the gem sack from scratch is:
+
+* 1x [[bolt of linen]]
+* 1x [[bolt of canvas]]
+* 1x [[bolt of cotton]]
+* 3x [[silk]]
+* 1x [[immaculate mole skin]]
+* 1x [[gem bag]]
+* 4x [[Thread]] (unless using the [[Costume needle]])
+
+==Creation==
+{{Tabber
+|tab1 = Needle
+|tab2 = Costume needle
+|tab1content = {{Recipe
+|skill1 = Crafting
+|skill1lvl = 81
+|skill1boostable =Yes
+|skill1exp = 300
+|tools = Needle
+|members = yes
+|ticks = 
+|mat1 = Gem bag
+|mat1quantity = 1
+|mat1cost = {{GEP|Soft clay}}*100*10
+|mat2 = Gem tote
+|mat2quantity = 1
+|mat2cost = {{GEP|Bolt of cotton}}+{{GEP|Bolt of canvas}}+{{GEP|Bolt of linen}}+{{GEP|Silk}}*3+{{GEP|Thread}}*3
+|mat3 = Thread
+|mat3quantity = 1
+|mat4 = Immaculate mole skin
+|mat4quantity = 1
+|mat4cost = 5*({{Average drop value|Bird nest (Wyson)|raw=y}}*0.72+{{Average drop value|Bird nest (ring)|raw=y}}*0.2+{{GEP|Bird nest (empty)}}*0.08)
+|output1 = Gem sack
+|output1cost = no
+|output1subtxt = Needle
+}}
+|tab2content = {{Recipe
+|skill1 = Crafting
+|skill1lvl = 81
+|skill1boostable =Yes
+|skill1exp = 300
+|tools = Costume needle
+|members = yes
+|ticks = 
+|mat1 = Gem bag
+|mat1quantity = 1
+|mat1cost = {{GEP|Soft clay}}*100*10
+|mat2 = Gem tote
+|mat2quantity = 1
+|mat2cost = {{GEP|Bolt of cotton}}+{{GEP|Bolt of canvas}}+{{GEP|Bolt of linen}}+{{GEP|Silk}}*3
+|mat4 = Immaculate mole skin
+|mat4cost = 5*({{Average drop value|Bird nest (Wyson)|raw=y}}*0.72+{{Average drop value|Bird nest (ring)|raw=y}}*0.2+{{GEP|Bird nest (empty)}}*0.08)
+|mat4quantity = 1
+|output1 = Gem sack
+|output1cost = no
+|output1subtxt = Costume needle
+}}
+}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 3 June 2026
+|update = New Regional Worlds Launch TODAY!
+|change = You can now combine any required component with another to create the gem sack.
+}}
+{{Subject changes
+|date = 15 May 2026
+|type = hotfix
+|change = The item's functionality was restored for Ultimate Ironmen.
+}}
+{{Subject changes
+|date = 14 May 2026
+|type = hotfix
+|change = Ultimate Ironmen are no longer able to withdraw gems to prevent item duplication.
+}}
+{{Subject changes footer}}
+
+{{Storage Items}}

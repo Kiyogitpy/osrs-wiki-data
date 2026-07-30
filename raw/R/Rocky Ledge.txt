@@ -1,0 +1,51 @@
+{{External|rs}}
+{{Infobox Scenery
+|version1 = Rocky Ledge
+|version2 = Rocks
+|name = Rocky Ledge
+|image = [[File:Rocky Ledge.png|250x250px]]
+|release = [[9 March]] [[2004]]
+|update = RS2 Beta update
+|members = Yes
+|quest = [[Legends' Quest]]
+|location = [[Viyeldi caves]]
+|options = Climb-over
+|examine1 = A dangerous path onwards.
+|examine2 = Stoney!
+|map1 = {{Map|name=Rocky Ledge|x:2377,y:4717|x:2377,y:4728|x:2382,y:4729|plane=0|mapID=10173|mtype=pin}}
+|map2 = {{Map|name=Rocky Ledge|x:2387,y:4728|x:2390,y:4724|x:2390,y:4718|plane=0|mapID=10173|mtype=pin}}
+|id1 = 2959,2960,2961
+|id2 = 2962,2963,2964
+}}
+'''Rocky ledges''' and '''rocks''' are found on the elevated part at the entrance of the [[Viyeldi caves]]. They must be climbed over to proceed further into the caves. Depending on their [[Agility]] level, the player can fail to cross the obstacle unharmed, leading to one of the following outcomes:
+#The fall is avoided by grabbing a handhold at the last second, incurring a small amount of damage and draining Agility by some levels.
+#The player slips and falls:
+##All damage is avoided, owing to one's Agility.
+##A light amount of damage is taken, equal to around 10% of the player's Hitpoints.
+##A major amount of damage is taken, equal to 50% of one's Hitpoints, or up to 49 points of damage at level 99.{{CiteTwitter|author=Mod Ash|url=https://twitter.com/JagexAsh/status/1042707741268160513|date=20 September 2018|archiveurl=https://reldo.runescape.wiki/i/108963|archivedate=13 June 2023|quote=If it says "... and take major damage" it's trying to hit you for 50% of your stat, whatever that is. Another obstacle can hit for 10 regardless of your stat.}}
+
+==Agility info==
+{{Agility info
+|name = Rocky Ledge
+|level = 50
+|xp = 0
+|type = Obstacle
+}}
+
+===Success chance===
+{{DropLogProject|success=yes|jagex=yes}}
+
+Your success chance of climbing over the rocks depends on your Agility level. All rocks along the path use the same success chance formula.
+{{Skilling success chart|label=Climbing over the rocks|showbefore=no
+|label1=Per rock|low1=30|high1=253|req1=50|image1=Agility icon.png
+|label2=All 6 rocks|low2=30|high2=253|req2=50|exponent2=6|image2=Agility icon.png
+}}
+
+==Trivia==
+
+* The rocks near the bottom have slightly differing success messages.  {{mes|You easily climb over the rocks...}} appears for the first rock from the bottom while  {{mes|You easily climb over the rocks.}} appears for the next two after.
+
+==References==
+{{Reflist}}
+
+{{Legends' Quest}}

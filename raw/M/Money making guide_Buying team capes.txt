@@ -1,0 +1,109 @@
+{{MMGWarning|Takes place in the [[Wilderness]]; do not bring anything you are not willing to lose if going there.}}
+{{Mmgtable
+|Activity = Buying [[team cape]]s
+|Image = [[File:Team-46 cape detail.png|150px]]
+|Skill = None
+|Item = {{Coins|25000}}+ recommended
+|Quest = None
+|Other = None
+|Other Benefits = None
+|isperkill = y
+|kph = 4000<!--
+26 tiles from the bank, roughly ~25s per trip if running+world hopping
+No potions: ~2700 capes/hr with smart use of energy
+Energy potions: ~4000 capes/hr, ~83 potions/hr-->
+|kph name = Capes per hour
+|Input1 = Coins
+|Input1num = 1519/27
+|Input1value = 1
+|Input2 = Energy potion(4)
+|Input2num = 83/4000
+|Output1 = {{MaxPrice|Team-6 cape|Team-16 cape|Team-26 cape|Team-36 cape|Team-46 cape|format=item|link=n}}
+|Category = Collecting
+|Members = No
+|Intensity = Low
+|Location = [[Wilderness]]
+|Details = 
+[[Team cape]]s are items bought from several [[cape merchants]]. The merchants sell the capes starting for 50 coins each, however, on the [[Grand Exchange]] they can go for thousands of [[coins]]. The reason they are so sought after is because clans will buy them for clan battles and because players will die so much they need to stock up so they can re-gear. Players will buy the capes in bulk to stock up and this causes a price spike for certain capes, especially during the weekend, when clan battles tend to happen. The strategy of this money maker is to get from 50–1,500 coins (1,500 will buy a full inventory of capes from a full stock). Then you need to decide which store you are going to buy from. Check the team capes wiki page [[Team cape|here]]. This will let you know which cape is currently selling for the most and so you will want to prioritise buying that cape first.
+
+{{Map|mtype=pin|align=right|caption=A map showing the locations of the cape sellers.
+|x:3000,y:3929,title:[[Darren]],desc:
+|x:3286,y:3924,title:[[Edward]],desc:
+|x:3202,y:3864,title:[[William]],desc:
+|x:3128,y:3764,title:[[Edmond (merchant)|Edmond]],desc:
+|x:2975,y:3749,title:[[Ian]],desc:
+|x:3033,y:3702,title:[[Neil]],desc:
+|x:3238,y:3700,title:[[Larry (merchant)|Larry]],desc:
+|x:3057,y:3622,title:[[Sam (merchant)|Sam]],desc:
+|x:3237,y:3626,title:[[Simon]],desc:
+|x:3102,y:3519,title:[[Richard (merchant)|Richard]],desc:
+}}
+
+Something to keep in mind is that capes will rise and fall and price depending on if the cape is in use, however, even if no clan is buying the cape it will still be worth more than the 50 coins you paid for it. If your team cape stops selling at a high price you may need to drop the price to adjust for changes in the market. If your cape is selling instantly, try selling it at a bit of a higher price to maximise profit.
+
+The cape merchants are located in the [[Wilderness]] and so this is a dangerous activity. You can die and lose your items in the wilderness to other players so look out for [[player killers]]. Keep in mind that when you die you will only be losing at most the 1,400 that you invested which is a relatively small loss. Even still if you want to maximise profit you should try this method during non-peak playing times to lower your chance of running into another player.
+
+As you start to accumulate coins you can increase your total coins per hour by investing in [[energy potion]]s. These will restore your [[run energy]] and therefore decrease the amount of time it takes you to run from the bank to a Cape merchant. Another strategy is to consider changing [[worlds]] when you buy out the cape sellers stock. Finally something to consider is to bring your own [[PK]] gear in order to try and kill other players buying capes or found along the way; this will also allow you to defend yourself from other PKers.
+}}
+
+The following table assumes that you will be buying the cape with the highest [[GE]] value and you will be buying from a full stock as the price the merchant sells the cape for will go up as their stock gets bought. You want to prioritise the closest seller who has the most expensive capes.
+{| class="wikitable align-center-3 sortable"
+|-
+! class="unsortable" |Merchant
+! data-sort-type="number" |Approx. Round<br/>Trip Time(min)
+! class="unsortable" colspan="2" |Highest Value Cape
+![[Grand Exchange|GE]] Price
+!Profit/hr
+|-
+|[[Edmond (merchant)|Edmond]]|| data-sort-value="300" |5:00
+|{{plinkt|{{MaxPrice|Team-8 cape|Team-18 cape|Team-28 cape|Team-38 cape|Team-48 cape|var=Edmond|format=item|link=n}}}}
+|{{Coins|{{GEP|{{#var:Edmond_item}}}}}}
+|{{Coins|({{GEP|{{#var:Edmond_item}}|27}}-1519)*3600/300 round 0}}
+|-
+|[[Sam (merchant)|Sam]]|| data-sort-value="180" |3:00
+|{{plinkt|{{MaxPrice|Team-10 cape|Team-20 cape|Team-30 cape|Team-40 cape|Team-50 cape|var=Sam|format=item|link=n}}}}
+|{{Coins|{{GEP|{{#var:Sam_item}}}}}}
+|{{Coins|({{GEP|{{#var:Sam_item}}|27}}-1519)*3600/180 round 0}}
+|-
+|[[Neil]]|| data-sort-value="240" |4:00
+|{{plinkt|{{MaxPrice|Team-7 cape|Team-17 cape|Team-27 cape|Team-37 cape|Team-47 cape|var=Neil|format=item|link=n}}}}
+|{{Coins|{{GEP|{{#var:Neil_item}}}}}}
+|{{Coins|({{GEP|{{#var:Neil_item}}|27}}-1519)*3600/240 round 0}}
+|-
+|[[Ian]]|| data-sort-value="300" |5:00
+|{{plinkt|{{MaxPrice|Team-2 cape|Team-12 cape|Team-22 cape|Team-32 cape|Team-42 cape|var=Ian|format=item|link=n}}}}
+|{{Coins|{{GEP|{{#var:Ian_item}}}}}}
+|{{Coins|({{GEP|{{#var:Ian_item}}|27}}-1519)*3600/300 round 0}}
+|-
+|[[Larry (merchant)|Larry]]|| data-sort-value="180" |3:00
+|{{plinkt|{{MaxPrice|Team-3 cape|Team-13 cape|Team-23 cape|Team-33 cape|Team-43 cape|var=Larry|format=item|link=n}}}}
+|{{Coins|{{GEP|{{#var:Larry_item}}}}}}
+|{{Coins|({{GEP|{{#var:Larry_item}}|27}}-1519)*3600/180 round 0}}
+|-
+|[[Simon]]|| data-sort-value="180" |3:00
+|{{plinkt|{{MaxPrice|Team-9 cape|Team-19 cape|Team-29 cape|Team-39 cape|Team-49 cape|var=Simon|format=item|link=n}}}}
+|{{Coins|{{GEP|{{#var:Simon_item}}}}}}
+|{{Coins|({{GEP|{{#var:Simon_item}}|27}}-1519)*3600/180 round 0}}
+|-
+|[[William]]|| data-sort-value="330" |5:30
+|{{plinkt|{{MaxPrice|Team-1 cape|Team-11 cape|Team-21 cape|Team-31 cape|Team-41 cape|var=William|format=item|link=n}}}}
+|{{Coins|{{GEP|{{#var:William_item}}}}}}
+|{{Coins|({{GEP|{{#var:William_item}}|27}}-1519)*3600/330 round 0}}
+|-
+|[[Richard (merchant)|Richard]]|| data-sort-value="25" |0:24
+|{{plinkt|{{MaxPrice|Team-6 cape|Team-16 cape|Team-26 cape|Team-36 cape|Team-46 cape|var=Richard|format=item|link=n}}}}
+|{{Coins|{{GEP|{{#var:Richard_item}}}}}}
+|{{Coins|({{GEP|{{#var:Richard_item}}|27}}-1519)*3600/24 round 0}}
+|-
+|[[Edward]]|| data-sort-value="420" |>7
+|{{plinkt|{{MaxPrice|Team-5 cape|Team-15 cape|Team-25 cape|Team-35 cape|Team-45 cape|var=Edward|format=item|link=n}}}}
+|{{Coins|{{GEP|{{#var:Edward_item}}}}}}
+|{{Coins|({{GEP|{{#var:Edward_item}}|27}}-1519)*3600/420 round 0}}
+|-
+|[[Darren]]|| data-sort-value="600" |>10
+|{{plinkt|{{MaxPrice|Team-4 cape|Team-14 cape|Team-24 cape|Team-34 cape|Team-44 cape|var=Darren|format=item|link=n}}}}
+|{{Coins|{{GEP|{{#var:Darren_item}}}}}}
+|{{Coins|({{GEP|{{#var:Darren_item}}|27}}-1519)*3600/600 round 0}}
+|}
+
+{{Money making}}

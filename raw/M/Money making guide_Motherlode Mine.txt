@@ -1,0 +1,87 @@
+{{Mmgtable
+|Activity = [[Motherlode Mine]]
+|Image = [[File:Motherlode Mine.png|400px]]
+|Skill = {{SCP|Mining|85+}}
+|Item =
+* [[Dragon pickaxe|Dragon]] or [[crystal pickaxe]]
+* [[Gem bag]] (optional)
+* [[Coal bag]] (optional)
+* [[Celestial ring]] (optional)
+|Quest = None
+|Intensity = Low
+|Other = 100 [[golden nuggets]] and {{SCP|Mining|57}} for upper level
+|Experience1 = Mining
+|Experience1num = 78
+|isperkill = y
+|kph = 550
+|kph name = Pay-dirts per hour
+|Output1 = Coal
+|Output1num = 1 * 0.2460
+|Output2 = Gold ore
+|Output2num = 1 * 0.2422
+|Output3 = Mithril ore
+|Output3num = 1 * 0.2693
+|Output4 = Adamantite ore
+|Output4num = 1 * 0.1885
+|Output5 = Runite ore
+|Output5num = 1 * 0.0227
+|Output6 = Golden nugget
+|Output6num = 1 * 0.0273
+|Output6value = {{GEP|Soft clay|10}}
+|Output6note = (buying [[soft clay pack]]s)
+|Location = [[Motherlode Mine]]
+|Category = Skilling
+|SkillCategory = Mining
+|Members = Yes
+|Details ='''The profit rate assumes {{#var:kph}} pay-dirts are excavated per hour by default. Other assumptions include that the player has 99 Mining and is wearing the [[prospector's outfit]] and has all upgrades to the mine purchased. For the expected profit rates at lower levels, see the table at the bottom of the guide.'''
+
+[[Motherlode Mine]], located in the [[Falador]] [[Dwarven Mines]], is a somewhat popular Mining training method as it is low effort, can yield good profit and 30,000-60,000 Mining [[experience]] per hour. 
+
+By mining [[pay-dirt]] and cleaning it in the machine located in the centre of the mine, players collect random [[ores]] from the sack. Depending on their mining level they  can obtain [[coal]], [[gold ore|gold]] ({{Coins|{{GEP|Gold ore}}}}), [[mithril ore|mithril]] ({{Coins|{{GEP|Mithril ore}}}}), [[adamantite ore|adamantite]] ({{Coins|{{GEP|Adamantite ore}}}}), and [[runite ore|runite]] ({{Coins|{{GEP|Runite ore}}}}).
+
+Randomly, players can also receive [[golden nuggets]] that can be traded in for a [[prospector's outfit]], which grants a 2.5% XP boost to Mining if the full set is worn. 
+
+At 57 Mining, which cannot be boosted, 100 nuggets can be spent to unlock permanent access the upper level which has veins with longer depletion timers. For another 50 nuggets, a chute can be unlocked to deposit pay dirt from the top floor instead of needing to use the ladder. For 200 nuggets the pay-dirt sack can be upgraded to hold 189 ore instead of 108 ore.
+
+A [[dragon pickaxe]] or [[crystal pickaxe]] are strongly recommended.
+
+Using a charged amulet of glory and a gem bag only slightly raises the overall profit due to how receiving a gem works. However, due to the sack capacities being a multiple of 27, holding a gem bag (or hammer) has no negative effect on rates.
+
+A coal bag can be used to speed up the banking of the ores retrieved from the sack (best used with an upgraded sack).
+
+Upon completing the [[Elite Falador Diary|Elite]] [[Falador Achievement Diary]], players will have an increased chance of receiving higher ores when cleaning pay-dirt, which will increase profit per hour.
+}}
+{| class="wikitable"
+!XP/Profit per hour
+!Level 31
+!Level 41
+!Level 61
+!Level 70 
+! Level 85
+!Level 99
+|-
+|Mining XP per hour
+|13,106
+|26,000
+|45,000
+|48,000 
+|55,000
+|64,000
+|-
+|Profit per hour
+|{{Coins|floor(211.387*({{GEP|Coal|1}}*0.93616))}}
+|{{Coins|floor(250*({{GEP|Gold ore|1}}*0.42162+{{GEP|Coal|1}}*0.62616))}}
+|{{Coins|floor(471.935*({{GEP|Mithril ore|1}}*0.21064+{{GEP|Gold ore|1}}*0.34162+{{GEP|Coal|1}}*0.25316))}}
+|{{Coins|floor(489.112*({{GEP|Adamantite ore|1}}*0.08564+{{GEP|Mithril ore|1}}*0.21064+{{GEP|Gold ore|1}}*0.32162+{{GEP|Coal|1}}*0.23616))}}
+|{{Coins|floor(693.548*({{GEP|Runite ore|1}}*0.01288+{{GEP|Adamantite ore|1}}*0.10301+{{GEP|Mithril ore|1}}*0.21064+{{GEP|Gold ore|1}}*0.20833+{{GEP|Coal|1}}*0.22916))}}
+|{{Coins|floor(870.967*({{GEP|Runite ore|1}}*0.01288+{{GEP|Adamantite ore|1}}*0.10301+{{GEP|Mithril ore|1}}*0.21064+{{GEP|Gold ore|1}}*0.20833+{{GEP|Coal|1}}*0.22916))}}
+|-
+|Profit per hour with [[Crystal pickaxe]] (+3.03%)
+|N/A
+|N/A
+|N/A
+|N/A
+|{{Coins|floor(714.562*({{GEP|Runite ore|1}}*0.01288+{{GEP|Adamantite ore|1}}*0.10301+{{GEP|Mithril ore|1}}*0.21064+{{GEP|Gold ore|1}}*0.20833+{{GEP|Coal|1}}*0.22916))}}
+|{{Coins|floor(897.357*({{GEP|Runite ore|1}}*0.01288+{{GEP|Adamantite ore|1}}*0.10301+{{GEP|Mithril ore|1}}*0.21064+{{GEP|Gold ore|1}}*0.20833+{{GEP|Coal|1}}*0.22916))}}
+|}
+{{Money making}}

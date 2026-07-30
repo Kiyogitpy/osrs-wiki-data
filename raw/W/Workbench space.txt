@@ -1,0 +1,91 @@
+{{External|rs}}
+{{Infobox Scenery
+|name = Workbench space
+|image = [[File:Workbench space.png|280px]]
+|release = [[31 May]] [[2006]]
+|update = PLAYER-OWNED HOUSES!
+|members = Yes
+|quest = No
+|location = [[Player-owned house]] ([[workshop]])
+|options = Build
+|examine = You can build a workbench here.
+|map = No
+|id = 15439
+}}
+'''Workbench space''' is a [[hotspot]] in the [[workshop]] of a [[player-owned house]] that is only visible to the player when in [[building mode]].
+
+==Uses==
+{| class="wikitable align-center-1"
+|-
+!colspan=2|Item
+!Use
+|-
+|{{plinkt|Wooden workbench|pic=Wooden workbench icon}}
+|Make [[flatpack]] items up to level 20.
+|-
+|{{plinkt|Oak workbench|pic=Oak workbench icon}}
+|Make [[flatpack]] items up to level 40.
+|-
+|{{plinkt|Steel framed workbench|pic=Steel framed workbench icon}}
+|Make [[flatpack]] items up to level 60.
+|-
+|{{plinkt|Bench with vice|pic=Bench with vice icon}}
+|Make [[flatpack]] items up to level 80.
+|-
+|{{plinkt|Bench with lathe|pic=Bench with lathe icon}}
+|Make [[flatpack]] items of all levels.
+|}
+
+==Creation Menu==
+{|class="wikitable align-left-4" style="text-align:center;"
+!Key<ref>Press this key on your keyboard while in the Creation Menu to build this item.</ref>
+!{{SCP|Construction}} Level
+!colspan=2|Workbench
+!Materials
+!Experience
+!Upgrade Cost
+!Total Cost
+|-
+|1
+|17
+|{{plinkt|Wooden workbench|pic=Wooden workbench icon}}
+|{{plink|Plank}} x5<br/>{{plink|Nails|pic=Steel nails}} x5
+|143
+|{{NA}}
+|{{Coins|{{GEP|Plank|5}} + {{NailsCost|min|quantity=5}}}} - {{Coins|{{GEP|Plank|5}} + {{NailsCost|max|quantity=5}}}}<ref>Cost changes depending on the type of nails used.</ref>
+|-
+|2
+|32
+|{{plinkt|Oak workbench|pic=Oak workbench icon}}
+|{{plink|Oak plank}} x5
+|300
+|{{NA}}
+|{{Coins|{{GEP|Oak plank|5}}}}
+|-
+|3
+|46
+|{{plinkt|Steel framed workbench|pic=Steel framed workbench icon}}
+|{{plink|Oak plank}} x6<br/>{{plink|Steel bar}} x4
+|440
+|{{NA}}
+|{{Coins|{{GEP|Oak plank|6}} + {{GEP|Steel bar|4}}}}
+|-
+|4
+|62
+|{{plinkt|Bench with vice|pic=Bench with vice icon}}
+|{{plink|Steel framed workbench|pic=Steel framed workbench icon}}<br/>{{plink|Oak plank}} x2<br/>{{plink|Steel bar}}
+|140
+|{{Coins|{{GEP|Oak plank|2}} + {{GEP|Steel bar}}}}
+|{{Coins|{{GEP|Oak plank|8}} + {{GEP|Steel bar|5}}}}
+|-
+|5
+|77
+|{{plinkt|Bench with lathe|pic=Bench with lathe icon}}
+|{{plink|Bench with vice|pic=Bench with vice icon}}<br/>{{plink|Oak plank}} x2<br/>{{plink|Steel bar}}
+|140
+|{{Coins|{{GEP|Oak plank|2}} + {{GEP|Steel bar}}}}
+|{{Coins|{{GEP|Oak plank|10}} + {{GEP|Steel bar|6}}}}
+|}
+{{Reflist}}
+
+{{Workshop}}

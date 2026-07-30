@@ -1,0 +1,57 @@
+{{Infobox Item
+|version1 = Unpowered
+|version2 = Powered
+|name1 = Bottled dragonbreath (unpowered)
+|name2 = Bottled dragonbreath
+|image1 = [[File:Bottled dragonbreath (unpowered).png]]
+|image2 = [[File:Bottled dragonbreath.png]]
+|release = [[10 January]] [[2019]]
+|update = The Kebos Lowlands
+|members = Yes
+|quest = No
+|tradeable = Yes
+|equipable = No
+|stackable = No
+|noteable = Yes
+|options1 = Inspect, Drop
+|options2 = Drop
+|examine1 = Several dragonfruit were squeezed into this vial.
+|examine2 = Several dragonfruit were squeezed into this vial and it has been powered by the fires of Mount Karuulm.
+|value = 500
+|weight = 0.080
+|exchange = Yes
+|id1 = 22999
+|id2 = 23002
+}}
+{{Synced switch
+|version1 = [[File:Bottled dragonbreath (unpowered) detail.png|left|110px]]
+|version2 = [[File:Bottled dragonbreath detail.png|left|110px]]
+}}
+'''Bottled dragonbreath''' is an item obtained from using ten [[dragonfruit]] on a [[vial]]. Once doing so, it becomes an unpowered bottled dragonbreath. To charge it, players must use it on a [[Sulphur Vent (Mount Karuulm)|sulphur vent]] on [[Mount Karuulm]] (one is found outside the bank). Players will take a small amount of damage (2 Hitpoints) during the process if they are not wearing [[ice gloves]] or [[smiths gloves (i)]].
+
+Once powered, it can be used on a [[dragonfire shield]] or [[dragonfire ward|ward]] to instantly charge them to full, consuming the item. The [[ancient wyvern shield]] cannot be charged with bottled dragon breath.
+[[File:Making bottled dragonbreath.png|thumb|left|300px|A player bathes the unpowered dragonbreath in the lava of Mount Karuulm to charge it.]]
+==Creation==
+===Unpowered===
+{{Recipe
+|members = Yes
+|ticks = 1
+|mat1 = Vial
+|mat2 = Dragonfruit
+|mat2quantity = 10
+|output1 = Bottled dragonbreath (unpowered)
+}}
+
+===Powered===
+{{Recipe
+|members = Yes
+|ticks = 0
+|facilities = Sulphur Vent (Mount Karuulm)
+|mat1 = Bottled dragonbreath (unpowered)
+|output1 = Bottled dragonbreath
+}}
+
+==Money making==
+{{Mmgsection|Making bottled dragonbreath}}
+
+{{Potions}}

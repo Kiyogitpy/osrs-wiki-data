@@ -1,0 +1,63 @@
+{{External|rs|rsc}}
+{{Infobox Item
+|name = Magic ogre potion
+|image = [[File:Magic ogre potion.png]]
+|release = [[7 May]] [[2003]]
+|update = New - Watch Tower Quest!
+|members = Yes
+|quest = [[Watchtower]]
+|tradeable = No
+|equipable = No
+|stackable = No
+|noteable = No
+|options = Drop
+|examine = A dangerous magical liquid.
+|value = 120
+|weight = 0.025
+|id = 2395
+}}
+[[File:Magic ogre potion detail.png|left|100px]]
+The '''magic ogre potion''' is a [[quest item]] in the [[Watchtower]] [[quest]]. It is used to kill [[ogre shaman]]s in the [[Ogre Enclave]] below [[Gu'Tanoth]].
+
+It is made by adding to a [[vial of water]] a [[guam leaf]], [[jangerberries]], and [[ground bat bones]], in that order, and then bringing the resulting [[Potion (Watchtower)|potion]] to the [[Watchtower Wizard]] to enchant. Making the potion requires 14 [[Herblore]]. This item will disappear when dropped. Before dropping the item, it will ask for confirmation, stating: ''"This item will likely break if you put it down here, and you will have to go looking for another."''
+
+Using the potion to kill the [[ogre shaman]]s during the quest requires 14 [[Magic]]. After using it to kill the last [[Ogre shaman]] it will become an empty [[vial]]. The magic ogre potion cannot be made after the quest, and if one is brought to the Watchtower Wizard, he will confiscate the potion, claiming it is too dangerous.
+
+[[File:Watchtower - Killing ogre shaman.gif|frame|right|An ogre shaman dies as a player uses the potion on it.]]
+
+==Creation==
+{{Recipe
+|notes = {{SCP|Quest}} Partial completion of [[Watchtower]]
+|members = Yes
+|ticks = 
+|facilities = Watchtower Wizard
+|mat1 = Potion (Watchtower)
+|mat1cost = No
+|output1 = Magic ogre potion
+|output1cost = No
+}}
+
+{{Recipe
+|skill1 = Herblore
+|skill1lvl = 14
+|skill1boostable = Yes
+|skill1exp = 20
+|notes = {{SCP|Quest}} Partial completion of [[Watchtower]]
+|members = Yes
+|ticks = 
+|facilities = Watchtower Wizard
+|mat1 = Vial of water
+|mat2 = Guam leaf
+|mat3 = Jangerberries
+|mat4 = Ground bat bones
+|mat4cost = No
+|output1 = Magic ogre potion
+|output1cost = No
+|bucket = no
+}}
+
+==Trivia==
+*Using the potion on an [[Enclave guard]] won't have any effect, but it also doesn't produce the normal "Nothing interesting happens." message. It's possible that a unique interaction was planned but never fully coded in.
+
+{{Potions}}
+{{Watchtower}}

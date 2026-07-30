@@ -1,0 +1,111 @@
+{{External|rs=Mixed chemicals (step 1)|rsc=Unfinished potion}}
+{{Infobox Item
+|version1 = Step 1
+|version2 = Step 2
+|name = Mixed chemicals
+|image1 = [[File:Mixed chemicals.png]]
+|image2 = [[File:Mixed chemicals (Step 2).png]]
+|release = [[9 July]] [[2003]]
+|update = New Digsite Quest!
+|members = Yes
+|quest = [[The Dig Site]]
+|tradeable = No
+|equipable = No
+|stackable = No
+|noteable = No
+|options = Drop
+|examine = A mixture of strong chemicals.
+|value = 1
+|weight1 = 0.030
+|weight2 = 0.035
+|id1 = 705
+|id2 = 706
+}}
+{{Synced switch
+|version1 = [[File:Mixed chemicals detail.png|left|120px]]
+|version2 = [[File:Mixed chemicals (Step 2) detail.png|left|120px]]
+}}
+'''Mixed chemicals''' are used in the [[The Dig Site]] to create the [[chemical compound]]. It is made by combining [[nitroglycerin]] with [[ammonium nitrate]], granting 2 [[Herblore]] experience. The chemicals can then be combined with [[ground charcoal]], granting 2.5 Herblore experience, to make step 2 of the compound. Finally, it can be combined with an [[arcenia root]] to make the [[chemical compound]], granting 3 Herblore experience. 
+
+Due to the nitroglycerin, dropping the mixed chemicals will cause an explosion that destroy the item and deals a significant amount of damage to the player. The chemicals deal 45 damage after step 1, or 55 damage after the addition of ground charcoal in step 2, but the damage is not lethal.
+
+==Creation==
+===Step 1===
+{{Recipe
+|skill1 = Herblore
+|skill1lvl = 6
+|skill1boostable = Yes
+|skill1exp = 2.5
+|notes = {{SCP|Quest}} Partial completion of [[The Dig Site]]
+|members = Yes
+|ticks = 1
+|mat1 = Nitroglycerin
+|mat1cost = No
+|mat2 = Ammonium nitrate
+|mat2cost = No
+|output1 = Mixed chemicals#Step 1
+|output1pic = Mixed chemicals
+|output1txt = Mixed chemicals (Step 1)
+|output1cost = No
+}}
+
+===Step 2===
+{{Recipe
+|skill1 = Herblore
+|skill1lvl = 8
+|skill1boostable = Yes
+|skill1exp = 2.5
+|notes = {{SCP|Quest}} Partial completion of [[The Dig Site]]
+|members = Yes
+|ticks = 1
+|mat1 = Mixed chemicals#Step 1
+|mat1pic = Mixed chemicals
+|mat1txt = Mixed chemicals (Step 1)
+|mat1cost = No
+|mat2 = Ground charcoal
+|mat2cost = No
+|output1 = Mixed chemicals (Step 2)
+|output1cost = No
+}}
+
+==Products==
+{{Uses material list|Mixed chemicals (Step 2)}}
+
+==Changes==
+
+===Gallery (beta)===
+{{Switch infobox
+|text1 = Step 1
+|item1 =
+|text2 = Step 2
+|item2 =
+}}
+{|style="text-align: center" cellpadding="15"
+|
+{{Synced switch
+|version1 = [[File:Mixed chemicals detail (beta).png|center|300x150px]]
+|version2 = [[File:Mixed chemicals (Step 2) detail (beta).png|center|300x150px]] 
+}}
+|
+{{Synced switch
+|version1 = [[File:Mixed chemicals detail.png|center|300x150px]]
+|version2 = [[File:Mixed chemicals (Step 2) detail.png|center|300x150px]] 
+}}
+|-
+|
+{{Synced switch
+|version1 = [[File:Mixed chemicals (beta).png|center]]
+|version2 = [[File:Mixed chemicals (Step 2) (beta).png|center]] 
+}}
+|
+{{Synced switch
+|version1 = [[File:Mixed chemicals.png|center]]
+|version2 = [[File:Mixed chemicals (Step 2).png|center]] 
+}}
+|-
+|RuneScape 2<br/>Beta
+|29 March 2004 –<br/>present
+|}
+
+{{Items that can damage oneself}}
+{{The Dig Site}}

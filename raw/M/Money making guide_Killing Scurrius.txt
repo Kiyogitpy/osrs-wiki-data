@@ -1,0 +1,85 @@
+{{Mmgtable
+|Activity = Killing [[Scurrius]]
+|Image = [[File:Scurrius.png|300px]]
+|Skill =
+* {{SCP|Combat|60+}}
+* {{SCP|Prayer|43+}}
+|Item =
+* [[Rat bone weapons|Rat bone weapon]]
+* [[Prayer boosting gear]] to reduce supply costs.
+* See [[Scurrius/Strategies]] for detailed equipment.
+|Experience1 = Combat
+|Experience1num = 2360 <!--Assuming 500hp plus one set of rats = 590hp-->
+|Experience2 = Hitpoints
+|Experience2num = 787
+|isperkill = y
+|kph = 40
+|Input1 = Divine super combat potion(4)
+|Input1num = 3
+|Input1isph = y
+|Input2 = Prayer potion(4)
+|Input2num = 10
+|Input2isph = y
+|Input3 = {{Cheap food}}
+|Input3num = 10
+|Input3isph = y
+|Output1 = Rune chainbody
+|Output1num = {{#expr:1*(6/100)}}
+|Output2 = Rune battleaxe
+|Output2num = {{#expr:1*(6/100)}}
+|Output3 = Rune sq shield
+|Output3num = {{#expr:1*(6/100)}}
+|Output4 = Rune full helm
+|Output4num = {{#expr:1*(6/100)}}
+|Output5 = Rune med helm
+|Output5num = {{#expr:1*(6/100)}}
+|Output6 = Adamant platebody
+|Output6num = {{#expr:1*(6/100)}}
+
+|Output7 = Rune arrow
+|Output7num = {{#expr:(20+(50-20)/2)*(6/100)}}
+|Output8 = Adamant arrow
+|Output8num = {{#expr:(20+(50-20)/2)*(6/100)}}
+
+|Output9 = Chaos rune
+|Output9num = {{#expr:(70+(125-70)/2)*(6/100)}}
+|Output10 = Death rune
+|Output10num = {{#expr:(40+(90-40)/2)*(3/100)}}
+|Output11 = Law rune
+|Output11num = {{#expr:(10+(30-10)/2)*(3/100)}}
+
+|Output12 = Prayer potion(4)
+|Output12num = {{#expr:1*(6/100)}}
+|Output13 = Coins
+|Output13num = {{#expr:(1000+(9000-1000)/2)*(6/100)}}
+|Output13value = 1
+|Location = [[Varrock sewers]]
+|Category = Combat/Low
+|Intensity = High
+|Members = Yes
+|Details = '''The listed profit rate assumes {{#var:kph}} kills per hour, but over 60 is possible with maxed stats and gear. Your expected profit will vary depending on your kills per hour and resources spent.'''
+
+{{#vardefine:oneScurriusKill|{{#expr:
+{{GEP|Rune chainbody}}*(1*(6/100))+
+{{GEP|Rune battleaxe}}*(1*(6/100))+
+{{GEP|Rune sq shield}}*(1*(6/100))+
+{{GEP|Rune full helm}}*(1*(6/100))+
+{{GEP|Rune med helm}}*(1*(6/100))+
+{{GEP|Adamant platebody}}*(1*(6/100))+
+{{GEP|Rune arrow}}*((20+(50-20)/2)*(6/100))+
+{{GEP|Adamant arrow}}*((20+(50-20)/2)*(6/100))+
+{{GEP|Chaos rune}}*((70+(125-70)/2)*(6/100))+
+{{GEP|Death rune}}*((40+(90-40)/2)*(3/100))+
+{{GEP|Law rune}}*((10+(30-10)/2)*(3/100))+
+{{GEP|Prayer potion(4)}}*(1*(6/100))+
+1*((1000+(9000-1000)/2)*(6/100))
+}}}}
+The average Scurrius kill is worth {{Coins|floor({{#var:oneScurriusKill}})}}.
+
+Scurrius is primarily killed for its high combat experience rates rather than profit, and serves as an introduction to [[PvM]] mechanics. Supply costs can significantly reduce profits. Players who minimise resource usage through efficient gear, prayer management, and faster kill times can still achieve modest profit while training.
+
+
+==Strategy==
+See the [[Scurrius/Strategies|strategy guide]] for additional information.
+}}
+{{Money making}}

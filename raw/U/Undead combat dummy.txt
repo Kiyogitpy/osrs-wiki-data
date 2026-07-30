@@ -1,0 +1,112 @@
+{{Switch infobox
+|text1 = Detached
+|item1 = 
+{{Infobox Construction
+|name = Undead combat dummy
+|image = [[File:Undead combat dummy built.png|250x250px]]
+|icon = [[File:Undead combat dummy icon.png]]
+|furniturename = Undead combat dummy
+|release = [[29 September]] [[2016]]
+|update = Duel Arena Improvements
+|level = 53
+|experience = 220
+|room = [[Combat room]]
+|hotspot = [[Combat dummy space]]
+|flatpack = No
+|examine = The sandbag needs attaching before I can use it.
+|id = 29337
+|itemid = 20746
+|leagueRegion = No
+}}
+|text2 = Attached
+|item2 = 
+{{Infobox NPC
+|name = Undead Combat dummy
+|image = [[File:Undead Combat dummy (NPC).png|250x250px]]
+|release = [[29 September]] [[2016]]
+|update = Duel Arena Improvements
+|members = Yes
+|location = Player-owned houses
+|options = Attack, Detach, Upgrade, Remove
+|examine = This dummy is very susceptible to any sort of combat, and functions as any slayer task.
+|map = No
+|id = 7413
+|leagueRegion = No
+}}
+}}
+The '''undead combat dummy''' can be built in the [[combat dummy space]] of the [[combat room]] in a [[player-owned house]]. It requires 53 [[Construction]] to upgrade the [[combat dummy]] and gives 220 [[experience]] when built. The player must have a [[hammer]] and a [[saw]] in their inventory to build it. The [[black mask]] used in construction must not have any charges; charged black masks can be uncharged by right clicking.
+
+In addition to the function of its predecessor (i.e. that the player will always hit their max hit when attacking the dummy), it also acts as an [[undead]] creature, a [[demon]]ic creature, and a [[Slayer task]]. Players can use an undead combat dummy to see how their max hit against a monster improves if they use a [[salve amulet]], [[black mask]]/[[slayer helmet]], or [[demonbane weapons]].
+
+It can be upgraded to an [[ornate undead combat dummy]] at 58 Construction, which requires a [[gold leaf]] and gives 300 Construction [[experience]].
+
+Note that removing the undead combat dummy will destroy the black mask. Once the undead combat dummy is built, there is no way to re-obtain the mask.
+
+==Creation==
+===Upgrade===
+{{Recipe
+|skill1 = Construction
+|skill1lvl = 53
+|skill1boostable = Yes
+|skill1exp = 220
+|members = Yes
+|ticks = 5
+|tools = Saw, Hammer
+|mat1 = Combat dummy
+|mat1pic = Combat dummy icon
+|mat1cost = 0
+|mat2 = Black mask
+|mat3 = Bucket of slime
+|mat3quantity = 4
+|mat3cost = 0
+|output1 = Undead combat dummy
+|output1pic = Undead combat dummy icon
+|output1cost = 0
+|output1subtxt = Upgrade
+}}
+
+===Total===
+''The experience shown is the total amount accumulated from the base furniture to this built furniture.''
+{{Recipe
+|skill1 = Construction
+|skill1lvl = 53
+|skill1boostable = Yes
+|skill1exp = 880
+|members = Yes
+|ticks = 5
+|tools = Saw, Hammer
+|mat1 = Teak plank
+|mat1quantity = 5
+|mat2 = Bolt of cloth
+|mat2quantity = 4
+|mat3 = Bucket of sand
+|mat3quantity = 5
+|mat4 = Black mask
+|mat5 = Bucket of slime
+|mat5quantity = 4
+|mat5cost = 0
+|output1 = Undead combat dummy
+|output1pic = Undead combat dummy icon
+|output1cost = 0
+|output1subtxt = Total
+}}
+
+==Products==
+{{Uses material list|Undead combat dummy}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 7 February 2024
+|update = Poll 80 Wilderness Changes & More
+|poll = 
+|change = Players can now attack the dummy whilst equipping imbued weapons and [[Ancient Warriors' equipment]] from the [[Bounty Hunter Store]].
+}}
+{{Subject changes
+|date = 6 October 2016
+|update = The Hill Giant Boss
+|change = The item in the build interface was renamed from "Combat dummy" to "Undead combat dummy".
+}}
+{{Subject changes footer}}
+
+{{Combat room}}

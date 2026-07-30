@@ -1,0 +1,55 @@
+{{Otheruses|the NPC variant|the Forestry Event|Woodcutting Leprechaun (Forestry event)}}
+{{Infobox NPC
+|name = Woodcutting Leprechaun
+|image = [[File:Woodcutting Leprechaun.png|120px]]
+|release = [[28 June]] [[2023]]
+|update = Forestry: The Way of the Forester - Part One
+|aka = Leppy, Lepper, Lep
+|members = Yes
+|race = [[Leprechaun]]
+|location = [[Forestry events]]
+|options = Talk-to, Deposit
+|examine = Helps foresters bank.
+|map = No
+|id = 12163
+|leagueRegion = General
+}}
+[[File:Woodcutting Leprechaun chathead.png|left]]
+The '''Woodcutting Leprechaun''' appears as part of the [[Woodcutting Leprechaun (Forestry event)|Woodcutting Leprechaun]] [[Forestry#Forestry_events|Forestry event]]. Players who were actively cutting trees near the event when he appears can use his services as a [[bank deposit box]] for all items in the inventory and [[log basket]]. If players were not eligible to partake in an event, he will only allow players to deposit [[Woodcutting]] resources instead.
+
+Standing inside the rainbow for a short time will give the player a message,{{mes|You feel more in touch with the trees after standing in the rainbow.}} This will allow the player to have a chance of receiving [[anima-infused bark]] while chopping trees. As this wears off the player will receive a message, {{mes|You use the last of your leprechaun's luck to gather some Anima-infused bark.}}
+
+After 50-70 seconds have passed, the leprechaun will despawn.{{CiteTwitter|author=Mod Ash|url=https://twitter.com/JagexAsh/status/1706265175353851921|date=25 September 2023|archiveurl=https://reldo.runescape.wiki/i/105622|archivedate=25 September 2023|quote=Around 50-70 secs, if I'm reading my colleagues' code correctly.}} Players currently talking to the leprechaun won't be able to deposit after he disappears. Before leaving he will exclaim {{overhead|I'll have to go shortly...}} giving players 38 ticks (22.8s) to use his services before he moves on.
+
+==Leprechaun's luck==
+{{DropLogProject|kills=33123}}
+
+Eligible players who stand under [[End of Rainbow|ends of rainbows]] during the Forestry event will receive on average 2.4 stacks of leprechaun's luck for each rainbow.
+
+Successfully chopping a tree while having leprechaun's luck provides on average 22.4 anima bark, along with bonus experience (in addition to the log chopped) of approximately <math>\text{Woodcutting level}\times1.33 + 38.7</math>.{{Fact|Testing shows it's closer to 1.8x at level 79-81.}}
+
+{{DropsTableHead}}
+{{DropsLineReward|name=Anima-infused bark|quantity=22|rarity=3/5|gemw=no}}
+{{DropsLineReward|name=Anima-infused bark|quantity=23|rarity=2/5|gemw=no}}
+{{DropsTableBottom}}
+
+If using the [[Official Client]], players can enable the option to show the amount of remaining luck on their [[Settings#Buff bar|buff bar]] either if equipping an axe or not. Stacks of luck persist indefinitely and through world hopping until used. The max stack of luck you can have is 51.
+
+==Dialogue==
+{{hastranscript|npc}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 5 July 2023
+|update = Forestry: Part One - Feedback Changes
+|change = 
+* The leprechaun will now deposit [[teak logs|teak]], [[Mahogany logs|mahogany]], and [[arctic pine logs]].
+* The leprechaun will no longer interrupt activities when it spawns.
+}}
+{{Subject changes footer}}
+
+==References==
+{{Reflist}}
+
+{{Forestry}}

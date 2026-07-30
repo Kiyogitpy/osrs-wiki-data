@@ -1,0 +1,151 @@
+{{External|rs}}
+{{Infobox NPC
+|version1 = Bearded
+|version2 = Clean-shaven
+|version3 = Female
+|name = Villager
+|image1 = [[File:Villager (bearded).png|104px]]
+|image2 = [[File:Villager (clean-shaven).png|103px]]
+|image3 = [[File:Villager (female).png|91px]]
+|release = [[4 April]] [[2005]]
+|update = Ali Morrisane and Pollnivneach
+|members = Yes
+|race = [[Human]]
+|quest = [[The Feud]]
+|location = [[Pollnivneach]]
+|gender1 = Male
+|gender2 = Male
+|gender3 = Female
+|options = Talk-to, Pickpocket
+|examine1 = An old male villager.
+|examine2 = Male desert villager.
+|examine3 = Female desert villager.
+|map = No
+|id1 = 3552,3553,3554
+|id2 = 3555,3556,3557
+|id3 = 3558,3559,3560
+|leagueRegion = Desert
+}}
+{{Synced switch
+|version1 = [[File:Villager (bearded) chathead.png|left]]
+|version2 = [[File:Villager (clean-shaven) chathead.png|left]]
+|version3 = [[File:Villager (female) chathead.png|left]]
+}}
+
+'''Villagers''' are generic inhabitants of [[Pollnivneach]]. During [[The Feud]] [[quest]], they are used to teach the player different methods of [[thieving]].
+
+Initially, villagers can be [[Thieving#Pickpocketing|pickpocketed]] like other NPCs. After being pickpocketed once, any further attempts will fail, and the player must pay the [[street urchin]] to distract them before being able to pickpocket them again. After that method, the player must use a [[blackjack]] in order to pickpocket villagers.
+
+After the quest, they can only be pickpocketed using the blackjack method. A successful knockout on a villager grants 8 [[Thieving]] experience. However, you will gain no experience from pickpocketing the Villager (you still receive the gold).
+
+==Locations==
+{{LocTableHead}}
+{{LocLine
+|name = Villager
+|location = [[Pollnivneach]]
+|levels = N/A
+|members = Yes
+|mapID = 0
+|plane = 0
+|x:3362,y:2975|x:3358,y:2969|x:3355,y:2949|x:3361,y:2969|x:3363,y:2963|x:3355,y:2957|x:3342,y:2954|x:3365,y:2991|x:3367,y:2983|x:3359,y:2975|x:3361,y:2967|x:3349,y:2954
+|mtype = pin
+|leagueRegion = Desert
+}}
+{{LocLine
+|name = Villager
+|location = [[Pollnivneach]], {{FloorNumber|uk=1}}
+|levels = N/A
+|members = Yes
+|mapID = 0
+|plane = 1
+|x:3367,y:2991
+|mtype = pin
+|leagueRegion = Desert
+}}
+{{LocLine
+|name = Villager
+|location = [[Pollnivneach]], {{FloorNumber|uk=2}}
+|levels = N/A
+|members = Yes
+|mapID = 0
+|plane = 2
+|x:3356,y:2984
+|mtype = pin
+|leagueRegion = Desert
+}}
+{{LocTableBottom}}
+
+==Pickpocketing==
+{{Thieving info
+|name = Villager
+|level = 30
+|xp = 8
+|type = Pickpocket
+|tool = None, [[Blackjack]]
+}}
+{{DropsTableHead}}
+{{DropsLineSkill|name=Coins|quantity=5|rarity=Always|skill=Thieving}}
+{{DropsTableBottom}}
+
+===Tertiary===
+{{DropsTableHead}}
+{{DropsLineSkill
+|name=Rocky
+|quantity=1
+|skill=thieving
+|rarity=1/256,461
+|altrarity=1/254736
+|altraritydash=yes
+|raritynotes=
+{{CiteTwitter
+|author=Mod Kieren
+|url=https://twitter.com/JagexKieren/status/780410304731709440
+|date=26 September 2016
+|archiveurl=https://reldo.runescape.wiki/i/104505
+|archivedate=26 May 2020
+|quote=Okay... first one! Thieving pet rates! Others soon :). Retweet! [https://pbs.twimg.com/media/CtSTBe9XEAABH3h.jpg]
+}}{{Refn|group=d| The drop rate increases with Thieving level; see [[Rocky#Drop_rates|Rocky]] page for more details.}}
+}}
+{{DropsTableBottom}}
+
+==Dialogue==
+{{Hastranscript|npc}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 3 December 2025
+|update = Sailing XP Review & Further Fixes
+|change = The icon for the Villager in the Thieving pickpocketing skill guide no longer displays as the head of a troll.
+}}
+{{Subject changes
+|date = 5 November 2025
+|update = Sailing Technical Pre-Release
+|change = The icon for the Villager in the Thieving pickpocketing skill guide incorrectly displays as the head of a troll.
+}}
+{{Subject changes
+|date = 22 June 2005
+|update = Rogues Den + Tweaks
+|change = The NPC's appearance was altered again with the second rework of female bodykits.
+}}
+{{Subject changes
+|date = 31 May 2005
+|update = New Female Bodykit
+|change = The NPC's appearance was altered with the rework of female bodykits.
+}}
+{{Subject changes footer}}
+===Gallery (historical)===
+{|style="text-align: center" cellpadding="15"
+|[[File:Villager (historical v1).png|center|300x150px]]
+|[[File:Villager (historical v2).png|center|300x150px]]
+|[[File:Villager (female).png|center|300x150px]]
+|-
+|4 April 2005 –<br/>31 May 2005
+|31 May 2005 –<br/>22 June 2005
+|22 June 2005 –<br/>present
+|}
+==References==
+{{Reflist}}
+{{Pickpocket}}
+{{The Feud}}
+{{Pollnivneach}}

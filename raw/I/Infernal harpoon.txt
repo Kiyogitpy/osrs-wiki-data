@@ -1,0 +1,177 @@
+{{Infobox Item
+|version1 = Charged
+|version2 = Uncharged
+|name1 = Infernal harpoon
+|name2 = Infernal harpoon (uncharged)
+|image1 = [[File:Infernal harpoon.png]]
+|image2 = [[File:Infernal harpoon (uncharged).png]]
+|release = [[5 January]] [[2017]]
+|update = Chambers of Xeric
+|members = Yes
+|quest = No
+|tradeable = No
+|equipable = Yes
+|stackable = No
+|noteable = No
+|options1 = Wield, Check, Drop
+|options2 = Wield, Drop
+|wornoptions1 = Check
+|wornoptions2 = None
+|examine1 = A very powerful, fiery harpoon.
+|examine2 = A formerly powerful, fiery harpoon.
+|value1 = 99801
+|value2 = 99800
+|weight = 2.267
+|id1 = 21031
+|id2 = 21033
+}}
+{{Synced switch
+|version1 = [[File:Infernal harpoon detail.png|left|130px]]
+|version2 = [[File:Infernal harpoon (uncharged) detail.png|left|130px]]
+}}
+The '''infernal harpoon''' is a special non-tradeable [[harpoon]] created by using a [[smouldering stone]] on a [[dragon harpoon]], requiring 75 [[Fishing]]{{Boostable|no}} and 85 [[Cooking]]{{Boostable|no}} to craft. This cannot be boosted. It is non-reversible and grants 350 [[Cooking]] and 200 [[Fishing]] experience. It can be stored in a [[tackle box]].
+
+[[Fish]] caught with a charged harpoon have a 1/3 ''(33%)'' chance to be cooked and destroyed instantly, granting half of the [[Cooking]] experience that would normally be gained from cooking the fish otherwise. [[Harpoonfish]] caught within the [[Tempoross]] minigame are '''not''' destroyed when cooked, making it a popular upgrade that saves 3 ticks (1.8 seconds) per fish. The harpoon will '''not''' consume big fish, such as the [[big shark]].{{CiteTwitter|author=Mod Ash|url=https://twitter.com/JagexAsh/status/824552549650927616|date=26 January 2017|archiveurl=https://reldo.runescape.wiki/i/100483|archivedate=29 May 2020|quote=Incidentally, if you do get a big fish, the infernal harpoon will NOT incinerate it.}} Fishing training methods using [[tick manipulation]] also can use the infernal harpoon to avoid dropping 1/3rd of the fish caught.
+
+Since it cannot revert to its components and cannot be traded, if lost on death in level 20 or higher [[Wilderness]] it is converted to {{coins|11000}}.
+
+If all 5,000 charges are used on [[raw shark]]s, 525,000 Cooking experience will be gained which would save about 2 hours of cooking and destroy {{Coins|({{GEP|Raw shark}} * 5000)}} in fish.
+
+When using the infernal harpoon at leaping harpoonfish spots at [[Tempoross]], or when using it with [[Rada's blessing]] and/or [[spirit flakes]], the extra fish has a separate independent chance to be cooked.
+
+==Combat stats==
+{{Infobox Bonuses
+|version1 = Charged
+|version2 = Uncharged
+|astab = +38
+|aslash = +32
+|acrush = 0
+|amagic = 0
+|arange = 0
+|dstab = 0
+|dslash = +1
+|dcrush = 0
+|dmagic = 0
+|drange = 0
+|str = +42
+|rstr = 0
+|mdmg = 0
+|prayer = 0
+|slot = weapon
+|speed = 5
+|attackrange = 1
+|combatstyle = Stab Sword
+|image = [[File:Infernal harpoon equipped.png|190px]]
+|altimage1 = [[File:Infernal harpoon equipped female.png|190px]]
+|altimage2 = [[File:Infernal harpoon (uncharged) equipped female.png|190px]]
+}}
+
+{{CombatStyles|Stab Sword|speed=5|attackrange=1}}
+
+==Special Attack==
+The infernal harpoon has the same special attack as the [[dragon harpoon]], ''Fishstabber'', that provides a visible +3 [[boost]] to [[Fishing]], consuming 100% [[special attack]] energy. 
+
+Note that any levels boosted above 99 with the special attack will be treated as 99. Therefore, you will start to receive diminishing returns with the special attack at level 97 and 98, with there being no value in activating the special attack at level 99.
+
+==Charging and Degradation==
+The harpoon is initially created with 5,000 charges at the cost of {{Coins|{{GEP|Smouldering_stone}}+{{GEP|Dragon harpoon}}}}. One charge is depleted each time a fish is automatically cooked. After all charges are consumed the harpoon will still work like a basic dragon harpoon. 
+
+In its uncharged state the harpoon can be recharged with either another [[smouldering stone]] or another [[dragon harpoon]]. This means recharging can be cheaper than the initial 5000 charges when crafted.
+
+{|class="wikitable"
+!Item
+!Name
+!Cost
+!Cost per Charge
+|-
+|{{plinkt|Smouldering stone}}
+|{{Coins|{{GEP|Smouldering_stone}}}}
+|{{Coins|{{GEP|Smouldering_stone}}/5000}}
+|-
+|{{plinkt|Dragon harpoon}}
+|{{Coins|{{GEP|Dragon harpoon}}}}
+|{{Coins|{{GEP|Dragon harpoon}}/5000}}
+|-
+|}
+
+{| class="wikitable" style="text-align:center;"
+! colspan="2" |Fish
+!Level
+!Cooking exp gained
+!Cost/XP Stone
+!Cost/XP Harpoon
+|-
+|{{plinkt|Raw harpoonfish}}
+|1
+|5
+|{{Coins|-{{GEP|Smouldering stone}} /5000 /5}}
+|{{Coins|-{{GEP|Dragon harpoon}} /5000 /5}}
+|-
+|{{plinkt|Raw tuna}}
+|35
+|50
+|{{Coins|-{{GEP|Smouldering stone}} /5000 /50}}
+|{{Coins|-{{GEP|Dragon harpoon}} /5000 /50}}
+|-
+|{{plinkt|Raw swordfish}}
+|50 
+|70
+|{{Coins|-{{GEP|Smouldering stone}} /5000 /70}}
+|{{Coins|-{{GEP|Dragon harpoon}} /5000 /70}}
+|-
+|{{plinkt|Raw swordtip squid}}
+|52
+|75
+|{{Coins|-{{GEP|Smouldering stone}} /5000 /75}}
+|{{Coins|-{{GEP|Dragon harpoon}} /5000 /75}}
+|-
+|{{plinkt|Raw jumbo squid}}
+|69
+|90
+|{{Coins|-{{GEP|Smouldering stone}} /5000 /90}}
+|{{Coins|-{{GEP|Dragon harpoon}} /5000 /90}}
+|-
+|{{plinkt|Raw shark}}
+|76
+|105
+|{{Coins|-{{GEP|Smouldering stone}} /5000 /105}}
+|{{Coins|-{{GEP|Dragon harpoon}} /5000 /105}}
+|-
+|}
+
+==Creation==
+{{Recipe
+|skill1 = Fishing
+|skill1lvl = 75
+|skill1boostable = No
+|skill1exp = 200
+|skill2 = Cooking
+|skill2lvl = 85
+|skill2boostable = No
+|skill2exp = 350
+|members = Yes
+|ticks = 3
+|mat1 = Dragon harpoon
+|mat2 = Smouldering stone
+|output1 = Infernal harpoon
+|output1cost = No
+}}
+
+==Products==
+{{Uses material list|Infernal harpoon}}
+
+==Used in recommended equipment==
+{{Used in recommended equipment|Infernal harpoon}}
+
+==References==
+{{Reflist}}
+
+{{Upgraded equipment}}
+{{Cerberus}}
+{{Fishing equipment}}
+[[Category:Weapons with Special attacks]]
+[[Category:Warm clothing]]
+[[Category:Items with charges]]
+[[Category:Upgraded equipment]]
+[[Category:Temporary skill boost]]
+[[Category:Fishing boosting items]]

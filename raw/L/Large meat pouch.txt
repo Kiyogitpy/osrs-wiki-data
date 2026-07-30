@@ -1,0 +1,102 @@
+{{Infobox Item
+|version1 = Closed
+|version2 = Open
+|name1 = Large meat pouch
+|name2 = Large meat pouch (open)
+|image1 = [[File:Large meat pouch.png]]
+|image2 = [[File:Large meat pouch (open).png]]
+|release1 = [[20 March]] [[2024]]
+|release2 = [[24 April]] [[2024]]
+|update1 = Varlamore: Part One
+|update2 = Varlamore Tweaks, GameJam V Commences & More!
+|members = Yes
+|quest = No
+|tradeable = No
+|equipable = No
+|stackable = No
+|noteable = No
+|options1 = Fill, Empty, Check, Open, Destroy
+|options2 = Fill, Empty, Check, Close, Destroy
+|examine = A large pouch for carrying raw meat.
+|value = 7500
+|weight = 1.000
+|id1 = 29297
+|id2 = 29464
+}}
+{{Synced switch
+|version1 = [[File:Large meat pouch detail.png|left|130px]]
+|version2 = [[File:Large meat pouch (open) detail.png|left|130px]]
+}}
+The '''large meat pouch''' is an item that can store up to 28 pieces of [[hunter meat]]. It is made with level 65 [[Crafting]] by upgrading a [[small meat pouch]] with 3 [[sunlight antelope fur]] as well as a [[needle]] and [[thread]], granting 60 Crafting experience. A [[costume needle]] can also be used in place of the regular needle and thread. The small meat pouch must be closed before the player can upgrade it.
+
+Players can right-click to open the pouch. Whilst open, hunter meats obtained from hunting will automatically go into the pouch if there is enough space. Players can check the number of meats inside with the right-click "Check" option.
+
+The large meat pouch can only be emptied within a [[bank]] or while on the top floor of the Hunters' Guild. The meats can be emptied into the inventory or into the bank (if the bank or [[Bank deposit box|deposit box]] interface is open) via the right-click "Empty" option or by shift-clicking the pouch (if shift-click item dropping is enabled). The pouch cannot be emptied into the inventory at these banks:
+* [[Emerald Benedict]] in [[Rogues' Den]], however the nearby bank chest works.
+* [[Eniola]] inside the [[Ourania Cave]].
+* [[Odovacar]] in [[Tarn's Lair]].
+
+The pouch shares its inventory with every meat pouch the player owns. Creating multiple pouches will not let the player store more meat. If the player destroys any of the pouches, all the meats inside will be removed. 
+
+==Creation==
+{{Tabber
+|tab1 = Needle
+|tab2 = Costume needle
+|tab1content = {{Recipe
+|skill1 = Crafting
+|skill1lvl = 65
+|skill1boostable =Yes
+|skill1exp = 60
+|tools = Needle
+|members = yes
+|ticks = 3
+|mat1 = Small meat pouch
+|mat1cost = No
+|mat2 = Sunlight antelope fur
+|mat2quantity = 3
+|mat3 = Thread
+|mat3quantity = 0.2
+|output1 = Large meat pouch
+|output1cost = No
+|output1subtxt = Needle
+}}
+|tab2content = {{Recipe
+|skill1 = Crafting
+|skill1lvl = 65
+|skill1boostable =Yes
+|skill1exp = 60
+|tools = Costume needle
+|members = yes
+|ticks = 3
+|mat1 = Small meat pouch
+|mat1cost = No
+|mat2 = Sunlight antelope fur
+|mat2quantity = 3
+|output1 = Large meat pouch
+|output1cost = No
+|output1subtxt = Costume needle
+}}}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 4 June 2025
+|update = Poll 84, AFK Timers & More
+|change = The pouch can now be emptied when near banks or on the top floor of the Hunters' Guild.
+}}
+{{Subject changes
+|date = 24 April 2024
+|update = Varlamore Tweaks, GameJam V Commences & More!
+|change =
+* The pouch can now be opened or closed. When open, the pouch will fill up with their respective resources.
+* The pouch can now be emptied directly into the [[bank]].
+}}
+{{Subject changes
+|date = 3 April 2024
+|update = Varlamore Tweaks & Drop Rates
+|change = Players can no longer withdraw meats from the pouch outside of a bank.
+}}
+{{Subject changes footer}}
+
+{{Storage Items}}
+{{Hunter}}

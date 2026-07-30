@@ -1,0 +1,68 @@
+{{Infobox Ship Part
+|defver = 5
+|version1 = Normal
+|version2 = Oak
+|version3 = Teak
+|version4 = Mahogany
+|version5 = Camphor
+|version6 = Ironwood
+|version7 = Rosewood
+|name = Bosun's workbench
+|image1 = [[File:Bosun's workbench (normal).png|250px]]
+|image2 = [[File:Bosun's workbench (oak).png|250px]]
+|image3 = [[File:Bosun's workbench (teak).png|250px]]
+|image4 = [[File:Bosun's workbench (mahogany).png|250px]]
+|image5 = [[File:Bosun's workbench (camphor).png|250px]]
+|image6 = [[File:Bosun's workbench (ironwood).png|250px]]
+|image7 = [[File:Bosun's workbench (rosewood).png|250px]]
+|icon = [[File:Bosun's workbench icon.png]]
+|release = [[20 May]] [[2026]]
+|update = The Red Reef is Out Today!
+|members = Yes
+|hotspot = [[Facility hotspot|Facility]]
+|options = Work
+|examine = Lets your crew automatically repair your boat if damaged.
+|id1 = 29538
+|id2 = 29539
+|id3 = 29540
+|id4 = 29541
+|id5 = 29542
+|id6 = 29543
+|id7 = 29544
+|itemid = 33420
+}}
+'''Bosun's workbench''' is a [[boat facility]] that allows an assigned [[crew member]] to automatically repair the player's ship when it has taken damage beyond the max heal of the [[Repair kit#Comparison|repair kit]] used. It can be built after reading [[Bosun's workbench schematic]], a quest reward from [[The Red Reef]], in any [[facility hotspot]] that supports a [[salvaging station (facility)|salvaging station]], although only visible under the "All" options category.
+
+Repairs made using this facility consume [[repair kits]] stored in the ship's [[cargo hold]]. Crewmates' [[Deckhandiness]] levels (''D'') may randomly provide additional healing between 0 and ''D''&minus;1.
+
+The workbench takes on a different appearance to match the boat's [[hull]].
+
+==Creation==
+{{Recipe
+|skill1 = Sailing
+|skill1lvl = 63
+|skill1boostable = Yes
+|skill1exp = 0
+|skill2 = Construction
+|skill2lvl = 54
+|skill2boostable = Yes
+|skill2exp = 1003
+|notes = Have read {{plink|Bosun's workbench schematic}}
+|members = Yes
+|ticks = 5
+|tools = Saw, Hammer
+|mat1 = Camphor plank
+|mat1quantity = 6
+|mat2 = Adamantite nails
+|mat2quantity = 24
+|mat3 = Lead bar
+|mat3quantity = 5
+|output1 = Bosun's workbench
+|output1pic = Bosun's workbench icon
+|output1cost = 0
+}}
+
+==Trivia==
+* A bosun, also known as a {{WP|boatswain}}, is a ship's officer that is in charge of equipment and the crew.
+
+{{Shipbuilding}}

@@ -1,0 +1,272 @@
+{{External|rs|rsc=Potion of Zamorak}}
+{{Infobox Item
+|defver = 4
+|version1 = 1 dose
+|version2 = 2 dose
+|version3 = 3 dose
+|version4 = 4 dose
+|bucketname1 = (1)
+|bucketname2 = (2)
+|bucketname3 = (3)
+|bucketname4 = (4)
+|name1 = Zamorak brew(1)
+|name2 = Zamorak brew(2)
+|name3 = Zamorak brew(3)
+|name4 = Zamorak brew(4)
+|image1 = [[File:Zamorak brew(1).png]]
+|image2 = [[File:Zamorak brew(2).png]]
+|image3 = [[File:Zamorak brew(3).png]]
+|image4 = [[File:Zamorak brew(4).png]]
+|release1 = [[12 December]] [[2002]]
+|release2 = [[12 December]] [[2002]]
+|release3 = [[12 December]] [[2002]]
+|release4 = [[29 March]] [[2004]]
+|update1 = Agility skill online
+|update2 = Agility skill online
+|update3 = Agility skill online
+|update4 = RS2 Beta update
+|members = Yes
+|quest = No
+|tradeable = Yes
+|equipable = No
+|stackable = No
+|noteable = Yes
+|options = Drink, Empty, Drop
+|examine1 = 1 dose of Zamorak brew.
+|examine2 = 2 doses of Zamorak brew.
+|examine3 = 3 doses of Zamorak brew.
+|examine4 = 4 doses of Zamorak brew.
+|value1 = 125
+|value2 = 150
+|value3 = 175
+|value4 = 200
+|weight1 = 0.020
+|weight2 = 0.025
+|weight3 = 0.030
+|weight4 = 0.035
+|exchange = Yes
+|id1 = 193
+|id2 = 191
+|id3 = 189
+|id4 = 2450
+}}
+{{Synced switch
+|version1 = [[File:Zamorak brew(1) detail.png|left|130px]]
+|version2 = [[File:Zamorak brew(2) detail.png|left|130px]]
+|version3 = [[File:Zamorak brew(3) detail.png|left|130px]]
+|version4 = [[File:Zamorak brew(4) detail.png|left|130px|class=pageimage]]
+}}
+A '''Zamorak brew''' is a [[Herblore#Potions|potion]] made by using [[jangerberries]] on a [[torstol potion (unf)]], requiring 78 [[Herblore]], yielding a Zamorak brew(3) and 175 Herblore [[experience]]. A dose of Zamorak brew provides a [[temporary skill boost]] to [[Attack]] equal to 2 + 20% of the player's base Attack level, rounded down, and [[Strength]] equal to 2 + 12% of the player's base Strength level, rounded down. It temporarily lowers [[Defence]] equal to 2 + 10% of the player's current Defence level, rounded down, and current [[Hitpoints]] by 12%, rounded down, though it will not lower a player's [[Hitpoints]] below the minimum of 1. Additionally, 10% of the player's current [[Prayer]] level is restored as Prayer points. When used in conjunction with a [[Saradomin brew]], Attack and Defence will be boosted, Prayer and Health will be restored (possibly boosted by the brew), Ranged and Magic will be lowered. 
+
+[[Restore potion]]s are frequently used with Zamorak brews to raise lowered Defence. A [[super strength potion]] will always boost Strength level higher than a Zamorak brew; however, the Zamorak brew's Attack boost is slightly better than a [[super attack potion]]. At levels 85, 86, 90-93, and 95-99, the Zamorak brew will give a boost of 2 levels more than a Super attack potion. You can also use a super strength potion or a [[dragon battleaxe]] [[special attack]] before you sip a dose to increase your Strength level to the max.
+
+After [[Barbarian Training#Barbarian Herblore|Barbarian Herblore Training]] is completed, [[caviar]] can be added to a Zamorak brew(2) to produce a [[Zamorak mix]]. This requires 85 Herblore and provides 58 Herblore experience. A Zamorak mix has 2 doses, each of which heals 6 [[Hitpoints]] in addition to the usual Zamorak brew behaviour.
+
+At level 99 Prayer, Zamorak brews cost {{Coins|{{GEP|Zamorak brew(4)}}/4/10|c}} per Prayer point restored.
+
+==Effects==
+
+===Attack Boost===
+Attack boost is calculated with: <math>\lfloor AttackLevel \times \frac{1}{5} \rfloor +2</math> 
+{| class="wikitable" style="text-align:center"
+!{{SCP|Attack}} Level!!Boost!!{{SCP|Attack}} Level!!Boost!!{{SCP|Attack}} Level!!Boost
+|-
+|'''1-4'''||+2||'''35-39'''||+9||'''70-74'''||+16
+|-
+|'''5-9'''||+3||'''40-44'''||+10||'''75-79'''||+17
+|-
+|'''10-14'''||+4||'''45-49'''||+11||'''80-84'''||+18
+|-
+|'''15-19'''||+5||'''50-54'''||+12||'''85-89'''||+19
+|-
+|'''20-24'''||+6||'''55-59'''||+13||'''90-94'''||+20
+|-
+|'''25-29'''||+7||'''60-64'''||+14||'''95-99'''||+21
+|-
+|'''30-34'''||+8||'''65-69'''||+15
+|}
+
+===Strength Boost===
+
+Strength boost is calculated with: <math>\lfloor StrengthLevel \times \frac{12}{100} \rfloor +2</math> 
+{| class="wikitable" style="text-align:center"
+!{{SCP|Strength}} Level!!Boost!!{{SCP|Strength}} Level!!Boost!!{{SCP|Strength}} Level!!Boost
+|-
+|'''1-8'''||+2||'''34-41'''||+6||'''67-74'''||+10
+|-
+|'''9-16'''||+3||'''42-49'''||+7||'''75-83'''||+11
+|-
+|'''17-24'''||+4||'''50-58'''||+8||'''84-91'''||+12
+|-
+|'''25-33'''||+5||'''59-66'''||+9||'''92-99'''||+13
+|}
+
+===Prayer Restore===
+
+Prayer restore is calculated with: <math>\lfloor PrayerLevel \times \frac{1}{10} \rfloor</math>
+
+{| class="wikitable" style="text-align:center"
+!{{SCP|Prayer}} Level!!Boost!!{{SCP|Prayer}} Level!!Boost
+|-
+|'''1-9'''||+0||'''50-59'''||+5
+|-
+|'''10-19'''||+1||'''60-69'''||+6
+|-
+|'''20-29'''||+2||'''70-79'''||+7
+|-
+|'''30-39'''||+3||'''80-89'''||+8
+|-
+|'''40-49'''||+4||'''90-99'''||+9
+|}
+
+===Defence Drain===
+
+Defence drain is calculated with: <math>\lfloor DefenceLevel \times \frac{1}{10} \rfloor +2</math>
+
+{| class="wikitable" style="text-align:center"
+!{{SCP|Defence}} Level!!Drain!!{{SCP|Defence}} Level!!Drain
+|-
+|'''1-9'''||-2||'''50-59'''||-7
+|-
+|'''10-19'''||-3||'''60-69'''||-8
+|-
+|'''20-29'''||-4||'''70-79'''||-9
+|-
+|'''30-39'''||-5||'''80-89'''||-10
+|-
+|'''40-49'''||-6||'''90-99'''||-11
+|}
+
+===Hitpoints Drain===
+
+Hitpoints drain is calculated with: <math>\lfloor HitpointsLevel \times \frac{12}{100} \rfloor</math>
+
+{| class="wikitable" style="text-align:center"
+!{{SCP|Hitpoints}} Level!!Drain!!{{SCP|Hitpoints}} Level!!Drain!!{{SCP|Hitpoints}} Level!!Drain
+|-
+|'''1-8'''||0||'''34-41'''||-4||'''67-74'''||-8
+|-
+|'''9-16'''||-1||'''42-49'''||-5||'''75-83'''||-9
+|-
+|'''17-24'''||-2||'''50-58'''||-6||'''84-91'''||-10
+|-
+|'''25-33'''||-3||'''59-66'''||-7||'''92-99'''||-11
+|}
+
+==Usage==
+A common use for Zamorak brews is when killing [[Corporeal Beast]], where a dose can be used before fighting and the lowered stats restored with an [[ornate rejuvenation pool]]. The brews have a slightly bigger boost to Attack than [[super combat potion]]s and are cheaper, making them a decent alternative. However, they are rare for general use due to the drawbacks.
+
+Another use for Zamorak brews is to use it as a source of healing while pickpocketing. As it is a cheaper alternative to prayer potions, it can be used to refill your prayer points after activating [[Redemption]].
+
+Additionally, Zamorak brews are a potion used sometimes on [[Ironman Mode]] accounts, in situations like training the [[Slayer]] skill while using protection prayers, as the potion cannot kill the player and restores prayer. This saves the player valuable resources such as super restore and prayer potions in exchange for excess [[Torstol|torstols]] gathered through farm runs that may not be needed for super combat potions.
+
+Zamorak brews '''cannot''' be used with the [[Lunar spell]] [[Boost Potion Share]].
+
+==Creation==
+{{Recipe
+|skill1 = Herblore
+|skill1lvl = 78
+|skill1boostable = Yes
+|skill1exp = 175
+|members = Yes
+|ticks = 2
+|mat1 = Torstol potion (unf)
+|mat2 = Jangerberries
+|output1 = Zamorak brew(3)
+}}
+==Products==
+{{Uses material list|Zamorak brew(1)|Zamorak brew(2)|Zamorak brew(3)|Zamorak brew(4)}}
+
+==Price per dose==
+{{See also|Calculator:Prayer/Prayer point cost}}
+{{Price per dose|Zamorak brew}}
+
+==Item sources==
+===Zamorak brew(2)===
+{{Drop sources|Zamorak brew(2)}}
+
+===Zamorak brew(3)===
+{{Drop sources|Zamorak brew(3)}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 15 April 2016
+|update = Bank Placeholder Feedback Changes
+|change = Half full potions could now be turned into bank placeholders.
+}}
+{{Subject changes
+|date = 24 April 2014
+|update = The Motherlode Mine!
+|change = Zamorak brew(1) will now restore Prayer points, like the other versions do.
+}}
+{{Subject changes
+|date = 24 October 2005
+|update = Mogres, Lizards, Pet Fish, Potions and Potatoes!
+|change = *The item was renamed from "Zamorak potion(n)" to "Zamorak brew(n)".
+*The item's examine was changed from "''n doses of a potion of Zamorak.''" to "''n doses of Zamorak Brew.''"
+*The value of each dose was increased from 25 to 125, 150, 175, and 200 respectively.
+}}
+{{Subject changes
+|date = 26 October 2004
+|update = Treasure Trails and Changes
+|change = An "Empty" option was added.
+}}
+{{Subject changes
+|date = 29 March 2004
+|update = RS2 Launched!
+|change = The 4 dose potion became permanently available with the launch of ''RuneScape 2''.
+}}
+{{Subject changes
+|date = 9 March 2004
+|update = RS2 Beta update
+|change = The 4 dose potion was added to the ''RuneScape 2'' Beta.
+}}
+{{Subject changes footer}}
+
+===Gallery (historical)===
+{{Switch infobox
+|text1 = 1 dose
+|item1 =
+|text2 = 2 dose
+|item2 =
+|text3 = 3 dose
+|item3 =
+}}
+{|style="text-align: center" cellpadding="15"
+|
+{{Synced switch
+|version1 = [[File:Zamorak brew(1) detail (beta).png|center|300x150px]]
+|version2 = [[File:Zamorak brew(2) detail (beta).png|center|300x150px]]
+|version3 = [[File:Zamorak brew(3) detail (beta).png|center|300x150px]]
+}}
+|
+{{Synced switch
+|version1 = [[File:Zamorak brew(1) detail.png|center|300x150px]]
+|version2 = [[File:Zamorak brew(2) detail.png|center|300x150px]]
+|version3 = [[File:Zamorak brew(3) detail.png|center|300x150px]]
+}}
+|-
+|
+{{Synced switch
+|version1 = [[File:Zamorak brew(1) (beta).png|center]]
+|version2 = [[File:Zamorak brew(2) (beta).png|center]]
+|version3 = [[File:Zamorak brew(3) (beta).png|center]]
+}}
+|
+{{Synced switch
+|version1 = [[File:Zamorak brew(1).png|center]]
+|version2 = [[File:Zamorak brew(2).png|center]]
+|version3 = [[File:Zamorak brew(3).png|center]]
+}}
+|-
+|RuneScape 2<br/>Beta
+|29 March 2004 –<br/>present
+|}
+
+{{Potions}}
+{{Items that can damage oneself}}
+[[Category:Items storable in the potion storage]]
+[[Category:Temporary skill boost]]
+[[Category:Attack boosting items]]
+[[Category:Strength boosting items]]

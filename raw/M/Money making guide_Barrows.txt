@@ -1,0 +1,145 @@
+{{Mmgtable
+|Activity = [[Barrows]]
+|Image = [[File:Barrows minigame.png|300px]]
+|Skill =
+* {{SCP|Prayer|43+}} strongly recommended for [[protection prayers]]
+* {{SCP|Attack|70+}}, {{SCP|Strength}}, {{SCP|Defence}} recommended for Melee
+* {{SCP|Magic|50+}} (75+ recommended for [[powered staves]]) for Magic
+* {{SCP|Ranged|50+}} (75+ recommended for [[Toxic blowpipe]]) for Ranged
+|Item =
+* Strong [[Combat]] [[equipment]]
+* [[Spade]]
+* [[Barrows teleport (tablet)|Barrows teleport tablets]]
+* [[Ectophial]] or [[Teleport to house (tablet)|house teletabs]] for emergency teleport
+* [[Ring of dueling]] for banking and clan wars portal
+* 0-8 [[Super restore]]s
+* 0-32 [[Monkfish]]
+* Runes to cast spells if using
+* [[Harralander tar]] for [[black salamander]] if using
+* [[Super set]]/[[Super combat]], [[Ranging potion|Ranging]] or [[Magic potion]] (optional)
+* [[Holy wrench]] (optional)
+* [[Morytania legs 3]] for a close teleport if not using tablets.
+|Quest =
+* [[Priest in Peril]]
+|Other =
+* Access to a [[player-owned house]] with an [[Ornate rejuvenation pool]] {{SCP|Construction|90}}
+* Completion of the [[Morytania Diary#Hard|hard Morytania Diary]] for 50% more [[runes]] from looting the [[Barrows chest]] (strongly recommended)
+* [[In Aid of the Myreque]] (for [[Burgh de Rott]] bank—optional)
+* [[Shades of Mort'ton]] (for [[Minigame teleport]]—optional)
+|Other Benefits = Varies
+|isperkill = y
+|kph = 12
+|Input1 = Super restore(4)
+|Input1num = 0.5
+|Input1isph = n
+|Input2 = Monkfish
+|Input2num = 2
+|Input2isph = n
+|Input3 = Barrows teleport (tablet)
+|Input3num = 1
+|Input3isph = n
+|Input4 = Death rune
+|Input4num = 45
+|Input4isph = n
+|Input5 = Chaos rune
+|Input5num = 45
+|Input5isph = n
+|Input6 = Fire rune
+|Input6num = 225
+|Input6isph = n
+|Input7 = Strange old lockpick (full)
+|Input7num = .03
+|Input8 = Ring of dueling(8)
+|Input8num = 0.125
+|Output1 = Ahrim's hood
+|Output1num = 1*(7/2448)
+|Output2 = Ahrim's robeskirt
+|Output2num = 1*(7/2448)
+|Output3 = Ahrim's robetop
+|Output3num = 1*(7/2448)
+|Output4 = Ahrim's staff
+|Output4num = 1*(7/2448)
+|Output5 = Dharok's greataxe
+|Output5num = 1*(7/2448)
+|Output6 = Dharok's helm
+|Output6num = 1*(7/2448)
+|Output7 = Dharok's platebody
+|Output7num = 1*(7/2448)
+|Output8 = Dharok's platelegs
+|Output8num = 1*(7/2448)
+|Output9 = Guthan's chainskirt
+|Output9num = 1*(7/2448)
+|Output10 = Guthan's helm
+|Output10num = 1*(7/2448)
+|Output11 = Guthan's platebody
+|Output11num = 1*(7/2448)
+|Output12 = Guthan's warspear
+|Output12num = 1*(7/2448)
+|Output13 = Karil's coif
+|Output13num = 1*(7/2448)
+|Output14 = Karil's crossbow
+|Output14num = 1*(7/2448)
+|Output15 = Karil's leatherskirt
+|Output15num = 1*(7/2448)
+|Output16 = Karil's leathertop
+|Output16num = 1*(7/2448)
+|Output17 = Torag's hammers
+|Output17num = 1*(7/2448)
+|Output18 = Torag's helm
+|Output18num = 1*(7/2448)
+|Output19 = Torag's platebody
+|Output19num = 1*(7/2448)
+|Output20 = Torag's platelegs
+|Output20num = 1*(7/2448)
+|Output21 = Verac's brassard
+|Output21num = 1*(7/2448)
+|Output22 = Verac's flail
+|Output22num = 1*(7/2448)
+|Output23 = Verac's helm
+|Output23num = 1*(7/2448)
+|Output24 = Verac's plateskirt
+|Output24num = 1*(7/2448)
+|Output25 = Coins
+|Output25num = (((758-2)/2) + 2) * 7 * (379/1012)
+|Output25value = 1
+|Output26 = Mind rune
+|Output26num = (((336-253)/2) + 253) * 7 * (125/1012) * 1.5
+|Output27 = Chaos rune
+|Output27num = (((139-112)/2) + 112) * 7 * (125/1012) * 1.5
+|Output28 = Death rune
+|Output28num = (((83-70)/2) + 70) * 7 * (125/1012) * 1.5
+|Output29 = Blood rune
+|Output29num = (((43-37)/2) + 37) * 7 * (125/1012) * 1.5
+|Location = [[Barrows]], east of [[Mort'ton]]
+|Category = Combat/High
+|Members = Yes
+|Intensity = High
+|Details = '''The profit rate assumes {{#var:kph}} chests looted per hour. Your actual profits may be higher or lower depending on your speed and luck.'''
+
+{{Main|Barrows|Barrows/Strategies}}<!--
+--><!--This template below is for the bottom detailed portion--><!--
+-->{{#vardefine:valueonechestcoinsandboltracks|{{#expr:1000 + {{GEP|Bolt rack|30}}}}}}<!--
+-->{{#vardefine:valuerunes|{{#expr:{{GEP|Mind rune|250}} + {{GEP|Chaos rune|100}} + {{GEP|Death rune|70}} + {{GEP|Blood rune|30}}}}}}<!--
+-->{{#vardefine:valueruneswithdiary|{{#expr:1.5 * {{#var:valuerunes}}}}}}<!--
+-->{{#vardefine:valuearmour|{{#expr:7 * (1.0/(450-58*6)) * 1/24.0 * (
+     {{GEP|Ahrim's hood}} + {{GEP|Ahrim's robetop}} + {{GEP|Ahrim's robeskirt}} + {{GEP|Ahrim's staff}} +
+     {{GEP|Dharok's helm}} + {{GEP|Dharok's platebody}} + {{GEP|Dharok's platelegs}} + {{GEP|Dharok's greataxe}} +
+     {{GEP|Guthan's helm}} + {{GEP|Guthan's platebody}} + {{GEP|Guthan's chainskirt}} + {{GEP|Guthan's warspear}} +
+     {{GEP|Karil's coif}} + {{GEP|Karil's leathertop}} + {{GEP|Karil's leatherskirt}} + {{GEP|Karil's crossbow}} +
+     {{GEP|Torag's helm}} + {{GEP|Torag's platebody}} + {{GEP|Torag's platelegs}} + {{GEP|Torag's hammers}} +
+     {{GEP|Verac's helm}} + {{GEP|Verac's brassard}} + {{GEP|Verac's plateskirt}} + {{GEP|Verac's flail}} )}}}}<!--
+-->{{#vardefine:valueonechest|{{#expr:{{#var:valueonechestcoinsandboltracks}}+{{#var:valueruneswithdiary}}+{{#var:valuearmour}}}}}}<!--
+-->{{#vardefine:costonehour|{{#expr:{{GEP|Super restore(4)|8}}+{{GEP|Monkfish|32}}+{{GEP|Barrows teleport (tablet)|16}}+{{GEP|Death rune|720}}+{{GEP|Chaos rune|720}}+{{GEP|Fire rune|3600}}}}}}
+<!--Table ends here-->
+The GP per hour depends on how many chests you can get. One chest is worth around {{Coins|{{#var:valueonechest}} round 0}} with [[Morytania Diary|Morytania hard diary]] complete; with max gear and stats, you can complete upwards of 15 chests in an hour, earning around {{Coins|({{#var:valueonechest}}-{{#var:valuearmour}})*15 round -4}} profit without any rare drops.
+
+Using the [[Barrows/Strategies#Equipment|Maximum Efficiency]] setup you can complete around 20 chests an hour. Note, the inputs using [[Barrows/Strategies#Equipment|Maximum Efficiency]] is different from the other methods due to using the [[Tumeken's shadow|Tumeken's shadow]].
+
+Without completing the diary, each chest is worth: {{Coins|{{#var:valueonechest}}-{{#var:valueruneswithdiary}}+{{#var:valuerunes}} round 0}}.
+
+The [[Barrows]] [[mini-game]] is a mid-level [[Combat]] money-making method, completed by slaying all [[Barrows brothers|six brothers]], gathering killcount to maximise reward potential, and looting the [[Barrows chest]] to receive rewards. 
+
+The most effective strategy involves banking at the [[Ferox Enclave]] and using the [[rejuvenation pool]] after each chest, which should lead to runs of approximately 5 minutes. Most runs will [[Barrows chest|reward]] players with roughly {{Coins|1000+{{GEP|Bolt rack|30}}+1.5*{{#var:valuerunes}} round 0}} worth of [[runes]] and [[Bolt racks]], but there is a 1/15 chance of receiving [[Barrows equipment]], which can be sold at the [[Grand Exchange]] for high profit. The strategy guide can be found [[Barrows/Strategies|here]].
+}}
+{{Money making}}
+[[Category:MMG/Combat]]

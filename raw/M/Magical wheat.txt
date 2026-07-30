@@ -1,0 +1,89 @@
+{{External|rs}}
+{{Otheruses|the wheat that can be pushed through|the minigame it features in|Impetuous Impulses}}
+{{Infobox Scenery
+|name = Magical wheat
+|image = [[File:Magical wheat.png|150px]]
+|release = [[11 June]] [[2007]]
+|update = Impetuous Impulses
+|members = Yes
+|quest = No
+|location = [[Puro-Puro]]
+|options = Push-through
+|examine = '''Regular:''' 100% wholegrain.<br/>'''Inner circle:''' The way into the maze.
+|map = {{Map|x=2592|y=4320|plane=0|mapID=-1}}
+|id = 25016,25017,25018,25019,25020,25021,25024,25025,25026,25027,25028,25029
+|leagueRegion = General
+}}
+'''Magical wheat''' is a fast-growing variety of [[wheat]] which cannot be picked, but instead must be pushed through in order to reach the opposite side. Several gaps are able to form within the consecutive crop circles in [[Puro-Puro]], where magical wheat can quickly [[growing wheat|grow]], or [[wilting wheat|wither away]], allowing players to walk across normally in the latter case.
+
+Entering a [[crop circle]] through the overworld, as opposed to using the permanent portal in [[Zanaris]], will give the player an additional push speed when pushing through magical wheat, known as the [[Farmer's Affinity]] bonus. Players who wish to receive a small amount of [[Strength]] experience when passing through wheat, can turn this on by talking to [[Elnock Inquisitor]].
+
+==Mechanics==
+When the player goes to "push-through" the magical wheat, the game rolls against the player's strength level to determine how quickly they move through the wheat and how much experience they receive. The higher the strength level, the more commonly the faster pushes occur.{{CiteTwitter|author=Mod Ash|url=https://twitter.com/JagexAsh/status/1568880069342535680|date=11 September 2022|archiveurl=https://reldo.runescape.wiki/i/104045|archivedate=11 September 2022|quote=First roll for fast: 0% at level 1, 39% at level 99.
+If that fails, roll for medium: 4% at level 1, 100% at level 99.
+If that fails, go slow.}} The three possible push results are:
+* {{Mes|You use your strength to push through the wheat in the most efficient fashion.}} - Takes 6 ticks, rewards 4 Strength experience
+* {{Mes|You use your strength to push through the wheat.}} - Takes 8 ticks, rewards 2 Strength experience
+* {{Mes|You push through the wheat. It's hard work, though.}} - Takes 10 ticks, rewards 0 Strength experience
+
+Aside from this, the [[Farmer's Affinity]] bonus will always speed up every single push through wheat by exactly 3 ticks. This means the slowest push will now take 7 ticks, while the fastest push will only take 3 ticks, which is half the original fastest push speed.
+===Strength info===
+{{Skill info
+|version1 = Hard work
+|version2 = Normal
+|version3 = Efficient
+|name = Magical wheat
+|skill1name = Strength
+|skill2name = Hunter
+|skill1lvl1 = 1
+|skill1lvl2 = 1
+|skill1lvl3 = 1
+|skill2lvl = 17
+|skill1exp1 = 0
+|skill1exp2 = 2
+|skill1exp3 = 4
+|skill2exp1 = 0
+|skill2exp2 = 0
+|skill2exp3 = 0
+|timename = Push duration
+|time1 = 10 [[ticks]]
+|time2 = 8 [[ticks]]
+|time3 = 6 [[ticks]]
+}}
+
+[[File:Magical wheat player animation.gif|thumb|A player pushing through magical wheat with a message saying, "You use your strength to push through the wheat."]]
+
+===Success chance===
+{{Skilling success chart|label=Wheat Push Speed|cascade=yes|showbefore=no
+|label1=Efficient|low1=0|high1=100|req1=1|color1=goldenrod|image1=Strength icon.png
+|label2=Normal|low2=10|high2=256|req2=1|color2=gray|image2=Strength icon.png
+|label3=Hard work|low3=256|high3=256|req3=1|color3=firebrick|image3=Strength icon.png
+}}
+
+==Shifting sections==
+As stated above, certain segments of magical wheat within the maze can either rapidly wither away or grow back up at random intervals. The specific locations of these sections are outlined in the following map:
+
+<!-- This doesn't use the regular map template because it cannot really draw multiple geometries in the same map; the "geojson" used as an alternative is hugely bloating, and is therefore put in the mapspace and transcluded here-->
+{{Map:Puro-Puro intermittent magical wheat locations}}{{clear}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 1 March 2023
+|update = Theatre of Blood: Entry Mode Improvements
+|change = Pushing magical wheat no longer gives [[Strength]] experience by default; players can speak to [[Elnock Inquisitor]] to re-enable experience gain from doing so.
+}}
+{{Subject changes
+|date = 20 January 2021
+|update = Puro-Puro Improvements and Barbarian Assault Changes
+|poll =
+|change = 
+* The [[Farmer's Affinity]] bonus has been added allowing players to pass through wheat more quickly.
+* [[Elnock Inquisitor]] can now toggle whether or not players get Strength XP from pushing through magical wheat.
+}}
+{{Subject changes footer}}
+
+==References==
+{{reflist}}
+
+{{Impetuous Impulses}}

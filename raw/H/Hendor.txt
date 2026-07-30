@@ -1,0 +1,36 @@
+{{otheruses|the dwarf|the elf|Hendor (elf)}}
+{{Infobox NPC
+|name = Hendor
+|image = [[File:Hendor.png|x300px]]
+|release = [[22 June]] [[2017]]
+|update = Mining Guild Expansion
+|members = No
+|race = [[Dwarf]]
+|location = [[Mining Guild]]
+|shop = [[Hendor's Awesome Ores]]
+|gender = Male
+|options = Talk-to, Trade
+|examine = He runs the guild's ore shop.
+|map = {{Map|name=Hendor's Awesome Ores|x=3032|y=9746|zoom=2|mapID=6|r=4|mtype=square}}
+|id = 7717
+|leagueRegion = Asgarnia
+}}
+[[File:Hendor chathead.png|left]]
+'''Hendor''' is the owner of the [[ore]] store [[Hendor's Awesome Ores]] in the [[Mining Guild]]. He only sells ores that are traded to him. Therefore, the only way his store is restocked is if players sell ores to him.
+
+==Stock==
+{{StoreTableHead|sellmultiplier=1000|buymultiplier=700|delta=20|bucket=No}}
+{{StoreLine|name=Copper ore|stock=0|restock=15000}}
+{{StoreLine|name=Tin ore|stock=0|restock=15000}}
+{{StoreLine|name=Iron ore|stock=0|restock=5000}}
+{{StoreLine|name=Mithril ore|stock=0|restock=2000}}
+{{StoreLine|name=Adamantite ore|stock=0|restock=800}}
+{{StoreLine|name=Runite ore|stock=0|restock=200}}
+{{StoreLine|name=Coal|stock=0|restock=5000}}
+{{StoreTableBottom}}
+
+==Dialogue==
+{{Hastranscript|npc}}
+
+{{Mining Guild}}
+[[Category:Dwarves]]

@@ -1,0 +1,255 @@
+{{HasTask|Drake}}
+{{Otheruses|the Slayer monster|the superior variant|Guardian Drake|other uses|Drake (disambiguation)}}
+{{Infobox Monster
+|name = Drake
+|image = [[File:Drake.png|280px]]
+|release = [[10 January]] [[2019]]
+|update = The Kebos Lowlands
+|members = Yes
+|combat = 192
+|size = 5
+|examine = A dragon-like creature with no wings.
+|attributes = dragon
+|xpbonus = 2.5
+|flatarmour = 2
+|max hit = 15 ([[Ranged]]),15 ([[Ranged_melee|Ranged melee]]), 32 ([[Dragonfire]])
+|aggressive = Yes
+|poisonous = No
+|attack style = [[Ranged]], [[Ranged melee]], [[Dragonfire]]
+|attack speed = 4
+|respawn = 20
+|slaylvl = 84
+|slayxp = 230.6
+|cat = Drakes
+|assignedby = konar,nieve,duradel
+|hitpoints = 225
+|att = 140
+|str = 118
+|def = 120
+|mage = 112
+|range = 140
+|attbns = 0
+|strbns = 12
+|amagic = 0
+|mbns = 0
+|arange = 40
+|rngbns = 40
+|dstab = 5
+|dslash = 60
+|dcrush = 60
+|dmagic = 20
+|dlight = 100
+|dstandard = 100
+|dheavy = 0
+|elementalweaknesstype = Water
+|elementalweaknesspercent = 50
+|poisonresistance = 100
+|venomresistance = 100
+|immunecannon = No
+|immunethrall = No
+|id = 8612,8613
+}}
+[[File:Drake icon.png|left]]
+'''Drakes ''' are wingless [[Dragon (race)|dragons]] found in the middle level of the [[Karuulm Slayer Dungeon]] in [[Mount Karuulm]], requiring level 84 [[Slayer]] to kill. As they are only found within the volcano, players must wear the [[boots of stone]], [[boots of brimstone]], or [[granite boots]] to protect themselves from the extreme heat of the dungeon floor. Alternatively, players who have completed the [[elite Kourend & Kebos Diary]] have protection from the burn effect regardless of footwear.
+
+Drakes are vulnerable to the effects of [[dragonbane weapons]], which include the [[dragon hunter lance]], [[dragon hunter crossbow]], and [[dragon hunter wand]].
+
+Drakes were created as an experiment by a [[Dragonkin]] named [[Karuulm]] after his perceived failure of the [[wyrm]] project (to the disdain of [[Kerapac]], who would rather focus only on the creation of dragons). Where wings would have grown, gaping sores are developed instead, causing constant pain to them. As a result, drakes are very aggressive.
+
+==Locations==
+{{LocTableHead}}
+{{LocLine
+|name = Drake
+|location = [[Karuulm Slayer Dungeon]]
+|levels = 192
+|members = Yes
+|mapID = 33
+|plane = 0
+|x:1195,y:10189|x:1197,y:10196|x:1204,y:10199|x:1196,y:10202|x:1189,y:10203|x:1190,y:10195|x:1149,y:10200|x:1156,y:10213|x:1157,y:10206|x:1167,y:10201|x:1155,y:10192|x:1158,y:10199|x:1165,y:10194
+|mtype = pin
+|leagueRegion = Kourend
+}}
+{{LocTableBottom}}
+
+== Money making ==
+{{Mmgsection|Killing Drakes}}
+
+==Mechanics==
+Normal ranged attacks of drakes can be fully blocked by [[Protect from Missiles]]. 
+
+Drakes do '''not''' require [[dragonfire protection]] to be slain, unlike most other dragons. However, after seven auto-attacks, drakes will launch a volcanic breath towards the player's current position, which deals 6-8 damage for four hits if the player is struck by the projectile. The levels of dragonfire protection apply to this special attack: 
+
+* Having a form of [[dragonfire]] protection will reduce this to 0-4 damage.
+* Wielding a [[dragonfire shield]], [[dragonfire ward]], or [[anti-dragon shield]] alongside drinking an [[antifire potion]] will negate the damage.
+* Using a [[super antifire potion]] or its [[Extended super antifire|extended]] version will negate the damage, allowing you to wear a defender or use a blowpipe.
+
+Alternatively, moving one tile elsewhere when the projectile is launched allows complete avoidance. 
+
+Using Protect from Missiles together with dragonfire protection will enable a player to take no damage when attacking at a distance.
+
+{{Listen
+|title = Drake's volcanic breath
+|filename = Drake's volcanic breath.ogg
+|image = [[File:Drake's volcanic breath.png|thumb|center|250px|A Drake launches its volcanic breath attack.|alt=Drake Volcanic Breath Attack]]
+|desc =|align = left}}
+
+{{clear|left}}
+==Drops==
+{{DropLogProject|kills=108110}}
+<!--
+-->{{#vardefine:drakeUniquesOnTask|{{#expr:
+(1/512) * 1 * {{GEP|Drake's tooth}} +
+(1/512) * 1 * {{GEP|Drake's claw}} +
+(1/2000) * 150 * {{GEP|Dragon knife}} +
+(1/2000) * 150 * {{GEP|Dragon thrownaxe}}
+}}}}<!--
+-->{{#vardefine:drakeUniquesOffTask|{{#expr:
+(1/2560) * 1 * {{GEP|Drake's tooth}} +
+(1/2560) * 1 * {{GEP|Drake's claw}} +
+(1/10000) * 150 * {{GEP|Dragon knife}} +
+(1/10000) * 150 * {{GEP|Dragon thrownaxe}}
+}}}}<!--
+-->
+{| class="wikitable"
+! rowspan="2" |[[Konar quo Maten|Konar]] task
+! colspan="2" |Average drop value
+|-
+![[Grand Exchange|GE]]
+![[High Level Alchemy|HA]]
+|-
+|{{No}}
+|{{Coins|{{Average drop value|mob=Drake|raw=y}}}}
+|{{Coins|{{Average drop value|mob=Drake|alch=yes|raw=y}}}}
+|-
+|{{Yes}}
+|{{Coins|{{Average drop value|mob=Drake|brimstone=yes|raw=y}}}}
+|{{Coins|{{Average drop value|mob=Drake|brimstone=yes|alch=yes|raw=y}}}}
+|}
+
+===100%===
+{{DropsTableHead}}
+{{DropsLine|name=Drake bones|quantity=1|rarity=Always}}
+{{DropsTableBottom}}
+
+===Pre-roll===
+{{DropsTableHead}} <!-- I am suspicious that d knife/thrownaxe are actually more like 1/1800 on task -->
+{{DropsLine|name=Drake's tooth|quantity=1|rarity=1/2560|raritynotes=<ref group="d" name="drakeunique">The drop rate is increased to 1/512 while on a drake [[Slayer task]].</ref>{{NamedRef|Drake uniques}}|altrarity=1/512}}
+{{DropsLine|name=Drake's claw|quantity=1|rarity=1/2560|raritynotes=<ref group="d" name="drakeunique" />{{NamedRef|Drake uniques}}|altrarity=1/512}}
+{{DropsLine|name=Dragon thrownaxe|quantity=100-200|rarity=1/10000|raritynotes=<ref group="d" name="drakedragon">The drop rate is increased to 1/2,000 while on a drake [[Slayer task]].</ref>{{CiteTwitter|author=Mod Munro|url=https://twitter.com/JagexMunro/status/1095752074099339264|date=13 February 2019|archiveurl=https://reldo.runescape.wiki/i/106227|archivedate=25 March 2019|quote=As I mentioned on the Q & A, here are the pictures of the drop rates for various parts of Kebos. This time with the correct drop rate for the pieces of the Brimstone Ring.|name=Drake uniques}}|altrarity=1/2000}}
+{{DropsLine|name=Dragon knife|quantity=100-200|rarity=1/10000|raritynotes=<ref group="d" name="drakedragon" />{{NamedRef|Drake uniques}}|altrarity=1/2000}}
+{{DropsTableBottom}}
+{{Reflist|group="d"}}
+
+===Weapons and armour===
+{{DropsTableHead}}
+{{DropsLine|name=Rune full helm|quantity=1|rarity=3/93}}
+{{DropsLine|name=Red d'hide body|quantity=1|rarity=2/93}}
+{{DropsLine|name=Black d'hide vambraces|quantity=1|rarity=1/93}}
+{{DropsLine|name=Mystic earth staff|quantity=1|rarity=1/93}}
+{{DropsLine|name=Dragon mace|quantity=1|rarity=1/93}}
+{{DropsTableBottom}}
+
+===Runes and ammunition===
+{{DropsTableHead}}
+{{DropsLine|name=Fire rune|quantity=100-200|rarity=10/93}}
+{{DropsLine|name=Nature rune|quantity=30-60|rarity=10/93}}
+{{DropsLine|name=Law rune|quantity=25-50|rarity=10/93}}
+{{DropsLine|name=Death rune|quantity=20-40|rarity=10/93}}
+{{DropsLine|name=Rune arrow|quantity=35-65|rarity=10/93}}
+{{DropsTableBottom}}
+
+===Standard herb drop table===
+{{HerbDropTableInfo|10/93}}
+{{DropsTableHead}}
+{{HerbDropLines|10/93}}
+{{DropsTableBottom}}
+
+===Herbs===
+''There is a 6/93 chance to get herbs from a separate drop table (3/93 each from the [[Useful herb drop table|useful herb]] and [[Combat herb drop table|combat herb]] tables).''
+{{#vardefine:herbbase|{{#expr:6/93/32}}}}
+{{DropsTableHead}}
+{{DropsLine|name=Grimy avantoe|quantity=1-3|rarity=1/{{#expr:1/(5*{{#var:herbbase}}) round 1}}}}
+{{DropsLine|name=Grimy kwuarm|quantity=1-3|rarity=1/{{#expr:1/(5*{{#var:herbbase}}) round 1}}}}
+{{DropsLine|name=Grimy ranarr weed|quantity=1-3|rarity=1/{{#expr:1/(4*{{#var:herbbase}}) round 1}}}}
+{{DropsLine|name=Grimy snapdragon|quantity=1-3|rarity=1/{{#expr:1/(4*{{#var:herbbase}}) round 1}}}}
+{{DropsLine|name=Grimy cadantine|quantity=1-3|rarity=1/{{#expr:1/(4*{{#var:herbbase}}) round 1}}}}
+{{DropsLine|name=Grimy dwarf weed|quantity=1-3|rarity=1/{{#expr:1/(4*{{#var:herbbase}}) round 1}}}}
+{{DropsLine|name=Grimy lantadyme|quantity=1-3|rarity=1/{{#expr:1/(3*{{#var:herbbase}}) round 1}}}}
+{{DropsLine|name=Grimy torstol|quantity=1-3|rarity=1/{{#expr:1/(3*{{#var:herbbase}}) round 1}}}}
+{{DropsTableBottom}}
+
+===Seeds===
+{{RareSeedDropTableInfo|1/93}}
+{{DropsTableHead}}
+{{RareSeedDropLines|1/93}}
+{{DropsTableBottom}}
+
+===Shark drop table===
+''There is a 4/93 chance of rolling the [[shark drop table]].''
+{{DropsTableHead}}
+{{DropsLine|name=Raw shark|quantity=4-6 (noted)|rarity=1.5/93}} <!-- 3/8 * 4/93 -->
+{{DropsLine|name=Shark lure|quantity=8;10;12|rarity=1.5/93}} <!-- 3/8 * 4/93 -->
+{{DropsLine|name=Raw anglerfish|quantity=4-6 (noted)|rarity=1/93}} <!-- 2/8 * 4/93 -->
+{{DropsTableBottom}}
+
+===Other===
+{{DropsTableHead}}
+{{DropsLine|name=Coins|quantity=1000-2000|rarity=4/93|gemw=No}}
+{{DropsLine|name=Coins|quantity=5000-7000|rarity=1/93|gemw=No}}
+{{DropsLine|name=Diamond|quantity=3-6 (noted)|rarity=4/93}}
+{{DropsLine|name=Swordfish|quantity=1-2|rarity=4/93}}
+{{DropsTableBottom}}
+
+===Gem drop table===
+{{GemDropTable|1/93|naturetalisman=yes}}
+
+===Tertiary===
+{{DropsTableHead}}
+{{DropsLine|name=Brimstone key|quantity=1|rarity={{Brimstone rarity|192|bonus=yes}}|raritynotes=<ref group="d">Brimstone keys are only dropped if killed on a [[Slayer task]] given by [[Konar quo Maten]].</ref>|gemw=No}}
+{{DropsLineClue|type=hard|rarity=1/128|raritynotes={{NamedRef|Drake uniques}}}}
+{{DropsTableBottom}}
+{{Reflist|group="d"}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 27 August 2025
+|update = Summer Sweep Up Slayer & More
+|change = Drakes now drop herbs unnoted instead of noted.
+}}
+{{Subject changes
+|date = 25 June 2025
+|update = Summer Sweep Up: Combat
+|change = * [[Hitpoints]] have been decreased from 250 to 225.
+* Heavy [[Ranged]] defence has been decreased from 40 to 0.
+* [[Stab]] defence has been decreased from 20 to 5.
+* [[Flat armour]] has been increased from 0 to 2.
+* Drakes now have a 50% [[elemental weakness]] to [[water spells]]. The update blog incorrectly calls out an earth weakness, but both ingame and on the proposal spreadsheet are listed as weak to water.
+* Unnoted herbs now drop 1 at a time, down from 1-3, though they drop twice as commonly.
+* Drakes now drop noted raw sharks and raw anglerfish, along with shark lures.
+}}
+{{Subject changes
+|date = 29 May 2024
+|update = Project Rebalance: Combat Changes
+|change = * Drakes now have a 50% elemental weakness to [[water spells]].
+* Heavy [[Ranged]] defence has been lowered from 100 to 40.
+* [[Stab]] defence has been lowered from 60 to 20.
+}}
+{{Subject changes
+|date = 7 February 2019
+|update = X Marks The Spot
+|poll = Old School Content Poll 63: Kebos - Post Launch Changes
+|change = * The damage from the drakes' volcanic breath attack is now treated as [[dragonfire]], allowing reduction of damage when wearing appropriate protection.
+}}
+{{Subject changes footer}}
+
+==Gallery==
+<gallery captionalign="center" widths="180">
+Drake walk animation.gif|The walking animation of a Drake, created by Mod Ghost
+</gallery>
+
+==References==
+{{Reflist}}
+
+{{Slayer monsters}}
+{{Dragon}}

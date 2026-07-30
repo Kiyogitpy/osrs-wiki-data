@@ -1,0 +1,54 @@
+{{MMGWarning|Unstable prices/slow GE resale}}<!--
+-->{{#vardefine:blueprofit|{{#expr:{{GEP|Blue dye}}-{{GEP|Woad leaf|2}}}}}}<!--
+-->{{#vardefine:redprofit|{{#expr:{{GEP|Red dye}}-{{GEP|Redberries|3}}}}}}<!--
+-->{{#vardefine:yellowprofit|{{#expr:{{GEP|Yellow dye}}-{{GEP|Onion|2}}}}}}<!--
+-->{{#switch:{{max|{{#var:blueprofit}}|{{#var:redprofit}}|{{#var:yellowprofit}}}}<!--
+-->|{{#var:blueprofit}} = {{#vardefine:output|Blue dye}}{{#vardefine:input|Woad leaf}}{{#vardefine:inputnum|2}}{{#vardefineecho:ph|1248}}<!--
+-->|{{#var:redprofit}} = {{#vardefine:output|Red dye}}{{#vardefine:input|Redberries}}{{#vardefine:inputnum|3}}{{#vardefine:ph|832}}<!--
+-->|{{#var:yellowprofit}} = {{#vardefine:output|Yellow dye}}{{#vardefine:input|Onion}}{{#vardefine:inputnum|2}}{{#vardefine:ph|1248}}}}<!--
+-->
+{{Mmgtable
+|Activity = Making [[dye]]s
+|Image = [[File:Aggie.png|120px]]
+|Skill = None
+|Item = {{Coins|50000}}+ recommended
+|Quest = None
+|Other = None
+|Other Benefits = None
+|kph = 1248
+|kph name = Dyes per hour 
+|isperkill = y
+|Input1 = {{#var:input}}
+|Input1num = {{#var:inputnum}}
+|Input2 = Coins
+|Input2num = 5
+|Input2value = 1
+|Input3 = Energy potion(4)
+|Input3num = 1/26
+|Input3note = (Optional)
+|Output1 = {{#var:output}}
+|Output1num = 1
+|Location = [[Draynor Village]]
+|Category = Processing
+|Members = no
+|Intensity = High
+|Details =
+'''The profit rate assumes {{#var:kph}} dyes per hour. Your actual profits may be higher or lower depending on your speed.'''
+Making [[dyes]] involves getting the required ingredients:
+
+*2 [[Woad leaf|woad leaves]] for [[blue dye]]
+*2 [[onion]]s for [[yellow dye]]
+*3 [[redberries]] for [[red dye]]
+
+and taking them to [[Aggie]] in [[Draynor Village]]. Additionally each dye costs 5 [[coins]] to make. 
+
+Dyes can be made faster by using the materials on Aggie, skipping some of the dialogue. The closest [[bank]] is in [[Draynor Village]]. 
+
+The inventory needs to be filled up with ingredients and coins to make the dye. 
+
+Using energy potions is recommended due to a lot of running involved.
+
+Be sure to check the profits per dye on their respective wiki pages. 
+
+{{Colour|Red|'''Caution:'''}} Always check the current prices in the [[Grand Exchange]] before committing to large batches.
+}}

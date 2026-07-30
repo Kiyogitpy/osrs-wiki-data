@@ -1,0 +1,76 @@
+{{Infobox Ship Part
+|name = Bronze cannon
+|image = [[File:Bronze cannon.png|280px]]
+|icon = [[File:Bronze cannon icon.png]]
+|type = [[Cannon (facility)|Cannon]]
+|release = [[19 November]] [[2025]]
+|update = Sailing is OUT TODAY!
+|members = Yes
+|hotspot = [[Facility hotspot|Facility]]
+|options = Operate, Check-ammunition, Reset-ammunition
+|examine = A solid cannon made of bronze.
+|id = 59446
+|itemid = 32199
+}}
+'''Bronze cannons''' are the lowest tier of [[Cannon (facility)|cannon]] that can be built on a [[boat]]. It can be built at specific [[facility hotspot]]s on the boat, requiring level 28 [[Sailing]] and 21 [[Construction]] to build, granting 157 Construction experience.
+
+The bronze cannon attacks every 7 ticks, and can only fire [[bronze cannonball]]s. [[Crewmates]] with at least level 1 [[Privateering]] can be assigned to operate the cannon, as long as the player has the required '''unboosted''' Sailing level.
+
+Only one cannon can be built on a raft and skiff, while a sloop allows two.
+
+==Creation==
+{{Recipe
+|skill1 = Sailing
+|skill1lvl = 28
+|skill1boostable = Yes
+|skill1exp = 0
+|skill2 = Construction
+|skill2lvl = 21
+|skill2boostable = Yes
+|skill2exp = 157
+|members = Yes
+|ticks = 5
+|tools = Saw, Hammer
+|mat1 = Plank
+|mat1quantity = 4
+|mat2 = Bronze nails
+|mat2quantity = 16
+|mat3 = Bronze bar
+|mat3quantity = 8
+|output1 = Bronze cannon
+|output1pic = Bronze cannon icon
+}}
+
+==Comparison==
+{{Boat Cannon Stats}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 18 March 2026
+|update = Boat Combat Fixes
+|change = As part of the [[boat combat]] changes, adamant cannons received the following adjustments:
+* Attack speed was decreased from 5 ticks (3s) to 7 ticks (4.2s).
+* Accuracy was increased from +25 to +30.
+* Strength was increased from +1 to +8.
+}}
+{{Subject changes
+|date = 10 December 2025
+|update = Christmas Event 2025
+|change = Cannons can now be used with a temporary sailing boost.
+}}
+{{Subject changes
+|date = 19 November 2025
+|update = Sailing is OUT TODAY!
+|change = The content was released.
+}}
+{{Subject changes
+|prerelease = yes
+|date = 5 November 2025
+|update = Sailing Technical Pre-Release
+|change = The content was added to the game but unobtainable.
+}}
+{{Subject changes footer}}
+
+{{Shipbuilding}}
+{{Ship combat}}

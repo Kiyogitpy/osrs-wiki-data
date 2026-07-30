@@ -1,0 +1,75 @@
+{{Mmgtable
+|Activity = Subduing [[Tempoross]]
+|Category = Skilling
+|Image = [[File:Tempoross.png|300px]]
+|Intensity = Moderate
+|Item =
+* [[Harpoon]]
+* [[Rope]]
+* [[Hammer]]
+|Location = [[Ruins of Unkah]]
+|Members = Yes
+|Other =
+* [[Dragon harpoon|Dragon]] / [[Infernal harpoon|Infernal]] / [[Crystal harpoon]] for better rates and experience
+* [[Spirit angler's outfit]] grants additional XP and functions as a rope.
+* Optionally {{SCP|Magic|68}} and {{SCP|Quest}} [[Lunar Diplomacy]] for [[Humidify]]
+|isperkill = y
+|kph = 60
+|kph name = Permits per hour
+|Experience1 = Fishing
+|Experience1num = 62000
+|Experience1isph = true
+|Experience2 = Cooking
+|Experience2num = 2500
+|Experience2isph = true
+|Input1 = Humidify
+|Input1num = 10
+|Input1value = {{GEP|Astral rune}} + {{GEP|Water rune|3}} + {{GEP|Fire rune}}
+|Input1isph = true
+|Output1 = Casket (Reward pool)
+|Output1num = 1/20
+|Output1value = {{Average drop value|mob=Casket (Reward pool)|mobname=casket|killname=opening|raw=y}}
+|Output2 = Soaked page
+|Output2num = 7*(149/8000)
+|Output3 = Fish barrel
+|Output3num = 1/400
+|Output3value = {{GEP|Soaked page|25}}
+|Output4 = Tackle box
+|Output4num = 1/400
+|Output4value = {{GEP|Soaked page|25}}
+|Output5 = Tome of water (empty)
+|Output5num = 1/1600
+|Output6 = Dragon harpoon
+|Output6num = 1/8000
+|Output7 = Raw bass
+|Output7num = 35*(900/6400)
+|Output8 = Raw swordfish
+|Output8num = 25*(810/6400)
+|Output9 = Raw shark
+|Output9num = 15*(720/6400)
+|Output10 = Raw sea turtle
+|Output10num = 9.5*(630/6400)
+|Output11 = Raw manta ray
+|Output11num = 7.5*(540/6400)
+|Output12 = Plank
+|Output12num = 25*(7/160)
+|Output13 = Oak plank
+|Output13num = 20*(1/32)
+|Output14 = Seaweed
+|Output14num = 40*(1/40)
+|Output15 = Steel nails
+|Output15num = 400*(1/80)
+|Output16 = Feather
+|Output16num = 1200*(1/80)
+|Output17 = Fishing bait
+|Output17num = 1200*(1/80)
+|Skill =
+* {{SCP|Fishing|35}}+
+|SkillCategory = Fishing
+|Details = The profit rate assumes you are averaging {{#var:kph}} permits per hour and are above 81 fishing to receive the highest value rewards. Lower fishing levels will see less high-tier fish and lower permits per hour. Roughly 50 permits per hour can be gained from normal mass-world cooking. But upwards of 100 permits per hour can be earned from the solo-firefighting methods. See [[Tempoross/Strategies]] for more details. 
+
+Additionally, an average of 12 [[Spirit flakes]] are awarded per permit. When used to catch [[Raw anglerfish]] they are worth up to {{Coins|{{GEP|Raw anglerfish}}}} each. However, it takes a long time to use all of your spirit flakes in this way.
+
+}}
+
+{{Money making}}

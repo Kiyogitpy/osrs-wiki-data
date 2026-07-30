@@ -1,0 +1,75 @@
+{{External|rs}}
+{{Infobox Item
+|name = Keg of beer
+|image = [[File:Keg of beer.png]]
+|release = [[2 November]] [[2004]]
+|update = The Fremennik Trials
+|members = Yes
+|quest = No
+|tradeable = Yes
+|equipable = No
+|stackable = No
+|noteable = Yes
+|edible = Yes
+|options = Drink, Drop
+|examine = A lot of beer in a barrel.
+|value = 250
+|weight = 20.000
+|exchange = Yes
+|id = 3801
+}}
+[[File:Keg of beer detail.png|left|100px]]
+A '''keg of beer''' is a large barrel of [[ale]] that restores 15 [[Hitpoints]] and [[Temporary skill boost|temporarily boosts]] [[Strength]] by 10% +2, while [[Temporary skill drain|draining]] Attack by 50% + 5 (see table below). 
+
+It can be bought in the [[Rellekka]] Longhall for 325 coins, provided that the player has completed [[The Fremennik Trials]] quest. It can also be bought from the merchant [[Rasolo]] for 500 coins, who is north of [[Ardougne]] near [[Baxtorian Falls]]. A special [[keg of beer (The Fremennik Trials)|keg of beer]] can be found on the table in the longhall, which is swapped out with a [[low alcohol keg]] during [[The Fremennik Trials]] in order to win the drinking contest.
+
+Upon drinking it, the chatbox states, "You chug the keg. You feel reinvigorated... ...but extremely drunk, too." while the player character raises the keg above their head and chugs the entire [[barrel]]. This also causes the perspective of the player's screen to swing back and forth for a minute, as if their character is drunk. This can be stopped by [[teleporting]].
+
+Kegs of beer can also be sold to [[Askeladden]] on [[Waterbirth Island]]. He will buy them for {{Coins|500}} before The Fremennik Trials and {{Coins|700}} after. He will not buy noted kegs of beer, however.
+[[File:Keg of beer.gif|150px|left|thumb|A player drinking a Keg of Beer.]]
+
+==Stat Boost==
+<math>\lfloor Level \times \frac{1}{10} \rfloor + 2</math>
+
+{| class="wikitable" style="text-align:center;"
+
+!{{SCP|Strength}} Level
+!Boost
+!{{SCP|Strength}} Level
+!Boost
+|-
+|'''1-9'''||+2||'''50-59'''||+7
+|-
+|'''10-19'''||+3||'''60-69'''||+8
+|-
+|'''20-29'''||+4||'''70-79'''||+9
+|-
+|'''30-39'''||+5||'''80-89'''||+10
+|-
+|'''40-49'''||+6||'''90-99'''||+11
+|}
+
+==Stat Drain==
+<math> -(\lfloor Level \times \frac{1}{2} \rfloor + 5)</math>
+
+Note that Attack level cannot be negative, so drinking a Keg of Beer with an Attack level between 1 and 10 will temporarily debuff the Attack level to 0.
+At level 99, Attack will be lowered down to level 45.
+
+==Money making==
+{{Mmgsection|Buying kegs of beer}}
+
+==Item sources==
+{{Drop sources|Keg of beer}}
+
+===Shop locations===
+Kegs of beer can also be sold to [[Askeladden]] on [[Waterbirth Island]]. He will buy them for {{Coins|500}} before The Fremennik Trials and {{Coins|700}} after. He will not buy noted kegs of beer, however.
+{{Store locations list|Keg of beer}}
+
+==Trivia==
+* Beer kegs are also one of the few edible items that have a unique consumption animation. Unlike most drinks, when a player drinks a beer keg they can be seen tipping the barrel back with both hands.
+* When the player attempts to drink a keg of beer whilst on the [[Fishing Trawler]], they will receive a message saying "With my sea sickness? You must be joking!"
+** However, they can drink the keg perfectly fine on their own [[boat]].
+
+{{Alcoholic beverages}}
+[[Category:Temporary skill boost]]
+[[Category:Strength boosting items]]

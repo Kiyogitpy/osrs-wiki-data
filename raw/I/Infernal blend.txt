@@ -1,0 +1,62 @@
+{{Infobox Item
+|name = Infernal blend
+|image = [[File:Infernal blend.png]]
+|release = [[14 May]] [[2025]]
+|update = Yama, the Master of Pacts: Out Today
+|members = Yes
+|quest = No
+|tradeable = No
+|bankable = Yes
+|equipable = No
+|stackable = No
+|noteable = No
+|options = Destroy
+|examine = A red hot, infernal blend.
+|value = 20
+|weight = 1.814
+|id = 30854
+}}
+[[File:Infernal blend detail.png|150px|left]]
+An '''infernal blend''' is an item used in the process of creating [[infernal plate]]s. They can be created with level 83 [[Smithing]] by combining 28 [[crushed infernal shale]] with 5 [[oathplate shards]] using the [[Furnace (Chasm of Fire)|furnace]] located in the mining area on the lower level of the [[Chasm of Fire]].
+
+The blend must be quenched in the nearby [[pool of ichor]] in order to turn it into an [[infernal nugget]], although it is possible for the blend to become [[malformed infernal blend|malformed]] if the player takes the blend out too early. Players can only have one infernal blend in their inventory at a time, attempting to make a second blend while already carrying one gives the message {{mes|You should quench your infernal blend first.}}.
+
+==Creation==
+<tabber>
+Oathplate shards=
+{{Recipe
+|skill1=Smithing
+|skill1lvl=83
+|skill1boostable=Yes
+|skill1exp=11.5
+|members=Yes
+|ticks=5
+|tools=
+|facilities=Furnace (Chasm of Fire)
+|mat1=Oathplate shards
+|mat1quantity=5
+|mat2=Crushed infernal shale
+|mat2quantity=28
+|output1=Infernal blend
+}}
+|-|
+Malformed blend=
+{{Recipe
+|skill1=Smithing
+|skill1lvl=83
+|skill1boostable=Yes
+|skill1exp=11.5
+|members=Yes
+|ticks=
+|tools=
+|facilities=Furnace (Chasm of Fire)
+|mat1=Malformed infernal blend
+|mat1quantity=1
+|output1=Infernal blend
+}}
+</tabber>
+
+==Products==
+{{Uses material list|Infernal blend}}
+
+{{Yama}}

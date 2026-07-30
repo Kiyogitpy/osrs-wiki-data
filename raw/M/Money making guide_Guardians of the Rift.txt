@@ -1,0 +1,113 @@
+{{Mmgtable
+|Activity = [[Guardians of the Rift]]
+|Category = Skilling
+|Image = [[File:Guardians of the Rift.png|300px]]
+|Intensity = Moderate
+|Item =
+* [[Pickaxe]]
+* [[Chisel]]
+* [[Essence pouches]]
+|Location = [[Temple of the Eye (location)|Temple of the eye]]
+|Members = Yes
+|Quest = {{SCP|Quest}} [[Temple of the Eye]]
+|Other =
+* [[Abyssal lantern]] for more reward points and runes
+* [[Raiments of the eye]] for more runes
+* [[Colossal pouch]] for more essence per trip
+* [[Dragon pickaxe]] and [[Celestial ring]] for collecting more fragments.
+* {{SCP|Quest}} [[Lost City]] for [[Cosmic runes]], {{SCP|Quest}} [[Troll Stronghold]] for [[Law runes]],  {{SCP|Quest}} [[Mourning's End Part II]] for [[Death runes]], {{SCP|Quest}} [[Sins of the Father]] for [[Blood runes]]
+* {{SCP|Quest}} [[Lunar Diplomacy]] and {{SCP|Magic|67}} for [[NPC Contact]] and {{SCP|Magic|82}} for [[Magic Imbue]]
+|isperkill = y
+|kph = 30
+|kph name = Rewards per hour
+|Experience1 = Runecraft
+|Experience1num = 65000/30
+|Experience1isph = false
+|Experience2 = Crafting
+|Experience2num = 6200/30
+|Experience2isph = false
+|Experience3 = Mining
+|Experience3num = 3200/30
+|Input1 = NPC Contact
+|Input1num = 3
+|Input1value = {{GEP|Astral rune}} + {{GEP|Air rune|2}} + {{GEP|Cosmic rune}}
+|Input1isph = true
+|Input2 = Magic Imbue
+|Input2num = 2/5<!--3 elemental points per combination rune, or roughly 40% elemental runs and 60% catalytic runs for an even poitns plit-->
+|Input2value = {{GEP|Astral rune|2}} + {{GEP|Water rune|7}} + {{GEP|Fire rune|7}}
+|Input3 = Binding necklace
+|Input3num = (2/80)<!--1/16 of a necklace use every magic imbue-->
+|Output1 = Intricate pouch
+|Output1num = 1/25
+|Output1value = {{Average drop value|mob=Intricate pouch|killname=opening|raw=y}}
+|Output2 = Abyssal pearls
+|Output2num = 15*(18/125)
+|Output2value = {{GEP|Ring of the elements|1/400}}
+|Output3 = Catalytic talisman
+|Output3num = 1/200
+|Output4 = Chaos rune
+|Output4num = 105.5*(1/12.5)
+|Output5 = Cosmic rune
+|Output5num = 25*(1/12.5)
+|Output6 = Nature rune
+|Output6num = (89*(1/12.5))+(63*1.6*(3/5)/4)<!--2:3 elemental:catalytic points. 1/4 of the catalytic points done at nature altar-->
+|Output7 = Law rune
+|Output7num = 62.5*(1/12.5)+(63*1.6*(3/5)/4)<!--2:3 elemental:catalytic points. 1/4 of the catalytic points done at law altar altar-->
+|Output8 = Death rune
+|Output8num = 62.5*(1/12.5)+(63*1.6*(3/5)/4)<!--2:3 elemental:catalytic points. 1/4 of the catalytic points done at death altar-->
+|Output9 = Blood rune
+|Output9num = 62.5*(1/12.5)+(63*1.6*(3/5)/4)<!--2:3 elemental:catalytic points. 1/4 of the catalytic points done at blood altar-->
+|Output10 = Air rune
+|Output10num = 450*(4/125)
+|Output11 = Water rune
+|Output11num = 450*(4/125)
+|Output12 = Earth rune
+|Output12num = 450*(4/125)
+|Output13 = Fire rune
+|Output13num = 450*(4/125)
+|Output14 = Mind rune
+|Output14num = 325*(4/125)
+|Output15 = Body rune
+|Output15num = 115*(4/125)
+|Output16 = Steam rune
+|Output16num = 189*1.6*(1/5)<!--2:3 elemental:catalytic points. 1/2 of the elemntal points done with water runes on fire altar. 3x63 combo runes-->
+|Output17 = Mud rune
+|Output17num = 252*1.6*(1/5)<!--2:3 elemental:catalytic points. 1/2 of the elemntal points done with water runes on earth altar. 4x63 combo runes.-->
+|Output18 = Mind talisman
+|Output18num = 1*(16/125)*(4/35)
+|Output19 = Body talisman
+|Output19num = 1*(16/125)*(4/35)
+|Output20 = Chaos talisman
+|Output20num = 1*(16/125)*(4/35)
+|Output21 = Cosmic talisman
+|Output21num = 1*(16/125)*(4/35)
+|Output22 = Nature talisman
+|Output22num = 1*(16/125)*(4/35)
+|Output23 = Air talisman
+|Output23num = 1*(16/125)*(3/35)
+|Output24 = Water talisman
+|Output24num = 1*(16/125)*(3/35)
+|Output25 = Earth talisman
+|Output25num = 1*(16/125)*(3/35)
+|Output26 = Fire talisman
+|Output26num = 1*(16/125)*(3/35)
+|Output27 = Elemental talisman
+|Output27num = 1*(16/125)*(1/35)
+|Output28 = Death talisman
+|Output28num = 1*(16/125)*(1/35)
+|Output29 = Abyssal ashes
+|Output29num = 1*(1/125)
+|Output30 = Needle
+|Output30num = 1*(1/125)
+|Skill =
+* {{SCP|Runecraft|27}} (77+ Recommended)
+|SkillCategory = Runecraft
+|Details = The profit rate and experience rate assumes you are 85 Runecraft and averaging 10 points split between both energy types with games lasting approximately 10 minutes for {{#var:kph}} reward pulls per hour. However, this will raise or lower depending on your [[Runecraft]] level, access to higher tier [[essence pouches]], access to an [[abyssal lantern]], and whether or not you create [[combination runes]] or do more advanced solo strategies. 
+
+Rewards assume you use all your leftover [[abyssal pearls]] to purchase [[Ring of the elements|rings of the elements]], create an equal amount of [[Law rune|law]], [[Nature rune|nature]], [[Death rune|death]], and [[Blood rune|blood runes]] when imbuing catalytic energy, while making an equal amount of [[Steam rune|steam]] and [[Mud rune|mud runes]] when making [[combination runes]].
+
+See [[Guardians of the Rift/Strategies]] for more details. 
+
+}}
+
+{{Money making}}

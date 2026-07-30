@@ -1,0 +1,135 @@
+{{External|rs=Jormungor}}
+{{Switch infobox
+|text1 = Imprisoned
+|item1 =
+{{Infobox NPC
+|name = The Jormungand
+|image = [[File:The Jormungand (imprisoned).png|280px]]
+|release = [[26 September]] [[2019]]
+|update = The Fremennik Exiles
+|level = 363
+|members = Yes
+|quest = [[The Fremennik Exiles]]
+|location = [[Jormungand's Prison]]
+|examine = The serpent king.
+|map = {{Map|name=The Jormungand|2454,10376|mapID=-1|r=2|mtype=square}}
+|id = 9289
+|leagueRegion = Fremennik
+}}
+|text2 = Freed
+|item2 = 
+{{Infobox Monster
+|name = The Jormungand
+|image = [[File:The Jormungand.png|280px]]
+|release = [[26 September]] [[2019]]
+|update = The Fremennik Exiles
+|members = Yes
+|combat = 363
+|size = 5
+|examine = The serpent king.
+|xpbonus = 5
+|max hit = 22, 50+ (Gaze attack), 50+ (Bind attack)
+|aggressive = Yes
+|poisonous = No
+|attack style = [[Magic]], [[Melee]]
+|attack speed = 5
+|slaylvl = 40
+|slayxp = 600
+|cat = Basilisks
+|assignedby = vannaka,chaeldar
+|hitpoints = 600
+|att = 214
+|str = 214
+|def = 214
+|mage = 214
+|range = 214
+|attbns = 0
+|strbns = 0
+|amagic = 0
+|mbns = 0
+|arange = 0
+|rngbns = 0
+|dstab = 50
+|dslash = 50
+|dcrush = 10
+|dmagic = 50
+|dlight = 50
+|dstandard = 50
+|dheavy = 50
+|elementalweaknesstype = Earth
+|elementalweaknesspercent = 40
+|poisonresistance = 100
+|venomresistance = 100
+|immunecannon = Yes
+|immunethrall = Yes
+|immuneburn = No
+|freezeresistance = 100
+|id = 9290,9291
+|leagueRegion = Fremennik
+}}
+|text3 = Defeated
+|item3 = 
+{{Infobox NPC
+|name = The Jormungand
+|image = [[File:The Jormungand (defeated).png|280px]]
+|release = [[26 September]] [[2019]]
+|update = The Fremennik Exiles
+|level = 363
+|members = Yes
+|quest = [[The Fremennik Exiles]]
+|location = [[Jormungand's Prison]]
+|examine = The dead serpent king.
+|map = {{Map|name=The Jormungand|2454,10376|mapID=-1|r=2|mtype=square}}
+|id = 9292
+|leagueRegion = Fremennik
+}}
+}}
+[[File:The Jormungand chathead.png|left]]
+'''The Jormungand''' is a massive [[basilisk]] and the final [[boss]] of [[The Fremennik Exiles]]. After being subdued by [[V]] many years ago, he is reawakened by [[Bakuna]], one of his [[basilisk knight]] generals.
+
+==Mechanics==
+The Jormungand's basic attack styles are [[Melee]] and [[Magic]]. As with regular [[Basilisk|basilisks]], a [[mirror shield]] or [[V's shield]] is required. Protect from Magic should be used during the fight; he can still hit through prayer, but the damage will be heavily reduced. He also has two special attacks:
+
+'''Gaze/Glare Attack'''
+
+The player must turn away from The Jormungand or take large amounts of damage (50+) and drain your stats. This attack functions similarly to [[Vanstrom Klause]]'s {{overhead|Stare into darkness!}} attack.
+
+During this attack:
+
+*The screen will be tinted red.
+*{{mes|The Jormungand gazes upon you!|color=red}} will appear in the game chatbox.
+*[[Brundt the Chieftain|Brundt]] will yell either {{overhead|Turn away [Fremennik name]!}}, {{overhead|Don't look into his eyes!}}, {{overhead|Don't look at him [Fremennik name]!}}, or {{overhead|[Fremennik name]! Do not face him!}}.
+
+'''Bind/Entomb Attack'''
+
+The player will be unable to move and must repeatedly click to break free. Clicking anywhere will cause the player to struggle, and after 5 attempts they will break free. This attack functions similarly to [[Hespori]]'s bind attack. Failing to break free can result in taking 50+ damage.
+
+During this attack:
+
+* The Jormungand will fire a slow-moving, stone-like projectile.
+* {{mes|The Jormungand entombs you in stone!|color=red}} will appear in the game chatbox.
+* Brundt will yell either {{overhead|The stone is weak! You can break it!}}, {{overhead|Try to break free [Fremennik name]!}}, {{overhead|[Fremennik name]! You need to break loose!}}, or {{overhead|You can free yourself [Fremennik name]!}}.
+
+Should the player die during this fight, they can [[Item Retrieval Service|reclaim]] their items from [[Brundt the Chieftain]] on the [[Island of Stone]] for {{nocoins|50000|c}}.
+
+==Dialogue==
+{{hastranscript|speaksin}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 25 June 2025
+|update = Summer Sweep Up: Combat
+|change = The Jormungand now has a 40% [[elemental weakness]] to [[earth spells]].
+}}
+{{Subject changes footer}}
+
+==Trivia==
+*According to [[Fremennik]] prophecy, the End of Things is said to begin when the Serpent King (The Jormungand) is freed, which happens during the events of [[The Fremennik Exiles]].
+*In {{WP|Norse mythology}}, ''{{WP|Jörmungandr}}'' (meaning "huge monster") also known as the ''Midgard Serpent'' is a giant sea serpent which may initiate an apocalypse known as {{WP|Ragnarök}}.
+*Unlike other basilisks, the Jormungand does not appear to have any limbs, only a massive serpentine body.
+
+{{The Fremennik Exiles}}
+{{DEFAULTSORT:Jormungand, The}}
+
+[[Category:Quest monsters]]

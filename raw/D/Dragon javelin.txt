@@ -1,0 +1,141 @@
+{{External|rs}}
+{{Infobox Item
+|version1 = Unpoisoned
+|version2 = Poison
+|version3 = Poison+
+|version4 = Poison++
+|name1 = Dragon javelin
+|name2 = Dragon javelin(p)
+|name3 = Dragon javelin(p+)
+|name4 = Dragon javelin(p++)
+|image1 = [[File:Dragon javelin.png]]
+|image2 = [[File:Dragon javelin(p).png]]
+|image3 = [[File:Dragon javelin(p+).png]]
+|image4 = [[File:Dragon javelin(p++).png]]
+|release = [[6 May]] [[2016]]
+|update = Monkey Madness II
+|members = Yes
+|quest = No
+|tradeable = Yes
+|equipable = Yes
+|stackable = Yes
+|noteable = No
+|options = Wield, Drop
+|examine = A dragon tipped javelin.
+|value = 450
+|weight = 0.000
+|exchange = Yes
+|id1 = 19484
+|id2 = 19486
+|id3 = 19488
+|id4 = 19490
+}}
+{{Synced switch
+|version1 = [[File:Dragon javelin detail.png|left|100px]]
+|version2 = [[File:Dragon javelin(p) detail.png|left|100px]]
+|version3 = [[File:Dragon javelin(p+) detail.png|left|100px]]
+|version4 = [[File:Dragon javelin(p++) detail.png|left|100px]]
+}}
+The '''dragon javelin''' is a type of [[Ranged]] ammunition used by the [[light ballista]] and the [[heavy ballista]]. They are the strongest type of javelin. As with most [[javelin]]s, they can be [[Poison#Weapon poisoning|poisoned]].
+
+They can be fletched by attaching [[dragon javelin tips]] to [[javelin shaft]]s at level 92 [[Fletching]], granting 225 experience per 15 javelins made.
+
+{{clear|left}}
+
+==Combat stats==
+{{Infobox Bonuses
+|version1 = Unpoisoned
+|version2 = Poison
+|version3 = Poison+
+|version4 = Poison++
+|astab = 0
+|aslash = 0
+|acrush = 0
+|amagic = 0
+|arange = 0
+|dstab = 0
+|dslash = 0
+|dcrush = 0
+|dmagic = 0
+|drange = 0
+|str = 0
+|rstr = +150
+|mdmg = 0
+|prayer = 0
+|slot = ammo
+}}
+
+==Creation==
+{{Switch infobox
+|text1 = Unpoisoned
+|item1 = 
+{{Recipe
+|skill1 = Fletching
+|skill1lvl = 92
+|skill1boostable = Yes
+|skill1exp = 225
+|members = Yes
+|ticks = 1
+|mat1 = Dragon javelin tips
+|mat1quantity = 15
+|mat2 = Javelin shaft
+|mat2quantity = 15
+|output1 = Dragon javelin
+|output1quantity = 15
+}}
+|text2 = Poison
+|item2 = {{Recipe
+|members = Yes
+|ticks = 0
+|mat1 = Dragon javelin
+|mat1quantity = 5
+|mat2 = Weapon poison
+|mat2quantity = 1
+|output1 = Dragon javelin(p)
+|output1quantity = 5
+}}
+|text3 = Poison+
+|item3 = {{Recipe
+|members = Yes
+|ticks = 0
+|mat1 = Dragon javelin
+|mat1quantity = 5
+|mat2 = Weapon poison(+)
+|mat2quantity = 1
+|output1 = Dragon javelin(p+)
+|output1quantity = 5
+}}
+|text4 = Poison++
+|item4 = {{Recipe
+|members = Yes
+|ticks = 0
+|mat1 = Dragon javelin
+|mat1quantity = 5
+|mat2 = Weapon poison(++)
+|mat2quantity = 1
+|output1 = Dragon javelin(p++)
+|output1quantity = 5
+}}
+}}
+
+==Used in recommended equipment==
+{{Used in recommended equipment|Dragon javelin}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 31 October 2016
+|update =
+|type = hotfix
+|poll =
+|change = The [[Ranged Strength]] bonus of dragon javelins has been decreased from +175 to +150 due to it being too powerful when paired with the [[heavy ballista]] and ranged [[Void Knight equipment]].{{CiteForum|author=Mod Archie|url=
+http://www.webcitation.org/6lff6fvjI|title=Ballista/Javelin Stat Changes|forum=Old School Announcements|postdate=October 31, 2016}}
+}}
+{{Subject changes footer}}
+
+==References==
+{{Reflist}}
+{{Javelin}}
+{{Dragon equipment}}
+
+[[Category:Weapons that inflict poison]]

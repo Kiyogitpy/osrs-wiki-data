@@ -1,0 +1,38 @@
+{{External|rs=Dwarf (Dwarven Shopping Store)|rsc=Dwarven shopkeeper}}
+{{Infobox NPC
+|name = Dwarf
+|image = [[File:Dwarf (Dwarven shopping store).png|x300px]]
+|release = [[6 April]] [[2001]]
+|update = Massive update!
+|members = No
+|race = [[Dwarf]]
+|location = [[Dwarven Mine]]
+|shop = [[Dwarven shopping store]]
+|gender = Male
+|options = Talk-to, Trade
+|examine = I wonder if he wants to buy my junk?
+|map = {{Map|name=Dwarf|x=2994|y=9828|zoom=2|mapID=6|r=4|mtype=square}}
+|id = 5904
+|leagueRegion = Asgarnia
+}}
+[[File:Dwarf (Dwarven shopping store) chathead.png|left]]
+A '''dwarf''' is the shopkeeper of the [[Dwarven shopping store]] in the [[Dwarven Mine]]. He wears red clothes and is always holding a [[pickaxe]]. He sells some basic items in his store.
+
+==Stock==
+{{StoreTableHead|sellmultiplier=1300|buymultiplier=300|delta=30|bucket=No}}
+{{StoreLine|name=Pot|stock=3|restock=100}}
+{{StoreLine|name=Jug|stock=2|restock=100}}
+{{StoreLine|name=Empty jug pack|stock=5|restock=20|gemw=No}}
+{{StoreLine|name=Shears|stock=2|restock=100}}
+{{StoreLine|name=Bucket|stock=3|restock=10}}
+{{StoreLine|name=Empty bucket pack|stock=15|restock=10|gemw=no}}
+{{StoreLine|name=Tinderbox|stock=2|restock=100}}
+{{StoreLine|name=Chisel|stock=2|restock=100}}
+{{StoreLine|name=Hammer|stock=5|restock=100}}
+{{StoreTableBottom}}
+
+==Dialogue==
+{{Hastranscript|npc}}
+
+{{Dwarven Mine}}
+[[Category:Dwarves]]

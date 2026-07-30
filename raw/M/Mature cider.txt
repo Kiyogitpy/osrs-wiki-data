@@ -1,0 +1,51 @@
+{{External|rs}}
+{{Infobox Item
+|name = Mature cider
+|image = [[File:Mature cider.png]]
+|release = [[11 July]] [[2005]]
+|update = Farming
+|members = Yes
+|quest = No
+|tradeable = Yes
+|equipable = No
+|stackable = No
+|noteable = Yes
+|options = Drink, Drop
+|examine = This looks a good deal stronger than normal cider.
+|value = 2
+|weight = 0.550
+|exchange = Yes
+|id = 5765
+}}
+[[File:Mature cider detail.png|left|130px]]
+'''Mature cider''' is a type of [[ale]] that restores 2 [[Hitpoints]] and [[Temporary skill boost|temporarily boosts]] [[Farming]] by 2, while [[Temporary skill drain|draining]] [[Attack]] and [[Strength]] by 5. It is the stronger version of regular [[cider]], created through [[brewing]]. Each batch of cider has a chance to produce mature cider. Unlike other ales "[[The stuff]]" '''can not''' be added to try to increase the chance of brewing mature cider.
+
+==Creation==
+{{Recipe
+|skill1 = Cooking
+|skill1lvl = 14
+|skill1boostable = Yes
+|skill1exp = 182
+|members = Yes
+|ticks = 3
+|facilities = Brewery
+|mat1 = Apple mush
+|mat1quantity = 4
+|mat2 = Ale yeast
+|mat3 = Beer glass
+|mat3quantity = 8
+|output1 = Mature cider
+|output1quantity = 8
+}}
+==Instructions==
+{{Instructions
+|step1 = Use 4 [[apple mush]] on the [[fermenting vat]]
+|step2 = Use 1 [[ale yeast]] on the fermenting vat
+|step3 = Wait 1 day until the [[cider]] has fermented
+|step4 = Use 8 [[beer glass]]es on the completed cider in the fermenting vat
+}}
+
+{{Alcoholic beverages}}
+{{Brewing}}
+[[Category:Temporary skill boost]]
+[[Category:Farming boosting items]]

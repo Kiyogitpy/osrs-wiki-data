@@ -1,0 +1,84 @@
+{{otheruses|the [[Forestry#Forestry events|Forestry event]]|the unreleased NPC|Friendly Ent}}
+{{Infobox Activity
+|name = Friendly Ent
+|image = [[File:Forestry - friendly ent.png|x300px]]
+|release = [[25 October]] [[2023]]
+|update = Forestry: Part Two
+|type = Forestry
+|members = No
+|location = Various
+|skills = [[Woodcutting]], [[Fletching]]
+|currency = [[Anima-infused bark]]
+|map = No
+|leagueRegion = General
+}}
+'''Friendly ent''' is a group [[Forestry#Forestry events|Forestry event]] with [[Entling|entlings]] requesting players to prune their leaves in a stylish fashion to become [[Entling#Pruned|pruned entlings]] before the timer runs out.
+
+==Overview==
+Five entlings appear, with each one asking for a random prune style. Eligible players have the option to prune the top, back, or sides, depending on the overhead request of the entling. If the player chooses the correct option based on their request, the player will receive [[Woodcutting]] and [[Fletching]] experience as well as [[anima-infused bark]]. If the player chooses the wrong option, the entling will first [[Stun (status)|stun]] the player and then exclaim that the chosen prune action is incorrect. If all five entlings are fully pruned, then eligible players earn bonus Woodcutting experience, anima bark, and a 100% chance of receiving an [[Bird nest (egg)|egg nest]] spawned on the ground.
+
+==How to play==
+Eligible players in this event are defined as players chopping uncommon trees within a 10 [[game square]] radius to the south-west corner of the tree spawning the event. More specifically, each eligible player contributes an average of 8 required prunes per entling (up to 700 required prunes). Players will need to either left-click and select any of the appropriate prune options for that entling, or right-click on the entling and choose a prune option. If players select the wrong pruning option or attempt to prune a pruned entling, they will be stunned for 3 seconds. This event is two minutes long and will require accurate clicking as the entlings will roam around and will sway from side to side. Below is a table on what the player must choose to prune an entling correctly:
+{| class="wikitable"
+!Request
+!Prune
+|-
+|Breezy at the back!
+|Back
+|-
+|A leafy mullet!
+|Top and sides
+|-
+|Short back and sides!
+|Back and sides
+|-
+|Short on top!
+|Top
+|}
+For each successful prune, eligible players will earn between 4 and 5 anima-bark along with the following experience:
+
+{{Skill info
+|name=Experience per prune
+|skill1name=Woodcutting
+|skill2name=Fletching
+|skill1lvl=15
+|skill2lvl=15
+|skill1exp=0.5
+|skill2exp=0.2}}
+
+Towards the end of the event, all of the entlings will yell {{Overhead|Almost time to go!}}; this gives players 44 ticks (26 seconds) to finish pruning all the entlings before the timer runs out. Bonus rewards scale with not only the eligible player's Woodcutting level but also with how many entlings were fully pruned.
+
+==Rewards==
+Each fully pruned entling gives a 20% chance of eligible players receiving an egg nest spawn, which players must work together to help each other receive the egg nest. Below are the rewards and equations that show the amount of bonus Woodcutting experience, anima bark, and leaves eligible players can receive:
+
+Bonus anima bark = <math>(Fully\, pruned\, Entlings\, \times 25)</math>
+
+Bonus Woodcutting experience <math>\thickapprox Base\, Woodcutting\, Level\, \times (Fully\, pruned\, Entlings\, \times 3)</math>
+
+Note that bonus Woodcutting experience can increase if players are using visible/invisible Woodcutting boosts such as the [[Forestry outfit|Forestry]] or [[Lumberjack outfit]].
+
+'''Note''': Players who are deemed ineligible will receive the message, {{mes|As you weren't chopping near the event when it started, you aren't eligible for full rewards.|colour=red}} Players can still receive the egg nest with the same 20% chance per fully pruned entling.
+
+===Eggs===
+{{DropsTableHead|leagueRegion=General}}
+{{DropsLineReward|name=Bird nest (egg)#Red egg|image=Bird nest (red egg).png|alt=Bird nest (red egg)|quantity=1|rarity=Varies|gemw=no|raritynotes=<ref name="egg" group="d">Rarity is dependent on the amount of fully pruned Entlings (1 = 20%)</ref>}}
+{{DropsLineReward|name=Bird nest (egg)#Blue egg|image=Bird nest (blue egg).png|alt=Bird nest (blue egg)|quantity=1|rarity=Varies|gemw=no|raritynotes=<ref name="egg" group="d">Rarity is dependent on the amount of fully pruned Entlings (1 = 20%)</ref>}}
+{{DropsLineReward|name=Bird nest (egg)#Green egg|image=Bird nest (green egg).png|alt=Bird nest (green egg)|quantity=1|rarity=Varies|gemw=no|raritynotes=<ref name="egg" group="d">Rarity is dependent on the amount of fully pruned Entlings (1 = 20%)</ref>}}
+{{DropsTableBottom}}
+
+===Other===
+{{DropsTableHead|leagueRegion=General}}
+{{DropsLineReward|name=Anima-infused bark|quantity=4-5|rarity=Always|raritynotes=<ref group="b">Bonus bark is awarded based on the amount of fully pruned ents (up to 128 bark with five entlings pruned).</ref>|gemw=no}}
+{{DropsLineReward|name=Leaves|quantity=Varies|rarity=1/6|raritynotes=<ref name="leaves" group="b">The number of leaves is awarded based on the amount of fully pruned ents x 4 (e.g., 3 ents pruned x 4 = 16 leaves)</ref>|skill=Woodcutting}}
+{{DropsLineReward|name=Oak leaves|quantity=Varies|rarity=1/6|raritynotes={{NamedRef|leaves|group=b}}|skill=Woodcutting}}
+{{DropsLineReward|name=Willow leaves|quantity=Varies|rarity=1/6|raritynotes={{NamedRef|leaves|group=b}}|skill=Woodcutting}}
+{{DropsLineReward|name=Maple leaves|quantity=Varies|rarity=1/6|raritynotes={{NamedRef|leaves|group=b}}|skill=Woodcutting}}
+{{DropsLineReward|name=Yew leaves|quantity=Varies|rarity=1/6|raritynotes={{NamedRef|leaves|group=b}}|skill=Woodcutting}}
+{{DropsLineReward|name=Magic leaves|quantity=Varies|rarity=1/6|raritynotes={{NamedRef|leaves|group=b}}|skill=Woodcutting}}
+{{DropsTableBottom}}
+<references group="b"/>
+
+==Trivia==
+* Despite the animation of the player pruning the entlings with shears, players are '''not''' required to bring them.
+
+{{Forestry}}

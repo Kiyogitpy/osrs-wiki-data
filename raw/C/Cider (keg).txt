@@ -1,0 +1,77 @@
+{{External|rs}}
+{{Infobox Item
+|defver = 4
+|version1 = 1 pint
+|version2 = 2 pints
+|version3 = 3 pints
+|version4 = 4 pints
+|name1 = Cider(1)
+|name2 = Cider(2)
+|name3 = Cider(3)
+|name4 = Cider(4)
+|image = [[File:Calquat keg.png]]
+|release = [[11 July]] [[2005]]
+|update = Farming
+|members = Yes
+|quest = No
+|tradeable = Yes
+|equipable = No
+|stackable = No
+|noteable = Yes
+|options = Drink, Drop
+|examine1 = This keg contains 1 pint of Cider.
+|examine2 = This keg contains 2 pints of Cider.
+|examine3 = This keg contains 3 pints of Cider.
+|examine4 = This keg contains 4 pints of Cider.
+|value = 1
+|weight = 0.028
+|exchange1 = No
+|exchange2 = No
+|exchange3 = No
+|exchange4 = Yes
+|id1 = 5843
+|id2 = 5845
+|id3 = 5847
+|id4 = 5849
+}}
+[[File:Calquat keg detail.png|left|130px]]
+'''Cider''' is a keg containing one to four pints of [[cider]]. It's made by using a [[calquat keg]] with a finished barrel after [[brewing]] cider. The brewing process makes 8 pints of cider, which is enough for two full kegs. The keg can be directly drunk and has the exact same effects as drinking a glass of cider. [[Beer glass]]es can also be used on the keg, putting one of the pints into the glass. A glass of cider can't be put in back into the keg after coming out.
+
+==Creation==
+{{Recipe
+|skill1 = Cooking
+|skill1lvl = 14
+|skill1boostable = Yes
+|skill1exp = 182
+|members = Yes
+|ticks = 3
+|facilities = Brewery
+|mat1 = Apple mush
+|mat1quantity = 4
+|mat2 = Ale yeast
+|mat3 = Calquat keg
+|mat3quantity = 2
+|output1 = Cider(4)
+|output1quantity = 2
+}}
+
+==Instructions==
+{{Instructions
+|step1 = Use 4 [[apple mush]] on the [[fermenting vat]]
+|step2 = Use 1 [[ale yeast]] on the fermenting vat
+|step3 = Wait 1–5 days until the beer has fermented
+|step4 = Use 2 [[calquat keg]]s on the completed ale in the fermenting vat
+}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 26 February 2015
+|update = The Grand Exchange
+|change = Partially drunk versions of the item were made untradeable on the 
+[[Trading Post]]/[[Grand Exchange]].
+}}
+{{Subject changes footer}}
+
+{{Alcoholic beverages}}
+{{Brewing}}

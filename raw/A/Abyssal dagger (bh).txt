@@ -1,0 +1,196 @@
+{{Infobox Item
+|version1 = Unpoisoned
+|version2 = Poison
+|version3 = Poison+
+|version4 = Poison++
+|bucketname1 = (unp)
+|bucketname2 = (p)
+|bucketname3 = (p+)
+|bucketname4 = (p++)
+|name1 = Abyssal dagger (bh)
+|name2 = Abyssal dagger (bh)(p)
+|name3 = Abyssal dagger (bh)(p+)
+|name4 = Abyssal dagger (bh)(p++)
+|image1 = [[File:Abyssal dagger (bh).png]]
+|image2 = [[File:Abyssal dagger (bh)(p).png]]
+|image3 = [[File:Abyssal dagger (bh)(p+).png]]
+|image4 = [[File:Abyssal dagger (bh)(p++).png]]
+|release = [[24 May]] [[2023]]
+|update = Bounty Hunter is Back!
+|members = Yes
+|quest = No
+|tradeable = No
+|equipable = Yes
+|stackable = No
+|noteable = No
+|options = Wield, Dismantle, Drop
+|examine1 = Something sharp from the body of a defeated Abyssal Sire.
+|examine2 = Something sharp and poisonous from the body of a defeated Abyssal Sire.
+|examine3 = Something sharp and very poisonous from the body of a defeated Abyssal Sire.
+|examine4 = Something sharp and extremely poisonous from the body of a defeated Abyssal Sire.
+|value1 = 115001
+|value2 = 115002
+|value3 = 115003
+|value4 = 115004
+|alchable = No
+|weight = 0.453
+|id1 = 27861
+|id2 = 27863
+|id3 = 27865
+|id4 = 27867
+}}
+{{Synced switch
+|version1 = [[File:Abyssal dagger (bh) detail.png|left|150px]]
+|version2 = [[File:Abyssal dagger (bh)(p) detail.png|left|150px]]
+|version3 = [[File:Abyssal dagger (bh)(p+) detail.png|left|150px]]
+|version4 = [[File:Abyssal dagger (bh)(p++) detail.png|left|150px]]
+}}
+The '''abyssal dagger (bh)''' is a weapon that requires level 70 in [[Attack]] to wield. It is created by using an [[abyssal dagger imbue scroll]] on an [[abyssal dagger]], which is purchased as a reward from [[Bounty Hunter]]. As with most [[Dagger|daggers]], it can be [[Poison#Weapon poisoning|poisoned]].
+
+In comparison to the regular dagger, the imbued dagger has a +10 increased stab bonus, and the special attack's 15% damage reduction is reduced to 5%, though the cost is raised to 35% of the special bar from the original 25%.
+
+In addition, it can only be used within [[Daimon's Crater]], [[Castle Wars]], [[Clan Wars]], [[Soul Wars]], the [[TzHaar Fight Pit]], and both the [[player-owned house]] and [[Clan Hall]] combat rings; attempting to attack anything outside the listed areas will result in the player being interrupted from doing so.
+
+If the player dies in [[Bounty Hunter]] with the item, the imbue scroll is kept, but the weapon is lost.
+
+==Combat stats==
+{{Infobox Bonuses
+|version1 = Unpoisoned
+|version2 = Poison
+|version3 = Poison+
+|version4 = Poison++
+|bucketname1 = (unp)
+|bucketname2 = (p)
+|bucketname3 = (p+)
+|bucketname4 = (p++)
+|astab = +85
+|aslash = +40
+|acrush = -4
+|amagic = +1
+|arange = 0
+|dstab = 0
+|dslash = 0
+|dcrush = 0
+|dmagic = +1
+|drange = 0
+|str = +75
+|rstr = 0
+|mdmg = 0
+|prayer = 0
+|slot = weapon
+|speed = 4
+|attackrange = 1
+|combatstyle = Stab Sword
+|image1 = [[File:Abyssal dagger (bh) equipped male.png|130px]]
+|image2 = [[File:Abyssal dagger (bh)(p) equipped male.png|130px]]
+|image3 = [[File:Abyssal dagger (bh)(p+) equipped male.png|130px]]
+|image4 = [[File:Abyssal dagger (bh)(p++) equipped male.png|130px]]
+|altimage1 = [[File:Abyssal dagger (bh) equipped female.png|180px]]
+|altimage2 = [[File:Abyssal dagger (bh)(p) equipped female.png|180px]]
+|altimage3 = [[File:Abyssal dagger (bh)(p+) equipped female.png|180px]]
+|altimage4 = [[File:Abyssal dagger (bh)(p++) equipped female.png|180px]]
+}}
+
+{{CombatStyles|Stab Sword|speed=4|attackrange=1}}
+
+==Special attack==
+[[File:Abyssal Puncture.gif|frame|A player performs the abyssal dagger's special attack, ''Abyssal Puncture''.]]
+The abyssal dagger (bh) has a [[special attack]], ''Abyssal Puncture'', which hits twice in quick succession with a 25% increase in accuracy and 5% reduced damage, consuming 35% of the player's special attack energy. A single attack roll is performed, meaning that either both hits are successful, or both hits miss. The damage calculation rolls against the opponent's slash defence.
+
+==Creation==
+{{Switch infobox
+|text1 = Unpoisoned
+|item1 = {{Recipe
+|members = Yes
+|ticks = 0
+|mat1 = Abyssal dagger
+|mat2 = Abyssal dagger imbue scroll
+|mat2cost = No
+|output1 = Abyssal dagger (bh)
+|output1cost = No
+}}
+|text2 = Poison
+|item2 = {{Recipe
+|members = Yes
+|ticks = 0
+|mat1 = Abyssal dagger (bh)
+|mat1quantity = 1
+|mat1cost = No
+|mat2 = Weapon poison
+|mat2quantity = 1
+|output1 = Abyssal dagger (bh)(p)
+|output1quantity = 1
+|output1cost = No
+}}
+|text3 = Poison+
+|item3 = {{Recipe
+|members = Yes
+|ticks = 0
+|mat1 = Abyssal dagger (bh)
+|mat1quantity = 1
+|mat1cost = No
+|mat2 = Weapon poison(+)
+|mat2quantity = 1
+|output1 = Abyssal dagger (bh)(p+)
+|output1quantity = 1
+|output1cost = No
+}}
+|text4 = Poison++
+|item4 = {{Recipe
+|members = Yes
+|ticks = 0
+|mat1 = Abyssal dagger (bh)
+|mat1quantity = 1
+|mat1cost = No
+|mat2 = Weapon poison(++)
+|mat2quantity = 1
+|output1 = Abyssal dagger (bh)(p++)
+|output1quantity = 1
+|output1cost = No
+}}
+}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 25 March 2026
+|update = Easter 2026 & PvP QoL Improvements
+|change = Bounty Hunter rewards can now be used within the [[TzHaar Fight Pit]] and both the [[player-owned house]] and [[Clan Hall]] combat rings.
+}}
+{{Subject changes
+|date = 11 September 2024
+|update = Araxxor CAs, Poll 82 Updates & More!
+|poll = Poll 82 - Minigame Changes
+|change = Bounty Hunter rewards can now be used within [[Castle Wars]], [[Clan Wars]], and [[Soul Wars]].
+}}
+{{Subject changes
+|date = 8 May 2024
+|update = Project Rebalance: Skilling & Poll 81 MTA Changes
+|change = The abyssal dagger (bh) will now apply the correct amount of damage reduction when using its special attack.
+}}
+{{Subject changes
+|date = 12 July 2023
+|update = Forestry: Part One - Further Changes
+|change = The special attack cost has been increased from 25% to 35%.
+}}
+{{Subject changes
+|date = 24 May 2023
+|update = Bounty Hunter is Back!
+|change = The poison variats of the dagger were renamed and the final model replaced the placeholder.
+* Abyssal dagger (bhp) to Abyssal dagger (bh)(p)
+* Abyssal dagger (bhp+) to Abyssal dagger (bh)(p+)
+* Abyssal dagger (bhp++) to Abyssal dagger (bh)(p++)
+}}
+{{Subject changes
+|prerelease = yes
+|daterange = 29 March - 18 April 2023
+|page = Abyssal dagger (bh) (beta)
+|beta = Bounty Hunter Rewards Beta
+|change = First present in the Bounty Hunter Rewards Beta
+}}
+{{Subject changes footer}}
+
+{{Bounty Hunter}}
+{{Stab weapons}}
+
+[[Category:Weapons that inflict poison]]

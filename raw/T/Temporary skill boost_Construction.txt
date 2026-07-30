@@ -1,0 +1,40 @@
+{{#ifeq:{{PAGENAME}}|Temporary skill boost|===Construction===|}}
+{| class="wikitable align-center-1"
+! colspan="2" |Boost
+!Level<br/>increase
+!Visibility
+!Other info
+|-
+|{{plinkt|Construct. cape}}
+|1
+|Visible
+|Activating the cape's effect will increase the corresponding skill by 1.
+|-
+|{{plinkt|Cup of tea (clay)}}<ref group="d" name="tea">Players can [[Cup of tea (Player-owned house)#Making a cup of tea|make a cup of tea]] in the [[kitchen]] of their [[player-owned house]]. The tier of the tea cup that was taken from the [[shelves|shelf]] will determine the potency of the skill boost.</ref>
+|1
+|Visible
+|Only obtainable and usable within a [[player-owned house]].
+|-
+|{{plinkt|Cup of tea (porcelain)}}{{NamedRef|tea|d}}
+|2
+|Visible
+|Only obtainable and usable within a [[player-owned house]]. With 23 [[Construction]] (boostable), a porcelain cup can be acquired from [[Wooden shelves 3]].
+|-
+|{{plinkt|Cup of tea (trimmed)}}{{NamedRef|tea|d}}
+|3
+|Visible
+|Only obtainable and usable within a [[player-owned house]]. Gold trimmed porcelain cup can be acquired from [[Teak shelves 2]], which requires 67 [[Construction]] (boostable).
+|-
+|{{plinkt|Crystal saw}}<ref group="d">The [[crystal saw]] will only work with items that require a [[saw]] to build them (i.e. it will not work when building rooms, placing [[Dungeon (Construction)#Guard|monsters]], or [[Garden#Tree|growing plants]].) It will also work simultaneously with bonuses from tea or [[Evil Dave]]'s [[spicy stew]], allowing for a maximum boost of +6 and +8 respectively to Construction.</ref>
+|3
+|Invisible
+|Only applies to items requiring a saw (e.g. not rooms or plants). Stacks with other boosts.
+|-
+|{{plinkt|Spicy stew}}<br/>([[orange spice]])
+|±0-5
+|Visible
+|{{SCP|Hitpoints|link=yes}} 11<br/>Depending on type of stew, any skill except [[Hitpoints]] can be boosted or reduced by 0 to 5 levels randomly.
+|}{{#ifeq:{{PAGENAME}}|Construction||[[Category:Construction]]
+[[Category:Temporary skill boost]]
+}}<!-- categorisation is done by [[Template:Infobox Skill]] -->
+{{Reflist|group="d"}}

@@ -1,0 +1,175 @@
+{{External|rs|rsc=Soft Clay}}
+{{Infobox Item
+|name = Soft clay
+|image = [[File:Soft clay.png]]
+|release = [[28 February]] [[2001]]
+|update = Yet another new quest, and new options menu
+|members = No
+|quest = No
+|tradeable = Yes
+|equipable = No
+|stackable = No
+|noteable = Yes
+|options = Drop
+|examine = Clay soft enough to mould.
+|value = 2
+|weight = 0.907
+|respawn = 100
+|exchange = Yes
+|id = 1761
+}}
+[[File:Soft clay detail.png|left|130px]]
+'''Soft clay '''is used to create items in the [[Crafting]] and [[Construction]] skills and to make [[magic tablets]]. It can be created by using a container of water such as a [[vial of water]], [[jug of water]], or [[bucket of water]] on [[clay]], by using the [[Humidify]] [[spell]], or by [[mining]] [[clay rocks]] whilst wearing a [[bracelet of clay]]. It is used on a [[potter's wheel]] to craft various Crafting items.
+
+The only place to mine soft clay directly is in the [[Trahaearn mine]], where [[soft clay rocks]] can be found. In addition, wearing a [[bracelet of clay]] in this mine can yield 2 soft clays per action, whereas mining clay rocks elsewhere yields only a single soft clay per action.
+
+In addition to mining soft clay in [[Prifddinas]], [[soft clay pack]]s can be bought from [[Prospector Percy's Nugget Shop]] in [[Motherlode Mine]] for 10 [[golden nugget]]s each, [[Dusuri's Star Shop]] at the [[Mining Guild]] entrance in [[Falador]] for 150 [[stardust]] each, and [[Belona|Belona's]] [[Mining Guild Mineral Exchange]] for 10 [[unidentified minerals]] each. Each soft clay pack contains 100 Soft Clay.
+
+==Creation==
+===Container===
+<tabber>
+Bucket=
+{{Recipe
+|members = No
+|ticks = 2
+|mat1 = Clay
+|mat2 = Bucket of water
+|output1 = Soft clay
+|output1subtxt = Bucket
+|output2 = Bucket
+}}
+|-|
+Bowl=
+{{Recipe
+|members = No
+|ticks = 2
+|mat1 = Clay
+|mat2 = Bowl of water
+|output1 = Soft clay
+|output1subtxt = Bowl
+|output2 = Bowl
+}}
+|-|
+Jug=
+{{Recipe
+|members = No
+|ticks = 2
+|mat1 = Clay
+|mat2 = Jug of water
+|output1 = Soft clay
+|output1subtxt = Jug
+|output2 = Jug
+}}
+|-|
+Vial=
+{{Recipe
+|members = No
+|ticks = 2
+|mat1 = Clay
+|mat2 = Vial of water
+|output1 = Soft clay
+|output1subtxt = Vial
+|output2 = Vial
+}}
+</tabber>
+
+===Humidify===
+<tabber>
+Single clay=
+{{Recipe
+|skill1 = Magic
+|skill1lvl = 68
+|skill1boostable = yes
+|skill1exp = 65
+|notes = {{SCP|Quest}} Completion of [[Dream Mentor]]
+|members = Yes
+|ticks = 3
+|ticksnote = A single cast waters all clay in the inventory.
+|mat1 = Clay
+|mat2 = Fire rune
+|mat3 = Water rune
+|mat3quantity = 3
+|mat4 = Astral rune
+|output1 = Soft clay
+|output1subtxt = Humidify
+}}
+|-|
+Rune pouch =
+{{Recipe
+|skill1 = Magic
+|skill1lvl = 68
+|skill1boostable = yes
+|skill1exp = 65
+|notes = {{SCP|Quest}} Completion of [[Dream Mentor]]
+|members = Yes
+|ticks = 3
+|ticksnote = A single cast waters all clay in the inventory.
+|mat1 = Clay
+|mat1quantity = 27
+|mat2 = Fire rune
+|mat3 = Water rune
+|mat3quantity = 3
+|mat4 = Astral rune
+|output1 = Soft clay
+|output1quantity = 27
+|output1subtxt = Humidify inventory
+}}
+|-|
+Steam Battlestaff =
+{{Recipe
+|skill1 = Magic
+|skill1lvl = 68
+|skill1boostable = yes
+|skill1exp = 65
+|notes = {{SCP|Quest}} Completion of [[Dream Mentor]]
+|members = Yes
+|ticks = 3
+|ticksnote = A single cast waters all clay in the inventory.
+|mat1 = Clay
+|mat1quantity = 27
+|mat2 = Astral rune
+|output1 = Soft clay
+|output1quantity = 27
+|output1subtxt = Humidify inventory
+}}
+</tabber>
+
+==Money making==
+{{Mmgsection|Humidifying clay}}
+
+==Uses==
+===Achievement Diary===
+*[[Varrock Diary#Easy|Varrock Diary (Easy)]]: Spin a [[bowl]] on the [[pottery wheel]] and fire it in the oven in [[Barbarian Village]].
+
+===Quests===
+*[[Prince Ali Rescue]]: 1 × soft clay to make [[key print]]
+*[[Dragon Slayer I]]: 1 × soft clay to make [[unfired bowl]]
+*[[One Small Favour]]: 1 × soft clay to make [[unfired pot lid]]
+*[[The Golem]]: 4 × soft clay
+*[[Enakhra's Lament]]: 1 × soft clay
+*[[In Aid of the Myreque]]: 1 × soft clay
+*[[Getting Ahead]]: 1 × soft clay to make [[clay head]]
+*[[Swan Song]]: 1 x soft clay to make a [[pot lid]]
+
+==Products==
+{{Uses material list|Soft clay}}
+
+==Item sources==
+{{Drop sources|Soft clay}}
+
+===Spawns===
+{{ItemSpawnTableHead}}
+{{ItemSpawnLine|name=Soft clay|location=[[Civitas illa Fortis]] {{FloorNumber|uk=1}}|members=Yes|1765,3095|plane=1|leagueRegion = Varlamore}}
+{{ItemSpawnTableBottom}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 10 January 2024
+|update = Children of the Sun
+|change = Soft clay can now be created with [[vials of water]].
+}}
+{{Subject changes footer}}
+
+{{Mining}}
+[[Category:Needs skilling success chart]]

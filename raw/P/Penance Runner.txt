@@ -1,0 +1,143 @@
+{{External|rs=Penance runner}}
+{{Infobox Monster
+|version1 = Wave 1
+|version2 = Wave 2
+|version3 = Wave 3
+|version4 = Wave 4
+|version5 = Wave 5
+|version6 = Wave 6
+|version7 = Wave 7/10
+|version8 = Wave 8
+|version9 = Wave 9
+|name = Penance Runner
+|image1 = [[File:Penance Runner (wave 1).png|180px]]
+|image2 = [[File:Penance Runner (wave 2).png|180px]]
+|image3 = [[File:Penance Runner (wave 3).png|180px]]
+|image4 = [[File:Penance Runner (wave 4).png|180px]]
+|image5 = [[File:Penance Runner (wave 5).png|180px]]
+|image6 = [[File:Penance Runner (wave 6).png|180px]]
+|image7 = [[File:Penance Runner (wave 7).png|180px]]
+|image8 = [[File:Penance Runner (wave 8).png|180px]]
+|image9 = [[File:Penance Runner (wave 9).png|180px]]
+|release = [[4 January]] [[2007]]
+|update = Barbarian Assault
+|members = Yes
+|combat = Non-combat
+|size = 1
+|examine = He's making a run for it!
+|xpbonus = 
+|max hit = 0
+|aggressive = No
+|poisonous = No
+|attack style = None
+|attack speed = No
+|hitpoints = 5
+|att = 1
+|str = 1
+|def = 1
+|mage = 1
+|range = 1
+|attbns = 
+|strbns = 
+|amagic = 
+|mbns = 
+|arange = 
+|rngbns = 
+|dstab = 
+|dslash = 
+|dcrush = 
+|dmagic = 
+|dlight = 
+|dstandard = 
+|dheavy = 
+|poisonresistance = 0
+|venomresistance = 0
+|id1 = 1669,5748
+|id2 = 5749
+|id3 = 5750
+|id4 = 5751
+|id5 = 5752
+|id6 = 5753
+|id7 = 5754
+|id8 = 5755
+|id9 = 5756
+}}
+'''Penance Runners''' are a type of [[Penance]] creature encountered during the [[Barbarian Assault]] [[minigame]]. The Runners cannot be attacked by conventional means such as [[melee]] or [[ranged]] attacks. Instead players must kill the Runners by luring it to the Runner trap with bait or by shooting eggs via the Egg Launcher. It is the job of the [[Barbarian Assault/Strategies#Defender|Defender]] to prevent Runners from running south and entering the [[lure cave]], which results in 3 points being deducted from the group score for each escaping Runner.
+
+[[Penance Healer]]s may target the Penance Runners and heal them to full health.
+
+A [[penance statue#Runner|Penance Runner statue]] can be found in the [[Barbarian Outpost]]. The plaque on the statue can be read, detailing the strengths and weaknesses of Penance Runners.
+
+==Location==
+{{LocTableHead}}
+{{LocLine
+|name = Penance Runner
+|location = [[Barbarian Assault]]
+|levels = Non-combat
+|members = Yes
+|mapID = 10019
+|plane = 0
+|x:1898,y:5485
+|mtype = pin
+|leagueRegion = kandarin
+}}
+{{LocTableBottom}}
+
+==Drops==
+===100%===
+{{DropsTableHead}}
+{{DropsLine|name=Blue egg|quantity=2|rarity=Always|gemw=No}}
+{{DropsLine|name=Green egg|quantity=2|rarity=Always|gemw=No}}
+{{DropsLine|name=Red egg|quantity=2|rarity=Always|gemw=No}}
+{{DropsTableBottom}}
+
+==Mechanics==
+Penance runner actions are determined by a cycling 5-tick timer. This timer switches the runner back and forth between two states detailed below.
+
+===Random Walking State===
+In this state, a runner attempts to move up to 5 tiles in a straight line in one of three directions with varying probabilities:
+* 4/6 chance to move South, towards the exit
+* 1/6 chance to move West, towards the Western trap column
+* 1/6 chance to move East, towards the Eastern trap column
+
+If a runner is at the southern wall, it will attempt to move up to 5 tiles towards the [[lure cave]] exit instead of choosing a random direction.
+
+===Hunting State===
+[[File:Barbarian_assault_runner_bait_zones.png|thumb|The 8x8 tile zones a penance runner searches for bait. The number labels in the corner of each zone are the order the runner will search the zones for bait. In this example, the good worms in zone 2 are the highest priority, so the runner will walk there to eat it.]]
+
+In this state, a runner looks for food it has line-of-sight to. First, the runner checks for '''any''' food within a 4 tile radius around it. This is radius is increased to 5 tiles if the player has at least [[Barbarian_Assault#Level_Upgrades|level 2 in the Defender role]]. What the runner does next depends on whether there is any food within this radius:
+* If there is no food within the radius, the runner will do nothing.
+
+* If there is food within the radius, the runner broadens its search to adjacent 8x8 tile zones relative to the zone where it is standing. The order of zones it searches is North-East > East > South-East > North > Self > South > North-West > West > South-West. The runner chooses the ''first'' food it sees by scanning in this order. If there are multiple foods in a zone, the runner chooses the food dropped most recently in that zone. After the runner has chosen a food, it attempts to path in any direction, including diagonally, to reach the food. It no longer moves in random directions while in the random walking state and instead prioritises moving to and eating the food. Runners ''can'' retarget a different food after 2 more cycles of its timer.
+
+The specific tick that a runner actually chooses and begins moving toward a food is determined by a separate running 3-tick timer. This timer is desynchronized with the 5-tick state changing timer, meaning the timing of the hunt can vary on each cycle.
+
+===Food Interactions===
+Good food is any food dropped while it is the correct call. Conversely, bad food is any food dropped while it is the incorrect call. While on the floor, good food always stays good and bad food always stays bad even across call changes. A runner responds differently to eating good food or bad food:
+* When a runner eats a good food not at the trap, one of two things happen depending on when the food was eaten. If the runner is in its hunting state, it will cycle to the random walking state and move in a random direction. If the runner eats food in its random walking state, however, it simply stands still until it attempts to hunt for another food.
+
+* When a runner eats a bad food, it walks north (or south if the runner is far north) until interrupted by the random walking state. The following hunting state is skipped, meaning the runner will always walk in a random direction before it can hunt for food again.
+
+If another runner eats the hunted food first or the defender picks it up, the runner will notice the food is gone. This has the same effect as eating good food, except that instead of idling, the runner only briefly pauses before walking towards where the food used to be until it stops to hunt again.
+
+==Dialogue==
+{{Hastranscript|npc}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 10 March 2016
+|update = Custom Nightmare Zone Rumbles
+|change = Penance creatures in Barbarian Assault are now immune to venom.
+}}
+{{Subject changes
+|date = 23 July 2015
+|update = Big Cats & WWF
+|change = Levelling up in the [[Barbarian Assault|Defender role]] now actually partially increases the lure range of the [[Penance Runner]]s.
+}}
+{{Subject changes footer}}
+
+==Trivia==
+*Penance runners had a festive override wearing a [[santa hat]] during the [[2017 Christmas event/Gallery|2017]], [[2018 Christmas event/Gallery|2018]], and [[2019 Christmas event/Gallery|2019]] Christmas events.
+
+{{Barbarian Assault}}

@@ -1,0 +1,82 @@
+{{External|rs}}
+{{Otheruses|the NPC selling fish in [[Etceteria]] and [[Miscellania]]|the NPC selling fish in [[Rellekka]]|Fish monger}}
+{{Infobox NPC
+|version1 = Miscellania
+|version2 = Etceteria
+|name = Fishmonger
+|image1 = [[File:Fishmonger.png|x300px]]
+|image2 = [[File:Etceteria Fishmonger.png|x300px]]
+|release = [[29 November]] [[2004]]
+|update = Throne Of Miscellania
+|members = Yes
+|race = [[Human]]
+|location1 = [[Miscellania]]
+|location2 = [[Etceteria]]
+|shop1 = [[Island Fishmonger]]
+|shop2 = [[Etceteria Fish]]
+|gender = Male
+|options1 = Talk-to, Trade
+|options2 = Talk-to, Trade, Check-Approval
+|examine = Hmm, he smells.
+|map1 = {{Map|x=2518|y=3866|plane=0|r=4|mapID=-1|mtype=square}}
+|map2 = {{Map|x=2605|y=3876|plane=0|r=4|mapID=-1|mtype=square}}
+|id1 = 3688
+|id2 = 775
+|leagueRegion = Fremennik
+}}
+{{Synced switch
+|version1 = [[File:Fishmonger (Miscellania) chathead.png|left]]
+|version2 = [[File:Fishmonger (Etceteria) chathead.png|left]]
+}}
+'''Fishmongers''' are men that run [[fish stall]]s and own [[fishing shops]] on [[Miscellania]] and [[Etceteria]]. One can be found in each of the island's markets.
+
+Fishmongers sell items such as [[small fishing net]]s, [[fishing rod]]s, [[feathers]] and [[bait]]. Their market stalls can also be stolen from at level 42 [[Thieving]] for 42 Thieving [[experience]]. As with all stall owners, if stolen from, they will not trade with the players for approximately 15 minutes. If spoken to, they will call for the nearby level 1 guards to attack.
+
+Stealing from the stall in Miscellania will also decrease your popularity with the citizens of the islands, which in turn makes the [[Managing Miscellania|kingdom management options]] less effective.
+
+However, stealing from the Etceteria stall will not decrease your popularity.
+
+==Dialogue==
+{{Hastranscript|npc}}
+
+==Stock==
+The stock for both fishmongers is identical.
+{{StoreTableHead|sellmultiplier=1300|buymultiplier=700|delta=30|bucket=No}}
+{{StoreLine|name=Small fishing net|stock=5|restock=100}}
+{{StoreLine|name=Fishing rod|stock=5|restock=100}}
+{{StoreLine|name=Fly fishing rod|stock=5|restock=100}}
+{{StoreLine|name=Harpoon|stock=2|restock=400}}
+{{StoreLine|name=Lobster pot|stock=2|restock=400}}
+{{StoreLine|name=Fishing bait|stock=1500|restock=1}}
+{{StoreLine|name=Bait pack|stock=80|gemw=no|restock=10}}
+{{StoreLine|name=Feather|stock=1000|restock=1}}
+{{StoreLine|name=Feather pack|stock=100|gemw=no|restock=2}}
+{{StoreLine|name=Big fishing net|stock=5|restock=100}}
+{{StoreLine|name=Raw shrimps|stock=0|restock=300}}
+{{StoreLine|name=Raw sardine|stock=200|restock=1}}
+{{StoreLine|name=Raw herring|stock=0|restock=900}}
+{{StoreLine|name=Raw mackerel|stock=0|restock=1000}}
+{{StoreLine|name=Raw cod|stock=0|restock=1100}}
+{{StoreLine|name=Raw anchovies|stock=0|restock=1200}}
+{{StoreLine|name=Raw trout|stock=0|restock=1500}}
+{{StoreLine|name=Raw pike|stock=0|restock=1800}}
+{{StoreLine|name=Raw salmon|stock=0|restock=2100}}
+{{StoreLine|name=Raw tuna|stock=0|restock=2300}}
+{{StoreLine|name=Raw lobster|stock=0|restock=2600}}
+{{StoreLine|name=Raw bass|stock=0|restock=2700}}
+{{StoreLine|name=Raw swordfish|stock=0|restock=2900}}
+{{StoreLine|name=Raw shark|stock=0|restock=3500}}
+{{StoreTableBottom}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 27 October 2016
+|update = Deadman Changes & QOL
+|change = The "Check-Approval" option was added to the Etceteria Fishmonger, allowing players to view their approval rating amongst subjects.
+}}
+{{Subject changes footer}}
+
+{{Miscellania}}
+{{Etceteria}}
+[[Category:Miscellania and Etceteria]]

@@ -1,0 +1,83 @@
+{{Mmgtable
+|Activity = Killing [[spiritual mage]]s
+|Image = [[File:Spiritual mage (Zamorak).png|100x100px]] [[File:Spiritual mage (Saradomin).png|100x100px]]
+|Skill =
+* {{SCP|Slayer|83}}
+* {{SCP|Attack|70+}}, {{SCP|Strength}}, {{SCP|Defence}} recommended
+* {{SCP|Agility|70}} recommended
+* {{SCP|Prayer|43+}} recommended
+|Item =
+* [[Proselyte armour]] and a high-level [[weapon]]
+* [[God Wars Dungeon#God equipment|Zamorak]] and [[God Wars Dungeon#God equipment|Saradomin protection]] (e.g. [[God book]] and [[God cape|cape]])
+* [[Super attack]]/[[Super strength|strength]] or a [[Super combat potion]] (optional)
+* A [[Super restore]]
+* Several [[Prayer potion]]s
+* Some [[food]]
+* A [[Rope]] if it is your first time going to GWD
+* [[Holy wrench]] (optional)
+* An emergency [[teleport]] (optional)
+|Quest = Partial completion of [[Troll Stronghold]] - must have defeated [[Dad]]
+|Other =
+* [[Eadgar's Ruse]] and {{SCP|Magic|61}} for [[Trollheim Teleport]] (optional)
+|Experience1 = Combat
+|Experience1num = 320
+|Experience2 = Hitpoints
+|Experience2num = 106.66
+|Experience3 = Slayer
+|Experience3num = 75
+|isperkill = y
+|kph = 180
+|Intensity = Moderate
+|Input1 = Prayer potion(4)
+|Input1num = 10
+|Input1isph = y
+|Output1 = Dragon boots
+|Output1num = {{#expr:1*(1/128)}}
+|Output2 = Air rune
+|Output2num = {{#expr:30*(1/14.22) + 50*(1/64)}}
+|Output3 = Water rune
+|Output3num = {{#expr:15*(1/16) + 50*(1/18.29)}}
+|Output4 = Fire rune
+|Output4num = {{#expr:65*(1/64)}}
+|Output5 = Dust rune
+|Output5num = {{#expr:15*(1/11.64)}}
+|Output6 = Mud rune
+|Output6num = {{#expr:20*(1/18.29)}}
+|Output7 = Mist rune
+|Output7num = {{#expr:20*(1/21.33)}}
+|Output8 = Chaos rune
+|Output8num = {{#expr:10*(1/7.111) + 25*(1/128)}}
+|Output9 = Astral rune
+|Output9num = {{#expr:15*(1/14.22)}}
+|Output10 = Death rune
+|Output10num = {{#expr:15*(1/16)}}
+|Output11 = Nature rune
+|Output11num = {{#expr:((25*(1/18.29))+18*(1/32))}}
+|Output12 = Mind rune
+|Output12num = {{#expr:50*(1/32)}}
+|Output13 = Body rune
+|Output13num = {{#expr:35*(1/42.67) + 25*(1/64)}}
+|Output14 = Law rune
+|Output14num = {{#expr:15*(1/64)}}
+|Output15 = Blood rune
+|Output15num = {{#expr:10*(1/64)}}
+|Output16 = Pure essence
+|Output16num = {{#expr:90*(1/21.33)}}
+|Output17 = Antipoison(3)
+|Output17num = {{#expr:5*(1/25.6)}}
+|Output18 = Gem drop table
+|Output18num = {{#expr:1*(2/128)}}
+|Output18value = {{GDTValue}}
+|Location = [[God Wars Dungeon]]
+|Category = Combat/High
+|Members = Yes
+|Details = [[File:God Wars Dungeon Route Map.png|thumb|left|Getting to the God Wars Dungeon.]] [[File:God Wars Dungeon Map.png|thumb|right|Saradomin's Encampment sits south-east of the dungeon entrance.]]
+
+'''The profit rate assumes {{#var:kph}} kills per hour, and this guide assumes the player is killing the non-Zarosian mages. Your actual profits may be higher or lower depending on your speed and luck.'''
+
+[[Spiritual mage]]s commonly drop [[nature runes]] ({{GEP|Nature rune}} coins each). They also commonly drop low-end [[runes]], but their most valuable drop is [[Dragon boots]] at 1/128. If players want to wait while their damaged stats replenish or wish to conserve supplies, they may kill the Saradominist mages engaged in [[combat]] in the central area.
+
+The best location to fight spiritual mages is the first room of [[Saradomin's Encampment]]. The mages in this area are quite often distracted attacking the [[Werewolf]], saving you the need for [[Protect from Magic]]. This requires level 70 [[Agility]] and a rope for first time visitors. If not available, then the spiritual mages just outside of [[K'ril Tsutsaroth]]'s [[Zamorak's Fortress|room]] are a good second choice, however players will lose all of their prayer upon entering the fortress.
+}}
+{{Money making}}
+[[Category:MMG/Combat]]

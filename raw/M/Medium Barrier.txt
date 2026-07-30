@@ -1,0 +1,104 @@
+{{Multi Infobox
+|text1 = Object
+|item1 =
+{{Infobox Scenery
+|version1 = Small
+|version2 = Large
+|name = Medium Barrier
+|image1 = [[File:Medium Barrier (small).png|140xpx]]
+|image2 = [[File:Medium Barrier (large).png|200xpx]]
+|release = [[23 March]] [[2022]]
+|update = Guardians of the Rift Launch
+|members = Yes
+|quest = [[Temple of the Eye]]
+|location = [[Temple of the Eye (location)|Temple of the Eye]]
+|options = None
+|examine = A wall of energy to deflect abyssal creatures.
+|map = {{Map|x=3614|y=9505|3608,9505|3605,9505|3605,9502|3608,9502|3608,9505|mtype=polygon|mapID=-1|zoom=3|group=barrier}}
+|id1 = 43746
+|id2 = 43747
+}}
+|text2 = NPC
+|item2 =
+{{Infobox Monster
+|name = Null
+|image = [[File:Placeholder.png]]
+|release = [[23 March]] [[2022]]
+|update = Guardians of the Rift Launch
+|members = Yes
+|combat = No
+|size = 
+|examine = N/A
+|xpbonus = 
+|max hit = N/A
+|aggressive = N/A
+|poisonous = N/A
+|attack style = N/A
+|attack speed = N/A
+|hitpoints = 100
+|att = 1
+|str = 1
+|def = 40&thinsp;{{CiteTwitter|author=Mod Ash|url=https://twitter.com/JagexAsh/status/1705557988910534719|date=23 September 2023|archiveurl=https://archive.ph/LsUKA{{^|https://archive.ph/Ue4ag}}|archivedate=24 September 2023|quote=[would you happen to know the defense of the 4 barrier tiers for gotr? and if they have any other stats i guess] Looks like 20, 40, 50, 70 to me. I didn't see other stats beyond the HP that you'd have known about.}}
+|mage = 1
+|range = 1
+|attbns = 0
+|strbns = 0
+|amagic = 0
+|mbns = 0
+|arange = 0
+|rngbns = 0
+|dstab = 0
+|dslash = 0
+|dcrush = 0
+|dmagic = 0
+|dlight = 0
+|dstandard = 0
+|dheavy = 0
+|poisonresistance = 100
+|venomresistance = 100
+|dpscalc = no
+|id = 11420, 11421
+}}
+}}
+<span style="display:none">
+{{Map|3609,9507|3607,9507|3607,9509|3609,9509|3609,9507|mtype=polygon|mapID=-1|group=barrier}}
+{{Map|3610,9510|3610,9512|3612,9512|3612,9510|3610,9510|mtype=polygon|mapID=-1|group=barrier}}
+{{Map|3614,9511|3614,9514|3617,9514|3617,9511|3614,9511|mtype=polygon|mapID=-1|group=barrier}}
+{{Map|3619,9510|3619,9512|3621,9512|3621,9510|3619,9510|mtype=polygon|mapID=-1|group=barrier}}
+{{Map|3622,9509|3622,9507|3624,9507|3624,9509|3622,9509|mtype=polygon|mapID=-1|group=barrier}}
+{{Map|3623,9502|3623,9505|3626,9505|3626,9502|3623,9502|mtype=polygon|mapID=-1|group=barrier}}
+</span>
+
+'''Medium barriers''' can be built inside the [[Temple of the Eye (location)|Temple of the Eye]] as part of the [[Guardians of the Rift]] activity, in order to protect [[the Great Guardian]] against abyssal creatures pouring through [[the Scar]].
+
+A [[Weak Barrier|weak barrier]] can be upgraded to a medium barrier by placing a [[medium cell]] (or higher tier of charged cell) in the adjacent [[weak cell tile]]. Medium cells can be acquired by taking an [[uncharged cell]] taken from a [[Uncharged cells (scenery)|supply table]] near the entrance, then imbuing it at the [[Water Altar|Water]], [[Cosmic Altar|Cosmic]], or [[Chaos Altar]], which can be accessed by entering the corresponding [[portal guardian]]s when they are active.
+
+When fully healed up, a medium barrier can boast a maximum of 100 Hitpoints, coupled with a Defence level of 40.
+
+==Healing and repair==
+Medium barriers can be healed by placing charged cells in the corresponding [[medium cell tile]], with higher tiers restoring a greater amount of Hitpoints. In case abyssal creatures break through the barrier, the remaining [[Cell tile (broken)|broken cell tile]] first has to be repaired with 10 [[guardian essence]] before a new barrier can be raised, starting from the weakest variant.
+{| class="wikitable align-left-2 align-center-3"
+! colspan="2" |Tier
+!Health restored
+|-
+| {{plinkp|Weak cell}}
+| [[Weak cell|Weak]]
+| [[File:Heal hitsplat.png|link=]] 10
+|-
+| data-sort-value="2" | {{plinkp|Medium cell}}
+| [[Medium cell|Medium]]
+| [[File:Heal hitsplat.png|link=]] 25
+|-
+| data-sort-value="3" | {{plinkp|Strong cell}}
+| [[Strong cell|Strong]]
+| [[File:Heal hitsplat.png|link=]] 50
+|-
+| data-sort-value="4" | {{plinkp|Overcharged cell}}
+| [[Overcharged cell|Overcharged]]
+| [[File:Heal hitsplat.png|link=]] 100
+|}
+
+==References==
+{{Reflist}}
+
+{{Guardians of the Rift}}

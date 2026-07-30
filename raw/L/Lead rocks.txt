@@ -1,0 +1,112 @@
+{{Infobox Scenery
+|version1 = Normal
+|version2 = Depleted
+|name1 = Lead rocks
+|name2 = Rocks
+|image1 = [[File:Lead rocks.png|220px]]
+|image2 = [[File:Rocks (lead, empty).png|220px]]
+|release = [[19 November]] [[2025]]
+|update = Sailing is OUT TODAY!
+|members = Yes
+|quest = No
+|location = [[Deepfin Point]], [[Pandemonium Cave]], [[The Onyx Crest]]
+|options = Mine
+|icon = [[File:Map icon - Lead rocks.png]]
+|examine = A rocky outcrop.
+|map = no
+|id1 = 58917
+|id2 = 58918
+|leagueRegion = No
+}}
+'''Lead rocks''' are a rock that can be mined at level 25 [[Mining]] to obtain [[lead ore]] and 40.5 Mining experience. They can be found on [[Unlockable islands|islands]] reachable via [[Sailing]].
+
+They can be found in the cave of The Pandemonium.
+
+Wearing [[Mining gloves]], [[Superior mining gloves]], or [[Expert mining gloves]] allow the chance of more ore to be mined before the rock is depleted. 
+
+[[Varrock armour 1]] or higher has a 10% chance to double the number of ores received from mining. 
+
+==Locations==
+{{ObjectTableHead}}
+{{ObjectLocLine
+|name = Lead rocks
+|location = [[Deepfin Mine]]
+|members = Yes
+|x:1993,y:9207|x:1996,y:9204|x:1997,y:9203|x:1997,y:9205|x:1999,y:9209|x:2000,y:9204|x:2000,y:9208
+|mapID = -1
+|mtype = pin
+|leagueRegion = N/A
+}}
+{{ObjectLocLine
+|name = Lead rocks
+|location = [[Deepfin Point]]
+|members = Yes
+|x:1935,y:2795|x:1933,y:2794|x:1936,y:2794|x:1934,y:2792|x:1932,y:2791|x:1930,y:2789|x:1939,y:2789
+|mtype = pin
+|leagueRegion = N/A
+}}
+{{ObjectLocLine
+|name = Lead rocks
+|location = [[The Onyx Crest]]
+|members = Yes
+|x:2975,y:2255|x:2975,y:2253|x:2977,y:2253|x:2974,y:2252|x:2975,y:2251|x:2978,y:2251
+|mtype = pin
+|leagueRegion = N/A
+}}
+{{ObjectLocLine
+|name = Lead rocks
+|location = [[Pandemonium Cave]]
+|members = Yes
+|x:3059,y:9376|x:3060,y:9375|x:3060,y:9374|x:3058,y:9373|x:3057,y:9371|x:3062,y:9371|x:3051,y:9370|x:3052,y:9369
+|mapID = 46
+|mtype = pin
+|leagueRegion = N/A
+}}
+{{ObjectTableBottom}}
+
+==Mining info==
+{{Mining info
+|name = Lead rocks 
+|level = 25
+|xp = 40.5
+|tool = [[Pickaxe]]
+|time = 6 seconds
+}}
+
+===Pre roll drops===
+{{MiningPreGemDropTable}}
+
+===Main drops===
+{{DropsTableHead}}
+{{DropsLineSkill|name=Lead ore|quantity=1|rarity=Always|skill=Mining}}
+{{DropsTableBottom}}
+
+The chance of successfully mining a lead rock varies from around 60% at level 25, up to a 100% chance at level 86.{{CiteDiscord|author=Mod Ash|url=https://discord.com/channels/324132423636090880/431834766325841920/1472905860840816671|date=2026-02-16|archiveurl=https://reldo.runescape.wiki/i/27962716#chat-messages-431834766325841920-1472905860840816671|archivedate=7 March 2026|quote=[do we got the success chance of mining lead rocks yet?] Eh, go on... 44% at level 1 if that were allowed, 109% at level 99. Interpolate linearly between them; any value 100% or above just guarantees success.
+Stat-modifiers apply.|image=Ash lead rocks success rate.png}}
+{{Skilling success chart|label=Lead rocks mining chance|showbefore=no
+|label1=Lead rocks|low1=112|high1=278|req1=25|color1=#2d2d30|image1=Lead ore.png
+}}<!--
+High/low values could be between 111-113 and 277-279, based on the citation provided.-->
+
+===Conditional drops===
+{{See also|Calculator:Mining/Clue geodes}}
+The following table shows items which can be received in addition to the main resource.
+
+{{DropsTableHead}}
+{{DropsLineSkill|name=Clue geode (beginner)|quantity=1|rarity=1/902|altrarity=1/524|altraritydash=yes|skill=Mining}}
+{{DropsLineSkill|name=Clue geode (easy)|quantity=1|rarity=1/7673|altrarity=1/4212|altraritydash=yes|skill=Mining}}
+{{DropsLineSkill|name=Clue geode (medium)|quantity=1|rarity=1/9028|altrarity=1/4956|altraritydash=yes|skill=Mining}}
+{{DropsLineSkill|name=Clue geode (hard)|quantity=1|rarity=1/14896|altrarity=1/8178|altraritydash=yes|skill=Mining}}
+{{DropsLineSkill|name=Clue geode (elite)|quantity=1|rarity=1/45140|altrarity=1/24782|altraritydash=yes|skill=Mining}}
+{{DropsTableBottom}}
+{{Reflist|group=d}}
+
+== Trivia ==
+* The cube-like shape of non-depleted lead rocks is likely based on {{WP|galena}}, the mineral form of lead sulfide.
+
+==References==
+{{Reflist}}
+
+{{Sailing resources}}
+{{Mining}}
+[[Category:Needs skilling success chart]]

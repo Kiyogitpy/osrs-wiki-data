@@ -1,0 +1,260 @@
+{{mmgtable
+|Activity = Killing the [[Alchemical Hydra]]
+|Image = [[File:Fighting Alchemical Hydra - poison phase.png|300px]]
+|Skill =
+* {{SCP|Slayer|95}} required
+* {{SCP|Ranged|75+}} recommended
+* {{SCP|Prayer|74+}} recommended
+* {{SCP|Hitpoints|85+}} recommended
+|Item =
+* [[Slayer helmet (i)]], [[Boots of brimstone]], or [[Devout boots]] with [[Kourend & Kebos Diary#Elite|Kourend and Kebos Elite Diary]] completed
+* [[Ranged armour]], [[Twisted bow]] or [[Toxic blowpipe]], [[Barrows gloves]], [[Necklace of anguish]], [[Ava's assembler]] (or other Ava's device),
+* [[Ring of the gods (i)]] or [[Ring of suffering (i)]], food and potions, [[Rada's blessing|Rada's blessing 3 or 4]] for teleporting to the dungeon
+|Intensity = High
+|Other = Hydra Slayer task, [[Fairy ring]] code {{Fairycode|CIR}} for access to [[Karuulm Slayer Dungeon]] (requires {{SCP|Agility|29}} and {{SCP|Agility|62}} for shortcuts)
+|Experience1 = Slayer
+|Experience1num = 1320
+|Experience2 = Combat
+|Experience2num = 7035.6
+|isperkill = y
+|kph = 25
+|Input1 = Prayer potion(4)
+|Input1num = 0.83333333
+|Input2 = Antidote++(4)
+|Input2num = 0.125
+|Input3 = Divine ranging potion(4)
+|Input3num = 0.125
+|Input4 = {{Cheap food}}
+|Input4num = 2.0833333333
+|Input5 = Amethyst dart
+|Input5num = 16.66666667
+|Input6 = Zulrah's scales
+|Input6num = 83.33333333
+|Output1 = Hydra bones
+|Output1num = {{#expr:2}}
+{{#vardefine:stdroll|{{#expr:1+(1999/2000 * 1999/2000 * 999/1000 * 511/512 * 511/512 * 179/180)}}}}<!--number of normal table rolls per kill (due to preroll stuff)-->
+
+|Output2 = Hydra tail
+|Output2num = {{#expr:1*(1999/2000 * 1999/2000 * 999/1000 * 1/512)}}
+|Output3 = Hydra leather
+|Output3num = {{#expr:1*(1999/2000 * 1999/2000 * 999/1000 * 511/512 * 1/512)}}
+|Output4 = Hydra's claw
+|Output4num = {{#expr:1*(1999/2000 * 1999/2000 * 1/1000)}}
+|Output5 = Dragon thrownaxe
+|Output5num = {{#expr:750*(1/2000)}}
+|Output6 = Dragon knife
+|Output6num = {{#expr:750*(1999/2000 * 1/2000)}}
+
+|Output7 = Mystic fire staff
+|Output7num = {{#expr:1*(8/101)*{{#var:stdroll}}}}
+|Output8 = Mystic water staff
+|Output8num = {{#expr:1*(8/101)*{{#var:stdroll}}}}
+|Output9 = Rune platebody
+|Output9num = {{#expr:1*(3/101)*{{#var:stdroll}}}}
+|Output10 = Battlestaff
+|Output10num = {{#expr:10*(5/101)*{{#var:stdroll}}}}
+|Output11 = Black d'hide body
+|Output11num = {{#expr:1*(5/101)*{{#var:stdroll}}}}
+|Output12 = Dragon longsword
+|Output12num = {{#expr:1*(3/101)*{{#var:stdroll}}}}
+|Output13 = Dragon med helm
+|Output13num = {{#expr:1*(3/101)*{{#var:stdroll}}}}
+|Output14 = Rune platelegs
+|Output14num = {{#expr:1*(1.5/101)*{{#var:stdroll}}}}
+|Output15 = Rune plateskirt
+|Output15num = {{#expr:1*(1.5/101)*{{#var:stdroll}}}}
+|Output16 = Dragon battleaxe
+|Output16num = {{#expr:1*(2/101)*{{#var:stdroll}}}}
+|Output17 = Mystic robe top (light)
+|Output17num = {{#expr:1*(1/101)*{{#var:stdroll}}}}
+|Output18 = Mystic robe bottom (light)
+|Output18num = {{#expr:1*(1/101)*{{#var:stdroll}}}}
+
+|Output19 = Chaos rune
+|Output19num = {{#expr:225*(6/101)*{{#var:stdroll}}}}
+|Output20 = Death rune
+|Output20num = {{#expr:225*(6/101)*{{#var:stdroll}}}}
+|Output21 = Blood rune
+|Output21num = {{#expr:225*(6/101)*{{#var:stdroll}}}}
+|Output22 = Astral rune
+|Output22num = {{#expr:225*(6/101)*{{#var:stdroll}}}}
+|Output23 = Dragonstone bolts (e)
+|Output23num = {{#expr:110*(2/101)*{{#var:stdroll}}}}
+|Output24 = Onyx bolts (e)
+|Output24num = {{#expr:42.5*(1/101)*{{#var:stdroll}}}}
+
+|Output25 = Grimy avantoe
+|Output25num = {{#expr:12.5*(10/101*5/32)*{{#var:stdroll}}}}
+|Output26 = Grimy kwuarm
+|Output26num = {{#expr:27.5*(10/101*5/32)*{{#var:stdroll}}}}
+|Output27 = Grimy ranarr weed
+|Output27num = {{#expr:12.5*(10/101*4/32)*{{#var:stdroll}}}}
+|Output28 = Grimy snapdragon
+|Output28num = {{#expr:12.5*(10/101*4/32)*{{#var:stdroll}}}}
+|Output29 = Grimy cadantine
+|Output29num = {{#expr:27.5*(10/101*4/32)*{{#var:stdroll}}}}
+|Output30 = Grimy dwarf weed
+|Output30num = {{#expr:27.5*(10/101*4/32)*{{#var:stdroll}}}}
+|Output31 = Grimy lantadyme
+|Output31num = {{#expr:27.5*(10/101*3/32)*{{#var:stdroll}}}}
+|Output32 = Grimy torstol
+|Output32num = {{#expr:12.5*(10/101*3/32)*{{#var:stdroll}}}}
+
+|Output33 = Ranarr seed
+|Output33num = {{#expr:2.5*(2/101*15/125)*{{#var:stdroll}}}}
+|Output34 = Snapdragon seed
+|Output34num = {{#expr:2.5*(2/101*14/125)*{{#var:stdroll}}}}
+|Output35 = Torstol seed
+|Output35num = {{#expr:2.5*(2/101*11/125)*{{#var:stdroll}}}}
+|Output36 = Watermelon seed
+|Output36num = {{#expr:37.5*(2/101*21/250)*{{#var:stdroll}}}}
+|Output37 = Willow seed
+|Output37num = {{#expr:2.5*(2/101*10/125)*{{#var:stdroll}}}}
+|Output38 = Mahogany seed
+|Output38num = {{#expr:2.5*(2/101*9/125)*{{#var:stdroll}}}}
+|Output39 = Maple seed
+|Output39num = {{#expr:2.5*(2/101*9/125)*{{#var:stdroll}}}}
+|Output40 = Teak seed
+|Output40num = {{#expr:2.5*(2/101*9/125)*{{#var:stdroll}}}}
+|Output41 = Yew seed
+|Output41num = {{#expr:2.5*(2/101*9/125)*{{#var:stdroll}}}}
+|Output42 = Papaya tree seed
+|Output42num = {{#expr:2.5*(2/101*7/125)*{{#var:stdroll}}}}
+|Output43 = Magic seed
+|Output43num = {{#expr:2.5*(2/101*11/250)*{{#var:stdroll}}}}
+|Output44 = Palm tree seed
+|Output44num = {{#expr:2.5*(2/101*5/125)*{{#var:stdroll}}}}
+|Output45 = Dragonfruit tree seed
+|Output45num = {{#expr:2.5*(2/101*3/125)*{{#var:stdroll}}}}
+|Output46 = Celastrus seed
+|Output46num = {{#expr:2.5*(2/101*2/125)*{{#var:stdroll}}}}
+|Output47 = Redwood tree seed
+|Output47num = {{#expr:2.5*(2/101*2/125)*{{#var:stdroll}}}}
+|Output48 = Spirit seed
+|Output48num = {{#expr:2.5*(2/101*4/125)*{{#var:stdroll}}}}
+|Output48value = {{SeedPackValue|5|spiritseed=Yes|hespori=No}}
+
+|Output49 = Shark
+|Output49num = {{#expr:3*(7/101)*{{#var:stdroll}}}}
+|Output50 = Ranging potion(3)
+|Output50num = {{#expr:1*(7/101)*{{#var:stdroll}}}}
+|Output51 = Super restore(3)
+|Output51num = {{#expr:2*(7/101)*{{#var:stdroll}}}}
+|Output52 = Dragon bones
+|Output52num = {{#expr:30*(6/101)*{{#var:stdroll}}}}
+|Output53 = Crystal key
+|Output53num = {{#expr:1*(1/101)*{{#var:stdroll}}}}
+|Output54 = Coins
+|Output54num = {{#expr:15550*(0.5/101)*{{#var:stdroll}}+50000*(9.5/101)*{{#var:stdroll}}}}
+|Output54value = 1
+|Output55 = Rare drop table
+|Output55num = {{#expr:2*(1/101)*{{#var:stdroll}}}}
+|Output55value = {{RDTValue}}
+|Output56 = Brimstone key
+|Output56num = 1/40
+|Output56value = {{Average drop value|Brimstone chest|raw=yes}}
+|Output57 = Jar of chemicals
+|Output57num = {{#expr:1*(1/2000)}}
+|Output58 = Brimstone ring
+|Output58num = {{#expr:1*(1999/2000 * 1999/2000 * 999/1000 * 511/512 * 511/512 * 1/180 * 1/3)}}
+
+|Location = [[Karuulm Slayer Dungeon]]
+|Category = Combat/High
+|Members = Yes
+|Details = 
+'''The listed profit rate assumes {{#var:kph}} kills per hour, but up to 28 is possible with maxed stats and gear. Your expected profit will vary depending on your kills per hour.'''
+<!--vardefine-->{{#vardefine:stdtableroll|{{#expr:
+(1/101) * (
+  8 * {{GEP|Mystic fire staff|1}} +
+  8 * {{GEP|Mystic water staff|1}} +
+  6 * {{GEP|Rune platebody|1}} +
+  5 * {{GEP|Battlestaff|10}} +
+  5 * {{GEP|Black d'hide body|1}} +
+  3 * {{GEP|Dragon longsword|1}} +
+  3 * {{GEP|Dragon med helm|1}} +
+  3 * {{GEP|Rune platelegs|1}} +
+  3 * {{GEP|Rune plateskirt|1}} +
+  2 * {{GEP|Dragon battleaxe|1}} +
+  1 * {{GEP|Mystic robe top (light)|1}} +
+  1 * {{GEP|Mystic robe bottom (light)|1}} +
+
+  6 * {{GEP|Chaos rune|225}} +
+  6 * {{GEP|Death rune|225}} +
+  6 * {{GEP|Blood rune|225}} +
+  6 * {{GEP|Astral rune|225}} +
+  2 * {{GEP|Dragonstone bolts (e)|110}} +
+  1 * {{GEP|Onyx bolts (e)|42.5}} +
+
+  7 * {{GEP|Shark|3}} +
+  7 * {{GEP|Ranging potion(3)|1}} +
+  7 * {{GEP|Super restore(3)|2}} +
+  6 * {{GEP|Dragon bones|30}} +
+  1 * {{GEP|Crystal key|1}} +
+
+  10 * (1/20) * ( <!-- there are two types of coin rolls -->
+    19 * 50000 +
+    1 * 15550
+  ) +
+
+  10 * (1/32) * ( <!-- herb sub-table -->
+    5 * {{GEP|Grimy avantoe|12.5}} +
+    5 * {{GEP|Grimy kwuarm|27.5}} +
+    4 * {{GEP|Grimy ranarr weed|12.5}} +
+    4 * {{GEP|Grimy snapdragon|12.5}} +
+    4 * {{GEP|Grimy cadantine|27.5}} +
+    4 * {{GEP|Grimy dwarf weed|27.5}} +
+    3 * {{GEP|Grimy lantadyme|27.5}} +
+    3 * {{GEP|Grimy torstol|12.5}}
+  ) +
+  
+  2 * (1/125) * ( <!-- tree-herb seed drop table -->
+    15 * {{GEP|Ranarr seed|2.5}} +
+    14 * {{GEP|Snapdragon seed|2.5}} +
+    11 * {{GEP|Torstol seed|2.5}} +
+    10 * {{GEP|Watermelon seed|37.5}} + <!-- custom 30-45 qty override -->
+    10 * {{GEP|Willow seed|2.5}} +
+    9 * {{GEP|Mahogany seed|2.5}} +
+    9 * {{GEP|Maple seed|2.5}} +
+    9 * {{GEP|Teak seed|2.5}} +
+    9 * {{GEP|Yew seed|2.5}} +
+    7 * {{GEP|Papaya tree seed|2.5}} +
+    6 * {{GEP|Magic seed|2.5}} +
+    5 * {{GEP|Palm tree seed|2.5}} +
+    4 * {{SeedPackValue|5|spiritseed=Yes|hespori=No}} +
+    3 * {{GEP|Dragonfruit tree seed|2.5}} +
+    2 * {{GEP|Celastrus seed|2.5}} +
+    2 * {{GEP|Redwood tree seed|2.5}}
+  ) +
+  
+  1 * 2 * {{RDTValue}} <!-- when it hits RDT, 2 rolls are given -->
+)
+}}}}<!--
+
+-->{{#vardefine:onekill|{{#expr:
+{{GEP|Hydra bones|2}} +
+{{#var:stdtableroll}} +
+(1/2000) * {{GEP|Dragon thrownaxe|750}} +
+(1999/2000) * (
+  (1/2000) * {{GEP|Dragon knife|750}} +
+  (1999/2000) * (
+    (1/1000) * {{GEP|Hydra's claw|1}} +
+    (999/1000) * (
+      (1/512) * {{GEP|Hydra tail|1}} +
+      (511/512) * (
+        (1/512) * {{GEP|Hydra leather|1}} +
+        (511/512) * (
+          (1/180) * (1/3) * {{GEP|Brimstone ring|1}} + <!-- 1/3 ring value due to 3 pieces -->
+          (179/180) * {{#var:stdtableroll}}
+        )
+      )
+    )
+  )
+)
+}}}}
+The average kill is worth {{Coins|floor({{#var:onekill}})}}, however if not counting in any uniques the kill would only be worth {{Coins|floor({{#var:stdroll}}*{{#var:stdtableroll}}+{{GEP|Hydra bones|2}})}}. Due to this, the profit from Hydra is highly dependent on its uniques: [[Hydra leather]], [[Hydra's claw]], and the three hydra parts required to make the [[Brimstone ring]] - the [[Hydra's eye]], [[Hydra's fang|fang]] and [[Hydra's heart|heart]].
+
+[[High Level Alchemy|High alchemy]] runes should be brought to extend trips. Extended trips often result in the inability to pick up the hydra bones dropped from every kill. Despite this, extended trips typically lead to higher kills per hour, increasing profit over time.
+
+See the [[Alchemical Hydra]] article and the [[Alchemical Hydra/Strategies|strategy guide]] for additional information.
+}}
+{{Money making}}

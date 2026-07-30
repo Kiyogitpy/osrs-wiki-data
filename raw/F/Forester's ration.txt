@@ -1,0 +1,372 @@
+{{Has calculator|Calculator:Woodcutting/Making Forester's rations}}
+{{Infobox Item
+|name = Forester's ration
+|image = [[File:Forester's ration.png]]
+|release = [[28 June]] [[2023]]
+|update = Forestry: The Way of the Forester - Part One
+|members = Yes
+|quest = No
+|tradeable = Yes
+|equipable = No
+|stackable = Yes
+|noteable = No
+|edible = No
+|options = Drop
+|examine = Mmm this looks tasty.
+|value = 4
+|weight = 0.000
+|exchange = Yes
+|id = 28157
+}}
+[[File:Forester's ration detail.png|left|130px]]
+'''Forester's rations''' are a stackable item used in [[Woodcutting]]. When in the inventory or stored in a [[Forestry kit]], a player wielding or having a [[felling axe]] in their inventory (as the highest or equal-highest-tier axe, if multiple axes are carried) will receive 10% more Woodcutting experience each time they successfully chop a tree and gain a 20% chance not to receive a log. One ration is consumed each time a tree is successfully chopped with a felling axe (meaning Woodcutting experience is received), whether or not logs are gathered. When this happens, a game message in the chatbox will state {{mes|You consume a Forester's ration to fuel a mighty chop. You strike a clean cut without gathering any material.}}
+
+[[Sulliusceps]] are also affected by Forester's rations in the same way as trees that grant logs.
+
+Additionally, if your [[run energy]] is under 90%, there is a 30% chance of consuming a forester's ration to restore 20% of your run energy when successfully chopping a tree. Both regular axes and felling axes can trigger this effect. When this happens, a game message in the chatbox will state {{mes|You consume a Forester's ration and feel energised.}} if chopping with a regular axe or {{mes|The Forester's ration restores some of your energy.}} if chopping with a felling axe.
+
+==Making rations==
+Forester's rations can be created by using any type of tree leaves with only [[cooked meat]], [[cooked chicken]] (NOT [[Cooked chicken (undead)|undead cooked chicken]]), or any non-blighted cooked [[fish]] as explained in-depth below. This requires level 35 [[Woodcutting]] and [[Cooking]], with each set producing a certain amount of rations depending on the type of leaves used.
+
+Creating Forester's rations cannot be done while walking or running.
+
+Each type of leaf gives a base number of rations. The food used with the leaves acts as a multiplier based on the cooking level of the food. For example, using [[magic leaves]] with [[manta ray]]s, a fish that requires level 91 Cooking, gives 36 rations.
+{| class="wikitable"
+!Leaf
+!Base rations
+|-
+|{{Plink|Leaves}} || 2
+|-
+|{{Plink|Oak leaves}} || 4
+|-
+|{{Plink|Willow leaves}} || 6
+|-
+|{{Plink|Maple leaves}} || 8
+|-
+|{{Plink|Yew leaves}} || 10
+|-
+|{{Plink|Magic leaves}} || 12
+|}
+
+{| class="wikitable"
+!Food
+!Multiplier
+|-
+|{{SCP|Cooking|1-29}} fish|| 1x
+|-
+|{{SCP|Cooking|30-69}} fish, meat, or chicken || 2x
+|-
+|{{SCP|Cooking|70-99}} fish|| 3x
+|}
+
+==Compatibility==
+Along with [[Food#Hunter Meats|Hunter meats]] and [[Food#Wilderness-only foods|blighted fish]], both of which are not compatible with any type of leaves, there are more types of meats that may or may not be compatible listed below:
+{| class="wikitable sortable mw-collapsible mw-collapsed align-left-2" style="text-align:center;"
+|+Cooked Meat and Fish Compatibility
+! colspan="2" |Cooked Food
+!{{SCP|Cooking}} Level
+!{{plinkp|Forester's ration}} Craftable
+!Relative Cost per Ration
+|-
+|{{plinkt|Shrimps}}
+|1||{{Yes|1x}}
+|{{Coins|{{GEP|Cooked chicken}} * 1.0}}
+|-
+|{{plinkt|Anchovies}}
+|1||{{Yes|1x}}
+|{{Coins|{{GEP|Anchovies}} * 1.0}}
+|-
+|{{plinkt|Cooked chicken|txt=Chicken}}
+|1||{{Yes|2x}}
+|{{Coins|{{GEP|Cooked chicken}} * 0.5}}
+|-
+|{{plinkt|Cooked meat|txt=Meat}}
+|1||{{Yes|2x}}
+|{{Coins|{{GEP|Cooked meat}} * 0.5}}
+|-
+|{{plinkt|Ugthanki meat}}
+|1||{{No}}
+|{{NA}}
+|-
+|{{plinkt|Cooked rabbit|txt=Rabbit}}
+|1||{{No}}
+|{{NA}}
+|-
+|{{plinkt|Sardine}}
+|1||{{Yes|1x}}
+|{{Coins|{{GEP|Sardine}} * 1.0}}
+|-
+|{{plinkt|Herring}}
+|5||{{Yes|1x}}
+|{{Coins|{{GEP|Herring}} * 1.0}}
+|-
+|{{plinkt|Mackerel}}
+|10||{{Yes|1x}}
+|{{Coins|{{GEP|Mackerel}} * 1.0}}
+|-
+|{{plinkt|Roast bird meat|txt=Bird meat}}
+|11||{{No}}
+|{{NA}}
+|-
+|{{plinkt|Trout}}
+|15||{{Yes|1x}}
+|{{Coins|{{GEP|Trout}} * 1.0}}
+|-
+|{{plinkt|Pike}}
+|15||{{Yes|1x}}
+|{{Coins|{{GEP|Pike}} * 1.0}}
+|-
+|{{plinkt|Cod}}
+|18||{{Yes|1x}}
+|{{Coins|{{GEP|Cod}} * 1.0}}
+|-
+|{{plinkt|Red crab meat|txt=Red crab meat}}
+|21||{{Yes|3x}}
+|{{Coins|{{GEP|Red crab meat}} * 1.0}}
+|-
+|{{plinkt|Blue crab meat|txt=Blue crab meat}}
+|48||{{Yes|3x}}
+|{{Coins|{{GEP|Blue crab meat}} * 1.0}}
+|-
+|{{plinkt|Roast beast meat|txt=Beast meat}}
+|21||{{No}}
+|{{NA}}
+|-
+|{{plinkt|Salmon}}
+|25||{{Yes|1x}}
+|{{Coins|{{GEP|Salmon}} * 1.0}}
+|-
+|{{plinkt|Cooked slimy eel|txt=Slimy eel}}
+|28||{{Yes|1x}}
+|{{Coins|{{GEP|Cooked slimy eel}} * 1.0}}
+|-
+|{{plinkt|Tuna}}
+|30||{{Yes|2x}}
+|{{Coins|{{GEP|Tuna}} * 0.5}}
+|-
+|{{plinkt|Cooked karambwan|txt=Karambwan}}
+|30||{{Yes|2x}}
+|{{Coins|{{GEP|Cooked karambwan}} * 0.5}}
+|-
+|{{plinkt|Cooked bream|txt=Bream}}
+|30||{{No}}
+|{{NA}}
+|-
+|{{plinkt|Cooked moss lizard|txt=Moss lizard}}
+|30||{{No}}
+|{{NA}}
+|-
+|{{plinkt|Rainbow fish}}
+|35||{{Yes|2x}}
+|{{Coins|{{GEP|Rainbow fish}} * 0.5}}
+|-
+|{{plinkt|Cave eel}}
+|35||{{Yes|2x}}
+|{{Coins|{{GEP|Cave eel}} * 0.5}}
+|-
+|{{plinkt|Lobster}}
+|40||{{Yes|2x}}
+|{{Coins|{{GEP|Lobster}} * 0.5}}
+|-
+|{{plinkt|Cooked jubbly|txt=Jubbly}}
+|41||{{No}}
+|{{NA}}
+|-
+|{{plinkt|Bass}}
+|43||{{Yes|2x}}
+|{{Coins|{{GEP|Bass}} * 0.5}}
+|-
+|{{plinkt|Swordfish}}
+|45||{{Yes|2x}}
+|{{Coins|{{GEP|Swordfish}} * 0.5}}
+|-
+|{{plinkt|Monkfish}}
+|62||{{Yes|2x}}
+|{{Coins|{{GEP|Monkfish}} * 0.5}}
+|-
+|{{plinkt|Giant krill}}
+|69||{{Yes|2x}}
+|{{Coins|{{GEP|Giant krill}} * 0.5}}
+|-
+|{{plinkt|Haddock}}
+|73||{{Yes|3x}}
+|{{Coins|{{GEP|Haddock}} * 0.33}}
+|-
+|{{plinkt|Yellowfin}}
+|79||{{Yes|3x}}
+|{{Coins|{{GEP|Yellowfin}} * 0.33}}
+|-
+|{{plinkt|Shark}}
+|80||{{Yes|3x}}
+|{{Coins|{{GEP|Shark}} * 0.33}}
+|-
+|{{plinkt|Sea turtle}}
+|82||{{Yes|3x}}
+|{{Coins|{{GEP|Sea turtle}} * 0.33}}
+|-
+|{{plinkt|Halibut}}
+|83||{{Yes|3x}}
+|{{Coins|{{GEP|Halibut}} * 0.33}}
+|-
+|{{plinkt|Anglerfish}}
+|84||{{Yes|3x}}
+|{{Coins|{{GEP|Anglerfish}} * 0.33}}
+|-
+|{{plinkt|Bluefin}}
+|87||{{Yes|3x}}
+|{{Coins|{{GEP|Bluefin}} * 0.33}}
+|-
+|{{plinkt|Dark crab}}
+|90||{{Yes|3x}}
+|{{Coins|{{GEP|Dark crab}} * 0.33}}
+|-
+|{{plinkt|Manta ray}}
+|91||{{Yes|3x}}
+|{{Coins|{{GEP|Manta ray}} * 0.33}}
+|-
+|{{plinkt|Marlin}}
+|91||{{Yes|3x}}
+|{{Coins|{{GEP|Marlin}} * 0.33}}
+|}
+
+==Creation==
+<tabber>
+Leaves=
+{{Recipe
+|skill1 = Cooking
+|skill1lvl = 35
+|skill1boostable = Yes
+|skill1exp = 51.1
+|skill2 = Woodcutting
+|skill2lvl = 35
+|skill2boostable = Yes
+|skill2exp = 0
+|members = Yes
+|ticks = 3
+|mat1 = Cooked chicken
+|mat2 = Leaves
+|mat2pic = Leaves
+|output1 = Forester's ration
+|output1quantity = 4
+|output1subtxt = Leaves
+}}
+|-|
+Oak leaves=
+{{Recipe
+|skill1 = Cooking
+|skill1lvl = 35
+|skill1boostable = Yes
+|skill1exp = 51.1
+|skill2 = Woodcutting
+|skill2lvl = 35
+|skill2boostable = Yes
+|skill2exp = 0
+|members = Yes
+|ticks = 3
+|mat1 = Cooked chicken
+|mat2 = Oak leaves
+|mat2pic = Oak leaves
+|output1 = Forester's ration
+|output1quantity = 8
+|output1subtxt = Oak leaves
+}}
+|-|
+Willow leaves=
+{{Recipe
+|skill1 = Cooking
+|skill1lvl = 35
+|skill1boostable = Yes
+|skill1exp = 51.1
+|skill2 = Woodcutting
+|skill2lvl = 35
+|skill2boostable = Yes
+|skill2exp = 0
+|members = Yes
+|ticks = 3
+|mat1 = Cooked chicken
+|mat2 = Willow leaves
+|mat2pic = Willow leaves
+|output1 = Forester's ration
+|output1quantity = 12
+|output1subtxt = Willow leaves
+}}
+|-|
+Maple leaves=
+{{Recipe
+|skill1 = Cooking
+|skill1lvl = 35
+|skill1boostable = Yes
+|skill1exp = 51.1
+|skill2 = Woodcutting
+|skill2lvl = 35
+|skill2boostable = Yes
+|skill2exp = 0
+|members = Yes
+|ticks = 3
+|mat1 = Cooked chicken
+|mat2 = Maple leaves
+|mat2pic = Maple leaves
+|output1 = Forester's ration
+|output1quantity = 16
+|output1subtxt = Maple leaves
+}}
+|-|
+Yew leaves=
+{{Recipe
+|skill1 = Cooking
+|skill1lvl = 35
+|skill1boostable = Yes
+|skill1exp = 51.1
+|skill2 = Woodcutting
+|skill2lvl = 35
+|skill2boostable = Yes
+|skill2exp = 0
+|members = Yes
+|ticks = 3
+|mat1 = Cooked chicken
+|mat2 = Yew leaves
+|mat2pic = Yew leaves
+|output1 = Forester's ration
+|output1quantity = 20
+|output1subtxt = Yew leaves
+}}
+|-|
+Magic leaves=
+{{Recipe
+|skill1 = Cooking
+|skill1lvl = 35
+|skill1boostable = Yes
+|skill1exp = 51.1
+|skill2 = Woodcutting
+|skill2lvl = 35
+|skill2boostable = Yes
+|skill2exp = 0
+|members = Yes
+|ticks = 3
+|mat1 = Cooked chicken
+|mat2 = Magic leaves
+|mat2pic = Magic leaves
+|output1 = Forester's ration
+|output1quantity = 24
+|output1subtxt = Magic leaves
+}}
+|-| 
+</tabber>
+
+'''Note:''' For creating Forester's rations on a UIM, [[Alfonse the waiter]] sells 13 fish above the 30 Cooking requirement. [[Lidio]] in the Warrior's Guild sells 10 [[Bass]] as well.
+
+==Money making==
+{{Mmgsection|Creating forester's rations}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 25 October 2023
+|update = Forestry: Part Two
+|change = Making rations has been improved:
+* The type of leaves used now determines the amount of rations are created in one action.
+* Cooked fish can now also be used to create rations, which additionally multiplies the base amount from the type of leaves.
+}}
+{{Subject changes footer}}
+
+{{Forestry}}

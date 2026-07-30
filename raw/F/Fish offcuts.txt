@@ -1,0 +1,402 @@
+{{External|rs}}
+{{Infobox Item
+|name = Fish offcuts
+|image = [[File:Fish offcuts.png]]
+|release = [[3 July]] [[2007]]
+|update = Barbarian Training
+|members = Yes
+|quest = No
+|tradeable = Yes
+|equipable = No
+|stackable = Yes
+|noteable = No
+|options = Drop
+|examine = Slices of inedible fish.
+|value = 1
+|weight = 0.000
+|exchange = Yes
+|id = 11334
+}}
+[[File:Fish offcuts detail.png|left|130px]]
+'''Fish offcuts''' are a form of [[fishing]] bait created by using a knife on most types of raw fish. Using a knife on certain high level raw fish will yield [[fine fish offcuts]] instead. Like other baits, they can be stored in a [[tackle box]].
+
+When used as bait for [[Barbarian Training#Fishing|Barbarian Fishing]], fish offcuts will be prioritised over other types of bait in your inventory (followed by [[fishing bait]], [[feather|feathers]], [[roe]], and [[caviar]] in that order). 
+
+Offcuts can also be used as a substitute for [[king worm]]s when feeding the [[cormorant]] in [[aerial fishing]]. When aerial fishing, there is a 50% chance for a fish chunk to be consumed after every third catch. If it is not consumed on the third, it is guaranteed to be consumed on the fourth, meaning each chunk is consumed every 3.5 catches on average.
+
+Offcuts can be used to bait [[Shimmering shoal|shimmering]], [[Giant krill shoal|giant krill]] and [[haddock shoal]]s while [[deep sea trawling]]. Players or [[Crew Management#Crewmates|crewmates]] can prepare them at a [[chum station]] facility on a [[boat]], and spread them into the sea. They can also be used to bait [[crab trapping|crab traps]].
+
+==Creation==
+===Barbarian Fishing===
+The leaping fish from [[Barbarian Training#Fishing|Barbarian Fishing]] can be cut with a [[knife]] to get fish offcuts. After a player starts cutting these fish, a new fish is cut every 3 ticks automatically. This can be sped up by repeatedly using the knife on a fish. On a successful cut, there is a 1/2 chance to get fish offcuts from [[leaping trout]], 3/4 chance from [[leaping salmon]] and 5/6 chance from [[leaping sturgeon]].{{CiteTwitter|author=Mod Ash|url=https://twitter.com/JagexAsh/status/986534256724856832|date=18 April 2018|archiveurl=https://reldo.runescape.wiki/i/103888|archivedate=29 May 2020|quote=Sturgeon: 1/80 at level 1, 100% at level 80. If that roll passes, 5/6 of offcuts with it. Salmon: 1/80 at level 1, 100% at level 80. If that roll passes, 3/4 of offcuts with it. Trout: 1/150 at level 1, 99/150 at level 99. If that roll passes, 1/2 of offcuts with it}}
+<tabber>
+Leaping trout={{Recipe
+|skill1 = Cooking
+|skill1lvl = 1
+|skill1exp = 10
+|members = Yes
+|ticks = 3
+|ticksnote = Auto-cutting leaping fish is 3 ticks
+|tools = Knife
+|mat1 = Leaping trout
+|output1 = Fish offcuts}}
+|-|
+Leaping salmon={{Recipe
+|skill1 = Cooking
+|skill1lvl = 1
+|skill1exp = 10
+|members = Yes
+|ticks = 3
+|ticksnote = Auto-cutting leaping fish is 3 ticks
+|tools = Knife
+|mat1 = Leaping salmon
+|output1 = Fish offcuts}}
+|-|
+Leaping sturgeon={{Recipe
+|skill1 = Cooking
+|skill1lvl = 1
+|skill1exp = 15
+|members = Yes
+|ticks = 3
+|ticksnote = Auto-cutting leaping fish is 3 ticks
+|tools = Knife
+|mat1 = Leaping sturgeon
+|output1 = Fish offcuts}}
+</tabber>
+===Aerial Fishing===
+The leaping fish from [[Aerial Fishing]] can be fillet with a [[knife]] to get fish offcuts. After a player starts cutting these fish, a new fish is cut every 2 ticks automatically. This can be sped up by repeatedly using the knife on a fish.
+<tabber>
+Bluegill={{Recipe
+|skill1 = Cooking
+|skill1lvl = 1
+|skill1exp = 3.5
+|members = Yes
+|ticks = 1
+|ticksnote = Auto-filleting fish is 2 ticks.
+|tools = Knife
+|mat1 = Bluegill
+|output1 = Fish offcuts}}
+|-|
+Tench={{Recipe
+|skill1 = Cooking
+|skill1lvl = 1
+|skill1exp = 10
+|members = Yes
+|ticks = 1
+|ticksnote = Auto-filleting fish is 2 ticks.
+|tools = Knife
+|mat1 = Common tench
+|output1 = Fish offcuts}}
+|-|
+Eel={{Recipe
+|skill1 = Cooking
+|skill1lvl = 1
+|skill1exp = 20
+|members = Yes
+|ticks = 1
+|ticksnote = Auto-filleting fish is 2 ticks.
+|tools = Knife
+|mat1 = Mottled eel
+|output1 = Fish offcuts}}
+|-|
+Siren={{Recipe
+|skill1 = Cooking
+|skill1lvl = 1
+|skill1exp = 25
+|members = Yes
+|ticks = 1
+|ticksnote = Auto-filleting fish is 2 ticks.
+|tools = Knife
+|mat1 = Greater siren
+|output1 = Fish offcuts}}
+</tabber>
+===Raw fish===
+Raw fish can be cut with a [[knife]] to get fish offcuts, with higher level fish giving [[fine fish offcuts]] instead. After a player starts cutting these fish, a new fish is cut every 3 ticks automatically. This '''cannot''' be sped up by repeatedly using the knife on a fish.
+
+Additionally, fish offcuts can be prepared using chum stations, which is faster than doing so by hand:
+* [[Chum station]] - processes 2 fish per tick
+* [[Advanced chum station]] - processes 3 fish per tick
+* [[Chum spreader]] - processes 4 fish per tick
+<tabber>
+Shrimps={{Recipe
+|skill1 = Cooking
+|skill1lvl = 1
+|skill1exp = 2
+|members = Yes
+|ticks = 3
+|tools = Knife
+|mat1 = Raw shrimps
+|output1 = Fish offcuts}}
+|-|
+Anchovies={{Recipe
+|skill1 = Cooking
+|skill1lvl = 1
+|skill1exp = 2
+|members = Yes
+|ticks = 3
+|tools = Knife
+|mat1 = Raw anchovies
+|output1 = Fish offcuts}}
+|-|
+Trout={{Recipe
+|skill1 = Cooking
+|skill1lvl = 1
+|skill1exp = 2
+|members = Yes
+|ticks = 3
+|tools = Knife
+|mat1 = Raw trout
+|output1 = Fish offcuts}}
+|-|
+Salmon={{Recipe
+|skill1 = Cooking
+|skill1lvl = 1
+|skill1exp = 2
+|members = Yes
+|ticks = 3
+|tools = Knife
+|mat1 = Raw salmon
+|output1 = Fish offcuts}}
+|-|
+Lobster={{Recipe
+|skill1 = Cooking
+|skill1lvl = 1
+|skill1exp = 2
+|members = Yes
+|ticks = 3
+|tools = Knife
+|mat1 = Raw lobster
+|output1 = Fish offcuts}}
+|-|
+Cod={{Recipe
+|skill1 = Cooking
+|skill1lvl = 1
+|skill1exp = 2
+|members = Yes
+|ticks = 3
+|tools = Knife
+|mat1 = Raw cod
+|output1 = Fish offcuts}}
+|-|
+Pike={{Recipe
+|skill1 = Cooking
+|skill1lvl = 1
+|skill1exp = 2
+|members = Yes
+|ticks = 3
+|tools = Knife
+|mat1 = Raw pike
+|output1 = Fish offcuts}}
+|-|
+Mackerel={{Recipe
+|skill1 = Cooking
+|skill1lvl = 1
+|skill1exp = 2
+|members = Yes
+|ticks = 3
+|tools = Knife
+|mat1 = Raw mackerel
+|output1 = Fish offcuts}}
+|-|
+Bass={{Recipe
+|skill1 = Cooking
+|skill1lvl = 1
+|skill1exp = 2
+|members = Yes
+|ticks = 3
+|tools = Knife
+|mat1 = Raw bass
+|output1 = Fish offcuts}}
+|-|
+Herring={{Recipe
+|skill1 = Cooking
+|skill1lvl = 1
+|skill1exp = 2
+|members = Yes
+|ticks = 3
+|tools = Knife
+|mat1 = Raw herring
+|output1 = Fish offcuts}}
+|-|
+Monkfish={{Recipe
+|skill1 = Cooking
+|skill1lvl = 1
+|skill1exp = 2
+|members = Yes
+|ticks = 3
+|tools = Knife
+|mat1 = Raw monkfish
+|output1 = Fish offcuts}}
+|-|
+Sardine={{Recipe
+|skill1 = Cooking
+|skill1lvl = 1
+|skill1exp = 2
+|members = Yes
+|ticks = 3
+|tools = Knife
+|mat1 = Raw sardine
+|output1 = Fish offcuts}}
+|-|
+Swordfish={{Recipe
+|skill1 = Cooking
+|skill1lvl = 1
+|skill1exp = 2
+|members = Yes
+|ticks = 3
+|tools = Knife
+|mat1 = Raw swordfish
+|output1 = Fish offcuts}}
+|-|
+Tuna={{Recipe
+|skill1 = Cooking
+|skill1lvl = 1
+|skill1exp = 2
+|members = Yes
+|ticks = 3
+|tools = Knife
+|mat1 = Raw tuna
+|output1 = Fish offcuts}}
+|-|
+Giant krill={{Recipe
+|skill1 = Cooking
+|skill1lvl = 1
+|skill1exp = 2
+|members = Yes
+|ticks = 3
+|tools = Knife
+|mat1 = Raw giant krill
+|output1 = Fish offcuts}}
+|-|
+Haddock={{Recipe
+|skill1 = Cooking
+|skill1lvl = 1
+|skill1exp = 2
+|members = Yes
+|ticks = 3
+|tools = Knife
+|mat1 = Raw haddock
+|output1 = Fish offcuts}}
+|-|
+Swordtip squid={{Recipe
+|skill1 = Cooking
+|skill1lvl = 1
+|skill1exp = 2
+|members = Yes
+|ticks = 3
+|tools = Knife
+|mat1 = Raw swordtip squid
+|output1 = Fish offcuts}}
+</tabber>
+
+===Comparison table===
+{| class="wikitable sortable align-center-1 align-center-4 align-center-5" 
+!Quantity !! colspan=2|Item !! Product !! {{SCP|Cooking}} XP/Craft !! Profit
+|-
+|1 || {{plinkt|Leaping trout}} || 1x [[Fish offcuts]] || 10{{efn|Static experience gained for cutting the fish. There is a chance of not getting offcuts, which does not affect the experience.|name=leaping}} || {{Coins|{{GEP|Fish offcuts}}-{{GEP|Leaping trout}}}}
+|-
+|1 || {{plinkt|Leaping salmon}} || 1x [[Fish offcuts]] || 10{{efn|name=leaping}} || {{Coins|{{GEP|Fish offcuts}}-{{GEP|Leaping salmon}}}}
+|-
+|1 || {{plinkt|Leaping sturgeon}} || 1x [[Fish offcuts]] || 15{{efn|name=leaping}} || {{Coins|{{GEP|Fish offcuts}}-{{GEP|Leaping sturgeon}}}}
+|-
+|1 || {{plinkt|Raw shrimps}} || 1x [[Fish offcuts]] || 2 || {{Coins|{{GEP|Fish offcuts}}-{{GEP|Raw shrimps}}}}
+|-
+|1 || {{plinkt|Raw anchovies}} || 1x [[Fish offcuts]] || 2 || {{Coins|{{GEP|Fish offcuts}}-{{GEP|Raw anchovies}}}}
+|-
+|1 || {{plinkt|Raw trout}} || 1x [[Fish offcuts]] || 2 || {{Coins|{{GEP|Fish offcuts}}-{{GEP|Raw trout}}}}
+|-
+|1 || {{plinkt|Raw salmon}} || 1x [[Fish offcuts]] || 2 || {{Coins|{{GEP|Fish offcuts}}-{{GEP|Raw salmon}}}}
+|-
+|1 || {{plinkt|Raw lobster}} || 1x [[Fish offcuts]] || 2 || {{Coins|{{GEP|Fish offcuts}}-{{GEP|Raw lobster}}}}
+|-
+|1 || {{plinkt|Raw cod}} || 1x [[Fish offcuts]] || 2 || {{Coins|{{GEP|Fish offcuts}}-{{GEP|Raw cod}}}}
+|-
+|1 || {{plinkt|Raw pike}} || 1x [[Fish offcuts]] || 2 || {{Coins|{{GEP|Fish offcuts}}-{{GEP|Raw pike}}}}
+|-
+|1 || {{plinkt|Raw mackerel}} || 1x [[Fish offcuts]] || 2 || {{Coins|{{GEP|Fish offcuts}}-{{GEP|Raw mackerel}}}}
+|-
+|1 || {{plinkt|Raw bass}} || 1x [[Fish offcuts]] || 2 || {{Coins|{{GEP|Fish offcuts}}-{{GEP|Raw bass}}}}
+|-
+|1 || {{plinkt|Raw herring}} || 1x [[Fish offcuts]] || 2 || {{Coins|{{GEP|Fish offcuts}}-{{GEP|Raw herring}}}}
+|-
+|1 || {{plinkt|Raw monkfish}} || 1x [[Fish offcuts]] || 2 || {{Coins|{{GEP|Fish offcuts}}-{{GEP|Raw monkfish}}}}
+|-
+|1 || {{plinkt|Raw sardine}} || 1x [[Fish offcuts]] || 2 || {{Coins|{{GEP|Fish offcuts}}-{{GEP|Raw sardine}}}}
+|-
+|1 || {{plinkt|Raw swordfish}} || 1x [[Fish offcuts]] || 2 || {{Coins|{{GEP|Fish offcuts}}-{{GEP|Raw swordfish}}}}
+|-
+|1 || {{plinkt|Raw tuna}} || 1x [[Fish offcuts]] || 2 || {{Coins|{{GEP|Fish offcuts}}-{{GEP|Raw tuna}}}}
+|-
+|1 || {{plinkt|Raw giant krill}} || 1x [[Fish offcuts]] || 2 || {{Coins|{{GEP|Fish offcuts}}-{{GEP|Raw giant krill}}}}
+|-
+|1 || {{plinkt|Raw haddock}} || 1x [[Fish offcuts]] 
+1x [[Haddock eye]]{{efn|Scales based on Cooking level.}}
+| 2 || {{Coins|{{GEP|Fish offcuts}}+{{GEP|Haddock eye}}-{{GEP|Raw haddock}}}}
+|-
+|1 || {{plinkt|Raw swordtip squid}} || 1x [[Fish offcuts]] 
+1x [[Squid beak]]{{efn|Drops at a rate of 1/1024.}}
+| 2 || {{Coins|{{GEP|Fish offcuts}}+({{GEP|Squid beak}}/1024)-{{GEP|Raw swordtip squid}}}}
+|-
+|1 || {{plinkt|Bluegill}} || 1x [[Fish offcuts]] || 3.5 || {{Coins|{{GEP|Fish offcuts}}-{{GEP|Bluegill}}}}
+|-
+|1 || {{plinkt|Common tench}} || 1x [[Fish offcuts]] || 10 || {{Coins|{{GEP|Fish offcuts}}-{{GEP|Common tench}}}}
+|-
+|1 || {{plinkt|Mottled eel}} || 1x [[Fish offcuts]] || 20 || {{Coins|{{GEP|Fish offcuts}}-{{GEP|Mottled eel}}}}
+|-
+|1 || {{plinkt|Greater siren}} || 1x [[Fish offcuts]] || 25 || {{Coins|{{GEP|Fish offcuts}}-{{GEP|Greater siren}}}}
+|}
+{{notelist}}
+
+==Item sources==
+{{Drop sources|Fish offcuts}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 11 March 2026
+|update = More from the Getting Around Poll
+|change = The [[Fletching knife]] can now be used to cut raw fish into fish offcuts.
+}}
+{{Subject changes
+|date = 5 November 2025
+|update = Sailing Technical Pre-Release
+|change =
+* The item is now obtainable from most types of raw fish.
+** All [[fish chunks]] from [[aerial fishing]] were converted into fish offcuts.
+* Fish offcuts can now be used to feed the cormorant when aerial fishing.
+* The item's appearance was changed in preparation for Sailing.
+}}
+{{Subject changes
+|date = 16 November 2022
+|update = Poll 77 Changes & More
+|change = Cutting leaping fish is now automatic upon using a knife on one, though manually cutting them remains faster.
+}}
+{{Subject changes
+|date = 9 April 2015
+|update = Motherlode Expansion & More
+|poll = Old School Content Poll 31: Easter Holiday Event
+|change = Offcuts are now prioritised over other kinds of bait when Barbarian fishing.
+}}
+{{Subject changes footer}}
+
+===Gallery (historical)===
+{|style="text-align: center" cellpadding="15"
+|[[File:Fish offcuts (v1) detail.png|center|300x150px]]
+|[[File:Fish offcuts detail.png|center|300x150px]]
+|-
+|[[File:Fish offcuts (v1).png|center]]
+|[[File:Fish offcuts.png|center]]
+|-
+|3 July 2007 –<br/>5 November 2025
+|5 November 2025 –<br/>present
+|}
+
+==References==
+{{Reflist}}
+
+{{Deep sea trawling}}
+{{Fishing equipment}}
+{{Barbarian Training}}
+{{Lake Molch}}
+{{Hunter}}
+[[Category:Fishing]]

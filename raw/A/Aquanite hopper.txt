@@ -1,0 +1,81 @@
+{{Infobox Item
+|name = Aquanite hopper
+|image = [[File:Aquanite hopper.png]]
+|release = [[19 November]] [[2025]]
+|update = Sailing is OUT TODAY!
+|members = Yes
+|quest = No
+|tradeable = Yes
+|equipable = Yes
+|stackable = No
+|noteable = Yes
+|options = Wield, Drop
+|examine = An autoloading contraption made of aquanite bits. Slimy.
+|value = 8000
+|weight = 0.010
+|exchange = Yes
+|id = 32879
+}}
+[[File:Aquanite hopper detail.png|left|130px]]
+The '''aquanite hopper''' is a ranged offhand requiring level 60 [[Ranged]] to equip. It is created by using an [[aquanite tendon]] on an anvil whilst having a [[mithril bar]] and [[hammer]] in the player's inventory, requiring level 60 [[Smithing]] and granting 350 experience.
+
+The hopper is a purely offensive shield slot item with no defensive bonuses, but possesses a [[passive effect]] in which [[crossbows]] are given an 11% chance{{CiteDiscord|author=Mod Ash|url=https://discord.com/channels/324132423636090880/431834766325841920/1455256358617354394|date=29 December 2025|archiveurl=https://reldo.runescape.wiki/i/27962718#chat-messages-431834766325841920-1455256358617354394|archivedate=7 March 2026|quote=P.S. While I was in there, I noticed that the hopper's chance of proccing appears to be 11% rather than 10%.}} to fire a second shot when the hopper is equipped. This second shot has 33.3% reduced [[Damage per second/Ranged#Step five: Calculate the Attack roll|accuracy]], 66.7% reduced damage, and 66.7% reduced [[enchanted bolt]] proc chance; if the first shot procs an enchanted bolt effect, the second shot will never do so.
+
+{{Bug|When used with a Dorgeshuun crossbow, Hunters' crossbow or Hunters' sunlight crossbow, the player stops attacking when the passive effect should activate.}}
+
+==Combat stats==
+{{Infobox Bonuses
+|astab = -5
+|aslash = -5
+|acrush = -3
+|amagic = -13
+|arange = +12
+|dstab = 0
+|dslash = 0
+|dcrush = 0
+|dmagic = 0
+|drange = 0
+|str = 0
+|rstr = +1
+|mdmg = 0
+|prayer = 0
+|slot = shield
+|image = [[File:Aquanite hopper equipped male.png|120px]]
+|altimage = [[File:Aquanite hopper equipped female.png|130px]]
+}}
+
+==Creation==
+{{Recipe
+|skill1 = Smithing
+|skill1lvl = 60
+|skill1boostable = Yes
+|skill1exp = 350
+|ticks = 7
+|tools = Hammer
+|facilities = Anvil
+|members = Yes
+|mat1 = Aquanite tendon
+|mat2 = Mithril bar
+|output1 = Aquanite hopper
+|output1quantity = 1
+}}
+
+==Comparison to Twisted buckler==
+When used in a [[Ranged_armour#Best_P2P_Ranged_armour_setup|maxed range setup]], this item would give a range strength of 146 instead of 155 (with the [[twisted buckler]]). When adding the hidden +64 base strength, this gives an effective strength of 210 instead of 219. When adding the 11% chance of hitting 33.3% more, this would equate to about an equivalent strength of 217 (about 1% less than the buckler setup). However, in practice the hopper's expected damage is lower due to the 33.3% penalty to accuracy and 66.7% penalty to bolt proc chance, as well as a lower overall ranged attack bonus.  
+
+==Used in recommended equipment==
+{{Used in recommended equipment|Aquanite hopper}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 22 July 2026
+|update = Summer Sweep-Up Gear & PvM Changes
+|change = The aquanite hopper's second hit accuracy penalty was lowered from 66.7% reduced accuracy to 33.3% reduced accuracy.
+}}
+{{Subject changes footer}}
+
+==References==
+{{reflist}}
+
+{{Ranged armour}}

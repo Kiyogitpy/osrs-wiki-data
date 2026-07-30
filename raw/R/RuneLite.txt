@@ -1,0 +1,59 @@
+{{3pc}}
+[[File:Login screen runelite.png|thumb|The login screen for [[RuneLite]]|300x300px]]
+[[File:RuneLite icon.png|left|x100px]]
+'''RuneLite''' is an open-source third party client for ''[[Old School RuneScape]]'', written in [[Java]]. The client features several quality-of-life improvements over the official [[game client]], and has an extensive API which can be used by developers to create plugins. It is one of two non-Jagex clients on the [[Update:Third Party Client Guidelines|Approved Client List]] that players are permitted to use, along with [[HDOS]].
+
+==Features==
+RuneLite has many features that are not part of the official [[game client]]. These include, but are not limited to:{{CiteGeneral|url=https://runelite.net/features|title=Features - RuneLite|publisher=RuneLite|accessdate=5 March 2022}}
+
+* Action tooltips
+* [[Bank]] and [[inventory]] tags
+* [[Chat]] commands
+* {{WP|Discord (software)|Discord}} integration
+* Improved GPU renderer
+* [[Grand Exchange]] offer tracking
+* Loot tracking and configurable highlights for loot drops
+* Player indicators
+* [[Puzzle box]] and other [[Treasure Trail]] solvers
+* XP trackers
+
+===Plugins===
+RuneLite boasts a ''Plugin Hub'' which acts as a directory of plugins that are maintained by third party developers and verified to be within [[Code of Conduct|game rules]] by RuneLite's developers. Plugins can be installed from the hub via the client. Examples of popular plugins include a quest helper, a UI depicting [[Zulrah]] rotations, and a plugin to track [[coin]]s earned by in-game [[flipping]].
+
+====117 HD plugin====
+[[File:RuneLite HD.png|thumb|The HD plugin in RuneLite.]]
+The ''117 HD'' plugin for RuneLite was created by a user named ''117Scape''. The aim of the plugin is to alter the graphics and textures of ''Old School RuneScape'' by making them high-definition ([[HD]]), while remaining faithful to the {{wp|Vanilla software|vanilla}} textures. The plugin was built over the course of two years and approximately 2,000 hours of work, and was originally scheduled to be made available on [[6 September]] [[2021]]. Jagex reached out to the developer of the plugin to inform them that they were working on their own graphical improvement project which was "relatively early in the exploration stages" and requested that the plugin's release be cancelled.{{CiteGeneral|url=https://www.reddit.com/r/2007scape/comments/pjo5mt/runelite_hd_has_been_shut_down/|title=RuneLite HD has been shut down.|author=RS_117|date=7 September 2021|archiveurl=http://web.archive.org/web/20210907142952/https://www.reddit.com/r/2007scape/comments/pjo5mt/runelite_hd_has_been_shut_down/|archivedate=7 September 2021|accessdate=5 March 2022|name=rlhd1}}
+
+{{Cquote2|Hopefully the news that Jagex and the Old School team are tackling this project in earnest is something that excites you, even though it does mean that we need to politely ask you shut down your personal project.|Jagex{{CiteNews|url=https://secure.runescape.com/m=news/third-party-hd-clients-statement?oldschool=1|title=Third-Party HD Clients Statement|newsdate=7 September 2021}}}}
+
+After outcry from players, Jagex opened up discussions with the developer of the plugin and the RuneLite team to come up with a solution which would allow the plugin to be made available. On [[10 September]], it was announced that the plugin would be released on the following Monday, [[13 September]], through RuneLite's Plugin Hub, after an agreement was reached between all parties.{{CiteNews|url=https://secure.runescape.com/m=news/117scapes-hd-plugin---update?oldschool=1|title=117Scape's HD Plugin - Update|newsdate=10 September 2021}}
+
+
+==History==
+[[File:RuneLite client.png|thumb|A player using the RuneLite client.]]
+Development on RuneLite began in 2014,{{CiteGeneral|url=https://github.com/runelite/runelite/commit/41681f94a54e0d42399aa633cb70a0e69b0cf7d7|title=init of deob · runelite/runelite@41681f9|author=Adam-|date=1 December 2014|accessdate=5 March 2022|archiveurl=https://reldo.runescape.wiki/i/105815|archivedate=2 May 2021}} with an initial version being released in May 2016.{{CiteGeneral|url=https://github.com/runelite/runelite/releases/tag/runelite-parent-1.0|title=Release runelite-parent-1.0 · runelite/runelite|date=7 May 2016|accessdate=5 March 2022}} As RuneLite is open source, it has allowed community developers to contribute their own plugins and improvements to the client over many years, as opposed to the closed source development of the official [[game client]].
+
+In [[2018]], [[Jagex]] approached the main RuneLite developers regarding alleged copyright infringement, requesting that the client be taken down by the end of the week commencing 14 May.{{CiteGeneral|url=https://runelite.net/blog/show/2018-05-15-RuneLite-threatened-to-shutdown/|title=RuneLite threatened to shutdown|publisher=RuneLite|date=15 May 2018|accessdate=5 March 2022|archiveurl=https://reldo.runescape.wiki/i/106769|archivedate=20 January 2021}} On [[16 May]], Jagex published a news post about RuneLite,{{CiteNews|url=https://secure.runescape.com/m=news/third-party-client-update?oldschool=1|title=Third Party Client Update|newsdate=16 May 2018}} stating:
+
+{{Cquote2|During a pre-arranged meeting with the RuneLite developer we outlined our concerns with the nature of the client and asked for its immediate closure without the need to escalate any legal action against a dedicated Old School player. We did this because we believe RuneLite was and is infringing Jagex's IP rights and damaging the game which goes against our commitment to our community to maintain the integrity of the game. Specifically, the sharing of tools used to deobfuscate Old School RuneScape code, and then re-publishing said code.
+
+Whilst this may seem heavy handed, if ignored it's entirely plausible that this code could make its way into the hands of developers seeking to adapt it to create botting scripts, or developers who would implement game-breaking features. We cannot allow for botting to become an even easier pursuit with our code in opensource, without our permission.|[[Jagex]]}}
+
+An update to the news post later that day stated that Jagex had temporarily paused legal action against RuneLite after the developers agreed to make parts of the RuneLite client, specifically those relevant to de-obfuscating the ''RuneScape'' client code, closed-source.
+
+On [[30 September]] [[2019]], Jagex published another news post regarding third party clients, outlining the features within a third party client that would be unacceptable and could result in a player being banned from ''RuneScape''.{{CiteNews|url=https://secure.runescape.com/m=news/a-message-about-unofficial-clients?oldschool=1|title=A Message About Unofficial Clients|newsdate=30 September 2019}} On [[8 November]], Jagex confirmed that RuneLite fully complies with the rules outlined in their previous post.{{CiteNews|url=https://secure.runescape.com/m=news/another-message-about-unofficial-clients?oldschool=1|title=Another Message About Unofficial Clients|newsdate=8 November 2019}}
+
+On [[2 March]] [[2022]], as part of the cooperation of Jagex and RuneLite, a link to the official RuneLite website was added on the ''Old School RuneScape'' website homepage, particularly to prevent phishing attempts by fake RuneLite websites.{{CiteNews|url=https://secure.runescape.com/m=news/group-ironman-improvements?oldschool=1|newsdate=2 March 2022|title=Group Ironman Improvements}}
+
+==Trivia==
+[[File:Login screen runelite v1.png|thumb|A wide login screen, too wide.|300x300px]]
+After [[2026 Easter event]], [[RuneLite]] started to use the wider login screen, but was a pixel too wide for 2 weeks long.
+
+==External links==
+* [https://runelite.net/ RuneLite website]
+* [https://github.com/runelite/runelite RuneLite GitHub repository]
+
+==References==
+{{Reflist}}
+
+{{mechanics}}

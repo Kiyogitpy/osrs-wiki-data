@@ -1,0 +1,397 @@
+{{external|rs}}
+{{Infobox Activity
+|version1 = Keldagrim
+|version2 = Port Phasmatys
+|version3 = Aldarin
+|version4 = Burgh De Rott
+|name = Brewing
+|image1 = [[File:Brewing (Keldagrim).png|300px]]
+|image2 = [[File:Brewing (Port Phasmatys).png|300px]]
+|image3 = [[File:Brewing (Aldarin).png|300px]]
+|image4 = [[File:Brewing_(Burgh_De_Rott).png|300px]]
+|release1 = [[11 July]] [[2005]]
+|release2 = [[11 July]] [[2005]]
+|release3 = [[25 September]] [[2024]]
+|release4 = [[30 June]] [[2026]]
+|update1 = Farming
+|update2 = Farming
+|update3 = Varlamore: The Rising Darkness is OUT NOW
+|update4 = The Blood Moon Rises - Out Today!
+|members = Yes
+|location1 = [[Laughing Miner Pub]]
+|location2 = [[The Green Ghost]]
+|location3 = [[Moonrise Brewery and Winery]]
+|location4 = [[Myreque's Rest]]
+|skills = [[Cooking]]
+|tutorial1 = [[Blandebir]]
+|tutorial2 = [[Metarialus]]
+|tutorial3 = [[Lucrezia]]
+|tutorial4 = [[Vasile]]
+|music1 = None
+|music2 = [[Brew Hoo Hoo!]]
+|music3 = None
+|music4 = [[Spooky 2]]
+|map1 = {{Map|mapID=-1|mtype=polygon|plane=1|2913,10187|2913,10197|2919,10197|2919,10187}}
+|map2 = {{Map|x=3679|y=9960|mapID=-1|zoom=3}}
+|map3 = {{Map|x=1360|y=2922|zoom=3}}
+|map4 = {{Map|x=3495|y=9631|mapID=-1|zoom=3}}
+|leagueRegion1 = Fremennik
+|leagueRegion2 = Morytania
+|leagueRegion3 = Varlamore
+|leagueRegion4 = Morytania
+}}
+[[File:Brewery icon.png]] '''Brewing''' is a part of the [[Cooking]] skill that allows players to create [[alcohol]]ic [[drinks]], such as [[ale|ales]] and [[cider]], by fermenting ingredients. They all provide [[temporary skill boost]]s for varying [[skill]]s as well as lowering some combination of [[Attack]], [[Strength]], and [[Defence]]. Every drink has a [[Mature ale|mature]] form which increases both the negative and positive boosts.
+
+There are four [[Fermenting Vat|fermenting vats]]. One is located in eastern [[Keldagrim]], on the {{FloorNumber|uk=1}} of the [[Laughing Miner Pub]]. Two other vats are located in [[Port Phasmatys]] underneath [[The Green Ghost]] pub and in the [[Moonrise Brewery and Winery]] on [[Aldarin]] island in [[Varlamore]]. Finally, one vat is added beneath the [[Burgh de Rott]] in the [[Myreque Hideout]] after completion of [[The Blood Moon Rises]].
+
+==Brewing process==
+===Ales===
+The main ingredients for ales are: 2 [[bucket of water]], 2 [[barley malt]], 1 [[ale yeast]], and optionally: 1 [[the stuff]].
+
+To complete a full run, you'll need 8 buckets of water, 8 barley malt, 4 ale yeast, all ingredients and optionally: 4 the stuff. 
+
+You will also need 32 beer glasses or 8 calquat kegs.
+{{Instructions
+|step1 = Use 2 [[bucket of water]] on the [[fermenting vat]]
+|step2 = Use 2 [[barley malt]] on the fermenting vat
+|step3 = ''Optional:'' Use 1 [[the stuff]] on the fermenting vat, increasing the chance to mature the ale from ~4.7% to 64% (the stuff will be consumed)
+|step4 = Use the ingredients specific to the brew type you want to make
+|step5 = Use 1 [[ale yeast]] on the fermenting vat
+|step6 = Wait for 3 x 640 minute cycles (with the stuff added, between 3 x 640 and 16 x 640 minutes)
+|step7 = Use the valve to drain the completed ale into the barrel
+|step8 = Use 8 [[beer glass]]es or 2 [[calquat keg]]s on the barrel full of the completed ale
+}}
+
+===Cider===
+The main ingredients for cider are: 4 buckets of [[apple mush]], 1 [[ale yeast]].
+
+To complete a full run, you'll need 16 buckets of apple mush and 4 ale yeast. 
+
+You will also need 32 beer glasses or 8 calquat kegs.
+{{Instructions
+|step1 = Use 4 buckets of [[apple mush]] on the [[fermenting vat]]
+|step2 = Use 1 [[ale yeast]] on the fermenting vat
+|step3 = Wait for 3 x 640 minute cycles
+|step6 = Use the valve to drain the completed ale into the barrel
+|step7 = Use 8 [[beer glass]]es or 2 [[calquat keg]]s on the barrel full of the completed cider
+}}
+
+===Ingredient notes===
+* Barley malt can be made by using [[barley]] on a [[range]].
+* Ale yeast can be purchased from either [[Blandebir]] or [[Lucrezia]] for {{NoCoins|25}} coins or [[Metarialus]] for 5 [[ectotoken]]s. You must have an empty pot in your inventory for them to give you ale yeast.
+* The stuff can only be purchased from [[Honest Jimmy]] with 50 [[pieces of eight]] from playing the [[Trouble Brewing]] [[minigame]].
+* Apple mush is made with an [[apple press]], there is one next to each fermenting vat. Four [[cooking apple]]s and a [[bucket]] are required.
+
+==Brewing mechanics==
+===Fermentation time===
+Brewing relies on the same farming cycles as hardwood trees, redwood trees, and anima{{CiteTwitter|author=Mod Ash|url=https://twitter.com/JagexAsh/status/1001900008910868481|date=30 March 2018|archiveurl=https://reldo.runescape.wiki/i/97584|archivedate=14 August 2020|quote=Yes, for any patch that used the farming timer - which I think is every patch except My Arm's one where he grows the goutweed during the quest since that becomes grown only when you kill the bird. It affects brewing too.}} - despite this, the [[Kronos plant]] has no effect on fermenting.{{CiteTwitter|author=Mod Ash|url=https://x.com/JagexAsh/status/1440345193262190597|date=21 September 2021|archiveurl=https://reldo.runescape.wiki/i/97078|archivedate=8 May 2023|quote=While it's part of the farming growth cycle as you say, it is not affected by Kronos.}} There are three stages that each brew must go through in order to complete, advancing to the next stage at the next '''growth tick'''.{{CiteNews|author=The Old School Team|url=https://secure.runescape.com/m=news/farming-timer-rework--skilling-qol?oldschool=1|title=Farming Timer Rework & Skilling QoL|notes=A growth tick is similar to clocks that tick every 5, 10, 20, 40 minutes and so on. This is expanded upon in [[Farming#Mechanics|Farming Mechanics]]|newsdate=15 February 2018|archiveurl=https://reldo.runescape.wiki/i/24046031|archivedate=28 May 2020}} Brewing ticks '''only''' occur every 640 minutes. However, there is an offset for farming ticks that is '''different for each player''' and persists through logins.{{CiteTwitter|author=Mod Ash|url=https://twitter.com/JagexAsh/status/1112039756764983296|date=30 March 2019|archiveurl=https://reldo.runescape.wiki/i/104420|archivedate=28 May 2020|quote=It persists through logins, and does not re-randomise.}} To determine this offset, note the time when a hardwood, redwood, or anima patch grows one stage, or when a brew completes and compare with the closest time on the table below. Apply the time difference to every time in the table. For example, if a brew completes at 10:18 AM on Day 1, subtract 22 minutes from each time listed.
+
+{|class="wikitable"
+!Cycle length!!Main crops!!Base growth times(GMT)
+|-
+|640 minutes
+|Hardwood, Redwood, Anima, Brews
+|Day 1: 12:00 AM, 10:40 AM, 9:20 PM<br/>Day 2: 8:00 AM, 6:40 PM<br/>Day 3: 5:20 AM, 4:00 PM<br/>Day 4: 2:40 AM, 1:20 PM
+|}
+In the table above, '''{{#time: l j F Y}}''' is '''Day {{#expr:floor({{#time:U}} / 86400) mod 4 + 1}}'''. (Note: This is usually today, but does not always update immediately when the date changes. Refresh the page to force it to update.) 
+The next stage will occur in approximately '''{{#expr:floor((640-floor(({{#time:U}} mod 38400) / 60)) / 60)}} hours and {{#expr:(640-floor(({{#time:U}} mod 38400) / 60)) mod 60}} minutes''' {{Purge|(refresh)|hover=The timer uses the clock from the site cache. Click to refresh it for a more accurate time.}}. When (after refreshing) this timer indicates 10 hours and 40 minutes, this signifies a [[Farming#Growth timing|Farming tick]] just occurred (due to the farming tick varying between accounts, it is recommended to wait another 15 minutes).
+
+The first stage begins immediately after adding [[ale yeast]]. The second stage will occur on the next growth tick where it is possible for the still fermenting brew to become mature. The final stage has three possible outcomes: a completed normal [[ale]], a [[mature ale]], or a bad ale. Bad ales are green and useless, and must be drained from the vat and then the barrel.
+
+Standard times to complete when not using [[the stuff]], is at minimum 1,281 minutes, about 21 hours and 20 minutes, or 1 minute past 3 growth ticks. At maximum it will be 1,920 minutes or 32 hours, which is the full 3 growth cycles. This depends on when you start the fermentation process during the current cycle. When using the stuff, the standard times to complete is at minimum 1,281 minutes, about 21 hours and 20 minutes, or 1 minute past 3 growth ticks. At maximum it is 10,240 minutes or 1 week.
+
+===Brewing outcomes===
+There are three possible outcomes when brewing a batch of ale: the mixture can either go bad, ferment into a regular batch of ale, or ferment into a batch of matured ale. The chances of a vat of ale maturing are dependent on whether players add in "the stuff" or not; the chances of ale maturing naturally is 5%, whilst adding "the stuff" increases this chance to 64%.{{CiteTwitter|author=Mod Ash|url=https://twitter.com/JagexAsh/status/994867369460813824|date=11 May 2018|archiveurl=https://reldo.runescape.wiki/i/99689|archivedate=27 May 2020|quote=The code looks like it takes it from 5% to 64%.}} The odds of the ale going bad will always be 12.5%, regardless of whether "the stuff" has been added or not. Lastly, the player's Cooking level ''should'' influence the outcome of the brewing process, but player testing shows otherwise.{{CiteTwitter|author=Mod Ash|url=https://twitter.com/JagexAsh/status/994867369460813824|date=30 March 2020|archiveurl=https://reldo.runescape.wiki/i/99689|archivedate=27 May 2020|quote="is the 64% like the capped chance or does having higher cooking increase the chance above 64%?" Mod Ash:"That'd be what it goes up to. Boosts over 99 would not tend to work for this kind of skill."}}
+
+Mature ales provide stronger effects and heal more, and using "the stuff" is highly recommended if attempting to brew mature ales. It must be added right after the barley malt is added, as it is '''not''' possible to put it in afterwards. In addition, "the stuff" '''cannot''' be added to a vat of cider, and so matured cider must always be brewed naturally.
+
+When a batch of ale is complete, using "turn valve" will automatically transfer the finished ale to the barrel. The examine text will say "The vat is filled with [beer name]" when the brewing process is complete. If you attempt to turn the valve before the brewing is complete the contents of the vat will be emptied and '''lost'''.
+
+====Without "the stuff"====
+When no "stuff" is added to the mixture, players can expect the following rates:
+{| class="wikitable align-center-1 align-right-3"
+!colspan=2 |Outcome
+!Chance
+|-
+|{{plinkp|Mature ale|pic=Asgarnian ale(m)}}
+|Mature ale
+|6/128
+|-
+|{{plinkp|Ale|pic=Asgarnian ale}}
+|Regular ale
+|106/128
+|-
+|[[File:Rotten food.png|link=]]
+|Bad ale
+|16/128
+|}
+
+====With "the stuff"====
+When "the stuff" is added to the mixture, the odds are adjusted to the following:
+{| class="wikitable align-center-1 align-right-3"
+!colspan=2 |Outcome
+!Chance
+|-
+|{{plinkp|Mature ale|pic=Asgarnian ale(m)}}
+|Mature ale
+|82/128
+|-
+|{{plinkp|Ale|pic=Asgarnian ale}}
+|Regular ale
+|30/128
+|-
+|[[File:Rotten food.png|link=]]
+|Bad ale
+|16/128
+|}
+
+==Types of ale==
+All brews must be collected from the barrel with 8 [[beer glass]]es or 2 [[calquat keg]]s.
+
+{|class="wikitable sortable"
+!rowspan=2 colspan=2|Ale
+!rowspan=2 colspan=2|Kegged Ale
+!colspan=2|{{SCP|Cooking}}
+!rowspan=2|Boosts
+!rowspan=2|Heals
+!rowspan=2|Deboosts
+!rowspan=2 colspan=2|Main ingredient
+!colspan=2|Grand Exchange price
+!rowspan=2|Notes
+|-
+!Level
+!Experience
+!8× Glass
+!2× Keg
+|-
+|{{plinkt|Cider}}
+|{{plinkt|Cider (keg)}}
+|rowspan=2|14
+|rowspan=2|182
+|{{SCP|Farming|+1}}
+|{{SCP|Hitpoints|1}}
+|{{SCP|Attack}}{{SCP|Strength|2&ndash;3}}<br/>2&nbsp;+&nbsp;floor(CurrentLevel&nbsp;*&nbsp;0.02)
+|{{plinkt|Apple mush|txt=4 × Apple mush|rowspan=2}}
+|{{Coins|{{GEP|Cider|8}}}}
+|{{Coins|{{GEP|Cider(4)|2}}}}{{Refn|These are infrequently traded, prices may be ''extremely'' inaccurate.|name=inaccurate|group=i}}
+|rowspan=2|Cider can be used to build a [[cider barrel]]. [[The stuff]] cannot be used when brewing ciders.
+|-
+|{{plinkt|Mature cider}}
+|{{plinkt|Cider(m) (keg)}}
+|{{SCP|Farming|+2}}
+|{{SCP|Hitpoints|2}}
+|{{SCP|Attack}}{{SCP|Strength|3&ndash;4}}<br/>3&nbsp;+&nbsp;floor(CurrentLevel&nbsp;*&nbsp;0.02)
+|{{Coins|{{GEP|Mature cider|8}}}}{{NamedRef|name=inaccurate|group=i}}
+|{{Coins|{{GEP|Cider(m4)|2}}}}{{NamedRef|name=inaccurate|group=i}}
+|-
+|{{plinkt|Dwarven stout}}
+|{{plinkt|Dwarven stout (keg)}}
+|rowspan=2|19
+|rowspan=2|215
+|{{SCP|Smithing}}{{SCP|Mining|+1}}
+|{{SCP|Hitpoints|1}}
+|{{SCP|Attack}}{{SCP|Defence}}{{SCP|Strength|2&ndash;5}}<br/>2&nbsp;+&nbsp;floor(CurrentLevel&nbsp;*&nbsp;0.04)
+|{{plinkt|Hammerstone hops|txt=4 × Hammerstone hops|rowspan=2}}
+|{{Coins|{{GEP|Dwarven stout|8}}}}
+|{{Coins|{{GEP|Dwarven stout(4)|2}}}}
+|rowspan=2|The only [[Smithing]] [[Temporary skill boost|boost]]s besides [[spicy stew]] and [[Kovac's grog|Kovac's Grog]].
+|-
+|{{plinkt|Dwarven stout(m)}}
+|{{plinkt|Dwarven stout(m) (keg)}}
+|{{SCP|Smithing}}{{SCP|Mining|+2}}
+|{{SCP|Hitpoints|2}}
+|{{SCP|Attack}}{{SCP|Defence}}{{SCP|Strength|3&ndash;6}}<br/>3&nbsp;+&nbsp;floor(CurrentLevel&nbsp;*&nbsp;0.04)
+|{{Coins|{{GEP|Dwarven stout(m)|8}}}}
+|{{Coins|{{GEP|Dwarven stout(m4)|2}}}}{{NamedRef|name=inaccurate|group=i}}
+|-
+|{{plinkt|Asgarnian ale}}
+|{{plinkt|Asgarnian ale (keg)}}
+|rowspan=2|24
+|rowspan=2|248
+|{{SCP|Strength|+2}}
+|{{SCP|Hitpoints|1}}
+|{{SCP|Attack|2&ndash;6}}<br/>2&nbsp;+&nbsp;floor(CurrentLevel&nbsp;*&nbsp;0.05)
+|{{plinkt|Asgarnian hops|txt=4 × Asgarnian hops|rowspan=2}}
+|{{Coins|{{GEP|Asgarnian ale|8}}}}
+|{{Coins|{{GEP|Asgarnian ale(4)|2}}}}{{NamedRef|name=inaccurate|group=i}}
+|rowspan=2|Asgarnian ale can be used to build an [[asgarnian ale (barrel)]].
+|-
+|{{plinkt|Asgarnian ale(m)}}
+|{{plinkt|Asgarnian ale(m) (keg)}}
+|{{SCP|Strength|+3}}
+|{{SCP|Hitpoints|2}}
+|{{SCP|Attack|3&ndash;7}}<br/>3&nbsp;+&nbsp;floor(CurrentLevel&nbsp;*&nbsp;0.05)
+|{{Coins|{{GEP|Asgarnian ale(m)|8}}}}{{NamedRef|name=inaccurate|group=i}}
+|{{Coins|{{GEP|Asgarnian ale(m4)|2}}}}{{NamedRef|name=inaccurate|group=i}}
+|-
+|{{plinkt|Greenman's ale}}
+|{{plinkt|Greenmans ale (keg)}}
+|rowspan=2|29
+|rowspan=2|281
+|{{SCP|Herblore|+1}}
+|{{SCP|Hitpoints|1}}
+|{{SCP|Attack}}{{SCP|Defence}}{{SCP|Strength|2&ndash;5}}<br/>2&nbsp;+&nbsp;floor(CurrentLevel&nbsp;*&nbsp;0.04)
+|{{plinkt|Harralander|txt=4 × Harralander|rowspan=2}}
+|{{Coins|{{GEP|Greenman's ale|8}}}}
+|{{Coins|{{GEP|Greenmans ale(4)|2}}}}{{NamedRef|name=inaccurate|group=i}}
+|Greenman's ale can be used to build a [[greenman's ale (barrel)]].
+|-
+|{{plinkt|Greenman's ale(m)}}
+|{{plinkt|Greenmans ale(m) (keg)}}
+|{{SCP|Herblore|+2}}
+|{{SCP|Hitpoints|2}}
+|{{SCP|Attack}}{{SCP|Defence}}{{SCP|Strength|3&ndash;6}}<br/>3&nbsp;+&nbsp;floor(CurrentLevel&nbsp;*&nbsp;0.04)
+|{{Coins|{{GEP|Greenman's ale(m)|8}}}}{{NamedRef|name=inaccurate|group=i}}
+|{{Coins|{{GEP|Greenmans ale(m4)|2}}}}{{NamedRef|name=inaccurate|group=i}}
+|Greenman's ale(m) is required for a [[Falo the Bard]] [[Clue scroll (master)|master clue]].
+|-
+|{{plinkt|Wizard's mind bomb}}
+|{{plinkt|Mind bomb (keg)}}
+|rowspan=2|34
+|rowspan=2|314
+|{{SCP|Magic|+2&ndash;3}}<br/>2&nbsp;+&nbsp;floor(CurrentLevel&nbsp;*&nbsp;0.02)
+|{{SCP|Hitpoints|1}}
+|{{SCP|Attack}}{{SCP|Defence}}{{SCP|Strength|1&ndash;5}}<br/>1&nbsp;+&nbsp;floor(CurrentLevel&nbsp;*&nbsp;0.05)
+|{{plinkt|Yanillian hops|txt=4 × Yanillian hops|rowspan=2}}
+|{{Coins|{{GEP|Wizard's mind bomb|8}}}}
+|{{Coins|{{GEP|Mind bomb(4)|2}}}}{{NamedRef|name=inaccurate|group=i}}
+|{{NA|rowspan=2}}
+|-
+|{{plinkt|Mature wmb}}
+|{{plinkt|Mind bomb(m) (keg)}}
+|{{SCP|Magic|+3&ndash;4}}<br/>3&nbsp;+&nbsp;floor(CurrentLevel&nbsp;*&nbsp;0.02)
+|{{SCP|Hitpoints|2}}
+|{{SCP|Attack}}{{SCP|Defence}}{{SCP|Strength|2&ndash;6}}<br/>2&nbsp;+&nbsp;floor(CurrentLevel&nbsp;*&nbsp;0.05)
+|{{Coins|{{GEP|Mature wmb|8}}}}{{NamedRef|name=inaccurate|group=i}}
+|{{Coins|{{GEP|Mind bomb(m4)|2}}}}{{NamedRef|name=inaccurate|group=i}}
+|-
+|{{plinkt|Dragon bitter}}
+|{{plinkt|Dragon bitter (keg)}}
+|rowspan=2|39
+|rowspan=2|347
+|{{SCP|Strength|+2}}
+|{{SCP|Hitpoints|1}}
+|{{SCP|Attack|2&ndash;6}}<br/>2&nbsp;+&nbsp;floor(CurrentLevel&nbsp;*&nbsp;0.05)
+|{{plinkt|Krandorian hops|txt=4 × Krandorian hops|rowspan=2}}
+|{{Coins|{{GEP|Dragon bitter|8}}}}
+|{{Coins|{{GEP|Dragon bitter(4)|2}}}}{{NamedRef|name=inaccurate|group=i}}
+|rowspan=2|Dragon bitter can be used to build a [[dragon bitter (barrel)]].
+|-
+|{{plinkt|Dragon bitter(m)}}
+|{{plinkt|Dragon bitter(m) (keg)}}
+|{{SCP|Strength|+3}}
+|{{SCP|Hitpoints|2}}
+|{{SCP|Attack|2&ndash;6}}<br/>2&nbsp;+&nbsp;floor(CurrentLevel&nbsp;*&nbsp;0.05)
+|{{Coins|{{GEP|Dragon bitter(m)|8}}}}{{NamedRef|name=inaccurate|group=i}}
+|{{Coins|{{GEP|Dragon bitter(m4)|2}}}}{{NamedRef|name=inaccurate|group=i}}
+|-
+|{{plinkt|Moonlight mead}}
+|{{plinkt|Moonlight mead (keg)}}
+|rowspan=2|44
+|rowspan=2|380
+|{{NA|rowspan=2}}
+|{{SCP|Hitpoints|4}}
+|{{NA|rowspan=2}}
+|{{plinkt|Mushroom|txt=4 × Mushroom|rowspan=2}}
+|{{Coins|{{GEP|Moonlight mead|8}}}}{{NamedRef|name=inaccurate|group=i}}
+|{{Coins|{{GEP|Moonlight mead(4)|2}}}}
+|rowspan=2|A [[Moonlight_mead(m)_(keg)|keg of mature moonlight mead]] heals a total of 24 [[Hitpoints]], one of the densest healing [[food]]s.
+|-
+|{{plinkt|Moonlight mead(m)}}
+|{{plinkt|Moonlight mead(m) (keg)}}
+|{{SCP|Hitpoints|6}}
+|{{Coins|{{GEP|Moonlight mead(m)|8}}}}{{NamedRef|name=inaccurate|group=i}}
+|{{Coins|{{GEP|Moonlight mead(m4)|2}}}}{{NamedRef|name=inaccurate|group=i}}
+|-
+|{{plinkt|Axeman's folly}}
+|{{plinkt|Axeman's folly (keg)}}
+|rowspan=2|49
+|rowspan=2|413
+|{{SCP|Woodcutting|+1}}
+|{{SCP|Hitpoints|1}}
+|{{SCP|Attack}}{{SCP|Strength|2&ndash;3}}<br/>2&nbsp;+&nbsp;floor(CurrentLevel&nbsp;*&nbsp;0.02)
+|{{plinkt|Oak roots|txt=1 × Oak roots|rowspan=2}}
+|{{Coins|{{GEP|Axeman's folly|8}}}}
+|{{Coins|{{GEP|Axeman's folly(4)|2}}}}{{NamedRef|name=inaccurate|group=i}}
+|{{NA|rowspan=2}}
+|-
+|{{plinkt|Axeman's folly(m)}}
+|{{plinkt|Axeman's folly(m) (keg)}}
+|{{SCP|Woodcutting|+2}}
+|{{SCP|Hitpoints|2}}
+|{{SCP|Attack}}{{SCP|Strength|3&ndash;4}}<br/>3&nbsp;+&nbsp;floor(CurrentLevel&nbsp;*&nbsp;0.02)
+|{{Coins|{{GEP|Axeman's folly(m)|8}}}}
+|{{Coins|{{GEP|Axeman's folly(m4)|2}}}}{{NamedRef|name=inaccurate|group=i}}
+|-
+|{{plinkt|Chef's delight}}
+|{{plinkt|Chef's delight (keg)}}
+|rowspan=2|54
+|rowspan=2|446
+|{{SCP|Cooking|+1&ndash;5}}<br/>1&nbsp;+&nbsp;floor(CurrentLevel&nbsp;*&nbsp;0.05)
+|{{SCP|Hitpoints|1}}
+|{{SCP|Attack}}{{SCP|Strength|3&ndash;6}}<br/>2&nbsp;+&nbsp;floor(CurrentLevel&nbsp;*&nbsp;0.05)
+|{{plinkt|Chocolate dust|txt=4 × Chocolate dust|rowspan=2}}
+|{{Coins|{{GEP|Chef's delight|8}}}}
+|{{Coins|{{GEP|Chef's delight(4)|2}}}}
+|rowspan=2|Chef's delight can be used to build a [[Chef's delight (barrel)]].
+|-
+|{{plinkt|Chef's delight(m)}}
+|{{plinkt|Chef's delight(m) (keg)}}
+|{{SCP|Cooking|+2&ndash;6}}<br/>2&nbsp;+&nbsp;floor(CurrentLevel&nbsp;*&nbsp;0.05)
+|{{SCP|Hitpoints|2}}
+|{{SCP|Attack}}{{SCP|Strength|4&ndash;7}}<br/>3&nbsp;+&nbsp;floor(CurrentLevel&nbsp;*&nbsp;0.05)
+|{{Coins|{{GEP|Chef's delight(m)|8}}}}
+|{{Coins|{{GEP|Chef's delight(m4)|2}}}}{{NamedRef|name=inaccurate|group=i}}
+|-
+|{{plinkt|Slayer's respite}}
+|{{plinkt|Slayer's respite (keg)}}
+|rowspan=2|59
+|rowspan=2|479
+|{{SCP|Slayer|+2}}
+|{{SCP|Hitpoints|1}}
+|{{SCP|Attack}}{{SCP|Strength|2&ndash;3}}<br/>2&nbsp;+&nbsp;floor(CurrentLevel&nbsp;*&nbsp;0.02)
+|{{plinkt|Wildblood hops|txt=4 × Wildblood hops|rowspan=2}}
+|{{Coins|{{GEP|Slayer's respite|8}}}}
+|{{Coins|{{GEP|Slayer's respite(4)|2}}}}{{NamedRef|name=inaccurate|group=i}}
+|rowspan=2|Two of very few [[Slayer]] [[Temporary skill boost|boost]]s.
+|-
+|{{plinkt|Slayer's respite(m)}}
+|{{plinkt|Slayer's respite(m) (keg)}}
+|{{SCP|Slayer|+4}}
+|{{SCP|Hitpoints|2}}
+|{{SCP|Attack}}{{SCP|Strength|3&ndash;4}}<br/>3&nbsp;+&nbsp;floor(CurrentLevel&nbsp;*&nbsp;0.02)
+|{{Coins|{{GEP|Slayer's respite(m)|8}}}}
+|{{Coins|{{GEP|Slayer's respite(m4)|2}}}}{{NamedRef|name=inaccurate|group=i}}
+|}
+{{Reflist|group=i}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 30 June 2026
+|update = The Blood Moon Rises - Out Today!
+|change = Fourth brewing location added, located inside of the Burgh de Rott Myreque Hideout, underneath the pub. Only becomes available after the completion of [[The Blood Moon Rises]].
+}}
+{{Subject changes
+|date = 25 September 2024
+|update = Varlamore: The Rising Darkness is OUT NOW
+|change = Brewing location added to the Moonrise Brewery and Winery located on Aldarin.
+}}
+{{Subject changes
+|date = 24 July 2024
+|update = Deadman: Armageddon & While Guthix Sleeps Tweaks
+|change = The effects of "the stuff" are no longer removed upon entering the waiting area for the Trouble Brewing minigame while the vat is fermenting, or by logging in or out of the game while in the vicinity of the minigame area.
+}}
+{{Subject changes
+|date = 11 July 2005
+|update = Farming
+|change = Added to the game along with the Farming skill.
+}}
+{{Subject changes footer}}
+
+==References==
+{{Reflist}}
+
+{{Brewing}}
+{{Alcoholic beverages}}
+[[Category:Cooking]]

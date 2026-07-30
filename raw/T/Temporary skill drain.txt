@@ -1,0 +1,948 @@
+A '''temporary skill drain''' is an effect caused by [[item]]s, [[monster]]s, [[weapon]] and [[ammunition]] [[special attacks]] or passive abilities, or interactions with [[scenery]] or the environment, which temporarily lowers a player's level in one or more [[skills]]. This can be counter-acted with [[temporary skill boost]]s or [[stat restoration]].
+
+Skill drains on players can prevent them from performing specific actions if their level is underneath the requirement, particularly when attempting skilling activities. For example, a player grinding [[Musca mushroom]]s would get 6 [[musca powder]] at 80 and higher [[Herblore]]; however, if this was drained to 62, the player would get 4 powder per action. Likewise, if a player had 85 [[Mining]] but was drained 5 levels to 80, they would not be able to mine [[runite rocks]] until the stat is restored.
+
+Some skill drains stack; drinking multiple [[wine]]s will lower [[Attack]] by 2 for every one consumed, however some combat related special attacks and spells will only apply when the stat is at or above the unchanged level.
+
+Stats are restored at a rate of 1 per 60 seconds, reduced to 30 if the prayer [[Rapid Restore]] is active.
+
+When used on monsters, this is primarily to lower their combat stats, primarily [[Defence]], so they are easier to hit. This is generally done with an [[elder maul]], [[dragon warhammer]] or [[bandos godsword]]. A few weapons are able to drain multiple stats at once, such as [[Emberlight]] (all combat stats) or the [[Tonalztics of ralos]]/[[accursed sceptre]] (magic and defence). Outside of draining defence however, draining other combat stats has very little impact in most cases.
+
+Most monsters follow the same rules as players, with a few exceptions unique to them:
+
+*Some monsters are immune to stat drains.
+**These include [[Verzik Vitur]], the Awakened variants of [[the Forgotten Four]], contracted [[Yama]] fights, and [[Demonic Brutus]].
+*Some monsters restore stats at a faster rate than normal, and can restore/raise them during phase transitions.
+*Some monsters are able to adjust their stats as their health lowers.
+*Some monsters have a hard cap on stat drains; for example, a monster with a hard cap of 50 and a Defence level of 250 means that the lowest its Defence level could be is 200.
+
+On the tables below, CurrentLevel refers to the left-side number on the skills interface and StaticLevel refers to the right-side.
+
+==List of temporary skill draining effects==
+===Items===
+{|class="wikitable align-center-1"
+!colspan="2"|Item
+!Drain
+!Other effects
+|-
+|{{plinkt|Vodka}}
+|{{SCP|Attack|link=yes}} - floor(CurrentLevel * 0.02) - 3
+|{{SCP|Strength|link=yes}} 1 + floor(StaticLevel * 0.05)<br/>{{SCP|Hitpoints|link=yes}} 5
+|-
+|{{plinkt|Whisky}}
+|{{SCP|Attack|link=yes}} - floor(CurrentLevel * 0.02) - 3
+|{{SCP|Strength|link=yes}} 1 + floor(StaticLevel * 0.05)<br/>{{SCP|Hitpoints|link=yes}} 5
+|-
+|{{plinkt|Brandy}}
+|{{SCP|Attack|link=yes}} - floor(CurrentLevel * 0.02) - 3
+|{{SCP|Strength|link=yes}} 1 + floor(StaticLevel * 0.05)<br/>{{SCP|Hitpoints|link=yes}} 5
+|-
+|{{plinkt|Gin}}
+|{{SCP|Attack|link=yes}} - floor(CurrentLevel * 0.02) - 3
+|{{SCP|Strength|link=yes}} 1 + floor(StaticLevel * 0.05)<br/>{{SCP|Hitpoints|link=yes}} 5
+|-
+|{{plinkt|Short green guy}}
+|{{SCP|Attack|link=yes}} - floor(CurrentLevel * 0.02) - 3
+|{{SCP|Strength|link=yes}} 1 + floor(StaticLevel * 0.05)<br/>{{SCP|Hitpoints|link=yes}} 5
+|-
+|{{plinkt|Premade sgg}}
+|{{SCP|Attack|link=yes}} - floor(CurrentLevel * 0.02) - 3
+|{{SCP|Strength|link=yes}} 1 + floor(StaticLevel * 0.05)<br/>{{SCP|Hitpoints|link=yes}} 5
+|- 
+|{{plinkt|Blurberry special}}
+|{{SCP|Attack|link=yes}} - floor(CurrentLevel * 0.02) - 3
+|{{SCP|Hitpoints|link=yes}} 7<br/>{{SCP|Strength|link=yes}} 2 + floor(StaticLevel * 0.05)
+|- 
+|{{plinkt|Premade blurb' sp.}}
+|{{SCP|Attack|link=yes}} - floor(CurrentLevel * 0.02) - 3
+|{{SCP|Hitpoints|link=yes}} 7<br/>{{SCP|Strength|link=yes}} 2 + floor(StaticLevel * 0.05)
+|-
+|{{plinkt|Drunk dragon}}
+|{{SCP|Attack|link=yes}} - floor(CurrentLevel * 0.02) - 3
+|{{SCP|Hitpoints|link=yes}} 5<br/>{{SCP|Strength|link=yes}} 2 + floor(StaticLevel * 0.05)
+|-
+|{{plinkt|Premade dr' dragon}}
+|{{SCP|Attack|link=yes}} - floor(CurrentLevel * 0.02) - 3
+|{{SCP|Hitpoints|link=yes}} 5<br/>{{SCP|Strength|link=yes}} 2 + floor(StaticLevel * 0.05)
+|-
+|{{plinkt|Choc saturday}}
+|{{SCP|Attack|link=yes}} - floor(CurrentLevel * 0.02) - 3
+|{{SCP|Hitpoints|link=yes}} 5<br/>{{SCP|Strength|link=yes}} 2 + floor(StaticLevel * 0.05)
+|-
+|{{plinkt|Premade choc s'dy}}
+|{{SCP|Attack|link=yes}} - floor(CurrentLevel * 0.02) - 3
+|{{SCP|Hitpoints|link=yes}} 5<br/>{{SCP|Strength|link=yes}} 2 + floor(StaticLevel * 0.05)
+|-
+|{{plinkt|Wizard blizzard}}
+|{{SCP|Attack|link=yes}} - floor(CurrentLevel * 0.02) - 3
+|{{SCP|Hitpoints|link=yes}} 5<br/>{{SCP|Strength|link=yes}} 1 + floor(StaticLevel * 0.06)
+|-
+|{{plinkt|Premade wiz blz'd}}
+|{{SCP|Attack|link=yes}} - floor(CurrentLevel * 0.02) - 3
+|{{SCP|Hitpoints|link=yes}} 5<br/>{{SCP|Strength|link=yes}} 1 + floor(StaticLevel * 0.06)
+|-
+|{{plinkt|Jug of wine}}
+|{{SCP|Attack|link=yes}} -2
+|{{SCP|Hitpoints|link=yes}} 11
+|-
+|{{plinkt|Saradomin brew}}
+|{{SCP|Attack|link=yes}} - (CurrentLevel * 0.1) - 2<br/>{{SCP|Magic|link=yes}} - (CurrentLevel * 0.1) - 2<br/>{{SCP|Ranged|link=yes}} - (CurrentLevel * 0.1) - 2<br/>{{SCP|Strength|link=yes}} - (CurrentLevel * 0.1) - 2
+|{{SCP|Hitpoints|link=yes}} 2 + (StaticLevel * 0.15)<br/>{{SCP|Defence|link=yes}} 2 + (StaticLevel * 0.2)
+|-
+|{{plinkt|Ancient brew}}
+|{{SCP|Attack|link=yes}} - 2 - (CurrentLevel * 0.1<br/>{{SCP|Defence|link=yes}} - 2 - (CurrentLevel * 0.1<br/>{{SCP|Strength|link=yes}} - 2 - (CurrentLevel * 0.1
+|{{SCP|Magic|link=yes}} 2 + (StaticLevel * 0.05)<br/>{{SCP|Prayer|link=yes}} 2 + (StaticLevel * 0.1)
+|-
+|{{plinkt|Ancient mix}}
+|{{SCP|Attack|link=yes}} - 2 - (CurrentLevel * 0.1<br/>{{SCP|Defence|link=yes}} - 2 - (CurrentLevel * 0.1<br/>{{SCP|Strength|link=yes}} - 2 - (CurrentLevel * 0.1
+|{{SCP|Magic|link=yes}} 2 + (StaticLevel * 0.05)<br/>{{SCP|Prayer|link=yes}} 2 + (StaticLevel * 0.1)<br/>{{SCP|Hitpoints|link=yes}} 6
+|-
+|{{plinkt|Asgarnian ale}}
+|{{SCP|Attack|link=yes}} - floor(CurrentLevel * 0.05) - 2
+|{{SCP|Hitpoints|link=yes}} 1<br/>{{SCP|Strength|link=yes}} 2
+|-
+|{{plinkt|Asgarnian ale(m)}}
+|{{SCP|Attack|link=yes}} - floor(CurrentLevel * 0.05) - 3
+|{{SCP|Hitpoints|link=yes}} 1<br/>{{SCP|Strength|link=yes}} 3
+|-
+|{{plinkt|Axeman's folly}}
+|{{SCP|Attack|link=yes}} - floor(CurrentLevel * 0.02) - 2<br/>{{SCP|Strength|link=yes}} - floor(CurrentLevel * 0.02) - 2
+|{{SCP|Woodcutting|link=yes}} 1<br/>{{SCP|Hitpoints|link=yes}} 1
+|-
+|{{plinkt|Axeman's folly(m)}}
+|{{SCP|Attack|link=yes}} - floor(CurrentLevel * 0.02) - 3<br/>{{SCP|Strength|link=yes}} - floor(CurrentLevel * 0.02) - 3
+|{{SCP|Woodcutting|link=yes}} 2<br/>{{SCP|Hitpoints|link=yes}} 2
+|-
+|{{plinkt|Bandit's brew}}
+|{{SCP|Defence|link=yes}} - floor(Currentlevel * 0.06) - 3<br/>{{SCP|Strength|link=yes}} - floor(Currentlevel * 0.06) - 3
+|{{SCP|Attack|link=yes}} 1<br/>{{SCP|Hitpoints|link=yes}} 1<br/>{{SCP|Thieving|link=yes}} 1
+|-
+|{{plinkt|Beer}}
+|{{SCP|Attack|link=yes}} - floor(Currentlevel * 0.06) - 1
+|{{SCP|Hitpoints|link=yes}} 1<br/>{{SCP|Strength|link=yes}} 1 + floor(StaticLevel * 0.02)
+|-
+|{{plinkt|Chef's delight}}
+|{{SCP|Attack|link=yes}} - floor(CurrentLevel * 0.05) - 2<br/>{{SCP|Strength|link=yes}} - floor(CurrentLevel * 0.05) - 2
+|{{SCP|Cooking|link=yes}} 1 + floor(StaticLevel * 0.05)<br/>{{SCP|Hitpoints|link=yes}} 1
+|-
+|{{plinkt|Chef's delight(m)}}
+|{{SCP|Attack|link=yes}} - floor(CurrentLevel * 0.05) - 3<br/>{{SCP|Strength|link=yes}} - floor(CurrentLevel * 0.05) - 3
+|{{SCP|Cooking|link=yes}} 2 + floor(StaticLevel * 0.05)<br/>{{SCP|Hitpoints|link=yes}} 2
+|-
+|{{plinkt|Cider}}
+|{{SCP|Attack|link=yes}} - floor(CurrentLevel * 0.02) - 2<br/>{{SCP|Strength|link=yes}} - floor(CurrentLevel * 0.02) - 2
+|{{SCP|Farming|link=yes}} 1<br/>{{SCP|Hitpoints|link=yes}} 1
+|-
+|{{plinkt|Mature cider}}
+|{{SCP|Attack|link=yes}} - floor(CurrentLevel * 0.02) - 3<br/>{{SCP|Strength|link=yes}} - floor(CurrentLevel * 0.02) - 3
+|{{SCP|Farming|link=yes}} 2<br/>{{SCP|Hitpoints|link=yes}} 2
+|-
+|{{plinkt|Cider (Player-owned house)}}
+|{{SCP|Attack|link=yes}} - floor(CurrentLevel * 0.02) - 2<br/>{{SCP|Strength|link=yes}} - floor(CurrentLevel * 0.02) - 2
+|{{SCP|Farming|link=yes}} 2<br/>{{SCP|Hitpoints|link=yes}} 1
+|-
+|{{plinkt|Dragon bitter}}
+|{{SCP|Attack|link=yes}} - floor(CurrentLevel * 0.05) - 2
+|{{SCP|Hitpoints|link=yes}} 1<br/>{{SCP|Strength|link=yes}} 2 
+|-
+|{{plinkt|Dragon bitter(m)}}<!--test on <50 strength account-->
+|{{SCP|Attack|link=yes}} - floor(CurrentLevel * 0.05) - 2
+|{{SCP|Hitpoints|link=yes}} 2<br/>{{SCP|Strength|link=yes}} 3
+|-
+|{{plinkt|Dragon bitter (keg)}}
+|{{SCP|Attack|link=yes}} - 1
+|{{SCP|Hitpoints|link=yes}} 1<br/>{{SCP|Strength|link=yes}} 2 
+|-
+|{{plinkt|Dragon bitter(m) (keg)}}
+|{{SCP|Attack|link=yes}} - 2
+|{{SCP|Hitpoints|link=yes}} 1<br/>{{SCP|Strength|link=yes}} 2
+|-
+|{{plinkt|Dwarven stout}}
+|{{SCP|Attack|link=yes}} - floor(CurrentLevel * 0.04) - 2<br/>{{SCP|Defence|link=yes}} - floor(CurrentLevel * 0.04) - 2<br/>{{SCP|Strength|link=yes}} - floor(CurrentLevel * 0.04) - 2
+|{{SCP|Hitpoints|link=yes}} 1<br/>{{SCP|Mining|link=yes}} 1<br/>{{SCP|Smithing|link=yes}} 1
+|-
+|{{plinkt|Dwarven stout(m)}}
+|{{SCP|Attack|link=yes}} - floor(CurrentLevel * 0.04) - 3<br/>{{SCP|Defence|link=yes}} - floor(CurrentLevel * 0.04) - 3<br/>{{SCP|Strength|link=yes}} - floor(CurrentLevel * 0.04) - 3
+|{{SCP|Hitpoints|link=yes}} 2<br/>{{SCP|Mining|link=yes}} 2<br/>{{SCP|Smithing|link=yes}} 2
+|-
+|{{plinkt|Greenman's ale}}
+|{{SCP|Attack|link=yes}} - floor(CurrentLevel * 0.04) - 2<br/>{{SCP|Defence|link=yes}} - floor(CurrentLevel * 0.04) - 2<br/>{{SCP|Strength|link=yes}} - floor(CurrentLevel * 0.04) - 2
+|{{SCP|Herblore|link=yes}} 1<br/>{{SCP|Hitpoints|link=yes}} 1
+|-
+|{{plinkt|Greenman's ale(m)}}
+|{{SCP|Attack|link=yes}} - floor(CurrentLevel * 0.04) - 3<br/>{{SCP|Defence|link=yes}} - floor(CurrentLevel * 0.04) - 3<br/>{{SCP|Strength|link=yes}} - floor(CurrentLevel * 0.04) - 3
+|{{SCP|Hitpoints|link=yes}} 2<br/>{{SCP|Herblore|link=yes}} 2
+|-
+|{{plinkt|Slayer's respite}}
+|{{SCP|Attack|link=yes}} - floor(CurrentLevel * 0.02) - 2<br/>{{SCP|Strength|link=yes}} - floor(CurrentLevel * 0.02) - 2
+|{{SCP|Hitpoints|link=yes}} 1<br/>{{SCP|Slayer|link=yes}} 2
+|-
+|{{plinkt|Slayer's respite(m)}}
+|{{SCP|Attack|link=yes}} - floor(CurrentLevel * 0.02) - 3<br/>{{SCP|Strength|link=yes}} - floor(CurrentLevel * 0.02) - 3
+|{{SCP|Hitpoints|link=yes}} 2<br/>{{SCP|Slayer|link=yes}} 4
+|-
+|{{plinkt|Wizard's mind bomb}}
+|{{SCP|Attack|link=yes}} - floor(CurrentLevel * 0.05) - 1<br/>{{SCP|Defence|link=yes}} - floor(CurrentLevel * 0.05) - 1<br/>{{SCP|Strength|link=yes}} - floor(CurrentLevel * 0.05) - 1
+|{{SCP|Hitpoints|link=yes}} 1<br/>{{SCP|Magic|link=yes}} 2 + floor(StaticLevel * 0.02)
+|-
+|{{plinkt|Mature wmb}}
+|{{SCP|Attack|link=yes}} - floor(CurrentLevel * 0.05) - 2<br/>{{SCP|Defence|link=yes}} - floor(CurrentLevel * 0.05) - 2<br/>{{SCP|Strength|link=yes}} - floor(CurrentLevel * 0.05) - 2
+|{{SCP|Hitpoints|link=yes}} 2<br/>{{SCP|Magic|link=yes}} 3 + floor(StaticLevel * 0.02)
+|-
+|{{plinkt|Grog}}
+|{{SCP|Attack|link=yes}} - floor(CurrentLevel * 0.05) - 3
+|{{SCP|Hitpoints|link=yes}} 3<br/>{{SCP|Strength|link=yes}} 1 + floor(StaticLevel * 0.04)
+|-
+|{{plinkt|Beer tankard}}
+|{{SCP|Attack|link=yes}} - floor(CurrentLevel * 0.1) - 2
+|{{SCP|Hitpoints|link=yes}} 4<br/>{{SCP|Strength|link=yes}} 2 + floor(StaticLevel * 0.04)
+|-
+|{{plinkt|Keg of beer}}
+|{{SCP|Attack|link=yes}} - floor(CurrentLevel * 0.5) - 4
+|{{SCP|Hitpoints|link=yes}} 15<br/>{{SCP|Strength|link=yes}} 2 + floor(StaticLevel * 0.1)
+|-
+|{{plinkt|Braindeath 'rum'}}<!--test strength on <50 account-->
+|{{SCP|Agility|link=yes}} - (CurrentLevel * 0.09) - 3<br/>{{SCP|Attack|link=yes}} - (CurrentLevel * 0.06) - 1<br/>{{SCP|Defence|link=yes}} - (CurrentLevel * 0.08) - 2<br/>{{SCP|Herblore|link=yes}} - (CurrentLevel * 0.06) - 1<br/>{{SCP|Magic|link=yes}} - (CurrentLevel * 0.05) - 1<br/>{{SCP|Ranged|link=yes}} - (CurrentLevel * 0.06) - 1<br/>{{SCP|Prayer|link=yes}} - (CurrentLevel * 0.06) - 1
+|{{SCP|Hitpoints|link=yes}} 14<br/>{{SCP|Strength|link=yes}} +3<br/>{{SCP|Mining|link=yes}} +1 
+|-
+|{{plinkt|Karamjan rum}}
+|{{SCP|Attack|link=yes}} - (CurrentLevel * 0.02) - 3
+|{{SCP|Hitpoints|link=yes}} +5<br/>{{SCP|Strength|link=yes}} 1 + floor(StaticLevel * 0.05)
+|-
+|{{plinkt|Half full wine jug}}
+|{{SCP|Attack|link=yes}} -2
+|{{SCP|Hitpoints|link=yes}} 7
+|-
+|{{plinkt|Bottle of wine}}
+|{{SCP|Attack|link=yes}} -3
+|{{SCP|Hitpoints|link=yes}} +14
+|-
+|{{plinkt|Zamorak brew}}
+|{{SCP|Defence|link=yes}} - floor(CurrentLevel * 0.1) - 2<br/>{{SCP|Hitpoints|link=yes}} - floor(CurrentLevel * 0.12)
+|{{SCP|Attack|link=yes}} 2 + floor(StaticLevel * 0.2)<br/>{{SCP|Strength|link=yes}} 2 + floor(StaticLevel * 0.12)<br/>{{SCP|Prayer|link=yes}} floor(StaticLevel * 0.1)
+|-
+|{{plinkt|Zamorak mix}}
+|{{SCP|Defence|link=yes}} - floor(CurrentLevel * 0.1) - 2<br/>{{SCP|Hitpoints|link=yes}} - floor(CurrentLevel * 0.12)
+|{{SCP|Attack|link=yes}} 2 + floor(StaticLevel * 0.2)<br/>{{SCP|Hitpoints|link=yes}} 6<br/>{{SCP|Strength|link=yes}} 2 + floor(StaticLevel * 0.12)<br/>{{SCP|Prayer|link=yes}} floor(StaticLevel * 0.1)
+|-
+|{{plinkt|Bloody bracer}}
+|{{SCP|Prayer|link=yes}} - (CurrentLevel * 0.04) - 2
+|{{SCP|Hitpoints|link=yes}} +2
+|-
+|{{plinkt|Blood pint}}
+|{{SCP|Magic|link=yes}} - floor(CurrentLevel * 0.04) - 2<br/>{{SCP|Prayer|link=yes}} - floor(CurrentLevel * 0.04) - 2
+|{{SCP|Attack|link=yes}} 2 + floor(StaticLevel * 0.04)<br/>{{SCP|Strength|link=yes}} 2 + floor(StaticLevel * 0.04)
+|-
+|{{plinkt|Elven dawn}}
+|{{SCP|Strength|link=yes}} -1
+|{{SCP|Hitpoints|link=yes}} +1<br/>{{SCP|Agility|link=yes}} +1
+|-
+|{{plinkt|Lizardkicker}}
+|{{SCP|Magic|link=yes}} - floor(CurrentLevel * 0.04) - 2<br/>{{SCP|Strength|link=yes}} - floor(CurrentLevel * 0.04) - 2
+|{{SCP|Ranged|link=yes}} +4
+|-
+|{{plinkt|Trapper's tipple}}
+|{{SCP|Attack|link=yes}} -2<br/>{{SCP|Strength|link=yes}} - 1
+|{{SCP|Hunter|link=yes}} +2<br/>{{SCP|Hitpoints|link=yes}} 1
+|-
+|{{plinkt|Sunbeam ale}}
+|{{SCP|Attack|link=yes}} - floor(CurrentLevel * 0.05) - 1
+|{{SCP|Agility|link=yes}} +1<br/>{{SCP|Strength|link=yes}} +1<br/>{{SCP|Hitpoints|link=yes}} 1
+|-
+|{{plinkt|Steamforge brew}}
+|{{SCP|Attack|link=yes}} - floor(CurrentLevel * 0.05) - 2<br/>{{SCP|Defence|link=yes}} - floor(CurrentLevel * 0.05) - 2
+|{{SCP|Magic|link=yes}} +1<br/>{{SCP|Mining|link=yes}} +1<br/>{{SCP|Hitpoints|link=yes}} 1
+|-
+|{{plinkt|Sun-shine}}
+|{{SCP|Attack|link=yes}} - floor(CurrentLevel * 0.02) - 3
+|{{SCP|Strength|link=yes}} floor(Level * 0.05) + 1<br/>{{SCP|Hitpoints|link=yes}} 5
+|-
+|{{plinkt|Blackbird red}}
+|{{SCP|Attack|link=yes}} -5<br/>{{SCP|Slayer|link=yes}} -1
+|{{SCP|Hunter|link=yes}} +1<br/>{{SCP|Hitpoints|link=yes}} +16
+|-
+|{{plinkt|Chilhuac red}}
+|{{SCP|Attack|link=yes}} -5<br/>{{SCP|Cooking|link=yes}} -1
+|{{SCP|Firemaking|link=yes}} +1<br/>{{SCP|Hitpoints|link=yes}} +16
+|-
+|{{plinkt|Eclipse red}}
+|{{SCP|Attack|link=yes}} -5<br/>{{SCP|Fletching|link=yes}} -1
+|{{SCP|Woodcutting|link=yes}} +1<br/>{{SCP|Hitpoints|link=yes}} +16
+|-
+|{{plinkt|Ixcoztic white}}
+|{{SCP|Attack|link=yes}} -5<br/>{{SCP|Herblore|link=yes}} -1
+|{{SCP|Farming|link=yes}} +1<br/>{{SCP|Hitpoints|link=yes}} +16
+|-
+|{{plinkt|Metztonalli white}}
+|{{SCP|Attack|link=yes}} -5<br/>{{SCP|Firemaking|link=yes}} -1
+|{{SCP|Runecraft|link=yes}} +1<br/>{{SCP|Hitpoints|link=yes}} +16
+|-
+|{{plinkt|Tonameyo white}}
+|{{SCP|Attack|link=yes}} -5<br/>{{SCP|Thieving|link=yes}} -1
+|{{SCP|Prayer|link=yes}} points +1<br/>{{SCP|Hitpoints|link=yes}} +16
+|-
+|{{plinkt|Chichilihui rosé}}
+|{{SCP|Attack|link=yes}} -5<br/>{{SCP|Farming|link=yes}} -1
+|{{SCP|Herblore|link=yes}} +1<br/>{{SCP|Hitpoints|link=yes}} +16
+|-
+|{{plinkt|Imperial rosé}}
+|{{SCP|Attack|link=yes}} -5<br/>{{SCP|Agility|link=yes}} -1
+|{{SCP|Slayer|link=yes}} +1<br/>{{SCP|Hitpoints|link=yes}} +16
+|-
+|{{plinkt|Rum}}
+|{{SCP|Attack|link=yes}}  - floor(CurrentLevel * 0.02) - 3
+|{{SCP|Strength|link=yes}} +5<br/>{{SCP|Hitpoints|link=yes}} 5
+|-
+|{{plinkt|Moon-lite}}
+|{{SCP|Attack|link=yes}} - floor(CurrentLevel * 0.05) - 1
+|{{SCP|Strength|link=yes}} +5<br/>{{SCP|Hitpoints|link=yes}} 5
+|-
+|{{plinkt|Jangerberries}}
+|{{SCP|Defence|link=yes}} -1
+|{{SCP|Attack|link=yes}} +2<br/>{{SCP|Strength|link=yes}} +1<br/>{{SCP|Prayer|link=yes}} +1
+|-
+|{{plinkt|Xeric's aid (-)}}
+|{{SCP|Attack|link=yes}} - floor(CurrentLevel * 0.07) - 1<br/>{{SCP|Strength|link=yes}} - floor(CurrentLevel * 0.07) - 1<br/>{{SCP|Magic|link=yes}} - floor(CurrentLevel * 0.07) - 1<br/>{{SCP|Ranged|link=yes}} - floor(CurrentLevel * 0.07) - 1
+|{{SCP|Hitpoints|link=yes}} floor(CurrentLevel * 0.7) + 1<br/>{{SCP|Defence|link=yes}} floor(CurrentLevel * 0.14) + 1
+|-
+|{{plinkt|Xeric's aid}}
+|{{SCP|Attack|link=yes}} - floor(CurrentLevel * 0.09) - 2<br/>{{SCP|Strength|link=yes}} - floor(CurrentLevel * 0.09) - 2<br/>{{SCP|Magic|link=yes}} - floor(CurrentLevel * 0.09) - 2<br/>{{SCP|Ranged|link=yes}} - floor(CurrentLevel * 0.09) - 2
+|{{SCP|Hitpoints|link=yes}} floor(CurrentLevel * 0.12) + 2<br/>{{SCP|Defence|link=yes}} floor(CurrentLevel * 0.18) + 2
+|-
+|{{plinkt|Xeric's aid (+)}}
+|{{SCP|Attack|link=yes}} - floor(CurrentLevel * 0.1) - 4<br/>{{SCP|Strength|link=yes}} - floor(CurrentLevel * 0.1) - 4<br/>{{SCP|Magic|link=yes}} - floor(CurrentLevel * 0.1) - 4<br/>{{SCP|Ranged|link=yes}} - floor(CurrentLevel * 0.1) - 4
+|{{SCP|Hitpoints|link=yes}} floor(CurrentLevel * 0.15) + 5<br/>{{SCP|Defence|link=yes}} floor(CurrentLevel * 0.2) + 5
+|-
+|{{plinkt|Spicy stew}} (red)
+|{{SCP|Attack|link=yes}} -1&ndash;5<br/>{{SCP|Defence|link=yes}} -1&ndash;5<br/>{{SCP|Magic|link=yes}} -1&ndash;5<br/>{{SCP|Attack|link=yes}} -1&ndash;5<br/>{{SCP|Ranged|link=yes}} -1&ndash;5<br/>{{SCP|Strength|link=yes}} -1&ndash;5
+|{{SCP|Attack|link=yes}} +1&ndash;5<br/>{{SCP|Defence|link=yes}} +1&ndash;5<br/>{{SCP|Magic|link=yes}} -1&ndash;5<br/>{{SCP|Attack|link=yes}} +1&ndash;5<br/>{{SCP|Ranged|link=yes}} +1&ndash;5<br/>{{SCP|Strength|link=yes}} +1&ndash;5
+|-
+|{{plinkt|Spicy stew}} (orange)
+|{{SCP|Construction|link=yes}} -1&ndash;5<br/>{{SCP|Cooking|link=yes}} -1&ndash;5<br/>{{SCP|Crafting|link=yes}} -1&ndash;5<br/>{{SCP|Firemaking|link=yes}} -1&ndash;5<br/>{{SCP|Fletching|link=yes}} -1&ndash;5<br/>{{SCP|Runecraft|link=yes}} -1&ndash;5<br/>{{SCP|Smithing|link=yes}} -1&ndash;5
+|{{SCP|Construction|link=yes}} +1&ndash;5<br/>{{SCP|Cooking|link=yes}} +1&ndash;5<br/>{{SCP|Crafting|link=yes}} +1&ndash;5<br/>{{SCP|Firemaking|link=yes}} +1&ndash;5<br/>{{SCP|Fletching|link=yes}} +1&ndash;5<br/>{{SCP|Runecraft|link=yes}} +1&ndash;5<br/>{{SCP|Smithing|link=yes}} +1&ndash;5
+|-
+|{{plinkt|Spicy stew}} (yellow)
+|{{SCP|Agility|link=yes}} -1&ndash;5<br/>{{SCP|Hunter|link=yes}} -1&ndash;5<br/>{{SCP|Prayer|link=yes}} -1&ndash;5<br/>{{SCP|Slayer|link=yes}} -1&ndash;5<br/>{{SCP|Thieving|link=yes}} -1&ndash;5
+|{{SCP|Agility|link=yes}} +1&ndash;5<br/>{{SCP|Hunter|link=yes}} +1&ndash;5<br/>{{SCP|Prayer|link=yes}} +1&ndash;5<br/>{{SCP|Slayer|link=yes}} +1&ndash;5<br/>{{SCP|Thieving|link=yes}} +1&ndash;5
+|-
+|{{plinkt|Spicy stew}} (brown)
+|{{SCP|Farming|link=yes}} -1&ndash;5<br/>{{SCP|Fishing|link=yes}} -1&ndash;5<br/>{{SCP|Herblore|link=yes}} -1&ndash;5<br/>{{SCP|Mining|link=yes}} -1&ndash;5<br/>{{SCP|Woodcutting|link=yes}} -1&ndash;5
+|{{SCP|Farming|link=yes}} +1&ndash;5<br/>{{SCP|Fishing|link=yes}} +1&ndash;5<br/>{{SCP|Herblore|link=yes}} +1&ndash;5<br/>{{SCP|Mining|link=yes}} +1&ndash;5<br/>{{SCP|Woodcutting|link=yes}} +1&ndash;5
+|-
+|{{plinkt|Kebab}}
+|Chance to drain {{SCP||link=yes}} -3 or -4 in any skill
+Chance to drain all {{SCP|Attack}}{{SCP|Defence}}{{SCP|Strength}} [[Melee]] stats -3
+|Chance to restore {{SCP|Hitpoints|link=yes}}
+Chance to boost all {{SCP|Attack}}{{SCP|Defence}}{{SCP|Strength}} [[Melee]] stats +2
+|-
+|{{plinkt|Super kebab}}
+|1/32 chance for: {{SCP||link=yes}} -3 in any skill
+|5/8 chance for restoring {{SCP|Hitpoints|link=yes}} 3 + StaticLevel * 0.07
+|-
+|{{plinkt|Poison chalice}}
+|8/32 chance for: {{SCP|Attack}}{{SCP|Defence}}{{SCP|Strength|link=yes}} -1<br/>
+2/32 chance for {{SCP|Hitpoints|link=yes}} -5%<br/>
+1/32 chance for: {{SCP|Hitpoints|link=yes}} -50% {{SCP|Attack}}{{SCP|Defence}}{{SCP|Strength|link=yes}} -(1&ndash;3)
+|-
+|{{plinkt|Nectar}}
+|{{SCP|Attack|link=yes}} - floor(CurrentLevel * 0.05) - 5<br/>{{SCP|Defence|link=yes}} - floor(CurrentLevel * 0.05) - 5<br/>{{SCP|Magic|link=yes}} - floor(CurrentLevel * 0.05) - 5<br/>{{SCP|Ranged|link=yes}} - floor(CurrentLevel * 0.05) - 5<br/>{{SCP|Strength|link=yes}} - floor(CurrentLevel * 0.05) - 5<br/>
+|{{SCP|Hitpoints|link=yes}} 3 + (StaticLevel * 0.15)
+|-
+|{{plinkt|Barnacle blaster}}
+|{{SCP|Sailing|link=yes}} - floor(CurrentLevel * 0.02) - 2<br/>{{SCP|Attack|link=yes}} - floor(CurrentLevel * 0.02) - 2<br/>{{SCP|Defence|link=yes}} - floor(CurrentLevel * 0.02) - 2<br/>{{SCP|Strength|link=yes}} - floor(CurrentLevel * 0.02) - 2<br/>
+|{{SCP|Fishing|link=yes}} + 1
+|-
+|{{plinkt|Sailor's mirage}}
+|{{SCP|Sailing|link=yes}} - floor(CurrentLevel * 0.02) - 2<br/>{{SCP|Attack|link=yes}} - floor(CurrentLevel * 0.02) - 2<br/>{{SCP|Defence|link=yes}} - floor(CurrentLevel * 0.02) - 2<br/>{{SCP|Strength|link=yes}} - floor(CurrentLevel * 0.02) - 2<br/>
+|{{SCP|Hunter|link=yes}} + 1
+|-
+|{{plinkt|Kraken colada}}
+|{{SCP|Sailing|link=yes}} - floor(CurrentLevel * 0.02) - 2<br/>{{SCP|Attack|link=yes}} - floor(CurrentLevel * 0.02) - 2<br/>{{SCP|Defence|link=yes}} - floor(CurrentLevel * 0.02) - 2<br/>{{SCP|Strength|link=yes}} - floor(CurrentLevel * 0.02) - 2<br/>
+|{{SCP|Slayer|link=yes}} + 1
+|}
+
+===Monsters===
+{| class="wikitable sortable"
+|-
+![[Monster]]!!Effect!!Notes
+|-
+|[[Aberrant spectre]]/[[Deviant spectre]]/[[Repugnant spectre]]/[[Abhorrent spectre]]
+|{{SCP|Attack|link=yes}} - floor(CurrentLevel * 0.8)<br/>{{SCP|Defence|link=yes}} - floor(CurrentLevel * 0.4)<br/>{{SCP|Magic|link=yes}} - floor(CurrentLevel * 0.8)<br/>{{SCP|Ranged|link=yes}} - floor(CurrentLevel * 0.8)<br/>{{SCP|Strength|link=yes}} - floor(CurrentLevel * 0.8)<br/>{{SCP|Prayer|link=yes}} - floor(CurrentLevel * 0.4)<br/>{{SCP|Agility|link=yes}} - floor(CurrentLevel * 0.4)
+|Without a [[nose peg]] or [[slayer helmet]] equipped.
+|-
+|[[Essyllt]]||{{SCP|Attack|link=yes}} -5<br/>{{SCP|Defence|link=yes}} -5<br/>{{SCP|Magic|link=yes}} -5<br/>{{SCP|Ranged|link=yes}} -5<br/>{{SCP|Strength|link=yes}} -5||Ranged attack: Does not stack.
+|-
+|[[Sea Troll Queen]]||{{SCP|Prayer|link=yes}} -(Current Prayer * 0.2) - 10||[[Protect from Magic]] negates it
+|-
+|[[Tz-Kih]]||{{SCP|Prayer|link=yes}} -1||Every attack
+|-
+|[[Damis#Second Form]]||{{SCP|Prayer|link=yes}} - floor(Current Prayer * 0.05) - 1||Every tick
+|-
+|[[Scorpia]]||{{SCP|Prayer|link=yes}} -2||Every attack against active protection [[Prayer]]s
+|-
+|[[Ahrim the Blighted]]||{{SCP|Attack|link=yes}} -5%<br/>{{SCP|Defence|link=yes}} -5%<br/>{{SCP|Strength|link=yes}} -5%<br/>{{SCP|Strength|link=yes}} -5||Casts do not stack: [[Confuse]], [[Weaken]], [[Curse]]<br/>Blighted Aura: Stacks, 20% chance on each successful hit
+|-
+|[[Karil the Tainted]]||{{SCP|Agility|link=yes}} -20%||Tainted Aura: Stacks, 25% chance
+|-
+|[[Kamen]]||{{SCP|Agility|link=yes}} -4||One time, must accept his brew during [[Underground Pass]]. Also gives +1 Strength.
+|-
+|[[Loar Shade]]||{{SCP|Strength|link=yes}} -1<!--attack too-->||Small chance
+|-
+|[[Sir Bedivere]]||{{SCP|Strength|link=yes}} -5||Chance on hit, only if at or above current level
+|-
+|[[Sir Pelleas]]||{{SCP|Defence|link=yes}} -5||Chance on hit, only if at or above current level
+|-
+|[[Sir Tristram]]||{{SCP|Strength|link=yes}} -5||Chance on hit, only if at or above current level
+|-
+|[[Sir Palomedes]]||{{SCP|Attack|link=yes}} -5||Chance on hit, only if at or above current level
+|-
+|[[Sir Lucan]]||{{SCP|Defence|link=yes}} -5||Chance on hit, only if at or above current level
+|-
+|[[Sir Gawain]]||{{SCP|Attack|link=yes}} -5||Chance on hit, only if at or above current level
+|-
+|[[Sir Kay]]||{{SCP|Defence|link=yes}} -5||Chance on hit, only if at or above current level
+|-
+|[[Sir Lancelot]]||{{SCP|Defence|link=yes}} -5<br/>{{SCP|Strength|link=yes}} -5||Chance on hit, only if at or above current level
+|-
+|[[Mother]]||{{SCP|Prayer|link=yes}} - floor(Current Prayer * 0.1) - 5||In melee range slam attack
+|-
+|[[Cockatrice]] / [[Cockathrice]] / [[Moonlight Cockatrice]]||{{SCP|Attack|link=yes}} - floor(CurrentLevel * 0.4)<br/>{{SCP|Agility|link=yes}} - floor(CurrentLevel * 0.2)<br/>{{SCP|Defence|link=yes}} - floor(CurrentLevel * 0.2)<br/>{{SCP|Magic|link=yes}} - floor(CurrentLevel * 0.4)<br/>{{SCP|Prayer|link=yes}} - floor(CurrentLevel * 0.2)<br/>{{SCP|Ranged|link=yes}} - floor(CurrentLevel * 0.4)<br/>{{SCP|Strength|link=yes}} - floor(CurrentLevel * 0.4)<br/>||No [[mirror shield]] or [[V's shield]] when attacked
+|-
+|[[Basilisk]] / [[Monstrous basilisk]]||{{SCP|Attack|link=yes}} - floor(CurrentLevel * 0.6)<br/>{{SCP|Agility|link=yes}} - floor(CurrentLevel * 0.3)<br/>{{SCP|Defence|link=yes}} - floor(CurrentLevel * 0.3)<br/>{{SCP|Magic|link=yes}} - floor(CurrentLevel * 0.6)<br/>{{SCP|Prayer|link=yes}} - floor(CurrentLevel * 0.3)<br/>{{SCP|Ranged|link=yes}} - floor(CurrentLevel * 0.6)<br/>{{SCP|Strength|link=yes}} - floor(CurrentLevel * 0.6)||No [[mirror shield]] or [[V's shield]] when attacked
+|-
+|[[Basilisk Youngling]]||{{SCP|Attack|link=yes}} - floor(CurrentLevel * 0.5)<br/>{{SCP|Agility|link=yes}} - floor(CurrentLevel * 0.2)<br/>{{SCP|Defence|link=yes}} - floor(CurrentLevel * 0.2)<br/>{{SCP|Magic|link=yes}} - floor(CurrentLevel * 0.5)<br/>{{SCP|Prayer|link=yes}} - floor(CurrentLevel * 0.2)<br/>{{SCP|Ranged|link=yes}} - floor(CurrentLevel * 0.5)<br/>{{SCP|Strength|link=yes}} - floor(CurrentLevel * 0.5)||No [[mirror shield]] or [[V's shield]] when attacked
+|-
+|[[Basilisk Knight]] / [[Basilisk Sentinel]]
+|{{SCP|Attack|link=yes}} - floor(CurrentLevel * 0.7)<br/>{{SCP|Agility|link=yes}} - floor(CurrentLevel * 0.35)<br/>{{SCP|Defence|link=yes}} - floor(CurrentLevel * 0.35)<br/>{{SCP|Magic|link=yes}} - floor(CurrentLevel * 0.7)<br/>{{SCP|Prayer|link=yes}} - floor(CurrentLevel * 0.35)<br/>{{SCP|Ranged|link=yes}} - floor(CurrentLevel * 0.7)<br/>{{SCP|Strength|link=yes}} - floor(CurrentLevel * 0.7)
+|With no [[mirror shield]] or [[V's shield]] when attacked
+|-
+|[[Leech]]||{{SCP||link=yes}} -1||Any skill, every attack up to 4 skills per attack
+|-
+|[[Corsair Traitor]]<br/>[[Ithoi the Navigator]]||{{SCP|Defence|link=yes}} -5%<br/>{{SCP|Defence|link=yes}} -15%||Quest/normal NMZ: Cast [[curse]]<br/>Hard mode:On cast with Earth Blast
+|-
+|[[Elvarg]]||{{SCP|Attack|link=yes}} -floor(CurrentLevel * 0.7)<br/>{{SCP|Strength|link=yes}} -floor(CurrentLevel * 0.7)<br/>{{SCP|Defence|link=yes}} -floor(CurrentLevel * 0.7)<br/>{{SCP|Prayer|link=yes}} -floor(CurrentLevel * 0.95)<br/>{{SCP|Prayer|link=yes}} -floor(CurrentLevel * 0.1)||Assumes that an {{plink|anti-dragon shield}} is not equipped.
+|-
+|[[Mourner]]||Lowers all combat stats to 20||On hit of thrown potion (Instant kill avoids this)
+|-
+|[[Shadow spider]]||{{SCP|Prayer|link=yes}}  - ceiling(Current Prayer * 0.5)||On hit
+|-
+|[[Spinolyp]]||{{SCP|Prayer|link=yes}} -1||On successful hit
+|-
+|[[Goblin Champion]]||{{SCP|Prayer|link=yes}} - floor(Current Prayer * 0.1) - 5||
+|-
+|[[Slug Prince]]||{{SCP|Prayer|link=yes}} -1||1 Prayer point per damage dealt
+|-
+|[[Dust devil]] / [[Choke devil]]||{{SCP|Agility|link=yes}} -floor(CurrentLevel * 0.5)<br/>{{SCP|Attack|link=yes}} -100%<br/>{{SCP|Defence|link=yes}} -floor(CurrentLevel * 0.5)<br/>{{SCP|Magic|link=yes}} -100%<br/>{{SCP|Ranged|link=yes}} -100%<br/>{{SCP|Strength|link=yes}} -100%||Getting attacked without a [[Slayer mask]] or [[facemask]]
+|-
+|[[Smoke devil]] / [[Nuclear smoke devil]] / [[Thermonuclear smoke devil]]||{{SCP|Agility|link=yes}} -floor(CurrentLevel * 0.5)<br/>{{SCP|Attack|link=yes}} -floor(CurrentLevel * 0.85)<br/>{{SCP|Defence|link=yes}} -floor(CurrentLevel * 0.5)<br/>{{SCP|Magic|link=yes}} -floor(CurrentLevel * 0.85)<br/>{{SCP|Ranged|link=yes}} -floor(CurrentLevel * 0.85)<br/>{{SCP|Strength|link=yes}} -floor(CurrentLevel * 0.85)||Getting attacked without a [[Slayer mask]] or [[facemask]]
+|-
+|[[Karamel]]||{{SCP||link=yes}} -(1&ndash;3)||Every attack until stats are 3 or lower. [[Protect from Magic]] negates it
+|-
+|[[Witch's Experiment]]||{{SCP|Attack|link=yes}} - floor(BaseLevel * .06) - 1<br/>{{SCP|Defence|link=yes}} - floor(BaseLevel * .06) - 1<br/>{{SCP|Strength|link=yes}} - floor(BaseLevel * .06) - 1||Only casts it once
+|-
+|[[Glod]]||{{SCP|Prayer|link=yes}} -floor(Current Prayer * 0.02) - 20||
+|-
+|[[Galvek]]||{{SCP||link=yes}} -(1&ndash;3)||Phase 2 only wind attack, also drains 40%+ run energy
+|-
+|[[King Black Dragon]]||{{SCP||link=yes}} -1&ndash;2||Shocking breath [[dragonfire]]:
+|-
+|[[Melzar the mad]]||||
+|-
+|[[Slash Bash]]||{{SCP|Prayer|link=yes}} -(4&ndash;11)||On hit
+|-
+|[[Nezikchened]]||Phase 1 (on spawn): Prayer -> 6<br/>Phase 2 Prayer -> 4||[[Protection prayer]]s negate on hit. Drains pray when spawning and landing a hit *Might be wrong.
+|-
+|[[Jal-MejRah]]||{{SCP|Attack|link=yes}} -1<br/>{{SCP|Defence|link=yes}} -1<br/>{{SCP|Magic|link=yes}} -1<br/>{{SCP|Ranged|link=yes}} -1<br/>{{SCP|Strength|link=yes}} -1<br/>Run energy: -3%<br/>||Run energy every attack, stats only sometimes. [[Protect from Missiles]] negates both.
+|-
+|[[Typhor]]||{{SCP|Attack|link=yes}} - floor(Level * .7)<br/>{{SCP|Strength|link=yes}} - floor(Level * .7)<br/>{{SCP|Magic|link=yes}} - floor(Level * .7)<br/>{{SCP|Ranged|link=yes}} - floor(Level * .7)<br/>{{SCP|Defence|link=yes}} - floor(Level * .35)<br/>{{SCP|Agility|link=yes}} - floor(Level * .35)<br/>{{SCP|Prayer|link=yes}} - floor(Level * .35)||Without a mirror shield
+|-
+|[[The Jormungand]]||{{SCP|Attack|link=yes}} - floor(Level * .8)<br/>{{SCP|Strength|link=yes}} - floor(Level * .8)<br/>{{SCP|Magic|link=yes}} - floor(Level * .8)<br/>{{SCP|Ranged|link=yes}} - floor(Level * .8)<br/>{{SCP|Defence|link=yes}} - floor(Level * .4)<br/>{{SCP|Agility|link=yes}} - floor(Level * .4)<br/>{{SCP|Prayer|link=yes}} - floor(Level * .4)||Without a mirror shield, standard attack.
+|-
+|[[The Jormungand]] special||{{SCP|Attack|link=yes}} - floor(Level * .24)<br/>{{SCP|Strength|link=yes}} - floor(Level * .24)<br/>{{SCP|Magic|link=yes}} - floor(Level * .24)<br/>{{SCP|Ranged|link=yes}} - floor(Level * .24)<br/>{{SCP|Defence|link=yes}} - floor(Level * .2)<br/>{{SCP|Agility|link=yes}} - floor(Level * .2)<br/>{{SCP|Prayer|link=yes}} - floor(Level * .2)||Only if you don't turn away, special attack.
+|-
+|[[Banshee]]||{{SCP|Attack|link=yes}} - floor(CurrentLevel * 0.2)<br/>{{SCP|Agility|link=yes}} - floor(CurrentLevel * 0.1)<br/>{{SCP|Defence|link=yes}} - floor(CurrentLevel * 0.1)<br/>{{SCP|Magic|link=yes}} - floor(CurrentLevel * 0.2)<br/>{{SCP|Prayer|link=yes}} - floor(CurrentLevel * 0.1)<br/>{{SCP|Ranged|link=yes}} - floor(CurrentLevel * 0.2)<br/>{{SCP|Strength|link=yes}} - floor(CurrentLevel * 0.2)||Getting attacked without a [[Slayer mask]] or [[earmuffs]]
+|-
+|[[Screaming banshee]]||||
+|-
+|[[Twisted Banshee]]||{{SCP|Attack|link=yes}} - floor(CurrentLevel * 0.2)<br/>{{SCP|Agility|link=yes}} - floor(CurrentLevel * 0.1)<br/>{{SCP|Defence|link=yes}} - floor(CurrentLevel * 0.1)<br/>{{SCP|Magic|link=yes}} - floor(CurrentLevel * 0.2)<br/>{{SCP|Prayer|link=yes}} - floor(CurrentLevel * 0.1)<br/>{{SCP|Ranged|link=yes}} - floor(CurrentLevel * 0.2)<br/>{{SCP|Strength|link=yes}} - floor(CurrentLevel * 0.2)||Getting attacked without a [[Slayer mask]] or [[earmuffs]]
+|-
+|[[Screaming twisted banshee]]||||
+|-
+|[[Great Olm]]||{{SCP|Overall|link=yes}} -2 {{X}} 5||Affected player takes 5 damage and 2 stat drain every few ticks for 5 hits.
+|-
+|[[Great Olm]]||{{SCP|Prayer|link=yes}} -floor(CurrentPrayer * .5)||Sphere attack
+|-
+|[[Skeletal Mystic]]||{{SCP|Prayer|link=yes}} -floor(CurrentLevel * 0.05) - 1||Doesn't drain if Defence is at or below 65? <!-- might be below 2/3, test was done at 99, they stopped casting at 65-->
+|-
+|[[Invrigar the Necromancer]]||{{SCP|Attack|link=yes}} -5<br/>{{SCP|Strength|link=yes}} -5<br/>{{SCP|Defence|link=yes}} -5
+|-
+|[[Dark Wizard]]||{{SCP|Attack|link=yes}} -5<br/>{{SCP|Strength|link=yes}} -5||One of these at a time, random cast spells
+|-
+|[[The Maiden of Sugadinti]]||{{SCP|Prayer|link=yes}} -(3&ndash;5)||When standing on blood spots <!-- unsure of this value -->
+|-
+|[[The Maiden of Sugadinti]]
+|{{SCP|Magic|link=yes}} - (damage+5)/1<br />{{SCP|Ranged|link=yes}} - (damage+5)/1<br />{{SCP|Strength|link=yes}} - (damage+5)/1
+|Auto has 50% chance to drain targets combat stats by (damage+5)/1. The stats drained are based on the player's highest attack bonus when targeted
+|-
+|[[Corporeal Beast]]||{{SCP|Magic|link=yes}} -(1&ndash;2)<br/>{{SCP|Prayer|link=yes}} -1&ndash;2||On successful hit: Magic attack drains either
+|-
+|[[Abomination]]||{{SCP||link=yes}} -(1&ndash;3)||All stats
+|-
+|[[Gorak]]||{{SCP||link=yes}} -(1&ndash;4)||All stats
+|-
+|[[Venenatis]]||{{SCP|Prayer|link=yes}} 3||Sticky web attack
+|-
+|[[Summoned Soul]]||{{SCP|Prayer|link=yes}} -30||Amount of prayer points drained can be reduced by using [[Ward of Arceuus]], the [[spectral spirit shield]], or both
+|-
+|[[Feral Vampyre]]||{{SCP|Strength|link=yes}} -1||Unknown percentage of attacks.
+|-
+|[[Kalphite Queen]]||{{SCP|Prayer|link=yes}} -1||Only Ranged attack
+|-
+|[[Abyssal portal]]||{{SCP|Prayer|link=yes}} -3||Every 2 [[ticks]] while within range
+|-
+|[[Catablepon]]||{{SCP|Strength|link=yes}} -(CurrentLevel * 0.05) - 1||It will re-drain once Strength if it is at least {{SCP|Strength|link=yes}} -(StaicLevel * 0.08) - 3 <!-- This may still be incorrect-->
+|-
+|[[Broodoo victim]]||{{SCP|Attack|link=yes}} -(1&ndash;3)<br/>{{SCP|Defence|link=yes}} -(1&ndash;3)<br/>{{SCP|Magic|link=yes}} -(1&ndash;3)<br/>{{SCP|Ranged|link=yes}} -(1&ndash;3)<br/>{{SCP|Strength|link=yes}} -(1&ndash;3)||[[Protect from Magic]] negates this, every 45 ticks. Also can cast [[bind]].
+|-
+|[[Strongbones]]||{{SCP|Attack|link=yes}} -floor(CurrentLevel * 0.05) - 1<br/>{{SCP|Defence|link=yes}} -floor(CurrentLevel * 0.05) - 1<br/>{{SCP|Strength|link=yes}} -floor(CurrentLevel * 0.05) - 1||May be an effect of killing [[Skoblin]]s
+|-
+|[[Redeyes]]||{{SCP|Attack|link=yes}} -floor(CurrentLevel * 0.05) - 1<br/>{{SCP|Defence|link=yes}} -floor(CurrentLevel * 0.05) - 1<br/>{{SCP|Strength|link=yes}} -floor(CurrentLevel * 0.05) - 1||[[Protect from Magic]] negates this, cannot drain again until restored
+|-
+|[[Sourhog]]||{{SCP|Attack|link=yes}} -floor(CurrentLevel * 0.9)<br/>{{SCP|Defence|link=yes}} -floor(CurrentLevel * 0.9)||Only occurs when fighting without [[reinforced goggles]] or a [[Slayer helmet]]
+|-
+|[[Zamorak wizard]]||{{SCP|Magic|link=yes}} -5%||Casts [[Flames of Zamorak]], [[Protect from Magic]] negates this
+|-
+|[[Saradomin wizard]]||{{SCP|Prayer|link=yes}} -1||Casts [[Saradomin Strike]], [[Protect from Magic]] negates this
+|-
+|[[Necromancer]]||{{SCP|Strength|link=yes}} -floor(CurrentLevel * 0.05) - 1||Casts [[Weaken]], if strength is already drained, it will not be cast again until it is fully restored.
+|-
+|[[Duke Sucellus]]||{{SCP|Attack|link=yes}} -10<br/>{{SCP|Strength|link=yes}} -10<br/>{{SCP|Defence|link=yes}} -10<br>{{SCP||link=yes}} -8||From the [[Orb of Darkness]] generated during the awakened boss fight.
+|-
+|[[Araxxor]]||{{SCP|Defence|link=yes}} -9%<br/>{{SCP|Prayer|link=yes}} -9%||Ranged attack drains Defence, magic attack drains Prayer.
+|}
+
+===Environment===
+{| class="wikitable align-center-1"
+!Location
+!Drain
+!Occurence
+|-
+|[[Ice Path]]
+|{{SCP|-1|link=yes}}
+|Every 10 [[tick]]s. The [[chill]] instantly drains all run energy and special attack. Igniting a [[Fire of Unseasonal Warmth]] will prevent the drain from occurring on part of the path.
+|-
+|Above [[God Wars Dungeon]]
+|{{SCP|-1|link=yes}}
+|Every 10 [[tick]]s. The [[chill]] instantly drains all run energy and special attack. Igniting a [[Fire of Unseasonal Warmth]] will prevent the drain from occurring around the area.
+|-
+|[[Trollweiss Dungeon]] cave entrance
+|{{SCP|-1|link=yes}}
+|Every 10 [[tick]]s. Instantly drains all run energy and special attack
+|-
+|[[Abyss]]
+|{{SCP|Prayer|link=yes}} -100%
+|Upon entering
+|-
+|[[Entrana Dungeon]]
+|{{SCP|Prayer|link=yes}} -floor(CurrentLevel * 0.95)
+|Upon entering
+|-
+|[[Zamorak's Fortress]]
+|{{SCP|Prayer|link=yes}} -100%
+|Crossing the river in [[God Wars Dungeon]]
+|-
+|Tarn's room in [[Tarn's Lair]]
+|{{SCP|Prayer|link=yes}} -1
+|Every 2 [[ticks]]
+|-
+|[[Barrows]] Crypts/Tunnels
+|{{SCP|Prayer|link=yes}} -(8&ndash;14)
+|Every 30 ticks (18 seconds). Begins at eight increasing by one for each brother killed. Can be negated by wearing a [[ghommal's hilt 2]] or better.
+|}
+
+===Interactions===
+{| class="wikitable align-center-1"
+!Object/Item
+!Drain
+!Occurence
+|-
+|
+[[Silver sickle (b)]]<br/>
+[[Emerald sickle (b)]]<br/>
+[[Ruby sickle (b)]]<br/>
+[[Enchanted emerald sickle (b)]]<br/>
+[[Enchanted ruby sickle (b)]]<br/>
+[[Ivandis flail]]<br/>
+[[Blisterwood sickle]]<br/>
+[[Blisterwood flail]]
+|{{SCP|Prayer|link=yes}} -(between 1-6 prayer points at random)
+|Casting [[Bloom]]
+|-
+|[[Disease]]
+|{{SCP|Skills|link=yes}} -# except [[Prayer]]
+|Drains [[Hitpoints]] if the intended skill to drain is already at 1
+|-
+|[[Wall safe (lobby)|Wall safe]]
+|{{SCP|Thieving|link=yes}} -1
+|
+|-
+|[[Rogue Trader]] runedoku chest - force
+|{{SCP|Agility|-0–3|link=yes}}
+{{SCP|Strength|-0–3|link=yes}}
+| Both skills will be drained by the same amount
+|-
+|[[Rogue Trader]] runedoku chest - pick
+|{{SCP|Thieving|-0–3|link=yes}}
+|
+|-
+|Orange [[Demonic Symbol]] in [[Zalcano|Zalcano]]
+| -25% of current [[run energy]] <!-- this amount may go up the longer it is stood upon-->
+|Also deals damage.
+|-
+|[[Magical Obelisk]]
+| -100% [[run energy]] 
+|When wearing [[Zamorak]]ian items. Also, 3 damage is dealt.
+|-
+|[[Dark essence block]]s on the [[Dark Altar]]
+| {{SCP|Prayer|link=yes}} -1
+|Per [[dense essence block]] converted
+|-
+|[[Magical Obelisk]]
+| -50% [[run energy]] 
+|When wearing [[Bandos]]ian, [[Armadyl]]ean, [[Guthix]]ian items. Also, 1 damage will be dealt.
+|-
+|[[Klenter's Pyramid]]
+| -15% [[Run energy]]
+|Requires 20% run energy to attempt.
+|-
+|[[Prayer book]]
+|Poison: {{SCP|Prayer|link=yes}} Amount of poison / 2<br/>Venom: {{SCP|Prayer|link=yes}} -50
+|Each Prayer point removes 2 levels of poison. If there are not enough prayer points to remove it completely, it will reduce only it.<br/>Turning venom into poison requires at least 1 Prayer point, consuming 50 at most if possible.
+|-
+|Making [[Enchanted vial]] with [[Binding book]]
+|{{SCP|Magic|link=yes}} -5<br/>{{SCP|Prayer|link=yes}} -5
+|Per enchanted vial
+|-
+|[[Extractor hat]] in [[Elemental Workshop II]]
+|{{SCP|Magic|link=yes}} -20
+|Once the [[Primed mind bar]] is made
+|-
+|[[Rantz]]'s Locked Ogre Chest
+|{{SCP|Strength|link=yes}} -1
+|Unsuccessful attempts
+|-
+|[[Ogre Coffin]]
+|{{SCP|Strength|link=yes}} -(1&ndash;3)
+|Only during [[Zogre Flesh Eaters]]
+|-
+|[[Ogre Coffin]]
+|{{SCP|Thieving|link=yes}} -(1&ndash;4)
+|Requires 20 [[Thieving]], upon failing to pick the lockowers your Thieving stat temporarily.
+|-
+|[[Wine of Zamorak]] at [[Chaos Temple (church)]] or [[Chaos Temple (Asgarnia)]]
+|{{SCP|Attack|link=yes}} - floor(CurrentLevel * 0.05) - 1<br/>{{SCP|Defence|link=yes}} - floor(CurrentLevel * 0.05) - 1<br/>{{SCP|Hitpoints|link=yes}} - floor(CurrentLevel * 0.05) - 1<br/>{{SCP|Magic|link=yes}} - floor(CurrentLevel * 0.05) - 1<br/>{{SCP|Prayer|link=yes}} - floor(CurrentLevel * 0.05) - 1<br/>{{SCP|Ranged|link=yes}} - floor(CurrentLevel * 0.05) - 1<br/>{{SCP|Strength|link=yes}} - floor(CurrentLevel * 0.05) - 1
+|Attempting to pick up or [[Telekinetic Grab|Telekinetic grabbing]] it
+|-
+|Switching to [[Ancient Magicks]] inside the [[Ancient Pyramid]]
+|{{SCP|Prayer|link=yes}} -100%
+|On activation
+|-
+|[[Darts (Brimhaven Agility Arena)]]
+|{{SCP|Agility|link=yes}} -2
+|
+|-
+|[[Rocky Ledge]]s in [[Viyeldi caves]]
+|{{SCP|Agility|link=yes}} -(4&ndash;8)
+|On fail
+|-
+|[[Dwarf cannon]] [[Railing]] repair
+|{{SCP|Strength|link=yes}} -1 OR<br/>{{SCP|Crafting|link=yes}} -1
+|Failing to repair the railing. Also deals 1&ndash;2 damage
+|-
+|[[Altar (Forthos Dungeon)|Altar of the sun]]
+|{{SCP|Prayer|link=yes}} -100%
+|When it is turned into the [[Cursed Altar]] by the [[Shaeded Beast]], deals up to 30 damage
+|-
+|[[H.A.M. Hideout]] trapdoor
+|{{SCP|Thieving|link=yes}} -1
+|
+|-
+|Repairing damaged [[Torva armour]]
+|{{SCP|Prayer|link=yes}} ( - floor(CurrentLevel * 0.333) - 10 ) {{X}} 3
+|
+|-
+|[[Rogues' Den]] Contortion bars
+|{{SCP|Agility|link=yes}} -5 
+|
+|-
+|[[Rogues' Den]] Pendulum
+|{{SCP|Agility|link=yes}} -3 
+|
+|-
+|[[Rogues' Den]] Wall
+|{{SCP|Thieving|link=yes}} -1
+|
+|-
+|[[Rogues' Den]] Wall (crusher)
+|{{SCP|Agility|link=yes}} -5
+|On failure.
+|-
+|[[Rogues' Den]] Wall (crusher)
+|{{SCP|Thieving|link=yes}} -1
+|On success
+|-
+|[[Rogues' Den]] Ledge
+|{{SCP|Agility|link=yes}} -1
+|First wall hang is 4, first walk-over ledge is 4, long ledge is 7
+|-
+|[[Rogues' Den]] Blade
+|{{SCP|Agility|link=yes}} -3
+|
+|-
+|[[Rogues' Den]] door
+|{{SCP|Thieving|link=yes}} -10
+|
+|-
+|[[Rogues' Den]] wall (blade)
+|{{SCP|Agility|link=yes}} -10
+|
+|-
+|[[Rogues' Den]] wall (spike)
+|{{SCP|Thieving|link=yes}} -1
+|
+|-
+|[[Rogues' Den]] wallsafe
+|{{SCP|Thieving|link=yes}} -1
+|
+|-
+|[[Oldak]]
+|{{SCP|Magic|link=yes}} -2 OR<br/>{{SCP|Runecraft|link=yes}} -2
+|{{SCP|Magic|link=yes}} +2 OR<br/>{{SCP|Runecraft|link=yes}} +2
+|-
+|[[Ancient wyvern shield]]
+|{{SCP|Magic|link=yes}} -100%
+|When creating the shield.
+|-
+|[[Grand seed pod]]
+|{{SCP|Farming|link=yes}} -5
+|Squash option.
+|-
+|[[Marble trap]]
+|{{SCP|Agility|link=yes}} - floor(CurrentLevel * 0.05) - 1
+|On failure.
+|-
+|[[Ball]]
+|{{SCP|Attack|link=yes}} - floor(CurrentLevel * 0.06) - 1<br/>
+{{SCP|Defence|link=yes}} - floor(CurrentLevel * 0.06) - 1<br/>
+{{SCP|Hitpoints|link=yes}} - floor(CurrentLevel * 0.06) - 1<br/>
+{{SCP|Strength|link=yes}} - floor(CurrentLevel * 0.06) - 1
+|Picking it up before defeating the experiment.
+|-
+|[[Table (King's Ransom)]]
+|{{SCP|Skills|link=yes}} -#
+|Choosing any of 3 items will teleport the player and drain a random skill by a random amount. Also, 5 damage will be dealt.
+|}
+
+===Weapons===
+{| class="wikitable align-center-1"
+!colspan="2"|Weapon
+!Drain
+!Occurence
+|-
+|{{plinkt|Tonalztics of ralos}} [[special attack]]
+|{{SCP|Defence|link=yes}} - 10% of {{SCP|Magic|link=yes}} level
+|On successful hit, the target's Defence level is reduced by 10% of its Magic level (20% if charged and both hits deal damage).
+|-
+|{{plinkt|Dinh's bulwark}} [[special attack]]
+|Combat [[skills]] -5%
+|On successful hit, drains the target's highest offensive stat. If all stats are equal, it will drain both Attack and Strength, then Ranged, or Magic. 
+|-
+|{{plinkt|Abyssal whip}} [[special attack]]
+| -10% [[run energy]]
+| +10% run energy to the attacker
+|-
+|{{plinkt|Mud pie}}
+| -25% [[run energy]]
+|-
+|{{plinkt|Statius's warhammer}} [[special attack]]
+|{{SCP|Defence|link=yes}} -30%
+|On hit greater than 0
+|-
+|{{plinkt|Darklight}} [[special attack]]
+|{{SCP|Attack|link=yes}} -5%<br/>{{SCP|Defence|link=yes}} -5%<br/>{{SCP|Strength|link=yes}} -5%
+|On hit
+|-
+|{{plinkt|Arclight}} [[special attack]]
+|{{SCP|Attack|link=yes}} -5%<br/>{{SCP|Defence|link=yes}} -5%<br/>{{SCP|Strength|link=yes}} -5%
+|On hit
+|-
+|{{plinkt|Holy water}}
+|{{SCP|Defence|link=yes}} -5%
+|On hit (against a [[Demon (attribute)|demon]])
+|-
+|{{plinkt|Dragon battleaxe}} [[special attack]]
+|{{SCP|Attack|link=yes}} -10%<br/>{{SCP|Defence|link=yes}} -10%<br/>{{SCP|Magic|link=yes}} -10%<br/>{{SCP|Ranged|link=yes}} -10%
+|Activating special
+|-
+|{{plinkt|Elder maul}} [[special attack]]
+|{{SCP|Defence|link=yes}} -35%
+|On hit greater than 0
+|-
+|{{plinkt|Dragon warhammer}} [[special attack]]
+|{{SCP|Defence|link=yes}} -30%
+|On hit greater than 0
+|-
+|{{plinkt|Bandos godsword}} [[special attack]]
+|{{SCP|Defence|link=yes}}<br/>{{SCP|Strength|link=yes}}<br/>{{SCP|Prayer|link=yes}}<br/>{{SCP|Attack|link=yes}}<br/>{{SCP|Magic|link=yes}}<br/>{{SCP|Ranged|link=yes}}
+|On hit: equal to damage dealt in order until it reaches 0 then moves onto the next skill
+|-
+|{{plinkt|Barrelchest anchor}} [[special attack]]
+|{{SCP|Defence|link=yes}}<br/>{{SCP|Attack|link=yes}}<br/>{{SCP|Ranged|link=yes}}<br/>{{SCP|Magic|link=yes}}
+|On hit: 10% of damage dealt from skills above 1 in order
+|-
+|{{plinkt|Bone dagger}} [[special attack]] <br>
+(and poisoned variants)
+|{{SCP|Defence|link=yes}}
+|On hit: equal to damage dealt. 100% chance to hit when not the last attacker
+|-
+|{{plinkt|Ancient mace}} [[special attack]]
+|{{SCP|Prayer|link=yes}}
+|On hit: equal to damage dealt
+|-
+|{{plinkt|Dorgeshuun crossbow}} [[special attack]]
+|{{SCP|Defence|link=yes}}
+|On hit: equal to damage dealt. 100% chance to hit when not the last attacker
+|-
+|{{plinkt|Seercull}} [[special attack]]
+|{{SCP|Magic|link=yes}}
+|On hit: equal to damage dealt. 100% chance to hit
+|-
+|{{plinkt|Topaz bolts (e)}}
+|{{SCP|Magic|link=yes}} -1
+|4%/4.4% Chance
+|-
+|{{plinkt|Accursed sceptre}} [[special attack]]
+|{{SCP|Defence|link=yes}} -15%<br>{{SCP|Magic|link=yes}} -15%
+|On successful hit; cannot drain below -15%
+|-
+|{{plinkt|Weaken}}
+|{{SCP|Strength|link=yes}} -5%
+|
+|-
+|{{plinkt|Confuse}}
+|{{SCP|Attack|link=yes}} -5%
+|
+|-
+|{{plinkt|Curse}}
+|{{SCP|Defence|link=yes}} -5%
+|
+|-
+|{{plinkt|Vulnerability}}
+|{{SCP|Defence|link=yes}} -10%
+|
+|-
+|{{plinkt|Enfeeble}}
+|{{SCP|Strength|link=yes}} -10%
+|
+|-
+|{{plinkt|Stun}}
+|{{SCP|Attack|link=yes}} -10%
+|
+|-
+|{{plinkt|Flames of Zamorak}}
+|{{SCP|Magic|link=yes}} -5%
+|
+|-
+|{{plinkt|Claws of Guthix}}
+|{{SCP|Defence|link=yes}} -5%
+|
+|-
+|{{plinkt|Saradomin Strike}}
+|{{SCP|Prayer|link=yes}} -1
+|On successful hit
+|-
+|{{plinkt|Shadow Rush}}
+|{{SCP|Attack|link=yes}} -10%
+|Increased by 100% with [[Zuriel's staff]]
+|-
+|{{plinkt|Shadow Burst}}
+|{{SCP|Attack|link=yes}} -10%
+|Increased by 100% with [[Zuriel's staff]]
+|-
+|{{plinkt|Shadow Blitz}}
+|{{SCP|Attack|link=yes}} -15%
+|Increased by 100% with [[Zuriel's staff]]
+|-
+|{{plinkt|Shadow Barrage}}
+|{{SCP|Attack|link=yes}} -15%
+|Increased by 100% with [[Zuriel's staff]]
+|-
+|{{plinkt|Smite}}
+|{{SCP|Prayer|link=yes}}
+|Active on hit, 25% of the damage dealt
+|-
+|[[File:Ahrim's armour set.png]]
+|[[Ahrim the Blighted's equipment]]
+|{{SCP|Strength|link=yes}} -5
+|Blighted Aura: On [[Magic]] hit, 25% chance
+|-
+|[[File:Karil's armour set.png]]
+|[[Karil the Tainted's equipment]]
+|{{SCP|Agility|link=yes}} -20%
+|Tainted Shot: On [[Ranged]] hit, 25% chance
+|-
+|[[File:Torag's armour set.png]]
+|[[Torag the Corrupted's equipment]]
+| -20% [[run energy]]
+|Corruption: On successful [[Melee]] hit, 25% chance
+|-
+|{{plinkt|Broodoo shield (combat)}}
+|{{SCP|Attack|link=yes}} -(CurrentLevel * 0.05) - 1
+|[[Shield slot]] only; 10% chance
+|-
+|{{plinkt|Broodoo shield (disease)}}
+|{{SCP|Strength|link=yes}} -(CurrentLevel * 0.05) - 1
+|[[Shield slot]] only; 10% chance
+|-
+|{{plinkt|Broodoo shield (poison)}}
+|{{SCP|Defence|link=yes}} -(CurrentLevel * 0.05) - 1
+|[[Shield slot]] only; 10% chance
+|}
+
+==Alfred Grimhand's Barcrawl==
+{|class="wikitable align-center-1"
+!Drink
+!Drain
+|-
+|Liverbane ale
+|{{SCP|Attack|link=yes}} - floor(CurrentLevel * 0.05) - 5<br/>{{SCP|Defence|link=yes}} - floor(CurrentLevel * 0.05) - 5<br/>{{SCP|Firemaking|link=yes}} - floor(CurrentLevel * 0.05) - 5<br/>{{SCP|Fletching|link=yes}} - floor(CurrentLevel * 0.05) - 5<br/>{{SCP|Woodcutting|link=yes}} - floor(CurrentLevel * 0.05) - 5
+|-
+|Fire Brandy
+|{{SCP|Attack|link=yes}} - floor(CurrentLevel * 0.1) - 5<br/>{{SCP|Defence|link=yes}} - floor(CurrentLevel * 0.1) - 5
+|-
+|Black Skull Ale
+|{{NA}}
+|-
+|Ape Bite Liqueur
+|{{NA}}
+|-
+|Heart Stopper
+|{{SCP|Hitpoints|link=yes}} - floor(CurrentLevel * .25)
+|-
+|Fire Toad Blast
+|{{SCP|Hitpoints|link=yes}} - floor(CurrentLevel * .05)
+|-
+|Supergrog
+|{{SCP|Attack|link=yes}} - floor(CurrentLevel * 0.05) - 5<br/>{{SCP|Defence|link=yes}} - floor(CurrentLevel * 0.05) - 5<br/>{{SCP|Cooking|link=yes}} - floor(CurrentLevel * 0.05) - 5<br/>{{SCP|Herblore|link=yes}} - floor(CurrentLevel * 0.05) - 5
+|-
+|Uncle Humphrey's Gutrot
+|{{SCP|Smithing|link=yes}} - floor(CurrentLevel * (0.05) - 5<br/>{{SCP|Strength|link=yes}} - floor(CurrentLevel * (0.05) - 5<br/>{{SCP|Defence|link=yes}} - floor(CurrentLevel * (0.05) - 5<br/>{{SCP|Attack|link=yes}} - floor(CurrentLevel * (0.05) - 5
+|-
+|Hand of Death Cocktail
+|{{SCP|Ranged|link=yes}} - floor(CurrentLevel * (0.05) - 5<br/>{{SCP|Defence|link=yes}} - floor(CurrentLevel * (0.05) - 5<br/>{{SCP|Fishing|link=yes}} - floor(CurrentLevel * (0.05) - 5<br/>{{SCP|Attack|link=yes}} - floor(CurrentLevel * (0.05) - 5
+|-
+|Olde Suspiciouse
+|{{SCP|Defence|link=yes}} - floor(CurrentLevel * (0.05) - 5<br/>{{SCP|Crafting|link=yes}} - floor(CurrentLevel * (0.05) - 5<br/>{{SCP|Attack|link=yes}} - floor(CurrentLevel * (0.05) - 5<br/>{{SCP|Mining|link=yes}} - floor(CurrentLevel * (0.05) - 5<br/>{{SCP|Magic|link=yes}} - floor(CurrentLevel * (0.05) - 5
+|}
+
+[[Category:Mechanics]]

@@ -1,0 +1,202 @@
+{{Mmgtable
+|Activity = Killing [[adamant dragon]]s
+|Image = [[File:Adamant_dragon.png|400px]]
+|Skill = {{SCP|Hitpoints|90+}}, {{SCP|Attack}}, {{SCP|Strength}}, {{SCP|Defence}} recommended<br/>{{SCP|Magic|75+}}, {{SCP|Prayer}} recommended
+|Item =
+* '''For recommended equipment and recommended inventory, see this page:'''
+* [[Adamant dragon/Strategies#Equipment|Adamant dragon strategies (Equipment)]]
+|Quest = [[Dragon Slayer II]]
+|Intensity = Moderate
+|Other = None
+|Experience1 = Combat
+|Experience1num = 1268.5
+|Experience2 = Hitpoints
+|Experience2num = 317.1
+|Experience3 = Slayer
+|Experience3num = 324.5
+|isperkill = y
+|kph = 60
+|Input1 = Prayer potion(4)
+|Input1num = 15
+|Input1isph = y
+|Input2 = Divine super combat potion(4)
+|Input2num = 2.5
+|Input2isph = y
+|Input3 = Extended antifire(4)
+|Input3num = 1.25
+|Input3isph = y
+|Input4 = Antidote++(4)
+|Input4num = 1.25
+|Input4isph = y
+|Input5 = Cooked karambwan
+|Input5num = 100
+|Input5isph = y
+|Input6 = Digsite pendant
+|Input6num = 1
+|Input6isph = y
+|Input6value = 1500
+|Input7 = Teleport to house (tablet)
+|Input7num = 5
+|Input7isph = y
+|Output1 = Adamantite bar
+|Output1num = {{#expr:1*(1)+20*(4/110)}}
+|Output2 = Dragon bones
+|Output2num = {{#expr:1*(1)}}
+|Output3 = Draconic visage
+|Output3num = {{#expr:1*(1/9000)}}
+|Output4 = Dragon metal slice
+|Output4num = {{#expr:1*(1/5000)}}
+|Output5 = Dragon limbs
+|Output5num = {{#expr:1*(1/1000)}}
+|Output6 = Adamant platebody
+|Output6num = {{#expr:1*(9/110)}}
+|Output7 = Rune mace
+|Output7num = {{#expr:1*(7/110)}}
+|Output8 = Rune scimitar
+|Output8num = {{#expr:1*(7/110)}}
+|Output9 = Dragon platelegs
+|Output9num = {{#expr:1*(1/110)}}
+|Output10 = Dragon plateskirt
+|Output10num = {{#expr:1*(1/110)}}
+|Output11 = Dragon med helm
+|Output11num = {{#expr:1*(1/110)}}
+|Output12 = Wrath rune
+|Output12num = {{#expr:20*(8/110)}}
+|Output13 = Chaos rune
+|Output13num = {{#expr:90*(7/110)}}
+|Output14 = Death rune
+|Output14num = {{#expr:45*(7/110)}}
+|Output15 = Adamant bolts(unf)
+|Output15num = {{#expr:30*(11/110)}}
+|Output16 = Adamant javelin tips
+|Output16num = {{#expr:45*(10/110)}}
+|Output17 = Adamant arrow
+|Output17num = {{#expr:35*(8/110)}}
+|Output18 = Dragon javelin tips
+|Output18num = {{#expr:25*(7/110)}}
+|Output18note = Only after completion of [[Monkey Madness II]]
+|Output19 = Dragon bolts (unf)
+|Output19num = {{#expr:17.5*(1/110)}}
+|Output20 = Grimy avantoe
+|Output20num = {{#expr:1*(8/110)*(5/16)}}
+|Output21 = Grimy ranarr weed
+|Output21num = {{#expr:1*(8/110)*(4/16)}}
+|Output22 = Grimy snapdragon
+|Output22num = {{#expr:1*(8/110)*(4/16)}}
+|Output23 = Grimy torstol
+|Output23num = {{#expr:1*(8/110)*(3/16)}}
+|Output24 = Diamond
+|Output24num = {{#expr:2*(7/110)}}
+|Output25 = Adamantite ore
+|Output25num = {{#expr:14*(6/110)}}
+|Output26 = Wrath talisman
+|Output26num = {{#expr:1*(1/110)}}
+|Output27 = Rare drop table
+|Output27num = {{#expr:(1/110)}}
+|Output27value = {{RDTValue}}
+|Location = the eastern chamber of the [[Lithkren Vault]]
+|Category = Combat/High
+|Members = Yes
+|Details = {{Inventory|align=right
+|1= Dragon warhammer
+|2= Digsite pendant
+|3= Divine super combat potion(2)
+|4= Extended antifire(1)
+|5= Prayer potion(4)
+|6= Prayer potion(4)
+|7= Prayer potion(4)
+|8= Antidote++(1)
+|9= Cooked karambwan
+|10= Cooked karambwan
+|11= Cooked karambwan
+|12= Cooked karambwan
+|13= Cooked karambwan
+|14= Cooked karambwan
+|15= Cooked karambwan
+|16= Cooked karambwan
+|17= Cooked karambwan
+|18= Cooked karambwan
+|19= Cooked karambwan
+|20= Cooked karambwan
+|21= Cooked karambwan
+|22= Cooked karambwan
+|23= Cooked karambwan
+|24= Teleport to house (tablet)
+|25= Cooked karambwan
+|26= Cooked karambwan
+|27= Cooked karambwan
+|28= Rune pouch
+}}
+{{Rune pouch|align=right
+|1=Nature rune\1000
+|2=Fire rune\5000
+|3=
+}}
+The average adamant dragon kill, including its unique drops, is worth {{Coins|{{#vardefineecho:oneadamantdragLoot|{{#expr:
+
+{{#vardefineecho:adamantdragUniq|{{#expr:
+1/1000*{{GEP|Dragon limbs}} +
+1/5000*{{GEP|Dragon metal slice}} +
+1/9000*{{GEP|Draconic visage}}
+}}}} +
+
+{{#vardefineecho:adamantdragReg|{{#expr:
+1 * {{GEP|Dragon bones}} +
+1 * {{GEP|Adamantite bar}} +
+(9/110) * 1 * {{GEP|Adamant platebody}} +
+(7/110) * 1 * {{GEP|Rune mace}} +
+(7/110) * 1 * {{GEP|Rune scimitar}} +
+(1/110) * 1 * {{GEP|Dragon platelegs}} +
+(1/110) * 1 * {{GEP|Dragon plateskirt}} +
+(1/110) * 1 * {{GEP|Dragon med helm}} +
+(8/110) * 20 * {{GEP|Wrath rune}} +
+(7/110) * 90 * {{GEP|Chaos rune}} +
+(7/110) * 45 * {{GEP|Death rune}} +
+(11/110) * 30 * {{GEP|Adamant bolts(unf)}} +
+(10/110) * 45 * {{GEP|Adamant javelin tips}} +
+(8/110) * 35 * {{GEP|Adamant arrow}} +
+(5/110) * 25 * {{GEP|Dragon javelin tips}} +
+(1/110) * 17.5 * {{GEP|Dragon bolts (unf)}} +
+(8/110*10/32) * 1 * {{GEP|Grimy avantoe}} +
+(8/110*8/32) * 1 * {{GEP|Grimy ranarr weed}} +
+(8/110*8/32) * 1 * {{GEP|Grimy snapdragon}} +
+(8/110*6/32) * 1 * {{GEP|Grimy torstol}} +
+(7/110) * 2 * {{GEP|Diamond}} +
+(6/110) * 14 * {{GEP|Adamantite ore}} +
+(4/110) * 20 * {{GEP|Adamantite bar}} +
+(1/110) * 1 * {{GEP|Wrath talisman}} +
+(1/110) * 1 * {{RDTValue}}
+}}}}
+}} }}
+
+}}. Without the unique drops, the average kill is worth {{Coins|floor({{#var:adamantdragReg}})}}.
+
+'''This guide assumes 12 kills per trip and 5 trips per hour, for around 60 kills per hour. Your profit per hour may vary.''' At lower levels and equipment, you may get ~50 kills/hr, while at maximum efficiency, it is possible to obtain ~75 kills/hr. The most common strategy is to pay moderate attention using melee, 90+ combat stats, praying [[piety]] + [[protect from magic]], wearing [[justiciar armour|justiciar]], [[dragonfire shield]] and [[dragon hunter lance]]/[[osmumten's fang]] for an average of 60 kills/hr.
+
+To get back to the laboratory underneath [[Lithkren]], players can travel using the rowboat from the quest; on the west side of the island or, after completion, taking a [[digsite pendant]] and using it on the strange machine north of the rune dragon room, adding a teleport straight to Lithkren on it. Additionally player can use the [[digsite pendant]] to create a [[mounted digsite pendant]] in the [[nexus room]] of their [[POH]]. Using the [[mounted digsite pendant|(mounted)]] [[digsite pendant]] makes getting back to the laboratory underneath [[Lithkren]] so fast that min-maxing to stay as long as possible is not worth it. Instead players should pick up all loot (including [[dragon bones]]) then bank and return.
+
+Adamant dragons have multiple attacks, similar to [[Mithril dragon|mithril]] and [[rune dragon]]s. Along with long-range [[dragonfire]] attacks, they have a standard [[melee]], [[ranged]] and [[magic]] attack (which resembles [[Earth Wave]]), as well as two unique attacks.
+*The first attack is a [[poison]] projectile, which lands on the player's position and splits into two more projectiles around the original projectile in a 5x5 area. These projectiles can hit from 14-25, but can be reduced to 4-8 by being under the effect of any poison protection. Players can avoid the attack entirely by moving three squares away from their original position when the attack was launched.
+*The second attack is a Ranged attack that hits through [[Protect from Missiles]], and uses the ''Blood Forfeit'' effect from [[ruby bolts (e)|enchanted ruby bolts]], where the dragon sacrifices 10% of its current hitpoints to deal damage equal to 20% of the player's current hitpoints. Because of this effect, it is recommended to keep the player's hitpoints around 40-50 to minimise the damage dealt from this attack.
+*Even the standard attacks are dangerous, consistently hitting in the 20s. This makes dying a very real possibility if not paying enough attention.
+
+Ultimately when killing [[adamant dragon]]s using [[protect from magic]], using [[Poison#Curing_poison|antipoison]] and wearing/consuming supplies that protect from [[dragonfire]] are essential to killing [[adamant dragon]]s effectively.
+
+Using [[defender]]s increases gp/hr even with the cost of [[extended super antifire]]s but most use [[dragonfire shield]] + [[extended antifire]]s because of the higher defensive bonuses (increased block chance). Using armour with offensive bonuses is also higher gp/hr but most players prefer to use [[justiciar armour]] because of its set effect and higher defensive bonuses. [[Dragon hunter lance]] is only slightly better than [[osmumten's fang]] with max offensive equipment otherwise they have a similar damage per second. 
+
+Using [[anglerfish]] as food is an uncommon strategy. [[Anglerfish]] allow the player to heal above their max HP, allowing a player to look away from their screen for longer periods without worrying about dying. [[Anglerfish]] require less attention but are more expensive while [[cooked karambwan|karambwan]] are cheaper but need to be eaten more often. Over time using [[anglerfish]] can cost millions more than using [[cooked karambwan|karambwan]].
+
+==== Kills per hour estimates and methodology ====
+* 50+ kills/hr ({{NoCoins|floor{{#expr: 50*{{#var:oneadamantdragLoot}} }} }} gp) with 90+ {{SCP|Attack}}, {{SCP|Strength}}, {{SCP|Defence}}, [[barrows equipment|barrows]], [[amulet of fury|fury]], [[barrows gloves]], [[abyssal dagger]]/[[zamorakian hasta]], [[dragonfire shield]] and [[piety]].
+* 60+ kills/hr ({{NoCoins|floor{{#expr: 60*{{#var:oneadamantdragLoot}} }} }} gp) with max {{SCP|Attack}}, {{SCP|Strength}}, {{SCP|Defence}}, [[justiciar armour|justiciar]], [[amulet of fury|fury]], [[barrows gloves]], [[dragon hunter lance]]/[[osmumten's fang]], [[dragonfire shield]] and [[piety]]. '''Best for low intensity!'''
+* 70+ kills/hr ({{NoCoins|floor{{#expr: 70*{{#var:oneadamantdragLoot}} }} }} gp) with max {{SCP|Attack}}, {{SCP|Strength}}, {{SCP|Defence}}, [[justiciar armour|justiciar]], [[amulet of torture|torture]], [[barrows gloves]], [[berserker ring (i)]], [[dragon hunter lance]]/[[osmumten's fang]], [[dragon defender]]/[[avernic defender]] and [[piety]].
+* 75+ kills/hr ({{NoCoins|floor{{#expr: 75*{{#var:oneadamantdragLoot}} }} }} gp) with max {{SCP|Attack}}, {{SCP|Strength}}, {{SCP|Defence}}, [[torva armour|torva]], [[amulet of rancour|rancour]], [[ferocious gloves]], [[ultor ring]], [[dragon hunter lance]], [[avernic defender]] and [[piety]].
+* Add ~6 kills/hr if on slayer task.
+
+==== Some tips for lower investments ====
+*Pray [[preserve]] and use [[super combat potion(2)]]/[[super strength(2)]] + [[super attack(2)]]/[[Super potion set]] instead of [[divine super combat potion(2)]] 
+*If you have a [[rune pouch]] you can put [[law rune]]s + [[dust rune]]s in it and use it to cast [[Teleport to House]] instead of using a [[house tab]] 
+*Use a [[dragonbone necklace]]/[[bonecrusher necklace]], [[ring of the gods]][[ring of the gods (i)|(i)]] and/or [[holy wrench]] to decrease prayer potion usage
+
+}}
+{{Money making}}

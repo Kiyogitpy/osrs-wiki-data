@@ -1,0 +1,99 @@
+{{Mmgtable
+|Activity = Salvaging [[Pirate shipwreck]]s
+|Define variables = 
+{{#vardefine:repairkit|25/1036}}
+{{#vardefine:mithrilscimitar|100/1036}}
+{{#vardefine:runescimitar|1/1036}}
+{{#vardefine:goldring|200/1036}}
+{{#vardefine:oysterpearls|100/1036}}
+{{#vardefine:sapphirering|100/1036}}
+{{#vardefine:emeraldbracelet|100/1036}}
+{{#vardefine:rubybracelet|75/1036}}
+{{#vardefine:emeraldring|50/1036}}
+{{#vardefine:diamondbracelet|25/1036}}
+{{#vardefine:diamondring|25/1036}}
+{{#vardefine:facilitybottle|1/900}}
+{{#vardefine:alch|{{#expr:{{#var:repairkit}} + {{#var:mithrilscimitar}} + {{#var:runescimitar}} + {{#var:goldring}} + {{#var:oysterpearls}} + {{#var:sapphirering}} + {{#var:emeraldbracelet}} + {{#var:rubybracelet}} + {{#var:emeraldring}} + {{#var:diamondbracelet}} + {{#var:diamondring}} + {{#var:facilitybottle}} }} }}
+|Image = [[File:Pirate shipwreck.png|300px]]
+|Skill = 
+* {{SCP|Sailing|64}}
+* {{SCP|Construction|52}}
+* {{SCP|Magic|55}}
+|Item =
+* [[Sloop]] with 2 [[Adamant salvaging hook]]s
+* [[Salvaging station (facility)]].
+|Quest =
+* {{SCP|Quest}} [[Pandemonium]]
+|Intensity = Low
+|Other = 
+* {{SCP|Sailing|74}} and {{SCP|Construction|66}} for the [[rune salvaging hook]]
+* [[Chisel]] to cut [[Oyster pearls]] (if not casting [[High Level Alchemy|HA]])
+* [[Gem bag]] to store gems from opening [[casket]]s
+|Experience1 = Sailing
+|Experience1num = (76*(1/3)+76*(0.35)*(2/3))+31.5 <!--Find + Sort xp, If 2/3 of salvages are done by crew on salvaging hooks for 35% experience-->
+|Experience2 = Magic
+|Experience2num = {{#var:alch}}*65
+|isperkill = y
+|kph = 360
+|kph name = Salvage per hour
+|Input1 = High Level Alchemy
+|Input1value = {{GEP|Fire rune|5}}+{{GEP|Nature rune}}
+|Input1num = {{#var:alch}} <!--Add alchable qtys as nature runes-->
+|Output1 = Gold ring
+|Output1num = {{#var:goldring}}
+|Output1value = {{HA|Gold ring}}
+|Output2 = Mithril scimitar
+|Output2num = {{#var:mithrilscimitar}}
+|Output2value = {{HA|Mithril scimitar}}
+|Output3 = Sapphire ring
+|Output3num = {{#var:sapphirering}}
+|Output3value = {{HA|Sapphire ring}}
+|Output4 = Emerald bracelet
+|Output4num = {{#var:emeraldbracelet}}
+|Output4value = {{HA|Emerald bracelet}}
+|Output5 = Oyster pearls
+|Output5num = {{#var:oysterpearls}}
+|Output5value = {{HA|Oyster pearls}}
+|Output6 = Ruby bracelet
+|Output6num = {{#var:rubybracelet}}
+|Output6value = {{HA|Ruby bracelet}}
+|Output7 = Casket
+|Output7num = {{#expr:1*(50/1036)}}
+|Output7value = {{Average drop value|casket|raw=y}}
+|Output8 = Emerald ring
+|Output8num = {{#var:emeraldring}}
+|Output8value = {{HA|Emerald ring}}
+|Output9= Mithril cannonball
+|Output9num = {{#expr:3.5*(50/1036)}}
+|Output10= Mahogany repair kit
+|Output10num = {{#var:repairkit}}
+|Output10value = {{HA|Mahogany repair kit}}
+|Output11= Adamant cannonball
+|Output11num = {{#expr:3.5*(25/1036)}}
+|Output12= Diamond ring
+|Output12num = {{#var:diamondring}}
+|Output12value = {{HA|Diamond ring}}
+|Output13= Diamond bracelet
+|Output13num = {{#var:diamondbracelet}}
+|Output13value = {{HA|Diamond bracelet}}
+|Output14= Rune cannonball
+|Output14num = {{#expr:3*(10/1036)}}
+|Output15= Rune scimitar
+|Output15num = {{#var:runescimitar}}
+|Output15value = {{HA|Rune scimitar}}
+|Output16= Facility bottle (empty)
+|Output16num = {{#var:facilitybottle}}
+|Output16value = {{HA|Facility bottle (empty)}}
+|Output17= Dragon cannonball
+|Output17num = {{#expr:2.5*(1/3000)}}
+|Location = [[The ocean]]
+|Category = Skilling
+|SkillCategory = Sailing
+|Members = Yes
+|Details = 
+[[Pirate shipwreck]]s are located south of [[Pest Control]] and north of [[Pirate's Cove]]. Salvage and profit assume minimal banking; casting [[High Level Alchemy]] on any rings, bracelets, scimitars, oyster pearls (if not cutting into [[pearl bolt tips]]), [[mahogany repair kit]]s and [[facility bottle]]s; storing uncut gems from [[casket]]s in a [[gem bag]]; and sorting salvage on your boat with the [[Salvaging station (facility)|salvaging station boat facility]].
+
+Experience rates assume you hook 1/3 of the salvage yourself. Salvage and experience per hour can be increased by using tick-manipulation and higher tier salvaging hooks.
+}}
+{{Money making}}
+[[Category:MMG/Skilling]]

@@ -1,0 +1,179 @@
+{{Has calculator|Calculator:Fishing/Aerial fishing}}
+[[File:Cormorant's glove equipped.png|thumb|A player with a cormorant's glove equipped|300x300px]]
+'''Aerial fishing''' is a hybrid [[Fishing]] and [[Hunter]] technique requiring 35 Hunter and 43 Fishing. The aerial fishing technique is used to catch several [[fish]] species at [[Lake Molch]].  
+
+Hunters can get a [[cormorant's glove]] and a cormorant, free of charge, from the fishing expert [[Alry the Angler]] at [[Lake Molch]]. Both hands must be free for aerial fishing, which means no items may be carried in the weapon, shield, or hands slots. It is possible to use [[Temporary skill boost|skill boosts]] to receive a [[cormorant's glove]], which will allow players to catch [[bluegill]] even if their level(s) drain back to normal. 
+
+With a cormorant's glove equipped, and a suitable reward (such as [[King worm|king worms]], [[fish offcuts]], or [[fine fish offcuts]]) for the cormorant in their [[inventory]], players may send the cormorant out to catch a fish. The cormorant will always return to the player with a fish. 
+
+==Catching fish==
+Players must use a [[cormorant]] to catch creatures from a fishing pool. The bird swoops down and returns to the player with the catch. Going for a catch while the player's inventory is full will result in a "You don't have enough inventory space to do that" message in the chat, however if the player's inventory becomes full mid-flight the cormorant throws its catch back into the water upon returning.
+
+[[King worms]] are used as bait, which can be gathered on the island. When the player starts to catch fish, a [[knife]] can be used to obtain stackable [[fish offcuts]], granting [[Cooking]] experience; fish offcuts can be used in place of king worms, where the cormorant will take 1 fish offcut every 3 or 4 catches as their reward for gathering the fish. Assuming you are cutting your catches, to approximate the number of total fish caught, multiply with 1.4 the amount of fish offcuts you have left.
+
+Unlike [[Falconry]], a catch is guaranteed each time the bird is sent. Multiple players can catch from the same pool and will see people fishing from all sides of the circular island. If the bird is sent while the pool is moving to a new location, it will still count as successful.
+
+The time between catches varies with the distance between the player and the fishing spot. The shortest wait occurs after targeting a fishing spot within the player's 3x3 reach (i.e. directly adjacent to the player) whereby the Cormorant will be available again on the next tick. It is therefore possible to catch one fish per tick while there are fishing spots close enough to the player.
+
+==Creatures==
+The following [[Hunter creatures]] may be caught using the aerial fishing technique.
+
+{|class="wikitable align-left-2" style="text-align:center"
+! rowspan=2 colspan=2 |Creature
+! colspan=2 |{{SCP|Fishing}} Fishing
+! colspan=2 |{{SCP|Hunter}} Hunter
+! colspan=2 |{{SCP|Cooking}} Cooking
+|-
+!Level!!Exp!!Level!!Exp!!Level!!Exp
+|-
+|{{plinkt|Bluegill}}||43||11.5||35||16.5||1||3.5
+|-
+|{{plinkt|Common tench}}||56||40||51||45||1||10
+|-
+|{{plinkt|Mottled eel}}||73||65||68||90||1||20
+|-
+|{{plinkt|Greater siren}}||91||100||87||130||1||25
+|}
+
+The type of fish caught depends on the player's visible Fishing and Hunter levels, which includes boosts. Boosts above 99 are not capped to 99 during the calculations.{{CiteTwitter|author=Mod Lenny|url=https://twitter.com/JagexLenny/status/1379460121089171456|date=6 April 2021|archiveurl=https://reldo.runescape.wiki/i/105264|archivedate=6 April 2021|quote=Any rolls involved in aerial fishing do take (visible) stat boosts into account.|name=visibleboost}}
+
+The formula for what type of fish is caught is as follows.
+[[File:Aerial Fishing XP Rates.png|thumb|Aerial Fishing XP rates as a function of roll variable X. Assumes 1,600 fish per hour and assumes at each X the requirements for the applicable fish are met, meaning Fishing and Hunter levels are close together. Useful to see relative XP rates by approximate levels.]]
+Pick a random number 0 to (X-1) inclusive, where <math>X= \frac {Fishing \ level \times 2 + Hunter \ level}{3}</math>
+*If the number is 82+, the player will receive a [[greater siren]] if the player meets the level requirements.
+*If it's 67+, the player will receive a [[mottled eel]] if the player meets the level requirements.
+*If it's 52+, the player will receive a [[common tench]] if the player meets the level requirements.
+*Any other number and the player will receive a [[bluegill]].{{CiteTwitter|author=Mod Ash|url=https://twitter.com/JagexAsh/status/1139091986865111041|date=13 June 2019|archiveurl=https://reldo.runescape.wiki/i/100795|archivedate=13 June 2019|quote=Define X = (((Fishing level x 2) + Hunter level) / 3). Pick a random number 0 to (X-1) inclusive. If it's 82+ it'll give a siren if you have the stats. If it's 67+ it'll give an eel if you have the stats. If it's 52+ it'll give a tench if you have the stats. Else bluegill.}}
+*Small values above the requirements give a very small chance for newly unlocked fish. You can use the [[Calculator:Fishing/Aerial fishing|Aerial fishing calculator]] to estimate the catch rate at a given Hunter and Fishing level.
+**It is also of note that due to the calculation used, boosting one's Fishing level has a greater effect on experience gained than the same Hunter boost (assuming the Hunter boost isn't needed to cross the threshold to catch a new kind of fish).
+
+The following items may also be rarely obtained:
+*[[Golden tench]]: There is a 1/20,000 chance that players may receive this cosmetic equipable fish in place of a regular catch. Players who do not want it can exchange it with [[Alry the Angler]] for 100 [[Molch pearl]]s.
+*[[Clue bottle]]s or [[Scroll box]] if the player has completed [[X Marks the Spot]].
+*[[Heron]] pet, at a rate of 1/636,833.
+
+==Molch pearls==
+When fishing within Lake Molch, each catch has a 1/100 to 1/75 chance of giving [[Molch pearl]]s in addition to the player's catch, which scales based on the player's Fishing and Hunter levels. These can be used to purchase various rewards in [[Alry the Angler's Angling Accessories]] including the Angler outfit.
+
+The chance of receiving a pearl is <math>\frac{1}{100-((X-40)*25/59)}</math>, where <math>X= \frac {Fishing \ level \times 2 + Hunter \ level}{3}</math>. {{CiteTwitter|author=Mod Ash|url=https://twitter.com/JagexAsh/status/1178621254405885953|date=30 September 2019|archiveurl=https://reldo.runescape.wiki/i/100795|archivedate=25 May 2020|quote=For pearls, take the X from above (https://twitter.com/JagexAsh/status/1139091986865111041) and:
+Subtract 40.
+Divide by 59 and multiply by 25 in *one step*, NOT rounding between them.
+Subtract the result from 100; that's your pearl chance.
+If X were 80, (100 - (((80-40) / 59) * 25)) = 84, i.e. 1/84 chance.}} Visible Fishing and Hunter boosts are taken into account and are not capped to 99. {{NamedRef|visibleboost}} [[Rada's blessing|Rada's Blessing]] does not affect the chances of receiving a Molch pearl.{{CiteTwitter|author=Mod Ash|url=https://twitter.com/JagexAsh/status/1346056989768622080|date=4 January 2021|archiveurl=https://reldo.runescape.wiki/i/97929|archivedate=10 January 2021|quote=I don't see any checks for the blessing in that code, so I think not.}} 
+
+With an efficient strategy, a player can reach upwards of 1,600–1,800 fish per hour, and an average pearl yield of 16–24 per hour. It is expected to take 16 to 25 hours to collect enough pearls for the angler's outfit, which is considerably slower and remarkably more attention-demanding than obtaining them through the [[Fishing Trawler]] minigame.
+
+{| class="wikitable align-center-1"
+!colspan=2|Item
+!# of Molch pearls
+|-
+|{{plinkt|Angler's outfit|pic=Angler hat}} piece
+|100
+|-
+|{{plinkt|Pearl fishing rod}}
+|100
+|-
+|{{plinkt|Pearl fly fishing rod}}
+|120
+|-
+|{{plinkt|Pearl barbarian rod}}<ref group=s>Pearl barbarian rod can only be purchased if the player has the relevant progress in the [[Barbarian Training]] [[miniquest]].</ref>
+|150
+|-
+|{{plinkt|Fish sack}}
+|1,000
+|}
+{{Reflist|group=s}}
+
+==Experience rates==
+Below is a list of experience gained per hour, based on levels (provided 1,600 fish are caught per hour).
+
+{|class="wikitable align-center-1 align-center-2" style="text-align:right;"
+! colspan="2" | Level
+! colspan="3" | XP/h {{SCP|Fishing}} + {{SCP|Hunter}}
+! colspan="2" |XP/h (Total)
+|-
+! {{SCP|Fishing}}
+! {{SCP|Hunter}}
+! {{SCP|Fishing}}
+! {{SCP|Hunter}}
+! {{SCP}} Total
+!{{SCP|Cooking}}
+!{{SCP}}Total
+|-
+| 43
+| 35
+| 18,400
+| 26,400
+| 44,800
+|5,600
+|50,400
+|-
+| 56
+| 51
+| 20,088
+| 28,088
+| 48,976
+|5,985
+|54,161
+|-
+| 73
+| 68
+| 32,856
+| 42,659
+| 75,515
+|9,870
+|85,385
+|-
+|85
+|77
+|45,200
+|58,600
+|103,800
+|14,234
+|118,034
+|-
+| 91
+| 87
+| 51,649
+| 68,188
+| 119,837
+|19,155
+|138,992
+|-
+| 99
+| 99
+| 62,593
+| 82,311
+| 144,904
+|24,978
+|169,882
+|}
+
+==Collection log==
+{{Main|Collection_log#Aerial_Fishing}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 30 April 2022
+|type = hotfix
+|change = Fish caught from aerial fishing are now cut instantly instead of being a 1-tick action, allowing multiple to be cut within the same tick and preventing [[tick manipulation]] with them.
+}}
+{{Subject changes
+|date = 7 February 2019
+|update = X Marks The Spot
+|poll = Old School Content Poll 63: Kebos - Post Launch Changes
+|change = The [[golden tench]] can now be exchanged for 100 [[Molch pearl]]s by speaking to [[Alry the Angler]].
+}}
+{{Subject changes
+|update = Chambers of Xeric, Kebos, and Collection Log Changes
+|date = 31 January 2019
+|change = The rate of [[Molch pearl]]s now scale based on Fishing and Hunter level. Previously they were obtained at a flat rate of 1/100. The [[angler's outfit]] was also added to the store.
+}}
+{{Subject changes footer}}
+
+==References==
+{{Reflist}}
+{{Hunter}}
+[[Category:Hunter]]
+[[Category:Fishing]]

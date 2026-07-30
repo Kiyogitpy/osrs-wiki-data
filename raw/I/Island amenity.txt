@@ -1,0 +1,229 @@
+'''Island amenities''' are facilities players can construct on various islands accessed by [[Sailing]]. Amenities include [[Anvil (amenity)|anvils]], [[Bank chest (amenity)|bank chests]], [[Cooking pot (amenity)|cooking pots]],  [[Furnace (amenity)|furnaces]], [[Loom (amenity)|looms]], [[Potter's wheel (amenity)|potter's wheels]], [[Pottery oven (amenity)|pottery ovens]], [[Rowboat (amenity)|rowboats]], [[Spinning wheel (amenity)|spinning wheels]], and [[Water pump (amenity)|water pumps]]. Each amenity requires a certain [[Construction]] level to build and awards some Construction experience. A [[hammer]] and [[saw]] are required to build any amenities, as well as other materials that differ by amenity.
+
+Some island amenities have "very obvious purposes" whereas other island amenities "just exist for {{WP|Worldbuilding|world-building}} purposes."{{CiteReddit|author=Mod Light|url=https://www.reddit.com/r/2007scape/comments/1ppwftp/comment/nuuyuax/|title=Hello! We're the developers behind Old School RuneScape's first NEW SKILL, Sailing. Ask us anything! (SAILING AMA: Friday 13:00 UTC - 16:30 UTC)|quote=Hey! Thanks for this question, it's a really interesting one.
+
+For islands, the design and development actually changed from what we originally planned due to player feedback about the skill. Originally, islands were going to be talked about and polled alongside development of the core gameplay loop and navigation systems. This would have meant that we got feedback earlier on them and our design would be fully ready before development started. However, we realised during development two things: (i) Players wanted an element of mystery/surprise from the islands coming with Sailing, so trying to get feedback on every aspect of design might have spoiled some of that mystery. And (ii) we also needed players to be fully 'sold' on Sailing as a skill before we talked about islands. It was a very controversial topic still, and one of the major pieces of feedback was that it should work 'as a skill' outside of the rewards it offers. Therefore, development for islands changed and it actually ended up being parallel to polling and community feedback which was later into the process.
+
+Okay, so that's some of the context behind islands, but back to your question... Why do so many islands have build facilities without obvious functions? Considering that development did happen much later on, and we didn't have community feedback for them, we decided to do a big polish pass on all of the islands, adding stuff that thematically made sense and 'fit' on the islands. This was a very big undertaking! So many new islands were added. Some of the facilities do have very obvious purposes, but as you've pointed out, some don't. To be honest, that's intentional. The team is okay with having some of these facilities just exist for world-building purposes. However, if it does feel like bloat, then it will definitely be something that we keep in mind for future activities. For example, we may want to introduce a new training method that utilises some of these lesser useful spots - they may become useful in the future.|date=19 December 2025}}
+
+==Amenities==
+{|class="wikitable lighttable align-left-3" style="text-align:center;"
+!{{SCP|Construction}} Level
+!colspan=2|Object
+!Materials
+!Experience each
+!Cost each
+!Locations
+|-
+|17
+|{{plinkt|Water pump (amenity)|pic=Water source icon|txt=Water pump}}
+|{{plink|Iron bar}} x2<br/>{{plink|Bucket}} x1
+|21
+|{{Coins|{{GEP|Iron bar|2}} + {{GEP|Bucket|1}}}}
+|{{SCP|Sailing}} 46: [[Vatrachos Island]]<br>{{SCP|Sailing}} 47: [[The Onyx Crest]]<br>{{SCP|Sailing}} 58: [[Laguna Aurore]]<br>{{SCP|Sailing}} 72: [[Sunbleak Island]]
+|-
+|19
+|{{plinkt|Cooking pot (amenity)|pic=Cooking range icon|txt=Cooking pot}}
+|{{plink|Iron bar}} x2<br/>{{plink|Logs}} x2<br/>{{plink|Tinderbox}} x1
+|23
+|{{Coins|{{GEP|Iron bar|2}} + {{GEP|Logs|2}} + {{GEP|Tinderbox|1}}}}
+|{{SCP|Sailing}} 42: [[Chinchompa Island]]<br>{{SCP|Sailing}} 51: [[Anglers' Retreat]]<br>{{SCP|Sailing}} 58: [[Laguna Aurorae]]<br>{{SCP|Sailing}} 64: [[The Crown Jewel]]<br>{{SCP|Sailing}} 72: [[Sunbleak Island]]
+|-
+|24
+|{{plinkt|Spinning wheel (amenity)|pic=Spinning wheel icon|txt=Spinning wheel}}
+|{{plink|Iron bar}} x2<br/>{{plink|Oak plank}} x2<br/>{{plink|Ball of wool}} x1
+|141
+|{{Coins|{{GEP|Iron bar|2}} + {{GEP|Oak plank|2}} + {{GEP|Ball of wool|1}}}}
+|{{SCP|Sailing}} 51: [[Anglers' Retreat]]
+|-
+|24
+|{{plinkt|Potter's wheel (amenity)|pic=Pottery wheel icon|txt=Potter's wheel}}
+|{{plink|Iron bar}} x2<br/>{{plink|Oak plank}} x2<br/>{{plink|Ball of wool}} x1
+|141
+|{{Coins|{{GEP|Iron bar|2}} + {{GEP|Oak plank|2}} + {{GEP|Ball of wool|1}}}}
+|{{SCP|Sailing}} 46: [[Vatrachos Island]]
+|-
+|31
+|{{plinkt|Loom (amenity)|pic=Loom icon|txt=Loom}}
+|{{plink|Iron bar}} x1<br/>{{plink|Oak plank}} x2<br/>{{plink|Rope}} x1
+|134
+|{{Coins|{{GEP|Iron bar|1}} + {{GEP|Oak plank|2}} + {{GEP|Rope|1}}}}
+|{{SCP|Sailing}} 58: [[Laguna Aurorae]]
+|-
+|37
+|{{plinkt|Pottery oven (amenity)|pic=Pottery wheel icon|txt=Pottery oven}}
+|{{plink|Limestone brick}} x4<br/>{{plink|Coal}} x1<br/>{{plink|Tinderbox}} x1
+|87
+|{{Coins|{{GEP|Limestone brick|1}} + {{GEP|Coal|2}} + {{GEP|Tinderbox|1}}}}
+|{{SCP|Sailing}} 46: [[Vatrachos Island]]
+|-
+|43
+|{{plinkt|Anvil (amenity)|pic=Anvil icon|txt=Anvil}}
+|{{plink|Iron bar}} x4<br/>{{plink|Lead bar}} x4
+|50
+|{{Coins|{{GEP|Iron bar|4}} + {{GEP|Lead bar|4}}}}
+|{{SCP|Sailing}} 60: [[Charred Island]]<br>{{SCP|Sailing}} 76: [[Buccaneers' Haven]]
+|-
+|50
+|{{plinkt|Rowboat (amenity)|pic=Transportation icon|txt=Rowboat}}
+|{{plink|Camphor plank}} x8<br/>{{plink|Swamp paste}} x10
+|1,297
+|{{Coins|{{GEP|Camphor plank|8}} + {{GEP|Swamp paste|10}}}}
+|{{SCP|Sailing}} 46: [[Vatrachos Island]]<br>{{SCP|Sailing}} 51: [[Anglers' Retreat]]<br>{{SCP|Sailing}} 61: [[Tear of the Soul]]<br>{{SCP|Sailing}} 73: [[Ynysdail]]<br>{{SCP|Sailing}} 76: [[Buccaneers' Haven]]
+|-
+|56
+|{{plinkt|Furnace (amenity)|pic=Furnace icon|txt=Furnace}}
+|{{plink|Steel bar}} x8<br/>{{plink|Coal}} x2<br/>{{plink|Tinderbox}} x1
+|170
+|{{Coins|{{GEP|Steel bar|8}} + {{GEP|Coal|2}} + {{GEP|Tinderbox|1}}}}
+|{{SCP|Sailing}} 47: [[The Onyx Crest]]<br>{{SCP|Sailing}} 76: [[Buccaneers' Haven]]
+|-
+|70
+|{{plinkt|Bank chest (amenity)|pic=Bank icon|txt=Bank chest}}
+|{{plink|Ironwood plank}} x4<br/>{{plink|Adamantite bar}} x2<br/>{{plink|Cupronickel bar}} x2<br/>{{plink|Magic stone}} x1
+|1,787
+|{{Coins|{{GEP|Ironwood plank|4}} + {{GEP|Adamantite bar|2}} + {{GEP|Cupronickel bar|2}} + {{GEP|Magic stone|1}}}}
+|{{SCP|Sailing}} 47: [[The Onyx Crest]]<br>{{SCP|Sailing}} 60: [[Charred Island]]<br>{{SCP|Sailing}} 67: [[Deepfin Mine]] x2<br>{{SCP|Sailing}} 72: [[Sunbleak Island]]<br>{{SCP|Sailing}} 76: [[Buccaneers' Haven]]
+|}
+{{Reflist|group=c}}
+
+==Materials required by island==
+{| class="wikitable lighttable"
+!colspan="2" class="unsortable"|Docking point
+! {{SCP|Sailing}} Level
+! Buildable amenities
+! Total materials needed
+! Map
+|-
+|{{ilinkt|Chinchompa Island}}
+|42
+|
+*[[Cooking pot (amenity)|Cooking pot]]
+|{{plink|Iron bar}} x2<br/>{{plink|Logs}} x2<br/>{{plink|Tinderbox}} x1
+|{{Map|mapID=-1|mtype=pin|type=maplink|text=Map|desc=Chinchompa Island|1893,3429}}
+|-
+|{{ilinkt|Vatrachos Island}}
+|46
+|
+*[[Potter's wheel (amenity)|Potter's wheel]]
+*[[Pottery oven (amenity)|Pottery oven]]
+*[[Rowboat (amenity)|Rowboat]]
+*[[Water pump (amenity)|Water pump]]
+|{{plink|Iron bar}} x4<br/>{{plink|Bucket}} x1<br/>{{plink|Oak plank}} x2<br/>{{plink|Ball of wool}} x1<br/>{{plink|Limestone brick}} x4<br/>{{plink|Coal}} x1<br/>{{plink|Tinderbox}} x1<br/>{{plink|Camphor plank}} x8<br/>{{plink|Swamp paste}} x10
+|{{Map|mapID=-1|mtype=pin|type=maplink|text=Map|desc=Vatrachos Island|1872,2984}}
+|-
+|{{ilinkt|The Onyx Crest}}
+|47
+|
+*[[Water pump (amenity)|Water pump]]
+*[[Furnace (amenity)|Furnace]]
+*[[Bank chest (amenity)|Bank chest]]
+|{{plink|Iron bar}} x2<br/>{{plink|Bucket}} x1<br/>{{plink|Steel bar}} x8<br/>{{plink|Coal}} x2<br/>{{plink|Tinderbox}} x1<br/>{{plink|Ironwood plank}} x4<br/>{{plink|Adamantite bar}} x2<br/>{{plink|Cupronickel bar}} x2<br/>{{plink|Magic stone}} x1
+|{{Map|mapID=-1|mtype=pin|type=maplink|text=Map|desc=The Onyx Crest|2997,2288}}
+|-
+|{{ilinkt|Anglers' Retreat}}
+|51
+|
+*[[Cooking pot (amenity)|Cooking pot]]
+*[[Rowboat (amenity)|Rowboat]]
+*[[Spinning wheel (amenity)|Spinning wheel]]
+|{{plink|Iron bar}} x4<br/>{{plink|Logs}} x2<br/>{{plink|Tinderbox}} x1<br/>{{plink|Oak plank}} x2<br/>{{plink|Ball of wool}} x1<br/>{{plink|Camphor plank}} x8<br/>{{plink|Swamp paste}} x10
+|{{Map|mapID=-1|mtype=pin|type=maplink|text=Map|desc=Anglers' Retreat|2466,2720}}
+|-
+|{{ilinkt|Laguna Aurorae}}
+|58
+|
+*[[Cooking pot (amenity)|Cooking pot]]
+*[[Loom (amenity)|Loom]]
+*[[Water pump (amenity)|Water pump]]
+|{{plink|Iron bar}} x5<br/>{{plink|Bucket}} x1<br/>{{plink|Logs}} x2<br/>{{plink|Tinderbox}} x1<br/>{{plink|Oak plank}} x2<br/>{{plink|Rope}} x1
+|{{Map|mapID=-1|mtype=pin|type=maplink|text=Map|desc=Laguna Aurorae|1202,2732}}
+|-
+|{{ilinkt|Charred Island}}
+|60
+|
+*[[Anvil (amenity)|Anvil]]
+*[[Bank chest (amenity)|Bank chest]]
+|{{plink|Iron bar}} x4<br/>{{plink|Lead bar}} x4<br/>{{plink|Ironwood plank}} x4<br/>{{plink|Adamantite bar}} x2<br/>{{plink|Cupronickel bar}} x2<br/>{{plink|Magic stone}} x1
+|{{Map|mapID=-1|mtype=pin|type=maplink|text=Map|desc=Charred Island|2660,2394}}
+|-
+|{{ilinkt|Tear of the Soul}}
+|61
+|
+*[[Rowboat (amenity)|Rowboat]]
+|{{plink|Camphor plank}} x8<br/>{{plink|Swamp paste}} x10
+|{{Map|mapID=-1|mtype=pin|type=maplink|text=Map|desc=Tear of the Soul|2318,2773}}
+|-
+|{{ilinkt|The Crown Jewel}}
+|64
+|
+*[[Cooking pot (amenity)|Cooking pot]]
+|{{plink|Iron bar}} x2<br/>{{plink|Logs}} x2<br/>{{plink|Tinderbox}} x1
+|{{Map|mapID=-1|mtype=pin|type=maplink|text=Map|desc=The Crown Jewel|1765,2658}}
+|-
+|{{ilinkt|Deepfin Point}}
+|67
+|
+*[[Bank chest (amenity)|Bank chest]] x2
+|{{plink|Ironwood plank}} x8<br/>{{plink|Adamantite bar}} x4<br/>{{plink|Cupronickel bar}} x4<br/>{{plink|Magic stone}} x2
+|{{Map|mapID=-1|mtype=pin|type=maplink|text=Map|desc=Deepfin Point|1923,2758}}
+|-
+|{{ilinkt|Sunbleak Island}}
+|72
+|
+*[[Bank chest (amenity)|Bank chest]]
+*[[Cooking pot (amenity)|Cooking pot]]
+*[[Water pump (amenity)|Water pump]]
+|{{plink|Iron bar}} x4<br/>{{plink|Bucket}} x1<br/>{{plink|Logs}} x2<br/>{{plink|Tinderbox}} x1<br/>{{plink|Ironwood plank}} x4<br/>{{plink|Adamantite bar}} x2<br/>{{plink|Cupronickel bar}} x2<br/>{{plink|Magic stone}} x1
+|{{Map|mapID=-1|mtype=pin|type=maplink|text=Map|desc=Sunbleak Island|2189,2326}}
+|-
+|{{ilinkt|Ynysdail}}
+|73
+|
+*[[Rowboat (amenity)|Rowboat]]
+|{{plink|Camphor plank}} x8<br/>{{plink|Swamp paste}} x10
+|{{Map|mapID=-1|mtype=pin|type=maplink|text=Map|desc=Ynysdail|2222,3464}}
+|-
+|{{ilinkt|Buccaneers' Haven}}
+|76
+|
+*[[Anvil (amenity)|Anvil]]
+*[[Bank chest (amenity)|Bank chest]]
+*[[Furnace (amenity)|Furnace]]
+*[[Rowboat (amenity)|Rowboat]]
+|{{plink|Iron bar}} x4<br/>{{plink|Lead bar}} x4<br/>{{plink|Camphor plank}} x8<br/>{{plink|Swamp paste}} x10<br/>{{plink|Steel bar}} x8<br/>{{plink|Coal}} x2<br/>{{plink|Tinderbox}} x1<br/>{{plink|Ironwood plank}} x4<br/>{{plink|Adamantite bar}} x2<br/>{{plink|Cupronickel bar}} x2<br/>{{plink|Magic stone}} x1
+|{{Map|mapID=-1|mtype=pin|type=maplink|text=Map|desc=Buccaneers' Haven|2080,3690}}
+|}
+
+==Total materials needed==
+To build all amenities on all of the islands, the following materials are needed:
+
+{{Checklist|
+* {{plink|Iron bar}}: 31
+* {{plink|Logs}}: 10
+* {{plink|Tinderbox}}: 8
+* {{plink|Bucket}}: 4
+* {{plink|Oak plank}}: 6
+* {{plink|Ball of wool}}: 2
+* {{plink|Limestone brick}}: 4
+* {{plink|Coal}}: 5
+* {{plink|Camphor plank}}: 40
+* {{plink|Swamp paste}}: 50
+* {{plink|Steel bar}}: 16
+* {{plink|Ironwood plank}}: 24
+* {{plink|Adamantite bar}}: 12
+* {{plink|Cupronickel bar}}: 12
+* {{plink|Magic stone}}: 6
+* {{plink|Rope}}: 1
+* {{plink|Lead bar}}: 8
+}}This will cost in total {{Coins|{{GEP|Iron bar|31}}+{{GEP|Logs|10}}+{{GEP|Tinderbox|8}}+{{GEP|Bucket|4}}+{{GEP|Oak plank|6}}+{{GEP|Ball of wool|2}}+{{GEP|Limestone brick|4}}+{{GEP|Coal|5}}+{{GEP|Camphor plank|40}}+{{GEP|Swamp paste|50}}+{{GEP|Steel bar|16}}+{{GEP|Ironwood plank|24}}+{{GEP|Adamantite bar|12}}+{{GEP|Cupronickel bar|12}}+{{GEP|Magic stone|6}}+{{GEP|Rope|1}}+{{GEP|Lead bar|8}}}}.
+
+== See also ==
+*[[Broken Spinning Wheel (Fossil Island)|Broken Spinning Wheel]], [[Chest pieces]], [[Fire pit (Museum Camp)|Fire pit]], [[Half-built Loom]], [[Ring of Stones|ring of stones]] and [[Table parts]] on [[Fossil Island]]
+*[[Broken Spinning Wheel]] and [[Broken Potter's Wheel]] on the [[Isle of Souls]]
+*[[Old fire pit]]s in various locations
+
+==References==
+{{reflist}}
+
+{{Island amenities}}

@@ -1,0 +1,50 @@
+{{Infobox NPC
+|name = Supervisor Lalo
+|image = [[File:Supervisor Lalo.png|120px]]
+|release = [[25 September]] [[2024]]
+|update = Varlamore: The Rising Darkness is OUT NOW
+|members = Yes
+|race = [[Human]]
+|location = [[Alchemical Society]] lab
+|gender = Male
+|options = Talk-to, Rewards
+|examine = He's in charge here.
+|map = {{Map|1394,9313|mapID=43|mtype=square|r=3}}
+|id = 13920,13921
+|leagueRegion = Varlamore
+}}
+[[File:Supervisor Lalo chathead.png|left]]
+'''Supervisor Lalo''' is the founder and current head of the [[Alchemical Society]]. He runs the [[Mixology Rewards]] shop just outside of the society's lab in the basement, which serves as the setting for the [[Mastering Mixology]] minigame.
+
+He trades items in exchange for the [[Mox resin|Mox]], [[Aga resin|Aga]], and [[Lye resin|Lye]] resin obtained from participating in the minigame.
+
+==Stock==
+{{StoreTableHead|currency1=Mox resin|column1={{plink|Mox resin}}|column2={{plink|Aga resin}}|column3={{plink|Lye resin}}|hidege=yes|hidebuy=yes|hidesell=yes|hidestock=yes|hiderestock=yes|hidecaption=yes|bucket=No}}
+{{StoreLine|name=Apprentice potion pack|stock=inf|restock=N/A|sell=|buy=|column1=420|column2=70|column3=30}}
+{{StoreLine|name=Adept potion pack|stock=inf|restock=N/A|sell=|buy=|column1=180|column2=440|column3=70}}
+{{StoreLine|name=Expert potion pack|stock=inf|restock=N/A|sell=|buy=|column1=410|column2=320|column3=480}}
+{{StoreLine|name=Prescription goggles|image=Prescription goggles (unfocused).png|displayname=Prescription goggles|stock=inf|restock=N/A|sell=|buy=|column1=8,600|column2=7,000|column3=9,350}}
+{{StoreLine|name=Alchemist labcoat|image=Alchemist labcoat (apron off).png|displayname=Alchemist labcoat|stock=inf|restock=N/A|sell=|buy=|column1=2,250|column2=2,800|column3=3,700}}
+{{StoreLine|name=Alchemist pants|image=Alchemist pants (apron off).png|displayname=Alchemist pants|stock=inf|restock=N/A|sell=|buy=|column1=2,250|column2=2,800|column3=3,700}}
+{{StoreLine|name=Alchemist gloves|stock=inf|restock=N/A|sell=|buy=|column1=2,250|column2=2,800|column3=3,700}}
+{{StoreLine|name=Reagent pouch|stock=inf|restock=N/A|sell=|buy=|column1=13,800|column2=11,200|column3=15,100}}
+{{StoreLine|name=Potion storage|stock=inf|restock=N/A|sell=|buy=|column1=7,750|column2=6,300|column3=8,950}}
+{{StoreLine|name=Chugging barrel (disassembled)|displayname=Chugging barrel|stock=inf|restock=N/A|sell=|buy=|column1=17,250|column2=14,000|column3=18,600}}
+{{StoreLine|name=Alchemist's amulet|image=Alchemist's amulet (uncharged).png|displayname=Alchemist's amulet|stock=inf|restock=N/A|sell=|buy=|column1=6,900|column2=5,650|column3=7,400}}
+{{StoreLine|name=Aldarium|stock=inf|restock=N/A|sell=|buy=|column1=80|column2=60|column3=90}}
+{{StoreTableBottom}}
+
+==Dialogue==
+{{Hastranscript|npc}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 2 October 2024
+|update = Rewards and XP Improvements - Varlamore: The Rising Darkness
+|change = Lalo's wander range has been reduced in order to prevent him from wandering over to the bank chest and refiner.
+}}
+{{Subject changes footer}}
+
+{{Mastering Mixology}}
+{{Aldarin}}

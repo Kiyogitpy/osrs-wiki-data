@@ -1,0 +1,43 @@
+{{External|rs=18lb shot (item)}}
+{{Illegal Item}}
+{{Infobox Item
+|name = 18lb shot
+|image = [[File:18lb shot.png]]
+|release = [[13 June]] [[2006]]
+|update = Warriors' Guild
+|members = Yes
+|quest = No
+|tradeable = No
+|equipable = No
+|stackable = No
+|noteable = No
+|options = Drop
+|examine = Just landed 18lb shot.
+|value = 1
+|alchable = No
+|weight = 8.164
+|id = 8858
+}}
+[[File:18lb shot detail.png|left|130px]]
+An '''18lb shot''' is an item used in the [[Warriors' Guild#Shot put room|shot put room]], one of the activities that can be found in the [[Warriors' Guild]]. The shot put room is located on the {{FloorNumber|uk=1}} in the north-east corner of the guild. The northern lane in this room contains a [[shot#18lb shot|pile]] of 18lb shot, while the southern lane contains a [[shot#22lb shot|pile]] of [[22lb shot]]. For each shot made with these balls, players will receive tokens equal to the distance plus one, whereas shots made with the 22lb shot will reward tokens equal to the distance plus three.
+
+The actual 18lb shot item appears on the ground after being thrown by the player. However, it cannot be obtained; when trying to pick it up, the referee will say ''"Hey! You can't take that, it's guild property. Take one from the pile."'' Attempting to cast [[telekinetic grab]] on it results in a message ''I can't use Telekinetic Grab on this object.''
+
+== Strength info ==
+There are several different factors that come into play when putting shots:
+* The main factor is the player's base [[Strength]] level <math>L</math>. The higher the level, the further the shot will go. [[Boosts]] do not affect this factor.
+* The main variable players can influence is the player's run energy percentage <math>R</math> at the time of the shot. The higher the energy, the further the shot will be.
+* Another factor is the throwing style <math>S</math>. A 'Standing throw' will get <math>S=20</math>, 'Step and throw' will get <math>S=10</math> and 'Spin and throw' will get <math>S=0</math>.
+* The weight <math>W</math> of the shot in pounds (lb) also has a direct effect: the lighter shot will travel further. For the 18lb shot, this is <math>W=18</math>
+* Dusting one's hands using [[ground ashes]] will give a bonus of <math>D=5</math>. Otherwise this factor is <math>D=0</math>.
+
+These factors all combine to form a single variable <math>X = L + R + S + D - W</math>. At level 99 Strength with 100% [[energy]], performing a standing shot with an [[18lb shot]], with [[ground ashes|dusted hands]], will allow the player to make a shot of 14 yards, granting 151.2 experience. Changing any of these factors will cause the shot to travel less distance.
+
+{{Skill info
+|skill1name = Strength
+|skill1lvl = 50
+|skill1exp = (X + 10) * 0.1
+}}
+
+{{Warriors' Guild}}
+{{Unobtainable items}}

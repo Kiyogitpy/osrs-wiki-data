@@ -1,0 +1,59 @@
+{{External|rs}}
+{{Infobox Construction
+|version1 = Utensil
+|version2 = Dishware
+|name = Wooden shelves 1
+|image1 = [[File:Wooden shelves 1 (utensils) built.png|150px]]
+|image2 = [[File:Wooden shelves 1 (dishware) built.png|150px]]
+|icon = [[File:Wooden shelves 1 icon.png]]
+|furniturename = Shelves
+|release = [[31 May]] [[2006]]
+|update = PLAYER-OWNED HOUSES!
+|level = 6
+|experience = 87
+|room = [[Kitchen]]
+|hotspot = [[Shelf space]]
+|flatpack = No
+|examine1 = Shelves full of kitchen utensils.
+|examine2 = Shelves full of plates and tea cups.
+|id1 = 13545
+|id2 = 13552
+|itemid = 8223
+|leagueRegion = General
+}}
+'''Wooden shelves 1''' can be built in the [[shelf space]] of [[kitchen]] in a [[player-owned house]]. It requires 6 [[Construction]] to build and, when built, gives 87 [[experience]]. The player must have a [[hammer]] and a [[saw]] in their inventory to build it.
+
+These shelves provide an unlimited amount of [[kettle]]s, [[teapot (clay)|clay teapots]], and [[Empty cup (clay)|clay cups]]. There are three shelves along two adjacent walls to take from, but despite the different appearances and different examine text, they all offer the same items. Items can be taken from the shelves with building mode on or off.
+
+The [[Cup of tea (Player-owned house)|tea]] made using the cup from this shelf provides a construction boost of +1.
+
+It should be noted that the tea and any materials used to make it cannot be taken out of the player's house.
+
+==Creation==
+{{Recipe
+|skill1 = Construction
+|skill1lvl = 6
+|skill1boostable = Yes
+|skill1exp = 87
+|members = Yes
+|ticks = 5
+|tools = Saw, Hammer
+|mat1 = Plank
+|mat1quantity = 3
+|mat2 = Steel nails
+|mat2quantity = 3
+|output1 = Wooden shelves 1
+|output1pic = Wooden shelves 1 icon
+|output1cost = 0
+}}
+
+==Loot==
+Each time the shelves are searched, the player may select any of the following:
+
+{{DropsTableHead|leagueRegion=General}}
+{{DropsLineSkill|name=Kettle|quantity=1|rarity=Always|skill=Construction|level=6|gemw=no}}
+{{DropsLineSkill|name=Teapot (clay)|quantity=1|rarity=Always|skill=Construction|level=6|gemw=no}}
+{{DropsLineSkill|name=Empty cup (clay)|quantity=1|rarity=Always|skill=Construction|level=6|gemw=no}}
+{{DropsTableBottom}}
+
+{{Kitchen}}

@@ -1,0 +1,96 @@
+{{Infobox Item
+|name = Lead bar
+|image = [[File:Lead bar.png]]
+|release = [[19 November]] [[2025]]
+|update = Sailing is OUT TODAY!
+|members = Yes
+|quest = No
+|tradeable = Yes
+|bankable = Yes
+|equipable = No
+|stackable = No
+|noteable = Yes
+|options = Drop
+|examine = It's a bar of lead.
+|value = 28
+|weight = 1.814
+|exchange = Yes
+|id = 32889
+}}
+[[File:Lead bar detail.png|130px|left]]
+A '''lead bar''' is a metal bar used in [[shipbuilding]], as well as certain [[island amenities]]. It can be created through the [[Smithing]] skill at level 25 by using two [[lead ore]] on a [[furnace]], granting 15.5 Smithing experience.
+
+==Creation==
+<tabber>
+Standard= 
+{{Recipe
+|skill1 = Smithing
+|skill1lvl = 25
+|skill1exp = 15.5
+|members = Yes
+|ticks = 5
+|ticksnote = Make-X is 4, then 5. A single bar is 6.
+|facilities = Furnace
+|mat1 = Lead ore
+|mat1quantity = 2
+|output1 = Lead bar 
+|output1subtxt = Normal furnace
+}}
+|-|
+Blast Furnace=
+{{Recipe
+|skill1 = Smithing
+|skill1lvl = 25
+|skill1exp = 15.5
+|members = Yes
+|ticks = 11
+|ticksnote = Multiple bars are completed at once
+|facilities = Blast Furnace
+|mat1 = Lead ore
+|mat1quantity = 2
+|output1 = Lead bar
+|output1subtxt = Blast Furnace
+}}
+|-|
+Superheat=
+{{Recipe
+|skill1 = Smithing
+|skill1lvl = 25
+|skill1boostable =
+|skill1exp = 15.5
+|skill2 = Magic
+|skill2lvl = 43
+|skill2boostable = Yes
+|skill2exp = 53
+|members = Yes
+|ticks = 3
+|mat1 = Lead ore
+|mat1quantity = 2
+|mat2 = Nature rune
+|mat3 = Fire rune
+|mat3quantity = 4
+|output1 = Lead bar
+|output1subtxt = Superheat
+}}
+</tabber>
+
+==Products==
+{{Uses material list|Lead bar}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 19 November 2025
+|update = Sailing is OUT TODAY!
+|change = The item was made obtainable with the release of the Sailing skill.
+}}
+{{Subject changes
+|prerelease = yes
+|date = 5 November 2025
+|update = Sailing Technical Pre-Release
+|change = The item was added to the game but unobtainable.
+}}
+{{Subject changes footer}}
+
+{{Bar}}
+{{Sailing resources}}

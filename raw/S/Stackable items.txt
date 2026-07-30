@@ -1,0 +1,51 @@
+{{Otheruses|the stacking [[:Category:Mechanics|mechanic]]|a list of stackable items|:Category:Stackable items}}{{External|rs}}
+'''Stackable items''' are items which only take up one space in a player's [[inventory]]. When multiple stackable items are carried in the inventory, a number is shown on the item's picture to indicate the quantity of items in the stack. Stackable items do not [[weight|weigh]] anything, and cannot be withdrawn as a bank note. Stackable items include [[coins]], [[runes]], [[:Category:Ammunition|arrows]], [[:Category:Seeds|seeds]], [[bank]] notes, [[purple sweet]]s and other items such as [[feather]]s, [[arrow shaft]]s, [[nail]]s, [[bolt tips]], [[skewer stick]]s, [[woad leaves]], and [[proboscis]]es. Also, [[swamp tar]] and anything made from swamp tar, such as [[swamp paste]] or [[guam tar]], is always stackable. Most items appear to be stackable in a player's [[bank]] to preserve bank space.
+
+== Limit of a stack ==
+The maximum quantity of an item a player can hold in a stack is {{formatexpr|2^31-1}} (2<sup>31</sup>−1). This is because the value of a stack is represented as a signed (positive or negative) 32-bit integer, and attempting to exceed this will act as if the player is out of space to take more items.
+
+[[Dark essence fragments]] and [[coin pouch]]es can stack only to a specific amount instead of following the format for other stackable items (respectively 108 fragments, and 140 pouches). [[Containers]] other than the inventory which allow storage of stackable items, such as [[rune pouch]]es, [[bolt pouch]]es, and the [[master scroll book]], among others, may have lower limits on the maximum stack of items (for these cases, the limits are 16,000 for the rune pouch, 10,000 for the bolt pouch, and 1,000 for the master scroll book).
+
+== Truncation convention ==
+When referring to numbers, '''truncation''' is the removal of insignificant digits from the end of a number.
+
+In ''Old School RuneScape'', stacks of items have their quantity truncated to reduce the number of characters required to show the quantity of an item in a stack.
+
+For stacks of items containing less than 100,000, the amount is rendered precisely, such as "31337", and the examine text is that of an individual item. For stacks 100,000 or more, the examine text displays the exact number of items in a stack, and the following conventions are used to display the quantity in a bank or inventory slot:
+
+{| class="wikitable"
+!colspan=2|Range
+!rowspan=2|Text Colour
+!rowspan=2|Suffix
+!rowspan=2|Multiplier
+!rowspan=2|Example
+|-
+!from!!to
+|-
+|0||99,999||Yellow||None||1||99,999 displayed as "'''{{Colour|Yellow|99999}}'''"
+|-
+|100,000||9,999,999||White||K||1,000||9,999,999 displayed as "'''{{Colour|blue|9999K}}'''"
+|-
+|10,000,000||{{formatexpr|2^31-1}}||Green||M||1,000,000||999,999,999 displayed as "'''{{Colour|#00FF80|999M}}'''"
+|}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 18 December 2014
+|update = Christmas 2014
+|change = Displays that use stackable items no longer show a stack size of -1.
+}}
+{{Subject changes
+|date = 6 November 2014
+|update = Amulet of the Damned & CWA
+|change = You can no longer stake a stack of items if the total stack of spoils will be greater than 2147M due to inventory space limits.
+}}
+ 
+{{Subject changes footer}}
+
+==Trivia==
+* The max stack size is a {{Wp|Mersenne prime}}.
+* When stackable items are shown in a chatbox interface, they appear with a stack size of 400. It is possible in individual instances for specific stack size models to have been selected, though this is rarely done and not possible to display a stack size of 1.
+
+[[Category:Mechanics]]

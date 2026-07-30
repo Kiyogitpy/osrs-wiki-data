@@ -1,0 +1,89 @@
+{{Infobox Item
+|name = Infernal plate
+|image = [[File:Infernal plate 1.png]] [[File:Infernal plate 2.png]] [[File:Infernal plate 3.png]] [[File:Infernal plate 4.png]] [[File:Infernal plate 5.png]] [[File:Infernal plate 6.png]] [[File:Infernal plate 7.png]]
+|release = [[14 May]] [[2025]]
+|update = Yama, the Master of Pacts: Out Today
+|members = Yes
+|quest = No
+|tradeable = Yes
+|bankable = Yes
+|equipable = No
+|stackable = Yes
+|noteable = No
+|options = Drop
+|examine = Metal from infernus{{Sic}}, waiting to be shaped at an anvil.
+|value = 20
+|weight = 0.000
+|exchange = Yes
+|id = 30864
+}}
+[[File:Infernal plate 7 detail.png|130px|left]]
+'''Infernal plates''' are used to create pieces of [[oathplate armour]]. They are smithed using an [[infernal chunk]], requiring 83 [[Smithing]].
+
+In total, 2,520 [[crushed infernal shale]] must be combined with 450 [[oathplate shards]] to make 9 infernal plates in order to smith any individual piece of oathplate armour.
+
+==Creation==
+{{Recipe
+|skill1=Smithing
+|skill1lvl=83
+|skill1boostable=Yes
+|skill1exp=1250.1
+|members=Yes
+|ticks=404
+|tools=Hammer
+|facilities=Anvil (Chasm of Fire)
+|mat1=Infernal chunk
+|mat1quantity=1
+|output1=Infernal plate
+}}
+
+{{Instructions
+|step1 = Mine [[infernal shale]] and crush it using a [[hammer]] and [[chisel]].
+|step2 = Smelt an [[infernal blend]] with 5 [[oathplate shards]] and 28 [[crushed infernal shale]].
+|step3 = Quench the infernal blend in the [[pool of ichor]], turning it into an [[infernal nugget]].
+|step4 = Smelt 10 infernal nuggets together into an [[infernal chunk]].
+|step5 = Hammer the infernal chunk into an infernal plate using the instructions below.
+}}
+
+* Click on the anvil with a chunk in your inventory to start smithing it into a plate.  
+* An orange bar will appear above the anvil, clicking on the anvil again will cause your character to hit the chunk, lowering the bar by 1 "portion". The full bar is made of 8 portions.  
+* After a hit (specifically, after the 1 smithing xp drop appears) you can click again to continue the process. The first hit animation is longer, if the anvil is clicked right after an xp drop, the next hit will happen much faster. (This is not required, you can simply wait for the hitting animation to fully end and then click again, as failing to time the hit too late does not reset the orange bar. However, doing it this way will make the creation process much slower).  
+* Attempting to click the anvil again before the current animation is finished will mess the process, resetting the bar.  
+* Attempting to click the anvil while the bar is empty (even at the correct timing) will also reset the bar.  
+* Once the bar is empty, after a short wait (1 tick), it will refill, at which point the anvil can be clicked again to continue the process.  
+* The orange bar will refill with different amounts in the following order:  
+** first 2 bars - full (8 hits)  
+** 2 bars afterwards - almost full (7 hits)  
+** then 4 half bars - 4 hits each  
+** and then another 2 full bars - 8 hits each  
+* Once the last bar is empty, the chunk will turn into a plate, and the 1,250 xp drop will be received.
+* Failing during a specific bar will only reset that point - you do not lose progress on bars you've already passed.  
+* It is not possible to "destroy" the chunk by failing too much, nor does it cool down and requires to be re-heated.   
+* Once 9 plates are collected, they can be used on the anvil to create one of the parts of the Oathplate set. Once selected, an animation will play of your character working on the armour, this is purely visual, once you have the plates, there is no more work to be done, and the chosen part is simply created from the plates.
+
+{{Bug|If you mess up on your current bar: getting bar to zero will actually cause it to fail instead of completing (even with correct timing). Instead players should stop one hit before an empty bar and their character will finish it automatically. After this all bars will work normally as long as the bar doesn't reset.}}
+
+==Products==
+{{Uses material list|Infernal plate}}
+
+==Gallery==
+<gallery captionalign="center" widths="120">
+Infernal plate 1 detail.png|One infernal plate
+Infernal plate 2 detail.png|Two infernal plates
+Infernal plate 3 detail.png|Three infernal plates
+Infernal plate 4 detail.png|Four infernal plates
+Infernal plate 5 detail.png|Five infernal plates
+Infernal plate 6 detail.png|Six infernal plates
+Infernal plate 7 detail.png|Seven or more infernal plates
+</gallery>
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 22 May 2025
+|update = Yama: The Calm Before the Contract Storm
+|change = Infernal plates can now be traded.
+}}
+{{Subject changes footer}}
+
+{{Yama}}

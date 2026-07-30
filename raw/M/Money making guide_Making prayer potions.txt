@@ -1,0 +1,74 @@
+{{#invoke:MmgZahurInputs|main
+|Activity = Making [[prayer potion]]s
+|Image = [[File:Prayer potion(4) detail.png|128px]]
+|Skill = {{SCP|Herblore|38}} (60 recommended)
+|Item = 
+* [[Alchemist's amulet]] recommended
+* [[Prescription goggles]] recommended
+|Quest = [[Druidic Ritual]]
+|Other = [[Hard Desert Diary]] recommended
+|Experience1 = Herblore
+|Experience1num = 87.5
+|isperkill = y
+|kph = 2500
+|kph name = Potions made per hour
+|Input1 = Snape grass
+|Input1num = 0.9
+|Input2 = Alchemist's amulet (charged)
+|Input2num = 15/100
+|Input2value = {{GEP|Amulet of chemistry|1/10}}
+|Input2note = (Charges)
+|Herb = Ranarr weed
+|Liquid = Vial of water
+|UnfinishedPotion = Ranarr potion (unf)
+|Output1 = Prayer potion(4)
+|Output1num = 0.7875
+|Location = 
+|Category = Skilling
+|SkillCategory = Herblore
+|Members = Yes
+|Intensity = Low
+|Details = 
+
+Making prayer potions can often be a profitable way to train Herblore. With banking, one can expect around 2,500 made potions per hour.
+
+To maximise profit, one should equip a charged [[Alchemist's amulet]] and [[Prescription goggles]]. These are obtained from the [[Mastering Mixology]] minigame, which requires {{SCP|Herblore|60}} to participate in. Players without the Alchemist's amulet may wish to use the [[amulet of chemistry]] instead, although this can significantly lower profits or even result in losses.
+
+After completion of the [[Hard Desert Diary]], [[Zahur]], located in [[Nardah]], can combine your vials of water and (clean) ranarr weeds for a fee of 200 coins each. This can often be much cheaper than buying unfinished potions directly. Using a [[desert amulet]] is the best way to get there.
+
+When you've finished making potions, have [[Bob Barter]] decant all the remaining potions into 4-dose versions for easier selling on the Grand Exchange.
+
+}}
+==Alternative methods==
+
+The calculator in this guide assumes you meet all the requirements for the best possible profits. The table below displays estimated profits for alternative, less profitable methods.
+
+{| class="wikitable sortable"
+|-
+! Method
+! Profit
+! Profit/h
+|-
+| {{plink|Alchemist's amulet|pic=Alchemist's amulet (charged)}} and {{plink|Prescription goggles|pic=Prescription goggles (focused)}}, unfinished potions bought from the Grand Exchange
+| {{ Coins | (({{GEPT|Prayer potion(4)}} * 0.7875) - ({{GEP|Amulet of chemistry}} * 15/100 * 1/10 + {{GEP|Ranarr potion (unf)}} + {{GEP|Snape grass}} * 0.9)) * 1 }}
+| {{ Coins | (({{GEPT|Prayer potion(4)}} * 0.7875) - ({{GEP|Amulet of chemistry}} * 15/100 * 1/10 + {{GEP|Ranarr potion (unf)}} + {{GEP|Snape grass}} * 0.9)) * 2500 }}
+|-
+| {{plink|Amulet of chemistry}}, unfinished potions from Zahur
+| {{ Coins | (({{GEPT|Prayer potion(4)}} * 0.7625) - ({{GEP|Amulet of chemistry}} * 5/100 * 1/5 + {{GEP|Ranarr weed}} + {{GEP|Vial of water}} + 200 + {{GEP|Snape grass}})) * 1 }}
+| {{ Coins | (({{GEPT|Prayer potion(4)}} * 0.7625) - ({{GEP|Amulet of chemistry}} * 5/100 * 1/5 + {{GEP|Ranarr weed}} + {{GEP|Vial of water}} + 200 + {{GEP|Snape grass}})) * 2500 }}
+|-
+| {{plink|Amulet of chemistry}}, unfinished potions bought from the Grand Exchange
+| {{ Coins | (({{GEPT|Prayer potion(4)}} * 0.7625) - ({{GEP|Amulet of chemistry}} * 5/100 * 1/5 + {{GEP|Ranarr potion (unf)}} + {{GEP|Snape grass}})) * 1 }}
+| {{ Coins | (({{GEPT|Prayer potion(4)}} * 0.7625) - ({{GEP|Amulet of chemistry}} * 5/100 * 1/5 + {{GEP|Ranarr potion (unf)}} + {{GEP|Snape grass}})) * 2500 }}
+|-
+| No Herblore equipment, unfinished potions from Zahur
+| {{ Coins | (({{GEPT|Prayer potion(4)}} * 0.75) - ({{GEP|Ranarr weed}} + {{GEP|Vial of water}} + 200 + {{GEP|Snape grass}})) * 1 }}
+| {{ Coins | (({{GEPT|Prayer potion(4)}} * 0.75) - ({{GEP|Ranarr weed}} + {{GEP|Vial of water}} + 200 + {{GEP|Snape grass}})) * 2500 }}
+|-
+| No Herblore equipment, unfinished potions bought from the Grand Exchange
+| {{ Coins | (({{GEPT|Prayer potion(4)}} * 0.75) - ({{GEP|Ranarr potion (unf)}} + {{GEP|Snape grass}})) * 1 }}
+| {{ Coins | (({{GEPT|Prayer potion(4)}} * 0.75) - ({{GEP|Ranarr potion (unf)}} + {{GEP|Snape grass}})) * 2500 }}
+|}
+
+
+{{Money making}}

@@ -1,0 +1,409 @@
+{{External|rs}}
+
+When players die an [[Death|unsafe death]], some or all of their items will become lost or broken. The page lists the various rules that determine what happens to each item. Players should frequently familiarise themselves with what items they are risking by navigating to the [[Worn Equipment]] interface tab and clicking 
+[[File:Items kept on death.png]] [[Items Kept on Death (Interface)|View items kept on death]]. This interface has more comprehensive coverage of the rules listed below.
+
+'''Important note''': [[Ironman Mode|Ultimate Ironmen]] follow different item-loss rules to standard [[Ironmen]] and will drop '''all''' tradeable and untradeable items on the ground upon unsafe death. They are also unable to benefit from [[Protect Item]] despite being able to activate it. They have 60 minutes in game time to reclaim the items either on the tile they died on, or if that was in an instance, the tile other players would find their [[grave]]stone.
+
+== Rules of Thumb ==<!--Editor's Note. Please do not add exceptions to this section in bullet points. It's intended for new players trying to familiarize themselves with the basic death mechanics.-->
+Below are a few loose rules of what happens to items upon an unsafe death. ''Players should be aware that many exceptions to these rules exist.''
+
+When players die an unsafe death:
+
+# [[Items Kept on Death|Items kept on death]] are calculated. This is usually between 0 to 4 items depending on circumstance.
+#* If a player is '''not''' [[File:Skull_(status)_icon.png]] [[Skull (status)|skulled]] , they keep the three most valuable items they are carrying, this is based upon the highest effective [[Grand Exchange]] or [[alchemy]] [[value]] in gold.
+#* If a player has the [[File:Protect_Item.png]] [[Protect Item]] prayer active at the time of death, they keep one additional item, even if they are skulled.
+# Other items depend on the location of death. When dying...
+#* In most [[PvM]]
+#** Potions and food are dropped on the ground as a [[Supply pile]] for other players. This behaviour can be disabled in the "Gameplay" section of the settings interface with the "Food/Potions can form supply piles on death" checkbox.
+#*** All other items are placed in a [[Grave]] at the death location. These items can be reclaimed for a fee by running back to this location within 15 minutes.
+#**** After 15 minutes, these items are stored indefinitely in [[Death's Office]] and are typically more expensive to recover. Players may also pay this recovery fee to have death retrieve the items immediately without waiting.
+#**** Enabling the "Gameplay" setting "Auto-equip worn items from gravestone" can make recovering gravestones in frustrating locations much simpler.
+#**** If a grave already exists, these items will be placed in the preexisting grave, and its 15-minute timer will be refreshed.
+#* In a [[PvM]] instance with an [[Item Retrieval Service]]
+#** All non-protected items are stored in that associated interface, usually retrieved by paying a fee to a specific NPC or Chest nearby the entrance.
+#** '''Warning''': Items already in any Item Retrieval Service anywhere in [[Gielinor]] are deleted upon '''any unsafe death'''. Always recover these items before entering dangerous locations!
+#* In [[PvP]] below 20 [[Wilderness]]
+#** Most [[:Category:Untradeable items|untradeable items]] go to a player's Grave at the death location.
+#** '''Warning''': All other non-protected items are lost to the player that killed you. Untradeable [[equipment]] may be converted to coins or tradeable components and dropped for the killer.
+#* In [[PvP]] above 20 [[Wilderness]]
+#** '''Warning''': All non-protected items are lost to the player that killed you. Any untradeable item without any combat use is kept on death. Untradeable items that have use in combat may become [[(broken)|broken]] or [[(mangled)|mangled]] requiring coins to repair, and some may be converted into the item's tradeable components and dropped for the killer.<!--Editor's Note. Please do not add exceptions to this section in bullet points. It's intended for new players trying to familiarize themselves with the basic death mechanics.-->
+
+== Mechanics ==
+
+Whenever an item is not in the limited amount of protected items (four without [[Skull (status)|skull]] and with [[protect item]], three without either skull or prayer, one with both skull and protect item, zero with skull and without prayer), it will be subject to varying rules, depending on what type of item it is. In this table, an overview of different item types is given and their behaviour when not protected on death. The first entry in this table an item qualifies for will be the behaviour that item follows. For example, an undamaged Barrows item will be subject to the ''Degradeable items'' rule, not the ''Tradeable items'', because only topmost rule these items qualify for applies.
+
+{| class="wikitable sortable"
+! colspan="2" |Example item
+!Item type
+![[Monster killing|PvM death]]
+![[Player killing|PvP death]]
+|-
+|{{plinkt|Burnt meat}}
+|Tradeable items (even those not available on the [[Grand Exchange|GE]])
+|Goes to the gravestone.
+|Dropped to the PKer.
+|-
+|{{plinkt|Weird gloop}}
+|Untradeable items
+| colspan="2" style="text-align: center" |Goes to the gravestone.
+|-
+|{{plinkt|Old school bond}}
+|[[Items_Kept_on_Death#Items_that_are_always_kept|Items always kept on death]]
+| colspan="2" style="text-align: center" | Automatically protected (does not count towards the limited amount of kept items).
+|-
+|{{plinkt|Looting bag}}
+|[[#Items that are never kept|Items always lost on death]]
+| colspan="2" style="text-align: center" |Disappears completely
+|-
+|{{plinkt|Dharok's greataxe}}
+|Degradeable items
+| rowspan="2" |Goes to the gravestone without breaking.
+| rowspan="2" |Dropped to the PKer as the item's broken version.
+|-
+|{{plinkt|Dharok's greataxe 50|pic=Dharok's greataxe}}
+|Degraded items
+|-
+|{{plinkt|Infernal cape (l)|pic=Infernal cape|rowspan=2}}
+|[[(l)#Items|Locked items]] above 20 Wilderness
+| rowspan="2" |Automatically protected because it has had a [[trouver parchment]] used on it. Keeps its ''(l)'' status.
+|The victim keeps it in their inventory in [[mangled]] form and keeps its ''(l)'' status. The PKer receives ({{coins|500000}}).
+|-
+|[[(l)#Items|Locked items]]
+|The victim keeps it in their inventory in [[broken]] form and keeps its ''(l)'' status. The PKer receives the item's repair cost.
+|-
+|{{plinkt|Infernal cape|pic=Infernal cape|rowspan=2}}
+|[[(l)#Items|non-Locked items]] above 20 Wilderness
+| rowspan="2" |Goes to the gravestone without breaking.
+|Turns into a tiny pile of coins that is dropped to the PKer.
+|-
+|[[(l)#Items|non-Locked items]]
+|The victim keeps it in their inventory in [[broken]] form. The PKer receives the item's repair cost.
+|-
+|{{plinkt|Fire cape}}
+|[[(broken)#"Perdu"_items|PVP-Breakable items]] that cannot be locked
+|Goes to the gravestone without breaking.
+|Kept by the victim in their inventory as its [[broken]] version, and the PKer receives the item's repair cost.
+|-
+|{{plinkt|Barrelchest anchor}}
+|Purchasable quest reward items with notable combat stats
+|Goes to the gravestone.
+|Dropped to the PKer as coins.
+|-
+|{{plinkt|Green slayer helmet (i)}}
+|Slayer helmets (imbued or non-imbued, recoloured or not)
+|Goes to the gravestone.
+|Dropped to the PKer as a [[black mask]]. The imbue cost is refunded to the victim. The other parts are lost.
+|-
+|{{plinkt|Magma helm}}
+|Tradeable items with untradeable modifications
+|Goes to the gravestone, still as the modified version with its untradeable modification (e.g. [[magma mutagen]] or [[twisted ancestral colour kit]]) still attached. As a charged item, it uncharges itself, but the scales go to the gravestone too.
+|Dropped to the PKer as the tradeable uncharged unmodified version. The PKer gets the charges stored in the helm as well. The untradeable modification goes to the victim's gravestone.
+|-
+|{{plinkt|Serpentine helm}}
+|Chargable items
+|Goes to the gravestone as an uncharged version, and drops the items that would result from uncharging the item to the gravestone too.
+|Dropped to the PKer as the tradeable uncharged item, and drops the items that would result from uncharging the item to the PKer too.
+|-
+|{{plinkt|Armadyl godsword (or)}}
+|Tradeable items with tradeable ornament kit
+|Automatically protected (counts towards the limited amount of kept items only if of sufficient value<ref name="ornkit" group="M">Items with ornament kits will always be kept in PvM deaths. If the protected item would not be kept based on its value alone, it does not count towards the limited amount of kept items. If the item would already have been kept based on its value, it does count towards this limit.</ref>) because it has a tradeable ornament kit attached to it.
+|Dropped to the PKer as the tradeable, non-ornamented item. Also drops the tradeable ornament kit to the PKer.
+|-
+|{{plinkt|Graceful hood (Trailblazer)}}
+|Untradeable items with tradeable ornament kit
+|Automatically protected (counts towards the limited amount of kept items if of sufficient value<ref name="ornkit" group="M" />) because it has a tradeable ornament kit attached to it.
+|Drops the tradeable ornament kit to the PKer. The untradeable item goes to the gravestone.
+|-
+|{{plinkt|Elite void top (l)(or)|pic=Elite_void_top_(or)|rowspan=2}}
+|[[(l)#Items|Locked items]] with tradeable ornament kit above 20 Wilderness
+| rowspan="2" |Automatically protected because it has had a [[trouver parchment]] used on it. Keeps its ''(l)'' status.
+|The victim keeps it in their inventory in [[mangled]] form and keeps its ''(l)'' status. The PKer receives the tradeable ornament kit and Trouver cost ({{coins|500000}}). 
+|-
+|[[(l)#Items|Locked items]] with tradeable ornament kit
+|The victim keeps it in their inventory in [[broken]] form and keeps its ''(l)'' status. The PKer receives the tradeable ornament kit and item's repair cost.
+|-
+|{{plinkt|Rune defender (t)}}
+|[[(broken)#PvP_breakable_items|PVP-Breakable items]] with tradeable ornament kit that cannot be locked
+|Automatically protected (counts towards the limited amount of kept items if of sufficient value<ref name="ornkit" group="M" />) because it has a tradeable ornament kit attached to it.
+|Drops the tradeable ornament kit to the PKer. The untradeable item is kept by the victim in their inventory as its broken version, and the PKer receives the item's repair cost.
+|-
+|{{plinkt|Volcanic abyssal whip}}
+|Tradeable items with tradeable recolour
+|Automatically protected (counts towards the limited amount of kept items only if of sufficient value)
+|Dropped to the PKer as base item, recolour is destroyed.
+|-
+|{{plinkt|Imbued zamorak cape (deadman)}}
+|Items with permanently unlocked recolour through tradeable item
+|Goes to the gravestone.
+|Dropped to the Pker as the base item or Pker receives the repair cost of item, recolour is removed.
+|}
+{{reflist|group=M}}
+
+=== Items that are never kept ===
+<!-- IF THIS SECTION GETS RENAMED: Be sure to also change the #anchor link in the table above, otherwise that link will BREAK! -->
+Certain items cannot be kept upon an unsafe death. This is regardless of whether the item is the most valuable item, or if [[Protect Item]] [[prayer]] is used. When the player dies, the item is lost forever and will not appear to other players. Some of these items include:
+
+*[[Clue box]], even if its effect would be useless or redundant, such as outside the Wilderness.
+*[[Chronicle]] (teleportation charges are kept whenever the chronicle is re-bought though)
+*[[Looting bag]], and its contents are treated as unprotected items.
+*[[Rune pouch]] (if death is a PvP death)
+*[[Bolt pouch]] (if death is a PvP death)
+*Any [[Trophy|League trophies]]
+*Items with no ground state (i.e. cannot be dropped), including Flamtaer bag, lunar equipment, ring of charos, chronicle, steel gauntlets and its enchanted forms, the magic butterfly net and jar generator, and the degraded version of the amulet of the damned.
+*Most untradeable [[event rewards]]
+*Living creatures such as [[Salamanders]] run away and will not be left in gravestones
+*[[Emblem_Trader#Ancient_artefacts|Ancient artefacts]]
+
+=== Items that are always kept ===
+The untradeable items in the following list are kept on death in the inventory on PvM death, regardless of if they were one of your 3 most valuable items. These items are also kept in the inventory in a PvP death, unless specified, in which case they will be found in the gravestone if unprotected.
+
+{| class="wikitable sortable align-center-1 align-right-3"
+! colspan="2" |Item
+|-
+|{{plinkt|Amulet of the eye|pic=Amulet of the eye}}
+|-
+|{{plinkt|Ash sanctifier|pic=Ash sanctifier}} (PvM only)
+|-
+|{{plinkt|Bonecrusher|pic=Bonecrusher}} (PvM only)
+|-
+|{{plinkt|Butler's uniform (top)}}
+|-
+|{{plinkt|Butler's uniform (bottom)}}
+|-
+|{{plinkt|Crystal chime}}
+|-
+|{{plinkt|Dark squall hood}}
+|-
+|{{plinkt|Dark squall robe top}}
+|-
+|{{plinkt|Dark squall robe bottom}}
+|-
+|{{plinkt|Emissary hood}}
+|-
+|{{plinkt|Emissary robe top}}
+|-
+|{{plinkt|Emissary robe bottom}}
+|-
+|{{plinkt|Emissary sandals}}
+|-
+|{{plinkt|Giantsoul amulet|pic=Giantsoul amulet}}
+|-
+|{{plinkt|Old school bond|pic=Old school bond}}
+|-
+|{{plinkt|Sapphire lantern|pic=Sapphire lantern (lit)}}
+|-
+|{{plinkt|Skavid map}}
+|-
+|{{plinkt|Steel key ring}}
+|-
+|{{plinkt|Strange old lockpick}}
+|-
+|{{plinkt|Captain's log}}
+|-
+|{{plinkt|Spyglass}}
+|-
+|{{plinkt|Crowbar}}
+|-
+|{{plinkt|Current duck}}
+|}
+
+=== Exceptions ===
+There are several items to which the above rules do not neatly apply.
+
+* The [[magic shortbow (i)]] only loses its imbued status from PvP deaths.
+* The [[ring of wealth (i)]] will always lose its imbued status on death even when it is protected, and {{NoCoins|50,000}} coins will be dropped to the killer if it is a [[PvP]] death.
+* The [[dragonfire shield]], [[dragonfire ward]] and [[ancient wyvern shield]] will lose their charges if not protected.
+* The [[herb sack]] and [[gem bag]] will always empty their contents on death.
+* Stacks of [[amulet of glory (6)]] worth over [[Coins|100,000]] will have a 10% fee to reclaim from death's office.
+
+== Wilderness ==
+{{main|Wilderness}}
+Upon death to another player within the [[Wilderness]] or outside a safe zone on a [[PvP world]], '''all non-protected items will drop for the killer''', and can be looted by them. 
+
+In addition, [[(broken)|certain untradeable items]] will break if not protected, and are still kept on death this way. These items can be repaired by using them on [[Perdu]], [[Chris]], or an [[armour stand]] at a respawn point on [[PvP worlds]]. A repair fee must be paid in order for the items to be usable again.
+
+However, for [[(l)|'''some''']] of these breakable items that have high combat bonuses, if a player dies past level 20 Wilderness, they are lost completely. However, this can be avoided by bringing the item and a [[trouver parchment]] to Perdu, who will lock the item to the player. He will charge an additional 500,000 coins to do so. Once an item is locked, it will have an [[(l)]] suffix added to its name. Upon dying a PvP death, unprotected locked items will still become broken up to level 20 Wilderness, but will now become [[mangled]] above level 20 Wilderness instead of being lost completely. The repair fee of a mangled item is 500,000 coins. In all PvP death scenarios, the locked items '''keep''' their locked status.
+
+Upon death '''outside''' of the Wilderness in '''PvM''' encounters (including instances), any locked items will stay in the player's inventory. If any of those locked items are equipped, they will stay equipped after respawning; meaning the player will not have to re-equip them. As well, the item(s) '''will not''' lose its locked status. This is very useful in certain PvM situations. For example, if one died while equipped with a full set of locked elite void, the player would respawn with the full set already equipped and the items would '''keep''' their locked status. 
+
+Players who kill another player with unprotected breakable items will receive coins equivalent to the repair cost for their broken items, or 500,000 coins each for mangled items.
+
+===Ornamented breakable items===
+Players who die in PvP with unprotected breakable items that have a tradeable ornament kit attached to them will lose the tradeable ornament kit to the killer. The same mechanics apply to the breakable items as outlined above.
+
+===One/three-iteming===
+Using a single item (usually [[weapon]]) to minimise risk when [[player-killing]] is called '''1-iteming'''. As long as a [[skulled]] player has [[Protect Item]] and doesn't get [[Smited]], an item will be protected.
+
+'''3-iteming''' refers to a player limiting themself to only three items when going out into the [[Wilderness]]. In order for this to work, said player must remain [[unskulled]], which means they cannot be the aggressor in [[combat]] towards another player, nor enter the [[Abyss]] without wearing an [[abyssal bracelet]]. Since Items Kept on Death allows the three most valuable items to be kept upon [[death]] based on their [[Grand Exchange]] values, players can effectively ''3-item'' (or ''4-item'' with Protect Item activated, where the 4th item is colloquially referred to by players as a "+1") and retain their items as long as they are not skulled.
+
+'''{{Colour|red|Warning}}:''' When players are ''3-iteming'', they should also keep their [[ammo]] and any [[stackable items]] down to a minimum. It is '''highly recommended''' that players using this strategy should toggle on the PK Skull Prevention setting in order to avoid accidentally clicking on players. Additionally, such players should not use any [[Multicombat area|multi-hitting]] weapons, spells, or ammunition (e.g. [[Burst spells|burst]]/[[Barrage spells|barrage]] spells, [[Chinchompa (weapon)|chinchompas]], etc.) inside the Wilderness. Players using a spell that cannot be [[autocast]], such as the [[god spells]] using their respective [[god staves]], should take extra care to not cast these spells on players, even those dressed similarly to the NPCs in the arena. Abiding by these suggestions virtually eliminates the risk of falling victim to various [[skull tricking]] strategies.
+
+== Item Recovery Fees ==
+
+=== From a [[Grave|gravestone]] ===
+''Most'' items [[Value|worth]] less than {{Coins|100000}} can be reclaimed for free, but items worth more have a fee depending on the item's value:
+
+* No fee for items worth less than 100k
+* {{Coins|1000}} for each reclaimed item between 100k and 1m
+* {{Coins|10000}} for each reclaimed item between 1m and 10m
+* {{Coins|100000}} for each reclaimed item equal to or above 10m
+* The total combined fees are capped at {{Coins|500000}}
+* [[Ironmen]] get a 50% discount when reclaiming items from their grave.
+
+Players have 15 minutes after [[Spawning#Respawn point|respawning]] to return to their grave and collect any items inside. The 15-minute timer does not count down when a player is logged out, [[idle]] for more than 10 seconds, or has the grave interface open.
+
+=== From [[Death's Office]] ===
+After 15 minutes have passed, items are sent to [[Death's Office]] where the reclamation fee is 5% for items worth {{coins|100000}} or more. These items will be stored indefinitely. [[Ironmen]] get a 50% discount when reclaiming items either from their grave or Death's Office; putting the reclamation fee at 2.5%. This stacks with other discounts. Players can opt to have death collect these items immediately without waiting.
+
+=== From an [[Item Retrieval Service]] ===
+Varies widely, see the [[Item Retrieval Service]] page.
+
+=== Discounted deaths ===
+Some content has a discount that reduces death fees (usually by 75%), which is lifted once the player has reached a certain success threshold:
+
+* [[Desert Treasure II - The Fallen Empire|Desert Treasure II]] bosses: 75% until 5 successful kills, then standard fee applies
+* [[Doom of Mokhaiotl]] - 75% until 20 total attempts across all floors, then standard fee applies
+* [[Fortis Colosseum]] - 75% until 100 waves are successfully cleared, then standard fee applies
+* [[Maggot King]] - 75% until 5 successful kills, then standard fee applies
+* [[Yama]] - 75% until 10 successful kills, then standard fee applies
+* [[Zulrah]] - Free until 50 successful kills, then {{Coins|100,000}} fee
+
+* [[Theatre of Blood]] - Unlimited deaths in Entry Mode, otherwise {{Coins|100,000}} fee
+* [[Tombs of Amascut]] - Unlimited deaths with no [[Tombs of Amascut#Invocations and Raid Level|death invocations]] on, otherwise standard fee applies
+
+== Scenarios ==
+
+=== Protected Items ===
+When players die an '''unsafe''' death, they will lose everything except for designated [[Items Kept on Death]]. These items are decided selected in order of value, with the highest value determined first by effective [[Grand Exchange]] value, and then by [[alchemy]] [[value]] if the item lacks an effective Grand Exchange value.
+
+By default, the number of protected items is three. If a player is [[Skull (status)|skulled]] the number of protected items is zero. The [[Protect Item]] prayer always protects an additional item, no matter the skull status of a player. Players may modify certain untradeable items with a [[Trouver parchment]] to automatically protect them on death both inside and outside the wilderness. Additionally some [[Ornament kit|Ornamented items]] automatically count as protected when outside the wilderness.
+
+Some untradeable items such as the [[Giantsoul amulet]] or [[Bonecrusher]] will also always be kept in a non-PvP death. If an item is both one of the three highest valued and an untradeable item, it will still take up one of the three slots for tradeable items.
+
+=== Player versus Monster death outside the Wilderness and instances ===
+Should a player die outside the [[Wilderness]] in the shared overworld to a monster, and the player has not suffered any [[player-versus-player]] damage recently, they will keep their [[Items Kept on Death|three most valuable items]]. All the remaining items will be stored in a [[grave]] where they died. Food and potions may instead appear as a supply pile underneath the grave, if the option is enabled in the "Gameplay" section of the settings.
+
+The grave will be visible for 15 minutes of the player being logged in, during which time players can reclaim the items from it for a fee. After 15 minutes lapse, the grave will despawn and any items left in it will be sent to [[Death's Office]]. Items worth less than {{Coins|100000}} are free to reclaim, but items worth more come with a 5% reclamation fee. Ironman accounts get a 50% discount when reclaiming items from both graves and Death's Office. Players can also pay the item retrieval fee using any items they don't wish to keep.
+
+Should a player die a second time with an active grave, all items dropped on the second death will be added to the current grave.
+
+=== Player versus Monster death outside the Wilderness and in instances ===
+Should a player die in an [[instance]] with an [[Item Retrieval Service]] available, the player will keep their [[Items Kept on Death|three most valuable items]] (out of both tradeable and untradeable items) and all the other items will be stored with the object or NPC that hosts the retrieval service. If the player dies while any of their items are in an item reclaimer, those items will be permanently lost. If the player dies in an instance without an item reclaimer (e.g. [[Skotizo]], [[Kraken]], [[Corporeal Beast]] and many [[quest bosses]]), they will keep their three most valuable items and untradeable items equipped or in their inventory, and all other items will be in a gravestone outside the instance.
+
+=== Player versus Monster death inside the Wilderness ===
+If the player dies in the [[Wilderness]] without receiving any damage from other players recently, they will experience a normal PvM death as outside instances.
+
+If the player dies anywhere within the [[Revenant Caves]] without receiving any damage from other players, their death will be treated as a [[player-versus-player]] death (see below), and they will keep only their [[Items Kept on Death|three most valuable items]]. The rest of the items will be converted into their tradeable form or converted into a fraction of their value in coins if they have no tradeable form and will be visible to all players immediately. These items will sit for 60 minutes up for grabs by all players, after which point they will despawn permanently.
+
+=== Player versus Player death inside the Wilderness ===
+If the player dies after having taken damage from another player inside the [[Wilderness]], they will undergo a death different from normal deaths listed above, with overall losses being much greater. If the player dies after taking any player damage below 20 Wilderness, the player will only [[Items Kept on Death|keep]] their three most valuable protected items. Any untradeable items will either be converted into their tradeable form and be offered to the killer, or break, and the repair cost will be offered to the killer in coins and the broken item will remain in the victim's inventory. Some untradeable quest reward items with notable combat stats that are purchasable from an NPC or shop, such as the [[barrelchest anchor]] or [[barrows gloves]], will also turn into coins for the killer. All other untradeable items that do not fit these special categories will be stored in a [[grave]] where the victim died. The rest of the tradeable items will only appear to the killer for one minute. After that period, they will become visible to all players for four minutes. After four minutes the items will disappear to everyone, and any remaining items will be removed from the game.
+
+If the player dies after taking player damage above 20 Wilderness, almost the same type of death as above occurs. However, [[(l)|some]] high tier broken items will be permanently lost, while the repair cost will be dropped for the killer. If these specific items have been locked via [[trouver parchment]], they will instead be kept upon death still locked but in mangled form, and the killer obtains the repair cost of 500,000 coins per mangled item. As is with under 20 Wilderness, low tier breakable items (which cannot be locked) will be kept in broken form, and other untradeable items will be stored in a [[grave]] where the victim died.
+
+=== Player versus Player death outside the Wilderness ===
+If a player receives damage from another player, but then exits the [[Wilderness]] and dies within 30 seconds after without banking, healing, or logging out either to a monster or poison, they will undergo a death that is considered a PvP death under 20 Wilderness. The dropped items will be visible to the killer for one minute, and then visible to all players for 60 minutes after.
+
+If more than 30 seconds have passed since you were last attacked by another player and you are outside the Wilderness, then the death will be treated as a normal PvM death.
+
+=== Player versus Player death in PvP worlds ===
+Dying to another player in a [[PvP world]] outside of the [[Wilderness]] has the same consequences as a PvP death, depending if they died above or below level 20 Wilderness, including out of the Wilderness.
+
+==Historical death mechanics==
+On release of ''Old School RuneScape'', players always kept '''only''' their three most valuable items, regardless of whether they are untradeable. Items that were dropped on the ground remained visible exclusively for the player for only one minute, and one additional minute for everyone before disappearing. Due to network issues with the game servers, at least partially caused by [[wikipedia:DDoS|DDoS]] attacks, the time for the items to appear for others and despawn was incrementally increased to 60 minutes, and untradeable items were made always protected.{{CiteNews|url=https://secure.runescape.com/m=news/temporary-changes-to-death-mechanics-1?oldschool=1|title=Temporary Changes to Death Mechanics (20 August 2014)|newsdate=20 August 2014}}{{CiteNews|url=https://secure.runescape.com/m=news/change-to-items-lost-on-death?oldschool=1|title=Change to Items Lost on Death|newsdate=13 February 2015}}{{CiteNews|url=https://secure.runescape.com/m=news/temporary-death-mechanic-changes?oldschool=1|title=Temporary Death Mechanic Changes|newsdate=22 May 2015}} As these changes were meant as a temporary relief, Jagex has since considered new ways to re-implement more punishing death mechanics.{{CiteNews|url=http://services.runescape.com/m=news/protecting-game-integrity-revision?oldschool=1|title=Protecting Game Integrity: Revision|newsdate=16 March 2018}}{{CiteNews|url=https://secure.runescape.com/m=news/death-mechanics-in-old-school?oldschool=1|title=Death Mechanics in Old School|newsdate=13 February 2020}} and eventually settled on the current paid gravestone system<ref>{{PlainCiteNews|url=https://secure.runescape.com/m=news/death-changes?oldschool=1|title=Death Changes|newsdate=25 June 2020}}</ref>, similar to the one used in ''{{RSL|RuneScape}}''. This system makes deaths more punishing while largely ensuring players do not lose their items to disconnection issues.{{CitePoll|url=http://services.runescape.com/m=poll/oldschool/results.ws?id=1600|poll=Death Mechanics in Old School|question=1|polldate=26 February 2020}}
+
+==Trivia==
+*[[Metal gloves]] bought from the [[Culinaromancer's Chest]] were once always lost on [[death]]. Currently, they are added to the gravestone when lost in a PvM death and are turned into a [[cash]] drop when lost in a PvP death.
+* When dying with two or more objects of the same value, the item kept on death is determined based on several aspects, among which is the location in the player's inventory.
+
+==See also==
+*[[Worn Equipment]]
+*[[Equipment bonuses]]
+*[[Protect Item]]
+*[[Wilderness]]
+*[[Skull (status)]]
+*[[Spawning]]
+*[[Death]]
+
+==Changes==
+{{Incomplete|See references list for some developers' blogs that reference changes that are not documented here}}
+{{Subject changes header}}
+{{Subject changes
+|date = 17 June 2026
+|update = Bank Tags, Trouver System Rework & More!
+|change = Many untradeable items have been changed to be kept on death in the Wilderness. The [[Trouver parchment]] protection system was reworked, changing fees for certain untradeables on death and adding [[(broken)#PvP_breakable_items|(broken)]] and [[(mangled)]] items.
+}}
+{{Subject changes
+|date = 26 June 2020
+|update = Death Changes
+|change = Items lost on death will now be in your gravestone. They cost coins to reclaim and in PvP, the gravestone is visible and claimable freely to the player killer.
+}}
+{{Subject changes
+|date = 24 June 2020
+|update = Death Changes
+|poll =
+|change = Death mechanics underwent large changes. This update introduced the [[grave]]stone system and [[Death's Office]], which replaced items appearing on the ground for a limited amount of time after death. With this, all items lost inside of an [[instance]] also appear outside of said instance.
+}}
+{{Subject changes
+|date = 28 April 2016
+|update = Calling Pets & Deadman Death
+|poll = 
+|change = Deadman Mode items lost on death interface has been updated to include more detailed information.
+}}
+{{Subject changes
+|date = 22 May 2015
+|update = Temporary Death Mechanic Changes
+|change = Items dropped on death now remain on the floor for 60 minutes before disappearing. In PvP, they are only visible to the player killer for one minute and everyone else for the following 59 minutes. Additionally, temporarily, if you die outside of [[PvP]], any non-tradeable items will appear in your [[inventory]].
+}}
+{{Subject changes
+|date = 13 February 2015
+|update = Change to Items Lost on Death
+|change = Items dropped on death are now invisible to other players outside of PvP.
+}}
+{{Subject changes
+|date = 16 October 2014
+|update = Corporeal Beast
+|change = Items dropped on death were changed to stay on the floor for 30 minutes before disappearing, being visible only to the player who died for one minute. In PvP, they are only visible to the player killer for one minute.
+}}
+{{Subject changes
+|date = 9 October 2014
+|update = New Bounty Hunter Rewards
+|change = Temporary changes to death mechanics were reverted; items would again appear to everyone immediately and disappear in two minutes.
+}}
+{{Subject changes
+|date = 29 September 2014
+|update = Temporary Changes to Death Mechanics (29 September 2014)
+|change = Items dropped on death were changed to stay on the floor for 30 minutes before disappearing, being visible only to the player who died for one minute. This change did not affect PvP.
+}}
+{{Subject changes
+|date = 4 September 2014
+|update = Player Owned House Menageries
+|change = Temporary changes to death mechanics were reverted; items would again appear to everyone immediately and disappear in two minutes.
+}}
+{{Subject changes
+|date = 20 August 2014
+|update = Temporary Changes to Death Mechanics (29 September 2014)
+|change = Items dropped on death were changed to stay on the floor for 30 minutes before disappearing, being visible only to the player who died for one minute. This change did not affect PvP.
+}}
+{{Subject changes
+|date = 13 March 2014
+|update = Rejuvenating the Wilderness: More risk, more reward
+|change = *[[Crystal equipment]] now reverts to a [[seed]] when dropped on death.
+*Untradeable items dropped on death in the [[Wilderness]] beyond level 20 are turned into small amounts of cash.
+}}
+{{Subject changes
+|date = 7 November 2013
+|update = POH updates & weapon tweaks
+|change = Temporary changes to death mechanics were reverted; items would again appear to everyone immediately and disappear in two minutes.
+}}
+{{Subject_changes
+|date = 24 October 2013
+|update = Halloween & Death Mechanics
+|change = Items dropped on death now remain on the floor invisible to everyone for three minutes, visible only to the player who died for the following one minute, and everyone else afterwards.
+}}
+{{Subject changes footer}}
+
+==References==
+{{reflist}}
+
+[[Category:Mechanics]]

@@ -1,0 +1,65 @@
+{{Infobox Scenery
+|name = Noticeboard
+|image = [[File:Noticeboard (Hallowed Sepulchre).png|250px]]
+|release = [[4 June]] [[2020]]
+|update = Darkmeyer
+|members = Yes
+|quest = None
+|location = [[Hallowed Sepulchre]]
+|options = Check-statistics (Personal), Check-statistics (Global)
+|examine = Nice of you to take notice of this board.
+|map = {{Map|name=Noticeboard (Hallowed Sepulchre)|x:2410,y:5984|x:2390,y:5981|mapID=10076|mtype=pin}}
+|id = 38790
+}}
+The '''noticeboard''' is a piece of interactive scenery found in the [[Hallowed Sepulchre]] starting area. Interacting with it allows a player to see their personal statistics for the [[minigame]], as well as the corresponding global statistics.
+
+==Stats==
+As of [[1 July]] [[2026]], the global statistics are as shown in the table below:
+
+{| class="wikitable"
+|-
+! Floor !! Total completions !! Best Time (m:s)
+|-
+| 1 || {{+=|int|59,143,957|echo=2}} || 0:22.20
+|-
+| 2 || {{+=|int|57,748,289|echo=2}} || 0:28.20
+|-
+| 3 || {{+=|int|52,431,717|echo=2}} || 0:45.00
+|-
+| 4 || {{+=|int|37,743,764|echo=2}} || 1:14.40
+|-
+| 5 || {{+=|int|23,005,672|echo=2}} || 1:49.80
+|-
+! Overall 
+| {{Formatexpr|{{#var:int}}}} || 2:21.00
+|-
+! Total deaths
+| 16,066
+|}
+
+[[File:Hallowed Sepulchre global scoreboard.png|thumb|Reading the global scoreboard|none]]
+
+[[File:Hallowed Sepulchre personal scoreboard.png|thumb|Reading the personal scoreboard|none]]
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 9 December 2021
+|update = Grand Exchange Tax & Item Sink
+|change = All recorded times for the Hallowed Sepulchre have now been reset due to bug abuse.
+}}
+{{Subject changes
+|date = 3 November 2021
+|update = Android Beta Signup & Small QoL Changes
+|change = The Global Best Times for Floors 1 and 4 of the Hallowed Sepulchre have been reset, as they were only accomplished via bug abuse. The bug in question has been fixed.
+}}
+{{Subject changes
+|date = 4 June 2020
+|update =
+|type = hotfix
+|change = Fixed a bug that caused players to teleport to the entrance when completing floors. Personal best times have been reset due to this fix.
+}}
+{{Subject changes footer}}
+
+{{Hallowed Sepulchre}}
+{{Global scoreboard}}

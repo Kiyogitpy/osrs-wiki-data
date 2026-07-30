@@ -1,0 +1,85 @@
+{{Infobox Shop
+|name = Prospector Percy's Nugget Shop
+|image = [[File:Prospector Percy's Nugget Shop.png|300px]]
+|release = [[24 April]] [[2014]]
+|update = The Motherlode Mine!
+|members = Yes
+|icon = No
+|location = [[Motherlode Mine]]
+|owner = [[Prospector Percy]]
+|special = Clothing
+|map = {{Map|name=Prospector Percy's Nugget Shop|mapID=6|x=3116|y=9698|z=0|r=3|mtype=square}}
+|leagueRegion = Asgarnia
+}}
+'''Prospector Percy's Nugget Shop''' is a store owned by [[Prospector Percy]], located in the [[Motherlode Mine]]. It only accepts [[golden nugget]]s as currency, which are obtained from washing [[pay-dirt]]. The Nugget Shop and [[Petrified Pete's Ore Shop]] are the only methods of obtaining the [[Prospector kit]].
+
+==Stock==
+{{StoreTableHead|sellmultiplier=1000|buymultiplier=800|delta=0|currency=Golden nugget|column1=Exp boost|column2=Boost per nugget|hidege=yes}}
+{{StoreLine|name=Prospector helmet#Motherlode Mine|image=Prospector helmet.png|displayname=Prospector helmet|restock=1|stock=100|column1=0.4%|column2=0.010%/{{plinkp|Golden nugget}}|gemw=no}}
+{{StoreLine|name=Prospector jacket#Motherlode Mine|image=Prospector jacket.png|displayname=Prospector jacket|restock=1|stock=100|column1=0.8%|column2=0.013%/{{plinkp|Golden nugget}}|gemw=no}}
+{{StoreLine|name=Prospector legs#Motherlode Mine|image=Prospector legs.png|displayname=Prospector legs|restock=1|stock=100|column1=0.6%|column2=0.012%/{{plinkp|Golden nugget}}|gemw=no}}
+{{StoreLine|name=Prospector boots#Motherlode Mine|image=Prospector boots.png|displayname=Prospector boots|restock=1|stock=100|column1=0.2%|column2=0.007%/{{plinkp|Golden nugget}}|gemw=no}}
+{{StoreLine|name=Coal bag|bucketname=Coal bag#Closed|stock=1|column1=N/A|column2=N/A|gemw=no|restock=1}}
+{{StoreLine|name=Gem bag|bucketname=Gem bag#Closed|stock=1|column1=N/A|column2=N/A|gemw=no|restock=1}}
+{{StoreLine|name=Soft clay pack|bucketname=Soft clay pack#Golden nuggets|stock=1000|column1=N/A|column2=N/A|gemw=no|restock=1}}
+{{StoreLine|name=Bag full of gems|bucketname=Bag full of gems#Golden nuggets|image=Bag full of gems (golden nuggets).png|stock=100|column1=N/A|column2=N/A|gemw=no|restock=1}}
+{{StoreTableBottom}}
+
+Note that [[bag full of gems]], [[soft clay pack]]s, and [[Prospector kit]] pieces bought elsewhere cannot be resold here.
+
+At current [[Grand Exchange]] rates, each [[golden nugget]] is worth {{#ifexpr:{{#vardefineecho:nuggetavggembag|({{Average drop value|Bag full of gems|raw=y}}) / 40}} > {{GEP|Soft clay|10}}|{{Coins|{{#var:nuggetavggembag}}}} on average|{{Coins|{{GEP|Soft clay|10}}}}}} when purchasing {{#ifexpr:{{#var:nuggetavggembag}} > {{GEP|Soft clay|10}}|[[Bag full of gems|bags full of gems]]|[[soft clay pack]]s}}. Alternatively, if a player buys {{#ifexpr:{{#var:nuggetavggembag}} <= {{GEP|Soft clay|10}}|[[Bag full of gems|bags full of gems]], they can expect an average of|[[soft clay pack]]s, they can expect}} {{Coins|{{min|{{#var:nuggetavggembag}}|{{GEP|Soft clay|10}}}}}} per nugget.
+
+A total of 380 golden nuggets are required to purchase all non-consumable items from the shop. Obtaining this many nuggets would require mining 12,160 [[pay-dirt]] on average, totaling a minimum of 912,000 [[experience]].
+
+==Additional rewards==
+Prospector Percy also offers permanent upgrades within the Motherlode Mine via dialogue.
+{| class="wikitable sortable" style="text-align:center;"
+! Upgrade
+! {{plinkp|Golden nugget|txt=Golden nuggets}}
+|-
+| Access to [[Motherlode Mine#Upper level|Upper floor]]{{efn|With 57 {{SCP|Mining}}}}
+| 100
+|-
+| Access to Super Hopper on upper floor{{efn|Only available for purchase after unlocking upper floor}}
+| 50
+|-
+| Pay-dirt sack upgrade{{efn|Allows the [[Sack (Motherlode Mine)|pay-dirt sack]] to hold up to 189 pay-dirt, up from 108}}
+| 200
+|- class="sortbottom"
+! Total
+! 350
+|}
+{{Notelist}}
+
+A total of 350 golden nuggets are required to purchase all permanent upgrades. On average, this requires mining 11,200 pay-dirt, granting a minimum of 840,000 experience.
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 8 May 2024
+|update = Project Rebalance: Skilling & Poll 81 MTA Changes
+|change = 
+* The requirement to unlock access to the upper level of the [[Motherlode Mine]] has been lowered from 72 to 57 [[Mining]].
+* Players can now pay 50 [[golden nugget]]s to access a super hopper on the upper level to deposit pay-dirt into.
+}}
+{{Subject changes
+|date = 23 February 2017
+|update = Shift-Click Drop & QoL
+|poll = Quality of Life - Ten Skilling Suggestions
+|change = For the price of 200 Nuggets, you can now double the capacity of the pay-dirt sack in Motherlode Mine by speaking to Prospector Percy.
+}}
+{{Subject changes
+|date = 21 April 2016
+|update = Deadman Changes & Implings
+|poll = Old School Content Poll 41: Bank placeholders & Skillcapes
+|change = The [[Bag full of gems]] has been added to Prospector Percy's Nugget Shop for 40 gold nuggets.
+}}
+{{Subject changes
+|date = 15 May 2014
+|update = Coal & gem bags and Attack options
+|change = Prospector Percy has expanded his store to include new coal and gem bags, costing 100 gold nuggets each.
+}}
+{{Subject changes footer}}
+
+{{Shops}}
+{{Motherlode Mine}}

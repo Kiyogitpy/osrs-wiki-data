@@ -1,0 +1,47 @@
+{{External|rs}}
+{{Infobox Construction
+|name = Wooden larder
+|image = [[File:Wooden larder built.png|250px]]
+|icon = [[File:Wooden larder icon.png]]
+|furniturename = Larder
+|release = [[31 May]] [[2006]]
+|update = PLAYER-OWNED HOUSES!
+|level = 9
+|experience = 228
+|room = [[Kitchen]]
+|hotspot = [[Larder space]]
+|flatpack = No
+|examine = A wooden larder to keep food cool.
+|id = 13565
+|itemid = 8233
+|leagueRegion = General
+}}
+A '''wooden larder''' can be built in the [[larder space]] of the [[kitchen]] in a [[player-owned house]], requiring 9 [[Construction]] and granting 228 [[experience]]. The player must have a [[hammer]], a [[saw]], and [[nails]] in their inventory to build it.
+
+Players may withdraw [[bucket of milk|milk]] from the larder, as well as [[tea leaves]] to make [[Cup of tea (Player-owned house)|tea]]. The larder never depletes of these resources.
+
+==Creation==
+{{Recipe
+|skill1 = Construction
+|skill1lvl = 9
+|skill1boostable = Yes
+|skill1exp = 228
+|members = Yes
+|ticks = 5
+|tools = Saw, Hammer
+|mat1 = Plank
+|mat1quantity = 8
+|mat2 = Steel nails
+|mat2quantity = 8
+|output1 = Wooden larder
+|output1pic = Wooden larder icon
+|output1cost = 0
+}}
+
+==Ingredients==
+{{DropsTableHead|leagueRegion=General}}
+{{DropsLineSkill|name=Bucket of milk|quantity=1|rarity=Always|skill=Construction|level=9}}
+{{DropsLineSkill|name=Tea leaves|quantity=1|rarity=Always|skill=Construction|level=9}}
+{{DropsTableBottom}}
+
+{{Kitchen}}

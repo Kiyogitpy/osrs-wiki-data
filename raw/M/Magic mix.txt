@@ -1,0 +1,105 @@
+{{External|rs}}
+{{Infobox Item
+|defver = 2
+|version1 = 1 dose
+|version2 = 2 dose
+|bucketname1 = (1)
+|bucketname2 = (2)
+|name1 = Magic mix(1)
+|name2 = Magic mix(2)
+|image1 = [[File:Magic mix(1).png]]
+|image2 = [[File:Magic mix(2).png]]
+|release = [[3 July]] [[2007]]
+|update = Barbarian Training
+|members = Yes
+|quest = No
+|tradeable = Yes
+|equipable = No
+|stackable = No
+|noteable = Yes
+|options = Drink, Empty, Drop
+|examine1 = One dose of fishy Magic potion.
+|examine2 = Two doses of fishy Magic potion.
+|value1 = 150
+|value2 = 200
+|weight1 = 0.045
+|weight2 = 0.075
+|exchange = Yes
+|id1 = 11515
+|id2 = 11513
+}}
+{{Synced switch
+|version1 = [[File:Magic mix(1) detail.png|left|130px]]
+|version2 = [[File:Magic mix(2) detail.png|left|130px|class=pageimage]]
+}}
+'''Magic mix''' is a [[barbarian potion]] that [[boosts]] a player's [[Magic]] level by 4 and heals 6 [[Hitpoints]]. It is made by adding [[caviar]] to a [[magic potion(2)]], requiring level 83 [[Herblore]] and giving 57 [[experience]]. This mix can only be created after completing the [[Herblore]] part of [[Barbarian training]] with [[Otto Godblessed]].
+
+Drinking a sip of the potion gives the message ''"You drink the lumpy potion"''. If the player drinks all doses or empties the potion, it will become a regular empty [[vial]].
+
+==Creation==
+{{Recipe
+|skill1 = Herblore
+|skill1lvl = 83
+|skill1boostable = Yes
+|skill1exp = 57
+|notes = {{SCP|Quest}} Learn [[Barbarian_Training#Barbarian_Herblore| Barbarian Herblore]]
+|members = Yes
+|ticks = 1
+|mat1 = Magic potion(2)
+|mat2 = Caviar
+|output1 = Magic mix(2)
+}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 15 April 2016
+|update = Bank Placeholder Feedback Changes
+|change = Half full potions could now be turned into bank placeholders.
+}}
+{{Subject changes 
+|date = 8 October 2015
+|update = Smoke Battlestaff Buff
+|poll = Old School Content Poll 36: Skilling Pets
+|change = The item was recoloured to distinguish it from [[Ranging mix]]es.
+}}
+{{Subject changes footer}}
+
+===Gallery (historical)===
+{{Switch infobox
+|text1 = 1 dose
+|item1 =
+|text2 = 2 dose
+|item2 =
+}}
+{|style="text-align: center" cellpadding="15"
+|
+{{Synced switch
+|version1 = [[File:Magic mix(1) (v1) detail.png|center|300x150px]]
+|version2 = [[File:Magic mix(2) (v1) detail.png|center|300x150px]] 
+}}
+|
+{{Synced switch
+|version1 = [[File:Magic mix(1) detail.png|center|300x150px]]
+|version2 = [[File:Magic mix(2) detail.png|center|300x150px]] 
+}}
+|-
+|
+{{Synced switch
+|version1 = [[File:Magic mix(1) v1.png|center]]
+|version2 = [[File:Magic mix(2) v1.png|center]] 
+}}
+|
+{{Synced switch
+|version1 = [[File:Magic mix(1).png|center]]
+|version2 = [[File:Magic mix(2).png|center]] 
+}}
+|-
+|3 July 2007 –<br/>8 October 2015
+|8 October 2015 –<br/>present
+|}
+
+{{Potions}}
+[[Category:Items storable in the potion storage]]
+[[Category:Temporary skill boost]]
+[[Category:Magic boosting items]]

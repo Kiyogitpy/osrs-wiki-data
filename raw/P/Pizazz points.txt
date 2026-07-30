@@ -1,0 +1,62 @@
+{{External|rs}}
+{{Infobox Currency
+|name = Pizazz points
+|release = [[4 January]] [[2006]]
+|update = Mage Training Arena
+|aka = Pizzaz
+|members = Yes
+}}
+'''Pizazz points''' are points that are awarded from participating in the rooms in the [[Mage Training Arena]]. They can be exchanged with the [[Rewards Guardian (Mage Training Arena)|Rewards Guardian]] for [[wand]]s, [[Infinity robes]], the [[Mage's book]], a [[Rune pouch|Rune Pouch]] if you do not already own one, [[runes]], or to unlock the [[Bones to Peaches]] spell. They are not a physical item and are thus untradeable between players, but players can see how many they have by talking to their [[progress hat]] they get from the Mage Training Arena.
+
+There is a '''maximum''' number of points a player can have in each activity:
+
+* Telekinetic pizazz points - 8,000 points
+* Graveyard pizazz points - 8,000 points
+* Enchantment pizazz points - 32,000 points
+* Alchemist pizazz points - 16,000 points
+
+If the maximum for an activity is reached, players '''''will''''' be allowed to enter that chamber, but will receive a warning before doing so.
+
+==Cost per point==
+The different types of Pizazz points have different costs per point associated with them. In the calculation of how much one point costs, it is assumed staves are used to compensate for all elemental runes (e.g. a [[Staff of fire]] for the [[Mage Training Arena/Alchemist's Playground|Alchemist's Playground]], and a [[Mud battlestaff]] for the [[Graveyard room]]).
+
+Assuming each maze in the [[Mage Training Arena/Telekinetic Theatre|Telekinetic Theatre]]  has the same probability to be assigned, an average of 8.3 spell casts are required for every maze. Factoring in the bonus 10 [[law rune]]s and 8 bonus points received after completing 5 mazes in a row, players will spend 31.5 law runes to gain 18 points. This means the cost per point in this room is {{NoCoins|{{#vardefineecho:tele|{{#expr:{{GEP|Law rune}}*31.5/18}}}}|c}}.
+
+In the [[Mage Training Arena/Creature Graveyard|Creature Graveyard]], we can assume an average cast of [[Bones to Bananas]] allows for depositing 20 bananas and eating the remaining bananas. This means every [[nature rune]] is worth 1.25 points in this room. This makes the cost per point {{NoCoins|{{#vardefineecho:grave|{{#expr:{{GEP|Nature rune}}/1.25}}}}|c}}.
+
+In the [[Mage Training Arena/Enchanting Chamber|Enchanting Chamber]], the cost per point strongly depends on the spell used to enchant items. For [[Lvl-1 Enchant]], every [[cosmic rune]] results in 1.1 point on average (due to the bonus every tenth shape. This makes the cost per point {{NoCoins|{{#vardefineecho:ench|{{#expr:{{GEP|Cosmic rune}}/1.1}}}}|c}} for this enchantment level. This cost can be divided by the level of enchantment used, up to [[Lvl-6 Enchant]] costing {{NoCoins|{{#vardefineecho:ench6|{{#expr:{{#var:ench}}/6}}}}|c}} (1/6th of the cost). When enchanting [[dragonstone]]s, the points for each level increases to 2, which means the price for Lvl-1 is {{NoCoins|{{#vardefineecho:dragonstone|{{#expr:{{GEP|Cosmic rune}}/2}}}}|c}}, and for Lvl-6 it is {{NoCoins|{{#var:dragonstone}}/6|c}}.
+
+Finally, in the [[Mage Training Arena/Alchemist's Playground|Alchemist's Playground]], the fastest strategy is to only alchemise items worth 30 coins. A conservative estimate is that roughly 10% of the time, the item worth 30 coins is free. This means that every [[nature rune]] is worth 33 coins on average. Since 1 point is awarded for every 100 coins deposited, every 3 nature runes are worth one point. This makes the cost per point {{NoCoins|{{#vardefineecho:alch|{{#expr:{{GEP|Nature rune}}*3}}}}|c}}. The cost per point can be further reduced by alchemising cheaper items whenever they are selected to spend no runes on alchemising.
+
+This gives the following table of cost per point:
+{| class="wikitable"
+!Category
+!Runes per point
+!Cost per point
+|-
+|Telekinetic
+|1.75
+|{{Coins|{{#var:tele}}}}
+|-
+|Graveyard
+|0.8
+|{{Coins|{{#var:grave}}}}
+|-
+|Enchantment (shapes)
+|0.91 ([[Lvl-1 Enchant|Lvl-1]]) – 0.15 ([[Lvl-6 Enchant|Lvl-6]])
+|{{Coins|{{#var:ench}}}} – {{Coins|{{#var:ench6}}}}
+|-
+|Enchantment (dragonstones)
+|0.5 (Lvl-1) – 0.08 (Lvl-6)
+|{{Coins|{{#var:dragonstone}}}} – {{Coins|{{#var:dragonstone}}/6}}
+|-
+|Alchemist
+|3
+|{{Coins|{{#var:alch}}}}
+|}
+
+==Buyable rewards==
+{{Mage Training Arena Shop stock}}
+
+{{Currencies}}
+{{Mage Training Arena}}

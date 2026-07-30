@@ -1,0 +1,255 @@
+{{External|rs=Sawmill (historical)}}
+{{Infobox Shop
+|version1 = Lumber Yard
+|version2 = Woodcutting Guild
+|version3 = Prifddinas
+|version4 = Auburnvale
+|name = Sawmill
+|image1 = [[File:Sawmill.png|x300px]]
+|image2 = [[File:Construction supplies (Woodcutting Guild).png|x300px]]
+|image3 = [[File:Construction supplies (Prifddinas).png|x300px]]
+|image4 = [[File:Construction supplies (Auburnvale).png|x300px]]
+|release1 = [[31 May]] [[2006]]
+|release2 = [[2 June]] [[2016]]
+|release3 = [[25 July]] [[2019]]
+|release4 = [[23 July]] [[2025]]
+|update1 = PLAYER-OWNED HOUSES!
+|update2 = The Woodcutting Guild
+|update3 = Song of the Elves
+|update4 = Varlamore: The Final Dawn Out Now
+|members = Yes
+|icon = [[File:Sawmill icon.png]]
+|location1 = [[Lumber Yard]]
+|location2 = [[Woodcutting Guild]]
+|location3 = [[Prifddinas]]
+|location4 = [[Auburnvale]]
+|owner1 = [[Sawmill operator]]
+|owner2 = [[Sawmill operator]]
+|owner3 = [[Sawmill Operator (Prifddinas)]]
+|owner4 = [[Sawmill Operator (Auburnvale)]]
+|special = [[Planks]]
+|map = No
+|leagueRegion1 = Misthalin
+|leagueRegion2 = Kourend
+|leagueRegion3 = Tirannwn
+|leagueRegion4 = Varlamore
+}}
+A '''sawmill''' is a [[shop]] which also serves as a facility, and facilitates the creation of planks. The [[sawmill operator]] working there can turn seven different kinds of [[logs]] into [[planks]] for a fee, and also sells [[Construction]] supplies: [[saw]]s, [[bolt of cloth|bolts of cloth]], and three kinds of [[nails]]; they share the same stock. Players can have their logs converted to planks by using the sawmill operator's "''Buy planks''" option. He is able to create regular [[plank]]s, [[oak plank]]s, [[teak plank]]s, [[mahogany plank]]s, [[camphor plank]]s, [[ironwood plank]]s, and [[rosewood plank]]s for the player assuming they have the requisite '''unnoted''' logs and enough [[coins]].
+
+There are currently four sawmills that are known to exist in [[Gielinor]]. One sawmill is in the [[Lumber Yard]] north-east of [[Varrock]], another is in the [[Woodcutting Guild]], a third in [[Prifddinas]], and a fourth in [[Auburnvale]]. Access to the sawmill in the Woodcutting Guild requires 60 [[Woodcutting]] in order to enter the Woodcutting Guild. The sawmill in Prifddinas requires completion of [[Song of the Elves]]. The sawmill in [[Auburnvale]] is less than half the distance to a bank than the one in the Woodcutting Guild, making it the closest sawmill to a bank of all sawmill locations.
+
+[[Sawmill voucher|Sawmill vouchers]] can be redeemed at any sawmill to receive twice as many planks per log. For example, a player that converts 1 [[Rosewood logs|Rosewood log]] with 1 sawmill voucher in their inventory will receive 2 [[Rosewood plank|Rosewood planks]], saving {{Coins|7500}} and the time that would have been spent woodcutting. Players must have sufficient space in their inventory or plank sack to do so, or the vouchers will '''not''' be used, with the excess logs that cannot be converted into 2 planks (due to lack of inventory space) being converted into 1 plank (without using a voucher) instead, which is more costly for the player.
+[[File:Sawmill interface.png|thumb|The interface to convert logs into planks.]]
+
+==Locations==
+{{ObjectTableHead}}
+{{ObjectLocLine
+|name = Sawmill
+|location = [[Lumber Yard]]
+|members = Yes
+|mapID = 0
+|plane = 0
+|x:3302,y:3492
+|mtype = pin
+|leagueRegion = Misthalin
+}}
+{{ObjectLocLine
+|name = Sawmill
+|location = [[Woodcutting Guild]]
+|members = Yes
+|mapID = 0
+|plane = 0
+|x:1623,y:3500
+|mtype = pin
+|leagueRegion = Kourend
+}}
+{{ObjectLocLine
+|name = Sawmill
+|location = [[Prifddinas]] Courtyard
+|members = Yes
+|mapID = 29
+|plane = 0
+|x:3316,y:6118
+|mtype = pin
+|leagueRegion = Tirannwn
+}}
+{{ObjectLocLine
+|name = Sawmill
+|location = [[Auburnvale]]
+|members = Yes
+|mapID = 0
+|plane = 0
+|x:1393,y:3370
+|mtype = pin
+|leagueRegion = Varlamore
+}}
+{{ObjectTableBottom}}[[Auburnvale]]'s sawmill is currently the closest one to a bank.
+
+==Prices==
+{| class="wikitable"
+|-
+!colspan=2|Item
+!Cost
+!colspan=2|Log needed
+|-
+|{{plinkt|Plank}}
+|{{coins|100}}
+|{{plinkt|Logs}}
+|-
+|{{plinkt|Oak plank}}
+|{{coins|250}}
+|{{plinkt|Oak logs}}
+|-
+|{{plinkt|Teak plank}}
+|{{coins|500}}
+|{{plinkt|Teak logs}}
+|-
+|{{plinkt|Mahogany plank}}
+|{{coins|1500}}
+|{{plinkt|Mahogany logs}}
+|-
+|{{plinkt|Camphor plank}}
+|{{coins|2500}}
+|{{plinkt|Camphor logs}}
+|-
+|{{plinkt|Ironwood plank}}
+|{{coins|5000}}
+|{{plinkt|Ironwood logs}}
+|-
+|{{plinkt|Rosewood plank}}
+|{{coins|7500}}
+|{{plinkt|Rosewood logs}}
+|}
+
+== Stock ==
+{{Main|Construction supplies}}
+{{StoreTableHead|sellmultiplier=1300|buymultiplier=500|delta=0|bucket=No}}
+{{StoreLine|name=Saw|stock=1000|restock=10}}
+{{StoreLine|name=Bolt of cloth|stock=1000|restock=100}}
+{{StoreLine|name=Bronze nails|stock=1000|restock=100}}
+{{StoreLine|name=Iron nails|stock=1000|restock=100}}
+{{StoreLine|name=Steel nails|stock=1000|restock=100}}
+{{StoreTableBottom}}
+'''Note:''' The stock is shared amongst the shops at each location.
+
+If there are less than 50 Bolts of cloth in stock, 50 is added to the store's stock when the interface is reopened. The same is true for Bronze nails, but with a threshold of 100 stock instead of 50. 
+
+==Making planks==
+===Lumber Yard===
+An efficient method to make regular or oak planks is obtain a full inventory of logs, take them to the [[Sawmill Operator]] and turn them into planks, then fill your [[Plank sack]] before obtaining a new inventory of logs. You can also make a small trek north to the [[Wilderness]] and fill a [[looting bag]] with the planks and obtain a new inventory to turn into planks, allowing an extra 25 logs per trip.
+
+*Although you can carry 28 items in the [[looting bag]] you will have to go to a bank to empty the bag before you can use those planks, as the bag is Deposit Only, so this method is only efficient if you are intending to cut regular/oak trees to take to the sawmill operator after the looting bag is full of planks from your first visit.
+*Hardcore Ironmen who do not want to risk death by entering the wilderness may choose to chop the oak trees next to the mill, turn them into planks, then run them back to the bank with an inventory of planks which weigh half as much as logs. When returning to the mill to chop oaks, you will then have an empty inventory. This method dramatically conserves run energy and saves time on banking oak logs.
+
+'''Note:''' You cannot fill both the looting bag and your inventory with logs and take them to the sawmill operator as he will only supply you with planks from logs that are in your inventory.
+
+There is a [[Balloon transport system|hot-air balloon]] slightly south of the sawmill that could be used from [[Castle Wars]], requiring completion of [[Enlightened Journey]] and having the [[Varrock]] route unlocked. Each trip would require a [[ring of dueling]] and a [[willow log]]. The ring of dueling can also be used to travel to [[Ferox Enclave]] to restore run energy via the [[Pool of Refreshment]].
+
+For those with 99 [[Crafting]], the hot-air balloon just outside the [[Crafting Guild]] can be used to travel to the Lumberyard for one willow log, using the [[Crafting cape]] to teleport back to the Crafting Guild for quick and easy banking, without additional teleportation costs.
+
+Another teleportation method is available through the [[ring of the elements]]. Using it to teleport to the [[Earth Altar]] puts the player very close to the Lumber Yard. Alternating between the Earth Altar teleport and to [[Castle Wars]] with the [[ring of dueling]] yields a quick turn around between a sawmill and a bank. This does require investing in ring of the elements, which costs {{Coins|{{GEP|Ring of the elements}}|c}}, and it is charged with one of each elemental rune and one law rune (costing {{Coins|{{GEP|Air rune}} + {{GEP|Water rune}} + {{GEP|Earth rune}} + {{GEP|Fire rune}} + {{GEP|Law rune}}|c}} per teleport), up to a maximum of 10,000 charges (costing {{Coins|({{GEP|Air rune}} + {{GEP|Water rune}} + {{GEP|Earth rune}} + {{GEP|Fire rune}} + {{GEP|Law rune}}) * 10000|c}} to fully charge).
+
+Due to its exceedingly high cost, players are strongly advised against using [[lumberyard teleport]]s, with each single-use scroll costing {{Nocoins|{{GEP|Lumberyard teleport}}|c}}.
+===Woodcutting Guild===
+Using the Sawmill in the [[Woodcutting Guild]], the player can make a full load of planks in 20 seconds by using a charged [[skills necklace]] and [[ring of dueling]]. Alternatively there is a [[bank chest]] in the western part of the guild.
+
+===Prifddinas===
+While the Sawmill operator in [[Prifddinas#Crwys_district|Crwys district of Prifddinas]] is a less efficient method of producing planks from previously obtained logs, it can be a very viable way of turning the nearby cut [[teak]] or [[mahogany]] trees into planks and subsequently banking them.
+
+Players can expect upwards of 500 teak or mahogany planks an hour with this method.
+
+===Auburnvale===
+Making planks at the Auburnvale sawmill is the most efficient method for plankmaking via banked logs as it is the closest sawmill to a bank. You can make up to 5400 planks per hour with 27 logs (averaging 18 second trips) and up to 6400 with 25 logs using log basket and plank sack (averaging 28 second trips).
+
+==Calculator==
+{| class="wikitable"
+|+Planks
+|-
+!colspan=2|Item
+!Plank Value (G.E)
+!Sawmill Cost
+!Log (Price)
+!Net Profit (x27 - Per inventory)
+!Gp/hr (25s trips)
+|-
+|{{plinkt|Plank}}
+|{{Coins|{{GEP|Plank}}}}
+|{{Coins|-100}} each
+|{{Coins|-{{GEP|Logs}}}}
+|{{Coins|{{GEP|Plank}} - {{GEP|Logs}} - 100}} ({{Coins|27 * ({{GEP|Plank}} - {{GEP|Logs}} - 100)}})
+|{{Coins|27 * ({{GEP|Plank}} - {{GEP|Logs}} - 100) * 3600 / 25}}
+|-
+|{{plinkt|Oak plank}}
+|{{Coins|{{GEP|Oak plank}}}}
+|{{Coins|-250}} each
+|{{Coins|-{{GEP|Oak logs}}}}
+|{{Coins|{{GEP|Oak plank}} - {{GEP|Oak logs}} - 250}} ({{Coins|27 * ({{GEP|Oak plank}} - {{GEP|Oak logs}} - 250)}})
+|{{Coins|27 * ({{GEP|Oak plank}} - {{GEP|Oak logs}} - 250) * 3600 / 25}}
+|-
+|{{plinkt|Teak plank}}
+|{{Coins|{{GEP|Teak plank}}}}
+|{{Coins|-500}} each
+|{{Coins|-{{GEP|Teak logs}}}}
+|{{Coins|{{GEP|Teak plank}} - {{GEP|Teak logs}} - 500}} ({{Coins|27 * ({{GEP|Teak plank}} - {{GEP|Teak logs}} - 500)}})
+|{{Coins|27*({{GEP|Teak plank}}-{{GEP|Teak logs}}-500)*3600/25}}
+|-
+|{{plinkt|Mahogany plank}}
+|{{Coins|{{GEP|Mahogany plank}}}}
+|{{Coins|-1,500}} each
+|{{Coins|-{{GEP|Mahogany logs}}}}
+|{{Coins|{{GEP|Mahogany plank}} - {{GEP|Mahogany logs}} - 1500}} ({{Coins|27 * ({{GEP|Mahogany plank}} - {{GEP|Mahogany logs}} - 1500)}})
+|{{Coins|27 * ({{GEP|Mahogany plank}} - {{GEP|Mahogany logs}} - 1500) * 3600 / 25}}
+|-
+|{{plinkt|Camphor plank}}
+|{{Coins|{{GEP|Camphor plank}}}}
+|{{Coins|-2,500}} each
+|{{Coins|-{{GEP|Camphor logs}}}}
+|{{Coins|{{GEP|Camphor plank}} - {{GEP|Camphor logs}} - 2500}} ({{Coins|27 * ({{GEP|Camphor plank}} - {{GEP|Camphor logs}} - 2500)}})
+|{{Coins|27 * ({{GEP|Camphor plank}} - {{GEP|Camphor logs}} - 2500) * 3600 / 25}}
+|-
+|{{plinkt|Ironwood plank}}
+|{{Coins|{{GEP|Ironwood plank}}}}
+|{{Coins|-5,000}} each
+|{{Coins|-{{GEP|Ironwood logs}}}}
+|{{Coins|{{GEP|Ironwood plank}} - {{GEP|Ironwood logs}} - 5000}} ({{Coins|27 * ({{GEP|Ironwood plank}} - {{GEP|Ironwood logs}} - 5000)}})
+|{{Coins|27 * ({{GEP|Ironwood plank}} - {{GEP|Ironwood logs}} - 5000) * 3600 / 25}}
+|-
+|{{plinkt|Rosewood plank}}
+|{{Coins|{{GEP|Rosewood plank}}}}
+|{{Coins|-7,500}} each
+|{{Coins|-{{GEP|Rosewood logs}}}}
+|{{Coins|{{GEP|Rosewood plank}} - {{GEP|Rosewood logs}} - 7500}} ({{Coins|27 * ({{GEP|Rosewood plank}} - {{GEP|Rosewood logs}} - 7500)}})
+|{{Coins|27 * ({{GEP|Rosewood plank}} - {{GEP|Rosewood logs}} - 7500) * 3600 / 25}}
+|}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 8 May 2024
+|update = Project Rebalance: Skilling & Poll 81 MTA Changes
+|change = The shop is no longer shared between ironman, UIM and GIM gamemodes.
+}}
+{{Subject changes
+|date = 16 April 2020
+|update = Poll 70 Game Improvements
+|poll = Old School Content Poll 70: Game Improvements
+|change = The menu for buying planks at the Sawmill has been updated to use the standard Make-X interface, as used for skilling activities like smelting and glassblowing.
+}}
+{{Subject changes
+|date = 2 June 2016
+|update = The Woodcutting Guild
+|poll = Old School Content Poll 43: Great Kourend Content
+|change = Added a sawmill with the Woodcutting Guild.
+}}
+{{Subject changes
+|date = 3 September 2015
+|update = Barrows Features & Saradomin's Light
+|change = The Buy-All Planks button for regular logs now converts all your logs into planks rather than just one.
+}}
+{{Subject changes footer}}
+
+{{Varrock}}
+{{Hosidius}}
+{{Prifddinas}}
+{{Auburnvale}}
+[[Category:Shops]]

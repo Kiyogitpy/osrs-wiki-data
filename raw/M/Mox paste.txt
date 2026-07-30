@@ -1,0 +1,206 @@
+{{Infobox Item
+|name = Mox paste
+|image = [[File:Mox paste.png]]
+|release = [[25 September]] [[2024]]
+|update = Varlamore: The Rising Darkness is OUT NOW
+|members = Yes
+|quest = No
+|tradeable = No
+|equipable = No
+|stackable = Yes
+|noteable = No
+|options = Drop
+|examine = A sticky, blue, sweet-smelling substance.
+|value = 30
+|alchable = No
+|weight = 0.510
+|id = 30005
+}}
+[[File:Mox paste detail.png|150px|left]]
+'''Mox paste''' is a reagent used to make Varlamorian potions in [[Mastering Mixology]]. It can be obtained by using low-level herbs or unfinished potions made with said herbs on the [[refiner]].
+
+The [[mixology lab notes]] (found at [[lab books]]helf near the bank) can be referenced for combinations used for each potion.
+
+==Creation==
+===Herbs===
+<tabber>
+Guam leaf=
+{{Recipe
+|skill1 = Herblore
+|skill1lvl = 1
+|skill1boostable = 
+|skill1exp = 6
+|members = Yes
+|ticks = 1
+|facilities = Refiner
+|mat1 = Guam leaf
+|mat1quantity = 1
+|output1 = Mox paste
+|output1quantity = 10
+}}
+|-|
+Marrentill=
+{{Recipe
+|skill1 = Herblore
+|skill1lvl = 1
+|skill1boostable = 
+|skill1exp = 6
+|members = Yes
+|ticks = 1
+|facilities = Refiner
+|mat1 = Marrentill
+|mat1quantity = 1
+|output1 = Mox paste
+|output1quantity = 13
+}}
+|-|
+Tarromin=
+{{Recipe
+|skill1 = Herblore
+|skill1lvl = 1
+|skill1boostable = 
+|skill1exp = 6
+|members = Yes
+|ticks = 1
+|facilities = Refiner
+|mat1 = Tarromin
+|mat1quantity = 1
+|output1 = Mox paste
+|output1quantity = 15
+}}
+|-|
+Harralander=
+{{Recipe
+|skill1 = Herblore
+|skill1lvl = 1
+|skill1boostable = 
+|skill1exp = 6
+|members = Yes
+|ticks = 1
+|facilities = Refiner
+|mat1 = Harralander
+|mat1quantity = 1
+|output1 = Mox paste
+|output1quantity = 20
+}}
+</tabber>
+===Unfinished Potions===
+<tabber>
+Guam leaf=
+{{Recipe
+|skill1 = Herblore
+|skill1lvl = 1
+|skill1boostable = 
+|skill1exp = 6
+|members = Yes
+|ticks = 1
+|facilities = Refiner
+|mat1 = Guam potion (unf)
+|mat1quantity = 1
+|output1 = Mox paste
+|output1quantity = 10
+}}
+|-|
+Marrentill=
+{{Recipe
+|skill1 = Herblore
+|skill1lvl = 1
+|skill1boostable = 
+|skill1exp = 6
+|members = Yes
+|ticks = 1
+|facilities = Refiner
+|mat1 = Marrentill potion (unf)
+|mat1quantity = 1
+|output1 = Mox paste
+|output1quantity = 13
+}}
+|-|
+Tarromin=
+{{Recipe
+|skill1 = Herblore
+|skill1lvl = 1
+|skill1boostable = 
+|skill1exp = 6
+|members = Yes
+|ticks = 1
+|facilities = Refiner
+|mat1 = Tarromin potion (unf)
+|mat1quantity = 1
+|output1 = Mox paste
+|output1quantity = 15
+}}
+|-|
+Harralander=
+{{Recipe
+|skill1 = Herblore
+|skill1lvl = 1
+|skill1boostable = 
+|skill1exp = 6
+|members = Yes
+|ticks = 1
+|facilities = Refiner
+|mat1 = Harralander potion (unf)
+|mat1quantity = 1
+|output1 = Mox paste
+|output1quantity = 20
+}}
+</tabber>
+
+==Creation cost==
+{| class="wikitable sortable align-center-1 align-center-4 align-right-5 align-right-6"
+! rowspan="2" colspan="2" |Herb
+! colspan="2" |Paste
+! colspan="2" |Cost/paste
+! colspan="4" |Opportunity cost{{efn|Calculates the amount of experience typically gained when using the herb in the normal potion granting the highest experience.}}
+|-
+!Type
+!Qty
+!Herb
+!(unf)
+! colspan="2"| Potion
+! XP
+! XP / Paste
+|-
+| {{plinkt|Guam leaf}}
+| {{plink|Mox paste|txt=Mox}}
+| 10
+| {{Coins|{{GEP|Guam leaf}}/10}}
+| {{Coins|{{GEP|Guam potion (unf)}}/10}}
+| {{plinkt|Attack potion(3)}}
+| 25
+| {{#expr:25 / 10 round 1}}
+|-
+| {{plinkt|Marrentill}}
+| {{plink|Mox paste|txt=Mox}}
+|13
+| {{Coins|{{GEP|Marrentill}}/13}}
+| {{Coins|{{GEP|Marrentill potion (unf)}}/13}}
+| {{plinkt|Antipoison(3)}}
+| 37.5
+| {{#expr:37.5 / 13 round 1}}
+|-
+| {{plinkt|Tarromin}}
+| {{plink|Mox paste|txt=Mox}}
+|15
+| {{Coins|{{GEP|Tarromin}}/15}}
+| {{Coins|{{GEP|Tarromin potion (unf)}}/15}}
+| {{plinkt|Serum 207 (3)}}
+| 50
+| {{#expr:50 / 15 round 1}}
+|-
+| {{plinkt|Harralander}}
+| {{plink|Mox paste|txt=Mox}}
+|20
+| {{Coins|{{GEP|Harralander}}/20}}
+| {{Coins|{{GEP|Harralander potion (unf)}}/20}}
+| {{plinkt|Energy potion(3)}}
+| 67.5
+| {{#expr:67.5 / 20 round 1}}
+|}
+{{notelist}}
+
+==Products==
+{{Uses material list|Mox paste}}
+
+{{Mastering Mixology}}

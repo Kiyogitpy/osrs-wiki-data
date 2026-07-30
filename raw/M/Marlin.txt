@@ -1,0 +1,79 @@
+{{Otheruses|cooked marlin|the raw form|raw marlin|the Barracuda Trials rank|Barracuda Trials}}
+{{Infobox Item
+|name = Marlin
+|image = [[File:Marlin.png]]
+|release = [[19 November]] [[2025]]
+|update = Sailing is OUT TODAY!
+|members = Yes
+|quest = No
+|tradeable = Yes
+|equipable = No
+|stackable = No
+|noteable = Yes
+|options = Eat, Drop
+|examine = Some nicely cooked marlin.
+|value = 170
+|weight = 0.650
+|exchange = Yes
+|id = 32352
+}}
+[[File:Marlin detail.png|130px|left]]
+'''Marlin''' is a type of [[fish]] that restores 24 [[Hitpoints]] when eaten, making it the highest immediate-healing single-bite food.
+
+It can be obtained by cooking [[raw marlin]] on a [[fire]] or [[cooking range]]. Cooking a marlin requires level 91 [[Cooking]], and grants 225 [[experience]] when successful. When cooking there is a chance to fail, resulting in a [[burnt marlin]]. The [[burn rate]] decreases as the player's Cooking level increases, but will never stop burning even at level 99 unless a [[cooking cape]] is equipped. 
+
+==Creation==
+{{Recipe
+|skill1 = Cooking
+|skill1lvl = 91
+|skill1boostable = Yes
+|skill1exp = 225
+|members = Yes
+|ticks = 4
+|facilities = Cooking range
+|mat1 = Raw marlin
+|output1 = Marlin
+}}
+
+===Cooking chance===
+{{DropLogProject|jagex=yes|success=yes}}
+
+{{Skilling success chart|label=Marlin cooking chance|showbefore=no
+|label1=Fire|low1=-1626|high1=217|req1=91|color1=orange|image1=Firemaking icon.png
+|label2=Range|low2=-1616|high2=227|req2=91|color2=saddlebrown|image2=Cooking range icon.png
+|label3=Hosidius +5%|low3=-1604|high3=239|req3=91|color3=red|image3=Cooking range icon.png
+|label4=Hosidius +10%|low4=-1591|high4=252|req4=91|color4=blue|image4=Cooking range icon.png
+}}
+
+==Money making==
+{{Mmgsection|Cooking raw marlin}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 13 May 2026
+|update = Sailing Changes and Gem Bag Expansion
+|change = The item was graphically updated to be more vibrant.
+}}
+{{Subject changes
+|date = 25 February 2026
+|update = Cow Boss is Out Today!
+|change = The skill guide now correctly displays that marlin requires 91 Cooking to cook instead of 93 Cooking.
+}}
+{{Subject changes footer}}
+
+===Gallery (historical)===
+{|style="text-align: center" cellpadding="15"
+|[[File:Marlin v1 detail.png|center|300x150px]]
+|[[File:Marlin  detail.png|center|300x150px]]
+|-
+|[[File:Marlin v1.png|center]]
+|[[File:Marlin.png|center]]
+|-
+|19 November 2025 –<br/>13 May 2026
+|13 May 2026 –<br/>Present
+|}
+
+{{Deep sea fishing}}
+{{Fish}}
+[[Category:Food]]

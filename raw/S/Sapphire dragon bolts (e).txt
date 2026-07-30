@@ -1,0 +1,172 @@
+{{Infobox Item
+|name = Sapphire dragon bolts (e)
+|image = [[File:Sapphire dragon bolts (e) 1.png]] [[File:Sapphire dragon bolts (e) 2.png]] [[File:Sapphire dragon bolts (e) 3.png]] [[File:Sapphire dragon bolts (e) 4.png]] [[File:Sapphire dragon bolts (e) 5.png]]
+|release = [[4 January]] [[2018]]
+|update = Dragon Slayer II
+|members = Yes
+|quest = No
+|tradeable = Yes
+|equipable = Yes
+|stackable = Yes
+|noteable = No
+|options = Wield, Drop
+|examine = Enchanted Dragon crossbow bolts, tipped with sapphire.
+|value = 780
+|weight = 0.000
+|exchange = Yes
+|id = 21940
+}}
+[[File:Sapphire dragon bolts (e) detail.png|left|150px]]
+'''Sapphire dragon bolts (e)''' are [[sapphire dragon bolts]] that are enchanted via the [[Enchant Crossbow Bolt (Sapphire)]] spell by a player with level 7 [[Magic]]. The spell enchants 10 bolts per cast, and uses 1 [[Cosmic rune|cosmic]], 1 [[mind rune|mind]], and 1 [[water rune]]. These bolts can only be used with a [[dragon crossbow]] or better.
+
+{{Listen
+|title = Clear Mind
+|align = right
+|filename = Sapphire bolts (e).ogg
+|image = [[File:Sapphire bolts special.gif]]
+|desc = A player activates the ''Clear Mind'' effect
+}}
+
+==Combat stats==
+{{Infobox Bonuses
+|astab = 0
+|aslash = 0
+|acrush = 0
+|amagic = 0
+|arange = 0
+|dstab = 0
+|dslash = 0
+|dcrush = 0
+|dmagic = 0
+|drange = 0
+|str = 0
+|rstr = +122
+|mdmg = 0
+|prayer = 0
+|slot = ammo
+}}
+
+==Special effect==
+Sapphire dragon bolts (e) have a chance of triggering the '''''Clear Mind''''' effect.
+
+''Clear Mind'' drains a portion of the target's [[Prayer points]] and grants them to the attacker. The chance of this effect occurring and amount drained varies when attacking [[Monsters]] or [[Players]]
+
+If the player has completed the [[Kandarin Diary#Hard|Hard Kandarin Diary]], there is a 10% increase of the likelihood that the special effect of an enchanted bolt will occur. This effect is '''always''' active regardless of whether or not the headgear is equipped.
+
+===NPC mechanics===
+The chance of the special effect occurring is 25% in PvM{{CiteTwitter|author=Mod Ash|url=https://twitter.com/jagexash/status/1633115030588731395|date=7 March 2023|archiveurl=https://reldo.runescape.wiki/i/27964003|archivedate=13 May 2026|quote=I think it'd be based on 25% (plus diary buffs) for any eligible NPC *if* you pass the accuracy/defence roll first.}} and increases to 27.5% with the Hard Diary completion.
+
+''Clear Mind'' drains 1/10th of the '''target's''' current [[Ranged]] level, rounded down, from the target's [[Prayer points|Prayer points.]] The attacker restores 1/8th of this amount as prayer points, even if the target does not visibly use overhead prayers. This means in most situations a player can expect to recover points equal to 1/80th of the enemy's Ranged level, rounded down.
+
+For example on creatures such as the [[Taloned Wyvern]] (Ranged level 90) you can expect to restore 1 Prayer point per activation, on a boss like [[Zulrah]] (Ranged level 300) the bolts can restore 3 Prayer points and on [[TzTok-Jad]] (Ranged level 960) the sapphire bolts can restore up to 12 Prayer points per activation.
+
+===Player mechanics===
+The base chance of the special effect occurring is 5% in PvP{{CiteTwitter|author=Mod Ash|url=https://twitter.com/jagexash/status/1633115030588731395|date=7 March 2023|archiveurl=https://reldo.runescape.wiki/i/27964003|archivedate=13 May 2026|quote=I think it'd be based on 25% (plus diary buffs) for any eligible NPC *if* you pass the accuracy/defence roll first.}} and increases to 5.5% with the Hard Diary completion.
+
+''Clear Mind'' drains 1/20th of the '''attacker's''' current [[Ranged]] level, rounded down, from the target's [[Prayer point]]s. The attacker gains half of that amount, rounded down again.{{CiteTwitter|author=Mod Ash|url=https://twitter.com/JagexAsh/status/731076518181490689|date=13 May 2016|archiveurl=https://reldo.runescape.wiki/i/104127|archivedate=13 February 2021|quote=The target loses points calculated as 1/20 of the attacker's current Ranged stat, and the attacker gains about half of them.}} For example, if the attacker has level 99 in Ranged, then the target loses 4 Prayer points, and the attacker gains 2. With boosts, up to 5 points can be drained, though only 2 points will be restored still.
+
+If the amount of Prayer points to be drained is higher than the number of Hitpoints the target has left, no more Prayer points can be drained than that number. The Prayer drain calculation also takes overhitting into account, resulting at times in a lower drain than might be expected from the damage roll alone.{{CiteTwitter|author=Mod Ash|url=https://twitter.com/JagexAsh/status/1671450166610501632|date=21 June 2023|archiveurl=https://reldo.runescape.wiki/i/107090|archivedate=21 June 2023|quote=I believe it calculates 5% of the attacker's visible stat, capped at the target's remaining health, taking into account any overhitting going on. The overhitting check may make it prone to draining a lot less than one might expect.}}
+
+==Creation==
+{{Recipe
+|skill1 = Magic
+|skill1lvl = 7
+|skill1boostable = Yes
+|skill1exp = 17.5
+|members = Yes
+|ticks = 3
+|mat1 = Sapphire dragon bolts
+|mat1quantity = 10
+|mat2 = Water rune
+|mat3 = Mind rune
+|mat4 = Cosmic rune
+|output1 = Sapphire dragon bolts (e)
+|output1quantity = 10
+}}
+
+{| class="wikitable sortable align-center-1 align-center-3 align-center-4 align-center-5" |
+|+ Steps
+! colspan="2" | Product !! Members !! Skills !! XP !! Materials
+|-
+| {{plinkt|Dragon bolts}} × 10
+| {{Members|yes}}
+| {{Plainlist|
+* {{SCP|Fletching|84}}
+}}
+| {{Plainlist|
+* {{SCP|Fletching|120}}
+}}
+| {{Plainlist|
+* 10 × {{Ilink|Dragon bolts (unf)|size=25x25|pic=Dragon bolts (unf)}}
+* 10 × {{Ilink|Feather|size=25x25|pic=Feather}}
+}}
+|-
+| {{plinkt|Sapphire bolt tips}} × 12
+| {{Members|yes}}
+| {{Plainlist|
+* {{SCP|Fletching|56}}
+}}
+| {{Plainlist|
+* {{SCP|Fletching|4}}
+}}
+| {{Plainlist|
+* 1 × {{Ilink|Sapphire|size=25x25|pic=Sapphire}}
+}}
+|-
+| {{plinkt|Sapphire dragon bolts}} × 10
+| {{Members|yes}}
+| {{Plainlist|
+* {{SCP|Fletching|84}}
+}}
+| {{Plainlist|
+* {{SCP|Fletching|47}}
+}}
+| {{Plainlist|
+* 10 × {{Ilink|Dragon bolts|size=25x25|pic=Dragon bolts}}
+* 10 × {{Ilink|Sapphire bolt tips|size=25x25|pic=Sapphire bolt tips}}
+}}
+|-
+| {{plinkt|Sapphire dragon bolts (e)}} × 10
+| {{Members|yes}}
+| {{Plainlist|
+* {{SCP|Magic|7}}
+}}
+| {{Plainlist|
+* {{SCP|Magic|17.5}}
+}}
+| {{Plainlist|
+* 10 × {{Ilink|Sapphire dragon bolts|size=25x25|pic=Sapphire dragon bolts}}
+* 1 × {{Ilink|Water rune|size=25x25|pic=Water rune}}
+* 1 × {{Ilink|Mind rune|size=25x25|pic=Mind rune}}
+* 1 × {{Ilink|Cosmic rune|size=25x25|pic=Cosmic rune}}
+}}
+|}
+
+==Used in recommended equipment==
+{{Used in recommended equipment|Sapphire dragon bolts (e)}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 25 January 2023
+|update = Wilderness Boss Rework
+|change = 
+*If the target's remaining Hitpoints are less than 5% of the attacker's Ranged level, the Prayer drain will be calculated using the target's remaining Hitpoints instead.
+*The ''Clear Mind'' special effect will now only activate if a bolt passes its accuracy check.
+}}
+{{Subject changes footer}}
+
+==Gallery==
+<gallery captionalign="center" widths="120">
+Sapphire dragon bolts (e) 1 detail.png|One enchanted sapphire dragon bolt
+Sapphire dragon bolts (e) 2 detail.png|Two enchanted sapphire dragon bolts
+Sapphire dragon bolts (e) 3 detail.png|Three enchanted sapphire dragon bolts
+Sapphire dragon bolts (e) 4 detail.png|Four enchanted sapphire dragon bolts
+Sapphire dragon bolts (e) detail.png|Five enchanted sapphire dragon bolts
+</gallery>
+
+==References==
+{{Reflist}}
+
+{{Bolts}}
+{{sapphire}}

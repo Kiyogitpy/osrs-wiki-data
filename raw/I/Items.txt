@@ -1,0 +1,275 @@
+{{External|rs|rsc}}
+In ''[[Old School RuneScape]]'', '''items''' are physical objects that a player may have in their [[inventory]] or [[bank]]. Players distinguish them by their names and graphics. The game internally distinguishes items by unique [[Item IDs|ID numbers]] and config names that are not visible to players in-game.
+
+==Characteristics==
+Items can be described by a number of characteristics:
+*'''Name''': Each item has an associated name that can be seen when hovering over the item on the ground, in the inventory, or in most other interfaces. Though most items have a unique name, in some cases distinct items have the same name, yet have different purposes.
+**Items use ''ucfirst'' capitalisation, wherein the first character of a string is capitalised, but the rest is not. One consequence of this is the item [['perfect' gold ore]], which begins with a lowercase letter because the first character is the apostrophe. This restriction only applies to items, so even though [[TzTok-Jad]]'s pet is capitalised as ''[[TzRek-Jad]]'' as an NPC follower, the inventory item is capitalised ''Tzrek-jad''.
+**While items can share the same visible name, such as "''Key''", every item has a distinct [[config name]] within the game's code. For example, the item "[[Key (Witch's House)|Key]]" used during [[Witch's House]] has the config name "<code>witches_shedkey</code>", while the item "[[Key (The Lost Tribe)|Key]]" used during the [[The Lost Tribe]] has the config name "<code>lost_tribe_chest_key</code>". These config names are used by [[Jagex Moderator]]s to uniquely identify items when writing the game's [[RuneScript]] code.
+*'''Graphics''': All obtainable items have graphics. The primary graphic for an item is defined as a 3-dimensional model that can be seen when the item is on the ground.
+**Items have a specific 36 x 32 pixel icon seen when the item is held in the [[inventory]]. The inventory icon also appears in the [[Grand Exchange]] box and the [[Equipment Stats|equipment screen]], though the outline and shadow vary between interfaces.[[File:Inventory icon generator.gif|thumb|250px|Mod West showcases the program used to generate inventory icons.]]
+**The inventory icon is generated from the 3-dimensional model used when the item is dropped on the floor. Artists set the rotation angle and translation that the model should be displayed at in the item's config file, and the game engine renders the item at the smaller size. This means that unlike true image sprites, artists don't have control over how the game renders items at a pixel-by-pixel level. Items that only have a destroy option and never appear on the floor still have a full 3D model defined in the code.
+**When an item is displayed in the [[chatbox]], it appears at the same angle as the inventory icon, but is displayed larger and shows additional texture and detail.
+**Equippable items have unique models for when the item is equipped on the player. These are also 3-dimensional models that are usually more detailed than the inventory or dropped appearance.
+**Items equipped in the [[head slot]] have a third unique model that can be seen in the chatbox when the player is talking. This can be even more detailed than the standard equipped model.
+**Some items may have unique graphics during animations or other situations. For example, a [[hammer]] cannot normally be equipped, but can still be seen in the player's hand during the smithing animation.
+*'''[[#Tradeability|Tradeability]]''': Many items may be [[traded]] between players. However, many [[quest]]-related, [[holiday]], and miscellaneous items cannot be traded, and cannot be transferred between players in any other way. These items are often called untradeables. Almost all tradeable items may be traded on the [[Grand Exchange]] and therefore are associated with a certain price range of [[coins]], which can change when the Grand Exchange updates its prices. A small number of items are tradeable between players but cannot be sold on the Grand Exchange; a full list is available on [[Grand Exchange/Non-tradeable items|non-tradeable items]]. Naturally, coins are an item that cannot be bought on the Grand Exchange as they are the primary [[currency]].
+*'''Coin value:''' Each item has a specific hard-coded value defined that is distinct from its Grand Exchange price. This value is used to calculate the price of the item in a shop, as well as the amount of coins awarded when casting [[High Alchemy]] or [[Low Level Alchemy]] on the item. Untradeable items may still sometimes be converted into coins using alchemy spells. An example of an item falling under this category is a partially [[degraded]] piece of [[Barrows equipment]] or the [[ecumenical key]].
+*'''[[Weight]]''': All unstackable items have weight which affects the player's ability to [[run]]. The higher a player's weight, the faster they lose energy while running. Stackable items do not contribute to the player's weight.
+*'''[[Stackable items|Item stacking]] (Stackability)''': Stackable items such as [[runes]] or [[coins]] will pile up in a single slot in the inventory. Non-stackable items such as [[bucket]]s will take one inventory slot per item. All items that are stackable have zero weight. Most non-stackable items may be converted to a stackable form using a [[bank note]], but bank noted items lose most of their properties as they just become a piece of paper. Bank noted items may be deposited in the bank and then withdrawn back as usable, unnoted, non-stackable items.
+*'''Equippability''': Some items, such as [[weapons]] or [[armour]], can be worn to give [[bonuses]] or penalties to different [[combat styles]]. Many equipped items also have other effects.
+*'''ID''': Every item has a unique number that identifies it, invisible to players in-game. Items that have the same visible name may have a unique item ID and be used for different purposes. The ID of an item can be used to lookup [[Grand Exchange price]]s and get additional information about an item from the game source, such as the examine text and value.
+**[[Unobtainable items]] exist within the game's code and have ID numbers assigned to them, but are never seen via normal gameplay. Instead, they are found within the game's cache. Some unobtainable items may appear in game in specific [[interface items|interfaces]] or animations, but never be picked up by players directly.
+**Item IDs can be shown on this wiki by navigating to the [[Special:Preferences#mw-prefsection-gadgets|user preferences]] page and enabling the "advanced data" gadget. The ID will then be shown on item articles at the bottom of the infobox.
+
+==Tradeability==
+{{See also|Category:Tradeable items|Category:Untradeable items}}
+Not every item is [[Trading|tradeable]] with other players. When ''RuneScape'' was first released, all items could be traded, until a [[Update:Latest RuneScape News (26 January 2002)|2002 update]] introduced the concept of untradeable items by barring players from trading certain quest items.
+
+With few exceptions, tradeable items can be:
+*Traded to other players via the [[Trading#First trade window|trade interface]].
+*Picked up by other players if the item is [[Drop|dropped]] onto the ground, typically after 1 minute.
+*Sold to a [[general store|general]] or [[speciality shop]].
+*[[High Level Alchemy|High]] or [[Low Level Alchemy|Low-alchemised]] into coins.
+*Converted into [[Bank note|notes]] at a bank.
+*Listed on the [[Grand Exchange]], with the exception of [[Grand Exchange/Non-tradeable items]].
+
+These properties do not apply to all tradeable items; for example, a [[membership bond]] is tradeable but cannot be noted or alchemised. These properties are also not exclusive to tradeable items: untradeable items may or may not be alchemiseable.
+
+[[Free-to-play]] accounts cannot trade [[members]]-only items with other players or sell them to shops, even if they are tradeable. Members' items can, however, be sold on the Grand Exchange, regardless of membership status or world type.
+
+[[Ironman Mode]] accounts are restricted from trading items between players entirely.
+
+==Dropping and destroying==
+{{Main|Drop}}
+A large number of items may be dropped on the ground through the right-click "Drop" option. How an item behaves once it is dropped depends on whether it is tradeable or untradeable. Tradeable items will become visible to other players one minute after being dropped to the ground, and disappear altogether after three minutes. This timer will keep ticking down if the player who dropped the item logs out, and will always stay on the same world it is dropped in. Dropped untradeable items however will not appear to other players, though they also despawn after three minutes. In contrast to tradeable items, untradeables are tied to the player who dropped them, and will appear in any world that player switches to. The despawn timer of these items is also paused while the player is logged out.
+
+{| class="wikitable"
+|+Dropped item behaviour
+|-
+!
+! style="text-align:left;"|UIM deathpile
+! style="text-align:left;"|Untradeable
+! style="text-align:left;"|Tradeable
+|-
+! style="text-align:left;" |World location
+|Cross-world
+|Cross-world
+|Same world
+|-
+! style="text-align:left;" |Visible to others
+|Never
+|Never
+|After 60 seconds
+|-
+! style="text-align:left;" |Despawn timer
+|60 minutes
+|3 minutes
+|3 minutes
+|-
+! style="text-align:left;" |Pauses on logout
+|Yes
+|Yes
+|No
+|}
+
+Dropped item behaviour can diverge from these rules in certain circumstances. Notably, nearly all items dropped in the [[Wilderness]] become visible to other players immediately; this is to discourage players from dropping their items before dying and quickly travelling back to pick them up. The only exceptions to this are cooked foods and potions, which never appear to other players in the Wilderness, to prevent clans and teams from dropping supplies for each other during a fight. Items dropped on [[Tutorial Island]] will disappear after only 30 seconds. Items placed on tables disappear after 10 minutes. Items dropped in [[instance]]s tend to have a much longer despawn timer, which is typically, but not always, set to three hours.{{CiteTwitter|author=Mod Ash|url=https://twitter.com/JagexAsh/status/1688468997375762432|date=7 August 2023|archiveurl=https://reldo.runescape.wiki/i/96330|archivedate=7 August 2023|quote=[Can you share instance item despawn timers? (...)] I believe those are 180 mins. This is not universal across all instances, but it's been enabled for quite a few repeatable boss rooms.}} [[Treasure Trails|Clue scrolls]] of all tiers have a despawn timer of one hour when dropped, except when dropped in instances with increased despawn timers, where they will instead respect the despawn timer of that instance. 
+
+Players can allow potions and food items to form a supply pile on death by enabling the corresponding option in the [[Settings#Options|Settings panel]], which will cause these items to persist across worlds and suspend their despawn timer on logout as though they were untradeable.
+
+There is a limit on the total number of items or item stacks that can remain on the ground within the same 8x8 tile game chunk.{{CiteTwitter|author=Mod Ash|url=https://twitter.com/JagexAsh/status/1276419645210267649|date=26 June 2020|archiveurl=https://reldo.runescape.wiki/i/103136|archivedate=6 August 2023|quote=[How wide would that vicinity be?] 8x8 tiles (...)}} If more than 129 tradeable items are dropped within that area, additional ones will begin to replace items already lying on the ground.{{CiteTwitter|author=Mod Ash|url=https://twitter.com/JagexAsh/status/1276417211771564033|date=26 January 2020|archiveurl=https://reldo.runescape.wiki/i/96490|archivedate=9 August 2023|quote=The restriction depends on how many items are in the vicinity, capped around 129.}} The order of priority is determined by the [[Grand Exchange#Guide prices|Grand Exchange guide value]] of the various items, with the lowest priced items being replaced first.{{CiteTwitter|author=Mod Ash|url=https://twitter.com/JagexAsh/status/1485539045761556481|date=24 January 2022|archiveurl=https://reldo.runescape.wiki/i/96921|archivedate=6 August 2023|quote=Guide price rather than alch price, if possible for the item. (...)}} For item stacks, the value of the whole stack is taken into account when determining its priority.{{CiteTwitter|author=Mod Ash|url=https://twitter.com/JagexAsh/status/1366840881811058688|date=2 March 2021|archiveurl=https://reldo.runescape.wiki/i/102598|archivedate=9 August 2023|quote=Should be working off the total value of the stack (i.e. price of 1 scale x number of scales), though I can't see exactly what the engine's doing under the hood.}} Untradeable items and items that are part of a supply pile do not count towards this limit.
+
+Some items have a "[[Destroy (Action)|Destroy]]" option instead of a "Drop" option as part of their right-click interface. This is commonly the case for [[quest items]], [[event rewards]], and untradeable items in general. Destroying an item will make it vanish instantly, rather than first being dropped to the ground. A chatbox message appears in most cases when the "Destroy" option is selected, prompting the player for confirmation, coupled with a short description of whether and how it may be reobtained.
+
+==Discontinuation==
+{{Main|Unobtainable items#Discontinued after 2013}}
+Unlike in ''[[rsw:RuneScape|RuneScape]]'', the team of ''[[Old School RuneScape]]'' have intentionally chosen to avoid introducing discontinued items to the game. All [[holiday items]] are able to be reobtained every year at their respective holiday dates. Whenever an item is in fact discontinued (such as the [[cabbage rune]], [[kristmas kebab]], or other items used during holiday events), any of the item still held by the player is removed from wherever it was stored.
+
+Despite this, a small number of items were [[Unobtainable items#Discontinued after 2013|discontinued]] for gameplay or technical reasons after the launch of ''Old School RuneScape''. For example, multiple versions of [[Bird nest#Discontinued nests|seed nests]] have been introduced when adding new seeds to the game, to avoid stockpiles of nests from introducing large numbers of new seeds on release. None of these discontinued items are tradeable between players.
+
+==Categories==
+{{div col|colwidth=20em}}
+*[[:Category:Items|Items]]
+*[[:Category:Grand Exchange items|Grand Exchange items]]
+*[[:Category:Untradeable items|Untradeable items]]
+*[[:Category:Quest items|Quest items]]
+{{div col end}}
+
+==Longest item names==
+Historically, item names in ''RuneScape'' could not exceed a certain number of pixels.{{CiteTwitter|author=Mod Ash|url=https://twitter.com/JagexAsh/status/1504473409568223252|date=17 March 2022|archiveurl=https://reldo.runescape.wiki/i/107716|archivedate=24 May 2023|quote=The limit was pixel width rather than characters. I'm afraid I never knew exactly how many pixels that was. It was relaxed when RS started working in German, though OSRS still has some of the older text hanging around.}} As a result, the longest item names prior to the launch of ''[[Old School RuneScape]]'' did not exceed 20 characters. This limit was lifted sometime after the launch of the [[Nightmare Zone]], where the [[anti-dragon shield (nz)]] surpassed the limit at 23 characters. Since an [[Update:Bounty Hunter Changes & Forestry Beta|update]] on 1 June 2023, members' items are now visible in free-to-play worlds with a "(Members)" suffix, thus the [[Corrupted morrigan's leather chaps (bh)|Corrupted morrigan's leather chaps (bh)(inactive)(Members)]] may be considered to span 58 characters. However, the actual item name did not change, leaving its true character count open to interpretation.
+
+===Overall===
+{| class="wikitable sortable align-center-1" style="text-align:left;"
+! colspan="2" |Item
+!Characters
+!Timeframe
+!Duration
+|-
+|{{plinkt|Trailblazer reloaded relic hunter (t3) armour set|txt=Strailblazer reloaded relic hunter (t3) armour set}}{{sic}} <!--- yes, strailblazer is what it was originally called due to a typo - please don't "correct" it --->
+|50/49<ref group="d" name="strailblazer">As a typo, the "S" was removed a week post-release.</ref>
+|15 November 2023&ndash;23 November 2023<br> 23 November&ndash;present (tied)
+|7 days<br>{{#expr:floor({{DateDiff|23 November 2023}})}} days (tied)
+|-
+|{{plinkt|Corrupted morrigan's leather chaps (bh)(inactive)}}
+|49
+|24 May 2023&ndash;15 November 2023<br>23 November&ndash;present (tied)
+| 175 days<br>{{#expr:floor({{DateDiff|23 November 2023}})}} days (tied)
+|-
+|{{plinkt|Hardened wristbands of the arena (broken)}}
+|41
+|16 March 2022&ndash;24 May 2023
+|434 days
+|-
+|{{plinkt|Trailblazer relic hunter (t1) armour set}}
+| rowspan="3" |40
+| rowspan="3" |6 January 2021&ndash;16 March 2022
+| rowspan="3" |434 days
+|-
+|{{plinkt|Trailblazer relic hunter (t2) armour set}}
+|-
+|{{plinkt|Trailblazer relic hunter (t3) armour set}}
+|-
+|{{plinkt|Rune scimitar ornament kit (saradomin)}}
+|38
+|11 April 2019&ndash;6 January 2021
+|636 days
+|-
+|{{plinkt|Charge dragonstone jewellery scroll}}
+|35
+|6 July 2016&ndash;11 April 2019
+|1009 days
+|-
+|{{plinkt|Dragon legs/skirt ornament kit|pic=Dragon legs+skirt ornament kit|txt=Dragon plate/skirt ornament kit}}
+|31
+|12 June 2014&ndash;6 July 2016
+|755 days
+|-
+|{{plinkt|Box of chocolate strawberries}}
+|29
+|13 February 2014&ndash;12 June 2014
+|119 days
+|-
+|{{plinkt|Unfinished broad bolt pack}}
+|26
+|6 January 2014&ndash;13 February 2014
+|38 days
+|-
+|{{plinkt|Anti-dragon shield (nz)}}
+|23
+|5 September 2013&ndash;6 January 2014
+|123 days
+|-
+! colspan="5" | On launch, item names had a pixel width limit of 20 characters.
+|}
+{{Reflist|group="d"}}
+
+===Top 33===
+{| class="wikitable sortable align-left-2" style="text-align:center;"
+! colspan="2" |Item
+!Characters
+!Position
+|-
+|{{plinkt|Corrupted morrigan's leather chaps (bh)(inactive)}}
+| rowspan="4" |49
+| rowspan="4" |1
+|-
+|{{plinkt|Trailblazer reloaded relic hunter (t1) armour set}}
+|-
+|{{plinkt|Trailblazer reloaded relic hunter (t2) armour set}}
+|-
+|{{plinkt|Trailblazer reloaded relic hunter (t3) armour set}}
+|-
+|{{plinkt|Corrupted morrigan's leather body (bh)(inactive)}}
+|48
+|5
+|-
+|{{plinkt|Corrupted zuriel's robe bottom (bh)(inactive)}}
+| rowspan="2" |45
+| rowspan="2" |6
+|-
+|{{plinkt|Trailblazer reloaded rejuvenation pool scroll}}
+|-
+|{{plinkt|Corrupted statius's full helm (bh)(inactive)}}
+| rowspan="3" |44
+| rowspan="3" |8
+|-
+|{{plinkt|Corrupted statius's platebody (bh)(inactive)}}
+|-
+|{{plinkt|Corrupted statius's platelegs (bh)(inactive)}}
+|-
+|{{plinkt|Corrupted vesta's plateskirt (bh)(inactive)}}
+|43
+|11
+|-
+|{{plinkt|Corrupted vesta's chainbody (bh)(inactive)}}
+| rowspan="3" |42
+| rowspan="3" |12
+|-
+|{{plinkt|Corrupted zuriel's robe top (bh)(inactive)}}
+|-
+|{{plinkt|Trailblazer reloaded blowpipe ornament kit}}
+|-
+|{{plinkt|Hardened wristbands of the arena (broken)}}
+| rowspan="3" |41
+| rowspan="3" |15
+|-
+|{{plinkt|Trailblazer reloaded bulwark ornament kit}}
+|-
+|{{plinkt|Trailblazer reloaded home teleport scroll}}
+|-
+|{{plinkt|Corrupted morrigan's coif (bh)(inactive)}}
+| rowspan="4" |40
+| rowspan="4" |18
+|-
+|{{plinkt|Trailblazer relic hunter (t1) armour set}}
+|-
+|{{plinkt|Trailblazer relic hunter (t2) armour set}}
+|-
+|{{plinkt|Trailblazer relic hunter (t3) armour set}}
+|-
+|{{plinkt|Corrupted morrigan's leather chaps (bh)}}
+| rowspan="2" |39
+| rowspan="2" |22
+|-
+|{{plinkt|Morrigan's leather chaps (bh)(inactive)}}
+|-
+|{{plinkt|Corrupted morrigan's leather body (bh)}}
+| rowspan="10" |38
+| rowspan="10" |24
+|-
+|{{plinkt|Corrupted zuriel's hood (bh)(inactive)}}
+|-
+|{{plinkt|Corrupted tumeken's shadow (uncharged)}}
+|-
+|{{plinkt|Morrigan's leather body (bh)(inactive)}}
+|-
+|{{plinkt|Morrigan's throwing axe (bh)(inactive)}}
+|-
+|{{plinkt|Rune scimitar ornament kit (saradomin)}}
+|-
+|{{plinkt|Shattered relic hunter (t1) armour set}}
+|-
+|{{plinkt|Shattered relic hunter (t2) armour set}}
+|-
+|{{plinkt|Shattered relic hunter (t3) armour set}}
+|-
+|{{plinkt|Trailblazer reloaded rejuvenation pool}}
+|}
+
+==Trivia==
+*If one selects the option to "take" an item, and the item disappears before reaching it (or picking it up), a message that says "Too late - it's gone!" will show in the chat box.
+*Items in the inventory will remain there even if the player is wielding them in an animation, such as an axe when chopping a tree.
+*The maximum amount of an item the player can have on an interface ([[bank]], [[inventory]], [[Grand Exchange]] slot, etc) is {{formatnum:{{#expr: 2^31-1}}}} due to the amount being stored as a signed 32-bit Integer. In the Java programming language, an integer has a maximum value of 2<sup>31</sup> - 1 or {{formatnum:{{#expr: 2^31-1}}}}, per the definition of a Java integer as 32 bits.
+*Items are referred to as "''objects''" by Jagex internally in the game code.
+
+==See also==
+*[[Findable items]]
+*[[Interface items]]
+*[[Items Kept on Death]]
+*[[Quest items]]
+*[[Unobtainable items]]
+
+==References==
+{{reflist}}
+
+[[Category:Items| ]]

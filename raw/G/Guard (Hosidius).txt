@@ -1,0 +1,158 @@
+{{Infobox Monster
+|version1 = Bow
+|version2 = Staff
+|name = Guard
+|image1 = [[File:Guard (Hosidius, bow).png|120px]] [[File:Guard (Hosidius, bow 2).png|120px]]
+|image2 = [[File:Guard (Hosidius, staff).png|120px]] [[File:Guard (Hosidius, staff 2).png|120px]]
+|release = [[23 May]] [[2019]]
+|update = Hosidius Rework and Deadman Beta
+|members = Yes
+|combat1 = 22
+|combat2 = 19
+|size = 1
+|examine = He tries to keep order around here.
+|xpbonus = 0
+|max hit = 4
+|aggressive = No
+|poisonous = No
+|attack style1 = [[Ranged]]
+|attack style2 = [[Crush]]
+|attack speed = 6
+|respawn = 50
+|hitpoints = 22
+|att = 15
+|str = 15
+|def = 16
+|mage = 1
+|range1 = 26
+|range2 = 1
+|attbns = 6
+|strbns = 10
+|amagic = 0
+|mbns = 0
+|arange = 0
+|rngbns = 0
+|dstab = 5
+|dslash = 5
+|dcrush = 5
+|dmagic = -4
+|dlight = 5
+|dstandard = 5
+|dheavy = 5
+|poisonresistance = 0
+|venomresistance = 0
+|immunecannon = No
+|immunethrall = No
+|id1 = 397,398
+|id2 = 399,400
+}}
+'''Hosidius guards''' can be found around [[Hosidius]], in [[Great Kourend]]. In most ways, they act like common [[guard]]s, sharing the same drops and being pickpocketable at level 40 [[Thieving]] for the same 30 [[coins]] and 46.8 Thieving [[experience]]. However, unlike regular guards, some Hosidius guards are equipped with bows, and thus attack with range.
+
+==Locations==
+{{LocTableHead}}
+{{LocLine
+|name = Guard (Hosidius)
+|location = [[Hosidius]]
+|levels = 19, 22
+|members = Yes
+|mapID = 0
+|plane = 0
+|x:1738,y:3592|x:1741,y:3591|x:1786,y:3598|x:1788,y:3596|x:1770,y:3633|x:1772,y:3634|x:1743,y:3565|x:1744,y:3564|x:1758,y:3565|x:1760,y:3563
+|mtype = pin
+|leagueRegion = kourend
+}}
+{{LocTableBottom}}
+
+==Drops==
+{{DropLogProject|jagex=yes}}
+
+{{Average drop value|mobname=Hosidius guard}}
+===100%===
+{{DropsTableHead}}
+{{DropsLine|name=Bones|quantity=1|rarity=Always}}
+{{DropsTableBottom}}
+
+===Runes and ammunition===
+{{DropsTableHead}}
+{{DropsLine|name=Iron bolts|quantity=2-12|rarity=10/128}}
+{{DropsLine|name=Steel arrow|quantity=1|rarity=4/128}}
+{{DropsLine|name=Bronze arrow|quantity=1|rarity=3/128}}
+{{DropsLine|name=Air rune|quantity=6|rarity=2/128}}
+{{DropsLine|name=Earth rune|quantity=3|rarity=2/128}}
+{{DropsLine|name=Fire rune|quantity=2|rarity=2/128}}
+{{DropsLine|name=Chaos rune|quantity=1|rarity=1/128}}
+{{DropsLine|name=Nature rune|quantity=1|rarity=1/128}}
+{{DropsLine|name=Blood rune|quantity=1|rarity=1/128}}
+{{DropsLine|name=Steel arrow|quantity=5|rarity=1/128}}
+{{DropsTableBottom}}
+
+===Seeds===
+{{GeneralSeedDropTableInfo|18/128}}
+{{DropsTableHead}}
+{{GeneralSeedDropLines|18/128|22}}
+{{DropsTableBottom}}
+
+===Coins===
+{{DropsTableHead}}
+{{DropsLine|name=Coins|quantity=1|rarity=19/128|gemw=No}}
+{{DropsLine|name=Coins|quantity=7|rarity=16/128|gemw=No}}
+{{DropsLine|name=Coins|quantity=12|rarity=9/128|gemw=No}}
+{{DropsLine|name=Coins|quantity=4|rarity=8/128|gemw=No}}
+{{DropsLine|name=Coins|quantity=25|rarity=4/128|gemw=No}}
+{{DropsLine|name=Coins|quantity=17|rarity=4/128|gemw=No}}
+{{DropsLine|name=Coins|quantity=30|rarity=2/128|gemw=No}}
+{{DropsTableBottom}}
+
+===Other===
+{{DropsTableHead}}
+{{DropsLine|name=Nothing|rarity=10/128}}
+{{DropsLine|name=Iron dagger|quantity=1|rarity=6/128}}
+{{DropsLine|name=Body talisman|quantity=1|rarity=1/128}}
+{{DropsLine|name=Grain|quantity=1|rarity=1/128}}
+{{DropsLine|name=Iron ore|quantity=1|rarity=1/128}}
+{{DropsTableBottom}}
+{{Reflist|group=d}}
+
+===Tertiary===
+{{DropsTableHead}}
+{{DropsLineClue|type=medium|rarity=1/128}}
+{{DropsTableBottom}}
+
+==Pickpocketing==
+Guards are a decent alternative to [[Master Farmer]]s, as they give 30 [[coins]] (rather than [[seeds]]), and slightly more experience.
+
+===Pickpocketing info===
+{{Thieving info
+|name = Guard
+|level = 40
+|xp = 46.8
+|type = Pickpocket
+|tool = None
+|damage = 2
+}}
+{{DropsTableHead}}
+{{DropsLineSkill|name=Coins|quantity=30|rarity=Always|skill=Thieving}}
+{{DropsTableBottom}}
+
+===Pickpocket chance===
+{{Skilling success chart|label=Guard pickpocket chance|showbefore=no
+|label1=Normal|low1=50|high1=240|req1=40|color1=gray|image1=Thief Guard.png
+|label2=Gloves of silence|low2=52|high2=252|req2=40|color2=darkblue|image2=Gloves of silence.png
+|label3=Ardougne Diary|low3=55|high3=264|req3=67|color3=black|image3=Ardougne cloak 3.png
+|label4=Thieving cape + Ardougne Diary|low4=60|high4=290|req4=99|color4=purple|image4=Thieving cape.png
+}}
+
+==Dialogue==
+{{Hastranscript|npc}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 16 June 2021
+|update = A Kingdom Divided
+|change = Name changed from "Town Guard" to "Guard".
+}}
+{{Subject changes footer}}
+
+{{Pickpocket}}
+{{Hosidius}}

@@ -1,0 +1,1672 @@
+{{External|rsc=Maximum Bonuses in RuneScape Classic}}
+{{Redirect|Bis|information on the fairy ring code (to [[Ardougne Zoo]])|Fairy ring#BIS}}
+{{See also|Armour/Lowest bonuses|Armour/Most expensive}}
+This page lists the items with the highest specific bonuses for each slot.
+
+Note that you can not directly compare weapons since they all have different speeds. For instance a setup with a [[maximum hit]] of 30 and a speed of 4 should have a damage output roughly equal to a setup with maximum hit of 45 and speed 6. In other words don't consider the weapons listed on this page to be "best" just because they have the highest bonuses, often that means these weapons are also very slow.
+
+To compare weapons you should ideally use a DPS (Damage per Second) calculator. The OSRS Wiki offers its own [https://tools.runescape.wiki/osrs-dps/ DPS Calculator].
+
+==Members==
+===Attack bonuses===
+====Stab====
+{| class="mw-collapsible wikitable align-center-2" style="width: 100%;"<!--
+-->{{#vardefine:int|0}}{{#vardefine:1hweap|0}}{{#vardefine:2hweap|0}}{{#vardefine:shield|0}}{{#vardefine:1htotal|0}}{{#vardefine:2htotal|0}}
+|-
+! width=0% |Slot
+! width=0% |Image
+! width=10% |Item
+! width=0% |Stab<br/>bonus
+! width=100% |Notes
+|-
+|{{plinkp|Worn Equipment#Head slot|pic=Head slot}}
+|{{plinkt|Fighter hat}}
+| {{+=|int|+5|echo=2}}
+|Requires {{SCP|Defence|45}} to wear. Must also have 275 [[Honour points]] in each role from the [[Barbarian Assault]] [[minigame]].
+|-
+|{{plinkp|Worn Equipment#Neck slot|pic=Neck slot}}
+|{{plinkt|Amulet of rancour}}
+| {{+=|int|+25|echo=2}}
+|Requires {{SCP|Hitpoints|90}} to wear.
+|-
+|{{plinkp|Worn Equipment#Body slot|pic=Body slot}}
+|{{plinkt|Mixed hide top}}
+| {{+=|int|+4|echo=2}}
+|Requires {{SCP|Ranged|60}} and {{SCP|Defence|50}} to wear.
+|-
+|{{plinkp|Worn Equipment#Legs slot|pic=Legs slot}}
+|{{plinkt|Mixed hide legs}}
+| {{+=|int|+3|echo=2}}
+|Requires {{SCP|Ranged|60}} to wear.
+|-
+|{{plinkp|Worn Equipment#Feet_slot|pic=Boots slot}}
+|{{plinkt|Avernic treads (max)}}
+| {{+=|int|+5|echo=2}}
+|Requires {{SCP|Magic|80}}, {{SCP|Strength|80}}, {{SCP|Ranged|80}} and {{SCP|Defence|80}} to wear.
+|-
+|{{plinkp|Worn Equipment#Cape slot|pic=Cape slot}}
+|{{plinkt|Ardougne cloak 4}}
+| {{+=|int|+6|echo=2}}
+|Requires completion of the Elite [[Ardougne Diary]].
+|-
+|{{plinkp|Worn Equipment#Shield slot|pic=Shield slot}}
+|{{plinkt|Avernic defender}}
+| {{#vardefineecho:shield|+30}}
+|Requires a [[dragon defender]] and [[avernic defender hilt]], {{SCP|Attack|70}} and {{SCP|Defence|70}} (Requires {{SCP|Strength|60}} with {{SCP|Attack|70}}, or {{SCP|Attack|99}} to get the dragon defender.) 
+|-
+|{{plinkp|Worn Equipment#Hands slot|pic=Hands slot}}
+|{{plinkt|Ferocious gloves}}
+| {{+=|int|+16|echo=2}}
+|Requires {{SCP|Attack|80}} and {{SCP|Defence|80}} to wear.
+|-
+|{{plinkp|Worn Equipment#Ring slot|pic=Ring slot}}
+|{{plinkt|Treasonous ring (i)}}
+| {{+=|int|+8|echo=2}}
+|The [[treasonous ring]] initially gives +4 [[stab]] bonus. However, players can imbue their ring via [[Soul Wars]] or the [[Nightmare Zone]] to double the ring's bonuses to +8.
+|-
+|{{plinkp|Worn Equipment#Weapon slot|pic=Weapon slot}}
+|{{plinkt|Osmumten's fang}}
+| {{#vardefineecho:1hweap|+105}}
+|Requires {{SCP|Attack|82}} to wield. Slightly outclassed by the [[keris partisan of Amascut]] at +108, though it can only be used within the [[Tombs of Amascut]].
+|-
+|{{plinkp|Worn Equipment#Two-handed items|pic=2h slot}}
+|{{plinkt|Dual macuahuitl}}
+| {{#vardefineecho:2hweap|+115}}
+|Requires {{SCP|Attack|70}} and {{SCP|Strength|75}} to wield.
+|-
+! colspan="3" |TOTAL<!--
+-->{{+=|1htotal|{{#var:int}}+{{#var:1hweap}}+{{#var:shield}}}}{{+=|2htotal|{{#var:int}}+{{#var:2hweap}}}}
+| style="text-align:left;" | '''+{{max|{{#var:1htotal}}|{{#var:2htotal}}}}'''
+| style="text-align:left;" | +{{min|{{#var:1htotal}}|{{#var:2htotal}}}} if using the [[dual macuahuitl]].
+|}
+
+The tradeable items would cost {{NoCoins|{{GEP|Amulet of rancour}} + {{GEP|Bandos chestplate}} + {{GEP|Bandos tassets}} + {{GEP|Boots of brimstone}} + {{GEP|Hydra leather}} + {{GEP|Treasonous ring}} + {{GEP|Dual macuahuitl}}|c}} if using the [[dual macuahuitl]], or {{NoCoins|{{GEP|Amulet of rancour}} + {{GEP|Bandos chestplate}} + {{GEP|Bandos tassets}} + {{GEP|Boots of brimstone}} + {{GEP|Hydra leather}} + {{GEP|Treasonous ring}} + {{GEP|Osmumten's fang}} + {{GEP|Avernic defender hilt}}|c}} if using an [[Osmumten's fang]] and an [[Avernic defender]].
+
+====Slash====
+{| class="mw-collapsible wikitable align-center-2" style="width: 100%;"<!--
+-->{{#vardefine:int|0}}{{#vardefine:1hweap|0}}{{#vardefine:2hweap|0}}{{#vardefine:shield|0}}{{#vardefine:1htotal|0}}{{#vardefine:2htotal|0}}
+|-
+! width=0% |Slot
+! width=0% |Image
+! width=10% |Item
+! width=0% |Slash<br/>bonus
+! width=100% |Notes
+|-
+|{{plinkp|Worn Equipment#Head slot|pic=Head slot}}
+|{{plinkt|Oathplate helm}}
+| {{+=|int|+10|echo=2}}
+|Requires {{SCP|Defence|78}} to wear.
+|-
+|{{plinkp|Worn Equipment#Neck slot|pic=Neck slot}}
+|{{plinkt|Amulet of rancour}}
+| {{+=|int|+25|echo=2}}
+|Requires {{SCP|Hitpoints|90}} to wear.
+|-
+|{{plinkp|Worn Equipment#Body slot|pic=Body slot}}
+|{{plinkt|Oathplate chest}}
+| {{+=|int|+16|echo=2}}
+|Requires {{SCP|Defence|78}} to wear.
+|-
+|{{plinkp|Worn Equipment#Legs slot|pic=Legs slot}}
+|{{plinkt|Oathplate legs}}
+| {{+=|int|+12|echo=2}}
+|Requires {{SCP|Defence|78}} to wear.
+|-
+|{{plinkp|Worn Equipment#Feet_slot|pic=Boots slot}}
+|{{plinkt|Avernic treads (max)}}
+| {{+=|int|+5|echo=2}}
+|Requires {{SCP|Magic|80}}, {{SCP|Strength|80}}, {{SCP|Ranged|80}} and {{SCP|Defence|80}} to wear.
+|-
+|{{plinkp|Worn Equipment#Cape slot|pic=Cape slot}}
+|{{plinkt|Infernal cape}}
+| {{+=|int|+4|echo=2}}
+|Requires completion of the [[Inferno]].
+|-
+|{{plinkp|Worn Equipment#Shield slot|pic=Shield slot}}
+|{{plinkt|Avernic defender}}
+| {{#vardefineecho:shield|+29}}
+|Requires a [[dragon defender]] and [[avernic defender hilt]], {{SCP|Attack|70}} and {{SCP|Defence|70}}.
+|-
+|{{plinkp|Worn Equipment#Hands slot|pic=Hands slot}}
+|{{plinkt|Ferocious gloves}}
+| {{+=|int|+16|echo=2}}
+|Requires {{SCP|Attack|80}} and {{SCP|Defence|80}} to wear.
+|-
+|{{plinkp|Worn Equipment#Ring slot|pic=Ring slot}}
+|{{plinkt|Bellator ring}}
+| {{+=|int|+20|echo=2}}
+|Requires completion of [[Desert Treasure II - The Fallen Empire]] to wear.
+|-
+|{{plinkp|Worn Equipment#Weapon slot|pic=Weapon slot}}
+|{{plinkt|Zombie axe}}
+| {{#vardefineecho:1hweap|+105}}
+|Requires {{SCP|Attack|65}} to wield.
+|-
+|{{plinkp|Worn Equipment#Two-handed items|pic=2h slot}}
+|{{plinkt|Soulreaper axe}}
+| {{#vardefineecho:2hweap|+134}}
+|Requires {{SCP|Attack|80}} and {{SCP|Strength|80}} to wield.
+|-
+! colspan="3" |TOTAL<!--
+-->{{+=|1htotal|{{#var:int}}+{{#var:1hweap}}+{{#var:shield}}}}{{+=|2htotal|{{#var:int}}+{{#var:2hweap}}}}
+| style="text-align:left;" | '''+{{max|{{#var:1htotal}}|{{#var:2htotal}}}}'''
+| style="text-align:left;" | +{{min|{{#var:1htotal}}|{{#var:2htotal}}}} if using the [[Soulreaper axe]].
+|}
+
+The tradeable items would cost {{NoCoins|{{GEP|Oathplate helm}} + {{GEP|Amulet of rancour}} + {{GEP|Oathplate chest}} + {{GEP|Oathplate legs}} + {{GEP|Primordial boots}} + {{GEP|Hydra leather}} + {{GEP|Bellator ring}} + {{GEP|Soulreaper axe}}|c}} if using a [[soulreaper axe]], or {{NoCoins|{{GEP|Oathplate helm}} + {{GEP|Amulet of rancour}} + {{GEP|Oathplate chest}} + {{GEP|Oathplate legs}} + {{GEP|Primordial boots}} + {{GEP|Hydra leather}} + {{GEP|Bellator ring}} + {{GEP|Zombie axe}} + {{GEP|Avernic defender hilt}}|c}} if using a [[Zombie axe]] and an [[Avernic defender]].
+
+====Crush====
+{| class="mw-collapsible wikitable align-center-2" style="width: 100%;"<!--
+-->{{#vardefine:int|0}}{{#vardefine:1hweap|0}}{{#vardefine:2hweap|0}}{{#vardefine:shield|0}}{{#vardefine:1htotal|0}}{{#vardefine:2htotal|0}}
+|-
+! width=0% |Slot
+! width=0% |Image
+! width=10% |Item
+! width=0% |Crush<br/>bonus
+! width=100% |Notes
+|-
+|{{plinkp|Worn Equipment#Head slot|pic=Head slot}}
+|{{plinkt|Inquisitor's great helm}}
+| {{+=|int|+8|echo=2}}
+|Requires {{SCP|Strength|70}} and {{SCP|Defence|30}} to wear.
+|-
+|{{plinkp|Worn Equipment#Neck slot|pic=Neck slot}}
+|{{plinkt|Amulet of rancour}}
+| {{+=|int|+25|echo=2}}
+|Requires {{SCP|Hitpoints|90}} to wear.
+|-
+|{{plinkp|Worn Equipment#Body slot|pic=Body slot}}
+|{{plinkt|Inquisitor's hauberk}}
+| {{+=|int|+12|echo=2}}
+|Requires {{SCP|Strength|70}} and {{SCP|Defence|30}} to wear.
+|-
+|{{plinkp|Worn Equipment#Legs slot|pic=Legs slot}}
+|{{plinkt|Inquisitor's plateskirt}}
+| {{+=|int|+12|echo=2}}
+|Requires {{SCP|Strength|70}} and {{SCP|Defence|30}} to wear.
+|-
+|{{plinkp|Worn Equipment#Feet_slot|pic=Boots slot}}
+|{{plinkt|Avernic treads (max)}}
+| {{+=|int|+5|echo=2}}
+|Requires {{SCP|Magic|80}}, {{SCP|Strength|80}}, {{SCP|Ranged|80}} and {{SCP|Defence|80}} to wear.
+|-
+|{{plinkp|Worn Equipment#Cape slot|pic=Cape slot}}
+|{{plinkt|Mythical cape}}
+| {{+=|int|+6|echo=2}}
+|Requires completion of the [[Dragon Slayer II]] quest.
+|-
+|{{plinkp|Worn Equipment#Shield slot|pic=Shield slot}}
+|{{plinkt|Avernic defender}}
+| {{#vardefineecho:shield|+28}}
+|{{SCP|Attack|70}} and {{SCP|Defence|70}} to wield.
+|-
+|{{plinkp|Worn Equipment#Hands slot|pic=Hands slot}}
+|{{plinkt|Ferocious gloves}}
+| {{+=|int|+16|echo=2}}
+|Requires {{SCP|Attack|80}} and {{SCP|Defence|80}} to wear and the completion of [[Dragon Slayer II]].
+|-
+|{{plinkp|Worn Equipment#Ring slot|pic=Ring slot}}
+|{{plinkt|Tyrannical ring (i)}}
+| {{+=|int|+8|echo=2}}
+|The [[Tyrannical ring]] initially gives +4 [[crush]] bonus. However, players can imbue their ring via [[Soul Wars]] or the [[Nightmare Zone]] to double the ring's bonuses to +8.
+|-
+|{{plinkp|Worn Equipment#Weapon slot|pic=Weapon slot}}
+|{{plinkt|Inquisitor's mace}}
+| {{#vardefineecho:1hweap|+102}}
+|Requires {{SCP|Attack|80}} to wield. The [[dragon warhammer]] has an identical crush bonus, but has less strength bonus and is slower.
+|-
+|{{plinkp|Worn Equipment#Two-handed items|pic=2h slot}}
+|{{plinkt|Elder maul}}
+| {{#vardefineecho:2hweap|+135}}
+|Requires {{SCP|Attack|75}} and {{SCP|Strength|75}} to wield.
+|-
+! colspan="3" |TOTAL<!--
+-->{{+=|1htotal|{{#var:int}}+{{#var:1hweap}}+{{#var:shield}}}}{{+=|2htotal|{{#var:int}}+{{#var:2hweap}}}}
+| style="text-align:left;" | '''+{{max|{{#var:1htotal}}|{{#var:2htotal}}}}'''
+| style="text-align:left;" | +{{min|{{#var:1htotal}}|{{#var:2htotal}}}} if using an [[inquisitor's mace]] and an [[avernic defender]].
+|}
+
+The tradeable items would cost {{NoCoins|{{GEP|Inquisitor's great helm}} + {{GEP|Amulet of rancour}} + {{GEP|Inquisitor's hauberk}} + {{GEP|Inquisitor's plateskirt}} + {{GEP|Primordial boots}} + {{GEP|Hydra leather}} + {{GEP|Tyrannical ring}} + {{GEP|Elder maul}}|c}} if using an [[elder maul]], or {{NoCoins|{{GEP|Inquisitor's great helm}} + {{GEP|Amulet of rancour}} + {{GEP|Inquisitor's hauberk}} + {{GEP|Inquisitor's plateskirt}} + {{GEP|Primordial boots}} + {{GEP|Hydra leather}} + {{GEP|Tyrannical ring}} + {{GEP|Inquisitor's mace}} + {{GEP|Avernic defender hilt}}|c}} if using an [[Inquisitor's mace]] and an [[Avernic defender]].
+
+====Magic====
+{| class="mw-collapsible wikitable align-center-2" style="width: 100%;"<!--
+-->{{#vardefine:int|0}}{{#vardefine:1hweap|0}}{{#vardefine:2hweap|0}}{{#vardefine:shield|0}}{{#vardefine:1htotal|0}}{{#vardefine:2htotal|0}}
+|-
+! width=0% |Slot
+! width=0% |Image
+! width=10% |Item
+! width=0% |Magic<br/>bonus
+! width=100% |Notes
+|-
+|{{plinkp|Worn Equipment#Head slot|pic=Head slot}}
+|{{plinkt|Ancestral hat}}
+| {{+=|int|+8|echo=2}}
+|Requires {{SCP|Magic|75}} and {{SCP|Defence|65}} to wear, and gives +3% Magic damage. The [[3rd age mage hat]] provides the same bonuses and only requires {{SCP|Magic|65}} and {{SCP|Defence|30}} to wear, but has no [[Melee]] [[Defence]] or [[Magic]] damage bonuses.
+|-
+|{{plinkp|Worn Equipment#Neck slot|pic=Neck slot}}
+|{{plinkt|3rd age amulet}}
+| {{+=|int|+15|echo=2}}
+|Requires {{SCP|Magic|65}} and {{SCP|Defence|30}} to wear. The [[amulet of fury]], [[amulet of glory]], and [[amulet of magic]] are all significantly cheaper in price, and give +10 [[Magic]] attack. The [[occult necklace]] provides not only +12 Magic attack, but also +5% Magic damage that stacks with other boosting effects.
+|-
+|{{plinkp|Worn Equipment#Body slot|pic=Body slot}}
+|{{plinkt|Ancestral robe top}}
+| {{+=|int|+35|echo=2}}
+|Requires {{SCP|Magic|75}} and {{SCP|Defence|65}} to wear, and gives +3% Magic damage.
+|-
+|{{plinkp|Worn Equipment#Legs slot|pic=Legs slot}}
+|{{plinkt|Ancestral robe bottom}}
+| {{+=|int|+26|echo=2}}
+|Requires {{SCP|Magic|75}} and {{SCP|Defence|65}} to wear, and gives +3% Magic damage.
+|-
+|{{plinkp|Worn Equipment#Feet_slot|pic=Boots slot}}
+|{{plinkt|Avernic treads (max)}}
+| {{+=|int|+11|echo=2}}
+|Requires {{SCP|Magic|80}}, {{SCP|Strength|80}}, {{SCP|Ranged|80}} and {{SCP|Defence|80}} to wear, and gives 2% Magic damage.
+|-
+|{{plinkp|Worn Equipment#Cape slot|pic=Cape slot}}
+|{{plinkt|God capes#Imbuing|txt=Imbued god cape|pic=Imbued zamorak cape}}
+| {{+=|int|+15|echo=2}}
+|Requires {{SCP|Magic|75}} and completion of [[Mage Arena II]] [[miniquest]] to be worn, and gives +2% Magic damage.
+|-
+|{{plinkp|Worn Equipment#Shield slot|pic=Shield slot}}
+|{{plinkt|Elidinis' ward (f)}}
+| {{#vardefineecho:shield|+25}}
+|Requires {{SCP|Magic|80}}, {{SCP|Defence|80}},  {{SCP|Prayer|90}} and {{SCP|Smithing|90}} to be worn and gives +5% Magic damage. [[Mage's book]] is much cheaper and provides a bonus of +15 with a 2% magic damage boost.
+|-
+|{{plinkp|Worn Equipment#Hands slot|pic=Hands slot}}
+|{{plinkt|Confliction gauntlets}}
+| {{+=|int|+20|echo=2}}
+|Requires {{SCP|Hitpoints|90}} to wear, and gives +7% Magic damage.
+|-
+|{{plinkp|Worn Equipment#Ring slot|pic=Ring slot}}
+|{{plinkt|Magus ring}}
+| {{+=|int|+15|echo=2}}
+|Requires completion of [[Desert Treasure II - The Fallen Empire]] to wear and gives +2% Magic damage.
+|-
+|{{plinkp|Worn Equipment#Weapon slot|pic=Weapon slot}}
+|{{plinkt|Purging staff}}
+| {{#vardefineecho:1hweap|+37}}
+|Requires {{SCP|Magic|77}} and {{SCP|Attack|50}} to wield, and gives +10% Magic damage. Doubles demonbane bonuses of [[Demonbane spells]]. As a tradeable alternative, the [[Kodai wand]] (+28) requires {{SCP|Magic|80}} and gives +15% Magic damage.
+|-
+|{{plinkp|Worn Equipment#Two-handed items|pic=2h slot}}
+|{{plinkt|Tumeken's shadow}}
+| {{#vardefineecho:2hweap|+35}}
+|Requires {{SCP|Magic|85}} to wield, and has a passive effect that triples the magic accuracy bonuses when using its built-in spell.
+|-
+! colspan="3" |TOTAL<!--
+-->{{+=|1htotal|{{#var:int}}+{{#var:1hweap}}+{{#var:shield}}}}{{+=|2htotal|({{#var:int}}+{{#var:2hweap}})*3}}
+| style="text-align:left;" | '''+{{max|{{#var:1htotal}}|{{#var:2htotal}}}}'''
+| style="text-align:left;" | +{{min|{{#var:1htotal}}|{{#var:2htotal}}}} if using a [[Purging staff]] and [[Elidinis' ward (f)]]. This is the highest possible accuracy bonus as of the release of [[While Guthix Sleeps]] when casting any spell other than the built-in spell of [[Tumeken's shadow]]. 
+|}
+
+The tradeable items would cost {{NoCoins|{{GEP|Ancestral hat}} + {{GEP|3rd age amulet}} + {{GEP|Ancestral robe top}} + {{GEP|Ancestral robe bottom}} + {{GEP|Eternal boots}} + {{GEP|Tormented bracelet}} + {{GEP|Magus ring}} + {{GEP|Tumeken's shadow (uncharged)}}|c}} if using a [[3rd age amulet]], {{NoCoins|{{GEP|Ancestral hat}} + {{GEP|Occult necklace}} + {{GEP|Ancestral robe top}} + {{GEP|Ancestral robe bottom}} + {{GEP|Eternal boots}} + {{GEP|Tormented bracelet}} + {{GEP|Magus ring}} + {{GEP|Tumeken's shadow (uncharged)}}|c}} if using an [[Occult necklace]] or {{NoCoins|{{GEP|Ancestral hat}} + {{GEP|Occult necklace}} + {{GEP|Ancestral robe top}} + {{GEP|Ancestral robe bottom}} + {{GEP|Eternal boots}} + {{GEP|Tormented bracelet}} + {{GEP|Magus ring}} + {{GEP|Kodai wand}} + {{GEP|Arcane spirit shield}}|c}} if using a [[Kodai wand]] instead with an [[Arcane spirit shield]] and [[Occult necklace]] rather than the untradeable [[Purging staff]] and [[Elidinis' ward (f)]].
+
+====Ranged====
+{| class="mw-collapsible wikitable align-center-2" style="width: 100%;"<!--
+-->{{#vardefine:int|0}}{{#vardefine:1hweap|0}}{{#vardefine:2hweap|0}}{{#vardefine:shield|0}}{{#vardefine:1htotal|0}}{{#vardefine:2htotal|0}}
+|-
+! width=0% |Slot
+! width=0% |Image
+! width=10% |Item
+! width=0% |Ranged<br/>bonus
+! width=100% |Notes
+|-
+|{{plinkp|Worn Equipment#Head slot|pic=Head slot}}
+|{{plinkt|Masori mask}}
+| {{+=|int|+12|echo=2}}
+|Requires {{SCP|Ranged|80}} and {{SCP|Defence|30}} to wear.
+|-
+|{{plinkp|Worn Equipment#Neck slot|pic=Neck slot}}
+|{{plinkt|Necklace of rupture}}
+| {{+=|int|+20|echo=2}}
+|Also gives +8 [[Ranged Strength]]. Requires {{SCP|Hitpoints|90}} to wear.
+|-
+|{{plinkp|Worn Equipment#Body slot|pic=Body slot}}
+|{{plinkt|Masori body}}
+| {{+=|int|+43|echo=2}}
+|Requires {{SCP|Ranged|80}} and {{SCP|Defence|30}} to wear.
+|-
+|{{plinkp|Worn Equipment#Legs slot|pic=Legs slot}}
+|{{plinkt|Masori chaps}}
+| {{+=|int|+27|echo=2}}
+|Requires {{SCP|Ranged|80}} and {{SCP|Defence|30}} to wear.
+|-
+|{{plinkp|Worn Equipment#Feet_slot|pic=Boots slot}}
+|{{plinkt|Avernic treads (max)}}
+| {{+=|int|+15|echo=2}}
+|Requires {{SCP|Magic|80}}, {{SCP|Strength|80}}, {{SCP|Ranged|80}} and {{SCP|Defence|80}} to wear.
+|-
+|{{plinkp|Worn Equipment#Cape slot|pic=Cape slot}}
+|{{plinkt|Blessed dizana's quiver}}
+| {{+=|int|+18|echo=2}}
+|Requires completion of the [[Fortis Colosseum]] and {{SCP|Ranged|75}} to wear. Provides equivalent bonus to the [[Dizana's quiver (Charged)]].
+|-
+|{{plinkp|Worn Equipment#Shield slot|pic=Shield slot}}
+|{{plinkt|Twisted buckler}}
+| {{#vardefineecho:shield|+18}}
+|Requires {{SCP|Ranged|75}} and {{SCP|Defence|75}} to wield.
+|-
+|{{plinkp|Worn Equipment#Hands slot|pic=Hands slot}}
+|{{plinkt|Zaryte vambraces}}
+| {{+=|int|+18|echo=2}}
+|Requires {{SCP|Ranged|80}} and {{SCP|Defence|45}} to wear.
+|-
+|{{plinkp|Worn Equipment#Ring slot|pic=Ring slot}}
+|{{plinkt|Venator ring}}
+| {{+=|int|+10|echo=2}}
+|Requires completion of [[Desert Treasure II - The Fallen Empire]] to wear.
+|-
+|{{plinkp|Worn Equipment#Weapon slot|pic=Weapon slot}}
+|{{plinkt|Zaryte crossbow}}
+| {{#vardefineecho:1hweap|+110}}
+|Requires {{SCP|Ranged|80}} to wield. Unlike other crossbows, the [[Zaryte crossbow]] grants defensive bonuses. It also has a passive effect that strengthens the effects of enchanted bolts by 10%.
+|-
+|{{plinkp|Worn Equipment#Two-handed items|pic=2h slot}}
+|{{plinkt|Bow of faerdhinen}}
+| {{#vardefineecho:2hweap|+128}}
+|Requires completion of [[Song of the Elves]] alongside {{SCP|Ranged|80}} and {{SCP|Agility|70}} to wield.
+|-
+! colspan="3" |TOTAL<!--
+-->{{+=|1htotal|{{#var:int}}+{{#var:1hweap}}+{{#var:shield}}}}{{+=|2htotal|{{#var:int}}+{{#var:2hweap}}}}
+| style="text-align:left;" | '''+{{max|{{#var:1htotal}}|{{#var:2htotal}}}}'''
+| style="text-align:left;" | +{{min|{{#var:1htotal}}|{{#var:2htotal}}}} if using a [[Zaryte crossbow]] and a [[twisted buckler]].
+|}
+
+The tradeable items would cost {{NoCoins|{{GEP|Masori mask}} + {{GEP|Necklace of anguish}} + {{GEP|Masori body}} + {{GEP|Masori chaps}} + {{GEP|Pegasian boots}} + 4999 + {{GEP|Mithril arrow|75}} + 130000 + {{GEP|Venator ring}} + {{GEP|Zaryte vambraces}} + {{GEP|Bow of faerdhinen (inactive)}}|c}} if using a [[Bow of faerdhinen]], or {{NoCoins|{{GEP|Masori mask}} + {{GEP|Necklace of anguish}} + {{GEP|Masori body}} + {{GEP|Masori chaps}} + {{GEP|Pegasian boots}} + 4999 + {{GEP|Mithril arrow|75}} + 130000 + {{GEP|Venator ring}} + {{GEP|Zaryte crossbow}} + {{GEP|Zaryte vambraces}} +  {{GEP|Twisted buckler}}|c}} if using a [[Zaryte crossbow]] and a [[Twisted buckler]].
+
+===Defence bonuses===
+====Stab====
+{| class="mw-collapsible wikitable align-center-2" style="width: 100%;"<!--
+-->{{#vardefine:int|0}}{{#vardefine:1hweap|0}}{{#vardefine:2hweap|0}}{{#vardefine:shield|0}}{{#vardefine:1htotal|0}}{{#vardefine:2htotal|0}}
+|-
+! width=0% |Slot
+! width=0% |Image
+! width=10% |Item
+! width=0% |Stab<br/>bonus
+! width=100% |Notes
+|-
+|{{plinkp|Worn Equipment#Head slot|pic=Head slot}}
+|{{plinkt|Justiciar faceguard}}
+| {{+=|int|+60|echo=2}}
+|Requires {{SCP|Defence|75}} to be worn.
+|-
+|{{plinkp|Worn Equipment#Neck slot|pic=Neck slot}}
+|{{plinkt|Amulet of fury}}
+| {{+=|int|+15|echo=2}}
+|
+|-
+|{{plinkp|Worn Equipment#Body slot|pic=Body slot}}
+|{{plinkt|Justiciar chestguard}}
+| {{+=|int|+132|echo=2}}
+|Requires {{SCP|Defence|75}} to be worn.
+|-
+|{{plinkp|Worn Equipment#Legs slot|pic=Legs slot}}
+|{{plinkt|Justiciar legguards}}
+| {{+=|int|+95|echo=2}}
+|Requires {{SCP|Defence|75}} to be worn.
+|-
+|{{plinkp|Worn Equipment#Feet_slot|pic=Boots slot}}
+|{{plinkt|Guardian boots}}
+| {{+=|int|+32|echo=2}}
+|Requires {{SCP|Defence|75}} to wear. Adding an [[echo crystal]] to them creates the untradeable [[echo boots]], with matching defence bonuses.
+|-
+|{{plinkp|Worn Equipment#Cape slot|pic=Cape slot}}
+|{{plinkt|Infernal cape}}
+| {{+=|int|+12|echo=2}}
+|Requires completion of the [[Inferno]].
+|-
+|{{plinkp|Worn Equipment#Shield slot|pic=Shield slot}}
+|{{plinkt|Ancient wyvern shield}} (fully charged)
+| {{#vardefineecho:shield|+72}}
+|Requires {{SCP|Defence|75}} and {{SCP|Magic|70}} to wield.
+|-
+|{{plinkp|Worn Equipment#Hands slot|pic=Hands slot}}
+|{{plinkt|Confliction gauntlets}}
+| {{+=|int|+15|echo=2}}
+|Requires {{SCP|Hitpoints|90}} to wear.
+|-
+|{{plinkp|Worn Equipment#Ring slot|pic=Ring slot}}
+|{{plinkt|Steel ring}}
+| {{+=|int|+24|echo=2}}
+|
+|-
+|{{plinkp|Worn Equipment#Weapon slot|pic=Weapon slot}}
+|{{plinkt|Belle's folly}}
+| {{#vardefineecho:1hweap|+20}}
+|Requires {{SCP|Attack|65}} to wield.
+|-
+|{{plinkp|Worn Equipment#Two-handed items|pic=2h slot}}
+|{{plinkt|Dinh's bulwark}}
+| {{#vardefineecho:2hweap|+106}}
+| Requires {{SCP|Attack|75}} and {{SCP|Defence}} to wield.
+|-
+! colspan="3" |TOTAL<!--
+-->{{+=|1htotal|{{#var:int}}+{{#var:1hweap}}+{{#var:shield}}}}{{+=|2htotal|{{#var:int}}+{{#var:2hweap}}}}
+| style="text-align:left;" | '''+{{max|{{#var:1htotal}}|{{#var:2htotal}}}}'''
+| style="text-align:left;" | +{{min|{{#var:1htotal}}|{{#var:2htotal}}}} if using a [[Belle's folly]] and an [[ancient wyvern shield]].
+|}
+
+The tradeable items would cost {{NoCoins|{{GEP|Justiciar faceguard}} + {{GEP|Amulet of fury}} + {{GEP|Justiciar chestguard}} + {{GEP|Justiciar legguards}} + {{GEP|Guardian boots}} + {{GEP|Confliction gauntlets}} + {{GEP|Steel ring}} + {{GEP|Dinh's bulwark}}|c}} if using [[Dinh's bulwark]], or {{NoCoins|{{GEP|Justiciar faceguard}} + {{GEP|Amulet of fury}} + {{GEP|Justiciar chestguard}} + {{GEP|Justiciar legguards}} + {{GEP|Guardian boots}} + {{GEP|Confliction gauntlets}} + {{GEP|Steel ring}} + {{GEP|Belle's folly}} + {{GEP|Ancient wyvern shield}}|c}} if using a [[Belle's folly]] and an [[Ancient wyvern shield]].
+
+====Slash====
+{| class="mw-collapsible wikitable align-center-2" style="width: 100%;"<!--
+-->{{#vardefine:int|0}}{{#vardefine:1hweap|0}}{{#vardefine:2hweap|0}}{{#vardefine:shield|0}}{{#vardefine:1htotal|0}}{{#vardefine:2htotal|0}}
+|-
+! width=0% |Slot
+! width=0% |Image
+! width=10% |Item
+! width=0% |Slash<br/>bonus
+! width=100% |Notes
+|-
+|{{plinkp|Worn Equipment#Head slot|pic=Head slot}}
+|{{plinkt|Oathplate helm}}
+| {{+=|int|+72|echo=2}}
+|Requires {{SCP|Defence|78}} to be worn.
+|-
+|{{plinkp|Worn Equipment#Neck slot|pic=Neck slot}}
+|{{plinkt|Amulet of fury}}
+| {{+=|int|+15|echo=2}}
+|
+|-
+|{{plinkp|Worn Equipment#Body slot|pic=Body slot}}
+|{{plinkt|Justiciar chestguard}}
+| {{+=|int|+130|echo=2}}
+|Requires {{SCP|Defence|75}} to be worn.
+|-
+|{{plinkp|Worn Equipment#Legs slot|pic=Legs slot}}
+|{{plinkt|Oathplate legs}}
+| {{+=|int|+100|echo=2}}
+|Requires {{SCP|Defence|78}} to be worn.
+|-
+|{{plinkp|Worn Equipment#Feet_slot|pic=Boots slot}}
+|{{plinkt|Guardian boots}}
+| {{+=|int|+32|echo=2}}
+|Requires {{SCP|Defence|75}} to wear. Adding an [[echo crystal]] to them creates the untradeable [[echo boots]], with matching defence bonuses.
+|-
+|{{plinkp|Worn Equipment#Cape slot|pic=Cape slot}}
+|{{plinkt|Infernal cape}}
+| {{+=|int|+12|echo=2}}
+|Requires completion of the [[Inferno]].
+|-
+|{{plinkp|Worn Equipment#Shield slot|pic=Shield slot}}
+|{{plinkt|Ancient wyvern shield}} (fully charged)
+| {{#vardefineecho:shield|+80}}
+|Requires {{SCP|Defence|75}} and {{SCP|Magic|75}} to wield.
+|-
+|{{plinkp|Worn Equipment#Hands slot|pic=Hands slot}}
+|{{plinkt|Confliction gauntlets}}
+| {{+=|int|+18|echo=2}}
+|Requires {{SCP|Hitpoints|90}} to wear.
+|-
+|{{plinkp|Worn Equipment#Ring slot|pic=Ring slot}}
+|{{plinkt|Steel ring}}
+| {{+=|int|+24|echo=2}}
+|
+|-
+|{{plinkp|Worn Equipment#Weapon slot|pic=Weapon slot}}
+|{{plinkt|Belle's folly}}
+| {{#vardefineecho:1hweap|+15}}
+|Requires {{SCP|Attack|65}} to wield.
+|-
+|{{plinkp|Worn Equipment#Two-handed items|pic=2h slot}}
+|{{plinkt|Dinh's bulwark}}
+| {{#vardefineecho:2hweap|+109}}
+| Requires {{SCP|Attack|75}} and {{SCP|Defence}} to wield.
+|-
+! colspan="3" |TOTAL<!--
+-->{{+=|1htotal|{{#var:int}}+{{#var:1hweap}}+{{#var:shield}}}}{{+=|2htotal|{{#var:int}}+{{#var:2hweap}}}}
+| style="text-align:left;" | '''+{{max|{{#var:1htotal}}|{{#var:2htotal}}}}'''
+| style="text-align:left;" | +{{min|{{#var:1htotal}}|{{#var:2htotal}}}} if using [[Belle's folly]] and an [[Ancient wyvern shield]]
+|}
+
+The tradeable items would cost {{NoCoins|{{GEP|Justiciar faceguard}} + {{GEP|Amulet of fury}} + {{GEP|Justiciar chestguard}} + {{GEP|Justiciar legguards}} + {{GEP|Guardian boots}} + {{GEP|Confliction gauntlets}} + {{GEP|Steel ring}} + {{GEP|Dinh's bulwark}}|c}} if using [[Dinh's bulwark]], or {{NoCoins|{{GEP|Justiciar faceguard}} + {{GEP|Amulet of fury}} + {{GEP|Justiciar chestguard}} + {{GEP|Justiciar legguards}} + {{GEP|Guardian boots}} + {{GEP|Confliction gauntlets}} + {{GEP|Steel ring}} + {{GEP|Belle's folly}} + {{GEP|Ancient wyvern shield}}|c}} if using [[Belle's folly]] and an [[Ancient wyvern shield]].
+
+====Crush====
+{| class="mw-collapsible wikitable align-center-2" style="width: 100%;"<!--
+-->{{#vardefine:int|0}}{{#vardefine:1hweap|0}}{{#vardefine:2hweap|0}}{{#vardefine:shield|0}}{{#vardefine:1htotal|0}}{{#vardefine:2htotal|0}}
+|-
+! width=0% |Slot
+! width=0% |Image
+! width=10% |Item
+! width=0% |Crush<br/>bonus
+! width=100% |Notes
+|-
+|{{plinkp|Worn Equipment#Head slot|pic=Head slot}}
+|{{plinkt|Torva full helm}}
+| {{+=|int|+62|echo=2}}
+|Requires {{SCP|Defence|80}} to be worn.
+|-
+|{{plinkp|Worn Equipment#Neck slot|pic=Neck slot}}
+|{{plinkt|Amulet of fury}}
+| {{+=|int|+15|echo=2}}
+|The [[gnome amulet]] (+13) is an accessible alternative.
+|-
+|{{plinkp|Worn Equipment#Body slot|pic=Body slot}}
+|{{plinkt|Justiciar chestguard}}
+| {{+=|int|+117|echo=2}}
+|Requires {{SCP|Defence|75}} to be worn.
+|-
+|{{plinkp|Worn Equipment#Legs slot|pic=Legs slot}}
+|{{plinkt|Justiciar legguards}}
+| {{+=|int|+93|echo=2}}
+|Requires {{SCP|Defence|75}} to be worn.
+|-
+|{{plinkp|Worn Equipment#Feet_slot|pic=Boots slot}}
+|{{plinkt|Guardian boots}}
+| {{+=|int|+32|echo=2}}
+|Requires {{SCP|Defence|75}} to wear.
+|-
+|{{plinkp|Worn Equipment#Cape slot|pic=Cape slot}}
+|{{plinkt|Infernal cape}}
+| {{+=|int|+12|echo=2}}
+|Requires completion of the [[Inferno]].
+|-
+|{{plinkp|Worn Equipment#Shield slot|pic=Shield slot}}
+|{{plinkt|Ancient wyvern shield}} (fully charged)
+| {{#vardefineecho:shield|+75}}
+|Requires {{SCP|Defence|75}} and {{SCP|Magic|75}} to wield. Alternatively, the [[Elysian spirit shield]] has the same crush defence bonus and can be used with {{SCP|Defence|75}} and {{SCP|Prayer|75}}.
+|-
+|{{plinkp|Worn Equipment#Hands slot|pic=Hands slot}}
+|{{plinkt|Barrows gloves}}
+| {{+=|int|+12|echo=2}}
+|[[Barrows gloves]] may take a while to get as it requires completion of [[Recipe for Disaster]], along with a minimum of 175 [[Quest points]].
+|-
+|{{plinkp|Worn Equipment#Ring slot|pic=Ring slot}}
+|{{plinkt|Steel ring}}
+| {{+=|int|+24|echo=2}}
+|
+|-
+|{{plinkp|Worn Equipment#Weapon slot|pic=Weapon slot}}
+|{{plinkt|Maple blackjack(d)}}
+| {{#vardefineecho:1hweap|+24}}
+| Requires {{SCP|Defence|30}} and {{SCP|Thieving|30}} to be equipped.
+|-
+|{{plinkp|Worn Equipment#Two-handed items|pic=2h slot}}
+|{{plinkt|Dinh's bulwark}}
+| {{#vardefineecho:2hweap|+109}}
+| Requires {{SCP|Attack|75}} and {{SCP|Defence}} to wield.
+|-
+! colspan="3" |TOTAL<!--
+-->{{+=|1htotal|{{#var:int}}+{{#var:1hweap}}+{{#var:shield}}}}{{+=|2htotal|{{#var:int}}+{{#var:2hweap}}}}
+| style="text-align:left;" | '''+{{max|{{#var:1htotal}}|{{#var:2htotal}}}}'''
+| style="text-align:left;" | +{{min|{{#var:1htotal}}|{{#var:2htotal}}}} if using a [[maple blackjack(d)]] and an [[Elysian spirit shield]].
+|}
+
+The tradeable items would cost {{NoCoins|{{GEP|Justiciar faceguard}} + {{GEP|Amulet of fury}} + {{GEP|Justiciar chestguard}} + {{GEP|Justiciar legguards}} + {{GEP|Guardian boots}} + 130000 + {{GEP|Steel ring}} + {{GEP|Dinh's bulwark}}|c}} if using [[Dinh's bulwark]], or {{NoCoins|{{GEP|Justiciar faceguard}} + {{GEP|Amulet of fury}} + {{GEP|Justiciar chestguard}} + {{GEP|Justiciar legguards}} + {{GEP|Guardian boots}} + 130000 + {{GEP|Steel ring}} + {{GEP|Maple blackjack(d)}} + {{GEP|Ancient wyvern shield}}|c}} if using a [[Maple blackjack(d)]] and an [[Ancient wyvern shield]].
+
+====Magic Defence====
+{| class="mw-collapsible wikitable align-center-2" style="width: 100%;"<!--
+-->{{#vardefine:int|0}}{{#vardefine:1hweap|0}}{{#vardefine:2hweap|0}}{{#vardefine:shield|0}}{{#vardefine:1htotal|0}}{{#vardefine:2htotal|0}}
+|-
+! width=0% |Slot
+! width=0% |Image
+! width=10% |Item
+! width=0% |Magic<br/>bonus
+! width=100% |Notes
+|-
+|{{plinkp|Worn Equipment#Head slot|pic=Head slot}}
+|{{plinkt|Masori mask (f)}}
+| {{+=|int|+12|echo=2}}
+|Requires {{SCP|Defence|80}} and {{SCP|Ranged}} to wear. [[Halos]] grant +11 magic defence. The [[Armadyl helmet]] (+10) can be an alternative, requiring {{SCP|Defence|70}} and {{SCP|Ranged}} to wear; a [[Slayer helmet (i)]] also provides +10 magic defence.
+|-
+|{{plinkp|Worn Equipment#Neck slot|pic=Neck slot}}
+|{{plinkt|Amulet of fury}}
+| {{+=|int|+15|echo=2}}
+|The [[amulet of defence]] (+7), [[amulet of power]] (+6) and [[amulet of glory]] (+3) can be used as cheaper alternatives.
+|-
+|{{plinkp|Worn Equipment#Body slot|pic=Body slot}}
+|{{plinkt|Masori body (f)}}
+| {{+=|int|+74|echo=2}}
+|Requires {{SCP|Defence|80}} and {{SCP|Ranged}} to wear. [[Armadyl chestplate]] grants +70 magic defence.
+|-
+|{{plinkp|Worn Equipment#Legs slot|pic=Legs slot}}
+|{{plinkt|Masori chaps (f)}}
+| {{+=|int|+46|echo=2}}
+|Requires {{SCP|Defence|80}} and {{SCP|Ranged}} to wear. [[Armadyl chainskirt]] grants +40 magic defence.
+|-
+|{{plinkp|Worn Equipment#Feet_slot|pic=Boots slot}}
+|{{plinkt|Avernic treads (max)}}
+| {{+=|int|+10|echo=2}}
+|Requires {{SCP|Magic|80}}, {{SCP|Strength|80}}, {{SCP|Ranged|80}} and {{SCP|Defence|80}} to wear.
+|-
+|{{plinkp|Worn Equipment#Cape slot|pic=Cape slot}}
+|{{plinkt|God capes#Imbuing|txt=Imbued god cape|pic=Imbued zamorak cape}}
+| {{+=|int|+15|echo=2}}
+|Requires {{SCP|Magic|75}} and completion of [[Mage Arena II]] [[miniquest]] to be worn.
+|-
+|{{plinkp|Worn Equipment#Shield slot|pic=Shield slot}}
+|{{plinkt|Spectral spirit shield}}
+| {{#vardefineecho:shield|+30}}
+|Requires {{SCP|Magic|65}}, {{SCP|Defence|75}}, and {{SCP|Prayer|70}}.<br/>A [[Mage's book]] can be used an alternative for those with lower [[Defence]], requiring only {{SCP|Magic|60}} and giving +15 magic defence.<br/>An [[odium ward]] provides a +24 bonus, but requires {{SCP|Defence|60}}.
+|-
+|{{plinkp|Worn Equipment#Hands slot|pic=Hands slot}}
+|{{plinkt|3rd age vambraces}}
+| {{+=|int|+9|echo=2}}
+|Requires {{SCP|Ranged|65}} and {{SCP|Defence|45}} to wear. [[Black d'hide vambraces]] are much cheaper and give a +8 bonus, but require {{SCP|Ranged|70}} to wear.
+|-
+|{{plinkp|Worn Equipment#Ring slot|pic=Ring slot}}
+|{{plinkt|Ring of suffering (i)}}
+| {{+=|int|+20|echo=2}}
+|The [[ring of suffering]] initially gives +10 [[Defence bonus]]. However, players can imbue their ring via the [[Nightmare Zone]], [[Soul Wars]], or the [[Emir's Arena]] to double the ring's bonuses to +20. Requires {{SCP|Hitpoints|75}} to wear.
+|-
+|{{plinkp|Worn Equipment#Weapon slot|pic=Weapon slot}}
+|{{plinkt|Purging staff}}
+| {{#vardefineecho:1hweap|+25}}
+|Requires {{SCP|Magic|77}} and {{SCP|Attack|50}} to wield. Other alternatives include the [[Kodai Wand]] (+20), [[Staff of the dead]] (+17), [[Zaryte crossbow]] (+15) and an [[Ancient staff]] (+15). The [[3rd age wand]] (requires {{SCP|Magic|65}}) and [[Master wand]] (requires {{SCP|Magic|60}}) also give +20, but have lower offensive bonuses and no [[Melee]] [[Defence]] compared to the [[Kodai Wand]].
+|-
+|{{plinkp|Worn Equipment#Two-handed items|pic=2h slot}}
+|{{plinkt|Tumeken's shadow}}
+| {{#vardefineecho:2hweap|+20}}
+| Requires {{SCP|Magic|85}} to wield. [[Toktz-mej-tal]] is much cheaper and grants a +15 bonus. Requiring {{SCP|Magic|60}} to wield.
+|-
+! colspan="3" |TOTAL<!--
+-->{{+=|1htotal|{{#var:int}}+{{#var:1hweap}}+{{#var:shield}}}}{{+=|2htotal|{{#var:int}}+{{#var:2hweap}}}}
+| style="text-align:left;" | '''+{{max|{{#var:1htotal}}|{{#var:2htotal}}}}'''
+| style="text-align:left;" | +{{min|{{#var:1htotal}}|{{#var:2htotal}}}} if using [[Tumeken's shadow]].
+|}
+
+The tradeable items would cost {{NoCoins|{{GEP|Masori mask (f)}} + {{GEP|Amulet of fury}} + {{GEP|Masori body (f)}} + {{GEP|Masori chaps (f)}} + {{GEP|Eternal boots}} + {{GEP|3rd age vambraces}} + {{GEP|Ring of suffering}} + {{GEP|Kodai wand}} + {{GEP|Spectral spirit shield}}}} with the [[Kodai wand]] and [[Spectral spirit shield]]. {{NoCoins|{{GEP|Masori mask (f)}} + {{GEP|Amulet of fury}} + {{GEP|Masori body (f)}} + {{GEP|Masori chaps (f)}} + {{GEP|Eternal boots}} + {{GEP|3rd age vambraces}} + {{GEP|Ring of suffering}} + {{GEP|Tumeken's shadow (uncharged)}}}} if using [[Tumeken's shadow]]. Alternatively, if assembling and using an untradeable [[Purging staff]] (Requires {{SCP|Crafting|74}}): {{NoCoins|{{GEP|Masori mask (f)}} + {{GEP|Amulet of fury}} + {{GEP|Masori body (f)}} + {{GEP|Masori chaps (f)}} + {{GEP|Eternal boots}} + {{GEP|3rd age vambraces}} + {{GEP|Ring of suffering}} + {{GEP|Tormented synapse}} + {{GEP|Battlestaff}} + {{GEP|Iron bar}} + {{GEP|Spectral spirit shield}}}}.
+
+====Ranged Defence====
+{| class="mw-collapsible wikitable align-center-2" style="width: 100%;"<!--
+-->{{#vardefine:int|0}}{{#vardefine:1hweap|0}}{{#vardefine:2hweap|0}}{{#vardefine:shield|0}}{{#vardefine:1htotal|0}}{{#vardefine:2htotal|0}}
+|-
+! width=0% |Slot
+! width=0% |Image
+! width=10% |Item
+! width=0% |Ranged<br/>bonus
+! width=100% |Notes
+|-
+|{{plinkp|Worn Equipment#Head slot|pic=Head slot}}
+|{{plinkt|Justiciar faceguard}}
+| {{+=|int|+67|echo=2}}
+|Requires {{SCP|Defence|75}} to be worn.
+|-
+|{{plinkp|Worn Equipment#Neck slot|pic=Neck slot}}
+|{{plinkt|Amulet of fury}}
+| {{+=|int|+15|echo=2}}
+|
+|-
+|{{plinkp|Worn Equipment#Body slot|pic=Body slot}}
+|{{plinkt|Justiciar chestguard}}
+| {{+=|int|+142|echo=2}}
+|Requires {{SCP|Defence|75}} to be worn.
+|-
+|{{plinkp|Worn Equipment#Legs slot|pic=Legs slot}}
+|{{plinkt|Justiciar legguards}}
+| {{+=|int|+102|echo=2}}
+|Requires {{SCP|Defence|75}} to be worn.
+|-
+|{{plinkp|Worn Equipment#Feet_slot|pic=Boots slot}}
+|{{plinkt|Guardian boots}}
+| {{+=|int|+24|echo=2}}
+|Requires {{SCP|Defence|75}} to wear.  [[Echo boots]] offer equivalent defence but with a greater prayer bonus.
+|-
+|{{plinkp|Worn Equipment#Cape slot|pic=Cape slot}}
+|{{plinkt|Infernal cape}}
+| {{+=|int|+12|echo=2}}
+|Requires completion of the [[Inferno]].
+|-
+|{{plinkp|Worn Equipment#Shield slot|pic=Shield slot}}
+|{{plinkt|Crystal shield}}
+| {{#vardefineecho:shield|+80}}
+|Requires {{SCP|Defence|70}}, {{SCP|Agility|50}}, and completion of [[Roving Elves]] to wield.
+|-
+|{{plinkp|Worn Equipment#Hands slot|pic=Hands slot}}
+|{{plinkt|Barrows gloves}}
+| {{+=|int|+12|echo=2}}
+|[[Barrows gloves]] may take a while to get as it requires completion of [[Recipe for Disaster]], along with a minimum of 175 [[Quest points]].
+|-
+|{{plinkp|Worn Equipment#Ring slot|pic=Ring slot}}
+|{{plinkt|Granite ring (i)}}
+| {{+=|int|+24|echo=2}}
+|The [[granite ring]] initially gives +12 [[Defence bonus]]. However, players can imbue their ring via the [[Nightmare Zone]], [[Soul Wars]], or the [[Emir's Arena]] to double the ring's bonuses to +24. Requires {{SCP|Defence|50}} and {{SCP|Strength|50}} to wear.
+|-
+|{{plinkp|Worn Equipment#Weapon slot|pic=Weapon slot}}
+|{{plinkt|Zaryte crossbow}}
+| {{#vardefineecho:1hweap|+16}}
+|Requires {{SCP|Ranged|80}} to wield. Unlike other crossbows, the Zaryte crossbow grants defensive bonuses. 
+|-
+|{{plinkp|Worn Equipment#Two-handed items|pic=2h slot}}
+|{{plinkt|Dinh's bulwark}}
+| {{#vardefineecho:2hweap|+148}}
+| Requires {{SCP|Attack|75}} and {{SCP|Defence}} to wield.
+|-
+! colspan="3" |TOTAL<!--
+-->{{+=|1htotal|{{#var:int}}+{{#var:1hweap}}+{{#var:shield}}}}{{+=|2htotal|{{#var:int}}+{{#var:2hweap}}}}
+| style="text-align:left;" | '''+{{max|{{#var:1htotal}}|{{#var:2htotal}}}}'''
+| style="text-align:left;" | +{{min|{{#var:1htotal}}|{{#var:2htotal}}}} if using a [[Zaryte crossbow]] and a [[crystal shield]].
+|}
+
+The tradeable items would cost {{NoCoins|{{GEP|Justiciar faceguard}} + {{GEP|Amulet of fury}} + {{GEP|Justiciar chestguard}} + {{GEP|Justiciar legguards}} + {{GEP|Guardian boots}} + 130000 + {{GEP|Granite ring}} + {{GEP|Dinh's bulwark}}|c}} if using [[Dinh's bulwark]], or {{NoCoins|{{GEP|Justiciar faceguard}} + {{GEP|Amulet of fury}} + {{GEP|Justiciar chestguard}} + {{GEP|Justiciar legguards}} + {{GEP|Guardian boots}} + 130000 + {{GEP|Granite ring}} + {{GEP|Zaryte crossbow}} + 750000|c}} if using a [[Zaryte crossbow]] and a [[Crystal shield]].
+
+===Other bonuses===
+====Strength====
+{| class="mw-collapsible wikitable align-center-2" style="width: 100%;"<!--
+-->{{#vardefine:int|0}}{{#vardefine:1hweap|0}}{{#vardefine:2hweap|0}}{{#vardefine:shield|0}}{{#vardefine:1htotal|0}}{{#vardefine:2htotal|0}}{{#vardefine:vestatotal|0}}
+|-
+! width=0% |Slot
+! width=0% |Image
+! width=10% |Item
+! width=0% |Strength<br/>bonus
+! width=100% |Notes
+|-
+|{{plinkp|Worn Equipment#Head slot|pic=Head slot}}
+|{{plinkt|Torva full helm}}
+| {{+=|int|+8|echo=2}}
+|Requires {{SCP|Defence|80}} to wear. A [[Neitiznot faceguard]] gives +6 [[Strength bonus]] and requires [[The Fremennik Exiles]] completion and {{SCP|Defence|70}}. A [[Serpentine helm]] gives +5, and requires {{SCP|Defence|75}}. A [[Blood moon helm]] gives +4, and requires {{SCP|Strength|75}} and {{SCP|Defence|50}}. A [[helm of neitiznot]] gives +3, and requires the completion of [[The Fremennik Isles]] and {{SCP|Defence|55}}.
+|-
+|{{plinkp|Worn Equipment#Neck slot|pic=Neck slot}}
+|{{plinkt|Amulet of rancour}}
+| {{+=|int|+12|echo=2}}
+|Requires {{SCP|Hitpoints|90}} to wear.
+|-
+|{{plinkp|Worn Equipment#Body slot|pic=Body slot}}
+|{{plinkt|Torva platebody}}
+| {{+=|int|+6|echo=2}}
+|Requires {{SCP|Defence|80}} to wear. A [[Bandos chestplate]] gives +4 [[Strength bonus]] and requires {{SCP|Defence|65}} to wear. A [[Blood moon chestplate]] also gives a +4 bonus and requires {{SCP|Strength|75}} and {{SCP|Defence|50}} to wear. A [[Fighter torso]] can be obtained through [[Barbarian Assault]], which also gives a +4 bonus and requires only {{SCP|Defence|40}}.
+|-
+|{{plinkp|Worn Equipment#Legs slot|pic=Legs slot}}
+|{{plinkt|Torva platelegs}}
+| {{+=|int|+4|echo=2}}
+|Requires {{SCP|Defence|80}} to wear. [[Bandos tassets]] give +2 [[Strength bonus]] and require {{SCP|Defence|65}} to wear. [[Blood moon tassets]] also give a +2 bonus and require {{SCP|Strength|75}} and {{SCP|Defence|50}} to wear.
+|-
+|{{plinkp|Worn Equipment#Feet_slot|pic=Boots slot}}
+|{{plinkt|Avernic treads (max)}}
+| {{+=|int|+6|echo=2}}
+|Requires {{SCP|Magic|80}}, {{SCP|Strength|80}}, {{SCP|Ranged|80}} and {{SCP|Defence|80}} to wear.
+|-
+|{{plinkp|Worn Equipment#Cape slot|pic=Cape slot}}
+|{{plinkt|Infernal cape}}
+| {{+=|int|+8|echo=2}}
+|Requires completion of the [[Inferno]]. [[Fire cape]] gives +4 but is significantly easier to obtain.
+|-
+|{{plinkp|Worn Equipment#Shield slot|pic=Shield slot}}
+|{{plinkt|Avernic defender}}
+| {{#vardefineecho:shield|+8}}
+|Requires {{SCP|Attack|70}} and {{SCP|Defence|70}} to wield.
+|-
+|{{plinkp|Worn Equipment#Hands slot|pic=Hands slot}}
+|{{plinkt|Ferocious gloves}}
+| {{+=|int|+14|echo=2}}
+|Requires {{SCP|Attack|80}} and {{SCP|Defence|80}} to wear.
+|-
+|{{plinkp|Worn Equipment#Ring slot|pic=Ring slot}}
+|{{plinkt|Ultor ring}}
+| {{+=|int|+12|echo=2}}
+|Requires completion of [[Desert Treasure II - The Fallen Empire]] to wear.
+|-
+|{{plinkp|Worn Equipment#Weapon slot|pic=Weapon slot}}
+|{{plinkt|Zombie axe}}
+| {{#vardefineecho:1hweap|+107}}
+|Requires {{SCP|Attack|65}} to wield.
+|-
+|{{plinkp|Worn Equipment#Two-handed items|pic=2h slot}}
+|{{plinkt|Elder maul}}
+| {{#vardefineecho:2hweap|+147}}
+|Requires {{SCP|Attack|75}} and {{SCP|Strength|75}} to wield.
+|-
+! colspan="3" |TOTAL<!--
+-->{{+=|1htotal|{{#var:int}}+{{#var:1hweap}}+{{#var:shield}}}}{{+=|2htotal|{{#var:int}}+{{#var:2hweap}}}}{{+=|vestatotal|{{#var:int}}+118+{{#var:shield}}}}
+| style="text-align:left;" | '''+{{max|{{#var:1htotal}}|{{#var:2htotal}}}}'''
+| style="text-align:left;" | +{{min|{{#var:1htotal}}|{{#var:2htotal}}}} if using the [[Zombie axe]] and [[Avernic defender]]. [[Vesta's blighted longsword]] and the [[Avernic defender]] have an even higher bonus of +{{#var:vestatotal}}, but can only be used in the [[Wilderness]] on [[Target World]]s and in [[Bounty Hunter]]. 
+|}
+
+The tradeable items would cost {{NoCoins|{{GEP|Torva full helm}} + {{GEP|Amulet of rancour}} + {{GEP|Torva platebody}} + {{GEP|Torva platelegs}} + {{GEP|Primordial boots}} + {{GEP|Hydra leather}} + {{GEP|Ultor ring}} + {{GEP|Elder maul}}|c}} if using an [[Elder maul]], or {{NoCoins|{{GEP|Torva full helm}} + {{GEP|Amulet of rancour}} + {{GEP|Torva platebody}} + {{GEP|Torva platelegs}} + {{GEP|Primordial boots}} + {{GEP|Hydra leather}} + {{GEP|Ultor ring}} + {{GEP|Zombie axe}} + {{GEP|Avernic defender hilt}}|c}} if using a [[Zombie axe]] and an [[Avernic defender]].
+
+====Ranged strength====
+{| class="mw-collapsible wikitable align-center-2" style="width: 100%;"<!--
+-->{{#vardefine:int|0}}{{#vardefine:1hweap|0}}{{#vardefine:shield|0}}{{#vardefine:1htotal|0}}{{#vardefine:1hcbow|0}}{{#vardefine:2hcbow|0}}{{#vardefine:2hbow|0}}{{#vardefine:1hcbowtotal|0}}{{#vardefine:2hcbowtotal|0}}{{#vardefine:2hbowtotal|0}}
+|-
+! width=0% |Slot
+! width=0% |Image
+! width=10% |Item
+! width=0% |Ranged strength<br/>bonus
+! width=100% |Notes
+|-
+|{{plinkp|Worn Equipment#Head slot|pic=Head slot}}
+|{{plinkt|Masori mask}}
+| {{+=|int|+2|echo=2}}
+|Requires {{SCP|Defence|30}} and {{SCP|Ranged|80}} to wear. The fortified version requires {{SCP|Defence|80}}, but provides the same offensive bonuses.
+|-
+|{{plinkp|Worn Equipment#Neck slot|pic=Neck slot}}
+|{{plinkt|Necklace of rupture}}
+| {{+=|int|+8|echo=2}}
+|Requires {{SCP|Hitpoints|90}} to wear.
+|-
+|{{plinkp|Worn Equipment#Body slot|pic=Body slot}}
+|{{plinkt|Masori body}}
+| {{+=|int|+4|echo=2}}
+|Requires {{SCP|Defence|30}} and {{SCP|Ranged|80}} to wear. The fortified version requires {{SCP|Defence|80}}, but provides the same offensive bonuses.
+|-
+|{{plinkp|Worn Equipment#Legs slot|pic=Legs slot}}
+|{{plinkt|Masori chaps}}
+| {{+=|int|+2|echo=2}}
+|Requires {{SCP|Defence|30}} and {{SCP|Ranged|80}} to wear. The fortified version requires {{SCP|Defence|80}}, but provides the same offensive bonuses.
+|-
+|{{plinkp|Worn Equipment#Feet slot|pic=Feet slot}}
+|{{plinkt|Avernic treads (max)}}
+| {{+=|int|+3|echo=2}}
+|Requires {{SCP|Magic|80}}, {{SCP|Strength|80}}, {{SCP|Ranged|80}} and {{SCP|Defence|80}} to wear..
+|-
+|{{plinkp|Worn Equipment#Cape slot|pic=Cape slot}}
+|{{plinkt|Blessed dizana's quiver}}
+| {{+=|int|+3|echo=2}}
+|Requires completion of the [[Fortis Colosseum]] and {{SCP|Ranged|75}} to wear. Provides equivalent bonus to the charged [[Dizana's quiver]].<br>Bolts and arrows fired from the quiver gain an additional +1 ranged strength.
+|-
+|{{plinkp|Worn Equipment#Hands slot|pic=Hands slot}}
+|{{plinkt|Zaryte vambraces}}
+| {{+=|int|+2|echo=2}}
+|Requires {{SCP|Ranged|80}} and {{SCP|Defence|45}} to wear.
+|-
+|{{plinkp|Worn Equipment#Ring slot|pic=Ring slot}}
+|{{plinkt|Venator ring}}
+| {{+=|int|+2|echo=2}}
+|Requires completion of [[Desert Treasure II - The Fallen Empire]] to wear.
+|-
+|{{plinkp|Worn Equipment#Ammo slot|pic=Ammo slot}}
+|{{plinkt|Dragon javelin}}
+| {{#vardefineecho:2hcbow|+150}}
+|Can only be used with [[ballista]]e. The [[Heavy ballista]] provides an additional 15 ranged strength bonus, for a total of 165.
+|-
+|{{plinkp|Worn Equipment#Two-handed items|pic=2h slot}}
+|{{plinkt|Scorching bow}}
+| {{#vardefineecho:2hbow|+40}}
+|Requires {{SCP|Ranged|77}} to wield.
+|-
+|{{plinkp|Worn Equipment#Ammo slot|pic=Ammo slot}}
+|{{plinkt|Onyx dragon bolts (e)}}
+| {{#vardefineecho:1hcbow|+122}}
+|Highest strength bonus for ammo used by one-handed weapons is +122 for any [[dragon bolts]], used by crossbows above [[rune crossbow|rune]].
+|-
+|{{plinkp|Worn Equipment#Weapon slot|pic=Weapon slot}}
+|{{plinkt|Black chinchompa}}
+| {{#vardefineecho:1hweap|+30}}
+|Requires {{SCP|Ranged|65}} to wield.
+|-
+|{{plinkp|Worn Equipment#Shield slot|pic=Shield slot}}
+|{{plinkt|Twisted buckler}}
+| {{#vardefineecho:shield|+10}}
+|Requires {{SCP|Ranged|75}} and {{SCP|Defence|75}} to wield. Can be used with any one-handed ranged weapon, such as chinchompas and crossbows.
+|-
+! colspan="3" |TOTAL<!--
+-->{{+=|1htotal|{{#var:int}}+{{#var:1hweap}}+{{#var:shield}}}}{{+=|1hcbowtotal|({{#var:int}}+{{#var:1hcbow}}+{{#var:shield}})+1}}{{+=|2hcbowtotal|({{#var:int}}+{{#var:2hcbow}})+15}}{{+=|2hbowtotal|({{#var:int}}+{{#var:2hbow}})+60+1}}
+| style="text-align:left;" | '''+{{max|{{#var:1htotal}}|{{#var:1hcbowtotal}}|{{#var:2hcbowtotal}}|{{#var:2hbowtotal}}}}'''
+| style="text-align:left;" | {{#var:1hcbowtotal}} if using a crossbow with [[Dragon bolts]], {{#var:2hbowtotal}} if using a [[Scorching bow]] with [[Dragon arrow]]s, {{#var:1htotal}} if using [[Black chinchompa]]s.
+|}
+
+Excluding ammo, the tradeable items would cost {{NoCoins|{{GEP|Masori mask}} + {{GEP|Masori body}} + {{GEP|Masori chaps}} + {{GEP|Necklace of anguish}} + 4999 + {{GEP|Mithril arrow|75}} + {{GEP|Heavy ballista}} + {{GEP|Zaryte vambraces}} + {{GEP|Venator ring}}|c}} if using a [[Heavy ballista]], or {{NoCoins|{{GEP|Masori mask}} + {{GEP|Masori body}} + {{GEP|Masori chaps}} + {{GEP|Necklace of anguish}} + 4999 + {{GEP|Mithril arrow|75}} + {{GEP|Twisted buckler}} + {{GEP|Zaryte vambraces}} + {{GEP|Venator ring}}|c}} if using a [[Twisted buckler]] with [[Black chinchompa|Chinchompas]] or a crossbow.
+
+====Magic damage====
+{| class="mw-collapsible wikitable align-center-2" style="width: 100%;"<!--
+-->{{#vardefine:int|0}}{{#vardefine:1hweap|0}}{{#vardefine:2hweap|0}}{{#vardefine:shield|0}}{{#vardefine:prayer|0}}{{#vardefine:1htotal|0}}{{#vardefine:2htotal|0}}
+|-
+! width=0% |Slot
+! width=0% |Image
+! width=10% |Item
+! width=0% |Magic damage<br/>bonus
+! width=100% |Notes
+|-
+|{{plinkp|Worn Equipment#Head slot|pic=Head slot}}
+|{{plinkt|Ancestral hat}}
+| {{+=|int|+3|echo=2}}%
+|Requires {{SCP|Magic|75}} and {{SCP|Defence|65}} to wear.
+|-
+|{{plinkp|Worn Equipment#Neck slot|pic=Neck slot}}
+|{{plinkt|Occult necklace}}
+| {{+=|int|+5|echo=2}}%
+|Requires {{SCP|Magic|70}} to wear.
+|-
+|{{plinkp|Worn Equipment#Body slot|pic=Body slot}}
+|{{plinkt|Ancestral robe top}}
+| {{+=|int|+3|echo=2}}%
+|Requires {{SCP|Magic|75}} and {{SCP|Defence|65}} to wear.
+|-
+|{{plinkp|Worn Equipment#Legs slot|pic=Legs slot}}
+|{{plinkt|Ancestral robe bottom}}
+| {{+=|int|+3|echo=2}}%
+|Requires {{SCP|Magic|75}} and {{SCP|Defence|65}} to wear.
+|-
+|{{plinkp|Worn Equipment#Feet_slot|pic=Boots slot}}
+|{{plinkt|Avernic treads (max)}}
+| {{+=|int|+2|echo=2}}%
+|Requires {{SCP|Magic|80}}, {{SCP|Strength|80}}, {{SCP|Ranged|80}} and {{SCP|Defence|80}} to wear.
+|-
+|{{plinkp|Worn Equipment#Cape slot|pic=Cape slot}}
+|{{plinkt|God capes#Imbuing|txt=Imbued god cape|pic=Imbued zamorak cape}}
+| {{+=|int|+2|echo=2}}%
+|Requires {{SCP|Magic|75}} and the completion of [[Mage Arena II]] to wear.
+|-
+|{{plinkp|Worn Equipment#Shield slot|pic=Shield slot}}
+|{{plinkt|Elidinis' ward (f)}}
+| {{#vardefineecho:shield|+5}}%
+|Requires {{SCP|Magic|80}}, {{SCP|Defence|80}}, and {{SCP|Prayer|80}} to be worn, and {{SCP|Prayer|90}} and {{SCP|Smithing|90}} to create. The non-fortified [[Elidinis' ward]] does not require an [[arcane sigil]] or higher levels to create, but only provides a boost of 3%.
+|-
+|{{plinkp|Worn Equipment#Hands slot|pic=Hands slot}}
+|{{plinkt|Confliction gauntlets}}
+| {{+=|int|+7|echo=2}}%
+|Requires {{SCP|Hitpoints|90}} to wear.
+|-
+|{{plinkp|Worn Equipment#Ring slot|pic=Ring slot}}
+|{{plinkt|Magus ring}}
+| {{+=|int|+2|echo=2}}%
+|Requires completion of [[Desert Treasure II - The Fallen Empire]] to wear.
+|-
+|{{plinkp|Worn Equipment#Weapon slot|pic=Weapon slot}}
+|{{plinkt|Kodai wand}}
+| {{#vardefineecho:1hweap|+15}}%
+|Requires {{SCP|Magic|80}} to wield. [[Staff of the dead]] and its [[Toxic staff of the dead|toxic variant]] also provide +15% magic damage, but with lower accuracy, lower chance to save runes, inability to autocast [[Ancient Magicks]], and not providing infinite [[water runes]].
+|-
+|{{plinkp|Worn Equipment#Two-handed items|pic=2h slot}}
+|{{plinkt|Tumeken's shadow}}
+| {{#vardefineecho:2hweap|+0}}%
+|Requires {{SCP|Magic|85}} to wield, and has a passive effect that triples the magic damage bonuses when using its built-in spell. 
+|-
+|[[File:Prayer icon (detail).png|36x36px|link=[[Prayer]]]]
+|{{plinkt|Augury}}
+| {{#vardefineecho:prayer|+4}}%
+|Requires {{SCP|Prayer|77}}, {{SCP|Defence|70}}, and having read the [[arcane prayer scroll]].<br/>This bonus is '''not''' multiplied by Tumeken's shadow.
+|-
+! colspan="3" |TOTAL<!--
+-->{{+=|1htotal|{{#var:int}}+{{#var:1hweap}}+{{#var:shield}}+{{#var:prayer}}}}{{+=|2htotal|{{#var:prayer}}+({{#var:int}}+{{#var:2hweap}})*3}}
+| style="text-align:left;" | '''+{{max|{{#var:1htotal}}|{{#var:2htotal}}}}%'''
+| style="text-align:left;" | +54% if using a [[Kodai wand]] and [[Elidinis' ward (f)]] with [[Virtus robes|Virtus Robes]] whilst casting Ancient Magicks. 
+|}
+
+The tradeable items would cost {{NoCoins|{{GEP|Ancestral hat}} + {{GEP|Occult necklace}} + {{GEP|Ancestral robe top}} + {{GEP|Ancestral robe bottom}} + {{GEP|Avernic treads}} + {{GEP|Eternal boots}} + {{GEP|Demon tear}}*4000 + {{GEP|Confliction gauntlets}} + {{GEP|Magus ring}} + {{GEP|Arcane prayer scroll}} + {{GEP|Tumeken's shadow (uncharged)}}|c}}, or {{NoCoins|{{GEP|Virtus mask}} + {{GEP|Occult necklace}} + {{GEP|Virtus robe top}} + {{GEP|Virtus robe bottom}} + {{GEP|Avernic treads}} + {{GEP|Eternal boots}} + {{GEP|Demon tear}}*4000 + {{GEP|Confliction gauntlets}} + {{GEP|Magus ring}} + {{GEP|Arcane prayer scroll}} + {{GEP|Kodai wand}} + {{GEP|Elidinis' ward}} + {{GEP|Arcane sigil}} + {{GEP|Soul rune}}*10000|c}} if using a [[Kodai wand]], [[Elidinis' ward (f)]], and Virtus Robes.
+
+====Prayer====
+{| class="mw-collapsible wikitable align-center-2" style="width: 100%;"<!--
+-->{{#vardefine:int|0}}{{#vardefine:1hweap|0}}{{#vardefine:2hweap|0}}{{#vardefine:shield|0}}{{#vardefine:1htotal|0}}{{#vardefine:2htotal|0}}
+|-
+! width=0% |Slot
+! width=0% |Image
+! width=10% |Item
+! width=0% |Prayer<br/>bonus
+! width=100% |Notes
+|-
+|{{plinkp|Worn Equipment#Head slot|pic=Head slot}}
+|{{plinkt|Sunfire fanatic helm|txt=Sunfire fanatic helm|pic=Sunfire fanatic helm}}
+| {{+=|int|+6|echo=2}}
+|Requires {{SCP|Prayer|60}} and {{SCP|Defence|40}} to be worn. Any [[Mitre]] can be worn with {{SCP|Prayer|40}} and {{SCP|Magic|40}}, providing a +5 prayer bonus.
+|-
+|{{plinkp|Worn Equipment#Neck slot|pic=Neck slot}}
+|{{plinkt|Dragonbone necklace}}
+| {{+=|int|+12|echo=2}}
+|Requires {{SCP|Prayer|70}} to wear. The [[Bonecrusher necklace]] has the same bonus, requirements, and prayer-restoring effect, but also acts as a [[Bonecrusher]].
+|-
+|{{plinkp|Worn Equipment#Body slot|pic=Body slot}}
+|{{plinkt|Sunfire fanatic cuirass}}
+| {{+=|int|+10|echo=2}}
+|Requires {{SCP|Prayer|60}} and {{SCP|Defence|40}} to be worn. The [[Proselyte hauberk]] provides a +8 bonus and have much lower requirements at {{SCP|Defence|30}} and {{SCP|Prayer|20}} and completion of [[The Slug Menace]]
+|-
+|{{plinkp|Worn Equipment#Legs slot|pic=Legs slot}}
+|{{plinkt|Sunfire fanatic chausses}}
+| {{+=|int|+8|echo=2}}
+|Requires {{SCP|Prayer|60}} and {{SCP|Defence|40}} to be worn. The [[Proselyte cuisse]] or [[Proselyte tassets]] provide a +6 bonus and have much lower requirements at {{SCP|Defence|30}} and {{SCP|Prayer|20}} and completion of [[The Slug Menace]]. The [[zealot's robe bottom]] or [[3rd age druidic robe bottoms]] also give +6 prayer bonus but don't offer any other bonuses besides prayer, though they also don't negatively affect range and magic accuracy. The 3rd age druidic robe bottoms also require {{SCP|Prayer|65}} to be worn.
+|-
+|{{plinkp|Worn Equipment#Feet_slot|pic=Boots slot}}
+|{{plinkt|Devout boots}}
+| {{+=|int|+5|echo=2}}
+|Requires {{SCP|Prayer|60}} to wear.
+|-
+|{{plinkp|Worn Equipment#Cape slot|pic=Cape slot}}
+|{{plinkt|Soul cape|pic=Soul cape (red)}}
+| {{+=|int|+8|echo=2}}
+|Requires {{SCP|Prayer|70}} to wear, and 2,500 [[Zeal Tokens]] from the [[Soul Wars]] Minigame to purchase.
+|-
+|{{plinkp|Worn Equipment#Shield slot|pic=Shield slot}}
+|{{plinkt|God book|txt=Any god book|pic=Book of balance}}
+| {{+=|int|+5|echo=2}}
+| Requires completion of [[Horror from the Deep]]. [[Broodoo shield]]s also give the same bonus, but require {{SCP|Magic|25}} and {{SCP|Defence|25}}.<br/>The [[Falador shield 4]] gives the same [[Prayer bonus]] and requires completion of the Elite [[Falador Diary]].
+|-
+|{{plinkp|Worn Equipment#Hands slot|pic=Hands slot}}
+|{{plinkt|Holy wraps}}
+| {{+=|int|+3|echo=2}}
+| Requires {{SCP|Prayer|31}} to wear. Cheaper alternatives include [[White gloves]] and [[Blessed vambraces]], but they only give +1 to [[Prayer]]. A [[Tormented bracelet]] gives +2, but requires {{SCP|Hitpoints|75}} to wear.
+|-
+|{{plinkp|Worn Equipment#Ring slot|pic=Ring slot}}
+|{{plinkt|Ring of the gods (i)}}
+| {{+=|int|+8|echo=2}}
+| The [[ring of the gods]] initially gives +4 [[Prayer bonus]]. However, players can imbue their ring via [[Soul Wars]] or the [[Nightmare Zone]] to increase its [[Prayer]] bonuses to +8. The [[Ring of suffering (i)]] gives +4 Prayer and has significantly higher [[Defence bonuses]], but does not give the [[Holy wrench]] effect and additionally requires {{SCP|Hitpoints|75}}.
+|-
+|{{plinkp|Worn Equipment#Weapon slot|pic=Weapon slot}}
+|{{plinkt|Crozier|txt=Any crozier|pic=Saradomin crozier}}
+| {{#vardefineecho:1hweap|+6}}
+| Requires {{SCP|Prayer|60}} to wield. The [[Void knight mace]] also gives the same [[Prayer bonus]], but requires {{SCP|Attack|42}}, {{SCP|Strength}}, {{SCP|Ranged}}, {{SCP|Magic}}, {{SCP|Defence}}, {{SCP|Hitpoints}}, and {{SCP|Prayer|22}}. The [[3rd age druidic staff]] also gives +6 prayer bonus but it requires {{SCP|Prayer|65}} and {{SCP|Attack|65}} to wield.
+|-
+|{{plinkp|Worn Equipment#Ammo slot|pic=Ammo slot}}
+|{{plinkt|Rada's blessing 4}}
+| {{+=|int|+2|echo=2}}
+| Requires completion of the elite [[Kourend & Kebos Diary]].
+|-
+! colspan="3" |TOTAL<!--
+-->{{+=|1htotal|{{#var:int}}+{{#var:1hweap}}+{{#var:shield}}}}{{+=|2htotal|{{#var:int}}+{{#var:2hweap}}}}
+| style="text-align:left;" | '''+{{max|{{#var:1htotal}}|{{#var:2htotal}}}}'''
+|
+|}
+
+The tradeable items would cost {{NoCoins|{{GEP|Sunfire fanatic helm}} + {{GEP|Dragonbone necklace}} + {{GEP|Sunfire fanatic cuirass}} + {{GEP|Sunfire fanatic chausses}} + {{GEP|Devout boots}} + 5000 + {{GEP|Saradomin page 1}} + {{GEP|Saradomin page 2}} + {{GEP|Saradomin page 3}} + {{GEP|Saradomin page 4}} + {{GEP|Holy wraps}} + {{GEP|Ring of the gods}} + {{GEP|Saradomin crozier}}|c}} if using the [[Sunfire fanatic armour]], or {{NoCoins|{{GEP|Saradomin mitre}} + {{GEP|Dragonbone necklace}} + {{GEP|Proselyte hauberk}} + {{GEP|Proselyte cuisse}} + {{GEP|Devout boots}} + 5000 + {{GEP|Saradomin page 1}} + {{GEP|Saradomin page 2}} + {{GEP|Saradomin page 3}} + {{GEP|Saradomin page 4}} + {{GEP|Holy wraps}} + {{GEP|Ring of the gods}} + {{GEP|Saradomin crozier}}|c}} with a [[Saradomin mitre]], [[Proselyte hauberk]], [[Proselyte cuisse]].
+
+====Weight====
+{| class="mw-collapsible wikitable align-center-2" style="width: 100%;"<!--
+-->{{#vardefine:int|0}}{{#vardefine:1hweap|0}}{{#vardefine:2hweap|0}}{{#vardefine:shield|0}}{{#vardefine:1htotal|0}}{{#vardefine:2htotal|0}}
+|-
+! width=0% |Slot
+! width=0% |Image
+! width=10% |Item
+! width=0% |Weight<br/>reduction
+! width=100% |Notes
+|-
+|{{plinkp|Worn Equipment#Head slot|pic=Head slot}}
+|{{plinkt|Graceful hood}}
+| {{+=|int|-3|echo=2}}
+|Costs 35 {{plink|Mark of grace|txt=Marks of grace}}.
+|-
+|{{plinkp|Worn Equipment#Cape slot|pic=Cape slot}}
+|{{plinkt|Spottier cape}}
+| {{+=|int|-4.5|echo=2}}
+|Requires {{SCP|Hunter|66}} to be worn.
+|-
+|{{plinkp|Worn Equipment#Body slot|pic=Body slot}}
+|{{plinkt|Graceful top}}
+| {{+=|int|-5|echo=2}}
+|Costs 55 {{plink|Mark of grace|txt=Marks of grace}}.
+|-
+|{{plinkp|Worn Equipment#Legs slot|pic=Legs slot}}
+|{{plinkt|Graceful legs}}
+| {{+=|int|-6|echo=2}}
+|Costs 60 {{plink|Mark of grace|txt=Marks of grace}}.
+|-
+|{{plinkp|Worn Equipment#Hands slot|pic=Hands slot}}
+|{{plinkt|Penance gloves}}
+| {{+=|int|-4.5|echo=2}}
+|Costs 150 [[Honour points]] in each role from the [[Barbarian Assault]] minigame.
+|-
+|{{plinkp|Worn Equipment#Feet_slot|pic=Boots slot}}
+|{{plinkt|Boots of lightness}}
+| {{+=|int|-4.5|echo=2}}
+|Found during the [[Temple of Ikov]] quest. Can obtain more by returning to the dungeon near the [[Legends Guild]].
+|-
+! colspan="3" |TOTAL<!--
+-->{{+=|1htotal|{{#var:int}}+{{#var:1hweap}}+{{#var:shield}}}}{{+=|2htotal|{{#var:int}}+{{#var:2hweap}}}}
+| style="text-align:left;" | '''{{min|{{#var:1htotal}}|{{#var:2htotal}}}}'''
+| style="text-align:left;" | -25kg if using the entire [[graceful outfit]]. The outfit also provides additional run energy restoration per piece worn.
+|}
+
+Valuing [[Mark of grace|marks of grace]] by the current cost of [[amylase crystal]]s, the tradeable items would cost {{NoCoins|{{GEP|Amylase crystal|1500}} + {{GEP|Spottier cape}}|c}} if using the lightest equipment, or {{NoCoins|{{GEP|Amylase crystal|2600}} + {{GEP|Spottier cape}}|c}} if using the entire [[graceful outfit]].
+
+==F2P==
+===Attack bonuses===
+====Stab====
+{| class="mw-collapsible wikitable align-center-2" style="width: 100%;"<!--
+-->{{#vardefine:int|0}}{{#vardefine:1hweap|0}}{{#vardefine:2hweap|0}}{{#vardefine:shield|0}}{{#vardefine:1htotal|0}}{{#vardefine:2htotal|0}}
+|-
+! width=0% |Slot
+! width=0% |Image
+! width=10% |Item
+! width=0% |Stab<br/>bonus
+! width=100% |Notes
+|-
+|{{plinkp|Worn Equipment#Neck slot|pic=Neck slot}}
+|{{plinkt|Amulet of power}}
+| {{+=|int|+6|echo=2}}
+|
+|-
+|{{plinkp|Worn Equipment#Weapon slot|pic=Weapon slot}}
+|{{plinkp|Rune sword}}<br/>{{plinkp|Rune longsword}}
+|[[Rune sword]]<br/>[[Rune longsword]]
+| {{#vardefineecho:1hweap|+38}}
+|Requires {{SCP|Attack|40}} to wield. Both give the same [[stab]] bonus, but the Rune sword is faster.
+|-
+|{{Plinkp|Worn Equipment#Shield slot|pic=Shield slot}}
+|{{Plinkp|Mooleta}}
+|[[Mooleta]]
+| +5
+|Obtained from [[Brutus]].
+|-
+! colspan="3" |TOTAL<!--
+-->{{+=|1htotal|{{#var:int}}+{{#var:1hweap}}+{{#var:shield}}}}{{+=|2htotal|{{#var:int}}+{{#var:2hweap}}}}
+| style="text-align:left;" | '''+{{max|{{#var:1htotal}}|{{#var:2htotal}}}}'''
+|
+|}
+
+The tradeable items would cost {{NoCoins|{{GEP|Amulet of power}} + {{GEP|Rune sword}}|c}} if using a [[rune sword]].
+
+====Slash====
+{| class="mw-collapsible wikitable align-center-2" style="width: 100%;"<!--
+-->{{#vardefine:int|0}}{{#vardefine:1hweap|0}}{{#vardefine:2hweap|0}}{{#vardefine:shield|0}}{{#vardefine:1htotal|0}}{{#vardefine:2htotal|0}}
+|-
+! width=0% |Slot
+! width=0% |Image
+! width=10% |Item
+! width=0% |Slash<br/>bonus
+! width=100% |Notes
+|-
+|{{plinkp|Worn Equipment#Neck slot|pic=Neck slot}}
+|{{plinkt|Amulet of power}}
+| {{+=|int|+6|echo=2}}
+|
+|-
+|{{plinkp|Worn Equipment#Two-handed items|pic=2h slot}}
+|{{plinkt|Rune 2h sword}}
+| {{#vardefineecho:2hweap|+69}}
+|Requires {{SCP|Attack|40}} to wield.
+|-
+! colspan="3" |TOTAL<!--
+-->{{+=|1htotal|{{#var:int}}+{{#var:1hweap}}+{{#var:shield}}}}{{+=|2htotal|{{#var:int}}+{{#var:2hweap}}}}
+| style="text-align:left;" | '''+{{max|{{#var:1htotal}}|{{#var:2htotal}}}}'''
+|
+|}
+
+The tradeable items would cost {{NoCoins|{{GEP|Amulet of power}} + {{GEP|Rune 2h sword}}|c}}.
+
+====Crush====
+{| class="mw-collapsible wikitable align-center-2" style="width: 100%;"<!--
+-->{{#vardefine:int|0}}{{#vardefine:1hweap|0}}{{#vardefine:2hweap|0}}{{#vardefine:shield|0}}{{#vardefine:1htotal|0}}{{#vardefine:2htotal|0}}
+|-
+! width=0% |Slot
+! width=0% |Image
+! width=10% |Item
+! width=0% |Crush<br/>bonus
+! width=100% |Notes
+|-
+|{{plinkp|Worn Equipment#Neck slot|pic=Neck slot}}
+|{{plinkt|Amulet of power}}
+| {{+=|int|+6|echo=2}}
+|
+|-
+|{{plinkp|Worn Equipment#Two-handed items|pic=2h slot}}
+|{{plinkt|Hill giant club}}
+| {{#vardefineecho:2hweap|+65}}
+|Requires {{SCP|Attack|40}} to wield.
+The Barronite Mace has higher DPS due to faster attack intervals but offers less Crush bonus and with that a lower max hit
+|-
+! colspan="3" |TOTAL<!--
+-->{{+=|1htotal|{{#var:int}}+{{#var:1hweap}}+{{#var:shield}}}}{{+=|2htotal|{{#var:int}}+{{#var:2hweap}}}}
+| style="text-align:left;" | '''+{{max|{{#var:1htotal}}|{{#var:2htotal}}}}'''
+|
+|}
+
+The tradeable items would cost {{NoCoins|{{GEP|Amulet of power}} + {{GEP|Hill giant club}}|c}}.
+
+====Magic====
+{| class="mw-collapsible wikitable align-center-2" style="width: 100%;"<!--
+-->{{#vardefine:int|0}}{{#vardefine:1hweap|0}}{{#vardefine:2hweap|0}}{{#vardefine:shield|0}}{{#vardefine:1htotal|0}}{{#vardefine:2htotal|0}}
+|-
+! width=0% |Slot
+! width=0% |Image
+! width=10% |Item
+! width=0% |Magic<br/>bonus
+! width=100% |Notes
+|-
+|{{plinkp|Worn Equipment#Head slot|pic=Head slot}}
+|{{plinkp|Blue wizard hat}}<br/>{{plinkp|Wizard hat}}<br/>{{plinkp|Shaman mask}}
+|[[Blue wizard hat]]<br/>[[Wizard hat]]<br/>[[Shaman mask]]
+| {{+=|int|+2|echo=2}}
+|Shaman mask also gives some defensive bonus equalling an iron full helm.
+|-
+|{{plinkp|Worn Equipment#Neck slot|pic=Neck slot}}
+|{{plinkt|Amulet of magic}}
+| {{+=|int|+10|echo=2}}
+|
+|-
+|{{plinkp|Worn Equipment#Body slot|pic=Body slot}}
+|{{plinkp|Blue wizard robe}}<br/>{{plinkp|Black robe}}
+|[[Wizard robe]]
+| {{+=|int|+3|echo=2}}
+|
+|-
+|{{plinkp|Worn Equipment#Legs slot|pic=Legs slot}}
+|{{plinkt|Zamorak monk bottom}}
+| {{+=|int|+2|echo=2}}
+|
+|-
+|{{plinkp|Worn Equipment#Weapon slot|pic=Weapon slot}}
+|{{plinkp|Bryophyta's staff}}
+|[[Bryophyta's staff]]
+| {{#vardefineecho:1hweap|+15}}
+| Requires {{SCP|Attack|30}} and {{SCP|Magic|30}} to wield.
+|-
+! colspan="3" |TOTAL<!--
+-->{{+=|1htotal|{{#var:int}}+{{#var:1hweap}}+{{#var:shield}}}}{{+=|2htotal|{{#var:int}}+{{#var:2hweap}}}}
+| style="text-align:left;" | '''+{{max|{{#var:1htotal}}|{{#var:2htotal}}}}'''
+|
+|}
+
+The tradeable items would cost {{NoCoins|{{GEP|Wizard hat}} + {{GEP|Amulet of magic}} + {{GEP|Black robe}} + {{GEP|Zamorak monk bottom}} + {{GEP|Bryophyta's staff (uncharged)}}|c}} if using black robes.
+
+====Ranged====
+{| class="mw-collapsible wikitable align-center-2" style="width: 100%;"<!--
+-->{{#vardefine:int|0}}{{#vardefine:1hweap|0}}{{#vardefine:2hweap|0}}{{#vardefine:shield|0}}{{#vardefine:1htotal|0}}{{#vardefine:2htotal|0}}
+|-
+! width=0% |Slot
+! width=0% |Image
+! width=10% |Item
+! width=0% |Ranged<br/>bonus
+! width=100% |Notes
+|-
+|{{plinkp|Worn Equipment#Head slot|pic=Head slot}}
+|{{plinkt|Coif}}
+| {{+=|int|+2|echo=2}}
+|Requires {{SCP|Ranged|20}} to wear.
+|-
+|{{plinkp|Worn Equipment#Neck slot|pic=Neck slot}}
+|{{plinkt|Amulet of power}}
+| {{+=|int|+6|echo=2}}
+|
+|-
+|{{plinkp|Worn Equipment#Body slot|pic=Body slot}}
+|{{plinkt|Green d'hide body}}
+| {{+=|int|+15|echo=2}}
+|Requires {{SCP|Ranged|40}} and {{SCP|Defence|40}} to wear, as well as the completion of [[Dragon Slayer I]].
+|-
+|{{plinkp|Worn Equipment#Legs slot|pic=Legs slot}}
+|{{plinkt|Green d'hide chaps}}
+| {{+=|int|+8|echo=2}}
+|Requires {{SCP|Ranged|40}} to wear.
+|-
+|{{plinkp|Worn Equipment#Hands slot|pic=Hands slot}}
+|{{plinkt|Green d'hide vambraces}}
+| {{+=|int|+8|echo=2}}
+|Requires {{SCP|Ranged|40}} to wear.
+|-
+|{{plinkp|Worn Equipment#Two-handed items|pic=2h slot}}
+|{{plinkp|Maple shortbow}}<br/>{{plinkp|Maple longbow}}
+|[[Maple shortbow]]<br/>[[Maple longbow]]
+| {{#vardefineecho:2hweap|+29}}
+|Requires {{SCP|Ranged|30}} to wield. Both give the same [[Ranged bonus]].
+|-
+! colspan="3" |TOTAL<!--
+-->{{+=|1htotal|{{#var:int}}+{{#var:1hweap}}+{{#var:shield}}}}{{+=|2htotal|{{#var:int}}+{{#var:2hweap}}}}
+| style="text-align:left;" | '''+{{max|{{#var:1htotal}}|{{#var:2htotal}}}}'''
+|
+|}
+
+The tradeable items would cost {{NoCoins|{{GEP|Coif}} + {{GEP|Amulet of power}} + {{GEP|Green d'hide body}} + {{GEP|Green d'hide chaps}} + {{GEP|Green d'hide vambraces}} + {{GEP|Maple shortbow}}|c}} if using a short bow, or {{NoCoins|{{GEP|Coif}} + {{GEP|Amulet of power}} + {{GEP|Green d'hide body}} + {{GEP|Green d'hide chaps}} + {{GEP|Green d'hide vambraces}} + {{GEP|Maple longbow}}|c}} if using a longbow.
+
+===Defence bonuses===
+====Stab====
+{| class="mw-collapsible wikitable align-center-2" style="width: 100%;"<!--
+-->{{#vardefine:int|0}}{{#vardefine:1hweap|0}}{{#vardefine:2hweap|0}}{{#vardefine:shield|0}}{{#vardefine:1htotal|0}}{{#vardefine:2htotal|0}}
+|-
+! width=0% |Slot
+! width=0% |Image
+! width=10% |Item
+! width=0% |Stab<br/>bonus
+! width=100% |Notes
+|-
+|{{plinkp|Worn Equipment#Head slot|pic=Head slot}}
+|{{plinkt|Rune full helm}}
+| {{+=|int|+30|echo=2}}
+|Requires {{SCP|Defence|40}} to wear.
+|-
+|{{plinkp|Worn Equipment#Neck slot|pic=Neck slot}}
+|{{plinkt|Amulet of defence}}
+| {{+=|int|+7|echo=2}}
+|The [[Amulet of power]] offers +6 [[Defence bonus]], but also gives offensive bonuses.
+|-
+|{{plinkp|Worn Equipment#Body slot|pic=Body slot}}
+|{{plinkt|Rune platebody}}
+| {{+=|int|+82|echo=2}}
+|Requires {{SCP|Defence|40}} and the completion of [[Dragon Slayer I]] to wear.
+|-
+|{{plinkp|Worn Equipment#Legs slot|pic=Legs slot}}
+|{{plinkp|Rune platelegs}}<br/>{{plinkp|Rune plateskirt}}
+|[[Rune platelegs]]<br/>[[Rune plateskirt]]
+| {{+=|int|+51|echo=2}}
+|Requires {{SCP|Defence|40}} to wear. Both give the same bonuses. However, the plateskirt is lighter.
+|-
+|{{plinkp|Worn Equipment#Feet_slot|pic=Boots slot}}
+|{{plinkp|Decorative boots (gold)}}
+|[[Decorative boots (gold)]]
+| {{+=|int|+10|echo=2}}
+|Obtained from the [[Castle Wars Ticket Exchange]].
+|-
+|{{plinkp|Worn Equipment#Shield slot|pic=Shield slot}}
+|{{plinkt|Rune kiteshield}}
+| {{#vardefineecho:shield|+44}}
+|Requires {{SCP|Defence|40}} to wear.
+|-
+|{{plinkp|Worn Equipment#Hands slot|pic=Hands slot}}
+|{{plinkt|Gilded d'hide vambraces}}
+| {{+=|int|+3|echo=2}}
+|Requires {{SCP|Ranged|40}} to wear.
+|-
+|{{plinkp|Worn Equipment#Weapon slot|pic=Weapon slot}}
+|{{plinkt|Staff}}
+| {{#vardefineecho:1hweap|+2}}
+|The [[Magic staff]], [[Bryophyta's staff]] and the [[elemental staves]] also give the same [[Melee]] [[Defence]].
+|-
+! colspan="3" |TOTAL<!--
+-->{{+=|1htotal|{{#var:int}}+{{#var:1hweap}}+{{#var:shield}}}}{{+=|2htotal|{{#var:int}}+{{#var:2hweap}}}}
+| style="text-align:left;" | '''+{{max|{{#var:1htotal}}|{{#var:2htotal}}}}'''
+|
+|}
+
+The tradeable items would cost {{NoCoins|{{GEP|Rune full helm}} + {{GEP|Amulet of defence}} + {{GEP|Rune platebody}} + {{GEP|Rune platelegs}} + {{GEP|Rune kiteshield}} + {{GEP|Gilded d'hide vambraces}} + {{GEP|Staff}}|c}} if using platelegs.
+
+====Slash====
+{| class="mw-collapsible wikitable align-center-2" style="width: 100%;"<!--
+-->{{#vardefine:int|0}}{{#vardefine:1hweap|0}}{{#vardefine:2hweap|0}}{{#vardefine:shield|0}}{{#vardefine:1htotal|0}}{{#vardefine:2htotal|0}}
+|-
+! width=0% |Slot
+! width=0% |Image
+! width=10% |Item
+! width=0% |Slash<br/>bonus
+! width=100% |Notes
+|-
+|{{plinkp|Worn Equipment#Head slot|pic=Head slot}}
+|{{plinkt|Rune full helm}}
+| {{+=|int|+32|echo=2}}
+|Requires {{SCP|Defence|40}} to wear.
+|-
+|{{plinkp|Worn Equipment#Neck slot|pic=Neck slot}}
+|{{plinkt|Amulet of defence}}
+| {{+=|int|+7|echo=2}}
+|The [[Amulet of power]] offers +6 [[Defence bonus]], but also gives offensive bonuses.
+|-
+|{{plinkp|Worn Equipment#Body slot|pic=Body slot}}
+|{{plinkt|Rune platebody}}
+| {{+=|int|+80|echo=2}}
+|Requires {{SCP|Defence|40}} and the completion of [[Dragon Slayer I]] to wear.
+|-
+|{{plinkp|Worn Equipment#Legs slot|pic=Legs slot}}
+|{{plinkp|Rune platelegs}}<br/>{{plinkp|Rune plateskirt}}
+|[[Rune platelegs]]<br/>[[Rune plateskirt]]
+| {{+=|int|+49|echo=2}}
+|Requires {{SCP|Defence|40}} to wear. Both give the same bonuses. However, the plateskirt is lighter.
+|-
+|{{plinkp|Worn Equipment#Feet_slot|pic=Boots slot}}
+|{{plinkp|Decorative boots (gold)}}
+|[[Decorative boots (gold)]]
+| {{+=|int|+11|echo=2}}
+|Obtained from the [[Castle Wars Ticket Exchange]].
+|-
+|{{plinkp|Worn Equipment#Cape slot|pic=Cape slot}}
+|{{plinkt|Black cape}}
+| {{+=|int|+1|echo=2}}
+| All [[team capes]], all colours of the normal [[cape]], and the [[cabbage cape]] give the same defensive bonuses and have the same weights.
+|-
+|{{plinkp|Worn Equipment#Shield slot|pic=Shield slot}}
+|{{plinkt|Rune kiteshield}}
+| {{#vardefineecho:shield|+48}}
+|Requires {{SCP|Defence|40}} to wear.
+|-
+|{{plinkp|Worn Equipment#Hands slot|pic=Hands slot}}
+|{{plinkp|Green d'hide vambraces}}<br/>{{plinkp|Gilded d'hide vambraces}}
+|[[Green d'hide vambraces]]<br/>[[Gilded d'hide vambraces]]
+| {{+=|int|+2|echo=2}}
+|Requires {{SCP|Ranged|40}} to wear. Both give the same bonuses. 
+|-
+|{{plinkp|Worn Equipment#Weapon slot|pic=Weapon slot}}
+|{{plinkp|Staff}}<br/>{{plinkp|Rune longsword}}
+|[[Staff]]<br/>[[longsword]]
+| {{#vardefineecho:1hweap|+3}}
+|The [[staff]], [[magic staff]], [[Bryophyta's staff]] and [[elemental staves]] all give the same [[Melee]] [[Defence]]. [[Longswords]] all give the same Defence.
+|-
+! colspan="3" |TOTAL<!--
+-->{{+=|1htotal|{{#var:int}}+{{#var:1hweap}}+{{#var:shield}}}}{{+=|2htotal|{{#var:int}}+{{#var:2hweap}}}}
+| style="text-align:left;" | '''+{{max|{{#var:1htotal}}|{{#var:2htotal}}}}'''
+|
+|}
+
+The tradeable items would cost {{NoCoins|{{GEP|Rune full helm}} + {{GEP|Amulet of defence}} + {{GEP|Rune platebody}} + {{GEP|Rune platelegs}} + 150 + {{GEP|Rune kiteshield}} + {{GEP|Green d'hide vambraces}} + {{GEP|Staff}}|c}} if using Platelegs, a [[Cabbage cape]], [[Green d'hide vambraces]], and a [[Staff]].
+
+====Crush====
+{| class="mw-collapsible wikitable align-center-2" style="width: 100%;"<!--
+-->{{#vardefine:int|0}}{{#vardefine:1hweap|0}}{{#vardefine:2hweap|0}}{{#vardefine:shield|0}}{{#vardefine:1htotal|0}}{{#vardefine:2htotal|0}}
+|-
+! width=0% |Slot
+! width=0% |Image
+! width=10% |Item
+! width=0% |Crush<br/>bonus
+! width=100% |Notes
+|-
+|{{plinkp|Worn Equipment#Head slot|pic=Head slot}}
+|{{plinkt|Rune full helm}}
+| {{+=|int|+27|echo=2}}
+|Requires {{SCP|Defence|40}} to wear.
+|-
+|{{plinkp|Worn Equipment#Neck slot|pic=Neck slot}}
+|{{plinkt|Amulet of defence}}
+| {{+=|int|+7|echo=2}}
+|The [[Amulet of power]] offers +6 [[Defence bonus]], but also gives offensive bonuses.
+|-
+|{{plinkp|Worn Equipment#Body slot|pic=Body slot}}
+|{{plinkt|Rune chainbody}}
+| {{+=|int|+78|echo=2}}
+|Requires {{SCP|Defence|40}} to wear.
+|-
+|{{plinkp|Worn Equipment#Legs slot|pic=Legs slot}}
+|{{plinkp|Rune platelegs}}<br/>{{plinkp|Rune plateskirt}}
+|[[Rune platelegs]]<br/>[[Rune plateskirt]]
+| {{+=|int|+47|echo=2}}
+|Requires {{SCP|Defence|40}} to wear. Both give the same bonuses. However, the plateskirt is lighter.
+|-
+|{{plinkp|Worn Equipment#Feet_slot|pic=Boots slot}}
+|{{plinkp|Decorative boots (gold)}}
+|[[Decorative boots (gold)]]
+| {{+=|int|+12|echo=2}}
+|Requires {{SCP|Defence|30}} to wear. Obtained from the [[Castle Wars Ticket Exchange]].
+|-
+|{{plinkp|Worn Equipment#Cape slot|pic=Cape slot}}
+|{{plinkt|Black cape}}
+| {{+=|int|+1|echo=2}}
+| All [[team capes]], all colours of the normal [[cape]], and the [[cabbage cape]] give the same defensive bonuses and have the same weights.
+|-
+|{{plinkp|Worn Equipment#Shield slot|pic=Shield slot}}
+|{{plinkt|Rune kiteshield}}
+| {{#vardefineecho:shield|+46}}
+|Requires {{SCP|Defence|40}} to wear.
+|-
+|{{plinkp|Worn Equipment#Hands slot|pic=Hands slot}}
+|{{plinkt|Gilded d'hide vambraces}}
+| {{+=|int|+4|echo=2}}
+|Requires {{SCP|Ranged|40}} to wear.
+|-
+|{{plinkp|Worn Equipment#Weapon slot|pic=Weapon slot}}
+|{{plinkp|Rune longsword}}
+|[[Longsword]]
+| {{#vardefineecho:1hweap|+2}}
+|[[Longswords]] all give the same [[Defence]].
+|-
+! colspan="3" |TOTAL<!--
+-->{{+=|1htotal|{{#var:int}}+{{#var:1hweap}}+{{#var:shield}}}}{{+=|2htotal|{{#var:int}}+{{#var:2hweap}}}}
+| style="text-align:left;" | '''+{{max|{{#var:1htotal}}|{{#var:2htotal}}}}'''
+|
+|}
+
+The tradeable items would cost {{NoCoins|{{GEP|Rune full helm}} + {{GEP|Amulet of defence}} + {{GEP|Rune chainbody}} + {{GEP|Rune platelegs}} + 150 + {{GEP|Rune kiteshield}} + {{GEP|Gilded d'hide vambraces}} + {{GEP|Rune longsword}}|c}} if using platelegs, a [[Cabbage cape]], and a [[Rune longsword]].
+
+====Magic====
+{| class="mw-collapsible wikitable align-center-2" style="width: 100%;"<!--
+-->{{#vardefine:int|0}}{{#vardefine:1hweap|0}}{{#vardefine:2hweap|0}}{{#vardefine:shield|0}}{{#vardefine:1htotal|0}}{{#vardefine:2htotal|0}}
+|-
+! width=0% |Slot
+! width=0% |Image
+! width=10% |Item
+! width=0% |Magic<br/>bonus
+! width=100% |Notes
+|-
+|{{plinkp|Worn Equipment#Head slot|pic=Head slot}}
+|{{plinkt|Coif}}
+| {{+=|int|+4|echo=2}}
+|Requires {{SCP|Ranged|20}} to wear.
+|-
+|{{plinkp|Worn Equipment#Neck slot|pic=Neck slot}}
+|{{plinkt|Amulet of defence}}
+| {{+=|int|+7|echo=2}}
+|The [[Amulet of power]] offers +6 [[Defence bonus]], but also gives offensive bonuses.
+|-
+|{{plinkp|Worn Equipment#Body slot|pic=Body slot}}
+|{{plinkt|Green d'hide body}}
+| {{+=|int|+20|echo=2}}
+|Requires {{SCP|Defence|40}}, {{SCP|Ranged|40}} and the completion of [[Dragon Slayer I]] to wear.
+|-
+|{{plinkp|Worn Equipment#Legs slot|pic=Legs slot}}
+|{{plinkt|Green d'hide chaps}}
+| {{+=|int|+8|echo=2}}
+|Requires {{SCP|Ranged|40}} to wear.
+|-
+|{{plinkp|Worn Equipment#Shield slot|pic=Shield slot}}
+|{{plinkt|Anti-dragon shield}}
+| {{#vardefineecho:shield|+2}}
+|Can be obtained from [[Duke Horacio]] after the start of [[Dragon Slayer I]].
+|-
+|{{plinkp|Worn Equipment#Hands slot|pic=Hands slot}}
+|{{plinkt|Green d'hide vambraces}}
+| {{+=|int|+2|echo=2}}
+|Requires {{SCP|Ranged|40}} to wear.
+|-
+|{{plinkp|Worn Equipment#Weapon slot|pic=Weapon slot}}
+|{{plinkp|Bryophyta's staff}}
+|[[Bryophyta's staff]]
+| {{#vardefineecho:1hweap|+15}}
+|Requires {{SCP|Attack|30}} and {{SCP|Magic|30}} to wield.
+|-
+! colspan="3" |TOTAL<!--
+-->{{+=|1htotal|{{#var:int}}+{{#var:1hweap}}+{{#var:shield}}}}{{+=|2htotal|{{#var:int}}+{{#var:2hweap}}}}
+| style="text-align:left;" | '''+{{max|{{#var:1htotal}}|{{#var:2htotal}}}}'''
+|
+|}
+
+The tradeable items would cost {{NoCoins|{{GEP|Coif}} + {{GEP|Amulet of defence}} + {{GEP|Green d'hide body}} + {{GEP|Green d'hide chaps}} + {{GEP|Anti-dragon shield}} + {{GEP|Green d'hide vambraces}} + {{GEP|Bryophyta's staff (uncharged)}}|c}}.
+
+====Ranged====
+{| class="mw-collapsible wikitable align-center-2" style="width: 100%;"<!--
+-->{{#vardefine:int|0}}{{#vardefine:1hweap|0}}{{#vardefine:2hweap|0}}{{#vardefine:shield|0}}{{#vardefine:1htotal|0}}{{#vardefine:2htotal|0}}
+|-
+! width=0% |Slot
+! width=0% |Image
+! width=10% |Item
+! width=0% |Ranged<br/>bonus
+! width=100% |Notes
+|-
+|{{plinkp|Worn Equipment#Head slot|pic=Head slot}}
+|{{plinkt|Rune full helm}}
+| {{+=|int|+30|echo=2}}
+|Requires {{SCP|Defence|40}} to wear.
+|-
+|{{plinkp|Worn Equipment#Neck slot|pic=Neck slot}}
+|{{plinkt|Amulet of defence}}
+| {{+=|int|+7|echo=2}}
+|The [[Amulet of power]] offers +6 [[Defence bonus]], but also gives offensive bonuses.
+|-
+|{{plinkp|Worn Equipment#Body slot|pic=Body slot}}
+|{{plinkt|Rune platebody}}
+| {{+=|int|+80|echo=2}}
+|Requires {{SCP|Defence|40}} and the completion of [[Dragon Slayer I]] to wear.
+|-
+|{{plinkp|Worn Equipment#Legs slot|pic=Legs slot}}
+|{{plinkp|Rune platelegs}}<br/>{{plinkp|Rune plateskirt}}
+|[[Rune platelegs]]<br/>[[Rune plateskirt]]
+| {{+=|int|+49|echo=2}}
+|Requires {{SCP|Defence|40}} to wear. Both give the same bonuses. However, the plateskirt is lighter.
+|-
+|{{plinkp|Worn Equipment#Cape slot|pic=Cape slot}}
+|{{plinkt|Black cape}}
+| {{+=|int|+2|echo=2}}
+| All [[team capes]], all colours of the normal [[cape]], and the [[cabbage cape]] give the same defensive bonuses and have the same weights.
+|-
+|{{plinkp|Worn Equipment#Shield slot|pic=Shield slot}}
+|{{plinkt|Rune kiteshield}}
+| {{#vardefineecho:shield|+46}}
+|Requires {{SCP|Defence|40}} to wear.
+|-
+! colspan="3" |TOTAL<!--
+-->{{+=|1htotal|{{#var:int}}+{{#var:1hweap}}+{{#var:shield}}}}{{+=|2htotal|{{#var:int}}+{{#var:2hweap}}}}
+| style="text-align:left;" | '''+{{max|{{#var:1htotal}}|{{#var:2htotal}}}}'''
+|
+|}
+
+The tradeable items would cost {{NoCoins|{{GEP|Rune full helm}} + {{GEP|Amulet of defence}} + {{GEP|Rune platebody}} + {{GEP|Rune platelegs}} + 150 + {{GEP|Rune kiteshield}}|c}} if using platelegs and a [[Cabbage cape]].
+
+The [[Group ironman bracers]] offer a +1 Ranged defence bonus, the only F2P hands slot equipment that offers any, but they are exclusive to [[Group Ironman Mode]] players.
+
+===Other bonuses===
+====Strength====
+{| class="mw-collapsible wikitable align-center-2" style="width: 100%;"<!--
+-->{{#vardefine:int|0}}{{#vardefine:1hweap|0}}{{#vardefine:2hweap|0}}{{#vardefine:shield|0}}{{#vardefine:1htotal|0}}{{#vardefine:2htotal|0}}
+|-
+! width=0% |Slot
+! width=0% |Image
+! width=10% |Item
+! width=0% |Strength<br/>bonus
+! width=100% |Notes
+|-
+|{{plinkp|Worn Equipment#Neck slot|pic=Neck slot}}
+|{{plinkt|Amulet of strength}}
+| {{+=|int|+10|echo=2}}
+|
+|-
+|{{plinkp|Worn Equipment#Two-handed items|pic=2h slot}}
+|{{plinkt|Rune 2h sword}}
+| {{#vardefineecho:2hweap|+70}}
+|Requires {{SCP|Attack|40}} to wield. The [[Hill giant club]] provides the same [[Strength bonus]] but has lower attack bonuses.
+|-
+|{{plinkp|Worn Equipment#Feet_slot|pic=Boots slot}}
+|{{plinkp|Decorative boots (gold)}}
+|[[Decorative boots (gold)]]
+| {{+=|int|+1|echo=2}}
+|Obtained from the [[Castle Wars Ticket Exchange]].
+|-
+! colspan="3" |TOTAL<!--
+-->{{+=|1htotal|{{#var:int}}+{{#var:1hweap}}+{{#var:shield}}}}{{+=|2htotal|{{#var:int}}+{{#var:2hweap}}}}
+| style="text-align:left;" | '''+{{max|{{#var:1htotal}}|{{#var:2htotal}}}}'''
+|
+|}
+
+The tradeable items would cost {{NoCoins|{{GEP|Amulet of strength}} + {{GEP|Rune 2h sword}}|c}}.
+
+====Prayer====
+{| class="mw-collapsible wikitable align-center-2" style="width: 100%;"<!--
+-->{{#vardefine:int|0}}{{#vardefine:1hweap|0}}{{#vardefine:2hweap|0}}{{#vardefine:shield|0}}{{#vardefine:1htotal|0}}{{#vardefine:2htotal|0}}
+|-
+! width=0% |Slot
+! width=0% |Image
+! width=10% |Item
+! width=0% |Prayer<br/>bonus
+! width=100% |Notes
+|-
+|{{plinkp|Worn Equipment#Head slot|pic=Head slot}}
+|{{plinkp|Saradomin full helm}}
+|[[Rune god armour|God full helm]]
+| {{+=|int|+1|echo=2}}
+|This includes [[Guthix full helm|Guthix]], [[Saradomin full helm|Saradomin]], and [[Zamorak full helm|Zamorak helmets]]. Requires {{SCP|Defence|40}} to wear.
+|-
+|{{plinkp|Worn Equipment#Neck slot|pic=Neck slot}}
+|{{plinkt|Holy symbol}}
+| {{+=|int|+8|echo=2}}
+|Made by taking an [[unblessed symbol]] to [[Brother Jered]] on the {{FloorNumber|uk=1}} of the [[Edgeville Monastery]], which requires {{SCP|Prayer|31}} to enter. The [[Amulet of power]] also gives a [[Prayer bonus]], but it is only +1.
+|-
+|{{plinkp|Worn Equipment#Body slot|pic=Body slot}}
+|{{plinkt|Monk's robe top}}
+| {{+=|int|+6|echo=2}}
+|Found on the {{FloorNumber|uk=1}} of the [[Edgeville Monastery]], which requires {{SCP|Prayer|31}} to enter.
+|-
+|{{plinkp|Worn Equipment#Legs slot|pic=Legs slot}}
+|{{plinkt|Monk's robe|txt=Monk's robe bottom}}
+| {{+=|int|+5|echo=2}}
+|Found on the {{FloorNumber|uk=1}} of the [[Edgeville Monastery]], which requires {{SCP|Prayer|31}} to enter.
+|-
+|{{plinkp|Worn Equipment#Shield slot|pic=Shield slot}}
+|{{plinkp|Saradomin kiteshield}}
+|[[Rune god armour|God kiteshield]]
+| {{+=|int|+1|echo=2}}
+|This includes [[Guthix kiteshield|Guthix]], [[Saradomin kiteshield|Saradomin]], and [[Zamorak kiteshield]]s. Requires {{SCP|Defence|40}} to wear.
+|-
+|{{plinkp|Worn Equipment#Weapon slot|pic=Weapon slot}}
+|{{plinkt|Rune mace}}
+| {{#vardefineecho:1hweap|+4}}
+|Requires {{SCP|Attack|40}} to wield.
+|-
+! colspan="3" |TOTAL<!--
+-->{{+=|1htotal|{{#var:int}}+{{#var:1hweap}}+{{#var:shield}}}}{{+=|2htotal|{{#var:int}}+{{#var:2hweap}}}}
+| style="text-align:left;" | '''+{{max|{{#var:1htotal}}|{{#var:2htotal}}}}'''
+|
+|}
+
+The tradeable items would cost {{NoCoins|{{GEP|Guthix full helm}} + {{GEP|Holy symbol}} + {{GEP|Monk's robe top}} + {{GEP|Monk's robe}} + {{GEP|Guthix kiteshield}} + {{GEP|Rune mace}}|c}} if using [[Guthix armour]].
+
+[[Category:Armour]]

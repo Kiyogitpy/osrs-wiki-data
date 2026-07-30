@@ -1,0 +1,191 @@
+{{Infobox Item
+|defver = 4
+|version1 = 1 dose
+|version2 = 2 dose
+|version3 = 3 dose
+|version4 = 4 dose
+|bucketname1 = (1)
+|bucketname2 = (2)
+|bucketname3 = (3)
+|bucketname4 = (4)
+|name1 = Potion of power(1)
+|name2 = Potion of power(2)
+|name3 = Potion of power(3)
+|name4 = Potion of power(4)
+|image1 = [[File:Potion of power(1).png]]
+|image2 = [[File:Potion of power(2).png]]
+|image3 = [[File:Potion of power(3).png]]
+|image4 = [[File:Potion of power(4).png]]
+|release = [[6 January]] [[2021]]
+|update = Soul Wars And 20th Anniversary Event
+|members = Yes
+|quest = No
+|tradeable = No
+|equipable = No
+|stackable = No
+|noteable = No
+|options = Drink, Drop
+|examine = Gives a helpful boost.
+|value = 1
+|alchable = No
+|weight = 0.035
+|id1 = 25206
+|id2 = 25205
+|id3 = 25204
+|id4 = 25203
+}}
+{{Synced switch
+|version1 = [[File:Potion of power(1) detail.png|left|120px]]
+|version2 = [[File:Potion of power(2) detail.png|left|120px]]
+|version3 = [[File:Potion of power(3) detail.png|left|120px]]
+|version4 = [[File:Potion of power(4) detail.png|left|120px|class=pageimage]]
+}}
+A '''potion of power''' is a [[potion]] exclusive to [[Soul Wars]], obtained from the table of potions of power at the player's base. The potion combines the effects of a [[super combat]], [[super ranging]], [[super magic]], and [[super restore]] potion. Unlike most potions, the potions of power cannot be combined with one another.
+
+When a game of Soul Wars ends, all gameplay items in the player's [[inventory]] are removed, including the potion of power. All boosts acquired from drinking it are removed as well.
+
+Drinking a potion of power increases your activity in Soul Wars by 9%.
+
+==Effects==
+===Melee boost===
+Stat boosts to Attack, Strength, and Defence are calculated with: <math>\lfloor SkillLevel \times \frac{15}{100} \rfloor + 5</math>
+
+{| class="wikitable" style="text-align:center;"
+!{{plinkp|Melee}} Level
+!Boost
+!{{plinkp|Melee}} Level
+!Boost
+!{{plinkp|Melee}} Level
+!Boost
+|-
+|'''1-6'''||+5||'''34-39'''||+10||'''67-73'''||+15
+|-
+|'''7-13'''||+6||'''40-46'''||+11||'''74-79'''||+16
+|-
+|'''14-19'''||+7||'''47-53'''||+12||'''80-86'''||+17
+|-
+|'''20-26'''||+8||'''54-59'''||+13||'''87-93'''||+18
+|-
+|'''27-33'''||+9||'''60-66'''||+14||'''94-99'''||+19
+|}
+
+===Ranged boost===
+Ranged boost is calculated with: <math>\lfloor RangedLevel \times \frac{15}{100} \rfloor + 5</math>
+{| class="wikitable" style="text-align:center;"
+!{{SCP|Ranged}} Level
+!Boost
+!{{SCP|Ranged}} Level
+!Boost
+!{{SCP|Ranged}} Level
+!Boost
+|-
+|'''1-6'''||+5||'''34-39'''||+10||'''67-73'''||+15
+|-
+|'''7-13'''||+6||'''40-46'''||+11||'''74-79'''||+16
+|-
+|'''14-19'''||+7||'''47-53'''||+12||'''80-86'''||+17
+|-
+|'''20-26'''||+8||'''54-59'''||+13||'''87-93'''||+18
+|-
+|'''27-33'''||+9||'''60-66'''||+14||'''94-99'''||+19
+|}
+
+===Magic boost===
+Magic boost is calculated with: <math>\lfloor MagicLevel \times \frac{15}{100} \rfloor + 5</math>
+
+{| class="wikitable" style="text-align:center;"
+!{{SCP|Magic}} Level
+!Boost
+!{{SCP|Magic}} Level
+!Boost
+!{{SCP|Magic}} Level
+!Boost
+|-
+|'''1-6'''||+5||'''34-39'''||+10||'''67-73'''||+15
+|-
+|'''7-13'''||+6||'''40-46'''||+11||'''74-79'''||+16
+|-
+|'''14-19'''||+7||'''47-53'''||+12||'''80-86'''||+17
+|-
+|'''20-26'''||+8||'''54-59'''||+13||'''87-93'''||+18
+|-
+|'''27-33'''||+9||'''60-66'''||+14||'''94-99'''||+19
+|}
+
+===Stat restoration===
+Stat restore is calculated with: <math>\lfloor Level \times \frac{1}{4} \rfloor + 8</math>
+{| class="wikitable" style="text-align:center;"
+!{{SCP}} Level
+!Boost
+!{{SCP}} Level
+!Boost
+!{{SCP}} Level
+!Boost
+|-
+|'''1-3'''||+8||'''36-39'''||+17||'''72-75'''||+26
+|-
+|'''4-7'''||+9||'''40-43'''||+18||'''76-79'''||+27
+|-
+|'''8-11'''||+10||'''44-47'''||+19||'''80-83'''||+28
+|-
+|'''12-15'''||+11||'''48-51'''||+20||'''84-87'''||+29
+|-
+|'''16-19'''||+12||'''52-55'''||+21||'''88-91'''||+30
+|-
+|'''20-23'''||+13||'''56-59'''||+22||'''92-95'''||+31
+|-
+|'''24-27'''||+14||'''60-63'''||+23||'''96-99'''||+32
+|-
+|'''28-31'''||+15||'''64-67'''||+24
+|-
+|'''32-35'''||+16||'''68-71'''||+25
+|}
+
+===Prayer restoration===
+If a [[ring of the gods (i)]] or [[Prayer cape]] is equipped, or alternatively if a Prayer cape or [[holy wrench]] is in the player's inventory, the amount of restored Prayer points is calculated with: <math>\lfloor PrayerLevel \times \frac{27}{100} \rfloor + 8</math>
+{| class="wikitable" style="text-align:center"
+!{{SCP|Prayer}} Level!!Boost!!{{SCP|Prayer}} Level!!Boost!!{{SCP|Prayer}} Level!!Boost
+|-
+|'''1-3'''||+8||'''34-37'''||+17||'''67-70'''||+26
+|-
+|'''4-7'''||+9||'''38-40'''||+18||'''71-74'''||+27
+|-
+|'''8-11'''||+10||'''41-44'''||+19||'''75-77'''||+28
+|-
+|'''12-14'''||+11||'''45-48'''||+20||'''78-81'''||+29
+|-
+|'''15-18'''||+12||'''49-51'''||+21||'''82-85'''||+30
+|-
+|'''19-22'''||+13||'''52-55'''||+22||'''86-88'''||+31
+|-
+|'''23-25'''||+14||'''56-59'''||+23||'''89-92'''||+32
+|-
+|'''26-29'''||+15||'''60-62'''||+24||'''93-96'''||+33
+|-
+|'''30-33'''||+16||'''63-66'''||+25||'''97-99'''||+34
+|}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 3 March 2021
+|update = TzHaar-Ket-Rak's Challenges
+|change = The 'Destroy' option of all four doses of the potion was changed to 'Drop'.
+}}
+{{Subject changes
+|date = 6 January 2021
+|update = Soul Wars And 20th Anniversary Event
+|change = The item is now obtainable by players.
+}}
+{{Subject changes
+|date = 9 December 2020
+|update = Christmas 2020
+|change = The item was added to the game.
+}}
+{{Subject changes footer}}
+
+{{Soul Wars}}
+{{Potions}}
+[[Category:Temporary skill boost]]
+[[Category:Magic boosting items]]
+[[Category:Ranged boosting items]]

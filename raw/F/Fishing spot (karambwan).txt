@@ -1,0 +1,64 @@
+{{External|rs=Fishing spot (Karambwan)}}
+{{Infobox NPC
+|name = Fishing spot
+|image = [[File:Fishing spot new.webp|300px]]
+|release = [[14 September]] [[2004]]
+|update = Tai Bwo Wannai Trio
+|members = Yes
+|quest = [[Tai Bwo Wannai Trio]]
+|location = North-eastern [[Karamja]]
+|options = Fish
+|examine = Something dark green is lurking in these waters.
+|map = No
+|id = 4712,4713,4714
+|leagueRegion = Karamja
+}}
+'''Fishing spots''' can be found in [[Karamja]]. They use a [[karambwan vessel]] and [[raw karambwanji]] in order to catch [[raw karambwan]].
+
+==Location==
+{{ObjectTableHead}}
+{{ObjectLocLine
+|name = Fishing spot (karambwan)
+|location = North-eastern [[Karamja]] {{Fairycode|dkp}}
+|members = Yes
+|mapID = 0
+|plane = 0
+|x:2899,y:3119|x:2912,y:3119|x:2768,y:3165|x:2928,y:3112
+|mtype = pin
+|leagueRegion = karamja
+}}
+{{ObjectTableBottom}}
+
+==Fish==
+{{Fishing info
+|name = Fishing spot 
+|level = 65
+|xp = 50
+|tool = {{plink|Karambwan vessel}}
+|bait = {{plink|Raw karambwanji}}
+|bucket = No
+}}
+{{DropsTableHead}}
+{{DropsLineSkill|name=Raw karambwan|quantity=1|rarity=Always|skill=Fishing|level=65}}
+{{DropsTableBottom}}
+
+===Conditional drops===
+The following table shows items which can additionally be received upon a successful resource roll.
+
+{{DropsTableHead}}
+{{DropsLineSkill|name=Clue bottle (beginner)|quantity=1|rarity=Rare|skill=Fishing}}
+{{DropsLineSkill|name=Clue bottle (easy)|quantity=1|rarity=Rare|skill=Fishing}}
+{{DropsLineSkill|name=Clue bottle (medium)|quantity=1|rarity=Rare|skill=Fishing}}
+{{DropsLineSkill|name=Clue bottle (hard)|quantity=1|rarity=Rare|skill=Fishing}}
+{{DropsLineSkill|name=Clue bottle (elite)|quantity=1|rarity=Rare|skill=Fishing}}
+{{DropsLineSkill|name=Heron|quantity=1|rarity=Very rare|skill=Fishing}}
+{{DropsTableBottom}}
+
+==Trivia==
+* Karambwan fishing spots south of [[Musa Point]] are almost always immobile due to a quirk that exists with that specific area:
+** After 2-5 minutes, fishing spots are programmed to move to a designated tile, but will not do so if it is currently occupied by a fishing spot.
+** In the main world, there are two spawns of fishing spots available, and three designated tiles it can move in.
+** A special [[cutscene]] area, accessed only during [[Tai Bwo Wannai Trio]] while [[Tamayu]] is fighting [[The Shaikahan]], takes place in a copy of the area, which also contains two spawns of karambwan fishing spots.
+** However, the two spots in the cutscene-only area are programmed to move to one of three designated tiles in the main world, eventually causing all three designated tiles to be occupied shortly after a server restart. This results in the fishing spots appearing permanently immobile, while in reality the fishing spots cannot move due to all three designated tiles being occupied.
+
+{{Fishing spots}}

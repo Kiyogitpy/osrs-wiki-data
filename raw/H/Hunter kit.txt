@@ -1,0 +1,91 @@
+{{External|rs}}
+{{otheruses|the item|the spell|Hunter Kit (spell)|the item used to store various hunting equipment|Huntsman's kit}}
+{{Infobox Item
+|name = Hunter kit
+|image = [[File:Hunter kit.png]]
+|release = [[15 May]] [[2007]]
+|update = Dream Mentor
+|members = Yes
+|quest = No
+|tradeable = No
+|bankable = Yes
+|equipable = No
+|stackable = No
+|noteable = No
+|options = Open, Destroy
+|destroy = You will have to create another using the Lunar Spellbook.
+|examine = A box of Hunter goodies.
+|value = 1
+|weight = 0.400
+|id = 11159
+|leagueRegion = Fremennik,Kandarin
+}}
+[[File:Hunter kit detail.png|left|130px]]
+A '''Hunter kit''' is an item that is produced from casting the [[Lunar spell]] [[Hunter Kit (spell)|Hunter Kit]]. A single one-time Hunter kit can also be obtained from the [[Feldip Hills]] and [[Relleka]] [[Hunting expert (disambiguation)|hunting experts]]. It contains 8 items in total.
+
+==Contents==
+{{DropsTableHead|leagueRegion=Fremennik,Kandarin}}
+{{DropsLineReward|name=Noose wand|quantity=1|rarity=Always}}
+{{DropsLineReward|name=Butterfly net|quantity=1|rarity=Always}}
+{{DropsLineReward|name=Bird snare|quantity=1|rarity=Always}}
+{{DropsLineReward|name=Rabbit snare|quantity=1|rarity=Always}}
+{{DropsLineReward|name=Teasing stick|quantity=1|rarity=Always}}
+{{DropsLineReward|name=Unlit torch|quantity=1|rarity=Always}}
+{{DropsLineReward|name=Impling jar|quantity=1|rarity=Always}}
+{{DropsLineReward|name=Box trap|quantity=1|rarity=Always}}
+{{DropsTableBottom}}
+
+These items are somewhat useful for beginning [[hunter]]s, but have very limited uses for experienced hunters due to the role of them in the skill.
+
+Using this spell was once a very good way of cheaply gaining [[Magic]] experience. However, their decline in value has rendered this method of training less efficient than more common methods of Magic training, such as [[alchemy]].
+
+Casting Hunter Kit while returning to [[Eniola]] after crafting runes at the [[Ourania Altar]] can be an effective way for [[Ironmen]] to stockpile [[impling jar]]s for later use - each cast only provides one jar, but no time is spent casting the spell, and thousands of altar runs must be done to train the [[Runecraft]] skill. 
+
+Unopened kits are bankable.
+
+==Recipe==
+The kit is untradeable, the output price is calculated as the sum of the prices of the contents.
+
+{{Recipe
+|skill1 = Magic
+|skill1lvl = 71
+|skill1boostable = Yes
+|skill1exp = 70
+|notes = {{SCP|Quest}} Completion of [[Dream Mentor]]
+|members = Yes
+|ticks = 3
+|mat1 = Astral rune
+|mat1quantity = 2
+|mat2 = Earth rune
+|mat2quantity = 2
+|output1 = Hunter kit
+|output1cost = {{GEP|Noose wand}} + {{GEP|Butterfly net}} + {{GEP|Bird snare}} + {{GEP|Rabbit snare}} + {{GEP|Teasing stick}} + {{GEP|Unlit torch}} + {{GEP|Impling jar}} + {{GEP|Box trap}}
+}}
+
+==Sound effects==
+{{SFXTableHead}}
+{{SFXLine|file=Hunter kit opening.wav|desc=Taking}}
+{{SFXTableBottom}}
+
+==Money making==
+{{Mmgsection|Casting Hunter kit}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 17 September 2025
+|update = Poll 85 - Bridges, Boots, Ropes & Roots
+|change = Hunting experts can now give players a one-time [[Hunter kit]].
+}}
+{{Subject changes
+|date = 25 June 2015
+|update = Boss Room Counters & Platinum Tokens
+|poll = Old School Content Poll 34: XP droplets & Slayer
+|change = Hunter kits created with the Lunar spell 'Hunter Kit' now contain impling jars. 
+}}
+{{Subject changes footer}}
+
+==Trivia==
+*While the spell Hunter Kit can be cast on [[Entrana]], attempting to open the resulting kit will instead state {{mes|Some forms of Hunter gear are not appreciated by the monks.}} Namely these are the [[teasing stick]], [[butterfly net]], and [[noose wand]].
+**These items can be brought if put into a [[huntsman's kit]] before going to Entrana.
+{{Hunter}}

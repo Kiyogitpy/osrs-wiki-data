@@ -1,0 +1,7295 @@
+{{External|rs}}
+{{Cache}}
+
+'''Interface items''' are items that appear in an interface or an animation, but cannot otherwise be obtained. Unlike [[unobtainable items]], the majority of these 
+items can be seen ingame in some form.
+
+==Wielded during animations==
+The following items are wielded by the player or other non-player characters during certain animations. Their inventory sprites are never meant to be seen, so are either improperly rendered or use a different item entirely.
+{|class="wikitable mw-collapsible"
+!ID number
+!Icon
+!Item name
+!Examine (unobtainable item)
+!Notes
+|-
+|796
+|[[File:Exploding vial (animation item).png]]
+|[[Exploding vial (animation item)|Exploding vial]]
+|''N/A''
+|Wielded when incorrectly making the potion during [[Watchtower]].
+|-
+|797
+|[[File:Herb bowl (animation item).png]]
+|[[Herb bowl (animation item)|Herb bowl]]
+|''N/A''
+|Wielded during the animations for making [[Herblore]] potions.
+|-
+|798
+|
+|[[Grinder (animation item)|Grinder]]
+|''N/A''
+|Wielded when using a [[pestle and mortar]].
+|-
+|945
+|[[File:Throwing rope.png]]
+|[[Throwing rope]]
+|A rope.
+|Wielded when using a rope swing in the [[Underground Pass (dungeon)|Underground Pass]].
+|-
+|3177
+|[[File:Left-handed banana.png]]
+|[[Left-handed banana]]
+|Mmm this looks tasty.
+|Unused – intended to be used for an animation when eating a [[banana]] with the left hand.
+|-
+|3893
+|[[File:Stool (Games).png]]
+|[[Stool (Games)|Stool]]
+|A comfy stool.
+|Wielded when sitting in the [[Burthorpe Games Room]]. It has the appearance of an axe.
+|-
+|4181
+|[[File:Mouth grip (animation item).png]]
+|[[Mouth grip]]
+|A holding thingy for the zip line.
+|Wielded during the animation for the zip-line on the [[Werewolf Agility Course]].
+|-
+|4498
+|[[File:Rope (animation item).png]]
+|[[Rope (animation item)|Rope]]
+|It's the rope you're holding.
+|Unused - presumably intended to be wielded during the animation for using a rope to enter the [[Mountain Camp]]. It has the appearance of [[Mud]].
+|-
+|4500
+|[[File:Pole (animation item).png]]
+|[[Pole (animation item)|Pole]]
+|It's the pole you're holding.
+|Wielded during the animation for using the [[Pole]]. It has the appearance of [[Mud]].
+|-
+|5060
+|[[File:Dwarven battleaxe (animation item, 1).png]]
+|[[Dwarven battleaxe (animation item)|Dwarven battleaxe]]
+|This battleaxe is in the process of having sapphires fitted onto it.
+|Wielded during the animation for attaching sapphires to the [[Dwarven battleaxe#Rusty|rusty dwarven battleaxe]] during [[The Giant Dwarf]].
+|-
+|5061
+|[[File:Dwarven battleaxe (animation item, 2).png]]
+|[[Dwarven battleaxe (animation item)|Dwarven battleaxe]]
+|This battleaxe is in the process of having sapphires fitted onto it.
+|Wielded during the animation for attaching sapphires to the [[Dwarven battleaxe#Sharpened|sharpened dwarven battleaxe]] during [[The Giant Dwarf]].
+|-
+|5614
+|
+|[[Magic carpet (animation item)|Magic carpet]]
+|A flying Magic carpet.
+|Wielded during the animation for the [[Magic carpet]]. It has the appearance of a knife.
+|-
+|5732
+|[[File:Stool (animation item).png]]
+|[[Stool (animation item)|Stool]]
+|A stool for milking
+|Wielded during the animation for milking a [[Dairy cow]].
+|-
+|6122
+|[[File:A chair.png]]
+|[[A chair]]
+|For sitting on.
+|Equipped during the cutscene at the end of [[Forgettable Tale...]]
+|-
+|6123
+|[[File:Beer glass (Forgettable Tale...).png]]
+|[[Beer glass (Forgettable Tale...)|Beer glass]]
+|For drinking... if it were filled.
+|Equipped during the cutscene at the end of [[Forgettable Tale...]]
+|-
+|6864
+|[[File:Marionette handle.png]]
+|[[Marionette handle]]
+|The controlling part of a marionette.
+|Wielded during the animation for operating a Marionette.
+|-
+|7004
+|[[File:Chisel (animation item).png]]
+|[[Chisel (animation item)|Chisel]]
+|For chipping at stuff.
+|Wielded for any animations which use a [[Chisel]].
+|-
+|7118
+|[[File:Canister (animation item).png]]
+|[[Canister (animation item)|Canister]]
+|A canister holding shrapnel.
+|Wielded during the animation for loading a [[Canister]] into the cannon during [[Cabin Fever]].
+|-
+|7121
+|[[File:Repair plank (animation item).png]]
+|[[Repair plank (animation item)|Repair plank]]
+|Quite short, but not that thick.
+|Wielded during the animation for repairing the ship with a [[Repair plank]] during [[Cabin Fever]].
+|-
+|7414
+|[[File:Paddle.png]]
+|[[Paddle]]
+|With it, you row.
+|Wielded during the animation for using a Canoe. It can also be seen wielded by the NPCs there.
+|-
+|7682
+|[[File:Hoop.png]]
+|[[Hoop (animation item)|Hoop]]
+|Try to throw it over the stick.
+|Wielded during the animation for using the [[Hoop and stick]] in a [[Games Room]].
+|-
+|7684
+|[[File:Dart (unobtainable item).png]]
+|[[Dart (unobtainable item)|Dart]]
+|Not much good in combat, but perfect for the dart board!
+|Wielded during the animation for using the [[Dartboard]] in a [[Games Room]].
+|-
+|7686
+|[[File:Bow and arrow.png]]
+|[[Bow and arrow]]
+|A safe arrow for indoor ranging games.
+|Unused – intended to be used for an animation when using the [[Archery target]] in a [[Games Room]].
+|-
+|7756
+|[[File:Paintbrush.png]]
+|[[Paintbrush]]
+|Try dipping it in paint and applying it.
+|Unused – intended to be used for an animation when using the [[Banner easel]] in a [[Workshop]].
+|-
+|7758
+|[[File:Rusty sword (animation item).png]]
+|[[Rusty sword (animation item)|Rusty sword]]
+|A decent enough weapon gone rusty.
+|Wielded when repairing a [[Rusty sword]] in a [[Workshop]].
+|-
+|8857
+|[[File:Shot (animation item).png]]
+|[[Shot (animation item)|Shot]]
+|Just landed shot.
+|Wielded during the animation for launching a [[shot put]].
+|-
+|8986
+|[[File:Bucket (animation item).png]]
+|[[Bucket (animation item)|Bucket]]
+|A bucket.
+|Wielded during a bucket animation in [[Trouble Brewing]].
+|-
+|8987
+|[[File:Torch (animation item, Trouble Brewing).png]]
+|[[Torch (animation item, Trouble Brewing)|Torch]]
+|A flaming torch.
+|Wielded during a torch animation in [[Trouble Brewing]].
+|-
+|9415
+|[[File:Grapple (animation item).png]]
+|[[Grapple (animation item)|Grapple]]
+|It grapples and it's a hook.
+|
+|-
+|9590
+|[[File:Dossier (animation item).png]]
+|[[Dossier (animation item)|Dossier]]
+|A dossier containing info on the Black Knight plot.
+|Wielded during the animation when reading the [[Dossier (Black Knights' Fortress)|Dossier]] from [[Black Knights' Fortress]].
+|-
+|9650
+|[[File:Blood tithe pouch.png]]
+|[[Blood tithe pouch]]
+|A pouch filled with blood.
+|
+|-
+|9665
+|
+|[[Torch (animation item, Sea Slug)|Torch]]
+|A home-made torch.
+|Wielded during the animation for scaring away Fisherman or Sea Slugs during [[Sea Slug]].
+|-
+|9702
+|[[File:Stick (animation item).png]]
+|[[Stick (animation item)|Stick]]
+|Random stick.
+|Wielded during the animation for casting [[Lumbridge Home Teleport]].
+|-
+|10485
+|[[File:Scroll (animation item).png]]
+|[[Scroll (animation item)|Scroll]]
+|A scroll.
+|Wielded during the animation when reading the [[Spell scroll]] from [[Watchtower]].
+|-
+|10486
+|[[File:Empty sack (animation item).png]]
+|[[Empty sack (animation item)|Empty sack]]
+|A sack with no cows in it.
+|Wielded by [[Malcolm]] during a cutscene in [[Animal Magnetism]].
+|-
+|10509
+|[[File:Snowball (animation item).png]]
+|[[Snowball (animation item)|Snowball]]
+|
+|Wielded during the animation for throwing a [[Snowball]].
+|-
+|10566
+|[[File:Fire cape (animation item).png]]
+|[[Fire cape (animation item)|Fire cape]]
+|A cape of fire.
+|Wielded during the animation for using a [[Fairy ring]] while wearing a [[Fire cape]].
+|-
+|10840
+|[[File:A jester stick.png]]
+|[[A jester stick]]
+|A jester stick.
+|Wielded during the jester cutscene in [[The Fremennik Isles]]. It can also be seen wielded by [[Slug Hemligssen]].
+|-
+|10841
+|[[File:Apricot cream pie.png]]
+|[[Apricot cream pie]]
+|Apricot cream pie.
+|Wielded during the jester cutscene in [[The Fremennik Isles]].
+|-
+|10860
+|[[File:Tea flask (animation item).png]]
+|[[Tea flask (animation item)|Tea flask]]
+|A flask of nice, hot tea.
+|Wielded when drinking from a [[Tea flask]].
+|-
+|10861
+|[[File:Tea flask (animation item).png]]
+|[[Tea flask (animation item)|Tea flask]]
+|A flask of nice, hot tea.
+|Wielded when drinking from a [[Tea flask]].
+|-
+|10886
+|[[File:Prayer book (animation item).png]]
+|[[Prayer book (animation item)|Prayer book]]
+|Used to cure poison through prayer.
+|Wielded during the animation when operating the [[Prayer book]].
+|-
+|21186
+|[[File:Fire max cape (animation item).png]]
+|[[Fire max cape (animation item)|Fire max cape]]
+|The cape worn by only the most experienced players.
+|Wielded during the animation for using a [[Fairy ring]] while wearing a [[Fire max cape]].
+|-
+|21253
+|[[File:Farmer's strawhat (animation item, 1).png]]
+|[[Farmer's strawhat (animation item)|Farmer's strawhat]]
+|This will help with farming.
+|Wielded during the animation for using a [[Fairy ring]] while wearing a [[Farmer's strawhat]].
+|-
+|21254
+|[[File:Farmer's strawhat (animation item, 2).png]]
+|[[Farmer's strawhat (animation item)|Farmer's strawhat]]
+|This will help with farming.
+|Wielded during the animation for using a [[Fairy ring]] while wearing a [[Farmer's strawhat]].
+|-
+|21284
+|[[File:Infernal max cape (animation item).png]]
+|[[Infernal max cape (animation item)|Infernal max cape]]
+|The cape worn by only the most experienced players.
+|Previously wielded during the animation for using a [[Fairy ring]] while wearing an [[Infernal cape]].
+|-
+|21297
+|[[File:Infernal cape (animation item).png]]
+|[[Infernal cape (animation item)|Infernal cape]]
+|Whose idea was it to have a cape made of lava anyway?
+|Previously wielded during the animation for using a [[Fairy ring]] while wearing an [[Infernal cape]].
+|-
+|22812
+|[[File:Dragon knife (animation item, 1).png]]
+|[[Dragon knife (animation item)|Dragon knife]]
+|A finely balanced and powerful throwing knife.
+|Wielded in the player's left hand during the animation for the [[Dragon knife]] special attack.
+|-
+|22814
+|[[File:Dragon knife (animation item, 2).png]]
+|[[Dragon knife (animation item)|Dragon knife]]
+|A finely balanced and powerful throwing knife.
+|Wielded in the player's left hand during the animation for the [[Dragon knife]] special attack.
+|-
+|25710
+|[[File:Stool (Games).png]]
+|[[Stool (Games)|Stool]]
+|A comfy stool.
+|Wielded when sitting in the [[Games Zone]]. It has the appearance of an axe.
+|-
+|25711
+|[[File:Stool (Games).png]]
+|[[Stool (Games)|Stool]]
+|A comfy stool.
+|Wielded when sitting in the [[Games Zone]]. It has the appearance of an axe.
+|-
+|30320
+|[[File:Arrav's axe.png]]
+|[[Arrav's axe]]
+|The axe of a legendary hero.
+|Wielded by the player when they counter [[Arrav]]'s flying axe attack during the fight against him in [[The Curse of Arrav]].
+|}
+
+==Chatbox==
+These items can only be seen via messages in the chatbox.
+{|class="wikitable mw-collapsible"
+!ID number
+!Icon
+!Item name
+!Examine
+!Notes
+|-
+|612
+|[[File:Locating crystal (unobtainable item, 1).png]]
+|[[Locating crystal (unobtainable item)#1|Locating crystal]]
+|A magical crystal sphere.
+|Appears in the chatbox when activating the [[Locating crystal]] to find the location of [[Rashiliyia's Tomb]]. This version appears when the player is less than 200 squares from the tomb.
+|-
+|613
+|[[File:Locating crystal (unobtainable item, 2).png]]
+|[[Locating crystal (unobtainable item)#2|Locating crystal]]
+|A magical crystal sphere.
+|Appears in the chatbox when activating the [[Locating crystal]] to find the location of [[Rashiliyia's Tomb]]. This version appears when the player is less than 100 squares from the tomb.
+|-
+|614
+|[[File:Locating crystal (unobtainable item, 3).png]]
+|[[Locating crystal (unobtainable item)#3|Locating crystal]]
+|A magical crystal sphere.
+|Appears in the chatbox when activating the [[Locating crystal]] to find the location of [[Rashiliyia's Tomb]]. This version appears when the player is less than 50 squares from the tomb.
+|-
+|615
+|[[File:Locating crystal (unobtainable item, 4).png]]
+|[[Locating crystal (unobtainable item)#4|Locating crystal]]
+|A magical crystal sphere.
+|Appears in the chatbox when activating the [[Locating crystal]] to find the location of [[Rashiliyia's Tomb]]. This version appears when the player is less than 10 squares from the tomb.
+|-
+|678
+|[[File:Panning tray (gold).png]]
+|[[Panning tray]]
+|This tray contains gold.
+|Was previously obtainable in ''RuneScape Classic'' when panning for gold during [[The Dig Site]]. In ''RuneScape 2'' the gold nuggets are automatically placed in the player's inventory and this item is only displayed in a chatbox message.
+|-
+|943
+|[[File:Worm (unobtainable item).png]]
+|[[Worm (unobtainable item)|Worm]]
+|Ugh! It's wriggling!
+|Used in the chatbox when a gnome offers you King worms as a snack.
+|-
+|977
+|[[File:Cooking pot (unobtainable item).png]]
+|[[Cooking pot (unobtainable item)|Cooking pot]]
+|A cooking pot.
+|Appeared in the Cooking level up interface before 2007.
+|-
+|979
+|[[File:Highwayman mask (unobtainable item).png]]
+|[[Highwayman mask (unobtainable item)|Highwayman mask]]
+|
+|Appears in the Thieving level up interface.
+|-
+|2425
+|[[File:Vorkath's head (unobtainable item).png]]
+|[[Vorkath's head (unobtainable item)|Vorkath's head]]
+|Yuck! I could get it stuffed!
+|Appears in the chatbox when inspecting [[Vorkath's head]].
+|-
+|4203
+|[[File:Journal (Creature of Fenkenstrain).png]]
+|[[Journal (Creature of Fenkenstrain)|Journal]]
+|A book.
+|Appears in the chatbox when searching the bookshelves in Fenkenstrain's Castle.
+|-
+|6642
+|[[File:Green crystal (Mourning's End Part II).png]]
+|[[Green crystal (Mourning's End Part II)|Green crystal]]
+|A green crystal.
+|Appears in the chatbox during [[Mourning's End Part II]], when inspecting a pillar of light with a green crystal jammed inside.
+|-
+|6645
+|[[File:Magenta crystal (Mourning's End Part II).png]]
+|[[Magenta crystal (Mourning's End Part II)|Magenta crystal]]
+|A magenta crystal.
+|Appears in the chatbox during [[Mourning's End Part II]], when inspecting a pillar of light with a magenta crystal jammed inside.
+|-
+|9904
+|[[File:Sailing book.png]]
+|[[Sailing book]]
+|A book for sailors.
+|Added to the game with the rework of [[The Tourist Trap]], it can be found while searching Captain Siad's bookshelf in the Desert Mining Camp. Only a chatbox message confirms its existence in game.
+|-
+|9951
+|[[File:Footprint (unobtainable item).png]]
+|[[Footprint (unobtainable item)|Footprint]]
+|Something furry that way went...
+|Appears in the [[Hunter]] level up interface.
+|-
+|10563
+|[[File:No eggs.png]]
+|[[No eggs]]
+|No eggs left!
+|The icon in the Barbarian Assault's egg launcher interface indicating no eggs of a particular colour have been deposited.
+|-f
+|10946
+|[[File:Pushup (unobtainable item).png]]
+|[[Pushup (unobtainable item)|Pushup]]
+|A sign.
+|Appears in the chatbox when prompting the player during the Drill Demon random event.
+|-
+|10947
+|[[File:Run (unobtainable item).png]]
+|[[Run (unobtainable item)|Run]]
+|A sign.
+|Appears in the chatbox when prompting the player during the Drill Demon random event.
+|-
+|10948
+|[[File:Situp (unobtainable item).png]]
+|[[Situp (unobtainable item)|Situp]]
+|A sign.
+|Appears in the chatbox when prompting the player during the Drill Demon random event.
+|-
+|10949
+|[[File:Starjump (unobtainable item).png]]
+|[[Starjump (unobtainable item)|Starjump]]
+|A sign.
+|Appears in the chatbox when prompting the player during the Drill Demon random event.
+|-
+|23782
+|[[File:Black crystal.png]]
+|[[Black crystal]]
+|A black crystal.
+|Appears in the chatbox during [[Song of the Elves]], when inspecting a pillar with a black crystal jammed inside.
+|-
+|23783
+|[[File:Green crystal (unobtainable).png]]
+|[[Green crystal (unobtainable)|Green crystal]]
+|A green crystal. It gives out a slight glow.
+|Appears in the chatbox during [[Song of the Elves]], when inspecting a pillar with a green crystal jammed inside.
+|-
+|24418
+|[[File:Gravestone (unobtainable item, 1).png]]
+|[[Gravestone (unobtainable item)|Gravestone]]
+|A simple marker for the dead.	
+|Appears in the chatbox when changing the [[grave]] to the basic variant.
+|-
+|24523
+|[[File:Death's coffer (unobtainable item).png]]
+|[[Death's coffer (unobtainable item)|Death's coffer]]
+|Sacrifice items to pay down item reclamation fees.
+|
+|-
+|24524
+|[[File:Gravestone (unobtainable item, 2).png]]
+|[[Gravestone (unobtainable item)|Gravestone]]
+|The Angel of Death!
+|Appears in the chatbox when changing the [[grave]] to the Angel of Death variant.
+|-
+|24545
+|[[File:Dummy portal.png]]
+|[[Dummy portal]]
+|Shouldn't have this.
+|A dummy item that shows the portal inside The Disappointing Gelt's hat.
+|-
+|24554
+|[[File:Pyromancer set.png]]
+|[[Pyromancer set]]
+|A set of pyromancer robes.
+|Appears in the chatbox when trading supply crates for unique items with Ignisia.
+|-
+|25956
+|[[File:Combat achievements.png]]
+|[[Combat achievements (unobtainable item)|Combat achievements]]
+|Everything about combat.
+|Appears in the chatbox when talking to [[Ghommal]] about [[combat achievements]].
+|}
+
+==Skill guides==
+These items can all be seen in the respective skill guides. Prior to an update on 22 January 2007, all items in the skill guide could be examined; thus fake items with names and examine information had to be created to represent NPCs or objects.
+===Construction skill guide===
+The following items also appear in the interface when selecting which furniture to build.
+{|class="wikitable mw-collapsible mw-collapsed"
+!ID number
+!Icon
+!Item name
+!Examine
+!style="width:40%;"|Notes
+|-
+|8023
+|[[File:Boxing ring icon.png]]
+|[[Boxing ring]]
+|Boxing ring
+|
+|-
+|8024
+|[[File:Fencing ring icon.png]]
+|[[Fencing ring]]
+|Fencing ring
+|
+|-
+|8025
+|[[File:Combat ring icon.png]]
+|[[Combat ring]]
+|Combat ring
+|
+|-
+|8026
+|[[File:Ranging pedestals icon.png]]
+|[[Ranging pedestals]]
+|Ranging pedestals
+|
+|-
+|8027
+|[[File:Balance beam icon.png]]
+|[[Balance beam]]
+|Balance beam
+|
+|-
+|8028
+|[[File:Glove rack icon.png]]
+|[[Glove rack]]
+|Boxing glove rack
+|
+|-
+|8029
+|[[File:Weapons rack icon.png]]
+|[[Weapons rack]]
+|Weapons rack
+|
+|-
+|8030
+|[[File:Extra weapons rack icon.png]]
+|[[Extra weapons rack]]
+|Extra weapons rack
+|
+|-
+|8031
+|[[File:Wooden bed icon.png]]
+|[[Wooden bed]]
+|Wooden bed
+|
+|-
+|8032
+|[[File:Oak bed icon.png]]
+|[[Oak bed]]
+|Oak bed
+|
+|-
+|8033
+|[[File:Large oak bed icon.png]]
+|[[Large oak bed]]
+|Large oak bed
+|
+|-
+|8034
+|[[File:Teak bed icon.png]]
+|[[Teak bed]]
+|Teak bed
+|
+|-
+|8035
+|[[File:Large teak bed icon.png]]
+|[[Large teak bed]]
+|Large teak bed
+|
+|-
+|8036
+|[[File:4-poster icon.png]]
+|[[4-poster]]
+|Mahogany four-poster bed
+|
+|-
+|8037
+|[[File:Gilded 4-poster icon.png]]
+|[[Gilded 4-poster]]
+|Gilded mahogany four-poster bed
+|
+|-
+|8038
+|[[File:Shoe box icon.png]]
+|[[Shoe box]]
+|Shoe box
+|
+|-
+|8039
+|[[File:Oak drawers icon.png]]
+|[[Oak drawers]]
+|Oak chest of drawers
+|
+|-
+|8040
+|[[File:Oak magic wardrobe icon.png]]
+|[[Oak magic wardrobe|Oak wardrobe]]
+|Oak wardrobe (bedroom)
+|
+|-
+|8041
+|[[File:Teak drawers icon.png]]
+|[[Teak drawers]]
+|Teak chest of drawers
+|
+|-
+|8042
+|[[File:Teak magic wardrobe icon.png]]
+|[[Teak magic wardrobe|Teak wardrobe]]
+|Teak wardrobe (bedroom)
+|
+|-
+|8043
+|[[File:Mahogany magic wardrobe icon.png]]
+|[[Mahogany magic wardrobe|Mahogany wardrobe]]
+|Mahogany wardrobe (bedroom)
+|
+|-
+|8044
+|[[File:Gilded magic wardrobe icon.png]]
+|[[Gilded magic wardrobe|Gilded wardrobe]]
+|Gilded mahogany wardrobe (bedroom)
+|
+|-
+|8045
+|[[File:Shaving stand icon.png]]
+|[[Shaving stand]]
+|Wooden shaving stand
+|
+|-
+|8046
+|[[File:Oak shaving stand icon.png]]
+|[[Oak shaving stand]]
+|Oak shaving stand
+|
+|-
+|8047
+|[[File:Oak dresser icon.png]]
+|[[Oak dresser]]
+|Oak dresser
+|
+|-
+|8048
+|[[File:Teak dresser icon.png]]
+|[[Teak dresser]]
+|Teak dresser
+|
+|-
+|8049
+|[[File:Fancy teak dresser icon.png]]
+|[[Fancy teak dresser]]
+|Fancy teak dresser
+|
+|-
+|8050
+|[[File:Mahogany dresser icon.png]]
+|[[Mahogany dresser]]
+|Mahogany dresser
+|
+|-
+|8051
+|[[File:Gilded dresser icon.png]]
+|[[Gilded dresser]]
+|Gilded mahogany dresser
+|
+|-
+|8052
+|[[File:Oak clock icon.png]]
+|[[Oak clock]]
+|Oak clock
+|
+|-
+|8053
+|[[File:Teak clock icon.png]]
+|[[Teak clock]]
+|Teak clock
+|
+|-
+|8054
+|[[File:Gilded clock icon.png]]
+|[[Gilded clock]]
+|Gilded mahogany clock
+|
+|-
+|8055
+|[[File:Saradomin symbol icon.png]]
+|[[Saradomin symbol]]
+|Saradomin symbol
+|
+|-
+|8056
+|[[File:Zamorak symbol icon.png]]
+|[[Zamorak symbol]]
+|Symbol of Zamorak
+|
+|-
+|8057
+|[[File:Guthix symbol icon.png]]
+|[[Guthix symbol]]
+|Symbol of Guthix
+|
+|-
+|8058
+|[[File:Saradomin icon icon.png]]
+|[[Saradomin icon]]
+|Icon of Saradomin
+|
+|-
+|8059
+|[[File:Zamorak icon icon.png]]
+|[[Zamorak icon]]
+|Icon of Zamorak
+|
+|-
+|8060
+|[[File:Guthix icon icon.png]]
+|[[Guthix icon]]
+|Icon of Guthix
+|
+|-
+|8061
+|[[File:Bob icon icon.png]]
+|[[Bob icon]]
+|Icon of Bob the Cat
+|
+|-
+|8062
+|[[File:Oak altar icon.png]]
+|[[Oak altar]]
+|Oak altar
+|
+|-
+|8063
+|[[File:Teak altar icon.png]]
+|[[Teak altar]]
+|Teak altar
+|
+|-
+|8064
+|[[File:Cloth altar icon.png]]
+|[[Cloth altar|Cloth-covered altar]]
+|Cloth-covered teak altar
+|
+|-
+|8065
+|[[File:Mahogany altar icon.png]]
+|[[Mahogany altar]]
+|Cloth-covered mahogany altar
+|
+|-
+|8066
+|[[File:Limestone altar icon.png]]
+|[[Limestone altar]]
+|Limestone altar
+|
+|-
+|8067
+|[[File:Marble altar icon.png]]
+|[[Marble altar]]
+|Marble altar
+|
+|-
+|8068
+|[[File:Gilded altar icon.png]]
+|[[Gilded altar]]
+|Gilded marble altar
+|
+|-
+|8069
+|[[File:Wooden torches icon.png]]
+|[[Wooden torches]]
+|Wooden torches (chapel)
+|
+|-
+|8070
+|[[File:Steel torches icon.png]]
+|[[Steel torches]]
+|Steel torches (chapel)
+|
+|-
+|8071
+|[[File:Steel candlesticks icon.png]]
+|[[Steel candlesticks]]
+|Steel candlesticks
+|
+|-
+|8072
+|[[File:Gold candlesticks icon.png]]
+|[[Gold candlesticks]]
+|Gold candlesticks
+|
+|-
+|8073
+|[[File:Oak incense burners icon.png]]
+|[[Oak incense burners|Incense burners]]
+|Oak incense burners
+|
+|-
+|8074
+|[[File:Mahogany incense burners icon.png]]
+|[[Mahogany incense burners|Mahogany burners]]
+|Mahogany incense burners
+|
+|-
+|8075
+|[[File:Marble incense burners icon.png]]
+|[[Marble incense burners|Marble burners]]
+|Marble incense burners
+|
+|-
+|8076
+|[[File:Shuttered window icon.png]]
+|[[Shuttered window]]
+|Shuttered chapel window
+|
+|-
+|8077
+|[[File:Decorative window icon.png]]
+|[[Decorative window]]
+|Decorative chapel window
+|
+|-
+|8078
+|[[File:Stained glass icon.png]]
+|[[Stained glass]]
+|Stained-glass chapel window
+|
+|-
+|8079
+|[[File:Windchimes icon.png]]
+|[[Windchimes]]
+|Chapel windchimes
+|
+|-
+|8080
+|[[File:Bells icon.png]]
+|[[Bells]]
+|Chapel bells
+|
+|-
+|8081
+|[[File:Organ icon.png]]
+|[[Organ]]
+|Chapel organ
+|
+|-
+|8082
+|[[File:Small statue icon.png]]
+|[[Small statue|Small statues]]
+|Small chapel statue
+|
+|-
+|8083
+|[[File:Medium statue icon.png]]
+|[[Medium statue|Medium statues]]
+|Medium chapel statue
+|
+|-
+|8084
+|[[File:Large statue icon.png]]
+|[[Large statue|Large statues]]
+|Large chapel statue
+|
+|-
+|8085
+|[[File:Suit of armour (interface item).png]]
+|[[Suit of armour]]
+|Suit of armour
+|Only appears in the skillguide
+|-
+|8086
+|[[File:Small portrait (interface item).png]]
+|[[Small portrait]]
+|Small portrait
+|Only appears in the skillguide
+|-
+|8087
+|[[File:Minor head (interface item).png]]
+|[[Minor head]]
+|Minor slayer monster head
+|Only appears in the skillguide
+|-
+|8088
+|[[File:Medium head (interface item).png]]
+|[[Medium head]]
+|Medium slayer monster head
+|Only appears in the skillguide
+|-
+|8089
+|[[File:Major head (interface item).png]]
+|[[Major head]]
+|Major slayer monster head
+|Only appears in the skillguide
+|-
+|8090
+|[[File:Mounted sword (interface item).png]]
+|[[Mounted sword]]
+|Mounted sword
+|Only appears in the skillguide
+|-
+|8091
+|[[File:Small landscape (interface item).png]]
+|[[Small landscape]]
+|Small landscape
+|Only appears in the skillguide
+|-
+|8092
+|[[File:Guild trophy (interface item).png]]
+|[[Guild trophy]]
+|Guild trophy
+|Previously only appeared in the skillguide but removed on 25 August 2016
+|-
+|8093
+|[[File:Large portrait (interface item).png]]
+|[[Large portrait]]
+|Large portrait
+|Only appears in the skillguide
+|-
+|8094
+|[[File:Large landscape (interface item).png]]
+|[[Large landscape]]
+|Large landscape
+|Only appears in the skillguide
+|-
+|8095
+|[[File:Rune display case (interface item).png]]
+|[[Rune display case]]
+|Rune display case
+|Only appears in the skillguide
+|-
+|8096
+|[[File:Low-level plants (interface item).png]]
+|[[Low-level plants]]
+|Low-level plants
+|Only appears in the skillguide
+|-
+|8097
+|[[File:Mid-level plants (interface item).png]]
+|[[Mid-level plants]]
+|Mid-level plants
+|Only appears in the skillguide
+|-
+|8098
+|[[File:High-level plants (interface item).png]]
+|[[High-level plants]]
+|High-level plants
+|Only appears in the skillguide
+|-
+|8099
+|[[File:Rope bell-pull icon.png]]
+|[[Rope bell-pull]]
+|Rope bell-pull
+|
+|-
+|8100
+|[[File:Bell-pull icon.png]]
+|[[Bell-pull]]
+|Teak bell-pull
+|
+|-
+|8101
+|[[File:Posh bell-pull icon.png]]
+|[[Posh bell-pull]]
+|Gilded teak bell-pull
+|
+|-
+|8102
+|[[File:Oak wall decoration icon.png]]
+|[[Oak wall decoration|Oak decoration]]
+|Oak wall decoration
+|
+|-
+|8103
+|[[File:Teak wall decoration icon.png]]
+|[[Teak wall decoration|Teak decoration]]
+|Teak wall decoration
+|
+|-
+|8104
+|[[File:Gilded decoration icon.png]]
+|[[Gilded decoration]]
+|Gilded mahogany wall decoration
+|
+|-
+|8105
+|[[File:Round shield (Construction) icon.png]]
+|[[Round shield (Construction)|Round shield]]
+|Round wall-mounted shield
+|
+|-
+|8106
+|[[File:Square shield (Construction) icon.png]]
+|[[Square shield (Construction)|Square shield]]
+|Square wall-mounted shield
+|
+|-
+|8107
+|[[File:Kite shield (Construction) icon.png]]
+|[[Kite shield (Construction)|Kite shield]]
+|Wall-mounted kite-shield
+|
+|-
+|8108
+|[[File:Wooden bench icon.png]]
+|[[Wooden bench]]
+|Wooden dining bench
+|
+|-
+|8109
+|[[File:Oak bench icon.png]]
+|[[Oak bench]]
+|Oak dining bench
+|
+|-
+|8110
+|[[File:Carved oak bench icon.png]]
+|[[Carved oak bench]]
+|Carved oak dining bench
+|
+|-
+|8111
+|[[File:Teak dining bench icon.png]]
+|[[Teak dining bench]]
+|Teak dining bench
+|
+|-
+|8112
+|[[File:Carved teak bench icon.png]]
+|[[Carved teak bench]]
+|Carved teak dining bench
+|
+|-
+|8113
+|[[File:Mahogany bench icon.png]]
+|[[Mahogany bench]]
+|Mahogany dining bench
+|
+|-
+|8114
+|[[File:Gilded bench icon.png]]
+|[[Gilded bench]]
+|Gilded mahogany dining bench
+|
+|-
+|8115
+|[[File:Wood dining table icon.png]]
+|[[Wood dining table]]
+|Wooden dining table
+|
+|-
+|8116
+|[[File:Oak dining table icon.png]]
+|[[Oak dining table]]
+|Oak dining table
+|
+|-
+|8117
+|[[File:Carved oak table icon.png]]
+|[[Carved oak table]]
+|Carved oak dining table
+|
+|-
+|8118
+|[[File:Teak table icon.png]]
+|[[Teak table]]
+|Teak dining table
+|
+|-
+|8119
+|[[File:Carved teak table icon.png]]
+|[[Carved teak table]]
+|Carved teak dining table
+|
+|-
+|8120
+|[[File:Mahogany table icon.png]]
+|[[Mahogany table]]
+|Mahogany dining table
+|
+|-
+|8121
+|[[File:Opulent table icon.png]]
+|[[Opulent table]]
+|Gilded mahogany and marble table
+|
+|-
+|8122
+|[[File:Oak door icon.png]]
+|[[Oak door]]
+|Oak dungeon door
+|
+|-
+|8123
+|[[File:Steel-plated door icon.png]]
+|[[Steel-plated door]]
+|Steel-plated oak dungeon door
+|
+|-
+|8124
+|[[File:Marble door icon.png]]
+|[[Marble door]]
+|Marble dungeon door
+|
+|-
+|8125
+|[[File:Decorative blood icon.png]]
+|[[Decorative blood]]
+|Decorative dungeon bloodstain
+|
+|-
+|8126
+|[[File:Decorative pipe icon.png]]
+|[[Decorative pipe]]
+|Decorative dungeon pipe
+|
+|-
+|8127
+|[[File:Hanging skeleton icon.png]]
+|[[Hanging skeleton]]
+|Hanging dungeon skeleton
+|
+|-
+|8128
+|[[File:Candles (Construction) icon.png]]
+|[[Candles (Construction)|Candles]]
+|Dungeon candles
+|
+|-
+|8129
+|[[File:Torches (Construction) icon.png]]
+|[[Torches (Construction)|Torches]]
+|Dungeon torches
+|
+|-
+|8130
+|[[File:Skull torches icon.png]]
+|[[Skull torches]]
+|Dungeon skull torches
+|
+|-
+|8131
+|[[File:Skeleton guard icon.png]]
+|[[Skeleton guard]]
+|Skeleton guard
+|
+|-
+|8132
+|[[File:Guard dog (Construction) icon.png]]
+|[[Guard dog (Construction)|Guard dog]]
+|Guard dog
+|
+|-
+|8133
+|[[File:Hobgoblin guard icon.png]]
+|[[Hobgoblin guard]]
+|Hobgoblin guard
+|
+|-
+|8134
+|[[File:Baby red dragon (Construction) icon.png]]
+|[[Baby red dragon (Construction)|Baby red dragon]]
+|Baby red dragon
+|
+|-
+|8135
+|[[File:Huge spider icon.png]]
+|[[Huge spider]]
+|Huge spider
+|
+|-
+|8136
+|[[File:Troll guard icon.png]]
+|[[Troll (Construction)|Troll guard]]
+|Troll guard
+|
+|-
+|8137
+|[[File:Hellhound (Construction) icon.png]]
+|[[Hellhound (Construction)|Hellhound]]
+|Hellhound
+|
+|-
+|8138
+|[[File:Demon (Construction) icon.png]]
+|[[Demon (Construction)|Demon]]
+|Demon
+|
+|-
+|8139
+|[[File:Kalphite soldier (Construction) icon.png]]
+|[[Kalphite soldier (Construction)|Kalphite soldier]]
+|Kalphite soldier
+|
+|-
+|8140
+|[[File:Tok-Xil (Construction) icon.png]]
+|[[Tok-Xil (Construction)|Tok-xil]]
+|Tok-Xil
+|
+|-
+|8141
+|[[File:Dagannoth (Construction) icon.png]]
+|[[Dagannoth (Construction)|Dagannoth]]
+|Dagannoth
+|
+|-
+|8142
+|[[File:Steel dragon (Construction) icon.png]]
+|[[Steel dragon (Construction)|Steel dragon]]
+|Steel dragon
+|
+|-
+|8143
+|[[File:Spike trap icon.png]]
+|[[Spike trap]]
+|Spike trap
+|
+|-
+|8144
+|[[File:Man trap icon.png]]
+|[[Man trap]]
+|Man trap
+|
+|-
+|8145
+|[[File:Tangle vine icon.png]]
+|[[Tangle vine]]
+|Tangle vine
+|
+|-
+|8146
+|[[File:Marble trap icon.png]]
+|[[Marble trap]]
+|Marble trap
+|
+|-
+|8147
+|[[File:Teleport trap icon.png]]
+|[[Teleport trap]]
+|Teleport trap
+|
+|-
+|8148
+|[[File:Wooden crate icon.png]]
+|[[Wooden crate]]
+|Wooden dungeon treasure crate
+|
+|-
+|8149
+|[[File:Oak prize chest icon.png]]
+|[[Oak chest]]
+|Oak dungeon treasure chest
+|
+|-
+|8150
+|[[File:Teak prize chest icon.png]]
+|[[Teak chest]]
+|Teak dungeon treasure chest
+|
+|-
+|8151
+|[[File:Mahogany prize chest icon.png]]
+|[[Mahogany prize chest|Mahogany chest]]
+|Mahogany dungeon treasure chest
+|
+|-
+|8152
+|[[File:Magic chest icon.png]]
+|[[Magic chest]]
+|Magic dungeon treasure chest
+|
+|-
+|8153
+|[[File:Clay attack stone icon.png]]
+|[[Clay attack stone]]
+|Clay attack stone
+|
+|-
+|8154
+|[[File:Limestone attack stone icon.png]]
+|[[Limestone attack stone|Attack stone]]
+|Limestone attack stone
+|
+|-
+|8155
+|[[File:Marble attack stone icon.png]]
+|[[Marble attack stone|Marble att. stone]]
+|Marble attack stone
+|
+|-
+|8156
+|[[File:Lesser magical balance icon.png]]
+|[[Lesser magical balance|Magical balance 1]]
+|Lesser magical balance
+|
+|-
+|8157
+|[[File:Medium balance icon.png]]
+|[[Medium balance|Magical balance 2]]
+|Medium balance
+|
+|-
+|8158
+|[[File:Greater magical balance icon.png]]
+|[[Greater magical balance|Magical balance 3]]
+|Greater magical balance
+|
+|-
+|8159
+|[[File:Jester icon.png]]
+|[[Jester]]
+|Jester game
+|
+|-
+|8160
+|[[File:Treasure hunt icon.png]]
+|[[Treasure hunt]]
+|Treasure hunt fairy house
+|
+|-
+|8161
+|[[File:Hangman icon.png]]
+|[[Hangman|Hangman game]]
+|Hangman game
+|
+|-
+|8162
+|[[File:Hoop and stick icon.png]]
+|[[Hoop and stick]]
+|Hoop-and-stick game
+|
+|-
+|8163
+|[[File:Dartboard icon.png]]
+|[[Dartboard]]
+|Dartboard
+|
+|-
+|8164
+|[[File:Archery target icon.png]]
+|[[Archery target]]
+|Archery target
+|
+|-
+|8165
+|[[File:Oak prize chest icon.png]]
+|[[Oak prize chest]]
+|Oak prize chest
+|
+|-
+|8166
+|[[File:Teak prize chest icon.png]]
+|[[Teak prize chest]]
+|Teak prize chest
+|
+|-
+|8167
+|[[File:Mahogany chest icon.png]]
+|[[Mahogany chest]]
+|Mahogany prize chest
+|
+|-
+|8168
+|[[File:Exit portal icon.png]]
+|[[Exit portal]]
+|Exit portal
+|
+|-
+|8169
+|[[File:Decorative rock icon.png]]
+|[[Decorative rock]]
+|Decorative Rock
+|
+|-
+|8170
+|[[File:Pond icon.png]]
+|[[Pond]]
+|Pond
+|
+|-
+|8171
+|[[File:Imp statue icon.png]]
+|[[Imp statue]]
+|Imp Statue
+|
+|-
+|8172
+|[[File:Dungeon entrance icon.png]]
+|[[Dungeon entrance]]
+|Dungeon entrance
+|
+|-
+|8173
+|[[File:Tree (Construction) icon.png]]
+|[[Tree (Construction)|Tree]]
+|Tree
+|
+|-
+|8174
+|[[File:Nice tree icon.png]]
+|[[Nice tree]]
+|Nice tree
+|
+|-
+|8175
+|[[File:Oak tree icon.png]]
+|[[Oak tree (Construction)|Oak tree]]
+|Oak tree
+|
+|-
+|8176
+|[[File:Willow tree (Construction) icon.png]]
+|[[Willow tree (Construction)|Willow tree]]
+|Willow tree
+|
+|-
+|8177
+|[[File:Maple tree (Construction) icon.png]]
+|[[Maple tree (Construction)|Maple tree]]
+|Maple tree
+|
+|-
+|8178
+|[[File:Yew tree (Construction) icon.png]]
+|[[Yew tree (Construction)|Yew tree]]
+|Yew tree
+|
+|-
+|8179
+|[[File:Magic tree (Construction) icon.png]]
+|[[Magic tree (Construction)|Magic tree]]
+|Magic tree
+|
+|-
+|8180
+|[[File:Plant icon.png]]
+|[[Plant]]
+|Plant
+|Only appears in the build interface
+|-
+|8181
+|[[File:Small fern icon.png]]
+|[[Small fern]]
+|Small Fern
+|Only appears in the build interface
+|-
+|8182
+|[[File:Fern (small plant) icon.png]]
+|[[Fern (small plant)|Fern]]
+|Fern
+|Only appears in the build interface
+|-
+|8183
+|[[File:Dock leaf icon.png]]
+|[[Dock leaf]]
+|Dock leaf
+|Only appears in the build interface
+|-
+|8184
+|[[File:Thistle icon.png]]
+|[[Thistle (Construction)|Thistle]]
+|Thistle
+|Only appears in the build interface
+|-
+|8185
+|[[File:Reeds icon.png]]
+|[[Reeds]]
+|Reeds
+|Only appears in the build interface
+|-
+|8186
+|[[File:Fern (big plant) icon.png]]
+|[[Fern (big plant)|Fern]]
+|Fern
+|Only appears in the build interface
+|-
+|8187
+|[[File:Bush icon.png]]
+|[[Bush]]
+|Bush
+|Only appears in the build interface
+|-
+|8188
+|[[File:Tall plant icon.png]]
+|[[Tall plant]]
+|Tall plant
+|Only appears in the build interface
+|-
+|8189
+|[[File:Short plant icon.png]]
+|[[Short plant]]
+|Short plant
+|Only appears in the build interface
+|-
+|8190
+|[[File:Large leaf bush icon.png]]
+|[[Large leaf bush|Large-leaf plant]]
+|Large-leaf plant
+|Only appears in the build interface
+|-
+|8191
+|[[File:Huge plant icon.png]]
+|[[Huge plant]]
+|Huge plant
+|Only appears in the build interface
+|-
+|8192
+|[[File:Gazebo icon.png]]
+|[[Gazebo]]
+|Gazebo
+|
+|-
+|8193
+|[[File:Small fountain icon.png]]
+|[[Small fountain]]
+|Small fountain
+|
+|-
+|8194
+|[[File:Large fountain icon.png]]
+|[[Large fountain]]
+|Large fountain
+|
+|-
+|8195
+|[[File:Posh fountain icon.png]]
+|[[Posh fountain]]
+|Posh fountain
+|
+|-
+|8196
+|[[File:Boundary stones icon.png]]
+|[[Boundary stones]]
+|Boundary stones
+|
+|-
+|8197
+|[[File:Wooden fence icon.png]]
+|[[Wooden fence]]
+|Wooden fence
+|
+|-
+|8198
+|[[File:Stone wall icon.png]]
+|[[Stone wall]]
+|Stone wall
+|
+|-
+|8199
+|[[File:Iron railings icon.png]]
+|[[Iron railings]]
+|Iron railings
+|
+|-
+|8200
+|[[File:Picket fence icon.png]]
+|[[Picket fence]]
+|Picket fence
+|
+|-
+|8201
+|[[File:Garden fence icon.png]]
+|[[Garden fence]]
+|Garden fence
+|
+|-
+|8202
+|[[File:Marble wall icon.png]]
+|[[Marble wall]]
+|Marble wall
+|
+|-
+|8203
+|[[File:Thorny hedge icon.png]]
+|[[Thorny hedge]]
+|Thorny hedge
+|
+|-
+|8204
+|[[File:Nice hedge icon.png]]
+|[[Nice hedge]]
+|Nice hedge
+|
+|-
+|8205
+|[[File:Small box hedge icon.png]]
+|[[Small box hedge]]
+|Small box hedge
+|
+|-
+|8206
+|[[File:Topiary hedge icon.png]]
+|[[Topiary hedge]]
+|Topiary hedge
+|
+|-
+|8207
+|[[File:Fancy hedge icon.png]]
+|[[Fancy hedge]]
+|Fancy hedge
+|
+|-
+|8208
+|[[File:Tall fancy hedge icon.png]]
+|[[Tall fancy hedge]]
+|Tall fancy hedge
+|
+|-
+|8209
+|[[File:Tall box hedge icon.png]]
+|[[Tall box hedge]]
+|Tall box hedge
+|
+|-
+|8210
+|[[File:Rosemary (Construction) icon.png]]
+|[[Rosemary (Construction)|Rosemary]]
+|Rosemary
+|
+|-
+|8211
+|[[File:Daffodils icon.png]]
+|[[Daffodils]]
+|Daffodils
+|
+|-
+|8212
+|[[File:Bluebells icon.png]]
+|[[Bluebells]]
+|Bluebells
+|
+|-
+|8213
+|[[File:Sunflower icon.png]]
+|[[Sunflower]]
+|Sunflower
+|
+|-
+|8214
+|[[File:Marigolds (Construction) icon.png]]
+|[[Marigolds (Construction)|Marigolds]]
+|Marigolds
+|
+|-
+|8215
+|[[File:Roses icon.png]]
+|[[Roses]]
+|Roses
+|
+|-
+|8216
+|[[File:Firepit icon.png]]
+|[[Firepit]]
+|Firepit
+|
+|-
+|8217
+|[[File:Firepit with hook icon.png]]
+|[[Firepit with hook]]
+|Firepit with hook
+|
+|-
+|8218
+|[[File:Firepit with pot icon.png]]
+|[[Firepit with pot]]
+|Firepit with pot
+|
+|-
+|8219
+|[[File:Small oven icon.png]]
+|[[Small oven]]
+|Small oven
+|
+|-
+|8220
+|[[File:Large oven icon.png]]
+|[[Large oven]]
+|Large oven
+|
+|-
+|8221
+|[[File:Steel range icon.png]]
+|[[Steel range]]
+|Steel range
+|
+|-
+|8222
+|[[File:Fancy range icon.png]]
+|[[Fancy range]]
+|Fancy range
+|
+|-
+|8223
+|[[File:Wooden shelves 1 icon.png]]
+|[[Wooden shelves 1]]
+|Wooden shelves 1
+|
+|-
+|8224
+|[[File:Wooden shelves 2 icon.png]]
+|[[Wooden shelves 2]]
+|Wooden shelves 2
+|
+|-
+|8225
+|[[File:Wooden shelves 3 icon.png]]
+|[[Wooden shelves 3]]
+|Wooden shelves 3
+|
+|-
+|8226
+|[[File:Oak shelves 1 icon.png]]
+|[[Oak shelves 1]]
+|Oak shelves 1
+|
+|-
+|8227
+|[[File:Oak shelves 2 icon.png]]
+|[[Oak shelves 2]]
+|Oak shelves 2
+|
+|-
+|8228
+|[[File:Teak shelves 1 icon.png]]
+|[[Teak shelves 1]]
+|Teak shelves 1
+|
+|-
+|8229
+|[[File:Teak shelves 2 icon.png]]
+|[[Teak shelves 2]]
+|Teak shelves 2
+|
+|-
+|8230
+|[[File:Pump and drain icon.png]]
+|[[Pump and drain]]
+|Pump and drain
+|
+|-
+|8231
+|[[File:Pump and tub icon.png]]
+|[[Pump and tub]]
+|Pump and tub
+|
+|-
+|8232
+|[[File:Sink icon.png]]
+|[[Sink]]
+|Sink
+|
+|-
+|8233
+|[[File:Wooden larder icon.png]]
+|[[Wooden larder]]
+|Wooden larder
+|
+|-
+|8234
+|[[File:Oak larder icon.png]]
+|[[Oak larder]]
+|Oak larder
+|
+|-
+|8235
+|[[File:Teak larder icon.png]]
+|[[Teak larder]]
+|Teak larder
+|
+|-
+|8236
+|[[File:Cat blanket icon.png]]
+|[[Cat blanket]]
+|Cat blanket
+|
+|-
+|8237
+|[[File:Cat basket icon.png]]
+|[[Cat basket]]
+|Cat basket
+|
+|-
+|8238
+|[[File:Cushioned basket icon.png]]
+|[[Cushioned basket]]
+|Cushioned cat basket
+|
+|-
+|8239
+|[[File:Beer barrel icon.png]]
+|[[Beer barrel]]
+|Beer barrel
+|
+|-
+|8240
+|[[File:Cider barrel icon.png]]
+|[[Cider barrel]]
+|Cider barrel
+|
+|-
+|8241
+|[[File:Asgarnian ale (barrel) icon.png]]
+|[[Asgarnian ale (barrel)|Asgarnian ale]]
+|Asgarnian Ale barrel
+|
+|-
+|8242
+|[[File:Greenman's ale (barrel) icon.png]]
+|[[Greenman's ale (barrel)|Greenman's ale]]
+|Greenman's Ale barrel
+|
+|-
+|8243
+|[[File:Dragon bitter (barrel) icon.png]]
+|[[Dragon bitter (barrel)|Dragon bitter]]
+|Dragon bitter barrel
+|
+|-
+|8244
+|[[File:Chef's delight (barrel) icon.png]]
+|[[Chef's delight (barrel)|Chef's delight]]
+|Chef's Delight barrel
+|
+|-
+|8245
+|[[File:Null (interface item).png]]
+|[[Null]]
+|Null
+|Unused
+|-
+|8246
+|[[File:Kitchen table icon.png]]
+|[[Kitchen table|Wood kitchen table]]
+|Wood kitchen table
+|
+|-
+|8247
+|[[File:Oak kitchen table icon.png]]
+|[[Oak kitchen table]]
+|Oak kitchen table
+|
+|-
+|8248
+|[[File:Teak kitchen table icon.png]]
+|[[Teak kitchen table]]
+|Teak kitchen table
+|
+|-
+|8249
+|[[File:Oak staircase icon.png]]
+|[[Oak staircase]]
+|Oak staircase
+|
+|-
+|8250
+|[[File:Oak staircase icon.png]]
+|[[Oak staircase]]
+|Oak staircase
+|Only appears in the build interface
+|-
+|8251
+|[[File:Oak staircase icon.png]]
+|[[Oak staircase]]
+|Oak staircase
+|Only appears in the build interface
+|-
+|8252
+|[[File:Teak staircase icon.png]]
+|[[Teak staircase]]
+|Teak staircase
+|
+|-
+|8253
+|[[File:Teak staircase icon.png]]
+|[[Teak staircase]]
+|Teak staircase
+|Only appears in the build interface
+|-
+|8254
+|[[File:Teak staircase icon.png]]
+|[[Teak staircase]]
+|Teak staircase
+|Only appears in the build interface
+|-
+|8255
+|[[File:Marble staircase icon.png]]
+|[[Marble staircase]]
+|Marble staircase
+|
+|-
+|8256
+|[[File:Marble staircase icon.png]]
+|[[Marble staircase]]
+|Marble staircase
+|Only appears in the build interface
+|-
+|8257
+|[[File:Marble staircase icon.png]]
+|[[Marble staircase]]
+|Marble staircase
+|Only appears in the build interface
+|-
+|8258
+|[[File:Limestone spiral staircase icon.png]]
+|[[Limestone spiral staircase|Spiral staircase]]
+|Limestone spiral staircase
+|
+|-
+|8259
+|[[File:Marble spiral icon.png]]
+|[[Marble spiral]]
+|Marble spiral
+|
+|-
+|8260
+|[[File:Crawling hand (mounted) icon.png]]
+|[[Crawling hand (mounted)|Crawling hand]]
+|Crawling hand
+|Only appears in the build interface
+|-
+|8261
+|[[File:Cockatrice head (mounted) icon.png]]
+|[[Cockatrice head (mounted)|Cockatrice head]]
+|Cockatrice head
+|Only appears in the build interface
+|-
+|8262
+|[[File:Basilisk head (mounted) icon.png]]
+|[[Basilisk head (mounted)|Basilisk head]]
+|Basilisk head
+|Only appears in the build interface
+|-
+|8263
+|[[File:Kurask head (mounted) icon.png]]
+|[[Kurask head (mounted)|Kurask head]]
+|Kurask head
+|Only appears in the build interface
+|-
+|8264
+|[[File:Abyssal demon head (mounted) icon.png]]
+|[[Abyssal demon head (mounted)|Abyssal head]]
+|Abyssal demon head
+|Only appears in the build interface
+|-
+|8265
+|[[File:Kbd head (mounted) icon.png]]
+|[[Kbd head (mounted)|Kbd heads]]
+|King Black Dragon heads
+|Only appears in the build interface
+|-
+|8266
+|[[File:Kalphite Queen head (mounted) icon.png]]
+|[[Kalphite Queen head (mounted)|Kq head]]
+|Kalphite Queen head
+|Only appears in the build interface
+|-
+|8267
+|[[File:Mounted bass (oak display) icon.png]]
+|[[Mounted bass]]
+|Mounted Bass
+|
+|-
+|8268
+|[[File:Mounted swordfish (teak display) icon.png]]
+|[[Mounted swordfish]]
+|Mounted Swordfish
+|
+|-
+|8269
+|[[File:Mounted shark icon.png]]
+|[[Mounted shark]]
+|Mounted Shark
+|
+|-
+|8270
+|[[File:Mithril armour (Construction) icon.png]]
+|[[Mithril armour (Construction)|Mithril armour]]
+|Mithril armour
+|Only appears in the build interface
+|-
+|8271
+|[[File:Adamantite armour (Construction) icon.png]]
+|[[Adamantite armour (Construction)|Adamantite armour]]
+|Adamantite armour
+|Only appears in the build interface
+|-
+|8272
+|[[File:Runite armour (Construction) icon.png]]
+|[[Runite armour (Construction)|Runite armour]]
+|Runite armour
+|Only appears in the build interface
+|-
+|8273
+|[[File:Cw armour 1 icon.png]]
+|[[Cw armour 1]]
+|Castlewars armour 1
+|Only appears in the build interface
+|-
+|8274
+|[[File:Cw armour 2 icon.png]]
+|[[Cw armour 2]]
+|Castlewars armour 2
+|Only appears in the build interface
+|-
+|8275
+|[[File:Cw armour 3 icon.png]]
+|[[Cw armour 3]]
+|Castlewars armour 3
+|Only appears in the build interface
+|-
+|8276
+|[[File:Rune case 1 icon.png]]
+|[[Rune case 1]]
+|Rune case 1
+|Only appears in the build interface
+|-
+|8277
+|[[File:Rune case 2 icon.png]]
+|[[Rune case 2]]
+|Rune case 2
+|Only appears in the build interface
+|-
+|8278
+|[[File:Rune case 3 icon.png]]
+|[[Rune case 3]]
+|Rune case 3
+|Only appears in the build interface
+|-
+|8279
+|[[File:Silverlight (mounted) icon.png]]
+|[[Silverlight (mounted)|Silverlight]]
+|Silverlight
+|Only appears in the build interface
+|-
+|8280
+|[[File:Excalibur (mounted) icon.png]]
+|[[Excalibur (mounted)|Excalibur]]
+|Excalibur
+|Only appears in the build interface
+|-
+|8281
+|[[File:Darklight (mounted) icon.png]]
+|[[Darklight (mounted)|Darklight]]
+|Darklight
+|Only appears in the build interface
+|-
+|8282
+|[[File:Anti-dragon shield (mounted) icon.png]]
+|[[Anti-dragon shield (mounted)|Anti-dragon shield]]
+|Anti-Dragon Shield
+|
+|-
+|8283
+|[[File:Amulet of Glory (mounted) icon.png]]
+|[[Amulet of Glory (mounted)|Amulet of glory]]
+|Amulet of Glory
+|
+|-
+|8284
+|[[File:Cape of legends (mounted) icon.png]]
+|[[Cape of legends (mounted)|Cape of legends]]
+|Cape of Legends
+|
+|-
+|8285
+|[[File:King arthur (portrait) icon.png]]
+|[[King arthur (portrait)|King arthur]]
+|Portrait of King Arthur
+|Only appears in the build interface
+|-
+|8286
+|[[File:Elena (portrait) icon.png]]
+|[[Elena (portrait)|Elena]]
+|Portrait of Elena
+|Only appears in the build interface
+|-
+|8287
+|[[File:Giant dwarf (portrait) icon.png]]
+|[[Giant dwarf (portrait)|Giant dwarf]]
+|Portrait of the Giant Dwarf
+|Only appears in the build interface
+|-
+|8288
+|[[File:Miscellanians (portrait) icon.png]]
+|[[Miscellanians (portrait)|Miscellanians]]
+|Portrait of the Prince and Princess of Miscellania
+|Only appears in the build interface
+|-
+|8289
+|[[File:Lumbridge (painting) icon.png]]
+|[[Lumbridge (painting)|Lumbridge]]
+|Painting of Lumbridge
+|Only appears in the build interface
+|-
+|8290
+|[[File:The desert (painting) icon.png]]
+|[[The desert (painting)|The desert]]
+|Painting of the Kharidian Desert
+|Only appears in the build interface
+|-
+|8291
+|[[File:Morytania (painting) icon.png]]
+|[[Morytania (painting)|Morytania]]
+|Painting of Morytania
+|Only appears in the build interface
+|-
+|8292
+|[[File:Karamja (painting) icon.png]]
+|[[Karamja (painting)|Karamja]]
+|Painting of Karamja
+|Only appears in the build interface
+|-
+|8293
+|[[File:Isafdar (painting) icon.png]]
+|[[Isafdar (painting)|Isafdar]]
+|Painting of Isafdar
+|Only appears in the build interface
+|-
+|8294
+|[[File:Small map icon.png]]
+|[[Small map]]
+|Small map
+|Only appears in the build interface
+|-
+|8295
+|[[File:Medium map icon.png]]
+|[[Medium map]]
+|Medium map
+|Only appears in the build interface
+|-
+|8296
+|[[File:Large map icon.png]]
+|[[Large map]]
+|Large map
+|Only appears in the build interface
+|-
+|8297
+|[[File:Oak cage icon.png]]
+|[[Oak cage]]
+|Oak cage
+|
+|-
+|8298
+|[[File:Oak and steel cage icon.png]]
+|[[Oak and steel cage]]
+|Oak and steel cage
+|
+|-
+|8299
+|[[File:Steel cage (Oubliette) icon.png]]
+|[[Steel cage (Oubliette)|Steel cage]]
+|Steel cage
+|
+|-
+|8300
+|[[File:Spiked cage icon.png]]
+|[[Spiked cage]]
+|Spiked cage
+|
+|-
+|8301
+|[[File:Bone cage icon.png]]
+|[[Bone cage]]
+|Bone cage
+|
+|-
+|8302
+|[[File:Spikes icon.png]]
+|[[Spikes]]
+|Oubliette spikes
+|
+|-
+|8303
+|[[File:Tentacle pool icon.png]]
+|[[Tentacle pool]]
+|Tentacle pool
+|
+|-
+|8304
+|[[File:Flame pit icon.png]]
+|[[Flame pit]]
+|Oubliette Flame pit
+|
+|-
+|8305
+|[[File:Rocnar icon.png]]
+|[[Rocnar]]
+|Rocnar
+|
+|-
+|8306
+|[[File:Oak ladder icon.png]]
+|[[Oak ladder]]
+|Oak oubliette ladder
+|
+|-
+|8307
+|[[File:Teak ladder icon.png]]
+|[[Teak ladder]]
+|Teak oubliette ladder
+|
+|-
+|8308
+|[[File:Mahogany ladder icon.png]]
+|[[Mahogany ladder]]
+|Mahogany oubliette ladder
+|
+|-
+|8309
+|[[File:Crude wooden chair icon.png]]
+|[[Crude wooden chair]]
+|Crude wooden chair
+|
+|-
+|8310
+|[[File:Wooden chair icon.png]]
+|[[Wooden chair]]
+|Wooden chair
+|
+|-
+|8311
+|[[File:Rocking chair icon.png]]
+|[[Rocking chair]]
+|Rocking chair
+|
+|-
+|8312
+|[[File:Oak chair icon.png]]
+|[[Oak chair]]
+|Oak chair
+|
+|-
+|8313
+|[[File:Oak armchair icon.png]]
+|[[Oak armchair]]
+|Oak armchair
+|
+|-
+|8314
+|[[File:Teak armchair icon.png]]
+|[[Teak armchair]]
+|Teak armchair
+|
+|-
+|8315
+|[[File:Mahogany armchair icon.png]]
+|[[Mahogany armchair]]
+|Mahogany armchair
+|
+|-
+|8316
+|[[File:Brown rug icon.png]]
+|[[Brown rug]]
+|Brown rug
+|
+|-
+|8317
+|[[File:Rug icon.png]]
+|[[Rug]]
+|Rug
+|
+|-
+|8318
+|[[File:Opulent rug icon.png]]
+|[[Opulent rug]]
+|Opulent rug
+|
+|-
+|8319
+|[[File:Wooden bookcase icon.png]]
+|[[Wooden bookcase]]
+|Wooden bookcase
+|
+|-
+|8320
+|[[File:Oak bookcase icon.png]]
+|[[Oak bookcase]]
+|Oak bookcase
+|
+|-
+|8321
+|[[File:Mahogany bookcase icon.png]]
+|[[Mahogany bookcase]]
+|Mahogany bookcase
+|
+|-
+|8322
+|[[File:Torn curtains icon.png]]
+|[[Torn curtains]]
+|Torn curtains
+|
+|-
+|8323
+|[[File:Curtains icon.png]]
+|[[Curtains]]
+|Curtains
+|
+|-
+|8324
+|[[File:Opulent curtains icon.png]]
+|[[Opulent curtains]]
+|Opulent curtains
+|
+|-
+|8325
+|[[File:Clay fireplace icon.png]]
+|[[Clay fireplace]]
+|Clay fireplace
+|
+|-
+|8326
+|[[File:Stone fireplace icon.png]]
+|[[Stone fireplace]]
+|Stone fireplace
+|
+|-
+|8327
+|[[File:Marble fireplace icon.png]]
+|[[Marble fireplace]]
+|Marble fireplace
+|
+|-
+|8328
+|[[File:Teak portal icon.png]]
+|[[Teak portal]]
+|Teak portal frame
+|
+|-
+|8329
+|[[File:Mahogany portal icon.png]]
+|[[Mahogany portal]]
+|Mahogany portal frame
+|
+|-
+|8330
+|[[File:Marble portal icon.png]]
+|[[Marble portal]]
+|Marble portal frame
+|
+|-
+|8331
+|[[File:Teleport focus icon.png]]
+|[[Teleport focus]]
+|Teleport focus
+|
+|-
+|8332
+|[[File:Greater teleport focus icon.png]]
+|[[Greater teleport focus|Greater focus]]
+|Greater teleport focus
+|
+|-
+|8333
+|[[File:Scrying pool icon.png]]
+|[[Scrying pool]]
+|Scrying pool
+|
+|-
+|8334
+|[[File:Oak lectern icon.png]]
+|[[Oak lectern]]
+|Oak lectern
+|
+|-
+|8335
+|[[File:Eagle lectern icon.png]]
+|[[Eagle lectern]]
+|Oak eagle lectern
+|
+|-
+|8336
+|[[File:Demon lectern icon.png]]
+|[[Demon lectern]]
+|Oak demon lectern
+|
+|-
+|8337
+|[[File:Teak eagle lectern icon.png]]
+|[[Teak eagle lectern]]
+|Teak eagle lectern
+|
+|-
+|8338
+|[[File:Teak demon lectern icon.png]]
+|[[Teak demon lectern]]
+|Teak demon lectern
+|
+|-
+|8339
+|[[File:Mahogany eagle lectern icon.png]]
+|[[Mahogany eagle lectern|Mahogany eagle]]
+|Mahogany eagle lectern
+|
+|-
+|8340
+|[[File:Mahogany demon lectern icon.png]]
+|[[Mahogany demon lectern|Mahogany demon]]
+|Mahogany demon lectern
+|
+|-
+|8341
+|[[File:Globe icon.png]]
+|[[Globe]]
+|Globe
+|
+|-
+|8342
+|[[File:Ornamental globe icon.png]]
+|[[Ornamental globe]]
+|Ornamental globe
+|
+|-
+|8343
+|[[File:Lunar globe icon.png]]
+|[[Lunar globe]]
+|Lunar globe
+|
+|-
+|8344
+|[[File:Celestial globe icon.png]]
+|[[Celestial globe]]
+|Celestial globe
+|
+|-
+|8345
+|[[File:Armillary sphere icon.png]]
+|[[Armillary sphere]]
+|Armillary sphere
+|
+|-
+|8346
+|[[File:Small orrery icon.png]]
+|[[Small orrery]]
+|Small orrery
+|
+|-
+|8347
+|[[File:Large orrery icon.png]]
+|[[Large orrery]]
+|Large orrery
+|
+|-
+|8348
+|[[File:Oak telescope icon.png]]
+|[[Oak telescope]]
+|Oak Telescope
+|
+|-
+|8349
+|[[File:Teak telescope icon.png]]
+|[[Teak telescope]]
+|Teak Telescope
+|
+|-
+|8350
+|[[File:Mahogany telescope icon.png]]
+|[[Mahogany telescope]]
+|Mahogany telescope
+|
+|-
+|8351
+|[[File:Crystal ball icon.png]]
+|[[Crystal ball]]
+|Crystal ball
+|
+|-
+|8352
+|[[File:Elemental sphere icon.png]]
+|[[Elemental sphere]]
+|Elemental sphere
+|
+|-
+|8353
+|[[File:Crystal of power icon.png]]
+|[[Crystal of power]]
+|Crystal of power
+|
+|-
+|8354
+|[[File:Alchemical chart icon.png]]
+|[[Alchemical chart]]
+|Alchemical chart
+|
+|-
+|8355
+|[[File:Astronomical chart icon.png]]
+|[[Astronomical chart]]
+|Astronomical chart
+|
+|-
+|8356
+|[[File:Infernal chart icon.png]]
+|[[Infernal chart]]
+|Infernal chart
+|
+|-
+|8357
+|[[File:Oak throne icon.png]]
+|[[Oak throne]]
+|Oak throne
+|
+|-
+|8358
+|[[File:Teak throne icon.png]]
+|[[Teak throne]]
+|Teak throne
+|
+|-
+|8359
+|[[File:Mahogany throne icon.png]]
+|[[Mahogany throne]]
+|Mahogany throne
+|
+|-
+|8360
+|[[File:Gilded throne icon.png]]
+|[[Gilded throne]]
+|Gilded mahogany throne
+|
+|-
+|8361
+|[[File:Skeleton throne icon.png]]
+|[[Skeleton throne]]
+|Skeleton throne
+|
+|-
+|8362
+|[[File:Crystal throne icon.png]]
+|[[Crystal throne]]
+|Crystal throne
+|
+|-
+|8363
+|[[File:Demonic throne icon.png]]
+|[[Demonic throne]]
+|Demonic throne
+|
+|-
+|8364
+|[[File:Oak lever icon.png]]
+|[[Oak lever]]
+|Oak lever
+|
+|-
+|8365
+|[[File:Teak lever icon.png]]
+|[[Teak lever]]
+|Teak lever
+|
+|-
+|8366
+|[[File:Mahogany lever icon.png]]
+|[[Mahogany lever]]
+|Mahogany lever
+|
+|-
+|8367
+|[[File:Oak trapdoor icon.png]]
+|[[Oak trapdoor|Trapdoor]]
+|Small oak trapdoor
+|Only appears in the build interface
+|-
+|8368
+|[[File:Teak trapdoor icon.png]]
+|[[Teak trapdoor|Trapdoor]]
+|Small teak trapdoor
+|Only appears in the build interface
+|-
+|8369
+|[[File:Mahogany trapdoor icon.png]]
+|[[Mahogany trapdoor|Trapdoor]]
+|Small mahogany trapdoor
+|Only appears in the build interface
+|-
+|8370
+|[[File:Floor decoration icon.png]]
+|[[Floor decoration]]
+|Throne room floor decoration
+|
+|-
+|8371
+|[[File:Steel cage icon.png]]
+|[[Steel cage]]
+|Steel cage
+|
+|-
+|8372
+|[[File:Trapdoor icon.png]]
+|[[Trapdoor]]
+|Large trapdoor
+|
+|-
+|8373
+|[[File:Lesser magic cage icon.png]]
+|[[Lesser magic cage]]
+|Lesser magic cage
+|
+|-
+|8374
+|[[File:Greater magic cage icon.png]]
+|[[Greater magic cage]]
+|Greater magic cage
+|
+|-
+|8375
+|[[File:Wooden workbench icon.png]]
+|[[Wooden workbench]]
+|Wooden workbench
+|
+|-
+|8376
+|[[File:Oak workbench icon.png]]
+|[[Oak workbench]]
+|Oak workbench
+|
+|-
+|8377
+|[[File:Steel framed workbench icon.png]]
+|[[Steel framed workbench|Steel framed bench]]
+|Steel framed workbench
+|
+|-
+|8378
+|[[File:Bench with vice icon.png]]
+|[[Bench with vice]]
+|Workbench with vice
+|
+|-
+|8379
+|[[File:Bench with lathe icon.png]]
+|[[Bench with lathe]]
+|Workbench with lathe
+|
+|-
+|8380
+|[[File:Crafting table 1 icon.png]]
+|[[Crafting table 1]]
+|Crafting table 1
+|
+|-
+|8381
+|[[File:Crafting table 2 icon.png]]
+|[[Crafting table 2]]
+|Crafting table 2
+|
+|-
+|8382
+|[[File:Crafting table 3 icon.png]]
+|[[Crafting table 3]]
+|Crafting table 3
+|
+|-
+|8383
+|[[File:Crafting table 4 icon.png]]
+|[[Crafting table 4]]
+|Crafting table 4
+|
+|-
+|8384
+|[[File:Tool store 1 icon.png]]
+|[[Tool store 1]]
+|Tool store 1
+|
+|-
+|8385
+|[[File:Tool store 2 icon.png]]
+|[[Tool store 2]]
+|Tool store 2
+|
+|-
+|8386
+|[[File:Tool store 3 icon.png]]
+|[[Tool store 3]]
+|Tool store 3
+|
+|-
+|8387
+|[[File:Tool store 4 icon.png]]
+|[[Tool store 4]]
+|Tool store 4
+|
+|-
+|8388
+|[[File:Tool store 5 icon.png]]
+|[[Tool store 5]]
+|Tool store 5
+|
+|-
+|8389
+|[[File:Repair bench icon.png]]
+|[[Repair bench]]
+|Repair bench
+|
+|-
+|8390
+|[[File:Whetstone icon.png]]
+|[[Whetstone]]
+|Whetstone
+|
+|-
+|8391
+|[[File:Armour stand icon.png]]
+|[[Armour stand]]
+|Armour stand
+|
+|-
+|8392
+|[[File:Pluming stand icon.png]]
+|[[Pluming stand]]
+|Pluming stand
+|
+|-
+|8393
+|[[File:Shield easel icon.png]]
+|[[Shield easel]]
+|Shield easel
+|
+|-
+|8394
+|[[File:Banner easel icon.png]]
+|[[Banner easel]]
+|Banner easel
+|
+|-
+|8395
+|[[File:Parlour (interface item).png]]
+|[[Parlour]]
+|A room.
+|Unused
+|-
+|8396
+|[[File:Kitchen (interface item).png]]
+|[[Kitchen]]
+|A room.
+|Unused
+|-
+|8397
+|[[File:Dining room (interface item).png]]
+|[[Dining room]]
+|A room.
+|Unused
+|-
+|8398
+|[[File:Bedroom (interface item).png]]
+|[[Bedroom]]
+|A room.
+|Unused
+|-
+|8399
+|[[File:Games room (interface item).png]]
+|[[Games room]]
+|A room.
+|Unused
+|-
+|8400
+|[[File:Combat room (interface item).png]]
+|[[Combat room]]
+|A room.
+|Unused
+|-
+|8401
+|[[File:Hall (interface item, 1).png]]
+|[[Hall]]
+|A room.
+|Unused
+|-
+|8402
+|[[File:Hall (interface item, 2).png]]
+|[[Hall]]
+|A room.
+|Unused
+|-
+|8403
+|[[File:Hall (interface item, 3).png]]
+|[[Hall]]
+|A room.
+|Unused
+|-
+|8404
+|[[File:Hall (interface item, 4).png]]
+|[[Hall]]
+|A room.
+|Unused
+|-
+|8405
+|[[File:Chapel (interface item).png]]
+|[[Chapel]]
+|A room.
+|Unused
+|-
+|8406
+|[[File:Workshop (interface item).png]]
+|[[Workshop]]
+|A room.
+|Unused
+|-
+|8407
+|[[File:Study (interface item).png]]
+|[[Study]]
+|A room.
+|Unused
+|-
+|8408
+|[[File:Portal chamber (interface item).png]]
+|[[Portal chamber]]
+|A room.
+|Unused
+|-
+|8409
+|[[File:Throne room (interface item).png]]
+|[[Throne room]]
+|A room.
+|Unused
+|-
+|8410
+|[[File:Oubliette (interface item).png]]
+|[[Oubliette]]
+|A room.
+|Unused
+|-
+|8411
+|[[File:Dungeon corridor (interface item).png]]
+|[[Dungeon corridor]]
+|A room.
+|Unused
+|-
+|8412
+|[[File:Dungeon cross (interface item).png]]
+|[[Dungeon cross]]
+|A room.
+|Unused
+|-
+|8413
+|[[File:Dungeon stairs (interface item).png]]
+|[[Dungeon stairs]]
+|A room.
+|Unused
+|-
+|8414
+|[[File:Treasure room (interface item).png]]
+|[[Treasure room]]
+|A room.
+|Unused
+|-
+|8415
+|[[File:Garden (interface item).png]]
+|[[Garden]]
+|A room.
+|Unused
+|-
+|8416
+|[[File:Formal garden (interface item).png]]
+|[[Formal garden]]
+|A room.
+|Unused
+|-
+|9817
+|[[File:Oak cape rack icon.png]]
+|[[Oak cape rack]]
+|Oak cape rack
+|
+|-
+|9818
+|[[File:Teak cape rack icon.png]]
+|[[Teak cape rack]]
+|Teak cape rack
+|
+|-
+|9819
+|[[File:Mahogany cape rack icon.png]]
+|[[Mahogany cape rack]]
+|Mahogany cape rack
+|
+|-
+|9820
+|[[File:Gilded cape rack icon.png]]
+|[[Gilded cape rack]]
+|Gilded mahogany cape rack
+|
+|-
+|9821
+|[[File:Marble cape rack icon.png]]
+|[[Marble cape rack]]
+|Marble cape rack
+|
+|-
+|9822
+|[[File:Magical cape rack icon.png]]
+|[[Magical cape rack]]
+|Magic stone cape rack
+|
+|-
+|9823
+|[[File:Oak fancy dress box icon.png]]
+|[[Oak fancy dress box|Oak costume box]]
+|Oak fancy dress box
+|
+|-
+|9824
+|[[File:Teak fancy dress box icon.png]]
+|[[Teak fancy dress box|Teak costume box]]
+|Teak fancy dress box
+|
+|-
+|9825
+|[[File:Mahogany fancy dress box icon.png]]
+|[[Mahogany fancy dress box|Mahogany costume box]]
+|Mahogany fancy dress box
+|
+|-
+|9826
+|[[File:Oak armour case icon.png]]
+|[[Oak armour case]]
+|Oak armour case
+|
+|-
+|9827
+|[[File:Teak armour case icon.png]]
+|[[Teak armour case]]
+|Teak armour case
+|
+|-
+|9828
+|[[File:Mahogany armour case icon.png]]
+|[[Mahogany armour case]]
+|Mahogany armour case
+|
+|-
+|9829
+|[[File:Oak wardrobe icon.png]]
+|[[Oak wardrobe]]
+|Oak wardrobe (costume room)
+|
+|-
+|9830
+|[[File:Carved oak magic wardrobe icon.png]]
+|[[Carved oak magic wardrobe|Carved oak wardrobe]]
+|Carved oak wardrobe (costume room)
+|
+|-
+|9831
+|[[File:Teak wardrobe icon.png]]
+|[[Teak wardrobe]]
+|Teak wardrobe (costume room)
+|
+|-
+|9832
+|[[File:Carved teak magic wardrobe icon.png]]
+|[[Carved teak magic wardrobe|Carved teak wardrobe]]
+|Carved teak wardrobe (costume room)
+|
+|-
+|9833
+|[[File:Mahogany wardrobe icon.png]]
+|[[Mahogany wardrobe]]
+|Mahogany wardrobe (costume room)
+|
+|-
+|9834
+|[[File:Gilded wardrobe icon.png]]
+|[[Gilded wardrobe]]
+|Gilded mahogany wardrobe (costume room)
+|
+|-
+|9835
+|[[File:Marble magic wardrobe icon.png]]
+|[[Marble magic wardrobe|Marble wardrobe]]
+|Marble wardrobe (costume room)
+|
+|-
+|9836
+|[[File:Oak toy box icon.png]]
+|[[Oak toy box]]
+|Oak toy box
+|
+|-
+|9837
+|[[File:Teak toy box icon.png]]
+|[[Teak toy box]]
+|Teak toy box
+|
+|-
+|9838
+|[[File:Mahogany toy box icon.png]]
+|[[Mahogany toy box]]
+|Mahogany toy box
+|
+|-
+|9839
+|[[File:Oak treasure chest icon.png]]
+|[[Oak treasure chest]]
+|Oak treasure chest
+|
+|-
+|9840
+|[[File:Teak treasure chest icon.png]]
+|[[Teak treasure chest]]
+|Teak treasure chest
+|
+|-
+|9841
+|[[File:Mahogany treasure chest icon.png]]
+|[[Mahogany treasure chest]]
+|Mahogany treasure chest
+|
+|-
+|9842
+|[[File:Costume room (interface item).png]]
+|[[Costume room]]
+|A room.
+|Unused
+|-
+|12704
+|[[File:Oak house icon.png]]
+|[[Oak house]]
+|Oak pet house
+|
+|-
+|12705
+|[[File:Teak house icon.png]]
+|[[Teak house]]
+|Teak pet house
+|
+|-
+|12706
+|[[File:Mahogany house icon.png]]
+|[[Mahogany house]]
+|Mahogany pet house
+|
+|-
+|12707
+|[[File:Consecrated house icon.png]]
+|[[Consecrated house]]
+|Consecrated pet house
+|
+|-
+|12708
+|[[File:Desecrated house icon.png]]
+|[[Desecrated house]]
+|Desecrated pet house
+|
+|-
+|12709
+|[[File:Nature house icon.png]]
+|[[Nature house]]
+|Natural pet house
+|
+|-
+|12710
+|[[File:Grassland habitat icon.png]]
+|[[Grassland habitat]]
+|Grassland pet habitat
+|
+|-
+|12711
+|[[File:Forest habitat icon.png]]
+|[[Forest habitat]]
+|Forest pet habitat
+|
+|-
+|12712
+|[[File:Desert habitat icon.png]]
+|[[Desert habitat]]
+|Desert pet habitat
+|
+|-
+|12713
+|[[File:Polar habitat icon.png]]
+|[[Polar habitat]]
+|Polar pet habitat
+|
+|-
+|12714
+|[[File:Volcanic habitat icon.png]]
+|[[Volcanic habitat]]
+|Volcanic pet habitat
+|
+|-
+|12715
+|[[File:Oak scratching post icon.png]]
+|[[Oak scratching post]]
+|Oak pet scratching post
+|
+|-
+|12716
+|[[File:Teak scratching post icon.png]]
+|[[Teak scratching post]]
+|Teak pet scratching post
+|
+|-
+|12717
+|[[File:Mahogany scratching post icon.png]]
+|[[Mahogany scratching post]]
+|Mahogany pet scratching post
+|
+|-
+|12718
+|[[File:Simple arena icon.png]]
+|[[Simple arena]]
+|Simple pet arena
+|
+|-
+|12719
+|[[File:Advanced arena icon.png]]
+|[[Advanced arena]]
+|Advanced pet arena
+|
+|-
+|12720
+|[[File:Glorious arena icon.png]]
+|[[Glorious arena]]
+|Glorious pet arena
+|
+|-
+|12721
+|[[File:Pet list icon.png]]
+|[[Pet list]]
+|Pet list
+|
+|-
+|12722
+|[[File:Oak feeder icon.png]]
+|[[Oak feeder]]
+|Oak pet feeder
+|
+|-
+|12723
+|[[File:Teak feeder icon.png]]
+|[[Teak feeder]]
+|Teak pet feeder
+|
+|-
+|12724
+|[[File:Mahogany feeder icon.png]]
+|[[Mahogany feeder]]
+|Mahogany pet feeder
+|
+|-
+|12725
+|[[File:Menagerie (interface item, 1).png]]
+|[[Menagerie]]
+|A room.
+|Unused
+|-
+|12726
+|[[File:Menagerie (interface item, 2).png]]
+|[[Menagerie]]
+|A room.
+|Unused
+|-
+|20532
+|[[File:Stash units.png]]
+|[[Stash units (easy)]]
+|STASH units (easy)
+|
+|-
+|20533
+|[[File:Stash units.png]]
+|[[Stash units (medium)]]
+|STASH units (medium)
+|
+|-
+|20534
+|[[File:Stash units.png]]
+|[[Stash units (hard)]]
+|STASH units (hard)
+|
+|-
+|20535
+|[[File:Stash units.png]]
+|[[Stash units (elite)]]
+|STASH units (elite)
+|
+|-
+|20536
+|[[File:Stash units.png]]
+|[[Stash units (master)]]
+|STASH units (master)
+|
+|-
+|20617
+|[[File:Ancient altar icon.png]]
+|[[Ancient altar]]
+|Ancient altar
+|
+|-
+|20618
+|[[File:Lunar altar icon.png]]
+|[[Lunar altar]]
+|Lunar altar
+|
+|-
+|20619
+|[[File:Dark altar (Construction) icon.png]]
+|[[Dark altar (Construction)|Dark altar]]
+|Dark altar
+|
+|-
+|20620
+|[[File:Occult altar icon.png]]
+|[[Occult altar]]
+|Occult altar
+|
+|-
+|20621
+|[[File:Occult altar icon.png]]
+|[[Occult altar]]
+|Occult altar
+|
+|-
+|20622
+|[[File:Occult altar icon.png]]
+|[[Occult altar]]
+|Occult altar
+|
+|-
+|20623
+|[[File:Mahogany adventure log icon.png]]
+|[[Mahogany adventure log]]
+|Mahogany adventure log
+|
+|-
+|20624
+|[[File:Gilded adventure log icon.png]]
+|[[Gilded adventure log]]
+|Gilded adventure log
+|
+|-
+|20625
+|[[File:Marble adventure log icon.png]]
+|[[Marble adventure log]]
+|Marble adventure log
+|
+|-
+|20626
+|[[File:Basic jewellery box icon.png]]
+|[[Basic jewellery box]]
+|Basic jewellery box
+|
+|-
+|20627
+|[[File:Fancy jewellery box icon.png]]
+|[[Fancy jewellery box]]
+|Fancy jewellery box
+|
+|-
+|20628
+|[[File:Ornate jewellery box icon.png]]
+|[[Ornate jewellery box]]
+|Ornate jewellery box
+|
+|-
+|20629
+|[[File:Boss lair display icon.png]]
+|[[Boss lair display]]
+|Boss lair display
+|
+|-
+|20630
+|[[File:Mounted emblem icon.png]]
+|[[Mounted emblem]]
+|Mounted emblem
+|
+|-
+|20631
+|[[File:Mounted coins icon.png]]
+|[[Mounted coins]]
+|Mounted coins
+|
+|-
+|20632
+|[[File:Cape hanger icon.png]]
+|[[Cape hanger]]
+|Cape hanger
+|
+|-
+|20633
+|[[File:Quest list (Construction) icon.png]]
+|[[Quest list (Construction)|Quest list]]
+|Quest list
+|
+|-
+|20634
+|[[File:Tip jar icon.png]]
+|[[Tip jar]]
+|Tip jar
+|
+|-
+|20635
+|[[File:Spirit tree (Construction) icon.png]]
+|[[Spirit tree (Construction)|Spirit tree]]
+|Spirit tree
+|
+|-
+|20636
+|[[File:Fairy ring (Construction) icon.png]]
+|[[Fairy ring (Construction)|Fairy ring]]
+|Fairy ring
+|
+|-
+|20637
+|[[File:Spirit tree & fairy ring icon.png]]
+|[[Spirit tree & fairy ring]]
+|Spirit tree & fairy ring
+|
+|-
+|20638
+|[[File:Topiary bush icon.png]]
+|[[Topiary bush]]
+|Topiary bush
+|
+|-
+|20639
+|[[File:Restoration pool icon.png]]
+|[[Restoration pool]]
+|Restoration pool
+|
+|-
+|20640
+|[[File:Revitalisation pool icon.png]]
+|[[Revitalisation pool]]
+|Revitalisation pool
+|
+|-
+|20641
+|[[File:Rejuvenation pool icon.png]]
+|[[Rejuvenation pool]]
+|Rejuvenation pool
+|
+|-
+|20642
+|[[File:Fancy rejuvenation pool icon.png]]
+|[[Fancy rejuvenation pool]]
+|Fancy rejuvenation pool
+|
+|-
+|20643
+|[[File:Ornate rejuvenation pool icon.png]]
+|[[Ornate rejuvenation pool]]
+|Ornate rejuvenation pool
+|
+|-
+|20644
+|[[File:Zen theme icon.png]]
+|[[Zen theme]]
+|Zen theme
+|
+|-
+|20645
+|[[File:Otherworldly theme icon.png]]
+|[[Otherworldly theme]]
+|Otherworldly theme
+|
+|-
+|20646
+|[[File:Volcanic theme icon.png]]
+|[[Volcanic theme]]
+|Volcanic theme
+|
+|-
+|20647
+|[[File:Redwood fence icon.png]]
+|[[Redwood fence]]
+|Redwood fence
+|
+|-
+|20648
+|[[File:Obsidian fence icon.png]]
+|[[Obsidian fence]]
+|Obsidian fence
+|
+|-
+|20649
+|[[File:Teak garden bench icon.png]]
+|[[Teak garden bench]]
+|Teak garden bench
+|
+|-
+|20650
+|[[File:Gnome bench icon.png]]
+|[[Gnome bench]]
+|Gnome bench
+|
+|-
+|20651
+|[[File:Marble decorative bench icon.png]]
+|[[Marble decorative bench]]
+|Marble decorative bench
+|
+|-
+|20652
+|[[File:Obsidian decorative bench icon.png]]
+|[[Obsidian decorative bench]]
+|Obsidian decorative bench
+|
+|-
+|20653
+|[[File:Superior garden icon.png]]
+|[[Superior garden]]
+|A room.
+|
+|-
+|20654
+|[[File:Achievement gallery icon.png]]
+|[[Achievement gallery]]
+|A room.
+|
+|-
+|20745
+|[[File:Combat dummy icon.png]]
+|[[Combat dummy]]
+|Combat dummy
+|
+|-
+|20746
+|[[File:Undead combat dummy icon.png]]
+|[[Undead combat dummy]]
+|Undead combat dummy
+|
+|-
+|21037
+|[[File:Small storage unit icon.png]]
+|[[Small storage unit]]
+|Small storage unit
+|
+|-
+|21038
+|[[File:Combat dummy icon.png]]
+|[[Combat dummy|Medium storage unit]]
+|Medium storage unit
+|
+|-
+|21039
+|[[File:Undead combat dummy icon.png]]
+|[[Undead combat dummy|Large storage unit]]
+|Large storage unit
+|
+|-
+|21213
+|[[File:Servant's money bag icon.png]]
+|[[Servant's money bag]]
+|Servant's money bag
+|
+|-
+|21788
+|[[File:Obelisk (Construction) icon.png]]
+|[[Obelisk (Construction)|Obelisk]]
+|Obelisk
+|
+|-
+|21911
+|[[File:Rune dragon (Construction) icon.png]]
+|[[Rune dragon (Construction)|Rune dragon]]
+|Rune dragon
+|
+|-
+|21912
+|[[File:Vorkath's head (mounted) icon.png]]
+|[[Vorkath's head (mounted)|Vorkath's head]]
+|Vorkath's mounted head.
+|
+|-
+|21913
+|[[File:Mythical cape (mounted) icon.png]]
+|[[Mythical cape (mounted)|Mythical cape]]
+|Mythical cape
+|
+|-
+|22606
+|[[File:Fire of Eternal Light icon.png]]
+|[[Fire of eternal light]]
+|Fire of Eternal Light
+|
+|-
+|22607
+|[[File:Fire of Dehumidification icon.png]]
+|[[Fire of dehumidification]]
+|Fire of Dehumidification
+|
+|-
+|22608
+|[[File:Fire of Nourishment icon.png]]
+|[[Fire of nourishment]]
+|Fire of Nourishment
+|
+|-
+|22609
+|[[File:Fire of Unseasonal Warmth icon.png]]
+|[[Fire of unseasonal warmth]]
+|Fire of Unseasonal Warmth
+|
+|-
+|22704
+|[[File:Portal nexus (interface item).png]]
+|[[Portal nexus]]
+|A room.
+|Unused
+|-
+|22705
+|[[File:Marble portal nexus icon.png]]
+|[[Marble portal nexus]]
+|Marble portal nexus
+|
+|-
+|22706
+|[[File:Gilded portal nexus icon.png]]
+|[[Gilded portal nexus]]
+|Gilded portal nexus
+|
+|-
+|22707
+|[[File:Crystalline portal nexus icon.png]]
+|[[Crystalline portal nexus]]
+|Crystalline portal nexus
+|
+|-
+|22708
+|[[File:Mounted xeric's talisman icon.png]]
+|[[Mounted xeric's talisman]]
+|Mounted Xeric's talisman
+|
+|-
+|22709
+|[[File:Mounted digsite pendant icon.png]]
+|[[Mounted digsite pendant]]
+|Mounted Digsite pendant
+|
+|-
+|23081
+|[[File:Alchemical hydra heads (mounted) icon.png]]
+|[[Alchemical hydra heads (mounted)|Alchemical hydra head]]
+|Mounted head of the Alchemical Hydra.
+|
+|-
+|23416
+|[[File:Stash units.png]]
+|[[Stash units (beginner)]]
+|STASH units (beginner)
+|
+|-
+|24132
+|[[File:Marble lectern icon.png]]
+|[[Marble lectern]]
+|Marble lectern
+|
+|-
+|24235
+|[[File:POH noticeboard icon.png]]
+|[[House advertisement]]
+|Advertise your house here.
+|
+|-
+|24479
+|[[File:Spice rack icon.png]]
+|[[Spice rack]]
+|Spice Rack
+|
+|-
+|24660
+|[[File:Massive storage unit icon.png]]
+|[[Massive storage unit]]
+|Massive storage unit
+|
+|-
+|24979
+|[[File:Pumpkin (Construction) icon.png]]
+|[[Pumpkin (Construction)|Pumpkin]]
+|Filled with candy.
+|
+|-
+|25154
+|[[File:Ornate undead combat dummy icon.png]]
+|[[Ornate undead combat dummy]]
+|Ornate undead combat dummy
+|
+|-
+|25319
+|[[File:Gnome child icon icon.png]]
+|[[Gnome child icon (Construction)|Gnome child icon]]
+|Icon of Gnome Child
+|
+|-
+|25351
+|[[File:Trophy pedestal icon.png]]
+|[[Trophy pedestal]]
+|Trophy pedestal
+|
+|-
+|25352
+|[[File:Ornate trophy pedestal icon.png]]
+|[[Ornate trophy pedestal]]
+|Ornate trophy pedestal
+|
+|-
+|25353
+|[[File:Oak trophy case icon.png]]
+|[[Oak trophy case]]
+|Oak Trophy Case
+|
+|-
+|25354
+|[[File:Mahogany trophy case icon.png]]
+|[[Mahogany trophy case]]
+|Mahogany Trophy Case
+|
+|-
+|25355
+|[[File:Banner stand icon.png]]
+|[[Banner stand]]
+|Banner Stand
+|
+|-
+|25356
+|[[File:Ornate banner stand icon.png]]
+|[[Ornate banner stand]]
+|Ornate Banner Stand
+|
+|-
+|25357
+|[[File:Oak outfit stand icon.png]]
+|[[Oak outfit stand]]
+|Oak outfit stand
+|
+|-
+|25358
+|[[File:Mahogany outfit stand icon.png]]
+|[[Mahogany outfit stand]]
+|Mahogany outfit stand
+|
+|-
+|25359
+|[[File:League statue icon.png]]
+|[[League statue]]
+|League statue
+|
+|-
+|25360
+|[[File:Ornate league statue icon.png]]
+|[[Ornate league statue]]
+|Ornate league statue
+|
+|-
+|25361
+|[[File:Trailblazer globe icon.png]]
+|[[Trailblazer globe (Construction)|Trailblazer globe]]
+|Trailblazer globe
+|
+|-
+|25362
+|[[File:Rug icon.png]]
+|[[Rug]]
+|Rug
+|
+|-
+|25363
+|[[File:Opulent rug icon.png]]
+|[[Opulent rug]]
+|Opulent rug
+|
+|-
+|25364
+|[[File:Trailblazer rug icon.png]]
+|[[Trailblazer rug (Construction)|Trailblazer rug]]
+|Trailblazer rug
+|
+|-
+|25365
+|[[File:League accomplishments scroll icon.png]]
+|[[League accomplishments scroll]]
+|League Accomplishments Scroll
+|
+|-
+|25366
+|[[File:League hall (interface item).png]]
+|[[League hall]]
+|A room.
+|Unused
+|-
+|25563
+|[[File:Mounted harpoonfish (teak display) icon.png]]
+|[[Mounted harpoonfish]]
+|Mounted Harpoonfish
+|
+|-
+|25611
+|[[File:S.t.a.s.h chart icon.png]]
+|[[S.t.a.s.h chart]]
+|S.T.A.S.H chart
+|
+|}
+
+===Hunter skill guide===
+{|class="wikitable mw-collapsible"
+!ID number
+!Icon
+!Item name
+!Examine
+|-
+|9952
+|[[File:Imp icon.png]]
+|[[Imp]]
+|A cheeky little imp.
+|-
+|9953
+|[[File:Polar kebbit icon.png]]
+|[[Polar Kebbit|Kebbit]]
+|Almost invisible in the snow.
+|-
+|9954
+|[[File:Common kebbit icon.png]]
+|[[Common kebbit|Kebbit]]
+|One of the most common species of kebbit.
+|-
+|9955
+|[[File:Feldip weasel icon.png]]
+|[[Feldip Weasel|Kebbit]]
+|Just one of the many different varieties of kebbit.
+|-
+|9956
+|[[File:Desert devil icon.png]]
+|[[Desert devil|Kebbit]]
+|Almost invisible in the sand.
+|-
+|9957
+|[[File:Prickly kebbit icon.png]]
+|[[Prickly kebbit|Kebbit]]
+|Curls up into a ball to protect itself from attack.
+|-
+|9958
+|[[File:Barb-tailed kebbit icon.png]]
+|[[Barb-tailed kebbit|Kebbit]]
+|It uses its tail to hunt and skewer fish.
+|-
+|9959
+|[[File:Sabre-toothed kebbit icon.png]]
+|[[Sabre-toothed kebbit|Kebbit]]
+|Now that's a big overbite.
+|-
+|9960
+|[[File:Spotted kebbit icon.png]]
+|[[Spotted kebbit|Kebbit]]
+|It seems to be on a permanent sugar rush.
+|-
+|9961
+|[[File:Razor-backed kebbit icon.png]]
+|[[Razor-backed kebbit|Kebbit]]
+|Curls up into a ball to protect itself from attack.
+|-
+|9962
+|[[File:Wild kebbit icon.png]]
+|[[Wild kebbit|Kebbit]]
+|That's a mean looking set of claws.
+|-
+|9963
+|[[File:Dark kebbit icon.png]]
+|[[Dark kebbit|Kebbit]]
+|Quieter than a ninja mouse in slippers.
+|-
+|9964
+|[[File:Dashing kebbit icon.png]]
+|[[Dashing kebbit|Kebbit]]
+|Now you see it, now you don't.
+|-
+|9965
+|[[File:Crimson swift icon.png]]
+|[[Crimson swift]]
+|Not at all subtly coloured.
+|-
+|9966
+|[[File:Copper longtail icon.png]]
+|[[Copper longtail]]
+|Its long tail affords it great manoeuvrability.
+|-
+|9967
+|[[File:Cerulean twitch icon.png]]
+|[[Cerulean twitch]]
+|Nothing to get in a flap about.
+|-
+|9968
+|[[File:Golden warbler icon.png]]
+|[[Golden warbler]]
+|This bird can be easily identified by its hideously annoying song.
+|-
+|9969
+|[[File:Tropical wagtail icon.png]]
+|[[Tropical wagtail]]
+|Its colourful feathers make excellent fly fishing lures.
+|-
+|9970
+|[[File:Ruby harvest icon.png]]
+|[[Ruby harvest|Butterfly]]
+|It's a ruby harvest butterfly.
+|-
+|9971
+|[[File:Sapphire glacialis icon.png]]
+|[[Sapphire glacialis|Butterfly]]
+|A sapphire glacialis. It doesn't look as pretentious as its name sounds.
+|-
+|9972
+|[[File:Snowy knight icon.png]]
+|[[Snowy knight|Butterfly]]
+|It's a snowy knight butterfly.
+|-
+|9973
+|[[File:Black warlock icon.png]]
+|[[Black warlock|Butterfly]]
+|A black warlock. The air seems to distort wherever it passes.
+|-
+|9974
+|[[File:Giant eagle (interface item).png]]
+|[[Giant eagle]]
+|A very large, very dangerous looking birdy.
+|-
+|9975
+|[[File:White rabbit icon.png]]
+|[[White rabbit|Rabbit]]
+|A cute bunny rabbit.
+|-
+|9976
+|[[File:Chinchompa.png]]
+|[[Chinchompa (Hunter)|Chinchompa]]
+|Handle with care.
+|-
+|9977
+|[[File:Red chinchompa.png]]
+|[[Carnivorous chinchompa|Red chinchompa]]
+|Even more volatile than its vegetarian counterpart.
+|}
+
+===Slayer skill guide===
+{|class="wikitable mw-collapsible"
+!ID number
+!Icon
+!Item name
+!Examine
+!Notes
+|-
+|3272
+|[[File:Cave kraken icon.png]]
+|[[Cave kraken]]
+|A Slayer monster.
+|
+|-
+|4133
+|[[File:Crawling Hand icon.png]]
+|[[Crawling Hand]]
+|A slayer monster.
+|
+|-
+|4134
+|[[File:Cave crawler icon.png]]
+|[[Cave crawler]]
+|A slayer monster.
+|
+|-
+|4135
+|[[File:Banshee icon.png]]
+|[[Banshee]]
+|A slayer monster.
+|
+|-
+|4136
+|[[File:Rockslug icon.png]]
+|[[Rockslug]]
+|A slayer monster.
+|
+|-
+|4137
+|[[File:Cockatrice icon.png]]
+|[[Cockatrice]]
+|A slayer monster.
+|
+|-
+|4138
+|[[File:Pyrefiend icon.png]]
+|[[Pyrefiend]]
+|A slayer monster.
+|
+|-
+|4139
+|[[File:Basilisk icon.png]]
+|[[Basilisk]]
+|A slayer monster.
+|
+|-
+|4140
+|[[File:Infernal Mage icon.png]]
+|[[Infernal Mage]]
+|A slayer monster.
+|
+|-
+|4141
+|[[File:Bloodveld icon.png]]
+|[[Bloodveld]]
+|A slayer monster.
+|
+|-
+|4142
+|[[File:Jelly icon.png]]
+|[[Jelly]]
+|A slayer monster.
+|
+|-
+|4143
+|[[File:Turoth icon.png]]
+|[[Turoth]]
+|A slayer monster.
+|
+|-
+|4144
+|[[File:Aberrant spectre icon.png]]
+|[[Aberrant spectre]]
+|A slayer monster.
+|
+|-
+|4145
+|[[File:Dust devil icon.png]]
+|[[Dust devil]]
+|A slayer monster.
+|
+|-
+|4146
+|[[File:Kurask icon.png]]
+|[[Kurask]]
+|A slayer monster.
+|
+|-
+|4147
+|[[File:Gargoyle icon.png]]
+|[[Gargoyle]]
+|A slayer monster.
+|
+|-
+|4148
+|[[File:Nechryael icon.png]]
+|[[Nechryael]]
+|A slayer monster.
+|
+|-
+|4149
+|[[File:Abyssal demon icon.png]]
+|[[Abyssal demon]]
+|A slayer monster.
+|
+|-
+|4150
+|[[File:Broad arrows (interface item).png]]
+|Broad arrows
+|Arrows with a wider than normal tip.
+|A non-stackable variant created so a quantity would not display in the skill guide.
+|-
+|4519
+|[[File:Wall beast icon.png]]
+|[[Wall beast|Swamp wallbeast]]
+|A slayer monster.
+|
+|-
+|4520
+|[[File:Cave slime icon.png]]
+|[[Cave slime|Swamp cave slime]]
+|A slayer monster.
+|
+|-
+|4521
+|[[File:Cave bug icon.png]]
+|[[Cave bug|Swamp cave bug]]
+|A slayer monster.
+|
+|-
+|5089
+|[[File:Sea snake icon.png]]
+|[[Sea snake]]
+|A slayer monster.
+|
+|-
+|5349
+|[[File:Smoke devil icon.png]]
+|[[Smoke devil]]
+|A slayer monster.
+|
+|-
+|6637
+|[[File:Dark beast icon.png]]
+|[[Dark beast]]
+|A slayer monster.
+|
+|-
+|6660
+|[[File:Fishing explosive (interface item).png]]
+|[[Fishing explosive]]
+|A vial that explodes in water.
+|
+|-
+|6661
+|[[File:Mogre icon.png]]
+|[[Mogre]]
+|A slayer monster.
+|
+|-
+|6708
+|[[File:Slayer gloves (interface item).png]]
+|Slayer gloves
+|Too thick for monsters to bite through.
+|Although presumably meant to appear in the skill guide, it is unused as the regular [[Slayer gloves]] appear instead.
+|-
+|6695
+|[[File:Desert Lizard icon.png]]
+|[[Desert Lizard]]
+|A slayer monster.
+|
+|-
+|6709
+|[[File:Fever spider icon.png]]
+|[[Fever spider]]
+|A slayer monster.
+|
+|-
+|6811
+|[[File:Skeletal Wyvern icon.png]]
+|[[Skeletal Wyvern]]
+|A slayer monster.
+|
+|-
+|7050
+|[[File:Harpie Bug Swarm icon.png]]
+|[[Harpie Bug Swarm|Swarm]]
+|A slayer monster.
+|
+|-
+|7160
+|[[File:Killerwatt icon.png]]
+|[[Killerwatt]]
+|A slayer monster
+|
+|-
+|7420
+|[[File:Mutated zygomite icon.png]]
+|[[Mutated zygomite]]
+|A slayer monster.
+|
+|-
+|8900
+|[[File:Cave horror icon.png]]
+|[[Cave horror]]
+|A slayer monster.
+|
+|-
+|9105
+|[[File:Suqah monster (interface item).png]]
+|[[Suqah|Suqah monster]]
+|A slayer monster.
+|Does not appear in the skill guide as [[Suqah]] have no slayer requirement.
+|-
+|10591
+|[[File:Terror dog icon.png]]
+|[[Terror dog]]
+|A slayer monster.
+|
+|-
+|10997
+|[[File:Molanisk icon.png]]
+|[[Molanisk]]
+|A Slayer monster.
+|
+|-
+|11047
+|[[File:Brine rat icon.png]]
+|[[Brine rat]]
+|Eww, a bald rat!
+|
+|-
+|21391
+|[[File:Brutal black dragon icon.png]]
+|[[Brutal black dragon]]
+|A Slayer monster.
+|
+|-
+|21507
+|[[File:Fossil Island wyverns icon.png]]
+|[[Wyvern|Fossil island wyvern]]
+|A slayer monster.
+|
+|-
+|21508
+|[[File:Ancient Wyvern icon.png]]
+|[[Ancient Wyvern|Fossil island wyvern]]
+|A slayer monster.
+|
+|-
+|23040
+|[[File:Wyrm icon.png]]
+|[[Wyrm]]
+|A slayer monster.
+|
+|-
+|23041
+|[[File:Drake icon.png]]
+|[[Drake]]
+|A slayer monster.
+|
+|-
+|23042
+|[[File:Hydra icon.png]]
+|[[Hydra]]
+|A slayer monster.
+|
+|-
+|23043
+|[[File:Sulphur Lizard icon.png]]
+|[[Sulphur Lizard]]
+|A slayer monster.
+|
+|-
+|24276
+|[[File:Basilisk Knight icon.png]]
+|[[Basilisk Knight]]
+|A slayer monster.
+|
+|-
+|24708
+|[[File:Vampyre icon.png]]
+|[[Vampyre]]
+|A slayer monster.
+|
+|-
+|30993
+|[[File:Juvenile custodian stalker icon.png]]
+|[[Juvenile custodian stalker]]
+|A slayer monster.
+|
+|-
+|30994
+|[[File:Mature custodian stalker icon.png]]
+|[[Mature custodian stalker]]
+|A slayer monster.
+|
+|-
+|30995
+|[[File:Elder custodian stalker icon.png]]
+|[[Elder custodian stalker]]
+|A slayer monster.
+|
+|}
+
+===Thieving skill guide===
+{|class="wikitable mw-collapsible"
+!ID number
+!Icon
+!Item name
+!Examine
+|-
+|3241
+|[[File:Thief Man.png]]
+|[[Man]]
+|One of Gielinor's many citizens.
+|-
+|3243
+|[[File:Thief Farmer.png]]
+|[[Farmer]]
+|He grows the crops.
+|-
+|3245
+|[[File:Thief Warrior.png]]
+|[[Warrior woman]]
+|Not very fashion conscious.
+|-
+|3247
+|[[File:Thief Rogue.png]]
+|[[Rogue]]
+|Rogueish.
+|-
+|3249
+|[[File:Thief Guard.png]]
+|[[Guard]]
+|He tries to keep order.
+|-
+|3251
+|[[File:Thief Knight.png]]
+|[[Knight of Ardougne|Knight of ardougne]]
+|A member of Ardougne's militia.
+|-
+|3253
+|[[File:Thief Watchman.png]]
+|[[Watchman]]
+|Watches stuff...but who watches him?
+|-
+|3255
+|[[File:Thief Paladin.png]]
+|[[Paladin]]
+|A holy warrior.
+|-
+|3257
+|[[File:Thief Gnome.png]]
+|[[Gnome]]
+|Looks like a gnome to me.
+|-
+|3259
+|[[File:Thief Hero.png]]
+|[[Hero]]
+|Heroic!
+|-
+|3686
+|[[File:Thief Fremennik.png]]
+|[[Fremennik citizen|Fremennik]]
+|One of Rellekka's many citizens.
+|-
+|4295
+|[[File:Thief Ham (Woman).png]]
+|[[H.A.M. Member|Female h.a.m.]]
+|She's a member of Human Against Monsters.
+|-
+|4297
+|[[File:Thief Ham (Man).png]]
+|[[H.A.M. Member|Male h.a.m.]]
+|He's a member of Human Against Monsters.
+|-
+|4625
+|[[File:Thief Desert bandit.png]]
+|[[Bandit (Bandit Camp)|Bandit]]
+|A tough-looking criminal.
+|-
+|5068
+|[[File:Thief Master farmer.png]]
+|[[Master Farmer|Master farmer]]
+|A master at Farming.
+|-
+|5171
+|[[File:Seeds (interface item).png]]
+|[[Seed stall|Seeds]]
+|Some seeds.
+|-
+|6105
+|[[File:Thief Elf.png]]
+|[[Elf]]
+|One of the elven folk.
+|-
+|6780
+|[[File:Thief Menaphite thug.png]]
+|[[Menaphite Thug|Menaphite thug]]
+|Mean-looking.
+|-
+|6781
+|[[File:Thief Pollnivnian bandit.png]]
+|[[Bandit (Pollnivneach)|Bandit]]
+|Nasty.
+|-
+|6782
+|[[File:Thief Pollnivnian bandit.png]]
+|[[Bandit (Pollnivneach)|Bandit]]
+|Nasty.
+|-
+|10852
+|[[File:Summer garden (Unobtainable Item).png]]
+|[[Summer garden]]
+|Part of the Sorceress's Garden minigame.
+|-
+|10853
+|[[File:Spring garden (Unobtainable Item).png]]
+|[[Spring garden]]
+|Part of the Sorceress's Garden minigame.
+|-
+|10854
+|[[File:Autumn garden (Unobtainable Item).png]]
+|[[Autumn garden]]
+|Part of the Sorceress's Garden minigame.
+|-
+|10855
+|[[File:Winter garden (Unobtainable Item).png]]
+|[[Winter garden]]
+|Part of the Sorceress's Garden minigame.
+|-
+|10998
+|[[File:Thief Cave goblin.png]]
+|[[Cave goblin (Dorgesh-Kaan)|Cave goblin]]
+|A citizen of Dorgesh-Kaan.
+|-
+|21278
+|[[File:Thief TzHaar-Hur.png]]
+|[[TzHaar-Hur|Tzhaar-hur]]
+|Looks like an expert craftsman of some kind.
+|-
+|24702
+|[[File:Vyre icon.png]]
+|[[Vyre (Thieving)|Vyre]]
+|Scary!
+|-
+|}
+
+===Other skill guides===
+{|class="wikitable mw-collapsible"
+!ID number
+!Icon
+!Item name
+!Examine
+!style="width:40%;"|Notes
+|-
+|4211
+|[[File:Elf crystal (interface item).png]]
+|Elf crystal
+|Elf crystal.
+|Previously appeared in the [[Agility]] and [[Defence]] skill guides.
+|-
+|5738
+|[[File:Woad leaf (interface item).png]]
+|Woad leaf
+|A slightly bluish leaf.
+|A non-stackable variant of [[Woad leaf]] that appears in the [[Farming]] skill guide, to prevent a quantity from being displayed.
+|-
+|6063
+|[[File:Spirit tree icon.png]]
+|[[Spirit tree]]
+|A Spirit Tree.
+|Appears in the [[Farming]] skill guide.
+|-
+|6514
+|[[File:Agility jump (interface item, 1).png]]
+|Agility jump
+|Ability to jump, swing or use monkey bars.
+|Appears in the [[Agility]] skill guide.
+|-
+|6515
+|[[File:Agility balance (interface item, 1).png]]
+|Agility balance
+|Ability to balance using the agility skill.
+|Appears in the [[Agility]] skill guide.
+|-
+|6516
+|[[File:Agility contortion (interface item, 1).png]]
+|Agility contortion
+|Ability to squeeze your body through small areas.
+|Appears in the [[Agility]] skill guide.
+|-
+|6517
+|[[File:Agility climb (interface item, 1).png]]
+|Agility climb
+|Ability to climb surfaces.
+|Appears in the [[Agility]] skill guide.
+|-
+|6518
+|[[File:Agility jump (interface item, 2).png]]
+|Agility jump
+|Ability to jump, swing or use monkey bars.
+|Appears in the [[Agility]] skill guide.
+|-
+|6519
+|[[File:Agility balance (interface item, 2).png]]
+|Agility balance
+|Ability to balance using the agility skill.
+|Appears in the [[Agility]] skill guide.
+|-
+|6520
+|[[File:Agility contortion (interface item, 2).png]]
+|Agility contortion
+|Ability to squeeze your body through small areas.
+|Appears in the [[Agility]] skill guide.
+|-
+|6521
+|[[File:Agility climb (interface item, 2).png]]
+|Agility climb
+|Ability to climb surfaces.
+|Appears in the [[Agility]] skill guide.
+|-
+|11793
+|[[File:Agility jump (interface item, 3).png]]
+|Agility jump
+|Ability to jump, swing or use monkey bars.
+|Appears in the [[Agility]] skill guide.
+|-
+|13578
+|[[File:Arceuus icon.png]]
+|Arceuus icon
+|''Unknown''
+|Appears in the [[Magic]] skill guide to represent the [[Arceuus spellbook]].
+|-
+|21511
+|[[File:Herbiboar icon.png]]
+|[[Herbiboar]]
+|Grows herbs and hides out in mushroom forests.
+|Appears in the [[Herblore]] skill guide.
+|}
+
+==Minigames==
+
+===Puzzle boxes===
+The sliding pieces and sliding buttons seen in puzzle boxes are actually items, but can only be seen in these interfaces. Since an update on 11 January 2018, they no longer have any name ingame.
+{|class="wikitable mw-collapsible mw-collapsed"
+!ID number
+!Icon
+!Item name
+!Examine
+!Notes
+|-
+|2749
+|[[File:Sliding piece (Castle, 1).png]]
+|[[Sliding piece (Castle)#1|Sliding piece]]
+|A piece of the puzzle
+|Castle puzzle box
+|-
+|2750
+|[[File:Sliding piece (Castle, 2).png]]
+|[[Sliding piece (Castle)#2|Sliding piece]]
+|A piece of the puzzle
+|Castle puzzle box
+|-
+|2751
+|[[File:Sliding piece (Castle, 3).png]]
+|[[Sliding piece (Castle)#3|Sliding piece]]
+|A piece of the puzzle
+|Castle puzzle box
+|-
+|2752
+|[[File:Sliding piece (Castle, 4).png]]
+|[[Sliding piece (Castle)#4|Sliding piece]]
+|A piece of the puzzle
+|Castle puzzle box
+|-
+|2753
+|[[File:Sliding piece (Castle, 5).png]]
+|[[Sliding piece (Castle)#5|Sliding piece]]
+|A piece of the puzzle
+|Castle puzzle box
+|-
+|2754
+|[[File:Sliding piece (Castle, 6).png]]
+|[[Sliding piece (Castle)#6|Sliding piece]]
+|A piece of the puzzle
+|Castle puzzle box
+|-
+|2755
+|[[File:Sliding piece (Castle, 7).png]]
+|[[Sliding piece (Castle)#7|Sliding piece]]
+|A piece of the puzzle
+|Castle puzzle box
+|-
+|2756
+|[[File:Sliding piece (Castle, 8).png]]
+|[[Sliding piece (Castle)#8|Sliding piece]]
+|A piece of the puzzle
+|Castle puzzle box
+|-
+|2757
+|[[File:Sliding piece (Castle, 9).png]]
+|[[Sliding piece (Castle)#9|Sliding piece]]
+|A piece of the puzzle
+|Castle puzzle box
+|-
+|2758
+|[[File:Sliding piece (Castle, 10).png]]
+|[[Sliding piece (Castle)#10|Sliding piece]]
+|A piece of the puzzle
+|Castle puzzle box
+|-
+|2759
+|[[File:Sliding piece (Castle, 11).png]]
+|[[Sliding piece (Castle)#11|Sliding piece]]
+|A piece of the puzzle
+|Castle puzzle box
+|-
+|2760
+|[[File:Sliding piece (Castle, 12).png]]
+|[[Sliding piece (Castle)#12|Sliding piece]]
+|A piece of the puzzle
+|Castle puzzle box
+|-
+|2761
+|[[File:Sliding piece (Castle, 13).png]]
+|[[Sliding piece (Castle)#13|Sliding piece]]
+|A piece of the puzzle
+|Castle puzzle box
+|-
+|2762
+|[[File:Sliding piece (Castle, 14).png]]
+|[[Sliding piece (Castle)#14|Sliding piece]]
+|A piece of the puzzle
+|Castle puzzle box
+|-
+|2763
+|[[File:Sliding piece (Castle, 15).png]]
+|[[Sliding piece (Castle)#15|Sliding piece]]
+|A piece of the puzzle
+|Castle puzzle box
+|-
+|2764
+|[[File:Sliding piece (Castle, 16).png]]
+|[[Sliding piece (Castle)#16|Sliding piece]]
+|A piece of the puzzle
+|Castle puzzle box
+|-
+|2765
+|[[File:Sliding piece (Castle, 17).png]]
+|[[Sliding piece (Castle)#17|Sliding piece]]
+|A piece of the puzzle
+|Castle puzzle box
+|-
+|2766
+|[[File:Sliding piece (Castle, 18).png]]
+|[[Sliding piece (Castle)#18|Sliding piece]]
+|A piece of the puzzle
+|Castle puzzle box
+|-
+|2767
+|[[File:Sliding piece (Castle, 19).png]]
+|[[Sliding piece (Castle)#19|Sliding piece]]
+|A piece of the puzzle
+|Castle puzzle box
+|-
+|2768
+|[[File:Sliding piece (Castle, 20).png]]
+|[[Sliding piece (Castle)#20|Sliding piece]]
+|A piece of the puzzle
+|Castle puzzle box
+|-
+|2769
+|[[File:Sliding piece (Castle, 21).png]]
+|[[Sliding piece (Castle)#21|Sliding piece]]
+|A piece of the puzzle
+|Castle puzzle box
+|-
+|2770
+|[[File:Sliding piece (Castle, 22).png]]
+|[[Sliding piece (Castle)#22|Sliding piece]]
+|A piece of the puzzle
+|Castle puzzle box
+|-
+|2771
+|[[File:Sliding piece (Castle, 23).png]]
+|[[Sliding piece (Castle)#23|Sliding piece]]
+|A piece of the puzzle
+|Castle puzzle box
+|-
+|2772
+|[[File:Sliding piece (Castle, 24).png]]
+|[[Sliding piece (Castle)#24|Sliding piece]]
+|A piece of the puzzle
+|Castle puzzle box
+|-
+|3619
+|[[File:Sliding piece (Tree, 1).png]]
+|[[Sliding piece (Tree)#1|Sliding piece]]
+|A piece of the puzzle
+|Tree puzzle box
+|-
+|3620
+|[[File:Sliding piece (Tree, 2).png]]
+|[[Sliding piece (Tree)#2|Sliding piece]]
+|A piece of the puzzle
+|Tree puzzle box
+|-
+|3621
+|[[File:Sliding piece (Tree, 3).png]]
+|[[Sliding piece (Tree)#3|Sliding piece]]
+|A piece of the puzzle
+|Tree puzzle box
+|-
+|3622
+|[[File:Sliding piece (Tree, 4).png]]
+|[[Sliding piece (Tree)#4|Sliding piece]]
+|A piece of the puzzle
+|Tree puzzle box
+|-
+|3623
+|[[File:Sliding piece (Tree, 5).png]]
+|[[Sliding piece (Tree)#5|Sliding piece]]
+|A piece of the puzzle
+|Tree puzzle box
+|-
+|3624
+|[[File:Sliding piece (Tree, 6).png]]
+|[[Sliding piece (Tree)#6|Sliding piece]]
+|A piece of the puzzle
+|Tree puzzle box
+|-
+|3625
+|[[File:Sliding piece (Tree, 7).png]]
+|[[Sliding piece (Tree)#7|Sliding piece]]
+|A piece of the puzzle
+|Tree puzzle box
+|-
+|3626
+|[[File:Sliding piece (Tree, 8).png]]
+|[[Sliding piece (Tree)#8|Sliding piece]]
+|A piece of the puzzle
+|Tree puzzle box
+|-
+|3627
+|[[File:Sliding piece (Tree, 9).png]]
+|[[Sliding piece (Tree)#9|Sliding piece]]
+|A piece of the puzzle
+|Tree puzzle box
+|-
+|3628
+|[[File:Sliding piece (Tree, 10).png]]
+|[[Sliding piece (Tree)#10|Sliding piece]]
+|A piece of the puzzle
+|Tree puzzle box
+|-
+|3629
+|[[File:Sliding piece (Tree, 11).png]]
+|[[Sliding piece (Tree)#11|Sliding piece]]
+|A piece of the puzzle
+|Tree puzzle box
+|-
+|3630
+|[[File:Sliding piece (Tree, 12).png]]
+|[[Sliding piece (Tree)#12|Sliding piece]]
+|A piece of the puzzle
+|Tree puzzle box
+|-
+|3631
+|[[File:Sliding piece (Tree, 13).png]]
+|[[Sliding piece (Tree)#13|Sliding piece]]
+|A piece of the puzzle
+|Tree puzzle box
+|-
+|3632
+|[[File:Sliding piece (Tree, 14).png]]
+|[[Sliding piece (Tree)#14|Sliding piece]]
+|A piece of the puzzle
+|Tree puzzle box
+|-
+|3633
+|[[File:Sliding piece (Tree, 15).png]]
+|[[Sliding piece (Tree)#15|Sliding piece]]
+|A piece of the puzzle
+|Tree puzzle box
+|-
+|3634
+|[[File:Sliding piece (Tree, 16).png]]
+|[[Sliding piece (Tree)#16|Sliding piece]]
+|A piece of the puzzle
+|Tree puzzle box
+|-
+|3635
+|[[File:Sliding piece (Tree, 17).png]]
+|[[Sliding piece (Tree)#17|Sliding piece]]
+|A piece of the puzzle
+|Tree puzzle box
+|-
+|3636
+|[[File:Sliding piece (Tree, 18).png]]
+|[[Sliding piece (Tree)#18|Sliding piece]]
+|A piece of the puzzle
+|Tree puzzle box
+|-
+|3637
+|[[File:Sliding piece (Tree, 19).png]]
+|[[Sliding piece (Tree)#19|Sliding piece]]
+|A piece of the puzzle
+|Tree puzzle box
+|-
+|3638
+|[[File:Sliding piece (Tree, 20).png]]
+|[[Sliding piece (Tree)#20|Sliding piece]]
+|A piece of the puzzle
+|Tree puzzle box
+|-
+|3639
+|[[File:Sliding piece (Tree, 21).png]]
+|[[Sliding piece (Tree)#21|Sliding piece]]
+|A piece of the puzzle
+|Tree puzzle box
+|-
+|3640
+|[[File:Sliding piece (Tree, 22).png]]
+|[[Sliding piece (Tree)#22|Sliding piece]]
+|A piece of the puzzle
+|Tree puzzle box
+|-
+|3641
+|[[File:Sliding piece (Tree, 23).png]]
+|[[Sliding piece (Tree)#23|Sliding piece]]
+|A piece of the puzzle
+|Tree puzzle box
+|-
+|3642
+|[[File:Sliding piece (Tree, 24).png]]
+|[[Sliding piece (Tree)#24|Sliding piece]]
+|A piece of the puzzle
+|Tree puzzle box
+|-
+|3643
+|[[File:Sliding piece (Troll, 1).png]]
+|[[Sliding piece (Troll)#1|Sliding piece]]
+|A piece of the puzzle
+|Troll puzzle box
+|-
+|3644
+|[[File:Sliding piece (Troll, 2).png]]
+|[[Sliding piece (Troll)#2|Sliding piece]]
+|A piece of the puzzle
+|Troll puzzle box
+|-
+|3645
+|[[File:Sliding piece (Troll, 3).png]]
+|[[Sliding piece (Troll)#3|Sliding piece]]
+|A piece of the puzzle
+|Troll puzzle box
+|-
+|3646
+|[[File:Sliding piece (Troll, 4).png]]
+|[[Sliding piece (Troll)#4|Sliding piece]]
+|A piece of the puzzle
+|Troll puzzle box
+|-
+|3647
+|[[File:Sliding piece (Troll, 5).png]]
+|[[Sliding piece (Troll)#5|Sliding piece]]
+|A piece of the puzzle
+|Troll puzzle box
+|-
+|3648
+|[[File:Sliding piece (Troll, 6).png]]
+|[[Sliding piece (Troll)#6|Sliding piece]]
+|A piece of the puzzle
+|Troll puzzle box
+|-
+|3649
+|[[File:Sliding piece (Troll, 7).png]]
+|[[Sliding piece (Troll)#7|Sliding piece]]
+|A piece of the puzzle
+|Troll puzzle box
+|-
+|3650
+|[[File:Sliding piece (Troll, 8).png]]
+|[[Sliding piece (Troll)#8|Sliding piece]]
+|A piece of the puzzle
+|Troll puzzle box
+|-
+|3651
+|[[File:Sliding piece (Troll, 9).png]]
+|[[Sliding piece (Troll)#9|Sliding piece]]
+|A piece of the puzzle
+|Troll puzzle box
+|-
+|3652
+|[[File:Sliding piece (Troll, 10).png]]
+|[[Sliding piece (Troll)#10|Sliding piece]]
+|A piece of the puzzle
+|Troll puzzle box
+|-
+|3653
+|[[File:Sliding piece (Troll, 11).png]]
+|[[Sliding piece (Troll)#11|Sliding piece]]
+|A piece of the puzzle
+|Troll puzzle box
+|-
+|3654
+|[[File:Sliding piece (Troll, 12).png]]
+|[[Sliding piece (Troll)#12|Sliding piece]]
+|A piece of the puzzle
+|Troll puzzle box
+|-
+|3655
+|[[File:Sliding piece (Troll, 13).png]]
+|[[Sliding piece (Troll)#13|Sliding piece]]
+|A piece of the puzzle
+|Troll puzzle box
+|-
+|3656
+|[[File:Sliding piece (Troll, 14).png]]
+|[[Sliding piece (Troll)#14|Sliding piece]]
+|A piece of the puzzle
+|Troll puzzle box
+|-
+|3657
+|[[File:Sliding piece (Troll, 15).png]]
+|[[Sliding piece (Troll)#15|Sliding piece]]
+|A piece of the puzzle
+|Troll puzzle box
+|-
+|3658
+|[[File:Sliding piece (Troll, 16).png]]
+|[[Sliding piece (Troll)#16|Sliding piece]]
+|A piece of the puzzle
+|Troll puzzle box
+|-
+|3659
+|[[File:Sliding piece (Troll, 17).png]]
+|[[Sliding piece (Troll)#17|Sliding piece]]
+|A piece of the puzzle
+|Troll puzzle box
+|-
+|3660
+|[[File:Sliding piece (Troll, 18).png]]
+|[[Sliding piece (Troll)#18|Sliding piece]]
+|A piece of the puzzle
+|Troll puzzle box
+|-
+|3661
+|[[File:Sliding piece (Troll, 19).png]]
+|[[Sliding piece (Troll)#19|Sliding piece]]
+|A piece of the puzzle
+|Troll puzzle box
+|-
+|3662
+|[[File:Sliding piece (Troll, 20).png]]
+|[[Sliding piece (Troll)#20|Sliding piece]]
+|A piece of the puzzle
+|Troll puzzle box
+|-
+|3663
+|[[File:Sliding piece (Troll, 21).png]]
+|[[Sliding piece (Troll)#21|Sliding piece]]
+|A piece of the puzzle
+|Troll puzzle box
+|-
+|3664
+|[[File:Sliding piece (Troll, 22).png]]
+|[[Sliding piece (Troll)#22|Sliding piece]]
+|A piece of the puzzle
+|Troll puzzle box
+|-
+|3665
+|[[File:Sliding piece (Troll, 23).png]]
+|[[Sliding piece (Troll)#23|Sliding piece]]
+|A piece of the puzzle
+|Troll puzzle box
+|-
+|3666
+|[[File:Sliding piece (Troll, 24).png]]
+|[[Sliding piece (Troll)#24|Sliding piece]]
+|A piece of the puzzle
+|Troll puzzle box
+|-
+|3904
+|[[File:Sliding button 1.png]]
+|[[Sliding button#1|Sliding button]]
+|It's a sliding button of some kind.
+|Reinitialisation panel
+|-
+|3906
+|[[File:Sliding button 2.png]]
+|[[Sliding button#2|Sliding button]]
+|It's a sliding button of some kind.
+|Reinitialisation panel
+|-
+|3908
+|[[File:Sliding button 3.png]]
+|[[Sliding button#3|Sliding button]]
+|It's a sliding button of some kind.
+|Reinitialisation panel
+|-
+|3910
+|[[File:Sliding button 4.png]]
+|[[Sliding button#4|Sliding button]]
+|It's a sliding button of some kind.
+|Reinitialisation panel
+|-
+|3912
+|[[File:Sliding button 5.png]]
+|[[Sliding button#5|Sliding button]]
+|It's a sliding button of some kind.
+|Reinitialisation panel
+|-
+|3914
+|[[File:Sliding button 6.png]]
+|[[Sliding button#6|Sliding button]]
+|It's a sliding button of some kind.
+|Reinitialisation panel
+|-
+|3916
+|[[File:Sliding button 7.png]]
+|[[Sliding button#7|Sliding button]]
+|It's a sliding button of some kind.
+|Reinitialisation panel
+|-
+|3918
+|[[File:Sliding button 8.png]]
+|[[Sliding button#8|Sliding button]]
+|It's a sliding button of some kind.
+|Reinitialisation panel
+|-
+|3920
+|[[File:Sliding button 9.png]]
+|[[Sliding button#9|Sliding button]]
+|It's a sliding button of some kind.
+|Reinitialisation panel
+|-
+|3922
+|[[File:Sliding button 10.png]]
+|[[Sliding button#10|Sliding button]]
+|It's a sliding button of some kind.
+|Reinitialisation panel
+|-
+|3924
+|[[File:Sliding button 11.png]]
+|[[Sliding button#11|Sliding button]]
+|It's a sliding button of some kind.
+|Reinitialisation panel
+|-
+|3926
+|[[File:Sliding button 12.png]]
+|[[Sliding button#12|Sliding button]]
+|It's a sliding button of some kind.
+|Reinitialisation panel
+|-
+|3928
+|[[File:Sliding button 13.png]]
+|[[Sliding button#13|Sliding button]]
+|It's a sliding button of some kind.
+|Reinitialisation panel
+|-
+|3930
+|[[File:Sliding button 14.png]]
+|[[Sliding button#14|Sliding button]]
+|It's a sliding button of some kind.
+|Reinitialisation panel
+|-
+|3932
+|[[File:Sliding button 15.png]]
+|[[Sliding button#15|Sliding button]]
+|It's a sliding button of some kind.
+|Reinitialisation panel
+|-
+|3934
+|[[File:Sliding button 16.png]]
+|[[Sliding button#16|Sliding button]]
+|It's a sliding button of some kind.
+|Reinitialisation panel
+|-
+|3936
+|[[File:Sliding button 17.png]]
+|[[Sliding button#17|Sliding button]]
+|It's a sliding button of some kind.
+|Reinitialisation panel
+|-
+|3938
+|[[File:Sliding button 18.png]]
+|[[Sliding button#18|Sliding button]]
+|It's a sliding button of some kind.
+|Reinitialisation panel
+|-
+|3940
+|[[File:Sliding button 19.png]]
+|[[Sliding button#19|Sliding button]]
+|It's a sliding button of some kind.
+|Reinitialisation panel
+|-
+|3942
+|[[File:Sliding button 20.png]]
+|[[Sliding button#20|Sliding button]]
+|It's a sliding button of some kind.
+|Reinitialisation panel
+|-
+|3944
+|[[File:Sliding button 21.png]]
+|[[Sliding button#21|Sliding button]]
+|It's a sliding button of some kind.
+|Reinitialisation panel
+|-
+|3946
+|[[File:Sliding button 22.png]]
+|[[Sliding button#22|Sliding button]]
+|It's a sliding button of some kind.
+|Reinitialisation panel
+|-
+|3948
+|[[File:Sliding button 23.png]]
+|[[Sliding button#23|Sliding button]]
+|It's a sliding button of some kind.
+|Reinitialisation panel
+|-
+|3950
+|[[File:Sliding button 24.png]]
+|[[Sliding button#24|Sliding button]]
+|It's a sliding button of some kind.
+|Reinitialisation panel
+|-
+|3952
+|[[File:Sliding button 1.png]]
+|[[Sliding button#1|Sliding button]]
+|It's a sliding button of some kind.
+|Spare controls
+|-
+|3954
+|[[File:Sliding button 2.png]]
+|[[Sliding button#2|Sliding button]]
+|It's a sliding button of some kind.
+|Spare controls
+|-
+|3956
+|[[File:Sliding button 3.png]]
+|[[Sliding button#3|Sliding button]]
+|It's a sliding button of some kind.
+|Spare controls
+|-
+|3958
+|[[File:Sliding button 4.png]]
+|[[Sliding button#4|Sliding button]]
+|It's a sliding button of some kind.
+|Spare controls
+|-
+|3960
+|[[File:Sliding button 5.png]]
+|[[Sliding button#5|Sliding button]]
+|It's a sliding button of some kind.
+|Spare controls
+|-
+|3962
+|[[File:Sliding button 6.png]]
+|[[Sliding button#6|Sliding button]]
+|It's a sliding button of some kind.
+|Spare controls
+|-
+|3964
+|[[File:Sliding button 7.png]]
+|[[Sliding button#7|Sliding button]]
+|It's a sliding button of some kind.
+|Spare controls
+|-
+|3966
+|[[File:Sliding button 8.png]]
+|[[Sliding button#8|Sliding button]]
+|It's a sliding button of some kind.
+|Spare controls
+|-
+|3968
+|[[File:Sliding button 9.png]]
+|[[Sliding button#9|Sliding button]]
+|It's a sliding button of some kind.
+|Spare controls
+|-
+|3970
+|[[File:Sliding button 10.png]]
+|[[Sliding button#10|Sliding button]]
+|It's a sliding button of some kind.
+|Spare controls
+|-
+|3972
+|[[File:Sliding button 11.png]]
+|[[Sliding button#11|Sliding button]]
+|It's a sliding button of some kind.
+|Spare controls
+|-
+|3974
+|[[File:Sliding button 12.png]]
+|[[Sliding button#12|Sliding button]]
+|It's a sliding button of some kind.
+|Spare controls
+|-
+|3976
+|[[File:Sliding button 13.png]]
+|[[Sliding button#13|Sliding button]]
+|It's a sliding button of some kind.
+|Spare controls
+|-
+|3978
+|[[File:Sliding button 14.png]]
+|[[Sliding button#14|Sliding button]]
+|It's a sliding button of some kind.
+|Spare controls
+|-
+|3980
+|[[File:Sliding button 15.png]]
+|[[Sliding button#15|Sliding button]]
+|It's a sliding button of some kind.
+|Spare controls
+|-
+|3982
+|[[File:Sliding button 16.png]]
+|[[Sliding button#16|Sliding button]]
+|It's a sliding button of some kind.
+|Spare controls
+|-
+|3984
+|[[File:Sliding button 17.png]]
+|[[Sliding button#17|Sliding button]]
+|It's a sliding button of some kind.
+|Spare controls
+|-
+|3986
+|[[File:Sliding button 18.png]]
+|[[Sliding button#18|Sliding button]]
+|It's a sliding button of some kind.
+|Spare controls
+|-
+|3988
+|[[File:Sliding button 19.png]]
+|[[Sliding button#19|Sliding button]]
+|It's a sliding button of some kind.
+|Spare controls
+|-
+|3990
+|[[File:Sliding button 20.png]]
+|[[Sliding button#20|Sliding button]]
+|It's a sliding button of some kind.
+|Spare controls
+|-
+|3992
+|[[File:Sliding button 21.png]]
+|[[Sliding button#21|Sliding button]]
+|It's a sliding button of some kind.
+|Spare controls
+|-
+|3994
+|[[File:Sliding button 22.png]]
+|[[Sliding button#22|Sliding button]]
+|It's a sliding button of some kind.
+|Spare controls
+|-
+|3996
+|[[File:Sliding button 23.png]]
+|[[Sliding button#23|Sliding button]]
+|It's a sliding button of some kind.
+|Spare controls
+|-
+|3998
+|[[File:Sliding button 24.png]]
+|[[Sliding button#24|Sliding button]]
+|It's a sliding button of some kind.
+|Spare controls
+|-
+|20283
+|[[File:Sliding piece (Zulrah, 1).png]]
+|[[Sliding piece (Zulrah)#1|Sliding piece]]
+|A piece of the puzzle
+|Zulrah puzzle box
+|-
+|20284
+|[[File:Sliding piece (Zulrah, 2).png]]
+|[[Sliding piece (Zulrah)#2|Sliding piece]]
+|A piece of the puzzle
+|Zulrah puzzle box
+|-
+|20285
+|[[File:Sliding piece (Zulrah, 3).png]]
+|[[Sliding piece (Zulrah)#3|Sliding piece]]
+|A piece of the puzzle
+|Zulrah puzzle box
+|-
+|20286
+|[[File:Sliding piece (Zulrah, 4).png]]
+|[[Sliding piece (Zulrah)#4|Sliding piece]]
+|A piece of the puzzle
+|Zulrah puzzle box
+|-
+|20287
+|[[File:Sliding piece (Zulrah, 5).png]]
+|[[Sliding piece (Zulrah)#5|Sliding piece]]
+|A piece of the puzzle
+|Zulrah puzzle box
+|-
+|20288
+|[[File:Sliding piece (Zulrah, 6).png]]
+|[[Sliding piece (Zulrah)#6|Sliding piece]]
+|A piece of the puzzle
+|Zulrah puzzle box
+|-
+|20289
+|[[File:Sliding piece (Zulrah, 7).png]]
+|[[Sliding piece (Zulrah)#7|Sliding piece]]
+|A piece of the puzzle
+|Zulrah puzzle box
+|-
+|20290
+|[[File:Sliding piece (Zulrah, 8).png]]
+|[[Sliding piece (Zulrah)#8|Sliding piece]]
+|A piece of the puzzle
+|Zulrah puzzle box
+|-
+|20291
+|[[File:Sliding piece (Zulrah, 9).png]]
+|[[Sliding piece (Zulrah)#9|Sliding piece]]
+|A piece of the puzzle
+|Zulrah puzzle box
+|-
+|20292
+|[[File:Sliding piece (Zulrah, 10).png]]
+|[[Sliding piece (Zulrah)#10|Sliding piece]]
+|A piece of the puzzle
+|Zulrah puzzle box
+|-
+|20293
+|[[File:Sliding piece (Zulrah, 11).png]]
+|[[Sliding piece (Zulrah)#11|Sliding piece]]
+|A piece of the puzzle
+|Zulrah puzzle box
+|-
+|20294
+|[[File:Sliding piece (Zulrah, 12).png]]
+|[[Sliding piece (Zulrah)#12|Sliding piece]]
+|A piece of the puzzle
+|Zulrah puzzle box
+|-
+|20295
+|[[File:Sliding piece (Zulrah, 13).png]]
+|[[Sliding piece (Zulrah)#13|Sliding piece]]
+|A piece of the puzzle
+|Zulrah puzzle box
+|-
+|20296
+|[[File:Sliding piece (Zulrah, 14).png]]
+|[[Sliding piece (Zulrah)#14|Sliding piece]]
+|A piece of the puzzle
+|Zulrah puzzle box
+|-
+|20297
+|[[File:Sliding piece (Zulrah, 15).png]]
+|[[Sliding piece (Zulrah)#15|Sliding piece]]
+|A piece of the puzzle
+|Zulrah puzzle box
+|-
+|20298
+|[[File:Sliding piece (Zulrah, 16).png]]
+|[[Sliding piece (Zulrah)#16|Sliding piece]]
+|A piece of the puzzle
+|Zulrah puzzle box
+|-
+|20299
+|[[File:Sliding piece (Zulrah, 17).png]]
+|[[Sliding piece (Zulrah)#17|Sliding piece]]
+|A piece of the puzzle
+|Zulrah puzzle box
+|-
+|20300
+|[[File:Sliding piece (Zulrah, 18).png]]
+|[[Sliding piece (Zulrah)#18|Sliding piece]]
+|A piece of the puzzle
+|Zulrah puzzle box
+|-
+|20301
+|[[File:Sliding piece (Zulrah, 19).png]]
+|[[Sliding piece (Zulrah)#19|Sliding piece]]
+|A piece of the puzzle
+|Zulrah puzzle box
+|-
+|20302
+|[[File:Sliding piece (Zulrah, 20).png]]
+|[[Sliding piece (Zulrah)#20|Sliding piece]]
+|A piece of the puzzle
+|Zulrah puzzle box
+|-
+|20303
+|[[File:Sliding piece (Zulrah, 21).png]]
+|[[Sliding piece (Zulrah)#21|Sliding piece]]
+|A piece of the puzzle
+|Zulrah puzzle box
+|-
+|20304
+|[[File:Sliding piece (Zulrah, 22).png]]
+|[[Sliding piece (Zulrah)#22|Sliding piece]]
+|A piece of the puzzle
+|Zulrah puzzle box
+|-
+|20305
+|[[File:Sliding piece (Zulrah, 23).png]]
+|[[Sliding piece (Zulrah)#23|Sliding piece]]
+|A piece of the puzzle
+|Zulrah puzzle box
+|-
+|20306
+|[[File:Sliding piece (Zulrah, 24).png]]
+|[[Sliding piece (Zulrah)#24|Sliding piece]]
+|A piece of the puzzle
+|Zulrah puzzle box
+|-
+|20307
+|[[File:Sliding piece (Cerberus, 1).png]]
+|[[Sliding piece (Cerberus)#1|Sliding piece]]
+|A piece of the puzzle
+|Cerberus puzzle box
+|-
+|20308
+|[[File:Sliding piece (Cerberus, 2).png]]
+|[[Sliding piece (Cerberus)#2|Sliding piece]]
+|A piece of the puzzle
+|Cerberus puzzle box
+|-
+|20309
+|[[File:Sliding piece (Cerberus, 3).png]]
+|[[Sliding piece (Cerberus)#3|Sliding piece]]
+|A piece of the puzzle
+|Cerberus puzzle box
+|-
+|20310
+|[[File:Sliding piece (Cerberus, 4).png]]
+|[[Sliding piece (Cerberus)#4|Sliding piece]]
+|A piece of the puzzle
+|Cerberus puzzle box
+|-
+|20311
+|[[File:Sliding piece (Cerberus, 5).png]]
+|[[Sliding piece (Cerberus)#5|Sliding piece]]
+|A piece of the puzzle
+|Cerberus puzzle box
+|-
+|20312
+|[[File:Sliding piece (Cerberus, 6).png]]
+|[[Sliding piece (Cerberus)#6|Sliding piece]]
+|A piece of the puzzle
+|Cerberus puzzle box
+|-
+|20313
+|[[File:Sliding piece (Cerberus, 7).png]]
+|[[Sliding piece (Cerberus)#7|Sliding piece]]
+|A piece of the puzzle
+|Cerberus puzzle box
+|-
+|20314
+|[[File:Sliding piece (Cerberus, 8).png]]
+|[[Sliding piece (Cerberus)#8|Sliding piece]]
+|A piece of the puzzle
+|Cerberus puzzle box
+|-
+|20315
+|[[File:Sliding piece (Cerberus, 9).png]]
+|[[Sliding piece (Cerberus)#9|Sliding piece]]
+|A piece of the puzzle
+|Cerberus puzzle box
+|-
+|20316
+|[[File:Sliding piece (Cerberus, 10).png]]
+|[[Sliding piece (Cerberus)#10|Sliding piece]]
+|A piece of the puzzle
+|Cerberus puzzle box
+|-
+|20317
+|[[File:Sliding piece (Cerberus, 11).png]]
+|[[Sliding piece (Cerberus)#11|Sliding piece]]
+|A piece of the puzzle
+|Cerberus puzzle box
+|-
+|20318
+|[[File:Sliding piece (Cerberus, 12).png]]
+|[[Sliding piece (Cerberus)#12|Sliding piece]]
+|A piece of the puzzle
+|Cerberus puzzle box
+|-
+|20319
+|[[File:Sliding piece (Cerberus, 13).png]]
+|[[Sliding piece (Cerberus)#13|Sliding piece]]
+|A piece of the puzzle
+|Cerberus puzzle box
+|-
+|20320
+|[[File:Sliding piece (Cerberus, 14).png]]
+|[[Sliding piece (Cerberus)#14|Sliding piece]]
+|A piece of the puzzle
+|Cerberus puzzle box
+|-
+|20321
+|[[File:Sliding piece (Cerberus, 15).png]]
+|[[Sliding piece (Cerberus)#15|Sliding piece]]
+|A piece of the puzzle
+|Cerberus puzzle box
+|-
+|20322
+|[[File:Sliding piece (Cerberus, 16).png]]
+|[[Sliding piece (Cerberus)#16|Sliding piece]]
+|A piece of the puzzle
+|Cerberus puzzle box
+|-
+|20323
+|[[File:Sliding piece (Cerberus, 17).png]]
+|[[Sliding piece (Cerberus)#17|Sliding piece]]
+|A piece of the puzzle
+|Cerberus puzzle box
+|-
+|20324
+|[[File:Sliding piece (Cerberus, 18).png]]
+|[[Sliding piece (Cerberus)#18|Sliding piece]]
+|A piece of the puzzle
+|Cerberus puzzle box
+|-
+|20325
+|[[File:Sliding piece (Cerberus, 19).png]]
+|[[Sliding piece (Cerberus)#19|Sliding piece]]
+|A piece of the puzzle
+|Cerberus puzzle box
+|-
+|20326
+|[[File:Sliding piece (Cerberus, 20).png]]
+|[[Sliding piece (Cerberus)#20|Sliding piece]]
+|A piece of the puzzle
+|Cerberus puzzle box
+|-
+|20327
+|[[File:Sliding piece (Cerberus, 21).png]]
+|[[Sliding piece (Cerberus)#21|Sliding piece]]
+|A piece of the puzzle
+|Cerberus puzzle box
+|-
+|20328
+|[[File:Sliding piece (Cerberus, 22).png]]
+|[[Sliding piece (Cerberus)#22|Sliding piece]]
+|A piece of the puzzle
+|Cerberus puzzle box
+|-
+|20329
+|[[File:Sliding piece (Cerberus, 23).png]]
+|[[Sliding piece (Cerberus)#23|Sliding piece]]
+|A piece of the puzzle
+|Cerberus puzzle box
+|-
+|20330
+|[[File:Sliding piece (Cerberus, 24).png]]
+|[[Sliding piece (Cerberus)#24|Sliding piece]]
+|A piece of the puzzle
+|Cerberus puzzle box
+|-
+|20331
+|[[File:Sliding piece (Gnome child, 1).png]]
+|[[Sliding piece (Gnome child)#1|Sliding piece]]
+|A piece of the puzzle
+|Gnome child puzzle box
+|-
+|20332
+|[[File:Sliding piece (Gnome child, 2).png]]
+|[[Sliding piece (Gnome child)#2|Sliding piece]]
+|A piece of the puzzle
+|Gnome child puzzle box
+|-
+|20333
+|[[File:Sliding piece (Gnome child, 3).png]]
+|[[Sliding piece (Gnome child)#3|Sliding piece]]
+|A piece of the puzzle
+|Gnome child puzzle box
+|-
+|20334
+|[[File:Sliding piece (Gnome child, 4).png]]
+|[[Sliding piece (Gnome child)#4|Sliding piece]]
+|A piece of the puzzle
+|Gnome child puzzle box
+|-
+|20335
+|[[File:Sliding piece (Gnome child, 5).png]]
+|[[Sliding piece (Gnome child)#5|Sliding piece]]
+|A piece of the puzzle
+|Gnome child puzzle box
+|-
+|20336
+|[[File:Sliding piece (Gnome child, 6).png]]
+|[[Sliding piece (Gnome child)#6|Sliding piece]]
+|A piece of the puzzle
+|Gnome child puzzle box
+|-
+|20337
+|[[File:Sliding piece (Gnome child, 7).png]]
+|[[Sliding piece (Gnome child)#7|Sliding piece]]
+|A piece of the puzzle
+|Gnome child puzzle box
+|-
+|20338
+|[[File:Sliding piece (Gnome child, 8).png]]
+|[[Sliding piece (Gnome child)#8|Sliding piece]]
+|A piece of the puzzle
+|Gnome child puzzle box
+|-
+|20339
+|[[File:Sliding piece (Gnome child, 9).png]]
+|[[Sliding piece (Gnome child)#9|Sliding piece]]
+|A piece of the puzzle
+|Gnome child puzzle box
+|-
+|20340
+|[[File:Sliding piece (Gnome child, 10).png]]
+|[[Sliding piece (Gnome child)#10|Sliding piece]]
+|A piece of the puzzle
+|Gnome child puzzle box
+|-
+|20341
+|[[File:Sliding piece (Gnome child, 11).png]]
+|[[Sliding piece (Gnome child)#11|Sliding piece]]
+|A piece of the puzzle
+|Gnome child puzzle box
+|-
+|20342
+|[[File:Sliding piece (Gnome child, 12).png]]
+|[[Sliding piece (Gnome child)#12|Sliding piece]]
+|A piece of the puzzle
+|Gnome child puzzle box
+|-
+|20343
+|[[File:Sliding piece (Gnome child, 13).png]]
+|[[Sliding piece (Gnome child)#13|Sliding piece]]
+|A piece of the puzzle
+|Gnome child puzzle box
+|-
+|20344
+|[[File:Sliding piece (Gnome child, 14).png]]
+|[[Sliding piece (Gnome child)#14|Sliding piece]]
+|A piece of the puzzle
+|Gnome child puzzle box
+|-
+|20345
+|[[File:Sliding piece (Gnome child, 15).png]]
+|[[Sliding piece (Gnome child)#15|Sliding piece]]
+|A piece of the puzzle
+|Gnome child puzzle box
+|-
+|20346
+|[[File:Sliding piece (Gnome child, 16).png]]
+|[[Sliding piece (Gnome child)#16|Sliding piece]]
+|A piece of the puzzle
+|Gnome child puzzle box
+|-
+|20347
+|[[File:Sliding piece (Gnome child, 17).png]]
+|[[Sliding piece (Gnome child)#17|Sliding piece]]
+|A piece of the puzzle
+|Gnome child puzzle box
+|-
+|20348
+|[[File:Sliding piece (Gnome child, 18).png]]
+|[[Sliding piece (Gnome child)#18|Sliding piece]]
+|A piece of the puzzle
+|Gnome child puzzle box
+|-
+|20349
+|[[File:Sliding piece (Gnome child, 19).png]]
+|[[Sliding piece (Gnome child)#19|Sliding piece]]
+|A piece of the puzzle
+|Gnome child puzzle box
+|-
+|20350
+|[[File:Sliding piece (Gnome child, 20).png]]
+|[[Sliding piece (Gnome child)#20|Sliding piece]]
+|A piece of the puzzle
+|Gnome child puzzle box
+|-
+|20351
+|[[File:Sliding piece (Gnome child, 21).png]]
+|[[Sliding piece (Gnome child)#21|Sliding piece]]
+|A piece of the puzzle
+|Gnome child puzzle box
+|-
+|20352
+|[[File:Sliding piece (Gnome child, 22).png]]
+|[[Sliding piece (Gnome child)#22|Sliding piece]]
+|A piece of the puzzle
+|Gnome child puzzle box
+|-
+|20353
+|[[File:Sliding piece (Gnome child, 23).png]]
+|[[Sliding piece (Gnome child)#23|Sliding piece]]
+|A piece of the puzzle
+|Gnome child puzzle box
+|-
+|20354
+|[[File:Sliding piece (Gnome child, 24).png]]
+|[[Sliding piece (Gnome child)#24|Sliding piece]]
+|A piece of the puzzle
+|Gnome child puzzle box
+|-
+|23418
+|[[File:Sliding piece (Theatre of Blood, 1).png]]
+|[[Sliding piece (Theatre of Blood)#1|Sliding piece]]
+|A piece of the puzzle
+|Theatre of Blood puzzle box
+|-
+|23419
+|[[File:Sliding piece (Theatre of Blood, 2).png]]
+|[[Sliding piece (Theatre of Blood)#2|Sliding piece]]
+|A piece of the puzzle
+|Theatre of Blood puzzle box
+|-
+|23420
+|[[File:Sliding piece (Theatre of Blood, 3).png]]
+|[[Sliding piece (Theatre of Blood)#3|Sliding piece]]
+|A piece of the puzzle
+|Theatre of Blood puzzle box
+|-
+|23421
+|[[File:Sliding piece (Theatre of Blood, 4).png]]
+|[[Sliding piece (Theatre of Blood)#4|Sliding piece]]
+|A piece of the puzzle
+|Theatre of Blood puzzle box
+|-
+|23422
+|[[File:Sliding piece (Theatre of Blood, 5).png]]
+|[[Sliding piece (Theatre of Blood)#5|Sliding piece]]
+|A piece of the puzzle
+|Theatre of Blood puzzle box
+|-
+|23423
+|[[File:Sliding piece (Theatre of Blood, 6).png]]
+|[[Sliding piece (Theatre of Blood)#6|Sliding piece]]
+|A piece of the puzzle
+|Theatre of Blood puzzle box
+|-
+|23424
+|[[File:Sliding piece (Theatre of Blood, 7).png]]
+|[[Sliding piece (Theatre of Blood)#7|Sliding piece]]
+|A piece of the puzzle
+|Theatre of Blood puzzle box
+|-
+|23425
+|[[File:Sliding piece (Theatre of Blood, 8).png]]
+|[[Sliding piece (Theatre of Blood)#8|Sliding piece]]
+|A piece of the puzzle
+|Theatre of Blood puzzle box
+|-
+|23426
+|[[File:Sliding piece (Theatre of Blood, 9).png]]
+|[[Sliding piece (Theatre of Blood)#9|Sliding piece]]
+|A piece of the puzzle
+|Theatre of Blood puzzle box
+|-
+|23427
+|[[File:Sliding piece (Theatre of Blood, 10).png]]
+|[[Sliding piece (Theatre of Blood)#10|Sliding piece]]
+|A piece of the puzzle
+|Theatre of Blood puzzle box
+|-
+|23428
+|[[File:Sliding piece (Theatre of Blood, 11).png]]
+|[[Sliding piece (Theatre of Blood)#11|Sliding piece]]
+|A piece of the puzzle
+|Theatre of Blood puzzle box
+|-
+|23429
+|[[File:Sliding piece (Theatre of Blood, 12).png]]
+|[[Sliding piece (Theatre of Blood)#12|Sliding piece]]
+|A piece of the puzzle
+|Theatre of Blood puzzle box
+|-
+|23430
+|[[File:Sliding piece (Theatre of Blood, 13).png]]
+|[[Sliding piece (Theatre of Blood)#13|Sliding piece]]
+|A piece of the puzzle
+|Theatre of Blood puzzle box
+|-
+|23431
+|[[File:Sliding piece (Theatre of Blood, 14).png]]
+|[[Sliding piece (Theatre of Blood)#14|Sliding piece]]
+|A piece of the puzzle
+|Theatre of Blood puzzle box
+|-
+|23432
+|[[File:Sliding piece (Theatre of Blood, 15).png]]
+|[[Sliding piece (Theatre of Blood)#15|Sliding piece]]
+|A piece of the puzzle
+|Theatre of Blood puzzle box
+|-
+|23433
+|[[File:Sliding piece (Theatre of Blood, 16).png]]
+|[[Sliding piece (Theatre of Blood)#16|Sliding piece]]
+|A piece of the puzzle
+|Theatre of Blood puzzle box
+|-
+|23434
+|[[File:Sliding piece (Theatre of Blood, 17).png]]
+|[[Sliding piece (Theatre of Blood)#17|Sliding piece]]
+|A piece of the puzzle
+|Theatre of Blood puzzle box
+|-
+|23435
+|[[File:Sliding piece (Theatre of Blood, 18).png]]
+|[[Sliding piece (Theatre of Blood)#18|Sliding piece]]
+|A piece of the puzzle
+|Theatre of Blood puzzle box
+|-
+|23436
+|[[File:Sliding piece (Theatre of Blood, 19).png]]
+|[[Sliding piece (Theatre of Blood)#19|Sliding piece]]
+|A piece of the puzzle
+|Theatre of Blood puzzle box
+|-
+|23437
+|[[File:Sliding piece (Theatre of Blood, 20).png]]
+|[[Sliding piece (Theatre of Blood)#20|Sliding piece]]
+|A piece of the puzzle
+|Theatre of Blood puzzle box
+|-
+|23438
+|[[File:Sliding piece (Theatre of Blood, 21).png]]
+|[[Sliding piece (Theatre of Blood)#21|Sliding piece]]
+|A piece of the puzzle
+|Theatre of Blood puzzle box
+|-
+|23439
+|[[File:Sliding piece (Theatre of Blood, 22).png]]
+|[[Sliding piece (Theatre of Blood)#22|Sliding piece]]
+|A piece of the puzzle
+|Theatre of Blood puzzle box
+|-
+|23440
+|[[File:Sliding piece (Theatre of Blood, 23).png]]
+|[[Sliding piece (Theatre of Blood)#23|Sliding piece]]
+|A piece of the puzzle
+|Theatre of Blood puzzle box
+|-
+|23441
+|[[File:Sliding piece (Theatre of Blood, 24).png]]
+|[[Sliding piece (Theatre of Blood)#24|Sliding piece]]
+|A piece of the puzzle
+|Theatre of Blood puzzle box
+|}
+
+===Games===
+These can all be seen in the interfaces for the various games at the [[Burthorpe Games Room]] and the [[Games Zone]].
+{|class="wikitable mw-collapsible"
+!ID number
+!Icon
+!Item name
+!Examine
+!Notes
+|-
+|3869
+|[[File:Board game piece (Fire, red).png]]
+|[[Board game piece#Fire red|Board game piece]]
+|A piece used in board games. 
+|Used to represent kings in [[Draughts]], and winning pieces in [[Runelink]].
+|-
+|3870
+|[[File:Board game piece (Water, red).png]]
+|[[Board game piece#Water red|Board game piece]]
+|A piece used in board games. 
+|Used to represent kings in [[Draughts]], and winning pieces in [[Runelink]].
+|-
+|3871
+|[[File:Board game piece (Earth, red).png]]
+|[[Board game piece#Earth red|Board game piece]]
+|A piece used in board games. 
+|Used to represent kings in [[Draughts]], and winning pieces in [[Runelink]].
+|-
+|3872
+|[[File:Board game piece (Air, red).png]]
+|[[Board game piece#Air red|Board game piece]]
+|A piece used in board games. 
+|Used to represent kings in [[Draughts]], and winning pieces in [[Runelink]].
+|-
+|3873
+|[[File:Board game piece (Mind, red).png]]
+|[[Board game piece#Mind red|Board game piece]]
+|A piece used in board games. 
+|Used to represent kings in [[Draughts]], and winning pieces in [[Runelink]].
+|-
+|3874
+|[[File:Board game piece (Body, red).png]]
+|[[Board game piece#Body red|Board game piece]]
+|A piece used in board games. 
+|Used to represent kings in [[Draughts]], and winning pieces in [[Runelink]].
+|-
+|3875
+|[[File:Board game piece (Nature, red).png]]
+|[[Board game piece#Nature red|Board game piece]]
+|A piece used in board games. 
+|Used to represent kings in [[Draughts]], and winning pieces in [[Runelink]].
+|-
+|3876
+|[[File:Board game piece (Chaos, red).png]]
+|[[Board game piece#Chaos red|Board game piece]]
+|A piece used in board games. 
+|Used to represent kings in [[Draughts]], and winning pieces in [[Runelink]].
+|-
+|3877
+|[[File:Board game piece (Law, red).png]]
+|[[Board game piece#Law red|Board game piece]]
+|A piece used in board games. 
+|Used to represent kings in [[Draughts]], and winning pieces in [[Runelink]].
+|-
+|3878
+|[[File:Board game piece (Cosmic, red).png]]
+|[[Board game piece#Cosmic red|Board game piece]]
+|A piece used in board games. 
+|Used to represent kings in [[Draughts]], and winning pieces in [[Runelink]].
+|-
+|3879
+|[[File:Board game piece (Blood, red).png]]
+|[[Board game piece#Blood red|Board game piece]]
+|A piece used in board games. 
+|Used to represent kings in [[Draughts]], and winning pieces in [[Runelink]].
+|-
+|3880
+|[[File:Board game piece (Soul, red).png]]
+|[[Board game piece#Soul red|Board game piece]]
+|A piece used in board games. 
+|Used to represent kings in [[Draughts]], and winning pieces in [[Runelink]].
+|-
+|3881
+|[[File:Board game piece (Fire).png]]
+|[[Board game piece#Fire 1|Board game piece]]
+|A piece used in board games. 
+|Used during [[Runelink]] and [[Draughts]].
+|-
+|3882
+|[[File:Board game piece (Water).png]]
+|[[Board game piece#Water 1|Board game piece]]
+|A piece used in board games. 
+|Used during [[Runelink]] and [[Draughts]].
+|-
+|3883
+|[[File:Board game piece (Earth).png]]
+|[[Board game piece#Earth 1|Board game piece]]
+|A piece used in board games. 
+|Used during [[Runelink]] and [[Draughts]].
+|-
+|3884
+|[[File:Board game piece (Air).png]]
+|[[Board game piece#Air 1|Board game piece]]
+|A piece used in board games. 
+|Used during [[Runelink]] and [[Draughts]].
+|-
+|3885
+|[[File:Board game piece (Mind).png]]
+|[[Board game piece#Mind 1|Board game piece]]
+|A piece used in board games. 
+|Used during [[Runelink]] and [[Draughts]].
+|-
+|3886
+|[[File:Board game piece (Body).png]]
+|[[Board game piece#Body 1|Board game piece]]
+|A piece used in board games. 
+|Used during [[Runelink]] and [[Draughts]].
+|-
+|3887
+|[[File:Board game piece (Nature).png]]
+|[[Board game piece#Nature 1|Board game piece]]
+|A piece used in board games. 
+|Used during [[Runelink]] and [[Draughts]].
+|-
+|3888
+|[[File:Board game piece (Chaos).png]]
+|[[Board game piece#Chaos 1|Board game piece]]
+|A piece used in board games. 
+|Used during [[Runelink]] and [[Draughts]].
+|-
+|3889
+|[[File:Board game piece (Law).png]]
+|[[Board game piece#Law 1|Board game piece]]
+|A piece used in board games. 
+|Used during [[Runelink]] and [[Draughts]].
+|-
+|3890
+|[[File:Board game piece (Cosmic).png]]
+|[[Board game piece#Cosmic 1|Board game piece]]
+|A piece used in board games. 
+|Used during [[Runelink]] and [[Draughts]].
+|-
+|3891
+|[[File:Board game piece (Blood).png]]
+|[[Board game piece#Blood 1|Board game piece]]
+|A piece used in board games. 
+|Used during [[Runelink]] and [[Draughts]].
+|-
+|3892
+|[[File:Board game piece (Soul).png]]
+|[[Board game piece#Soul 1|Board game piece]]
+|A piece used in board games. 
+|Used during [[Runelink]] and [[Draughts]].
+|-
+|7096
+|[[File:Board game piece (Fire).png]]
+|[[Board game piece#Fire 2|Board game piece]]
+|A piece used in board games. 
+|Used during [[Runeversi]] and [[Runesquares]].
+|-
+|7097
+|[[File:Board game piece (Water).png]]
+|[[Board game piece#Water 2|Board game piece]]
+|A piece used in board games. 
+|Used during [[Runeversi]] and [[Runesquares]].
+|-
+|7098
+|[[File:Board game piece (Earth).png]]
+|[[Board game piece#Earth 2|Board game piece]]
+|A piece used in board games. 
+|Used during [[Runeversi]] and [[Runesquares]].
+|-
+|7099
+|[[File:Board game piece (Air).png]]
+|[[Board game piece#Air 2|Board game piece]]
+|A piece used in board games. 
+|Used during [[Runeversi]] and [[Runesquares]].
+|-
+|7100
+|[[File:Board game piece (Mind).png]]
+|[[Board game piece#Mind 2|Board game piece]]
+|A piece used in board games. 
+|Used during [[Runeversi]] and [[Runesquares]].
+|-
+|7101
+|[[File:Board game piece (Body).png]]
+|[[Board game piece#Body 2|Board game piece]]
+|A piece used in board games. 
+|Used during [[Runeversi]] and [[Runesquares]].
+|-
+|7102
+|[[File:Board game piece (Nature).png]]
+|[[Board game piece#Nature 2|Board game piece]]
+|A piece used in board games. 
+|Used during [[Runeversi]] and [[Runesquares]].
+|-
+|7103
+|[[File:Board game piece (Chaos).png]]
+|[[Board game piece#Chaos 2|Board game piece]]
+|A piece used in board games. 
+|Used during [[Runeversi]] and [[Runesquares]].
+|-
+|7104
+|[[File:Board game piece (Law).png]]
+|[[Board game piece#Law 2|Board game piece]]
+|A piece used in board games. 
+|Used during [[Runeversi]] and [[Runesquares]].
+|-
+|7105
+|[[File:Board game piece (Cosmic).png]]
+|[[Board game piece#Cosmic 2|Board game piece]]
+|A piece used in board games. 
+|Used during [[Runeversi]] and [[Runesquares]].
+|-
+|7106
+|[[File:Board game piece (Blood).png]]
+|[[Board game piece#Blood 2|Board game piece]]
+|A piece used in board games. 
+|Used during [[Runeversi]] and [[Runesquares]].
+|-
+|7107
+|[[File:Board game piece (Soul).png]]
+|[[Board game piece#Soul 2|Board game piece]]
+|A piece used in board games. 
+|Used during [[Runeversi]] and [[Runesquares]].
+|-
+|25708
+|[[File:Board game piece (Death).png]]
+|[[Board game piece#Death red|Board game piece]]
+|A piece used in board games. 
+|
+|}
+
+===Rogue Trader===
+These runes can be seen in the interface for the sudoku puzzles completing during [[Rogue Trader]].
+{|class="wikitable mw-collapsible"
+!ID number
+!Icon
+!Item name
+!Examine
+|-
+|6422
+|[[File:Air rune (Rogue Trader).png]]
+|Air rune
+|One of the 4 basic elemental Runes.
+|-
+|6424
+|[[File:Water rune (Rogue Trader).png]]
+|Water rune
+|One of the 4 basic elemental Runes.
+|-
+|6426
+|[[File:Earth rune (Rogue Trader).png]]
+|Earth rune
+|One of the 4 basic elemental Runes.
+|-
+|6428
+|[[File:Fire rune (Rogue Trader).png]]
+|Fire rune
+|One of the 4 basic elemental Runes.
+|-
+|6430
+|[[File:Chaos rune (Rogue Trader).png]]
+|Chaos rune
+|Used for low level missile spells.
+|-
+|6432
+|[[File:Death rune (Rogue Trader).png]]
+|Death rune
+|Used for medium level missile spells.
+|-
+|6434
+|[[File:Law rune (Rogue Trader).png]]
+|Law rune
+|Used for teleport spells.
+|-
+|6436
+|[[File:Mind rune (Rogue Trader).png]]
+|Mind rune
+|Used for basic level missile spells.
+|-
+|6438
+|[[File:Body rune (Rogue Trader).png]]
+|Body rune
+|Used for curse spells.
+|}
+
+===Gnome cooking===
+On [[7 August]] [[2006]], the [[Gnome Restaurant]] minigame was reworked. The process was made much simpler, and new interfaces were created to assist when making gnome food. These items all appeared in the interface, but the majority have since been removed. Some of them are different to the real items.
+{|class="wikitable mw-collapsible"
+!ID number
+!Icon
+!Item name
+!Examine
+!Notes
+|-
+|9487
+|[[File:Wizard blizzard (interface item, 1).png]]
+|Wizard blizzard
+|This looks like a strange mix.
+|Unused
+|-
+|9489
+|[[File:Wizard blizzard (interface item, 2).png]]
+|Wizard blizzard
+|This looks like a strange mix.
+|
+|-
+|9508
+|[[File:Wizard blizzard (interface item, 3).png]]
+|Wizard blizzard
+|This looks like a strange mix.
+|Removed from the interface on [[2 May]] [[2019]]
+|-
+|9510
+|[[File:Short green guy (interface item).png]]
+|Short green guy
+|A Short Green Guy... looks good.
+|Removed from the interface on [[2 May]] [[2019]]
+|-
+|9512
+|[[File:Pineapple punch (interface item).png]]
+|Pineapple punch
+|A fresh healthy fruit mix.
+|Removed from the interface on [[2 May]] [[2019]]
+|-
+|9514
+|[[File:Fruit blast (interface item).png]]
+|Fruit blast
+|A cool refreshing fruit mix.
+|Removed from the interface on [[2 May]] [[2019]]
+|-
+|9516
+|[[File:Drunk dragon (interface item).png]]
+|Drunk dragon
+|A warm creamy alcoholic beverage.
+|Removed from the interface on [[2 May]] [[2019]]
+|-
+|9518
+|[[File:Choc saturday (interface item).png]]
+|Choc saturday
+|A warm creamy alcoholic beverage.
+|Removed from the interface on [[2 May]] [[2019]]
+|-
+|9520
+|[[File:Blurberry special (interface item).png]]
+|Blurberry special
+|Looks good... smells strong.
+|Removed from the interface on [[2 May]] [[2019]]
+|-
+|9522
+|[[File:Batta tin (interface item, 1).png]]
+|Batta tin
+|It a tin with batta dole
+|Unused
+|-
+|9524
+|[[File:Batta tin (interface item, 2).png]]
+|Batta tin
+|It a empty batta tin
+|Unused
+|-
+|9527
+|[[File:Fruit batta (interface item).png]]
+|Fruit batta
+|It actually smells quite good.
+|Removed from the interface on [[25 November]] [[2020]]
+|-
+|9529
+|[[File:Toad batta (interface item).png]]
+|Toad batta
+|It actually smells quite good.
+|Removed from the interface on [[25 November]] [[2020]]
+|-
+|9531
+|[[File:Worm batta (interface item).png]]
+|Worm batta
+|It actually smells quite good.
+|Removed from the interface on [[25 November]] [[2020]]
+|-
+|9533
+|[[File:Vegetable batta (interface item).png]]
+|Vegetable batta
+|Well... it looks healthy.
+|Removed from the interface on [[25 November]] [[2020]]
+|-
+|9535
+|[[File:Cheese+tom batta (interface item).png]]
+|Cheese+tom batta
+|This smells really good.
+|Removed from the interface on [[25 November]] [[2020]]
+|-
+|9538
+|[[File:Toad crunchies (interface item).png]]
+|Toad crunchies
+|It actually smells quite good.
+|Removed from the interface on [[25 November]] [[2020]]
+|-
+|9540
+|[[File:Spicy crunchies (interface item).png]]
+|Spicy crunchies
+|Yum... smells good.
+|Removed from the interface on [[25 November]] [[2020]]. The examine is different to the real [[Spicy crunchies]].
+|-
+|9542
+|[[File:Worm crunchies (interface item).png]]
+|Worm crunchies
+|It actually smells quite good.
+|Removed from the interface on [[25 November]] [[2020]]
+|-
+|9544
+|[[File:Chocchip crunchies (interface item).png]]
+|Chocchip crunchies
+|Yum... smells good.
+|Removed from the interface on [[25 November]] [[2020]]
+|-
+|9547
+|[[File:Worm hole (interface item).png]]
+|Worm hole
+|It actually smells quite good.
+|Removed from the interface on [[25 November]] [[2020]]
+|-
+|9549
+|[[File:Veg ball (interface item).png]]
+|Veg ball
+|This looks pretty healthy.
+|Removed from the interface on [[25 November]] [[2020]]
+|-
+|9551
+|[[File:Tangled toads' legs (interface item).png]]
+|Tangled toads' legs
+|It actually smells quite good.
+|Removed from the interface on [[25 November]] [[2020]]. The name is different to the real [[Tangled toad's legs]].
+|-
+|9553
+|[[File:Chocolate bomb (interface item).png]]
+|Chocolate bomb
+|Looks great!
+|Removed from the interface on [[25 November]] [[2020]]. The examine is different to the real [[Chocolate bomb]].
+|}
+
+===Mahogany homes===
+These items can all be seen in the interface when preparing furniture during [[Mahogany Homes]].
+{|class="wikitable mw-collapsible"
+!ID number
+!Icon
+!Item name
+!Examine
+|-
+|20601
+|[[File:Wooden table (Daddy's Home) icon.png]]
+|[[Wooden table (Daddy's Home)|Wooden table]]
+|Wooden table
+|-
+|20602
+|[[File:Waxwood bed (Daddy's Home) icon.png]]
+|[[Waxwood bed (Daddy's Home)|Waxwood bed]]
+|Waxwood bed
+|-
+|20603
+|[[File:Carpet (Daddy's Home) icon.png]]
+|[[Carpet (Daddy's Home)|Carpet]]
+|Carpet
+|-
+|20604
+|[[File:Wooden stool (Daddy's Home) icon.png]]
+|[[Wooden stool (Daddy's Home)|Wooden stool]]
+|Wooden stool
+|-
+|20605
+|[[File:Wooden chair (Daddy's Home) icon.png]]
+|[[Wooden chair (Daddy's Home)|Wooden chair]]
+|Wooden chair
+|-
+|24886
+|[[File:Wooden table (small, Mahogany Homes) icon.png]]
+|[[Wooden table (small, Mahogany Homes)|Wooden table]]
+|A basic wooden dining table.
+|-
+|24887
+|[[File:Oak table (small, Mahogany Homes) icon.png]]
+|[[Oak table (small, Mahogany Homes)|Oak table]]
+|A basic oak dining table.
+|-
+|24888
+|[[File:Teak table (small, Mahogany Homes) icon.png]]
+|[[Teak table (small, Mahogany Homes)|Teak table]]
+|A teak dining table.
+|-
+|24889
+|[[File:Mahogany table (small, Mahogany Homes) icon.png]]
+|[[Mahogany table (small, Mahogany Homes)|Mahogany table]]
+|An expensive mahogany table.
+|-
+|24890
+|[[File:Wooden table (medium, Mahogany Homes) icon.png]]
+|[[Wooden table (medium, Mahogany Homes)|Wooden table]]
+|A basic wooden dining table.
+|-
+|24891
+|[[File:Oak table (medium, Mahogany Homes) icon.png]]
+|[[Oak table (medium, Mahogany Homes)|Oak table]]
+|A basic oak dining table.
+|-
+|24892
+|[[File:Teak table (medium, Mahogany Homes) icon.png]]
+|[[Teak table (medium, Mahogany Homes)|Teak table]]
+|A teak dining table.
+|-
+|24893
+|[[File:Mahogany table (medium, Mahogany Homes) icon.png]]
+|[[Mahogany table (medium, Mahogany Homes)|Mahogany table]]
+|An expensive mahogany table.
+|-
+|24894
+|[[File:Wooden table (large, Mahogany Homes) icon.png]]
+|[[Wooden table (large, Mahogany Homes)|Wooden table]]
+|A basic wooden dining table.
+|-
+|24895
+|[[File:Oak table (large, Mahogany Homes) icon.png]]
+|[[Oak table (large, Mahogany Homes)|Oak table]]
+|A basic oak dining table.
+|-
+|24896
+|[[File:Teak table (large, Mahogany Homes) icon.png]]
+|[[Teak table (large, Mahogany Homes)|Teak table]]
+|A teak dining table.
+|-
+|24897
+|[[File:Mahogany table (large, Mahogany Homes) icon.png]]
+|[[Mahogany table (large, Mahogany Homes)|Mahogany table]]
+|An expensive mahogany table.
+|-
+|24898
+|[[File:Wooden cabinet icon.png]]
+|[[Wooden cabinet|Wooden cabinet]]
+|A basic wooden cabinet.
+|-
+|24899
+|[[File:Oak cabinet icon.png]]
+|[[Oak cabinet|Oak cabinet]]
+|A basic oak cabinet.
+|-
+|24900
+|[[File:Teak cabinet icon.png]]
+|[[Teak cabinet|Teak cabinet]]
+|A teak cabinet.
+|-
+|24901
+|[[File:Mahogany cabinet icon.png]]
+|[[Mahogany cabinet|Mahogany cabinet]]
+|An expensive mahogany cabinet.
+|-
+|24902
+|[[File:Wooden bookcase (Mahogany Homes) icon.png]]
+|[[Wooden bookcase (Mahogany Homes)|Wooden bookcase]]
+|A basic wooden bookcase.
+|-
+|24903
+|[[File:Oak bookcase (Mahogany Homes) icon.png]]
+|[[Oak bookcase (Mahogany Homes)|Oak bookcase]]
+|A basic oak bookcase.
+|-
+|24904
+|[[File:Teak bookcase (Mahogany Homes) icon.png]]
+|[[Teak bookcase (Mahogany Homes)|Teak bookcase]]
+|A teak bookcase.
+|-
+|24905
+|[[File:Mahogany bookcase (Mahogany Homes) icon.png]]
+|[[Mahogany bookcase (Mahogany Homes)|Mahogany bookcase]]
+|An expensive mahogany bookcase.
+|-
+|24906
+|[[File:Wooden wardrobe (Mahogany Homes) icon.png]]
+|[[Wooden wardrobe (Mahogany Homes)|Wooden wardrobe]]
+|A basic wooden wardrobe.
+|-
+|24907
+|[[File:Oak wardrobe (Mahogany Homes) icon.png]]
+|[[Oak wardrobe (Mahogany Homes)|Oak wardrobe]]
+|A basic oak wardrobe.
+|-
+|24908
+|[[File:Teak wardrobe (Mahogany Homes) icon.png]]
+|[[Teak wardrobe (Mahogany Homes)|Teak wardrobe]]
+|A teak wardrobe.
+|-
+|24909
+|[[File:Mahogany wardrobe (Mahogany Homes) icon.png]]
+|[[Mahogany wardrobe (Mahogany Homes)|Mahogany wardrobe]]
+|An expensive mahogany wardrobe.
+|-
+|24910
+|[[File:Wooden dresser (Mahogany Homes) icon.png]]
+|[[Wooden dresser (Mahogany Homes)|Wooden dresser]]
+|A basic wooden dresser.
+|-
+|24911
+|[[File:Oak dresser (Mahogany Homes) icon.png]]
+|[[Oak dresser (Mahogany Homes)|Oak dresser]]
+|A basic oak dresser.
+|-
+|24912
+|[[File:Teak dresser (Mahogany Homes) icon.png]]
+|[[Teak dresser (Mahogany Homes)|Teak dresser]]
+|A teak dresser/
+|-
+|24913
+|[[File:Mahogany dresser (Mahogany Homes) icon.png]]
+|[[Mahogany dresser (Mahogany Homes)|Mahogany dresser]]
+|An expensive mahogany dresser.
+|-
+|24914
+|[[File:Wooden shelves (Mahogany Homes) icon.png]]
+|[[Wooden shelves (Mahogany Homes)|Wooden shelves]]
+|Basic wooden shelves.
+|-
+|24915
+|[[File:Oak shelves (Mahogany Homes) icon.png]]
+|[[Oak shelves (Mahogany Homes)|Oak shelves]]
+|Basic oak shelves.
+|-
+|24916
+|[[File:Teak shelves (Mahogany Homes) icon.png]]
+|[[Teak shelves (Mahogany Homes)|Teak shelves]]
+|Some nice Teak shelves.
+|-
+|24917
+|[[File:Mahogany shelves (Mahogany Homes) icon.png]]
+|[[Mahogany shelves (Mahogany Homes)|Mahogany shelves]]
+|Some expensive mahogany shelves.
+|-
+|24918
+|[[File:Wooden bed (small, Mahogany Homes) icon.png]]
+|[[Wooden bed (small, Mahogany Homes)|Wooden bed]]
+|Basic wooden bed.
+|-
+|24919
+|[[File:Oak bed (small, Mahogany Homes) icon.png]]
+|[[Oak bed (small, Mahogany Homes)|Oak bed]]
+|A basic oak bed.
+|-
+|24920
+|[[File:Teak bed (small, Mahogany Homes) icon.png]]
+|[[Teak bed (small, Mahogany Homes)|Teak bed]]
+|A nice Teak bed.
+|-
+|24921
+|[[File:Mahogany bed (small, Mahogany Homes) icon.png]]
+|[[Mahogany bed (small, Mahogany Homes)|Mahogany bed]]
+|An expensive mahogany bed.
+|-
+|24922
+|[[File:Wooden bed (Mahogany Homes) icon.png]]
+|[[Wooden bed (Mahogany Homes)|Wooden bed]]
+|Basic wooden bed.
+|-
+|24923
+|[[File:Oak bed (Mahogany Homes) icon.png]]
+|[[Oak bed (Mahogany Homes)|Oak bed]]
+|A basic oak bed.
+|-
+|24924
+|[[File:Teak bed (Mahogany Homes) icon.png]]
+|[[Teak bed (Mahogany Homes)|Teak bed]]
+|A nice Teak bed.
+|-
+|24925
+|[[File:Mahogany bed (Mahogany Homes) icon.png]]
+|[[Mahogany bed (Mahogany Homes)|Mahogany bed]]
+|An expensive mahogany bed.
+|-
+|24926
+|[[File:Wooden drawers (Mahogany Homes) icon.png]]
+|[[Wooden drawers (Mahogany Homes)|Wooden drawer]]
+|Basic wooden drawer.
+|-
+|24927
+|[[File:Oak drawers (Mahogany Homes) icon.png]]
+|[[Oak drawers (Mahogany Homes)|Oak drawer]]
+|Basic oak drawer.
+|-
+|24928
+|[[File:Teak drawers (Mahogany Homes) icon.png]]
+|[[Teak drawers (Mahogany Homes)|Teak drawer]]
+|Some nice Teak drawer.
+|-
+|24929
+|[[File:Mahogany drawers (Mahogany Homes) icon.png]]
+|[[Mahogany drawers (Mahogany Homes)|Mahogany drawer]]
+|Some expensive mahogany drawer.
+|-
+|24930
+|[[File:Wooden chair (Mahogany Homes) icon.png]]
+|[[Wooden chair (Mahogany Homes)|Wooden chair]]
+|A basic wooden chair.
+|-
+|24931
+|[[File:Oak chair (Mahogany Homes) icon.png]]
+|[[Oak chair (Mahogany Homes)|Oak chair]]
+|A basic oak chair.
+|-
+|24932
+|[[File:Teak chair (Mahogany Homes) icon.png]]
+|[[Teak chair (Mahogany Homes)|Teak chair]]
+|A nice Teak chair.
+|-
+|24933
+|[[File:Mahogany chair (Mahogany Homes) icon.png]]
+|[[Mahogany chair (Mahogany Homes)|Mahogany chair]]
+|An expensive mahogany chair.
+|-
+|24934
+|[[File:Wooden cupboard icon.png]]
+|[[Wooden cupboard|Wooden cupboard]]
+|A basic wooden cupboard.
+|-
+|24935
+|[[File:Oak cupboard icon.png]]
+|[[Oak cupboard|Oak cupboard]]
+|A basic oak cupboard.
+|-
+|24936
+|[[File:Teak cupboard icon.png]]
+|[[Teak cupboard|Teak cupboard]]
+|A teak cupboard.
+|-
+|24937
+|[[File:Mahogany cupboard icon.png]]
+|[[Mahogany cupboard|Mahogany cupboard]]
+|An expensive mahogany cupboard.
+|}
+
+==Shops==
+These items all appear in the various interfaces for shops. 
+{|class="wikitable mw-collapsible"
+!ID number
+!Icon
+!Item name
+!Examine
+!Notes
+|-
+|762
+|[[File:Falador shield (interface item).png]]
+|Falador shield
+|A shield from Falador.
+|Sold at Perdu's Lost Property Shop.
+|-
+|764
+|[[File:Coal bag (interface item).png]]
+|Coal bag
+|You can carry coal in here.
+|Sold in [[Prospector Percy's Nugget Shop]].
+|-
+|766
+|[[File:Gem bag (interface item).png]]
+|Gem bag
+|You can carry uncut gems in here.
+|Sold in [[Prospector Percy's Nugget Shop]].
+|-
+|770
+|[[File:Ardougne cloak (interface item).png]]
+|Ardougne cloak
+|A shadowy Ardougne cloak.
+|Sold at Perdu's Lost Property Shop.
+|-
+|1459
+|[[File:Auto-weed.png]]
+|[[Auto-weed (interface item)|Auto-weed]]
+|Nothing like it to keep your crops free of weeds.
+|Sold at [[Farmer Gricoller's Rewards]].
+|-
+|1686
+|[[File:Karamja gloves (interface item).png]]
+|Karamja gloves
+|A pair of gloves from Karamja.
+|Sold at Perdu's Lost Property Shop.
+|-
+|3680
+|[[File:Shoe (Basic, brown, male).png]]
+|Shoe
+|A shoe.
+|Appears in the interface for [[Yrsa's Shoe Store]].
+|-
+|3681
+|[[File:Shoe (Basic, khaki, male).png]]
+|Shoe
+|A shoe.
+|Appears in the interface for [[Yrsa's Shoe Store]].
+|-
+|3682
+|[[File:Shoe (Basic, ashen, male).png]]
+|Shoe
+|A shoe.
+|Appears in the interface for [[Yrsa's Shoe Store]].
+|-
+|3683
+|[[File:Shoe (Basic, dark, male).png]]
+|Shoe
+|A shoe.
+|Appears in the interface for [[Yrsa's Shoe Store]].
+|-
+|3684
+|[[File:Shoe (Basic, terracotta, male).png]]
+|Shoe
+|A shoe.
+|Appears in the interface for [[Yrsa's Shoe Store]].
+|-
+|3685
+|[[File:Shoe (Basic, grey, male).png]]
+|Shoe.
+|A shoe.
+|Appears in the interface for [[Yrsa's Shoe Store]].
+|-
+|3981
+|[[File:Wilderness sword (interface item).png]]
+|Wilderness sword
+|A razor sharp sword.
+|Sold at Perdu's Lost Property Shop.
+|-
+|3983
+|[[File:Western banner (interface item).png]]
+|Western banner
+|A mysterious crystal banner.
+|Sold at Perdu's Lost Property Shop.
+|-
+|5087
+|[[File:Varrock armour (interface item).png]]
+|Varrock armour
+|Varrock smithing armour.
+|Sold at Perdu's Lost Property Shop.
+|-
+|5093
+|[[File:Morytania legs (interface item).png]]
+|Morytania legs
+|Platelegs adorned with the crest of Morytania.
+|Sold at Perdu's Lost Property Shop.
+|-
+|5095
+|[[File:Explorer's ring (interface item).png]]
+|Explorer's ring
+|A Lumbridge explorer's ring.
+|Sold at Perdu's Lost Property Shop.
+|-
+|5546
+|[[File:Auto-weed (deactivated).png]]
+|[[Auto-weed (interface item)#Deactivated|Auto-weed (deactivated)]]
+|Nothing like it to keep your crops free of weeds.
+|Appears in [[Farmer Gricoller's Rewards]] when auto-weed is deactivated.
+|-
+|5551
+|[[File:Gricoller's can (refill).png]]
+|[[Gricoller's can (refill)]]
+|Contains far more water than should fit in such a small can.
+|Sold at [[Farmer Gricoller's Rewards]].
+|-
+|5552
+|[[File:Auto-weed (activated).png]]
+|[[Auto-weed (interface item)#Activated|Auto-weed (activated)]]
+|Nothing like it to keep your crops free of weeds.
+|Appears in [[Farmer Gricoller's Rewards]] when auto-weed is activated.
+|-
+|5573
+|[[File:Desert amulet (interface item).png]]
+|Desert amulet
+|A heart shaped amulet containing sand.
+|Sold at Perdu's Lost Property Shop.
+|-
+|6450
+|[[File:Kandarin headgear (interface item).png]]
+|Kandarin headgear
+|A helm with a jewelled eye upon it.
+|Sold at Perdu's Lost Property Shop.
+|-
+|6452
+|[[File:Mage arena cape (interface item).png]]
+|Mage arena cape
+|One of the three capes from the Mage Arena.
+|Sold at Perdu's Lost Property Shop.
+|-
+|6926
+|[[File:Bones to peaches (item).png]]
+|Bones to peaches
+|A spell to turn bones to peaches.
+|Sold at the [[Mage Training Arena]] reward shop.
+|-
+|10510
+|[[File:Fremennik sea boots (interface item).png]]
+|Fremennik sea boots
+|Sturdy boots for northern winters.
+|Sold at Perdu's Lost Property Shop.
+|-
+|11267
+|[[File:Dummy (interface item, 2).png]]
+|Dummy
+|dummy
+|Appears in the interface for [[Elnock's Exchange]].
+|-
+|11268
+|[[File:Dummy (interface item, 3).png]]
+|Dummy
+|dummy
+|Appears in the interface for [[Elnock's Exchange]].
+|-
+|11269
+|[[File:Dummy (interface item, 4).png]]
+|Dummy
+|dummy
+|Appears in the interface for [[Elnock's Exchange]].
+|-
+|11271
+|[[File:Dummy (interface item, 5).png]]
+|Dummy
+|dummy
+|Appears in the interface for [[Elnock's Exchange]].
+|-
+|22803
+|[[File:Rada's blessing (interface item).png]]
+|Rada's blessing
+|A blessing scroll from distant lands.
+|Sold at Perdu's Lost Property Shop.
+|-
+|24853
+|[[File:Bag full of gems (interface item, 1).png]]
+|Bag full of gems
+|Contains gems - but which ones?
+|Sold in the [[Mining Guild Mineral Exchange]].
+|-
+|24868
+|[[File:Golden armadyl special attack (item).png]]
+|Golden armadyl special attack
+|Paints the Armadyl godsword's special attack gold.
+|Sold at [[Justine's stuff for the Last Shopper Standing]].
+|-
+|24869
+|[[File:Golden bandos special attack (item).png]]
+|Golden bandos special attack
+|Paints the Bandos godsword's special attack gold.
+|Sold at [[Justine's stuff for the Last Shopper Standing]].
+|-
+|24870
+|[[File:Golden saradomin special attack (item).png]]
+|Golden saradomin special attack
+|Paints the Saradomin godsword's special attack gold.
+|Sold at [[Justine's stuff for the Last Shopper Standing]].
+|-
+|24871
+|[[File:Golden zamorak special attack (item).png]]
+|Golden zamorak special attack
+|Paints the Zamorak godsword's special attack gold.
+|Sold at [[Justine's stuff for the Last Shopper Standing]].
+|-
+|29999
+|[[File:Potion storage.png]]
+|[[Potion storage (interface item)|Potion storage]]
+|Unlocks the ability to store potions within a separate area of the bank.
+|Sold at [[Mixology Rewards]]. Can also be seen in the [[bank]] interface if unlocked.
+|-
+|30044
+|[[File:Graceful crafting kit.png]]
+|[[Graceful crafting kit]]
+|Gives your graceful kit a Varlamore-themed makeover.
+|Sold at [[Worm Tongue's Wares]].
+|}
+
+==Jewellery==
+These items appear in the interface when crafting jewellery.
+{|class="wikitable mw-collapsible"
+!ID number
+!Icon
+!Item name
+!Examine
+|-
+|11068
+|[[File:Gold bracelet (interface item).png]]
+|Gold bracelet
+|I wonder if this is valuable.
+|-
+|11071
+|[[File:Sapphire bracelet (interface item).png]]
+|Sapphire bracelet
+|I wonder if this is valuable.
+|-
+|11078
+|[[File:Emerald bracelet (interface item).png]]
+|Emerald bracelet
+|I wonder if this is valuable.
+|-
+|11087
+|[[File:Ruby bracelet (interface item).png]]
+|Ruby bracelet
+|I wonder if this is valuable.
+|-
+|11094
+|[[File:Diamond bracelet (interface item).png]]
+|Diamond bracelet
+|I wonder if this is valuable.
+|-
+|11117
+|[[File:Dragon bracelet (interface item).png]]
+|Dragon bracelet
+|I wonder if this is valuable.
+|-
+|11132
+|[[File:Onyx bracelet (interface item).png]]
+|Onyx bracelet
+|I wonder if this is valuable.
+|-
+|19492
+|[[File:Zenyte bracelet (interface item).png]]
+|Zenyte bracelet
+|I wonder if this is valuable.
+|}
+
+==Collection log==
+These items can all be seen in the interface for the [[collection log]].
+{|class="wikitable mw-collapsible"
+!ID number
+!Icon
+!Item name
+!Examine
+|-
+|25615
+|[[File:Large water container.png]]
+|Large water container
+|Prevents the water from evaporating!
+|-
+|25617
+|[[File:Tea flask (collection log).png]]
+|Tea flask
+|You can put nice, hot tea in it.
+|-
+|25618
+|[[File:Plain satchel (collection log).png]]
+|Plain satchel
+|I can keep my grub in here!
+|-
+|25619
+|[[File:Green satchel (collection log).png]]
+|Green satchel
+|I can keep my grub in here!
+|-
+|25620
+|[[File:Red satchel (collection log).png]]
+|Red satchel
+|I can keep my grub in here!
+|-
+|25621
+|[[File:Black satchel (collection log).png]]
+|Black satchel
+|I can keep my grub in here!
+|-
+|25622
+|[[File:Gold satchel (collection log).png]]
+|Gold satchel
+|I can keep my grub in here!
+|-
+|25623
+|[[File:Rune satchel (collection log).png]]
+|Rune satchel
+|I can keep my grub in here!
+|-
+|25624
+|[[File:Unsired (collection log).png]]
+|Unsired
+|Doesn't seem to have survived the death of its Sire.
+|-
+|25627
+|[[File:Coal bag (collection log).png]]
+|Coal bag
+|You can carry coal in here.
+|-
+|25628
+|[[File:Gem bag (collection log).png]]
+|Gem bag
+|You can carry uncut gems in here.
+|-
+|25629
+|[[File:Plank sack (collection log).png]]
+|Plank sack
+|Lets you carry some extra planks.
+|-
+|25630
+|[[File:Flamtaer bag (collection log).png]]
+|Flamtaer bag
+|A handy sack of supplies for repairing the Flamtaer Temple at Mort'ton.
+|}
+
+==Recipe for Disaster==
+These items previously appeared in the quest scroll for [[Recipe for Disaster]]. They were removed from the game when the quest interface was updated on [[18 November]] [[2020]].
+{|class="wikitable mw-collapsible"
+!ID number
+!Icon
+!Item name
+!Examine
+!Notes
+|-
+|7499
+|[[File:Evil dave (interface item).png]]
+|Evil dave
+|Evil Dave.
+|
+|-
+|7500
+|[[File:Dwarf (interface item).png]]
+|Dwarf
+|It's a Dwarf.
+|
+|-
+|7501
+|[[File:Goblins (interface item).png]]
+|Goblins
+|Still arguing.
+|
+|-
+|7502
+|[[File:Lumbridge guide (interface item).png]]
+|Lumbridge guide
+|A helpful man.
+|
+|-
+|7503
+|[[File:Monkey (interface item).png]]
+|Monkey
+|The monkey King.
+|
+|-
+|7504
+|[[File:Osman (interface item).png]]
+|Osman
+|From the desert.
+|Unused - Osman's subquest was scrapped and later releases as the [[Sorceress's Garden]] minigame.
+|-
+|7505
+|[[File:Pirate pete (interface item).png]]
+|Pirate pete
+|AARGH.
+|Has a very different appearance to how [[Pirate Pete]] actually looks.
+|-
+|7506
+|[[File:Sir amik varze (interface item).png]]
+|Sir amik varze
+|The whitest of knights.
+|
+|-
+|7507
+|[[File:Skrach (interface item).png]]
+|Skrach
+|Huge and dumb.
+|
+|}
+
+==Recipe for Disaster: Freeing the Lumbridge Guide==
+These items appear during [[Recipe for Disaster]], in the section where players must do a quiz with [[Traiborn]]. As these items are all normally stackable, these non-stackable variants were created to prevent the items from displaying a quantity while in the quiz interface.
+{|class="wikitable mw-collapsible"
+!ID number
+!Icon
+!Item name
+!Examine
+|-
+|7547
+|[[File:Druid pouch (Recipe for Disaster).png]]
+|Druid pouch
+|A druid pouch.
+|-
+|7548
+|[[File:Potato seed (Recipe for Disaster).png]]
+|Potato seed
+|A potato seed - plant in an allotment.
+|-
+|7550
+|[[File:Onion seed (Recipe for Disaster).png]]
+|Onion seed
+|An onion seed - plant in an allotment.
+|-
+|7552
+|[[File:Mithril arrow (Recipe for Disaster).png]]
+|Mithril arrow
+|Arrows with mithril heads.
+|-
+|7554
+|[[File:Fire rune (Recipe for Disaster).png]]
+|Fire rune
+|One of the 4 basic elemental Runes.
+|-
+|7556
+|[[File:Water rune (Recipe for Disaster).png]]
+|Water rune
+|One of the 4 basic elemental Runes.
+|-
+|7558
+|[[File:Air rune (Recipe for Disaster).png]]
+|Air rune
+|One of the 4 basic elemental Runes.
+|-
+|7560
+|[[File:Chaos rune (Recipe for Disaster).png]]
+|Chaos rune
+|Used for low level missile spells.
+|-
+|7562
+|[[File:Tomato seed (Recipe for Disaster).png]]
+|Tomato seed
+|A tomato seed - plant in an allotment.
+|}
+
+==Random events==
+These items are seen in the interfaces of various [[random event]]s.
+{|class="wikitable mw-collapsible"
+!ID number
+!Icon
+!Item name
+!Examine
+!Random event
+|-
+|7597
+|[[File:Item (Gravedigger, 1).png]]
+|Item
+|It seems bleached with age.
+|[[Gravedigger]]
+|-
+|7598
+|[[File:Item (Gravedigger, 2).png]]
+|Item
+|It seems bleached with age.
+|[[Gravedigger]]
+|-
+|7599
+|[[File:Item (Gravedigger, 3).png]]
+|Item
+|It seems bleached with age.
+|[[Gravedigger]]
+|-
+|7600
+|[[File:Item (Gravedigger, 4).png]]
+|Item
+|It seems bleached with age.
+|[[Gravedigger]]
+|-
+|7601
+|[[File:Item (Gravedigger, 5).png]]
+|Item
+|It seems bleached with age.
+|[[Gravedigger]]
+|-
+|7602
+|[[File:Item (Gravedigger, 6).png]]
+|Item
+|It seems bleached with age.
+|[[Gravedigger]]
+|-
+|7603
+|[[File:Item (Gravedigger, 7).png]]
+|Item
+|It seems bleached with age.
+|[[Gravedigger]]
+|-
+|7604
+|[[File:Item (Gravedigger, 8).png]]
+|Item
+|It seems bleached with age.
+|[[Gravedigger]]
+|-
+|7605
+|[[File:Item (Gravedigger, 9).png]]
+|Item
+|It seems bleached with age.
+|[[Gravedigger]]
+|-
+|7606
+|[[File:Item (Gravedigger, 10).png]]
+|Item
+|It seems bleached with age.
+|[[Gravedigger]]
+|-
+|7607
+|[[File:Item (Gravedigger, 11).png]]
+|Item
+|It seems bleached with age.
+|[[Gravedigger]]
+|-
+|7608
+|[[File:Item (Gravedigger, 12).png]]
+|Item
+|It seems bleached with age.
+|[[Gravedigger]]
+|-
+|7609
+|[[File:Item (Gravedigger, 13).png]]
+|Item
+|It seems bleached with age.
+|[[Gravedigger]]
+|-
+|7610
+|[[File:Item (Gravedigger, 14).png]]
+|Item
+|It seems bleached with age.
+|[[Gravedigger]]
+|-
+|7611
+|[[File:Item (Gravedigger, 15).png]]
+|Item
+|It seems bleached with age.
+|[[Gravedigger]]
+|-
+|7612
+|[[File:Item (Gravedigger, 16).png]]
+|Item
+|It seems bleached with age.
+|[[Gravedigger]]
+|-
+|7613
+|[[File:Item (Gravedigger, 17).png]]
+|Item
+|It seems bleached with age.
+|[[Gravedigger]]
+|-
+|7614
+|[[File:Item (Gravedigger, 18).png]]
+|Item
+|Its a symbol.
+|[[Gravedigger]]
+|-
+|7615
+|[[File:Item (Gravedigger, 19).png]]
+|Item
+|Its a symbol.
+|[[Gravedigger]]
+|-
+|7616
+|[[File:Item (Gravedigger, 20).png]]
+|Item
+|Its a symbol.
+|[[Gravedigger]]
+|-
+|7617
+|[[File:Item (Gravedigger, 21).png]]
+|Item
+|Its a symbol.
+|[[Gravedigger]]
+|-
+|7618
+|[[File:Item (Gravedigger, 22).png]]
+|Item
+|Its a symbol.
+|[[Gravedigger]]
+|-
+|6189
+|[[File:Hex edit detected (Fish 1).png]]
+|[[Hex edit detected]]
+|Your IP has been logged and passed to Customer Support.
+|[[Certer]] and [[Quiz Master]]
+|-
+|6190
+|[[File:Hex edit detected (Fish 2).png]]
+|[[Hex edit detected]]
+|Your IP has been logged and passed to Customer Support.
+|[[Certer]] and [[Quiz Master]]
+|-
+|6191
+|[[File:Hex edit detected (Sword).png]]
+|[[Hex edit detected]]
+|Your IP has been logged and passed to Customer Support.
+|[[Certer]] and [[Quiz Master]]
+|-
+|6192
+|[[File:Hex edit detected (Battleaxe).png]]
+|[[Hex edit detected]]
+|Your IP has been logged and passed to Customer Support.
+|[[Certer]] and [[Quiz Master]]
+|-
+|6193
+|[[File:Hex edit detected (Med helm).png]]
+|[[Hex edit detected]]
+|Your IP has been logged and passed to Customer Support.
+|[[Certer]] and [[Quiz Master]]
+|-
+|6194
+|[[File:Hex edit detected (Kiteshield).png]]
+|[[Hex edit detected]]
+|Your IP has been logged and passed to Customer Support.
+|[[Certer]] and [[Quiz Master]]
+|-
+|6195
+|[[File:Hex edit detected (Shears).png]]
+|[[Hex edit detected]]
+|Your IP has been logged and passed to Customer Support.
+|[[Certer]] and [[Quiz Master]]
+|-
+|6196
+|[[File:Hex edit detected (Spade).png]]
+|[[Hex edit detected]]
+|Your IP has been logged and passed to Customer Support.
+|[[Certer]] and [[Quiz Master]]
+|-
+|6197
+|[[File:Hex edit detected (Ring).png]]
+|[[Hex edit detected]]
+|Your IP has been logged and passed to Customer Support.
+|[[Certer]] and [[Quiz Master]]
+|-
+|6198
+|[[File:Hex edit detected (Necklace).png]]
+|[[Hex edit detected]]
+|Your IP has been logged and passed to Customer Support.
+|[[Certer]] and [[Quiz Master]]
+|}
+
+==Quest scroll items==
+These items appear on the reward scrolls of various [[quest]]s.
+{|class="wikitable mw-collapsible"
+!ID number
+!Icon
+!Item name
+!Examine
+!Notes
+|-
+|5054
+|[[File:Dwarf (The Giant Dwarf).png]]
+|[[Dwarf (The Giant Dwarf)|Dwarf]]
+|Petit.
+|Appears on [[The Giant Dwarf]] reward scroll.
+|-
+|9591
+|[[File:Broken cauldron.png]]
+|[[Broken cauldron]]
+|A Broken Cauldron.
+|Appears on the [[Black Knights' Fortress]] reward scroll.
+|-
+|9700
+|[[File:Qc dummy (interface item).png]]
+|Qc dummy
+|
+|Appears on [[The Slug Menace]] reward scroll.
+|-
+|22366
+|[[File:Cyan crystal (Tale of the Righteous, interface item).png]]
+|[[Cyan crystal (Tale of the Righteous, interface item)|Cyan crystal]]
+|It's a cyan crystal.
+|Appears on the [[Tale of the Righteous]] reward scroll.
+|-
+|22778
+|[[File:Dark altar (unobtainable item).png]]
+|[[Dark altar (unobtainable item)|Dark altar]]
+|Site of the darkest rites in Kourend's history.
+|Appears on [[The Ascent of Arceuus]] reward scroll.
+|}
+
+==Books==
+These items only appear in [[books]].
+{|class="wikitable mw-collapsible"
+!ID number
+!Icon
+!Item name
+!Examine
+!Book
+|-
+|29950
+|[[File:Principum red.png]]
+|[[Principum red]]
+|An incredibly rare Aldarin Red that was infamously used to poison the Kourend royal family.
+|[[Moonrise wines]]
+|-
+|29961
+|[[File:Fortis ash white.png]]
+|[[Fortis ash white]]
+|A highly aromatic Fortis White that's no longer produced due to vine rot.
+|[[Moonrise wines]]
+|-
+|29969
+|[[File:Xochipaltic rosé.png]]
+|[[Xochipaltic rosé]]
+|A sweet and pale Avium Rosé that's no longer produced due to vine rot.
+|[[Moonrise wines]]
+|}
+
+==Other==
+{|class="wikitable mw-collapsible"
+!ID number
+!Icon
+!Item name
+!Examine
+!Notes
+|-
+|3231
+|[[File:Symbol (quicklime).png]]
+|[[Symbol (big book of bangs)#Quicklime|Symbol]]
+|An alchemy symbol
+|Appears in the [[Big book of bangs]] during [[Regicide]].
+|-
+|3233
+|[[File:Symbol (brimstone).png]]
+|[[Symbol (big book of bangs)#Brimstone|Symbol]]
+|An alchemy symbol
+|Appears in the [[Big book of bangs]] during [[Regicide]].
+|-
+|3235
+|[[File:Symbol (naphtha).png]]
+|[[Symbol (big book of bangs)#Naphtha|Symbol]]
+|An alchemy symbol
+|Appears in the [[Big book of bangs]] during [[Regicide]].
+|-
+|3237
+|[[File:Symbol (combined).png]]
+|[[Symbol (big book of bangs)#Combined|Symbol]]
+|An alchemy symbol
+|Appears in the [[Big book of bangs]] during [[Regicide]].
+|-
+|3271
+|[[File:Compost bin (unobtainable item).png]]
+|[[Compost bin (unobtainable item)|Compost bin]]
+|A compost bin.
+|Appears in the interface when casting [[Geomancy]].
+|-
+|3715
+|[[File:Red disk (interface item, 1).png]]
+|Red disk
+|A red coloured disk, apparently made of wood.
+|Appears in the interface for the [[Abstract mural]] during [[The Fremennik Trials]].
+|-
+|3716
+|[[File:Red disk (interface item, 2).png]]
+|Red disk
+|A red coloured disk, apparently made of wood.
+|Appears in the interface for the [[Abstract mural]] during [[The Fremennik Trials]].
+|-
+|4032
+|[[File:Dummy (interface item, Monkey Madness).png]]
+|Dummy
+|A fade.
+|Previously used during [[Monkey Madness I]] to fade the screen to black.
+|-
+|5572
+|
+|Dial
+|I wonder what this does?
+|Previously appeared in the interface for the Gear Door in the [[Rogues' Den]], but was deleted on [[25 November]] [[2020]].
+|-
+|6797
+|[[File:Watering can (interface item).png]]
+|Watering can
+|Handy for watering crops.
+|A standard watering can that appears in the [[Tool Leprechaun]] interface in the inventory.
+|-
+|6808
+|[[File:Leon's champion scroll.png]]
+|[[Leon's champion scroll]]
+|It's a challenge from the Human Champion!
+|Appears on the reward scroll when defeating [[Leon d'Cour]].
+|-
+|7586
+|[[File:Dummy (interface item, 1).png]]
+|Dummy
+|All is white!
+|Used during [[Recipe for Disaster]] to fade the screen to white.
+|-
+|10165
+|[[File:More... (interface item).png]]
+|More...
+|There are so many costumes they have to go on another page!
+|Previously appeared in the [[Costume room]] interface to select the next page, but was removed on [[2 September]] [[2020]].
+|-
+|10166
+|[[File:Back... (interface item).png]]
+|Back...
+|There are so many costumes they have to go on another page!
+|Previously appeared in the [[Costume room]] interface to select the next page, but was removed on [[2 September]] [[2020]].
+|-
+|12693
+|[[File:Kree'arra (unobtainable item).png]]
+|[[Kree'arra (unobtainable item)|Kree'arra]]
+|A boss monster.
+|Previously appeared in the [[Ring of wealth]] boss log.
+|-
+|12694
+|[[File:Chaos elemental (unobtainable item).png]]
+|[[Chaos elemental (unobtainable item)|Chaos elemental]]
+|A boss monster.
+|Previously appeared in the [[Ring of wealth]] boss log.
+|-
+|20594
+|[[File:Bank filler.png]]
+|[[Bank filler]]
+|Fills your bank.
+|An item used to fill bank space that cannot be obtained in the inventory.
+|}

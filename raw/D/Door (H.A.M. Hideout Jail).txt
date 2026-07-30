@@ -1,0 +1,65 @@
+{{External|rs=Door (H.A.M. Hideout)}}
+{{Infobox Scenery
+|name = Door
+|image = [[File:Door (H.A.M. Hideout Jail).png|155px]]
+|release = [[22 February]] [[2005]]
+|update = Wilderness Capes, and Changes
+|members = Yes
+|quest = None
+|location = [[H.A.M. Hideout]]
+|options = Open, Pick-lock
+|examine = Stops people getting out.
+|map = {{Map|name=Door|x:3183,y:9611|plane=0|mapID=12|mtype=pin}}
+|id = 5501
+}}
+The '''door''' is a pickable jail cell door found in the south-east corner of the [[H.A.M. Hideout]]. [[Jimmy the Chisel]] is the only prisoner in the cell. Players can get locked up in the cell by failing to pickpocket [[H.A.M. Member]]s multiple times. Successfully pick-locking the door will grant the player 4 [[Experience|experience]] in [[Thieving]]. Unsuccessful attempts will occasionally grant the player 1 experience. Failing to pick the lock on the trapdoor will numb the player's fingers, decreasing their Thieving level by 1 every time. It is not possible to pick the lock on the door from the outside.
+
+==Thieving info==
+{{Thieving info
+|name = Door
+|level = 1
+|xp = 4
+|skill2label = Failure XP
+|skill2exp = 0.5
+|tool = None
+}}
+
+The chance of successfully unlocking the door increases for every failed attempt from 4% to 27% at level 1 and from 99% to 123% at level 99 without a [[lockpick]], and from 24% to 47% at level 1 and from 118% to 141% at level 99 with a lockpick.{{CiteDiscord|author=Mod Ash|url=https://discord.com/channels/324132423636090880/434286997360738305/1436709801827766403|date=08 November 2025|archiveurl=https://reldo.runescape.wiki/i/27962768#chat-messages-434286997360738305-1436709801827766403|archivedate=7 March 2026|quote=Port Sarim door
+
+Without a lockpick:
+First time you try, chance is 0% at level 1, 39% at level 99.
+As you repeat, your chance increases to 82% at level 1, 127% at level 99.
+With a lockpick:
+First time you try, chance is 23% at level 1, 117% at level 99.
+As you repeat, your chance increases to 106% at level 1, 206% at level 99.
+
+HAM hideout
+
+Without a lockpick:
+First time you try, chance is 4% at level 1, 99% at level 99.
+As you repeat, your chance increases to 27% at level 1, 123% at level 99.
+With a lockpick:
+First time you try, chance is 24% at level 1, 118% at level 99.
+As you repeat, your chance increases to 47% at level 1, 141% at level 99.
+
+(Any figure of 100% or above means you're guaranteed to succeed; the number is only relevant for calculating the chances at other levels between 1 and 99.)}} The success increases over 4 attempts.{{CiteDiscord|author=Mod Ash|url=https://discord.com/channels/324132423636090880/434286997360738305/1437748184238784627|date=11 November 2025|archiveurl=https://reldo.runescape.wiki/i/27962769#chat-messages-434286997360738305-1437748184238784627|archivedate=7 March 2026|quote=If you're guaranteed to succeed on an earlier try, no, you won't get to the later try because you'll have succeeded already and passed through the door, and your state would have reset next time you visit.
+Restarting the 'Pick-lock' option would reset your state, I believe.
+The increments I described are in 4 equal steps.}}
+
+{{Skilling success chart|label=Chance of unlocking the door|xlabel=Thieving level
+|label1=1st attempt without lockpick|low1=10|high1=252|req1=1|color1=grey|image1=Maze key.png
+|label2=2nd attempt without lockpick|low2=30|high2=273|req2=1|color2=grey|image2=Maze key.png
+|label3=3rd attempt without lockpick|low3=50|high3=294|req3=1|color3=grey|image3=Maze key.png
+|label4=4th attempt without lockpick|low4=70|high4=315|req4=1|color4=grey|image4=Maze key.png
+|label5=1st attempt with lockpick|low5=60|high5=300|req5=1|color5=black|image5=Lockpick.png
+|label6=2nd attempt with lockpick|low6=80|high6=320|req6=1|color6=black|image6=Lockpick.png
+|label7=3rd attempt with lockpick|low7=100|high7=340|req7=1|color7=black|image7=Lockpick.png
+|label8=4th attempt with lockpick|low8=120|high8=360|req8=1|color8=black|image8=Lockpick.png}}
+
+==Trivia==
+* The door and its pick-lock chances was added by {{RSL|Mod Tytn}}.{{CiteDiscord|author=Mod Ash|url=https://discord.com/channels/324132423636090880/434286997360738305/1436710426586124288|date=08 November 2025|archiveurl=https://reldo.runescape.wiki/i/27962770#chat-messages-434286997360738305-1436710426586124288|archivedate=7 March 2026|quote=It does for those doors, which look like Mod Tytn copy/pasted his code from one to the other, inserting different numbers.}}
+
+==References==
+{{Reflist}}
+
+{{Humans Against Monsters}}

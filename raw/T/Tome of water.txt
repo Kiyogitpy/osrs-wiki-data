@@ -1,0 +1,124 @@
+{{Infobox Item
+|defver = 2
+|version1 = Empty
+|version2 = Charged
+|name1 = Tome of water (empty)
+|name2 = Tome of water
+|image1 = [[File:Tome of water (empty).png]]
+|image2 = [[File:Tome of water.png]]
+|release = [[24 March]] [[2021]]
+|update = Fishing Skill Boss and Easter Event
+|members = Yes
+|quest = No
+|tradeable1 = Yes
+|tradeable2 = No
+|equipable = Yes
+|stackable = No
+|noteable1 = Yes
+|noteable2 = No
+|options1 = Wield, Pages, Drop
+|options2 = Wield, Check, Pages, Drop
+|wornoptions1 = Pages
+|wornoptions2 = Check, Pages
+|examine = An ancient tome containing the secrets of water magic.
+|value = 19500
+|weight = 1.000
+|exchange1 = Yes
+|exchange2 = No
+|id1 = 25576
+|id2 = 25574
+|leagueRegion = Desert
+}}
+{{Synced switch
+|version1 = [[File:Tome of water (empty) detail.png|left|160px]]
+|version2 = [[File:Tome of water detail.png|left|160px]]
+}}
+The '''tome of water''' is a book held in place of a [[shield]] that is a possible reward from [[Tempoross]]. The tome of water requires level 50 in [[Magic]] to wield.
+
+The tome is only tradeable when empty. When it is empty its only function is its magic attack and magic defence equipment bonuses.
+
+Empty tomes can be traded in for 25 [[soaked page]]s per tome (value of {{Coins|{{GEP|Soaked page|25}}}}) by speaking to the [[retired sailor]]. Non-[[ironmen]] players are recommended to sell excess tomes on the Grand Exchange instead, as they are far more valuable when sold to other players.
+
+==Combat stats==
+{{Infobox Bonuses
+|version1 = Empty
+|version2 = Charged
+|astab = 0
+|aslash = 0
+|acrush = 0
+|amagic = +8
+|arange = 0
+|dstab = 0
+|dslash = 0
+|dcrush = 0
+|dmagic = +8
+|drange = 0
+|str = 0
+|rstr = 0
+|mdmg = 0
+|prayer = 0
+|slot = shield
+|image1 = [[File:Tome of water (empty) equipped.png|130px]]
+|image2 = [[File:Tome of water equipped.png|130px]]
+|altimage1 = [[File:Tome of water (empty) equipped female.png|140px]]
+|altimage2 = [[File:Tome of water equipped female.png|140px]]
+}}
+==Charging==
+The tome can be charged with [[soaked page]]s to act as a source of [[water rune]]s whilst equipped. Each page adds 20 charges to the tome. It can hold 1,000 pages and requires {{Coins|{{GEP|Soaked page|1000}}}} to fully charge. Each charge costs {{Coins|{{GEP|Soaked page|0.05}}}}. 
+
+Players can configure the charges while the tome is in their bank by right-clicking on Configure-Charges, as long as players have the required materials. 
+
+Pages can be removed from the tome, but if one or more charges are used from a page, '''the page will be entirely consumed upon removal.'''
+
+==Effects==
+A charged tome of water provides the following benefits:
+*Casting an offensive [[water spell]] from the [[standard spellbook]] with a charged tome equipped will increase the spell's accuracy and damage by 10% against NPCs and 20% against players (stacking multiplicatively with Magic damage bonuses), and consume one charge per cast.
+*[[Curse spells]] such as [[Vulnerability]] and [[Entangle]] gain a 20% boost to their accuracy, likewise consuming one charge per cast.{{CiteTwitter|author=Mod Ash|url=https://twitter.com/Teletubyking/status/1467268383003529218|date=4 December 2021|archiveurl=https://reldo.runescape.wiki/i/105560|archivedate=26 December 2022|quote=[Does the Tome of Water give the 20% accuracy effectiveness to Snare and Entangle? I can't really find a clear answer and could have remembered this was a thing. Thanks!] Yes, it does.}} Although commonly classified as a curse spell, the [[Tele Block]] spell does not qualify as a curse in this context, and hence does not receive this accuracy boost.
+*Stat-draining curse spells (i.e. Confuse, Weaken, Curse, Vulnerability, Enfeeble, and Stun) also gain a 50% boost to their effectiveness. For example, Confuse will drain an opponent's Attack level by 7% rather than 5%, while Stun reduces Attack by 15% instead of 10%.
+
+Casting any other spell that requires water runes will not consume a charge. In other words, using an earth staff with a tome of water that is charged with at least one [[soaked page]] will provide unlimited water and earth runes when casting non-combat spells, such as [[bones to peaches]] or [[Lvl-5 enchant]] (e.g. for training Magic at the [[Mage Training Arena]]) without the need for recharging the tome, functioning as an alternative to using a [[mud battlestaff]].
+
+Even though [[ice spells]] are combat spells and require water runes to cast, they '''do not''' receive the increase in accuracy and damage bonus, and do not consume any charges, as they are not part of the standard spellbook.
+
+==Item sources==
+{{Drop sources|Tome of water (empty)}}
+
+==Used in recommended equipment==
+{{Used in recommended equipment|Tome of water}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 5 March 2025
+|update = Game Jam: Charges QoL
+|change = The Tome of water supports a bank item option for changing charges.
+}}
+{{Subject changes
+|date = 29 May 2024
+|update = Project Rebalance: Combat Changes
+|change = The tome's damage boost against NPCs has been decreased from a 20% boost to a 10% boost to account for [[elemental weakness]]es.
+}}
+{{Subject changes
+|date = 30 June 2021
+|update = Phosani's Nightmare
+|poll = A Night At The Theatre and Old School Content Poll 75: PvM
+|change = Weaken spells from the [[standard spellbook]] are now 50% more effective when the tome of water is equipped.
+}}
+{{Subject changes
+|date = 7 April 2021
+|update = Collection Log Improvements and The Last of Poll 74
+|change = The Tome of Water can now appear in the Skill Guide and level-up messages.
+}}
+{{Subject changes footer}}
+
+==Trivia==
+*The Tome of Water is similar to the {{RSL|Tome of frost}} in [[RuneScape 3]], in that both are offhand books that supply Water Runes for [[Magic]] spells.
+
+==References==
+{{Reflist}}
+
+{{Tempoross}}
+{{Magic armour}}
+[[Category:Magic armour]]
+[[Category:Collection log items]]
+[[Category:Items with charges]]

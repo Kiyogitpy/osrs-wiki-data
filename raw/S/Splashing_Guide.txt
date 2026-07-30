@@ -1,0 +1,1474 @@
+This article details how to [[Splashing|splash]]. Splashing is the act of training magic by casting combat spells against an enemy while having too low magic accuracy to be able to actually hit. Although no damage is dealt, each Magic combat spell will still give the player a constant base amount of experience.
+
+Despite the enemy remaining alive indefinitely, after 20 minutes of inactivity the player will stop attacking. As a consequence, interaction with the game is needed to continue splashing; otherwise, you will remain logged in without gaining any experience until a forced disconnection happens or the enemy stops attacking (typically due to other players' interference). Although usually simply moving the cursor over the client is enough to reset the logout timer, even when the window is inactive, in the case of splashing, having [[Auto Retaliate]] on and clicking somewhere on the client or pressing a key are needed.
+
+==[[20 May]] [[2026]] ([[Update:The Red Reef is Out Today!|Update]]) Equipment==
+* It is necessary to wear items ''negating'' [[Magic attack bonus|'''Magic Attack bonus''']] to '''-64''' or lower.
+* A [[Magic attack bonus|Magic Attack bonus]] of '''-63''' (or higher) provides the chance of dealing damage of 1 [[Hitpoints|Hitpoint]] or more.
+
+{| class=wikitable
+! Free-to-play
+! Members
+|-
+|
+{{Equipment|align=left
+|buttons = yes
+|stats = yes
+|head = Bronze full helm (g)
+|cape =
+|neck = Cursed amulet of magic
+|ammo =
+|weapon = Cursed goblin staff
+|torso = Bronze platebody (g)
+|legs = Bronze platelegs (g)
+|shield = Bronze kiteshield (g)
+|gloves = Green d'hide vambraces
+|boots = Fancy boots
+|ring =
+}}
+|
+{{Equipment
+|align = left
+|buttons = yes
+|stats = yes
+|head = Rune full helm
+|cape = Mixed hide cape
+|neck = Cursed amulet of magic
+|ammo =
+|weapon = Staff of air
+|torso = Rune platebody
+|legs = Rune platelegs
+|shield = Rune kiteshield
+|gloves = 
+|boots = Snakeskin boots
+|ring =
+}}
+|}
+
+'''For free-to-play players:'''
+* A full plate armour set consists of any full helm, platebody, platelegs/plateskirt, and kiteshield. Platelegs and plateskirts confer the same bonuses.
+** Plate armour of any metal can be substituted for another, e.g. a [[Bronze platebody]] and a [[Rune platebody]] both have a -30 Magic attack bonus.
+* [[Green d'hide vambraces]] or [[Gilded d'hide vambraces]] require Level 40 Ranged to equip.
+* [[Fancy boots|Fancy]] or [[fighting boots]] can be substituted with [[Decorative boots]].
+* Any [[Elemental staves|elemental staff]] to reduce runes needed and to enable autocast. Note that elemental staves have a +10 Magic attack bonus.
+** The elemental staff can be swapped for a [[Cursed goblin staff]] (obtained from Diango in Draynor). This precludes the rune savings of an elemental staff, but achieves -68 Magic attack without the need to equip [[Green d'hide vambraces]].
+*** Alternatively, a [[Cursed amulet of magic]] can be worn. ''This item allows an elemental staff to be used for splashing in Castle Wars'', if the player wears full splashing gear (Platebody, legs, Stronghold Boots, d'hide vambraces and a kiteshield) to achieve -64 Magic attack bonus.
+
+'''For members:'''
+* The [[mixed hide cape]] offers -15 magic attack, requiring only 60 Ranged and 50 Defence to equip.
+* Any blessed d'hide boots, [[snakeskin boots]] (pictured), or [[mixed hide boots]] can be used for a -10 Magic attack bonus. Snakeskin boots have the lowest requirements of the three, at only 30 Ranged and 30 Defence to equip.
+
+==Splashing rates by spell==
+===Standard Spellbook===
+{| class="wikitable sortable"
+|-
+! Lvl
+! Icon
+! Name
+! Runes
+! Base XP/cast
+! XP/h {{efn|Each game tick is 0.6s, a magic combat spell takes 5 ticks, so in 1 hour a player can cast (splash) 1,200 combat spells.}}
+! XP/h ([[Harmonised nightmare staff]]) {{efn|Using a [[harmonised nightmare staff]] ({{Coins|{{GEP|Harmonised orb}}+{{GEP|Nightmare staff}}}}), which autocasts with a speed of 4 ticks.}}
+! Raw Cost/cast {{efn|Raw cost assumes that all runes needed are bought.}}
+! Cost/cast (basic elemental staff) {{efn|name=fnBES|Cost assumes that the basic [[Elemental staves|elemental staff]] is used for the core elemental runes and {{RuneReq|Air= }} [[air runes]] are also used for non-[[Wind spells]] (no requirements to wield).}}
+! Cost/h (basic elemental staff) {{efn|name=fnBES}}
+! GP/XP (basic elemental staff) {{efn|name=fnBES}}
+! Cost/cast (combination elemental staff) {{efn|name=fnCES|Cost assumes that [[mist battlestaff]] ({{Coins|{{GEP|Mist battlestaff}}}}), [[dust battlestaff]] ({{Coins|{{GEP|Dust battlestaff}}}}), [[smoke battlestaff]] ({{Coins|{{GEP|Smoke battlestaff}}}}) or their [[mystic staff|mystic]] variants are used for Water, Earth, Fire spells respectively to completely cover the core elemental runes. (This requires at least {{SCP|Magic|30|link=yes}} which is quickly obtained).}}
+! Cost/h (combination elemental staff) {{efn|name=fnCES}}
+! GP/XP (combination elemental staff) {{efn|name=fnCES}}
+|-
+| 1 || [[File:Wind Strike.png|center]] || [[Wind Strike]] || {{RuneReq|Mind=1|Air=1}} || 5.5 || 6,600 || 8,250 || {{Coins|{{GEP|Mind rune}}+{{GEP|Air rune}}}} || {{Coins|{{GEP|Mind rune}}}} || {{Coins|({{GEP|Mind rune}})*1200}} || {{Coins|(({{GEP|Mind rune}})*1200)/(6600)}} || {{Coins|{{GEP|Mind rune}}}} || {{Coins|({{GEP|Mind rune}})*1200}} || {{Coins|(({{GEP|Mind rune}})*1200)/(6600)}}
+|-
+| 5 || [[File:Water Strike.png|center]] || [[Water Strike]] || {{RuneReq|Mind=1|Air=1|Water=1}} || 7.5 || 9,000 || 11,250 || {{Coins|{{GEP|Mind rune}}+{{GEP|Air rune}}+{{GEP|Water rune}}}} || {{Coins|{{GEP|Mind rune}}+{{GEP|Air rune}}}} || {{Coins|({{GEP|Mind rune}}+{{GEP|Air rune}})*1200}} || {{Coins|(({{GEP|Mind rune}}+{{GEP|Air rune}})*1200)/(9000)}}||{{Coins|{{GEP|Mind rune}}}} || {{Coins|({{GEP|Mind rune}})*1200}} || {{Coins|(({{GEP|Mind rune}})*1200)/(9000)}}
+|-
+| 9 || [[File:Earth Strike.png|center]] || [[Earth Strike]] || {{RuneReq|Mind=1|Earth=2|Air=1}} || 9.5 || 11,400 || 14,250|| {{Coins|{{GEP|Mind rune}}+{{GEP|Earth rune|2}}+{{GEP|Air rune}}}} || {{Coins|{{GEP|Mind rune}}+{{GEP|Air rune}}}} || {{Coins|({{GEP|Mind rune}}+{{GEP|Air rune}})*1200}} || {{Coins|(({{GEP|Mind rune}}+{{GEP|Air rune}})*1200)/(11400)}} || {{Coins|{{GEP|Mind rune}}}} || {{Coins|({{GEP|Mind rune}})*1200}} || {{Coins|(({{GEP|Mind rune}})*1200)/(11400)}}
+|-
+| 13 || [[File:Fire Strike.png|center]] || [[Fire Strike]] || {{RuneReq|Mind=1|Fire=3|Air=2}} || 11.5 || 13,800 || 17,250 || {{Coins|{{GEP|Mind rune}}+{{GEP|Fire rune|3}}+{{GEP|Air rune|2}}}} || {{Coins|{{GEP|Mind rune}}+{{GEP|Air rune|2}}}} || {{Coins|({{GEP|Mind rune}}+{{GEP|Air rune|2}})*1200}} || {{Coins|(({{GEP|Mind rune}}+{{GEP|Air rune|2}})*1200)/(13800)}} || {{Coins|{{GEP|Mind rune}}}} || {{Coins|({{GEP|Mind rune}})*1200}} || {{Coins|(({{GEP|Mind rune}})*1200)/(13800)}}
+|-
+| 17 || [[File:Wind Bolt.png|center]] || [[Wind Bolt]] || {{RuneReq|Chaos=1|Air=2}} || 13.5 || 16,200 || 20,250 || {{Coins|{{GEP|Chaos rune}}+{{GEP|Air rune|2}}}} || {{Coins|{{GEP|Chaos rune}}}} || {{Coins|({{GEP|Chaos rune}})*1200}} || {{Coins|(({{GEP|Chaos rune}})*1200)/(16200)}} ||{{Coins|{{GEP|Chaos rune}}}} || {{Coins|({{GEP|Chaos rune}})*1200}} || {{Coins|(({{GEP|Chaos rune}})*1200)/(16200)}}
+|-
+| 23 || [[File:Water Bolt.png|center]] || [[Water Bolt]] || {{RuneReq|Chaos=1|Water=2|Air=2}} || 16.5 || 19,800 || 24,750 || {{Coins|{{GEP|Chaos rune}}+{{GEP|Water rune|2}}+{{GEP|Air rune|2}}}} || {{Coins|{{GEP|Chaos rune}}+{{GEP|Air rune|2}}}} || {{Coins|({{GEP|Chaos rune}}+{{GEP|Air rune|2}})*1200}} || {{Coins|(({{GEP|Chaos rune}}+{{GEP|Air rune|2}})*1200)/(19800)}} || {{Coins|{{GEP|Chaos rune}}}} || {{Coins|({{GEP|Chaos rune}})*1200}} || {{Coins|(({{GEP|Chaos rune}})*1200)/(19800)}}
+|-
+| 29 || [[File:Earth Bolt.png|center]] || [[Earth Bolt]] || {{RuneReq|Chaos=1|Earth=3|Air=2}} || 19.5 || 23,400 || 29,250 || {{Coins|{{GEP|Chaos rune}}+{{GEP|Earth rune|3}}+{{GEP|Air rune|2}}}} || {{Coins|{{GEP|Chaos rune}}+{{GEP|Air rune|2}}}} || {{Coins|({{GEP|Chaos rune}}+{{GEP|Air rune|2}})*1200}} || {{Coins|(({{GEP|Chaos rune}}+{{GEP|Air rune|2}})*1200)/(23400)}} || {{Coins|{{GEP|Chaos rune}}}} || {{Coins|({{GEP|Chaos rune}})*1200}} || {{Coins|(({{GEP|Chaos rune}})*1200)/(23400)}}
+|-
+| 35 ||[[File:Fire Bolt.png|center]] || [[Fire Bolt]] || {{RuneReq|Chaos=1|Fire=4|Air=3}} || 22.5 || 27,000 || 33,750 || {{Coins|{{GEP|Chaos rune}}+{{GEP|Fire rune|4}}+{{GEP|Air rune|3}}}} || {{Coins|{{GEP|Chaos rune}}+{{GEP|Air rune|3}}}} || {{Coins|({{GEP|Chaos rune}}+{{GEP|Air rune|3}})*1200}} || {{Coins|(({{GEP|Chaos rune}}+{{GEP|Air rune|3}})*1200)/(27000)}} || {{Coins|{{GEP|Chaos rune}}}} || {{Coins|({{GEP|Chaos rune}})*1200}} || {{Coins|(({{GEP|Chaos rune}})*1200)/(27000)}}
+|-
+| 41 || [[File:Wind Blast.png|center]] || [[Wind Blast]] || {{RuneReq|Death=1|Air=3}} || 25.5 || 30,600 || 38,250 || {{Coins|{{GEP|Death rune}}+{{GEP|Air rune|3}}}} || {{Coins|{{GEP|Death rune}}}} || {{Coins|({{GEP|Death rune}})*1200}} || {{Coins|(({{GEP|Death rune}})*1200)/(30600)}} || {{Coins|{{GEP|Death rune}}}} || {{Coins|({{GEP|Death rune}})*1200}} || {{Coins|(({{GEP|Death rune}})*1200)/(30600)}}
+|-
+| 47 || [[File:Water Blast.png|center]] || [[Water Blast]] || {{RuneReq|Death=1|Water=3|Air=3}} || 28.5 || 34,200 || 42,750 || {{Coins|{{GEP|Death rune}}+{{GEP|Water rune|3}}+{{GEP|Air rune|3}}}} || {{Coins|{{GEP|Death rune}}+{{GEP|Air rune|3}}}} || {{Coins|({{GEP|Death rune}}+{{GEP|Air rune|3}})*1200}} || {{Coins|(({{GEP|Death rune}}+{{GEP|Air rune|3}})*1200)/(34200)}} || {{Coins|{{GEP|Death rune}}}} || {{Coins|({{GEP|Death rune}})*1200}} || {{Coins|(({{GEP|Death rune}})*1200)/(34200)}}
+|-
+| 53 || [[File:Earth Blast.png|center]] || [[Earth Blast]] || {{RuneReq|Death=1|Earth=4|Air=3}} || 31.5 || 37,800 || 47,250 || {{Coins|{{GEP|Death rune}}+{{GEP|Earth rune|4}}+{{GEP|Air rune|3}}}} || {{Coins|{{GEP|Death rune}}+{{GEP|Air rune|3}}}} || {{Coins|({{GEP|Death rune}}+{{GEP|Air rune|3}})*1200}} || {{Coins|(({{GEP|Death rune}}+{{GEP|Air rune|3}})*1200)/(37800)}} || {{Coins|{{GEP|Death rune}}}} || {{Coins|({{GEP|Death rune}})*1200}} || {{Coins|(({{GEP|Death rune}})*1200)/(37800)}}
+|-
+| 59 || [[File:Fire Blast.png|center]] || [[Fire Blast]] || {{RuneReq|Death=1|Fire=5|Air=4}} || 34.5 || 41,400 || 51,750 || {{Coins|{{GEP|Death rune}}+{{GEP|Fire rune|5}}+{{GEP|Air rune|4}}}} || {{Coins|{{GEP|Death rune}}+{{GEP|Air rune|4}}}} || {{Coins|({{GEP|Death rune}}+{{GEP|Air rune|4}})*1200}} || {{Coins|(({{GEP|Death rune}}+{{GEP|Air rune|4}})*1200)/(41400)}} || {{Coins|{{GEP|Death rune}}}} || {{Coins|({{GEP|Death rune}})*1200}} || {{Coins|(({{GEP|Death rune}})*1200)/(41400)}}
+|-
+| 62 || [[File:Wind Wave.png|center]] || [[Wind Wave]] || {{RuneReq|Blood=1|Air=5}} || 36 || 43,200 || 54,000 || {{Coins|{{GEP|Blood rune}}+{{GEP|Air rune|5}}}} || {{Coins|{{GEP|Blood rune}}}} || {{Coins|({{GEP|Blood rune}})*1200}} || {{Coins|(({{GEP|Blood rune}})*1200)/(43200)}} || {{Coins|{{GEP|Blood rune}}}} || {{Coins|({{GEP|Blood rune}})*1200}} || {{Coins|(({{GEP|Blood rune}})*1200)/(43200)}}
+|-
+| 65 || [[File:Water Wave.png|center]] || [[Water Wave]] || {{RuneReq|Blood=1|Water=7|Air=5}} || 37.5|| 45,000 || 56,250 || {{Coins|{{GEP|Blood rune}}+{{GEP|Water rune|7}}+{{GEP|Air rune|5}}}} || {{Coins|{{GEP|Blood rune}}+{{GEP|Air rune|5}}}} || {{Coins|({{GEP|Blood rune}}+{{GEP|Air rune|5}})*1200}} || {{Coins|(({{GEP|Blood rune}}+{{GEP|Air rune|5}})*1200)/(45000)}} || {{Coins|{{GEP|Blood rune}}}} || {{Coins|({{GEP|Blood rune}})*1200}} || {{Coins|(({{GEP|Blood rune}})*1200)/(45000)}}
+|-
+| 70 || [[File:Earth Wave.png|center]] || [[Earth Wave]] || {{RuneReq|Blood=1|Earth=7|Air=5}} || 40 || 48,000 || 60,000 || {{Coins|{{GEP|Blood rune}}+{{GEP|Earth rune|7}}+{{GEP|Air rune|5}}}} || {{Coins|{{GEP|Blood rune}}+{{GEP|Air rune|5}}}} || {{Coins|({{GEP|Blood rune}}+{{GEP|Air rune|5}})*1200}} || {{Coins|(({{GEP|Blood rune}}+{{GEP|Air rune|5}})*1200)/(48000)}} || {{Coins|{{GEP|Blood rune}}}} || {{Coins|({{GEP|Blood rune}})*1200}} || {{Coins|(({{GEP|Blood rune}})*1200)/(48000)}}
+|-
+| 75 || [[File:Fire Wave.png|center]] || [[Fire Wave]] || {{RuneReq|Blood=1|Fire=7|Air=5}} || 42.5 || 51,000 || 63,750 || {{Coins|{{GEP|Blood rune}}+{{GEP|Fire rune|7}}+{{GEP|Air rune|5}}}} || {{Coins|{{GEP|Blood rune}}+{{GEP|Air rune|5}}}} || {{Coins|({{GEP|Blood rune}}+{{GEP|Air rune|5}})*1200}} || {{Coins|(({{GEP|Blood rune}}+{{GEP|Air rune|5}})*1200)/(51000)}} || {{Coins|{{GEP|Blood rune}}}} || {{Coins|({{GEP|Blood rune}})*1200}} || {{Coins|(({{GEP|Blood rune}})*1200)/(51000)}}
+|-
+| 81 || [[File:Wind Surge.png|center]] || [[Wind Surge]] || {{RuneReq|Air=7|Wrath=1}} || 44.5 || 53,400 || 66,750 || {{Coins|{{GEP|Air rune|7}}+{{GEP|Wrath rune}}}} || {{Coins|{{GEP|Wrath rune}}}} || {{Coins|({{GEP|Wrath rune}})*1200}} || {{Coins|({{GEP|Wrath rune}})*1200/(51000)}} || {{Coins|{{GEP|Wrath rune}}}} || {{Coins|({{GEP|Wrath rune}})*1200}} || {{Coins|({{GEP|Wrath rune}})*1200/(51000)}}
+|-
+| 85 || [[File:Water Surge.png|center]] || [[Water Surge]] || {{RuneReq|Water=10|Air=7|Wrath=1}} || 46.5 || 55,800 || 69,750 || {{Coins|{{GEP|Water rune|10}}+{{GEP|Air rune|7}}+{{GEP|Wrath rune}}}} || {{Coins|{{GEP|Wrath rune}}+{{GEP|Air rune|7}}}} ||{{Coins|({{GEP|Wrath rune}}+{{GEP|Air rune|7}})*1200}} || {{Coins|(({{GEP|Wrath rune}}+{{GEP|Air rune|7}})*1200)/(55800)}} || {{Coins|{{GEP|Wrath rune}}}} ||{{Coins|({{GEP|Wrath rune}})*1200}} || {{Coins|(({{GEP|Wrath rune}})*1200)/(55800)}}
+|-
+| 90 || [[File:Earth Surge.png|center]] || [[Earth Surge]] || {{RuneReq|Earth=10|Air=7|Wrath=1}} || 48.5 || 58,200 || 72,750 || {{Coins|{{GEP|Earth rune|10}}+{{GEP|Air rune|7}}+{{GEP|Wrath rune}}}} || {{Coins|{{GEP|Wrath rune}}+{{GEP|Air rune|7}}}} || {{Coins|({{GEP|Wrath rune}}+{{GEP|Air rune|7}})*1200}} || {{Coins|(({{GEP|Wrath rune}}+{{GEP|Air rune|7}})*1200)/(58200)}} || {{Coins|{{GEP|Wrath rune}}}} || {{Coins|({{GEP|Wrath rune}})*1200}} || {{Coins|(({{GEP|Wrath rune}})*1200)/(58200)}}
+|-
+| 95 || [[File:Fire Surge.png|center]] || [[Fire Surge]] || {{RuneReq|Fire=10|Air=7|Wrath=1}} || 50.5 || 60,600 || 75,750 || {{Coins|{{GEP|Fire rune|10}}+{{GEP|Air rune|7}}+{{GEP|Wrath rune}}}} || {{Coins|{{GEP|Wrath rune}}+{{GEP|Air rune|7}}}} || {{Coins|({{GEP|Wrath rune}}+{{GEP|Air rune|7}})*1200}} || {{Coins|(({{GEP|Wrath rune}}+{{GEP|Air rune|7}})*1200)/(60600)}} || {{Coins|{{GEP|Wrath rune}}}} || {{Coins|({{GEP|Wrath rune}})*1200}} || {{Coins|(({{GEP|Wrath rune}})*1200)/(60600)}}
+|-
+|}
+{{notelist}}
+
+===Ancient Magicks===
+{| class="wikitable sortable"
+|-
+! Lvl
+! Icon
+! Name
+! Runes
+! Base XP/cast
+! Raw cost/cast {{efn|Raw cost assumes that all runes needed are bought.}}
+! Cost/cast {{efn|name=fnAncCost|Cost assumes that a [[kodai wand]] ({{Coins|{{GEP|Kodai wand}}}}) is used, which supplies infinite water runes. Elemental staves cannot be used as they do not provide auto-cast for ancient spells.}}
+! XP/h {{efn|Each game tick is 0.6s, a magic combat spell takes 5 ticks, so in 1 hour a player can cast ("splash") 1,200 combat spells.}}
+! Cost/h {{efn|name=fnAncCost}}
+! GP/XP {{efn|name=fnAncCost}}
+! GP/XP {{efn|Assumes the price of [[blighted ancient ice sack]]s ({{Coins|{{GEP|Blighted ancient ice sack}}}}), use of which is restricted to certain areas or worlds.}}
+|-
+| 50 || [[File:Smoke Rush.png|center]] || [[Smoke Rush]] || {{RuneReq|Death=2|Chaos=2|Fire=1|Air=1}} || 30 || {{Coins|{{GEP|Death rune|2}}+{{GEP|Chaos rune|2}}+{{GEP|Fire rune}}+1{{GEP|Air rune}}}} || {{Coins|{{GEP|Death rune|2}}+{{GEP|Chaos rune|2}}+{{GEP|Fire rune}}+1{{GEP|Air rune}}}} || 36,000 || {{Coins|({{GEP|Death rune|2}}+{{GEP|Chaos rune|2}}+{{GEP|Fire rune}}+1{{GEP|Air rune}})*1200}} || {{Coins|({{GEP|Death rune|2}}+{{GEP|Chaos rune|2}}+{{GEP|Fire rune}}+1{{GEP|Air rune}})/(30)}}
+|-
+| 52 || [[File:Shadow Rush.png|center]] || [[Shadow Rush]] || {{RuneReq|Soul=1|Death=2|Chaos=2|Air=1}} || 31 || {{Coins|{{GEP|Soul rune}}+{{GEP|Death rune|2}}+{{GEP|Chaos rune|2}}+1{{GEP|Air rune}}}} || {{Coins|{{GEP|Soul rune}}+{{GEP|Death rune|2}}+{{GEP|Chaos rune|2}}+1{{GEP|Air rune}}}} || 37,200 || {{Coins|({{GEP|Soul rune}}+{{GEP|Death rune|2}}+{{GEP|Chaos rune|2}}+1{{GEP|Air rune}})*1200}} || {{Coins|({{GEP|Soul rune}}+{{GEP|Death rune|2}}+{{GEP|Chaos rune|2}}+1{{GEP|Air rune}})/(31)}}
+|-
+| 56 || [[File:Blood Rush.png|center]] || [[Blood Rush]] || {{RuneReq|Blood=1|Death=2|Chaos=2}} || 33 || {{Coins|{{GEP|Blood rune}}+{{GEP|Death rune|2}}+{{GEP|Chaos rune|2}}}} || {{Coins|{{GEP|Blood rune}}+{{GEP|Death rune|2}}+{{GEP|Chaos rune|2}}}} || 39,600 || {{Coins|({{GEP|Blood rune}}+{{GEP|Death rune|2}}+{{GEP|Chaos rune|2}})*1200}} || {{Coins|({{GEP|Blood rune}}+{{GEP|Death rune|2}}+{{GEP|Chaos rune|2}})/(33)}}
+|-
+| 58 || [[File:Ice Rush.png|center]] || [[Ice Rush]] || {{RuneReq|Death=2|Chaos=2|Water=2}} || 34 || {{Coins|{{GEP|Death rune|2}}+{{GEP|Chaos rune|2}}+{{GEP|Water rune|2}}}} || {{Coins|{{GEP|Death rune|2}}+{{GEP|Chaos rune|2}}}} || 40,800 || {{Coins|({{GEP|Death rune|2}}+{{GEP|Chaos rune|2}})*1200}} || {{Coins|({{GEP|Death rune|2}}+{{GEP|Chaos rune|2}})/(34)}} || {{Coins|({{GEP|Blighted ancient ice sack|1}})/(34)}}
+|-
+| 62 || [[File:Smoke Burst.png|center]] || [[Smoke Burst]] || {{RuneReq|Death=2|Chaos=4|Fire=2|Air=2}} || 36 || {{Coins|{{GEP|Death rune|2}}+{{GEP|Chaos rune|4}}+{{GEP|Fire rune|2}}+2{{GEP|Air rune}}}} || {{Coins|{{GEP|Death rune|2}}+{{GEP|Chaos rune|4}}+{{GEP|Fire rune|2}}+2{{GEP|Air rune}}}} || 43,200 || {{Coins|({{GEP|Death rune|2}}+{{GEP|Chaos rune|4}}+{{GEP|Fire rune|2}}+2{{GEP|Air rune}})*1200}} || {{Coins|({{GEP|Death rune|2}}+{{GEP|Chaos rune|4}}+{{GEP|Fire rune|2}}+2{{GEP|Air rune}})/(36)}}
+|-
+| 64 || [[File:Shadow Burst.png|center]] || [[Shadow Burst]] || {{RuneReq|Soul=2|Death=2|Chaos=4|Air=1}} || 37 || {{Coins|{{GEP|Soul rune|2}}+{{GEP|Death rune|2}}+{{GEP|Chaos rune|4}}+1{{GEP|Air rune}}}} || {{Coins|{{GEP|Soul rune|2}}+{{GEP|Death rune|2}}+{{GEP|Chaos rune|4}}+1{{GEP|Air rune}}}} || 44,400 || {{Coins|({{GEP|Soul rune|2}}+{{GEP|Death rune|2}}+{{GEP|Chaos rune|4}}+1{{GEP|Air rune}})*1200}} || {{Coins|({{GEP|Soul rune|2}}+{{GEP|Death rune|2}}+{{GEP|Chaos rune|4}}+1{{GEP|Air rune}})/(37)}}
+|-
+| 68 || [[File:Blood Burst.png|center]] || [[Blood Burst]] || {{RuneReq|Blood=2|Death=2|Chaos=4}} || 39 || {{Coins|{{GEP|Blood rune|2}}+{{GEP|Death rune|2}}+{{GEP|Chaos rune|4}}}} || {{Coins|{{GEP|Blood rune|2}}+{{GEP|Death rune|2}}+{{GEP|Chaos rune|4}}}} || 46,800 || {{Coins|({{GEP|Blood rune|2}}+{{GEP|Death rune|2}}+{{GEP|Chaos rune|4}})*1200}} || {{Coins|({{GEP|Blood rune|2}}+{{GEP|Death rune|2}}+{{GEP|Chaos rune|4}})/(39)}}
+|-
+| 70 || [[File:Ice Burst.png|center]] || [[Ice Burst]] || {{RuneReq|Death=2|Chaos=4|Water=4}} || 40 || {{Coins|{{GEP|Death rune|2}}+{{GEP|Chaos rune|4}}+{{GEP|Water rune|4}}}} || {{Coins|{{GEP|Death rune|2}}+{{GEP|Chaos rune|4}}}} || 48,000 || {{Coins|({{GEP|Death rune|2}}+{{GEP|Chaos rune|4}})*1200}} || {{Coins|({{GEP|Death rune|2}}+{{GEP|Chaos rune|4}})/(40)}} || {{Coins|({{GEP|Blighted ancient ice sack|1}})/(40)}}
+|-
+| 74 || [[File:Smoke Blitz.png|center]] || [[Smoke Blitz]] || {{RuneReq|Blood=2|Death=2|Fire=2|Air=2}} || 42 || {{Coins|{{GEP|Blood rune|2}}+{{GEP|Death rune|2}}+{{GEP|Fire rune|2}}+2{{GEP|Air rune}}}} || {{Coins|{{GEP|Blood rune|2}}+{{GEP|Death rune|2}}+{{GEP|Fire rune|2}}+2{{GEP|Air rune}}}} || 50,400 || {{Coins|({{GEP|Blood rune|2}}+{{GEP|Death rune|2}}+{{GEP|Fire rune|2}}+2{{GEP|Air rune}})*1200}} || {{Coins|({{GEP|Blood rune|2}}+{{GEP|Death rune|2}}+{{GEP|Fire rune|2}}+2{{GEP|Air rune}})/(42)}}
+|-
+| 76 || [[File:Shadow Blitz.png|center]] || [[Shadow Blitz]] || {{RuneReq|Soul=2|Blood=2|Death=2|Air=2}} || 43 || {{Coins|{{GEP|Soul rune|2}}+{{GEP|Blood rune|2}}+{{GEP|Death rune|2}}+2{{GEP|Air rune}}}} || {{Coins|{{GEP|Soul rune|2}}+{{GEP|Blood rune|2}}+{{GEP|Death rune|2}}+2{{GEP|Air rune}}}} || 51,600 || {{Coins|({{GEP|Soul rune|2}}+{{GEP|Blood rune|2}}+{{GEP|Death rune|2}}+2{{GEP|Air rune}})*1200}} || {{Coins|({{GEP|Soul rune|2}}+{{GEP|Blood rune|2}}+{{GEP|Death rune|2}}+2{{GEP|Air rune}})/(43)}}
+|-
+| 80 || [[File:Blood Blitz.png|center]] || [[Blood Blitz]] || {{RuneReq|Blood=4|Death=2}} || 45 || {{Coins|{{GEP|Blood rune|4}}+{{GEP|Death rune|2}}}} || {{Coins|{{GEP|Blood rune|4}}+{{GEP|Death rune|2}}}} || 54,000 || {{Coins|({{GEP|Blood rune|4}}+{{GEP|Death rune|2}})*1200}} || {{Coins|({{GEP|Blood rune|4}}+{{GEP|Death rune|2}})/(45)}}
+|-
+| 82 || [[File:Ice Blitz.png|center]] || [[Ice Blitz]] || {{RuneReq|Blood=2|Death=2|Water=3}} || 46 || {{Coins|{{GEP|Blood rune|2}}+{{GEP|Death rune|2}}+{{GEP|Water rune|3}}}} || {{Coins|{{GEP|Blood rune|2}}+{{GEP|Death rune|2}}}} || 55,200 || {{Coins|({{GEP|Blood rune|2}}+{{GEP|Death rune|2}})*1200}} || {{Coins|({{GEP|Blood rune|2}}+{{GEP|Death rune|2}})/(46)}} || {{Coins|({{GEP|Blighted ancient ice sack|1}})/(46)}}
+|-
+| 86 || [[File:Smoke Barrage.png|center]] || [[Smoke Barrage]] || {{RuneReq|Blood=2|Death=4|Fire=4|Air=4}} || 48 || {{Coins|{{GEP|Blood rune|2}}+{{GEP|Death rune|4}}+{{GEP|Fire rune|4}}+4{{GEP|Air rune}}}} || {{Coins|{{GEP|Blood rune|2}}+{{GEP|Death rune|4}}+{{GEP|Fire rune|4}}+4{{GEP|Air rune}}}} || 57,600 || {{Coins|({{GEP|Blood rune|2}}+{{GEP|Death rune|4}}+{{GEP|Fire rune|4}}+4{{GEP|Air rune}})*1200}} || {{Coins|({{GEP|Blood rune|2}}+{{GEP|Death rune|4}}+{{GEP|Fire rune|4}}+4{{GEP|Air rune}})/(48)}}
+|-
+| 88 || [[File:Shadow Barrage.png|center]] || [[Shadow Barrage]] || {{RuneReq|Soul=3|Blood=2|Death=4|Air=4}} || 49 || {{Coins|{{GEP|Soul rune|3}}+{{GEP|Blood rune|2}}+{{GEP|Death rune|4}}+4{{GEP|Air rune}}}} || {{Coins|{{GEP|Soul rune|3}}+{{GEP|Blood rune|2}}+{{GEP|Death rune|4}}+4{{GEP|Air rune}}}} || 58,800 || {{Coins|({{GEP|Soul rune|3}}+{{GEP|Blood rune|2}}+{{GEP|Death rune|4}}+4{{GEP|Air rune}})*1200}} || {{Coins|({{GEP|Soul rune|3}}+{{GEP|Blood rune|2}}+{{GEP|Death rune|4}}+4{{GEP|Air rune}})/(49)}}
+|-
+| 92 || [[File:Blood Barrage.png|center]] || [[Blood Barrage]] || {{RuneReq|Soul=1|Blood=4|Death=4}} || 51 || {{Coins|{{GEP|Soul rune}}+{{GEP|Blood rune|4}}+{{GEP|Death rune|4}}}} || {{Coins|{{GEP|Soul rune}}+{{GEP|Blood rune|4}}+{{GEP|Death rune|4}}}} || 61,200 || {{Coins|({{GEP|Soul rune}}+{{GEP|Blood rune|4}}+{{GEP|Death rune|4}})*1200}} || {{Coins|({{GEP|Soul rune}}+{{GEP|Blood rune|4}}+{{GEP|Death rune|4}})/(51)}}
+|-
+| 94 || [[File:Ice Barrage.png|center]] || [[Ice Barrage]] || {{RuneReq|Blood=2|Death=4|Water=6}} || 52 || {{Coins|{{GEP|Blood rune|2}}+{{GEP|Death rune|4}}+{{GEP|Water rune|6}}}} || {{Coins|{{GEP|Blood rune|2}}+{{GEP|Death rune|4}}}} || 62,400 || {{Coins|({{GEP|Blood rune|2}}+{{GEP|Death rune|4}})*1200}} || {{Coins|({{GEP|Blood rune|2}}+{{GEP|Death rune|4}})/(52)}} || {{Coins|({{GEP|Blighted ancient ice sack|1}})/(52)}}
+|-
+|}
+{{notelist}}
+
+===Arceuus spellbook===
+The [[demonbane spells]] of the [[Arceuus spellbook]] can only be cast on [[Demon (attribute)|demonic monsters]]. Magic attack bonus needs to be -64 or lower to always splash, and equipping a [[tome of fire]] or [[skull sceptre]] will make that more difficult to reach while saving runes. Weaker demonic monsters such as [[icefiend]]s and [[pyrefiend]]s are ideal given their low stats, however armour will need to maximise [[Magical melee]] while keeping Magic accuracy low enough to splash. Players can also reanimate an [[Ensouled imp head]] to splash at the [[Dark Altar]] to take less damage. Unlike regular imps, reanimated ones will not teleport away.
+
+{| class="wikitable sortable"
+|-
+! Lvl
+! Icon
+! Name
+! Runes
+! Base XP/cast
+! XP/h {{efn|Each game tick is 0.6s, a magic combat spell takes 5 ticks, so in 1 hour a player can cast (splash) 1,200 combat spells.}}
+! Raw cost/cast {{efn|name=fnArcFireRune|Includes the cost of fire runes.}}
+! Cost/cast ([[Tome of Fire]]) {{efn|name=fnArcTome|The [[tome of fire]] does not consume pages when autocasting Arceuus Spells. Therefore, the cost of burnt pages is ignored.}}
+! Raw Cost/h {{efn|name=fnArcFireRune}}
+! Cost/h ([[Tome of Fire]]) {{efn|name=fnArcTome}}
+! GP/XP {{efn|name=fnArcFireRune}}
+! GP/XP ([[Tome of Fire]]) {{efn|name=fnArcTome}}
+|-
+| 35 || [[File:Ghostly_Grasp.png|center]] || [[Ghostly Grasp]] || {{RuneReq|Air=4|Chaos=1}} || 22.5 || 27,000 || {{Coins|{{GEP|Air rune}}*4+{{GEP|Chaos rune}}*1}} || N/A || {{Coins|({{GEP|Air rune}}*4+{{GEP|Chaos rune}}*1)*1200}} || N/A || {{Coins|({{GEP|Air rune}}*4+{{GEP|Chaos rune}}*1)/22.5}} || N/A
+|-
+| 44 || [[File:Inferior Demonbane.png|center]] || [[Inferior Demonbane]] || {{RuneReq|Fire=3|Chaos=1}}|| 27 || 32,400 || {{Coins|{{GEP|Fire rune}}*4+{{GEP|Chaos rune}}}} || {{Coins|{{GEP|Chaos rune}}}} || {{Coins|({{GEP|Fire rune}}*4+{{GEP|Chaos rune}})*1200}} || {{Coins|({{GEP|Chaos rune}})*1200}} || {{Coins|({{GEP|Fire rune}}*4+{{GEP|Chaos rune}})/27}} || {{Coins|({{GEP|Chaos rune}}/27)}}
+|-
+| 56 || [[File:Skeletal_Grasp.png|center]] || [[Skeletal Grasp]] {{efn|name=fnAKD|Requires completion of the quest [[A Kingdom Divided]].}} || {{RuneReq|Earth=8|Death=1}} || 33 || 39,600 || {{Coins|{{GEP|Earth rune}}*8+{{GEP|Death rune}}*1}} || N/A || {{Coins|({{GEP|Earth rune}}*8+{{GEP|Death rune}}*1)*1200}} || N/A || {{Coins|({{GEP|Earth rune}}*4+{{GEP|Death rune}}*1)/33}} || N/A
+|-
+| 62 || [[File:Superior Demonbane.png|center]] || [[Superior Demonbane]] {{efn|name=fnAKD}} || {{RuneReq|Fire=5|Soul=1}}|| 36 || 43,200 || {{Coins|{{GEP|Fire rune}}*8+{{GEP|Soul rune}}}} || {{Coins|{{GEP|Soul rune}}}} || {{Coins|({{GEP|Fire rune}}*8+{{GEP|Soul rune}})*1200}} || {{Coins|({{GEP|Soul rune}})*1200}} || {{Coins|({{GEP|Fire rune}}*8+{{GEP|Soul rune}})/36}} || {{Coins|({{GEP|Soul rune}}/36)}}
+|-
+| 79 || [[File:Undead_Grasp.png|center]] || [[Undead Grasp]] {{efn|name=fnAKD}} || {{RuneReq|Fire=12|Blood=1}} || 46.5 || 55,800 || {{Coins|{{GEP|Fire rune}}*12+{{GEP|Blood rune}}*1}} || {{Coins|{{GEP|Blood rune}}*1}} || {{Coins|({{GEP|Fire rune}}*12+{{GEP|Blood rune}}*1)*1200}} || {{Coins|({{GEP|Blood rune}}*1)*1200}} || {{Coins|({{GEP|Fire rune}}*12+{{GEP|Blood rune}}*1)/46.5}} || {{Coins|({{GEP|Blood rune}}*1)/46.5}}
+|-
+| 82 || [[File:Dark Demonbane.png|center]] || [[Dark Demonbane]] {{efn|name=fnAKD}} || {{RuneReq|Fire=7|Soul=2}}|| 43.5 || 52,200 || {{Coins|{{GEP|Fire rune}}*12+{{GEP|Soul rune}}*2}} || {{Coins|{{GEP|Soul rune}}*2}} || {{Coins|({{GEP|Fire rune}}*12+{{GEP|Soul rune}}*2)*1200}} || {{Coins|({{GEP|Soul rune}}*2)*1200}} || {{Coins|({{GEP|Fire rune}}*12+{{GEP|Soul rune}}*2)/43.5}} || {{Coins|({{GEP|Soul rune}}*2)/43.5}}
+|}
+{{notelist}}
+
+==30 to 99 strategies==
+
+Total experience required: 13,021,068 Magic experience.
+
+{| class="wikitable sortable"
+|-
+! Strategy || # of splashes || Time (hr) || Cost - Combination Staff
+!Cost - Elemental Staff (F2P)
+|-
+| [[File:Wind Strike.png]] || 2,367,467 || 1,973.0 || {{Coins|(13021068/5.5)*{{GEP|Mind rune}}}} || {{Coins|(13021068/5.5)*{{GEP|Mind rune}}}}
+|-
+| [[File:Water Strike.png]] || 1,736,143 || 1,446.9 || {{Coins|(13021068/7.5)*{{GEP|Mind rune}}}} || {{Coins|(13021068/7.5)*({{GEP|Mind rune}}+{{GEP|Water rune}})}}
+|-
+| [[File:Earth Strike.png]] || 1,370,639 || 1,142.3 || {{Coins|(13021068/9.5)*{{GEP|Mind rune}}}} || {{Coins|(13021068/9.5)*({{GEP|Mind rune}}+{{GEP|Earth rune}})}}
+|-<!-- (14110/11.5+220413/11.5+962535/11.5+7561137/11.5+4262873/11.5) -->
+| [[File:Fire Strike.png]] || 1,132,267 || 943.6 || {{Coins|(14110/11.5+220413/11.5+962535/11.5+7561137/11.5+4262873/11.5)*{{GEP|Mind rune}}}} || {{Coins|(14110/11.5+220413/11.5+962535/11.5+7561137/11.5+4262873/11.5)*({{GEP|Mind rune}}+(2*{{GEP|Air rune}}))}}
+|-<!-- (14110/11.5+220413/22.5+962535/22.5+7561137/22.5+4262873/22.5) -->
+| [[File:Fire Strike.png]] <math>\rightarrow </math> [[File:Fire Bolt.png]] || 579,314 || 482.8 || {{Coins|(14110/11.5)*{{GEP|Mind rune}}+(220413/22.5+962535/22.5+7561137/22.5+4262873/22.5)*{{GEP|Chaos rune}}}} || {{Coins|(14110/11.5)*({{GEP|Mind rune}}+(2*{{GEP|Air rune}}))+(220413/22.5+962535/22.5+7561137/22.5+4262873/22.5)*({{GEP|Chaos rune}}+(3*{{GEP|Air rune}}))}}
+|-<!-- (14110/11.5+220413/22.5+962535/34.5+7561137/34.5+4262873/34.5) -->
+| [[File:Fire Strike.png]] <math>\rightarrow </math> [[File:Fire Bolt.png]] <math>\rightarrow </math> [[File:Fire Blast.png]] || 381,648 || 318.1 || {{Coins|(14110/11.5)*{{GEP|Mind rune}}+(220413/22.5)*{{GEP|Chaos rune}}+(962535/34.5+7561137/34.5+4262873/34.5)*{{GEP|Death rune}}}} || {{Coins|(14110/11.5)*({{GEP|Mind rune}}+(2*{{GEP|Air rune}}))+(220413/22.5)*({{GEP|Chaos rune}}+(3*{{GEP|Air rune}}))+(962535/34.5+7561137/34.5+4262873/34.5)*({{GEP|Death rune}}+(4*{{GEP|Air rune}}))}}
+|-<!-- (14110/11.5+220413/22.5+962535/34.5+7561137/42.5+4262873/42.5) -->
+| [[File:Fire Strike.png]] <math>\rightarrow </math> [[File:Fire Bolt.png]] <math>\rightarrow </math> [[File:Fire Blast.png]] <math>\rightarrow </math> [[File:Fire Wave.png]] || 317,135 || 264.3 || {{Coins|(14110/11.5)*{{GEP|Mind rune}}+(220413/22.5)*{{GEP|Chaos rune}}+(962535/34.5)*{{GEP|Death rune}}+(7561137/42.5+4262873/42.5)*{{GEP|Blood rune}}}}
+|Members Only Spells
+|-<!-- (14110/11.5+220413/22.5+962535/34.5+7561137/42.5+4262873/50.5) -->
+| [[File:Fire Strike.png]] <math>\rightarrow </math> [[File:Fire Bolt.png]] <math>\rightarrow </math> [[File:Fire Blast.png]] <math>\rightarrow </math> [[File:Fire Wave.png]] <math>\rightarrow </math> [[File:Fire Surge.png]] || 301,246 || 251.1 || {{Coins|(14110/11.5)*{{GEP|Mind rune}}+(220413/22.5)*{{GEP|Chaos rune}}+(962535/34.5)*{{GEP|Death rune}}+(7561137/42.5)*{{GEP|Blood rune}}+(4262873/50.5)*{{GEP|Wrath rune}}}}
+|Members Only Spells
+|}
+
+==Locations==
+If the monster you are splashing on can attack you, make sure that your defensive bonuses are sufficiently high so it won't slowly kill you over time. Commonly used monsters are [[rat]]s, [[seagull]]s, and [[Spider|spiders]], though rats in member's worlds can be killed by [[Cat|cats]].
+
+Popular locations include the seagulls in [[Port Sarim]] and [[Port Piscarilius]]. The chickens near [[Captain Barnaby]] may also be a good choice, as they are close to a bank and usually not too crowded. The [[Sailors' amulet]] provides an instant teleport directly to a seagull using the [[Red Rock]] teleport provided you have completed [[The Red Reef]] quest.
+
+Players may also elect to check the [[Bestiary/Levels 1 to 10|bestiary]] to find a suitable creature & location themselves.
+
+[[File:Splashing restricted area.png|thumb|Map provided by Jagex, outlining where users will gain no Magic experience if splashing.]]
+The only exception is the area in and surrounding [[Lumbridge]], including the castle basement. Here, spells yield no experience for casting if a player's magic accuracy is too low to deal damage. This was done because the large amount of players splashing on rats looked odd to new players.{{CiteNews |url=https://secure.runescape.com/m=news/last-man-standing-beta-and-splashing-restrictions?oldschool=1 |title=Last Man Standing Beta and Splashing Restrictions |newsdate=11 July 2019}}
+
+{{LocTableHead}}
+{{LocLine
+|name = Rat
+|location = House west of the [[Grand Exchange]]
+|leagueRegion = No
+|levels = 1
+|members = No
+|mapID = 0
+|plane = 0
+|x:3119,y:3485|x:3122,y:3487|x:3125,y:3485
+|mtype = pin
+}}
+
+{{LocLine
+|name = Rat
+|location = South of [[Slepe]]
+|leagueRegion = No
+|levels = 1
+|members = Yes
+|mapID = 0
+|plane = 0
+|x:3740,y:3274|x:3742,y:3272|x:3745,y:3270|x:3745,y:3275|x:3746,y:3278|x:3747,y:3272|x:3750,y:3275|x:3727,y:3304|x:3729,y:3302
+|mtype = pin
+}}
+
+{{LocLine
+|name = Rat
+|location = [[Lovakengj]]
+|leagueRegion = No
+|levels = 1
+|members = Yes
+|mapID = 0
+|plane = 0
+|x:1442,y:3825|x:1442,y:3839|x:1443,y:3822|x:1536,y:3719|x:1507,y:3788|x:1423,y:3819|x:1424,y:3829|x:1531,y:3805|x:1545,y:3802|x:1555,y:3794|x:1446,y:3750|x:1601,y:3724|x:1565,y:3759|x:1430,y:3786|x:1432,y:3787|x:1433,y:3785|x:1566,y:3810|x:1566,y:3827|x:1559,y:3737
+|mtype = pin
+}}
+
+{{LocLine
+|name = Rat
+|location = [[Ruins (east)]]
+|leagueRegion = No
+|levels = 1
+|members = No
+|mapID = 0
+|plane = 0
+|x:3182,y:3726|x:3183,y:3724|x:3185,y:3725
+|mtype = pin
+}}
+
+{{LocLine
+|name = Rat
+|location = [[Ferox Enclave]]
+|leagueRegion = No
+|levels = 1
+|members = No
+|mapID = 0
+|plane = 0
+|x:3136,y:3630|x:3142,y:3628|x:3146,y:3626|x:3146,y:3633|x:3149,y:3638|x:3150,y:3631|x:3158,y:3645|x:3160,y:3644|x:3161,y:3646
+|mtype = pin
+}}
+
+{{LocLine
+|name = Rat
+|location = [[Port Piscarilius]]
+|leagueRegion = No
+|levels = 1
+|members = Yes
+|mapID = 0
+|plane = 0
+|x:1752,y:3761|x:1789,y:3717|x:1785,y:3777|x:1770,y:3738|x:1774,y:3710|x:1847,y:3724|x:1747,y:3790|x:1756,y:3780|x:1770,y:3784|x:1777,y:3790|x:1815,y:3715|x:1834,y:3747|x:1836,y:3742|x:1749,y:3733|x:1753,y:3727|x:1786,y:3747|x:1803,y:3738|x:1803,y:3747|x:1806,y:3755|x:1807,y:3753|x:1812,y:3756|x:1813,y:3743|x:1813,y:3755|x:1814,y:3757
+|mtype = pin
+}}
+
+{{LocLine
+|name = Rat
+|location = House west of [[McGrubor's Wood]]
+|leagueRegion = No
+|levels = 1
+|members = Yes
+|mapID = 0
+|plane = 0
+|x:2610,y:3479|x:2611,y:3475|x:2614,y:3478
+|mtype = pin
+}}
+
+{{LocLine
+|name = Rat
+|location = [[Port Sarim jail]]
+|leagueRegion = No
+|levels = 1
+|members = No
+|mapID = 0
+|plane = 0
+|x:3011,y:3189|x:3013,y:3183|x:3013,y:3190|x:3013,y:3194|x:3015,y:3182
+|mtype = pin
+}}
+
+{{LocLine
+|name = Rat
+|location = [[Draynor Village]]
+|leagueRegion = No
+|levels = 1
+|members = No
+|mapID = 0
+|plane = 0
+|x:3100,y:3273|x:3100,y:3277
+|mtype = pin
+}}
+
+{{LocLine
+|name = Rat
+|location = South-east of [[Mount Quidamortem]]
+|leagueRegion = No
+|levels = 1
+|members = Yes
+|mapID = 0
+|plane = 0
+|x:1344,y:3492|x:1345,y:3486|x:1346,y:3483|x:1347,y:3492|x:1349,y:3490|x:1350,y:3487|x:1351,y:3496|x:1352,y:3490|x:1353,y:3492|x:1354,y:3488|x:1354,y:3495|x:1355,y:3484|x:1358,y:3490|x:1358,y:3495|x:1359,y:3498|x:1360,y:3487|x:1364,y:3485|x:1336,y:3485
+|mtype = pin
+}}
+
+{{LocLine
+|name = Rat
+|location = Farm south of [[Falador]]
+|leagueRegion = No
+|levels = 1
+|members = No
+|mapID = 0
+|plane = 0
+|x:3015,y:3295|x:3019,y:3296
+|mtype = pin
+}}
+
+{{LocLine
+|name = Rat
+|location = South-east of the [[Farming Guild]]
+|leagueRegion = No
+|levels = 1
+|members = Yes
+|mapID = 0
+|plane = 0
+|x:1294,y:3706|x:1303,y:3709
+|mtype = pin
+}}
+
+{{LocLine
+|name = Rat
+|location = [[Arceuus]]
+|leagueRegion = No
+|levels = 1
+|members = Yes
+|mapID = 0
+|plane = 0
+|x:1594,y:3832
+|mtype = pin
+}}
+
+{{LocLine
+|name = Rat
+|location = North of the [[Chaos Temple (Wilderness)]]
+|leagueRegion = No
+|levels = 1
+|members = No
+|mapID = 0
+|plane = 0
+|x:3251,y:3677|x:3252,y:3673|x:3252,y:3676|x:3257,y:3668|x:3260,y:3670|x:3261,y:3673
+|mtype = pin
+}}
+
+{{LocLine
+|name = Rat
+|location = [[Gertrude]]'s House
+|leagueRegion = No
+|levels = 1
+|members = No
+|mapID = 0
+|plane = 0
+|x:3151,y:3414
+|mtype = pin
+}}
+
+{{LocLine
+|name = Rat
+|location = [[Fire Altar]]
+|leagueRegion = No
+|levels = 1
+|members = No
+|mapID = 0
+|plane = 0
+|x:3319,y:3250
+|mtype = pin
+}}
+
+{{LocLine
+|name = Rat
+|location = [[Port Phasmatys]]
+|leagueRegion = No
+|levels = 1
+|members = Yes
+|mapID = 0
+|plane = 0
+|x:3713,y:3492|x:3714,y:3498
+|mtype = pin
+}}
+
+{{LocLine
+|name = Rat
+|location = South of [[Kourend Castle]]
+|leagueRegion = No
+|levels = 1
+|members = Yes
+|mapID = 0
+|plane = 0
+|x:1652,y:3635|x:1650,y:3609|x:1662,y:3603|x:1620,y:3602
+|mtype = pin
+}}
+
+{{LocLine
+|name = Rat
+|location = [[Mos Le'Harmless]]
+|leagueRegion = No
+|levels = 1
+|members = Yes
+|mapID = 0
+|plane = 0
+|x:3682,y:2948|x:3688,y:2947
+|mtype = pin
+}}
+
+{{LocLine
+|name = Rat
+|location = Lunar Isle Ship
+|leagueRegion = No
+|levels = 1
+|members = Yes
+|mapID = 0
+|plane = 0
+|x:2223,y:3793|x:2226,y:3800
+|mtype = pin
+}}
+
+{{LocLine
+|name = Rat
+|location = [[Rimmington]]
+|leagueRegion = No
+|levels = 1
+|members = No
+|mapID = 0
+|plane = 0
+|x:2953,y:3204|x:2955,y:3202|x:2959,y:3202|x:2960,y:3205
+|mtype = pin
+}}
+
+{{LocLine
+|name = Rat
+|location = [[Burgh De Rott]]
+|leagueRegion = No
+|levels = 1
+|members = Yes
+|mapID = 0
+|plane = 0
+|x:3483,y:3210|x:3489,y:3211|x:3490,y:3243|x:3492,y:3228|x:3496,y:3230|x:3496,y:3242|x:3498,y:3212|x:3500,y:3224|x:3505,y:3230|x:3506,y:3243|x:3508,y:3225|x:3512,y:3228|x:3516,y:3222
+|mtype = pin
+}}
+
+{{LocLine
+|name = Rat
+|location = [[Brimhaven]]
+|leagueRegion = No
+|levels = 1
+|members = Yes
+|mapID = 0
+|plane = 0
+|x:2807,y:3167|x:2810,y:3170
+|mtype = pin
+}}
+
+{{LocLine
+|name = Rat
+|location = [[West Ruins]]
+|leagueRegion = No
+|levels = 1
+|members = No
+|mapID = 0
+|plane = 0
+|x:2954,y:3707|x:2955,y:3702|x:2956,y:3704|x:2958,y:3706|x:2960,y:3702|x:2966,y:3691|x:2967,y:3688|x:2973,y:3686|x:2973,y:3690|x:2974,y:3705|x:2976,y:3697|x:2981,y:3699|x:2996,y:3700|x:2997,y:3702|x:2999,y:3700|x:3000,y:3703
+|mtype = pin
+}}
+
+{{LocLine
+|name = Rat
+|location = [[Sinclair Mansion]]
+|leagueRegion = No
+|levels = 1
+|members = Yes
+|mapID = 0
+|plane = 0
+|x:2720,y:3583|x:2725,y:3576|x:2728,y:3580|x:2730,y:3571|x:2730,y:3574
+|mtype = pin
+}}
+
+{{LocLine
+|name = Rat
+|location = [[Lunar Isle]]
+|leagueRegion = No
+|levels = 1
+|members = Yes
+|mapID = 0
+|plane = 0
+|x:2117,y:3887
+|mtype = pin
+}}
+
+{{LocLine
+|name = Rat
+|location = South of the [[Farming Guild]]
+|leagueRegion = No
+|levels = 1
+|members = Yes
+|mapID = 0
+|plane = 0
+|x:1252,y:3692|x:1253,y:3688|x:1256,y:3689|x:1258,y:3688|x:1258,y:3691
+|mtype = pin
+}}
+
+{{LocLine
+|name = Rat
+|location = [[Draynor Manor]]
+|leagueRegion = No
+|levels = 1
+|members = No
+|mapID = 0
+|plane = 0
+|x:3099,y:3366|x:3101,y:3355
+|mtype = pin
+}}
+
+{{LocLine
+|name = Rat
+|location = North-west of [[Hosidius]] Town Square
+|leagueRegion = No
+|levels = 1
+|members = Yes
+|mapID = 0
+|plane = 0
+|x:1731,y:3616|x:1733,y:3622|x:1739,y:3612|x:1743,y:3618
+|mtype = pin
+}}
+
+{{LocLine
+|name = Rat
+|location = [[Melzar's Maze]]
+|leagueRegion = No
+|levels = 1
+|members = No
+|mapID = 0
+|plane = 0
+|x:2923,y:3251|x:2927,y:3251|x:2930,y:3243|x:2933,y:3250|x:2939,y:3242
+|mtype = pin
+}}
+
+{{LocLine
+|name = Rat
+|location = South of [[Gu'Tanoth]]
+|leagueRegion = No
+|levels = 1
+|members = Yes
+|mapID = 0
+|plane = 0
+|x:2527,y:2986|x:2531,y:2976|x:2547,y:2990
+|mtype = pin
+}}
+
+{{LocLine
+|name = Rat
+|location = [[Fishing Guild]]
+|leagueRegion = No
+|levels = 1
+|members = Yes
+|mapID = 0
+|plane = 0
+|x:2592,y:3416
+|mtype = pin
+}}
+
+{{LocLine
+|name = Rat
+|location = [[Gnome maze]]
+|leagueRegion = No
+|levels = 1
+|members = Yes
+|mapID = 0
+|plane = 0
+|x:2502,y:3184|x:2506,y:3190|x:2508,y:3187|x:2509,y:3191|x:2511,y:3188|x:2512,y:3190|x:2513,y:3187|x:2516,y:3190|x:2516,y:3191
+|mtype = pin
+}}
+
+{{LocLine
+|name = Rat
+|location = [[Varrock]]
+|leagueRegion = No
+|levels = 1
+|members = No
+|mapID = 0
+|plane = 0
+|x:3243,y:3393
+|mtype = pin
+}}
+
+{{LocLine
+|name = Rat
+|location = [[West Ardougne]]
+|leagueRegion = No
+|levels = 1
+|members = Yes
+|mapID = 0
+|plane = 0
+|x:2461,y:3293|x:2462,y:3300|x:2463,y:3285|x:2464,y:3310|x:2465,y:3295|x:2466,y:3294|x:2466,y:3299|x:2467,y:3322|x:2468,y:3326|x:2470,y:3314|x:2470,y:3318|x:2470,y:3321|x:2471,y:3298|x:2471,y:3316|x:2472,y:3301|x:2472,y:3314|x:2472,y:3324|x:2473,y:3326|x:2474,y:3301|x:2474,y:3306|x:2475,y:3303|x:2476,y:3293|x:2476,y:3322|x:2477,y:3286|x:2477,y:3298|x:2477,y:3301|x:2477,y:3324|x:2478,y:3285|x:2478,y:3304|x:2479,y:3313|x:2480,y:3293|x:2480,y:3306|x:2480,y:3315|x:2481,y:3295|x:2481,y:3300|x:2481,y:3307|x:2482,y:3284|x:2482,y:3302|x:2483,y:3285|x:2484,y:3294|x:2484,y:3300|x:2484,y:3304|x:2484,y:3307|x:2486,y:3281|x:2486,y:3285|x:2486,y:3292|x:2486,y:3296|x:2486,y:3300|x:2486,y:3313|x:2487,y:3286|x:2487,y:3303|x:2488,y:3305|x:2488,y:3319|x:2489,y:3284|x:2489,y:3302|x:2490,y:3307|x:2490,y:3321|x:2490,y:3323|x:2492,y:3303|x:2499,y:3330|x:2500,y:3331|x:2503,y:3330|x:2503,y:3333|x:2508,y:3330|x:2514,y:3330|x:2514,y:3334|x:2517,y:3332|x:2518,y:3329|x:2521,y:3329|x:2525,y:3334|x:2529,y:3328|x:2530,y:3332|x:2532,y:3330|x:2535,y:3332
+|mtype = pin
+}}
+
+{{LocLine
+|name = Rat
+|location = [[Port Phasmatys]] Ship
+|leagueRegion = No
+|levels = 1
+|members = Yes
+|mapID = 0
+|plane = 1
+|x:3715,y:3502
+|mtype = pin
+}}
+
+{{LocLine
+|name = Rat
+|location = [[Port Piscarilius]] (1st Floor Buildings)
+|leagueRegion = No
+|levels = 1
+|members = Yes
+|mapID = 0
+|plane = 1
+|x:1749,y:3758|x:1785,y:3779|x:1783,y:3719|x:1749,y:3731|x:1791,y:3737
+|mtype = pin
+}}
+
+{{LocLine
+|name = Rat
+|location = [[Lunar Isle]] Dock
+|leagueRegion = No
+|levels = 1
+|members = Yes
+|mapID = 0
+|plane = 1
+|x:2130,y:3899
+|mtype = pin
+}}
+
+{{LocLine
+|name = Rat
+|location = [[Melzar's Maze]] (1st Floor)
+|leagueRegion = No
+|levels = 1
+|members = No
+|mapID = 0
+|plane = 1
+|x:2932,y:3242|x:2934,y:3240
+|mtype = pin
+}}
+
+{{LocLine
+|name = Rat
+|location = [[Mos Le'Harmless]] Ship
+|leagueRegion = No
+|levels = 1
+|members = Yes
+|mapID = 0
+|plane = 1
+|x:3679,y:2949
+|mtype = pin
+}}
+
+{{LocLine
+|name = Rat
+|location = [[Port Piscarilius]] (2nd Floor Buildings)
+|leagueRegion = No
+|levels = 1
+|members = Yes
+|mapID = 0
+|plane = 2
+|x:1784,y:3721|x:1785,y:3755|x:1786,y:3766
+|mtype = pin
+}}
+
+{{LocLine
+|name = Rat
+|location = [[Melzar's Maze]] (2nd Floor)
+|leagueRegion = No
+|levels = 1
+|members = No
+|mapID = 0
+|plane = 2
+|x:2923,y:3245|x:2924,y:3240
+|mtype = pin
+}}
+
+{{LocLine
+|name = Rat
+|location = [[Ardougne Sewers]]
+|leagueRegion = No
+|levels = 1
+|members = Yes
+|mapID = 2
+|plane = 0
+|x:2641,y:9698|x:2645,y:9711|x:2600,y:9709|x:2601,y:9711|x:2602,y:9709|x:2617,y:9724|x:2619,y:9724|x:2619,y:9726|x:2680,y:9701|x:2567,y:9680|x:2569,y:9681|x:2573,y:9690|x:2576,y:9689|x:2576,y:9691|x:2577,y:9689|x:2578,y:9688|x:2602,y:9681|x:2605,y:9673|x:2606,y:9688|x:2607,y:9676|x:2608,y:9683|x:2669,y:9681|x:2673,y:9678
+|mtype = pin
+}}
+
+{{LocLine
+|name = Rat
+|location = [[Goblin Cave]]
+|leagueRegion = No
+|levels = 1
+|members = Yes
+|mapID = 2
+|plane = 0
+|x:2585,y:9830|x:2588,y:9825|x:2573,y:9805|x:2575,y:9803|x:2578,y:9806|x:2579,y:9804|x:2583,y:9803|x:2585,y:9804|x:2587,y:9803|x:2591,y:9801|x:2592,y:9806|x:2594,y:9801|x:2599,y:9803|x:2599,y:9812|x:2601,y:9810|x:2610,y:9806|x:2612,y:9812|x:2613,y:9805|x:2613,y:9806
+|mtype = pin
+}}
+
+{{LocLine
+|name = Rat
+|location = [[Clock Tower (building)|Clock Tower]] Basement
+|leagueRegion = No
+|levels = 1
+|members = Yes
+|mapID = 2
+|plane = 0
+|x:2568,y:9620|x:2573,y:9612|x:2579,y:9631|x:2580,y:9600|x:2580,y:9614|x:2580,y:9620|x:2580,y:9626|x:2583,y:9632|x:2584,y:9625|x:2584,y:9637|x:2589,y:9644|x:2590,y:9601|x:2590,y:9638|x:2591,y:9601|x:2591,y:9621|x:2594,y:9636|x:2594,y:9644|x:2597,y:9604|x:2607,y:9615|x:2608,y:9628|x:2614,y:9651|x:2614,y:9656|x:2615,y:9647|x:2615,y:9661|x:2616,y:9633|x:2618,y:9630
+|mtype = pin
+}}
+
+{{LocLine
+|name = Rat
+|location = [[Rat Pits]]
+|leagueRegion = No
+|levels = 1
+|members = Yes
+|mapID = 3
+|plane = 0
+|x:3040,y:9634|x:3053,y:9653|x:3025,y:9647
+|mtype = pin
+}}
+
+{{LocLine
+|name = Rat
+|location = [[Melzar's Maze]] Basement
+|leagueRegion = No
+|levels = 1
+|members = No
+|mapID = 3
+|plane = 0
+|x:2921,y:9653|x:2923,y:9639|x:2936,y:9648
+|mtype = pin
+}}
+
+{{LocLine
+|name = Rat
+|location = [[Dwarven Mines]]
+|leagueRegion = No
+|levels = 1
+|members = No
+|mapID = 6
+|plane = 0
+|x:3026,y:9837|x:3033,y:9827|x:3042,y:9818|x:3043,y:9815
+|mtype = pin
+}}
+
+{{LocLine
+|name = Rat
+|location = [[Crandor and Karamja Dungeon]]
+|leagueRegion = No
+|levels = 1
+|members = No
+|mapID = 46
+|plane = 0
+|x:2860,y:9635|x:2862,y:9638
+|mtype = pin
+}}
+
+{{LocLine
+|name = Rat
+|location = [[Draynor Sewers]]
+|leagueRegion = No
+|levels = 1
+|members = No
+|mapID = 12
+|plane = 0
+|x:3083,y:9673|x:3091,y:9670|x:3099,y:9674|x:3106,y:9689|x:3108,y:9672|x:3113,y:9683|x:3117,y:9694|x:3118,y:9670|x:3122,y:9673|x:3123,y:9666
+|mtype = pin
+}}
+
+{{LocLine
+|name = Rat
+|location = [[Varrock Sewers]]
+|leagueRegion = No
+|levels = 1
+|members = No
+|mapID = 12
+|plane = 0
+|x:3218,y:9864|x:3218,y:9869|x:3219,y:9867|x:3220,y:9859|x:3221,y:9872|x:3225,y:9863|x:3226,y:9862|x:3229,y:9867|x:3230,y:9865|x:3234,y:9865|x:3235,y:9864|x:3237,y:9864|x:3238,y:9863|x:3242,y:9893|x:3242,y:9895|x:3244,y:9863|x:3244,y:9875|x:3244,y:9886|x:3246,y:9864|x:3251,y:9893|x:3252,y:9892|x:3253,y:9867|x:3255,y:9869|x:3269,y:9869|x:3274,y:9873|x:3275,y:9865|x:3276,y:9871|x:3277,y:9863|x:3277,y:9872
+|mtype = pin
+}}
+
+{{LocLine
+|name = Rat
+|location = [[Draynor Manor]] Basement
+|leagueRegion = No
+|levels = 1
+|members = No
+|mapID = 12
+|plane = 0
+|x:3093,y:9754|x:3099,y:9755|x:3099,y:9765|x:3101,y:9748|x:3103,y:9764|x:3104,y:9760|x:3111,y:9752|x:3113,y:9754|x:3116,y:9754
+|mtype = pin
+}}
+
+{{LocLine
+|name = Rat
+|location = [[Edgeville Dungeon]]
+|leagueRegion = No
+|levels = 1
+|members = No
+|mapID = 12
+|plane = 0
+|x:3112,y:9884|x:3124,y:9882
+|mtype = pin
+}}
+
+{{LocLine
+|name = Rat
+|location = [[Sisterhood Sanctuary]]
+|leagueRegion = No
+|levels = 1
+|members = Yes
+|mapID = 14
+|plane = 0
+|x:3733,y:9710|x:3738,y:9709|x:3744,y:9711|x:3750,y:9710|x:3757,y:9711|x:3760,y:9709
+|mtype = pin
+}}
+
+{{LocLine
+|name = Rat
+|location = [[Stronghold of Security]]: [[Catacomb of Famine]]
+|leagueRegion = No
+|levels = 1
+|members = No
+|mapID = 18
+|plane = 0
+|x:1891,y:5106|x:1892,y:5104|x:1892,y:5109|x:1893,y:5127|x:1893,y:5130|x:1893,y:5140|x:1894,y:5132|x:1894,y:5141|x:1895,y:5137|x:1896,y:5104|x:1896,y:5146|x:1897,y:5095|x:1897,y:5103|x:1897,y:5139|x:1898,y:5111|x:1898,y:5115|x:1898,y:5122|x:1899,y:5118|x:1899,y:5143|x:1904,y:5091|x:1908,y:5090|x:1908,y:5093|x:1908,y:5108|x:1908,y:5111|x:1909,y:5094|x:1911,y:5107|x:1913,y:5091|x:1916,y:5098|x:1918,y:5094|x:1918,y:5096|x:1919,y:5090|x:1921,y:5096|x:1922,y:5094|x:1926,y:5092|x:1928,y:5097|x:1931,y:5092|x:1931,y:5096|x:1933,y:5089|x:1935,y:5095|x:1940,y:5106|x:1942,y:5111|x:1944,y:5094|x:1945,y:5090|x:1946,y:5104|x:1946,y:5108|x:1948,y:5094|x:1948,y:5097|x:1950,y:5105|x:1917,y:5140|x:1922,y:5142|x:1932,y:5136|x:1934,y:5139|x:1934,y:5148|x:1935,y:5147|x:1936,y:5134|x:1936,y:5146|x:1937,y:5146|x:1937,y:5150|x:1938,y:5138|x:1938,y:5148
+|mtype = pin
+}}
+
+{{LocLine
+|name = Rat
+|location = [[Stronghold of Security]]: [[Vault of War]]
+|leagueRegion = No
+|levels = 1
+|members = No
+|mapID = 18
+|plane = 0
+|x:1859,y:5193|x:1859,y:5203|x:1861,y:5192|x:1861,y:5200|x:1861,y:5229|x:1861,y:5231|x:1862,y:5188|x:1862,y:5204|x:1863,y:5227|x:1864,y:5202|x:1865,y:5188|x:1866,y:5204|x:1868,y:5189|x:1869,y:5226|x:1870,y:5192|x:1871,y:5232|x:1872,y:5190|x:1872,y:5218|x:1872,y:5239|x:1873,y:5188|x:1874,y:5200|x:1874,y:5210|x:1876,y:5189|x:1876,y:5216|x:1877,y:5220|x:1879,y:5198|x:1879,y:5230|x:1879,y:5234|x:1880,y:5200|x:1880,y:5239|x:1880,y:5243|x:1881,y:5232|x:1881,y:5241|x:1882,y:5199|x:1882,y:5201|x:1882,y:5243|x:1883,y:5206|x:1883,y:5234|x:1884,y:5230|x:1884,y:5232|x:1885,y:5205|x:1886,y:5231|x:1887,y:5203|x:1889,y:5206|x:1890,y:5242|x:1895,y:5242|x:1898,y:5241|x:1900,y:5240|x:1900,y:5244|x:1904,y:5235|x:1909,y:5243|x:1912,y:5238|x:1913,y:5235|x:1908,y:5203|x:1910,y:5202|x:1911,y:5205
+|mtype = pin
+}}
+
+{{LocLine
+|name = Rat
+|location = [[Grand Tree Mine]]
+|leagueRegion = No
+|levels = 1
+|members = Yes
+|mapID = 19
+|plane = 0
+|x:2438,y:9885|x:2442,y:9891|x:2443,y:9882|x:2447,y:9891|x:2451,y:9882|x:2452,y:9878|x:2453,y:9890|x:2456,y:9858|x:2456,y:9872|x:2456,y:9883|x:2458,y:9877|x:2460,y:9863|x:2462,y:9890|x:2467,y:9860|x:2470,y:9888|x:2475,y:9866|x:2476,y:9887|x:2481,y:9869|x:2482,y:9865|x:2488,y:9861|x:2489,y:9866
+|mtype = pin
+}}
+
+{{LocLine
+|name = Rat
+|location = [[Taverley Dungeon]]
+|leagueRegion = No
+|levels = 1
+|members = Yes
+|mapID = 20
+|plane = 0
+|x:2930,y:9701|x:2932,y:9687|x:2932,y:9692|x:2932,y:9697
+|mtype = pin
+}}
+
+{{LocLine
+|name = Rat
+|location = [[The Warrens]]
+|leagueRegion = No
+|levels = 1
+|members = Yes
+|mapID = 32
+|plane = 0
+|x:1864,y:10126|x:1868,y:10140|x:1876,y:10122|x:1811,y:10136|x:1812,y:10148|x:1824,y:10141|x:1836,y:10133|x:1853,y:10133|x:1820,y:10120|x:1805,y:10166|x:1875,y:10159|x:1834,y:10158|x:1839,y:10166|x:1850,y:10156|x:1802,y:10123|x:1864,y:10171
+|mtype = pin
+}}
+
+{{LocLine
+|name = Rat
+|location = [[Abandoned Mine]] (Level 2)
+|leagueRegion = No
+|levels = 1
+|members = Yes
+|mapID = 10001
+|plane = 0
+|x:2802,y:4599|x:2812,y:4577|x:2776,y:4577|x:2777,y:4582|x:2780,y:4592|x:2783,y:4593|x:2785,y:4580|x:2786,y:4578|x:2787,y:4579
+|mtype = pin
+}}
+
+{{LocLine
+|name = Rat
+|location = [[Abandoned Mine]] (Level 4)
+|leagueRegion = No
+|levels = 1
+|members = Yes
+|mapID = 10003
+|plane = 0
+|x:2798,y:4531|x:2800,y:4526|x:2803,y:4526
+|mtype = pin
+}}
+
+{{LocLine
+|name = Rat
+|location = [[Keldagrim]] Rat Pits
+|leagueRegion = No
+|levels = 1
+|members = Yes
+|mapID = 10088
+|plane = 0
+|x:1941,y:4700|x:1942,y:4689|x:1945,y:4686|x:1945,y:4692|x:1946,y:4712|x:1954,y:4711|x:1958,y:4696|x:1962,y:4702
+|mtype = pin
+}}
+
+{{LocLine
+|name = Rat
+|location = [[King's Ransom]] jail
+|leagueRegion = No
+|levels = 1
+|members = Yes
+|mapID = 10090
+|plane = 0
+|x:1865,y:4237|x:1865,y:4240|x:1868,y:4243|x:1869,y:4237
+|mtype = pin
+}}
+
+{{LocLine
+|name = Rat
+|location = [[Meiyerditch Laboratories]]
+|leagueRegion = No
+|levels = 1
+|members = Yes
+|mapID = 10106
+|plane = 0
+|x:3594,y:9677|x:3598,y:9673|x:3629,y:9683|x:3629,y:9690|x:3632,y:9696|x:3636,y:9684
+|mtype = pin
+}}
+
+{{LocLine
+|name = Rat
+|location = [[The Hollows]]
+|leagueRegion = No
+|levels = 1
+|members = Yes
+|mapID = 10117
+|plane = 0
+|x:3476,y:9842|x:3479,y:9835|x:3479,y:9840|x:3479,y:9841|x:3480,y:9841|x:3481,y:9828|x:3485,y:9844|x:3485,y:9845|x:3486,y:9822|x:3486,y:9843|x:3486,y:9844|x:3486,y:9845|x:3487,y:9843|x:3487,y:9844|x:3492,y:9815|x:3497,y:9808|x:3502,y:9808
+|mtype = pin
+}}
+
+{{LocLine
+|name = Rat
+|location = Meiyerditch Hideout ([[Myreque Hideout]])
+|leagueRegion = No
+|levels = 1
+|members = Yes
+|mapID = 10118
+|plane = 0
+|x:3619,y:9621|x:3627,y:9618
+|mtype = pin
+}}
+
+{{LocLine
+|name = Rat
+|location = [[Observatory Dungeon]]
+|leagueRegion = No
+|levels = 1
+|members = Yes
+|mapID = 10122
+|plane = 0
+|x:2354,y:9390|x:2361,y:9403|x:2362,y:9347|x:2339,y:9356
+|mtype = pin
+}}
+
+{{LocLine
+|name = Rat
+|location = [[Rashiliyia's Tomb]]
+|leagueRegion = No
+|levels = 1
+|members = Yes
+|mapID = 10133
+|plane = 0
+|x:2899,y:9520|x:2937,y:9494|x:2938,y:9496
+|mtype = pin
+}}
+
+{{LocLine
+|name = Rat
+|location = [[Shadow Dungeon]]
+|leagueRegion = No
+|levels = 1
+|members = Yes
+|mapID = 10139
+|plane = 0
+|x:2741,y:5077|x:2693,y:5111|x:2706,y:5114|x:2712,y:5110|x:2724,y:5113|x:2739,y:5112|x:2699,y:5069|x:2700,y:5061|x:2707,y:5079|x:2708,y:5070|x:2713,y:5061|x:2721,y:5076
+|mtype = pin
+}}
+
+{{LocLine
+|name = Rat
+|location = [[Skavid Caves]]
+|leagueRegion = No
+|levels = 1
+|members = Yes
+|mapID = 10140
+|plane = 0
+|x:2527,y:9412|x:2540,y:9425|x:2543,y:9415|x:2546,y:9418|x:2548,y:9413|x:2548,y:9421|x:2501,y:9430|x:2502,y:9437|x:2505,y:9461|x:2509,y:9457|x:2509,y:9464|x:2514,y:9462|x:2519,y:9454|x:2524,y:9437|x:2533,y:9451|x:2534,y:9441|x:2543,y:9460|x:2547,y:9461
+|mtype = pin
+}}
+
+{{LocLine
+|name = Rat
+|location = [[Underground Pass (dungeon)|Underground Pass]] (Level 2)
+|leagueRegion = No
+|levels = 1
+|members = Yes
+|mapID = 10166
+|plane = 0
+|x:2370,y:9640|x:2370,y:9641|x:2372,y:9642|x:2372,y:9643|x:2379,y:9630|x:2379,y:9638|x:2381,y:9619|x:2383,y:9619|x:2384,y:9619|x:2384,y:9640|x:2385,y:9624|x:2386,y:9619|x:2390,y:9620|x:2393,y:9618|x:2394,y:9639|x:2395,y:9619|x:2396,y:9620|x:2400,y:9620|x:2402,y:9628|x:2405,y:9620|x:2406,y:9628|x:2407,y:9620|x:2409,y:9629|x:2412,y:9619|x:2412,y:9640|x:2421,y:9632|x:2422,y:9622
+|mtype = pin
+}}
+
+{{LocLine
+|name = Rat
+|location = [[Waterfall Dungeon]]
+|leagueRegion = No
+|levels = 1
+|members = Yes
+|mapID = 10176
+|plane = 0
+|x:2604,y:9890|x:2606,y:9897|x:2566,y:9877|x:2566,y:9891|x:2568,y:9898|x:2572,y:9865|x:2574,y:9889|x:2583,y:9875|x:2584,y:9896
+|mtype = pin
+}}
+
+{{LocLine
+|name = Rat
+|location = [[Cabin Fever]] Boats
+|leagueRegion = No
+|levels = 1
+|members = Yes
+|mapID = 10029
+|plane = 0
+|x:1814,y:4826|x:1815,y:4832|x:1823,y:4829|x:1823,y:4837|x:1824,y:4839|x:1825,y:4831
+|mtype = pin
+}}
+
+{{LocLine
+|name = Rat
+|location = [[Cabin Fever]] Boats, {{FloorNumber|uk=1}}
+|leagueRegion = No
+|levels = 1
+|members = Yes
+|mapID = 10029
+|plane = 1
+|x:1816,y:4836|x:1823,y:4828|x:1826,y:4829
+|mtype = pin
+}}
+
+{{LocLine
+|name = Rat
+|location = [[Waterfall Dungeon]] (Flooded during quest)
+|leagueRegion = No
+|levels = 1
+|members = Yes
+|mapID = 10177
+|plane = 0
+|x:2542,y:9897
+|mtype = pin
+}}
+
+{{LocLine
+|name = Rat
+|location = [[Isle of Souls]]
+|leagueRegion = No
+|levels = 1
+|members = Yes
+|mapID = 0
+|plane = 0
+|x:2193,y:2789|x:2194,y:2797|x:2204,y:2791|x:2216,y:2787
+|mtype = pin
+}}
+
+{{LocLine
+|name = Seagull
+|location = [[Corsair Cove]]
+|leagueRegion = No
+|levels = 2, 3
+|members = n
+|mapID = 0
+|plane = 0
+|x:2549,y:2860|x:2557,y:2864|x:2564,y:2855|x:2567,y:2859|x:2578,y:2862|x:2574,y:2852|x:2577,y:2857|x:2579,y:2845|x:2581,y:2851
+|mtype = pin
+}}
+
+{{LocLine
+|name = Seagull
+|location = [[Port Sarim]]
+|leagueRegion = No
+|levels = 2, 3
+|members = n
+|mapID = 0
+|plane = 0
+|x:3028,y:3232|x:3028,y:3235|x:3029,y:3236|x:3030,y:3236|x:3027,y:3204|x:3028,y:3202|x:3029,y:3203|x:3031,y:3203|x:3049,y:3202|x:3050,y:3203
+|mtype = pin
+}}
+
+{{LocLine
+|name = Seagull
+|location = [[Port Piscarilius]]
+|leagueRegion = No
+|levels = 2, 3
+|members = y
+|mapID = 0
+|plane = 0
+|x:1806,y:3689|x:1806,y:3690|x:1806,y:3707|x:1807,y:3691|x:1807,y:3706|x:1808,y:3689|x:1836,y:3688
+|mtype = pin
+}}
+
+{{LocLine
+|name = Seagull
+|location = [[Icyene Graveyard]]
+|leagueRegion = No
+|levels = 3
+|members = Yes
+|mapID = 0
+|plane = 0
+|x:3683,y:3186
+|mtype = pin
+}}
+
+{{LocLine
+|name = Seagull
+|location = [[Ruins of Unkah]]
+|leagueRegion = No
+|levels = 3
+|members = Yes
+|mapID = 0
+|plane = 0
+|x:3139,y:2840|x:3149,y:2842|x:3154,y:2846|x:3155,y:2848|x:3156,y:2845
+|mtype = pin
+}}
+
+{{LocLine
+|name = Spider
+|location = [[Hosidius]]
+|leagueRegion = No
+|levels = 1
+|members = Yes
+|mapID = 0
+|plane = 0
+|x:1751,y:3533|x:1738,y:3611|x:1715,y:3497|x:1703,y:3614|x:1677,y:3627|x:1686,y:3630
+|mtype = pin
+}}
+
+{{LocLine
+|name = Spider
+|location = [[Lovakengj]]
+|leagueRegion = No
+|levels = 1
+|members = Yes
+|mapID = 0
+|plane = 0
+|x:1591,y:3721|x:1538,y:3814|x:1545,y:3807|x:1553,y:3804|x:1555,y:3824|x:1557,y:3821|x:1428,y:3861|x:1432,y:3877|x:1433,y:3853|x:1447,y:3849|x:1447,y:3881|x:1442,y:3771|x:1453,y:3771|x:1462,y:3765|x:1479,y:3853|x:1482,y:3808|x:1487,y:3813|x:1475,y:3873|x:1488,y:3880|x:1498,y:3872|x:1574,y:3766|x:1579,y:3737|x:1483,y:3766|x:1497,y:3767|x:1500,y:3759|x:1511,y:3761|x:1515,y:3757|x:1515,y:3759|x:1522,y:3753|x:1487,y:3782|x:1540,y:3714|x:1546,y:3722|x:1555,y:3719|x:1557,y:3736|x:1498,y:3833|x:1503,y:3835|x:1504,y:3854|x:1453,y:3744|x:1538,y:3787|x:1539,y:3791|x:1545,y:3777
+|mtype = pin
+}}
+
+{{LocLine
+|name = Spider
+|location = [[Arceuus]], outside the [[Tower of Magic]]
+|leagueRegion = No
+|levels = 1
+|members = Yes
+|mapID = 0
+|plane = 0
+|x:1563,y:3812|x:1572,y:3805|x:1579,y:3800|x:1587,y:3805|x:1588,y:3792|x:1589,y:3797|x:1572,y:3833|x:1589,y:3834
+|mtype = pin
+}}
+
+{{LocLine
+|name = Spider
+|location = [[Port Piscarilius]]
+|leagueRegion = No
+|levels = 1
+|members = Yes
+|mapID = 0
+|plane = 0
+|x:1805,y:3686|x:1805,y:3703|x:1808,y:3697|x:1819,y:3686|x:1824,y:3688|x:1756,y:3707|x:1817,y:3748|x:1845,y:3691|x:1842,y:3753|x:1848,y:3748
+|mtype = pin
+}}
+
+{{LocLine
+|name = Spider
+|location = [[Varrock]]
+|leagueRegion = No
+|levels = 1
+|members = No
+|mapID = 0
+|plane = 0
+|x:3238,y:3392
+|mtype = pin
+}}
+
+{{LocLine
+|name = Spider
+|location = [[Al Kharid]]
+|leagueRegion = No
+|levels = 1
+|members = No
+|mapID = 0
+|plane = 0
+|x:3319,y:3139|x:3322,y:3141|x:3324,y:3138
+|mtype = pin
+}}
+
+{{LocLine
+|name = Spider
+|location = East of [[Yanille]]
+|leagueRegion = No
+|levels = 1
+|members = Yes
+|mapID = 0
+|plane = 0
+|x:2671,y:3107|x:2672,y:3109
+|mtype = pin
+}}
+
+{{LocLine
+|name = Spider
+|location = [[Ruins (west)]], in the [[Wilderness]]
+|leagueRegion = No
+|levels = 1
+|members = No
+|mapID = 0
+|plane = 0
+|x:2982,y:3683|x:2987,y:3683|x:2988,y:3679|x:2989,y:3686|x:2991,y:3692|x:2993,y:3684
+|mtype = pin
+}}
+
+{{LocLine
+|name = Spider
+|location = [[Wilderness]] spider nest holding a [[Sapphire]] spawn
+|leagueRegion = No
+|levels = 1
+|members = No
+|mapID = 0
+|plane = 0
+|x:3162,y:3887|x:3163,y:3879|x:3164,y:3881|x:3164,y:3887|x:3166,y:3886|x:3167,y:3889|x:3168,y:3886|x:3168,y:3893|x:3169,y:3883|x:3171,y:3881|x:3171,y:3889|x:3173,y:3882|x:3173,y:3885|x:3174,y:3879|x:3176,y:3887|x:3177,y:3883|x:3178,y:3885
+|mtype = pin
+}}
+
+{{LocLine
+|name = Spider
+|location = [[Gnome Maze]]
+|leagueRegion = No
+|levels = 1
+|members = Yes
+|mapID = 0
+|plane = 0
+|x:2535,y:3181|x:2535,y:3183|x:2536,y:3180|x:2537,y:3183|x:2541,y:3182|x:2541,y:3188|x:2542,y:3186|x:2544,y:3191|x:2548,y:3190
+|mtype = pin
+}}
+
+{{LocLine
+|name = Spider
+|location = [[Melzar's Maze]], Basement Floor
+|leagueRegion = No
+|levels = 1
+|members = No
+|mapID = 3
+|plane = 0
+|x:2929,y:9659|x:2930,y:9648|x:2936,y:9654
+|mtype = pin
+}}
+
+{{LocLine
+|name = Spider
+|location = [[Varrock Sewers]]
+|leagueRegion = No
+|levels = 1
+|members = No
+|mapID = 12
+|plane = 0
+|x:3205,y:9877|x:3206,y:9880|x:3210,y:9887|x:3210,y:9893|x:3212,y:9888|x:3212,y:9891|x:3261,y:9869|x:3262,y:9868|x:3262,y:9870
+|mtype = pin
+}}
+
+{{LocLine
+|name = Spider
+|location = [[Draynor Manor]], Basement
+|leagueRegion = No
+|levels = 1
+|members = No
+|mapID = 12
+|plane = 0
+|x:3110,y:9745|x:3111,y:9746|x:3112,y:9748|x:3112,y:9749
+|mtype = pin
+}}
+
+{{LocLine
+|name = Spider
+|location = [[Sisterhood Sanctuary]]
+|leagueRegion = No
+|levels = 1
+|members = Yes
+|mapID = 14
+|plane = 0
+|x:3784,y:9747|x:3831,y:9747|x:3832,y:9759|x:3826,y:9790|x:3727,y:9779|x:3730,y:9781|x:3733,y:9780|x:3735,y:9781|x:3798,y:9732|x:3816,y:9732|x:3786,y:9777
+|mtype = pin
+}}
+
+{{LocLine
+|name = Spider
+|location = [[Stronghold of Security]], Pit of Pestilence (level 3)
+|leagueRegion = No
+|levels = 51, 24
+|members = No
+|mapID = 18
+|plane = 0
+|x:1927,y:5018|x:1928,y:5021|x:1929,y:5020|x:1930,y:5015|x:1932,y:5013|x:1932,y:5017|x:1934,y:5014|x:1934,y:5016|x:1935,y:5013|x:1935,y:5017|x:1936,y:5015|x:1937,y:5011|x:1937,y:5017|x:1958,y:5011|x:1960,y:5014|x:1963,y:5014|x:1963,y:5015|x:1964,y:5017|x:1964,y:5018|x:1973,y:4999|x:1974,y:5000|x:1975,y:4995|x:1975,y:4997|x:1975,y:4999|x:1976,y:4997|x:1976,y:5000|x:1976,y:5001|x:1977,y:4994|x:1977,y:4998|x:1977,y:4999|x:1978,y:4996|x:1978,y:4998|x:1978,y:5000|x:1979,y:4997|x:1980,y:4998
+|mtype = pin
+}}
+
+{{LocLine
+|name = Spider
+|location = [[Taverley Dungeon]]
+|leagueRegion = No
+|levels = 1
+|members = Yes
+|mapID = 20
+|plane = 0
+|x:2891,y:9834|x:2893,y:9828|x:2896,y:9833
+|mtype = pin
+}}
+
+{{LocLine
+|name = Spider
+|location = [[Ogre Enclave]]
+|leagueRegion = No
+|levels = 1
+|members = Yes
+|mapID = 10123
+|plane = 0
+|x:2586,y:9423|x:2588,y:9431|x:2600,y:9432|x:2604,y:9441|x:2607,y:9460|x:2608,y:9436|x:2610,y:9446|x:2617,y:9451|x:2576,y:9454|x:2565,y:9443
+|mtype = pin
+}}
+
+{{LocLine
+|name = Spider
+|location = [[Underground Pass (dungeon)|Underground Pass]]
+|leagueRegion = No
+|levels = 1
+|members = Yes
+|mapID = 10161
+|plane = 0
+|x:2329,y:9898|x:2330,y:9914|x:2332,y:9894|x:2334,y:9878|x:2334,y:9887|x:2334,y:9900|x:2336,y:9893|x:2337,y:9888|x:2337,y:9898|x:2338,y:9906|x:2339,y:9875|x:2339,y:9881|x:2339,y:9893|x:2339,y:9914|x:2341,y:9897|x:2344,y:9879|x:2344,y:9905|x:2345,y:9888|x:2346,y:9873|x:2346,y:9881|x:2346,y:9890|x:2346,y:9915|x:2347,y:9878|x:2347,y:9887|x:2347,y:9900|x:2349,y:9897|x:2349,y:9916|x:2350,y:9875|x:2352,y:9909|x:2353,y:9899|x:2354,y:9878|x:2354,y:9914|x:2355,y:9905|x:2355,y:9907|x:2356,y:9881|x:2357,y:9885|x:2357,y:9889|x:2358,y:9918|x:2360,y:9879|x:2360,y:9891|x:2361,y:9884|x:2361,y:9911|x:2362,y:9894|x:2362,y:9904|x:2363,y:9905|x:2363,y:9910|x:2363,y:9916|x:2364,y:9897|x:2364,y:9914
+|mtype = pin
+}}
+
+{{LocLine
+|name = Spider
+|location = [[Underground Pass (dungeon)|Underground Pass]] (During [[Song of the Elves]])
+|leagueRegion = No
+|levels = 1
+|members = Yes
+|mapID = 10162
+|plane = 0
+|x:2457,y:6186|x:2458,y:6202|x:2460,y:6182|x:2462,y:6166|x:2462,y:6175|x:2462,y:6188|x:2464,y:6181|x:2465,y:6176|x:2465,y:6186|x:2466,y:6194|x:2467,y:6163|x:2467,y:6169|x:2467,y:6181|x:2467,y:6202|x:2469,y:6185|x:2472,y:6167|x:2472,y:6193|x:2473,y:6176|x:2474,y:6161|x:2474,y:6169|x:2474,y:6178|x:2474,y:6203|x:2475,y:6166|x:2475,y:6175|x:2475,y:6188|x:2477,y:6185|x:2477,y:6204|x:2478,y:6163|x:2480,y:6197|x:2481,y:6187|x:2482,y:6166|x:2482,y:6202|x:2483,y:6193|x:2483,y:6195|x:2484,y:6169|x:2485,y:6173|x:2485,y:6177|x:2486,y:6206|x:2488,y:6167|x:2488,y:6179|x:2489,y:6172|x:2489,y:6199|x:2490,y:6182|x:2490,y:6192|x:2491,y:6193|x:2491,y:6198|x:2491,y:6204|x:2492,y:6185|x:2492,y:6202
+|mtype = pin
+}}
+
+{{LocLine
+|name = Spider
+|location = [[Rashiliyia's Tomb]]
+|leagueRegion = No
+|levels = 1
+|members = Yes
+|mapID = 10133
+|plane = 0
+|x:2920,y:9486
+|mtype = pin
+}}
+
+{{LocLine
+|name = Spider
+|location = [[Isle of Souls]] - [[Crumbling Tower]] basement
+|leagueRegion = No
+|levels = 1
+|members = Yes
+|mapID = -1
+|plane = 0
+|x:1933,y:9448|x:1937,y:9447|x:1939,y:9453
+|mtype = pin
+}}
+
+{{LocTableBottom}}
+
+==References==
+{{reflist}}
+
+[[Category:Magic]]
+[[Category:Guides]]

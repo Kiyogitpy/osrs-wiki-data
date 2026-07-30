@@ -1,0 +1,84 @@
+{{Mmgtable
+|Activity = Salvaging [[Fremennik shipwreck]]s
+|Define variables = 
+{{#vardefine:fremhelm|8/2670}}
+{{#vardefine:facilitybottle|(1/500)}}
+{{#vardefine:alch|{{#expr:{{#var:fremhelm}}*5+{{#var:facilitybottle}}}}}}
+|Image = [[File:Fremennik shipwreck.png|300px]]
+|Skill = 
+* {{SCP|Sailing|80}}
+* {{SCP|Construction|72}}
+* {{SCP|Magic|55}}
+|Item =
+* [[Sloop]] with 2 [[Rune salvaging hook]]s
+* [[Salvaging station (facility)]]
+* [[Eternal brazier]] for navigating the [[icy seas]]
+|Quest =
+* {{SCP|Quest}} [[Pandemonium]]
+* {{SCP|Quest}} [[The Fremennik Isles]] (optional) to dock at [[Jatizso]] and [[Neitiznot]]
+|Intensity = Low
+|Other =
+* {{SCP|Sailing|86}} and {{SCP|Construction|78}} for the [[dragon salvaging hook]]
+* {{SCP|Quest}} [[Making Friends with My Arm]] (Required for [[Ironmen]] to make the Eternal Brazier)
+* [[Plank sack]] to store [[mahogany plank]]s
+* [[Seed box]] to store the seeds and frags
+|Experience1 = Sailing
+|Experience1num = (162*(1/3)+162*0.35*(2/3))+75 <!--Find + Sort xp, If 2/3 of salvages are done by crew on salvaging hooks for 35% experience-->
+|Experience2 = Magic
+|Experience2num = {{#expr: ({{#var:alch}} * 65)}}
+|isperkill = y
+|kph = 310
+|kph name = Salvage per hour
+|Input1 = High Level Alchemy
+|Input1value = {{GEP|Fire rune|5}}+{{GEP|Nature rune}}
+|Input1num = {{#var:alch}}
+|Output1 = Astral rune
+|Output1num = {{#expr:2*(200/2670)}}
+|Output2 = Adamantite nails
+|Output2num = {{#expr:2*(100/2670)}}
+|Output3 = Rune nails
+|Output3num = {{#expr:2*(50/2670)}}
+|Output4 = Rune cannonball
+|Output4num = {{#expr:3.5*(50/2670)}}
+|Output5 = Mahogany plank
+|Output5num = {{#expr:1*(50/2670)}}
+|Output6= Umbral frag
+|Output6num = {{#expr:1*(5/2670)}}
+|Output7 = Cotton seed
+|Output7num = {{#expr:2*(10/2670)}}
+|Output8 = Fremennik helm
+|Output8num = {{#var:fremhelm}}
+|Output8value = {{HA|Fremennik helm}}
+|Output9= Berserker helm
+|Output9num = {{#var:fremhelm}}
+|Output9value = {{HA|Berserker helm}}
+|Output10= Archer helm
+|Output10num = {{#var:fremhelm}}
+|Output10value = {{HA|Archer helm}}
+|Output11= Farseer helm
+|Output11num = {{#var:fremhelm}}
+|Output11value = {{HA|Archer helm}}
+|Output12= Warrior helm
+|Output12num = {{#var:fremhelm}}
+|Output12value = {{HA|Warrior helm}}
+|Output13= Facility bottle (empty)
+|Output13num = {{#var:facilitybottle}}
+|Output13value = {{HA|Facility bottle (empty)}}
+|Output14= Ironwood seed
+|Output14num = {{#expr:1*(5/2670)}}
+|Output15= Rosewood seed
+|Output15num = {{#expr:1*(1/2670)}}
+|Location = [[The ocean]]
+|Category = Skilling
+|SkillCategory = Sailing
+|Members = Yes
+|Details = 
+[[Fremennik shipwreck]]s are located in the northern outskirts of the [[Northern Ocean]]. Salvage and profit assume minimal banking; casting [[High Level Alchemy]] on any [[fremmenik helms]], and [[facility bottle]]s; storing [[mahogany plank]]s in a [[plank sack]], and seeds and frags in a [[seed box]]; and sorting salvage on your boat with the [[Salvaging station (facility)|salvaging station boat facility]]. Optionally, bring a [[soul bearer]] to bank [[ensouled troll head]]s, for a profit of {{NoCoins|{{GEP|Ensouled troll head}}-({{GEP|Blood rune}}+{{GEP|Soul rune}})|c}} per head.
+
+Experience rates assume you hook 1/3 of the salvage yourself. Salvage and experience per hour can be increased by using tick-manipulation, using higher tier salvaging hooks, and using the [[crystal extractor]] when available.
+
+<!--Alchables per salvage {{#var:alch}}-->
+
+}}
+{{Money making}}
+[[Category:MMG/Skilling]]

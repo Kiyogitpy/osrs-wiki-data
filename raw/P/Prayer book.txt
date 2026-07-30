@@ -1,0 +1,53 @@
+{{External|rs}}
+{{Confuse|God books|Holy book}}
+{{Infobox Item
+|name = Prayer book
+|image = [[File:Prayer book.png]]
+|release = [[6 March]] [[2007]]
+|update = Great Brain Robbery
+|aka = Prayer of Deliverance from Poisons
+|members = Yes
+|quest = No
+|tradeable = No
+|equipable = No
+|stackable = No
+|noteable = No
+|options = Read, Recite-prayer, Destroy
+|destroy = This book is old and delicate. Dropping it here will destroy it and you will have to search the Edgeville Monastery bookcase for another.
+|examine = Used to cure poison through prayer.
+|value = 1
+|weight = 0.050
+|id = 10890
+}}
+[[File:Prayer book detail.png|left|130px]]
+The '''prayer book''' is a reward from the [[The Great Brain Robbery]] [[quest]]. By right clicking on it while wearing a [[holy symbol]] or [[hallowed symbol]], the player can use [[Prayer]] to cure [[poison]] at the cost of some prayer points (see [[#Usages]]). This can also be done via clicking the hitpoints orb, though potions will be prioritised.  Sometimes the poison will only be partially cured if you run out of [[prayer points]].
+
+If lost, the prayer book can be reclaimed in the [[Edgeville Monastery]] on the {{FloorNumber|uk=0}} on the south-western bookcase. The book can also be found on the [[Bookcase space|bookcase]] in a [[player-owned house]] under the title, "Prayer of Deliverance from Poisons".
+
+Although this book has a 'destroy' option, it is possible to get more than one copy. This can be done by keeping the book in your bank while you obtain a new one from your player-owned house bookcase.
+
+The prayer book is always lost on death.
+
+==Usages==
+The prayer book should ideally be used after combat because the monster a player is fighting could poison again, causing the player to drain their prayer points further (to cure poison), and wasting time in which the monster could have been attacked.
+
+The prayer book is most effective in activities where prayers are unused and poison effects are spread further apart, such as the [[Hallowed Sepulchre]] and cutting [[sulliuscep]]s.
+
+An alternative to using the prayer book is to use a form of anti-poison potion, such as a [[superantipoison]] or [[antidote++]].
+
+To calculate how many prayer points it will cost to cure, subtract 2 from the poison damage and divide by 2. For example, if someone is poisoned for 7 damage each time, it will take <math>\left\lceil\frac{7-2}{2}\right\rceil=3</math> prayer points to cure them. If a player only has a portion of the required prayer points needed to cure poison, they will only be partially cured of poison and the remaining few points will be drained.
+
+The prayer book can also convert [[venom]] to regular poison as long as the player has Prayer points left. Doing so costs a maximum of 50 Prayer points. If the player has less than 50 Prayer points left, the remaining Prayer points will be used. The remaining poison amount will be the amount of venom damage dealt most recently.
+
+==Transcript==
+{{Hastranscript|Prayer book|transclude=Yes}}
+
+==Gallery==
+<gallery mode="packed" heights="150" style="text-align:center">
+Prayer book (interface, 1).png|Pages 1-2
+Prayer book (interface, 2).png|Pages 3-4
+</gallery>
+
+{{The Great Brain Robbery}}
+[[Category:Texts and tomes]]
+[[Category:Storable in Bookcase]]

@@ -1,0 +1,55 @@
+{{Mmgtable
+|Activity = Deep sea trawling [[Halibut shoal]]s
+|Image = [[File:Deep sea trawling.png|300px]]
+|Skill = 
+* {{SCP|Sailing|72}}
+* {{SCP|Fishing|83}}
+* {{SCP|Construction|59}}
+* {{SCP|Crafting|62}} (Ironmen only)
+* {{SCP|Woodcutting|66}} (Ironmen only)
+|Item =
+* [[Camphor crate]]s which are not consumed
+* [[Sloop]] with Camphor or better hull and 2 [[Cotton trawling net]]s
+|Quest =
+* {{SCP|Quest}} [[Pandemonium]]
+|Intensity = Moderate
+|Other = 
+* Jolly Jim ({{SCP|Sailing|85}}) or Cabin Boy Jenkins ({{SCP|Quest}} Dragon Slayer 1)
+* Crewmate with Helmsmanship 3 or higher
+|Experience1 = Fishing
+|Experience1num = .25 * (155.5 * 0.065 + 195.5 * 0.805 + 220.5 * 0.065 + 265.5 * 0.065)
+|Experience2 = Sailing
+|Experience2num = 62.5
+|isperkill = y
+|kph = 550
+|kph name = Fish per hour
+|Input1 = Ice cooler
+|Input1num = 1/10
+|Input1value = 1
+|Input2 = Fine fish offcuts
+|Input2num = 45
+|Input2isph = y
+|Output1 = Angler's paint
+|Output1num = 1/(17744*3)
+|Output2 = Raw halibut
+|Output2num = 80.5/100
+|Output3 = Raw yellowfin
+|Output3num = 6.5/100
+|Output4 = Raw bluefin
+|Output4num = 6.5/100
+|Output5 = Raw marlin
+|Output5num = 6.5/100
+|Location = [[Weissmere]]
+|Category = Skilling
+|SkillCategory = Sailing
+|Members = Yes
+|Details = 
+[[Halibut shoal]]s are located in [[Port roberts]] and [[Southern Expanse]]. Trawling at Southern expanse is recommended, as the Port roberts route crosses krakens while the Southern expanse is free of hazards other than [[Tangled kelp]].
+
+The listed profit assumes {{#var:kph}} fish caught per hour. By clicking your net once per tick, the catch rate can be increased by ~33%. The halibut shoal is sometimes replaced with a [[glistening shoal]], which also provides raw bluefin, yellowfin, and marlin. One should expect around 80.5% halibut caught, and 6.5% of the other three types of fish, although this and the catch rates in general may vary depending on luck and facilities as well as what random events the player values more than following the shoal.
+
+The recommended setup is a sloop with two cotton trawling nets, a camphor or better hull to keep up with the shoal, a wind or gale catcher, and a large cargo hold. One crewmember should be assigned to the helm and another crewmember assigned to a trawling net. The player should operate the other trawling net.
+
+[[Fish crate (empty)|Empty fish crates]] in the cargo hold will automatically be packed with fish that are deposited in the cargo hold. Each crate requires one space in the cargo hold. One should bring 10–15 fewer fish crates than spaces in the cargo hold to account for depositing the fish and a few repair kits. When emptied in the bank [[camphor crate]]s are returned, which can be recharged with an [[ice cooler]].
+}}
+{{Money making}}

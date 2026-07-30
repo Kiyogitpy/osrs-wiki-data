@@ -1,0 +1,172 @@
+{{External|rs}}
+{{Infobox Item
+|defver = 4
+|version1 = 1 dose
+|version2 = 2 dose
+|version3 = 3 dose
+|version4 = 4 dose
+|bucketname1 = (1)
+|bucketname2 = (2)
+|bucketname3 = (3)
+|bucketname4 = (4)
+|name1 = Guthix rest(1)
+|name2 = Guthix rest(2)
+|name3 = Guthix rest(3)
+|name4 = Guthix rest(4)
+|image1 = [[File:Guthix rest(1).png]]
+|image2 = [[File:Guthix rest(2).png]]
+|image3 = [[File:Guthix rest(3).png]]
+|image4 = [[File:Guthix rest(4).png]]
+|release = [[28 February]] [[2005]]
+|update = One Small Favour
+|members = Yes
+|quest = [[One Small Favour]]
+|tradeable = Yes
+|equipable = No
+|stackable = No
+|noteable = Yes
+|options = Drink, Empty, Drop
+|examine = A cup of Guthix Rest.
+|value = 50
+|weight = 0.050
+|exchange = Yes
+|id1 = 4423
+|id2 = 4421
+|id3 = 4419
+|id4 = 4417
+}}
+{{Synced switch
+|version1 = [[File:Guthix rest(1) detail.png|left|130px]]
+|version2 = [[File:Guthix rest(2) detail.png|left|130px]]
+|version3 = [[File:Guthix rest(3) detail.png|left|130px]]
+|version4 = [[File:Guthix rest(4) detail.png|left|130px]]
+}}
+'''Guthix rest''' is a type of [[tea]] with 1-4 doses where each dose will: 
+
+*Heal 5 [[Hitpoints]], which can also boost up to 5 above your HP level if you are at full health.
+*Restore 5% [[energy]]
+*Reduce [[venom]] to [[poison]], or reduce poison damage by 1
+
+Once [[Sanfew]] explains how players can make it during the [[One Small Favour]] [[quest]], they unlock the ability to consume and make their own, requiring 18 [[Herblore]].
+
+Guthix rest is made by combining 2 [[guam leaf|guam leaves]], a [[harralander]], and a [[marrentill]] on a [[cup of hot water]]. Add one of the herbs to the cup while the rest of the herbs are in your inventory to automatically create a 3 dose Guthix Rest. The cup of hot water can be created by heating a [[cup of water]] on a range or fire. Alternatively, a [[bowl of water]] can be heated on a range or fire to create a [[bowl of hot water]], which then may be poured into an [[empty cup]], although this is far slower and more click-intensive.
+
+If you do not have all of the herbs in your inventory when adding to the cup, the incomplete [[herb tea mix]] will be created. The remaining herbs can then be added in any order one at a time to this mix to create the 3 dose Guthix Rest. Adding incorrect herbs results in a warning that your tea will be ruined: if you choose to proceed it will produce a [[ruined herb tea]].
+
+Making it grants a total of 59 [[Herblore]] experience, with 14, 14.5, 15, 15.5 experience granted for the first, second, third, and fourth herbs, respectively.
+
+Guthix rest can be decanted to create a 4 dose version. For example, when adding two Guthix Rest (3) together, the result will be a Guthix Rest (4) and Guthix Rest (2). [[Bob Barter]] at the [[Grand Exchange]] can perform this service for the player for free as well, with both noted and unnoted Guthix rests. 
+
+Guthix rest effectively functions as a potion, meaning players can use Guthix rests to heal during combat without delaying their attacks. Despite this, the [[amulet of chemistry]] has no effect when making the tea, nor will it consume any charges. [[Prescription goggles]] also do not have any effect when making the tea. [[Zahur]] can '''not''' make unfinished Guthix rests as she does with normal potions. The attack of a [[Ghast]] may also still turn it into [[rotten food]] (as is expected for any food item). 
+
+==Creation==
+{{Tabber
+|tab1 = All ingredients
+|tab1content =
+{{Recipe
+|skill1 = Herblore
+|skill1lvl = 18
+|skill1boostable = Yes
+|skill1exp = 59
+|notes = {{SCP|Quest}} Partial completion of [[One Small Favour]]
+|members = Yes
+|ticks = 1
+|mat1 = Cup of hot water
+|mat2 = Guam leaf
+|mat2quantity = 2
+|mat3 = Harralander
+|mat4 = Marrentill
+|output1 = Guthix rest(3)
+}}
+|tab2 = Marrentill
+|tab2content =
+{{Recipe
+|skill1 = Herblore
+|skill1lvl = 18
+|skill1boostable = Yes
+|skill1exp = 15.5
+|notes = {{SCP|Quest}} Partial completion of [[One Small Favour]]
+|members = Yes
+|ticks = 1
+|mat1 = Marrentill
+|mat2 = Herb tea mix (2 guams and harralander)
+|mat2cost = No
+|output1 = Guthix rest(3)
+}}
+|tab3 = Harralander
+|tab3content =
+{{Recipe
+|skill1 = Herblore
+|skill1lvl = 18
+|skill1boostable = Yes
+|skill1exp = 15.5
+|notes = {{SCP|Quest}} Partial completion of [[One Small Favour]]
+|members = Yes
+|ticks = 1
+|mat1 = Harralander
+|mat2 = Herb tea mix (2 guams and marrentill)
+|mat2cost = No
+|output1 = Guthix rest(3)
+}}
+|tab4 = Guam leaf
+|tab4content =
+{{Recipe
+|skill1 = Herblore
+|skill1lvl = 18
+|skill1boostable = Yes
+|skill1exp = 15.5
+|notes = {{SCP|Quest}} Partial completion of [[One Small Favour]]
+|members = Yes
+|ticks = 1
+|mat1 = Guam leaf
+|mat2 = Herb tea mix (harralander, marrentill and guam)
+|mat2cost = No
+|output1 = Guthix rest(3)
+}}
+}}
+
+==Money making==
+{{Mmgsection|Making Guthix rests}}
+
+==Price per dose==
+{{Price per dose|Guthix rest}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 14 August 2024
+|update = Slayer Partners
+|change = The Humidify spell can now fill cups with water, to help make Guthix Rest Tea.
+}}
+{{Subject changes
+|date = 8 May 2024
+|update = Project Rebalance: Skilling & Poll 81 MTA Changes
+|change =
+* Guthix rests can now be made in one action.
+* Players will now be warned when mixing ingredients in the wrong order.
+}}
+{{Subject changes
+|date = 15 April 2016
+|update = Bank Placeholder Feedback Changes
+|change = Half full cups can now be turned into bank placeholders.
+}}
+{{Subject changes footer}}
+
+==Trivia==
+*When first released, there was a bug that caused the tea to restore all of the user's hitpoints. The bug was quickly fixed.
+*All doses of Guthix rest appear the same visually.
+*In legacy duels at the [[Emir's Arena]], Guthix rest counts as a drink, rather than food.
+*If players attempt to make Guthix rest before starting One Small Favour, they will receive a message in their chatbox stating, "''You have no idea what effect this would have.''"
+*With all of the correct ingredients in your inventory, you can create the Guthix rest by using a cup of hot water on another cup of hot water.
+*Using the herb on the cup/mixture and using the cup/mixture on the herb can produce different chatbox messages:
+**Using the herb on the cup of hot water gives, "You place the [herb] into the cup of hot water."
+**Using the cup of hot water on the herb gives, "You place the [herb] into the steamy mixture." This is the same message as when the second and third herbs are used with the mixture (in either order).
+**Completing the tea by using the herb on the mixture gives, "You place the [herb] into the steamy mixture and make Guthix Rest Tea."
+**Completing the tea by using the mixture on the herb gives, "You place the [herb] into the steamy mixture, you make some Guthix Rest Tea."
+**Ruining the tea by using an incorrect herb gives, "You place the [herb] into the steamy mixture, it ruins the tea."
+
+{{One Small Favour}}
+{{Potions}}
+{{Tea}}
+[[Category:Temporary skill boost]]
+[[Category:Hitpoints boosting items]]

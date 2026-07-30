@@ -1,0 +1,183 @@
+{{Infobox Scenery
+|version1 = Empty
+|version2 = 1-4 rewards
+|version3 = 5-9 rewards
+|version4 = 10-24 rewards
+|version5 = 25-49 rewards
+|version6 = 50-74 rewards
+|version7 = 75-99 rewards
+|version8 = 100-149 rewards
+|version9 = 150+ rewards
+|name1 = Empty pool
+|name2 = Reward pool
+|name3 = Reward pool
+|name4 = Reward pool
+|name5 = Reward pool
+|name6 = Reward pool
+|name7 = Reward pool
+|name8 = Reward pool
+|name9 = Reward pool
+|image1 = [[File:Empty pool.png|300px]]
+|image2 = [[File:Reward pool (1-4 rewards).png|300px]]
+|image3 = [[File:Reward pool (5-9 rewards).png|300px]]
+|image4 = [[File:Reward pool (10-24 rewards).png|300px]]
+|image5 = [[File:Reward pool (25-49 rewards).png|300px]]
+|image6 = [[File:Reward pool (50-74 rewards).png|300px]]
+|image7 = [[File:Reward pool (75-99 rewards).png|300px]]
+|image8 = [[File:Reward pool (100-149 rewards).png|300px]]
+|image9 = [[File:Reward pool (150+ rewards).png|300px]]
+|release = [[24 March]] [[2021]]
+|update = Fishing Skill Boss and Easter Event
+|members = Yes
+|quest = No
+|location = [[Ruins of Unkah]]
+|options1 = Net
+|options2 = Net, Check, Big-search
+|options3 = Net, Check, Big-search
+|options4 = Net, Check, Big-search
+|options5 = Net, Check, Big-search
+|options6 = Net, Check, Big-search
+|options7 = Net, Check, Big-search
+|options8 = Net, Check, Big-search
+|options9 = Net, Check, Big-search
+|examine1 = There doesn't seem to be much in the water there.
+|examine2 = The water may have something nice for you...
+|examine3 = The water may have something nice for you...
+|examine4 = The water may have something nice for you...
+|examine5 = The water may have something nice for you...
+|examine6 = The water may have something nice for you...
+|examine7 = The water may have something nice for you...
+|examine8 = The water may have something nice for you...
+|examine9 = The water may have something nice for you...
+|map = {{Map|name= Reward pool|x=3150|y=2832|mtype=pin}}
+|dropversion = Levels 35-39,Levels 40-45,Levels 46-49,Levels 50-75,Levels 76-78,Levels 79-80,Levels 81+
+|id1 = 41296
+|id2 = 41297
+|id3 = 41298
+|id4 = 41299
+|id5 = 41300
+|id6 = 41301
+|id7 = 41302
+|id8 = 41303
+|id9 = 41304
+|leagueRegion = desert
+}}
+The '''reward pool''' is a pool found in the [[Ruins of Unkah]], just outside the bank. After subduing [[Tempoross]], players can fish with a [[big fishing net|big]] or [[small fishing net]] near the dock to get their rewards, granting 10 [[Fishing]] experience per reward. Attempting to fish from the reward pool without a net will cause the nearby [[Spirit Angler (Reward pool)|Spirit Angler]] to offer a free small fishing net.
+
+Fishing from the pool requires reward permits, which are obtained from subduing Tempoross. Players need to earn at least 2,000 points during a successful encounter to receive reward permits, starting at 1 and adding 1 per 700 point threshold (with a chance at rounding up). The reward pool's appearance changes as more reward permits are stored, and up to 8,000 reward rolls can be stored. The pool rewards are unaffected by [[Temporary skill boost|skill boosts]]; e.g. it is not possible to catch manta rays if the player's base Fishing level is below 81. The rewards are determined by the player's Fishing level at the time of collection from the reward pool, not at the time of adding permits.
+
+Rewards are collected from the reward pool at a rate of 1 reward for every 3 ticks (1.8 seconds). 100 rewards takes 3 minutes, and a full reward pool of 8,000 takes 4 hours to collect. Players can also collect their rewards in batches of 5 per click with the "Big-search" option.
+
+Players can find their total number of claimed reward permits in their [[Collection log]] or on the [[Spirit Angler stats|message board]] on the opposite side of the dock.
+
+==Rewards==
+{{DropLogProject|kills=6836295|type=loots}}
+
+''This drop table has a calculator: [[Calculator:Tempoross_reward_pool|Tempoross reward pool]]''
+
+{| class="wikitable align-center-1" {{#vardefine:casket_val|{{Average drop value|mob=Casket (Reward pool)|raw=y}}*8/160}}{{#vardefine:pool_val|{{Average drop value|mob=Reward pool|raw=y}}}}
+!Base {{SCP|Fishing}} Level
+!Average [[Grand Exchange|GE]] value<!--
+|-
+|35–39||{{Coins|{{Average drop value|Reward pool#35–39 Fishing|raw=y}}+{{#var:pool_val}}+{{#var:casket_val}}}}
+|-
+|40–45||{{Coins|{{Average drop value|Reward pool#40–45 Fishing|raw=y}}+{{#var:pool_val}}+{{#var:casket_val}}}}
+|-
+|46–49||{{Coins|{{Average drop value|Reward pool#46–49 Fishing|raw=y}}+{{#var:pool_val}}+{{#var:casket_val}}}}
+|-
+|50–75||{{Coins|{{Average drop value|Reward pool#50–75 Fishing|raw=y}}+{{#var:pool_val}}+{{#var:casket_val}}}}
+|-
+|76–78||{{Coins|{{Average drop value|Reward pool#76–78 Fishing|raw=y}}+{{#var:pool_val}}+{{#var:casket_val}}}}
+|-
+|79–80||{{Coins|{{Average drop value|Reward pool#79–80 Fishing|raw=y}}+{{#var:pool_val}}+{{#var:casket_val}}}}
+|-
+|81+||{{Coins|{{Average drop value|Reward pool#81+ Fishing|raw=y}}+{{#var:pool_val}}+{{#var:casket_val}}}}-->
+|- {{#vardefine:35–39|{{GEP|Raw herring|35*900/6400}}+{{GEP|Raw mackerel|25*810/6400}}+{{GEP|Raw pike|15*720/6400}}+{{GEP|Raw salmon|9.5*630/6400}}+{{GEP|Raw tuna|7.5*540/6400}}}}<!--
+-->{{#vardefine:40–45|{{GEP|Raw mackerel|35*900/6400}}+{{GEP|Raw pike|25*810/6400}}+{{GEP|Raw salmon|15*720/6400}}+{{GEP|Raw tuna|9.5*630/6400}}+{{GEP|Raw lobster|7.5*540/6400}}}}<!--
+-->{{#vardefine:46–49|{{GEP|Raw pike|35*900/6400}}+{{GEP|Raw salmon|25*810/6400}}+{{GEP|Raw tuna|15*720/6400}}+{{GEP|Raw lobster|9.5*630/6400}}+{{GEP|Raw bass|7.5*540/6400}}}}<!--
+-->{{#vardefine:50–75|{{GEP|Raw salmon|35*900/6400}}+{{GEP|Raw tuna|25*810/6400}}+{{GEP|Raw lobster|15*720/6400}}+{{GEP|Raw bass|9.5*630/6400}}+{{GEP|Raw swordfish|7.5*540/6400}}}}<!--
+-->{{#vardefine:76–78|{{GEP|Raw tuna|35*900/6400}}+{{GEP|Raw lobster|25*810/6400}}+{{GEP|Raw bass|15*720/6400}}+{{GEP|Raw swordfish|9.5*630/6400}}+{{GEP|Raw shark|7.5*540/6400}}}}<!--
+-->{{#vardefine:79–80|{{GEP|Raw lobster|35*900/6400}}+{{GEP|Raw bass|25*810/6400}}+{{GEP|Raw swordfish|15*720/6400}}+{{GEP|Raw shark|9.5*630/6400}}+{{GEP|Raw sea turtle|7.5*540/6400}}}}<!--
+-->{{#vardefine:81+|{{GEP|Raw bass|35*900/6400}}+{{GEP|Raw swordfish|25*810/6400}}+{{GEP|Raw shark|15*720/6400}}+{{GEP|Raw sea turtle|9.5*630/6400}}+{{GEP|Raw manta ray|7.5*540/6400}}}}
+|35–39||{{Coins|{{#var:35–39}}+{{#var:pool_val}}+{{#var:casket_val}}}}
+|-
+|40–45||{{Coins|{{#var:40–45}}+{{#var:pool_val}}+{{#var:casket_val}}}}
+|-
+|46–49||{{Coins|{{#var:46–49}}+{{#var:pool_val}}+{{#var:casket_val}}}}
+|-
+|50–75||{{Coins|{{#var:50–75}}+{{#var:pool_val}}+{{#var:casket_val}}}}
+|-
+|76–78||{{Coins|{{#var:76–78}}+{{#var:pool_val}}+{{#var:casket_val}}}}
+|-
+|79–80||{{Coins|{{#var:79–80}}+{{#var:pool_val}}+{{#var:casket_val}}}}
+|-
+|81+||{{Coins|{{#var:81+}}+{{#var:pool_val}}+{{#var:casket_val}}}}
+|}
+
+===Unique===
+{{Reward pool/Rewards unique}}
+
+===Fish===
+''There is about a 45/80 chance to roll the fish sub-table. The drop table is based on the player's base Fishing level; thus, a player with a higher Fishing level receives higher level fish than a player with a lower Fishing level. Boosting does not affect the drops.''
+
+====Levels 35–39====
+{{Reward pool/Rewards levels 35–39}}
+The average {{SCP|Cooking}} XP per permit is 718 if successfully cooked.
+====Levels 40–45====
+{{Reward pool/Rewards levels 40–45}}
+The average {{SCP|Cooking}} XP per permit is 870 if successfully cooked.
+====Levels 46–49====
+{{Reward pool/Rewards levels 46–49}}
+The average {{SCP|Cooking}} XP per permit is 1,042 if successfully cooked.
+====Levels 50–75====
+{{Reward pool/Rewards levels 50–75}}
+The average {{SCP|Cooking}} XP per permit is 1,172 if successfully cooked.
+====Levels 76–78====
+{{Reward pool/Rewards levels 76–78}}
+The average {{SCP|Cooking}} XP per permit is 1,355 if successfully cooked.
+====Levels 79–80====
+{{Reward pool/Rewards levels 79–80}}
+The average {{SCP|Cooking}} XP per permit is 1,568 if successfully cooked.
+====Levels 81+====
+{{Reward pool/Rewards levels 81+}}
+The average {{SCP|Cooking}} XP per permit is 1,772 if successfully cooked.
+
+===Other===
+{{Reward pool/Rewards other}}
+
+==Transcript==
+{{Hastranscript|scenery}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 13 November 2024
+|update = Guardians of the Rift Changes Out Now!
+|change = The "Big-Search" option has been renamed to "Big-search".
+}}
+{{Subject changes
+|date = 14 August 2024
+|update = Slayer Partners
+|poll = Poll 82 - Minigame Changes
+|change = A "Big-Search" option has been added to the reward pool to allow players to receive five rewards per search.
+}}
+{{Subject changes
+|date = 26 March 2021
+|type = hotfix
+|update = Fishing Skill Boss and Easter Event
+|change =
+* The chance of receiving fish has been increased overall.
+* Some less desirable fish have been removed from the loot table.
+* The amount of junk items (ex. nails, feather, and bait) have been increased when looted, but the chance of receiving them has been reduced.
+* The amount of soaked pages have been slightly increased when looted.
+* Ultimate Ironmen can now store up to 8,000 reward credits like any other account.
+}}
+{{Subject changes footer}}
+
+==References==
+{{reflist}}
+
+{{Tempoross}}
+{{Ruins of Unkah}}
+
+[[Category:Bank PIN protection]]

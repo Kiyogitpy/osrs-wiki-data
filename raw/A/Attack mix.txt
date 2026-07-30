@@ -1,0 +1,82 @@
+{{External|rs}}
+{{Infobox Item
+|defver = 2
+|version1 = 1 dose
+|version2 = 2 dose
+|bucketname1 = (1)
+|bucketname2 = (2)
+|name1 = Attack mix(1)
+|name2 = Attack mix(2)
+|image1 = [[File:Attack mix(1).png]]
+|image2 = [[File:Attack mix(2).png]]
+|release = [[3 July]] [[2007]]
+|update = Barbarian Training
+|members = Yes
+|quest = No
+|tradeable = Yes
+|equipable = No
+|stackable = No
+|noteable = Yes
+|options = Drink, Empty, Drop
+|examine1 = One dose of fishy Attack potion.
+|examine2 = Two doses of fishy Attack potion.
+|value1 = 6
+|value2 = 9
+|weight1 = 0.045
+|weight2 = 0.075
+|exchange = Yes
+|id1 = 11431
+|id2 = 11429
+}}
+{{Synced switch
+|version1 = [[File:Attack mix(1) detail.png|left|130px]]
+|version2 = [[File:Attack mix(2) detail.png|left|130px|class=pageimage]]
+}}
+'''Attack mix''' is a [[barbarian potion]] that [[boosts]] a player's [[Attack]] level by 3 + 10%, rounded down to the nearest level, and heals 3 [[Hitpoints]]. It can be made by adding [[roe]] or [[caviar]] to an [[attack potion(2)]], requiring level 4 [[Herblore]] and giving 8 [[experience]]. This mix can only be created after completing the [[Herblore]] part of [[Barbarian training]] with [[Otto Godblessed]].
+
+Drinking a sip of the potion gives the message ''"You drink the lumpy potion"''. If the player drinks all doses or empties the potion, it will become a regular empty [[vial]]. 
+
+==Attack boost by level==
+{| class="wikitable" style="text-align:center;"
+!{{SCP|Attack}} Level
+!Boost
+!{{SCP|Attack}} Level
+!Boost
+|-
+|'''1-9'''||+3||'''50-59'''||+8
+|-
+|'''10-19'''||+4||'''60-69'''||+9
+|-
+|'''20-29'''||+5||'''70-79'''||+10
+|-
+|'''30-39'''||+6||'''80-89'''||+11
+|-
+|'''40-49'''||+7||'''90-99'''||+12
+|}
+==Creation==
+{{Recipe
+|skill1 = Herblore
+|skill1lvl = 4
+|skill1boostable = Yes
+|skill1exp = 8
+|notes = {{SCP|Quest}} Learn [[Barbarian_Training#Barbarian_Herblore| Barbarian Herblore]]
+|members = Yes
+|ticks = 1
+|mat1 = Attack potion(2)
+|mat2 = Roe
+|output1 = Attack mix(2)
+}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 15 April 2016
+|update = Bank Placeholder Feedback Changes
+|change = Half full potions could now be turned into bank placeholders.
+}}
+{{Subject changes footer}}
+
+{{Potions}}
+[[Category:Items storable in the potion storage]]
+[[Category:Temporary skill boost]]
+[[Category:Attack boosting items]]

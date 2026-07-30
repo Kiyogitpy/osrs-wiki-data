@@ -1,0 +1,68 @@
+{{Mmgtable
+|Activity = Killing [[sulphur nagua]]s
+|Image = [[File:Sulphur_Nagua.png|300px]]
+|Skill =
+* {{SCP|Attack|60+}}, {{SCP|Strength|60+}}, {{SCP|Prayer|43}}.
+* Recommended: {{SCP|Prayer|70+}}, {{SCP|Herblore|38+}}, {{SCP|Hunter|75+}}.
+|Item =
+* [[Dual macuahuitl]] or other multiple hitsplat weapon such as [[Sulphur blades]], [[Torag's Hammers]], or [[Glacial temotli]].
+* Combat gear. [[Blood moon armour]] when using dual macuahuitl or items with [[Prayer items|prayer bonus]].
+|Quest =
+* Partial completion of [[Perilous Moons]].
+|Intensity = Moderate
+|Other =
+* [[Gem bag]] (optional)
+* [[Ectoplasmator]] (optional)
+* [[Coal bag]] (optional)
+|Experience1 = Combat
+|Experience1num = (100*1.05)*4
+|Experience2 = Hitpoints
+|Experience2num = (100*1.05)*4/3
+|Experience3 = Runecraft
+|Experience3num = (6+10)/2*50*(1/32)
+|Experience4 = Prayer
+|Experience4num = 20
+|isperkill = y
+|kph = 290
+|Output1 = Sulphur blades
+|Output1num = {{#expr:1/450}}
+|Output2 = Fire rune
+|Output2num = {{#expr:((10+40)/2*(26/128))+((40+60)/2*(1/128))}}
+|Output3 = Chaos rune
+|Output3num = {{#expr:((40+60)/2*(4/128))}}
+|Output4 = Nature rune
+|Output4num = {{#expr:((5+10)/2*(4/128))}}
+|Output5 = Death rune
+|Output5num = {{#expr:((40+60)/2*(1/128))}}
+|Output6 = Iron ore
+|Output6num = {{#expr:((5+10)/2*(27/128))}}
+|Output7 = Coal
+|Output7num = {{#expr:((5+10)/2*(13/128))}}
+|Output8 = Silver ore
+|Output8num = {{#expr:((5+10)/2*(12/128))}}
+|Output9 = Tin ore
+|Output9num = {{#expr:((10+15)/2*(5/128))}}
+|Output10 = Copper ore
+|Output10num = {{#expr:((10+15)/2*(3/128))}}
+|Output11 = Mithril ore
+|Output11num = {{#expr:((5+10)/2*(1/128))}}
+|Output12 = Gem drop table
+|Output12num = 2*3/128
+|Output12value = {{GDTValue}}
+|Location = [[Neypotzli]]
+|Category = Combat/Low
+|Members = Yes
+|Details = 
+'''The profit rate assumes {{#var:kph}} kills per hour'''.
+
+In Neypotzli players can create [[Moonlight potion]]s with {{SCP|Herblore|38}} which provide boosts to {{SCP|Attack}} attack, {{SCP|Strength}} strength, {{SCP|Defence}} defence, and restore {{SCP|Prayer}} prayer. Their use is recommended to increase kills per hour. Nearby [[Moonlight moth]]s require {{SCP|Hunter|75}} hunter to catch, which restore 22 [[prayer points]] when caught. 
+
+[[Protect from melee]] will nullify all damage thus food is not required. Sulphur naguas have -4 [[flat armour]] which makes multiple hitsplat weapons particularly effective. They have a special attack which will drain 5 prayer points every 5 attacks if the player does not move out of melee range. With high enough damage per second this can be avoided entirely, at lower levels it is required to restore prayer more frequently or use more focus to move out of melee range.
+
+All drops except for sulphur blades and the rare drop table are noted or stackable which allows for nearly infinite trips. Players may wish to bring a [[Gem bag]] to pick up gems from the rare drop table. Bringing an [[Ectoplasmator]] will award 20 {{SCP|Prayer}} experience per kill.
+
+[[Sulphurous essence]] is also dropped which can be given to [[Eyatlalli]] for {{SCP|Runecraft}} runecraft experience. This requires completion of Perilous Moons, while access to the dungeon only requires partial completion. Leaving Neypotzli or dying will cause the item to be removed.
+}}
+
+{{Money making}}
+[[Category:MMG/Combat]]

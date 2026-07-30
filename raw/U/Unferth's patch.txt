@@ -1,0 +1,41 @@
+{{External|rs}}
+{{Infobox Scenery
+|version1 = Clear
+|version2 = Sparse weeds
+|version3 = Weeds
+|version4 = Thick weeds
+|name = Unferth's patch
+|image = [[File:Unferth's patch.png]]
+|release = [[26 September]] [[2005]]
+|update = A Tail of Two Cats
+|members = Yes
+|quest = [[A Tail of Two Cats]]
+|location = [[Burthorpe]]
+|options = None
+|examine1 = This is Unferth's patch for growing potatos.
+|examine2 = Sparse weeds.
+|examine3 = Weeds.
+|examine4 = Thick weeds.
+|map = {{Map|2917,3562|2917,3566|2920,3566|2920,3562|mtype=polygon}}
+|id1 = 9403
+|id2 = 9400
+|id3 = 9401
+|id4 = 9402
+}}
+'''Unferth's patch''' is a special [[farming patch]] located outside of [[Unferth]]'s house in [[Burthorpe]]. During [[A Tail of Two Cats]], the player must [[rake]] the patch, plant [[potato seed]]s in it, and harvest [[potato]]es from it as one of the [[Bob (cat)|Bob]]'s [[chores]]. The patch does not need to be watered or composted, and the potato plants in it fully grow in significantly less time than normal potatoes. 
+
+==Success chance==
+{{DropLogProject|jagex=yes|success=yes}}
+
+The chance of successfully raking a patch depends on your Farming level. Successfully raking will reduce the amount of weeds in the patch by 1 stage, add 1 [[weeds]] to your inventory, and grant 4 Farming experience; if you fail, you will automatically attempt to rake it again in {{ticks|3}}. Once successfully raked 3 times, the patch is ready to be planted.
+{{Skilling success chart|xlabel=Farming level|showbefore=no
+|label1=Raking Unferth's patch|low1=64|high1=255|req1=1|image1=Weeds.png
+}}
+
+==Loot==
+{{DropsTableHead}}
+{{DropsLineSkill|name=Weeds|quantity=1|rarity=Always}}
+{{DropsTableBottom}}
+
+{{A Tail of Two Cats}}
+{{Burthorpe}}

@@ -1,0 +1,83 @@
+{{DPL Guide Links}}
+==Tasks==
+Aside from providing general utility across the game, coins are needed in especially large amounts for certain tasks:
+*{{DPIcon|Tirannwn}} 400 points - {{Coins|250000000}} - Equip a [[crystal crown]]
+*{{DPIcon|General}} 400 points - {{Coins|24375000}} - Build a [[demonic throne]]
+
+==Standard Methods==
+* Training Slayer and using [[High Alchemy]] on drops. Synergises well with [[Minion (Demonic Pacts League)|Minion]] picking up and noting all loot. Some monsters like [[revenants]] in the [[Wilderness]] can be very lucrative.
+* Buying uncut gems from [[Toci's Gem Store]], cutting them and selling them back. Selling and buying fewer at a time results in greater profits.
+* Pickpocketing [[wealthy citizen]]s in [[Civitas illa Fortis]] starting at 50 [[Thieving]].
+
+==Relic Methods==
+*Using the [[Larcenist (Demonic Pacts League)|Larcenist]] relic to pickpocket NPCs at various locations, including but not limited to:
+** {{DPIcon|Varlamore}} [[Wealthy citizen]]s in [[Civitas illa Fortis]]
+** {{DPIcon|Kandarin}} [[Hero]]es in [[Ardougne]]
+** {{DPIcon|Tirannwn}} [[Elf (Thieving)|Elves]] in [[Prifddinas]] - approximately {{Coins|{{#vardefineecho:elfrate|{{#expr:((10 * 1/204 * 60000) + ((280*9 + (280+350)/2) * 203/204 * 105/128)) * 3000 round 0}}}}}} per hour, or {{Coins|{{#var:elfrate}}*2}} with {{DPIcon|Asgarnia}} [[rogue equipment]]
+** {{DPIcon|Morytania}} [[Vyres]] in [[Meiyerditch]]
+** {{DPIcon|Desert}} [[Menaphite Thug]]s in [[Pollnivneach]]
+
+*With [[Transmute (Demonic Pacts League)|Transmute]], [[Alchemic Divergence]] can be cast on [[ore]]s gathered through mining or other sources. [[Runite ore]] can then be sold to [[Mistrock Mining Supplies]] {{DPIcon|Varlamore}} for significant profit. Another method is to buy [[fire rune]]s from the [[Tal Teklan Rune Shop]] {{DPIcon|Varlamore}}, transmute them into [[chaos rune]]s, and sell them back.
+
+{| class=wikitable style="text-align:center"
+!Sell multiplier
+!Runite ore (gp/per)
+!Chaos rune (gp/per)
+|-
+!x1
+|2,240||49
+|-
+!x5
+|2,112||49
+|-
+!x10
+|1,952||49
+|-
+!x50
+|{{no|915}}||47
+|}
+
+*The [[Hotfoot (Demonic Pacts League)|Hotfoot]] relic grants coins when running laps on [[Agility#Full list|agility courses]] that award [[termites]] (the [[Colossal Wyrm Agility Course]]) or [[Mark of grace|marks of grace]] (most other agility courses). Players with both Hotfoot and [[Barbarian Gathering (Demonic Pacts League)|Barbarian Gathering]] can sell surplus [[bars]] to general stores.
+
+*With the [[Soul Harvest (Demonic Pacts League)|Soul Harvest]] relic you receive [[Soul shard|Soul shards]] as a drop instead of bones or ashes. In addition you receive soul shards while [[Farming]]. These Soul shards can be used on a [[Runecraft]] altar to make runes and these can be sold to [[Magic shops]]. The best combination is crafting [[Blood runes]] on the [[Blood Altar]] {{DPIcon|Morytania}} or [[Blood Altar (Kourend)]] {{DPIcon|Kourend}} and sell them in [[Magic Guild Store (Runes and Staves)]] {{DPIcon|Kandarin}}
+
+*With at least 80% ammo regeneration chance from Demonic Pacts (one of [[Ava's device]]s or [[Dizana's quiver]] also recommended in order to automatically retrieve fired ammo) and {{DPIcon|Kourend}}, the player can attack [[Jewelled Crab]]s in the [[Chambers of Xeric]] with [[onyx bolts (e)]], which have a high alchemy value of 9,000. The bolts can then be sold in bulk to [[Obli's General Store]] with [[Karamja gloves]] equipped. Jewelled Crabs have no attack delay after hitting them, and the player will automatically re-attack them if their attack does not change the crab's colour (note that the initial ranged hit will interrupt the player when turning the crab from white to green), meaning a bolt is fired once every tick when attacking a green crab. This method can yield upwards of {{Coins|55000000}} per hour.
+
+==General stores==
+{{Main|General_store#Locations}}
+
+After amassing large quantities of valuable items (e.g. [[rune equipment]] from [[Slayer]] and bossing, or [[blood shard]]s from [[Vyre]]s, or [[enhanced crystal teleport seed]]s from [[Elf (Thieving)|elves]]), they can be sold quickly in bulk to general stores. Shops restock instantly after each transaction during the League (every click), but not after each unit sold, so selling in batches of 10 is roughly twice as profitable as batches of 50 at the cost of five times as many clicks. The table below shows the best general stores to use when selling at a particular batch size.
+
+{|class=wikitable
+!rowspan=2 | Store
+!rowspan=2 | Location
+!colspan=4 | Price the shop buys for{{Efn|60% corresponds to the item's [[High Alchemy]] value.}}
+|-
+!1x
+!5x
+!10x
+!50x
+|-
+|[[Martin Thwait's Lost and Found.]]
+|{{DPL|Asgarnia}}
+|{{Yes|60.0%}} || {{Yes|56.0%}} || {{Yes|51.0%}} || 23.0%
+|-
+|[[Obli's General Store.]]<br><small>with [[Karamja gloves 1]]</small>
+|{{DPL|Karamja}}
+|{{Yes|60.0%}} || {{Yes|56.0%}} || {{Yes|51.0%}} || 23.0%
+|-
+|[[Legends Guild General Store.]]
+|{{DPL|Kandarin}}
+|55.0% || 53.0% || 50.5% || {{Yes|30.7%}}
+|-
+|[[Moon Clan General Store.]]
+|{{DPL|Fremennik}}
+|55.0% || 53.0% || 50.5% || {{Yes|30.7%}}
+|-
+|[[Pollnivneach general store.]]
+|{{DPL|Desert}}
+|55.0% || 53.0% || 50.5% || {{Yes|30.7%}}
+|}
+{{Notelist}}
+
+{{Demonic Pacts League}}

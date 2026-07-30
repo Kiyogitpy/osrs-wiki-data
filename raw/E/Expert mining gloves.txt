@@ -1,0 +1,186 @@
+{{Infobox Item
+|name = Expert mining gloves
+|image = [[File:Expert mining gloves.png]]
+|release = [[20 July]] [[2017]]
+|update = F2P Castle Wars
+|members = Yes
+|quest = No
+|tradeable = No
+|equipable = Yes
+|stackable = No
+|noteable = No
+|options = Wear, Drop
+|examine = These will help me mine Sandstone, Runite and Amethyst. As well as improve mining for Iron, Silver, Coal, Gold, Mithril, Adamantite.
+|value = 120
+|weight = 0.226
+|id = 21392
+|leagueRegion = Asgarnia
+}}
+[[File:Expert mining gloves detail.png|left|160px]]
+'''Expert mining gloves''' are a pair of [[gloves]] that can be obtained by asking [[Belona]] in the [[Mining Guild]] to combine a pair of [[mining gloves]] with a pair of [[superior mining gloves]], for a fee of 40 [[unidentified minerals]]. They require 70 [[Mining]] to wear. Unlike the other pairs of mining gloves, these gloves cannot be sold back to Belona.
+
+Gathering the 180 total required unidentified minerals will take players approximately 10 to 12 hours of [[Powermining|power-mining]] iron, which is the fastest method for acquiring unidentified minerals. To minimise the amount of clicks required to obtain expert mining gloves while power-mining iron, players should purchase the basic mining gloves as soon as they have 40 minerals.
+
+{{Costume storage|armour case}}
+
+{{clear|left}}
+
+==Combat stats==
+{{Infobox Bonuses
+|astab = 0
+|aslash = 0
+|acrush = 0
+|amagic = 0
+|arange = 0
+|dstab = 0
+|dslash = 0
+|dcrush = 0
+|dmagic = 0
+|drange = 0
+|str = 0
+|rstr = 0
+|mdmg = 0
+|prayer = 0
+|slot = hands
+|image = [[File:Expert mining gloves equipped.png|130px]]
+|altimage = [[File:Expert mining gloves equipped female.png|130px]]
+}}
+
+==Effects==
+When mining certain rocks with the gloves equipped, the rock will not be depleted from one to three times depending on the rock, and the player will continue mining the rock until it depletes. This effect stacks with other [[mining enhancers]]. 
+
+The gloves have no effect when mining [[Runite Golem]]s in the [[Wilderness]] [[Resource Area]] despite being a source of [[runite ore]].
+
+The rocks listed below are affected by the gloves' effect:
+
+{| class="wikitable align-center-1 align-right-3"
+! colspan="2" |Rock
+!Extra<br/>gathers
+|-
+|{{plinkt|Copper rocks|pic=Copper ore|txt=Copper}}
+|3
+|-
+|{{plinkt|Tin rocks|pic=Tin ore|txt=Tin}}
+|3
+|-
+|{{plinkt|Iron rocks|pic=Iron ore|txt=Iron}}
+|3
+|-
+|{{plinkt|Silver rocks|pic=Silver ore|txt=Silver}}
+|3
+|-
+|{{plinkt|Lead rocks|pic=Lead ore|txt=Lead}}
+|3
+|-
+|{{plinkt|Coal rocks|pic=Coal|txt=Coal}}
+|3
+|-
+|{{plinkt|Gold rocks|pic=Gold ore|txt=Gold}}
+|3
+|-
+|{{plinkt|Mithril rocks|pic=Mithril ore|txt=Mithril}}
+|2
+|-
+|{{plinkt|Adamantite rocks|pic=Adamantite ore|txt=Adamantite}}
+|2
+|-
+|{{plinkt|Runite rocks|pic=Runite ore|txt=Runite}}
+|1
+|-
+|{{plinkt|Sandstone rocks|pic=Sandstone (10kg)|txt=Sandstone}}
+|1
+|-
+|{{plinkt|Amethyst crystals|pic=Amethyst|txt=Amethyst}}
+|1
+|}
+
+==Creation==
+{{Recipe
+|members = Yes
+|ticks = 1
+|facilities = Belona
+|mat1 = Mining gloves
+|mat1cost = 40
+|mat1currency = Unidentified minerals
+|mat2 = Superior mining gloves
+|mat2cost = 100
+|mat2currency = Unidentified minerals
+|mat3 = Unidentified minerals
+|mat3quantity = 40
+|mat3cost = 1
+|mat3currency = Unidentified minerals
+|output1 = Expert mining gloves
+|output1cost = No
+}}
+
+Based on the expected average value of exchanging unidentified minerals for {{#ifexpr: {{Average drop value|Bag full of gems|raw=y}} / 20 > {{GEP|Soft clay|10}} | [[Bag full of gems|bags full of gems]] | [[soft clay pack]]s }}, purchasing and creating the expert mining gloves would cost a total of {{#ifexpr: {{Average drop value|Bag full of gems|raw=y}} / 20 > {{GEP|Soft clay|10}} | {{NoCoins|({{Average drop value|mob=bag full of gems|raw=y}} / 20) * 240|c}} | {{NoCoins|({{Average drop value|mob=soft clay pack|raw=y}} / 10) * 240|c}} }}.
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 12 June 2024
+|update = Miscellaneous Changes
+|change = Mining gloves now work correctly on [[Miscellania]].
+}}
+{{Subject changes
+|date = 23 May 2024
+|update = Minigame Tweaks, Skilling Adjustments & more!
+|change = 
+* Expert mining gloves now allow players to mine one extra chunk of [[sandstone]] before the [[Sandstone rocks|sandstone rock]] depletes.
+* The examine text was updated. Previously, it was "These will help me mine Runite and Amethyst. As well as improve mining for Iron, Silver, Coal, Gold, Mithril, Adamantite."
+}}
+{{Subject changes
+|date = 15 May 2024
+|update = Further Project Rebalance (Skilling) & Varlamore Changes
+|change = The examine text was updated. Previously, it was "These will help me mine Runite and Amethyst. As well as improve mining for Iron, Silver, Coal, Gold, Sandstone, Granite, Mithril, Adamantite."
+}}
+{{Subject changes
+|date = 9 May 2024
+|type = hotfix
+|change = Mining gloves no longer affect sandstone and granite rocks.{{CiteTwitter|author=Old School RuneScape|url=https://twitter.com/OldSchoolRS/status/1788558979536195936|date=9 May 2024|quote=📢 We’ve made some recent hotfixes from the latest Game Update:
+
+▪️ Fixed an issue where Brimhaven Ticket dispensers XP rates were wrong
+▪️ Removed the ability for the mining gloves to work on Sandstone & Granite
+▪️ The Pirate Hook is now correctly adding to the Collection Log
+|archiveurl=https://reldo.runescape.wiki/i/27963379|archivedate=7 April 2026}}
+}}
+{{Subject changes
+|date = 8 May 2024
+|update = Project Rebalance: Skilling & Poll 81 MTA Changes
+|change =
+* The price to combine mining gloves and superior mining gloves was reduced from 60 [[unidentified minerals]] to 40.
+* Expert mining gloves now provide a flat 1 rock save on amethyst and runite rocks, instead of a certain percentage.
+** Adamant, mithril, sandstone, and granite rocks have a flat 2 rock saves when worn.
+** Iron, coal, silver, and gold rocks have a flat 3 rock saves when worn.
+* The examine text was updated. Previously, it was "These will help me mine Silver, Coal, Gold, Mithril, Adamantite, Runite and Amethyst."
+}}
+{{Subject changes
+|date = 16 November 2022
+|update = Poll 77 Changes & More
+|poll = Old School Content Poll 77: Quality of Life
+|change = All variants of mining gloves can now be stored in the [[armour case]] of a player's [[costume room]].
+}}
+{{Subject changes
+|date = 2 July 2020
+|update = Poll 71 and Death Feedback Changes
+|poll =
+|change = Expert mining gloves can now be used to harvest [[cave nightshade]].
+}}
+{{Subject changes
+|date = 28 February 2019
+|update = QoL and CoX Changes
+|poll = Quality of Life - Miscellaneous 2019
+|change = The gloves now have its effect applied to [[amethyst crystals]]. The examine text was also changed to reflect this; previously, it was "These will help me mine Silver, Coal, Gold, Mithril, Adamantite and Runite."
+}}
+{{Subject changes footer}}
+
+==Trivia==
+*Although they match the appearance of the [[prospector kit]], they are '''not''' part of the set and '''do not''' count towards the set bonus.
+
+==References==
+{{Reflist}}
+
+{{Mining Guild}}
+{{Mining}}
+{{Skilling outfits}}
+[[Category:Collection log items]]

@@ -1,0 +1,54 @@
+{{External|rs}}
+{{Infobox Item
+|name = Coconut milk
+|image = [[File:Coconut milk.png]]
+|release = [[11 July]] [[2005]]
+|update = Farming
+|members = Yes
+|quest = No
+|tradeable = Yes
+|equipable = No
+|stackable = No
+|noteable = Yes
+|options = Empty, Drop
+|examine = A vial filled with coconut milk
+|value = 1
+|weight = 0.035
+|exchange = Yes
+|id = 5935
+}}
+[[File:Coconut milk detail.png|left|120px]]
+'''Coconut milk''' is an ingredient for several high-level [[Herblore]] potions. It is made by cracking a [[coconut]] open with a [[hammer]], and then using the resulting [[half coconut]] on an empty [[vial]]. This produces a vial of coconut milk and a supercompostable [[coconut shell]].
+
+Coconut milk is used in making [[antidote+]], [[antidote++]], [[weapon poison(+)]], and [[weapon poison(++)]] potions. Coconut milk is the base of these potions as opposed to an ingredient, meaning players must add the ingredients to the vial of coconut milk in the same way as they would add them to a [[vial of water]] when creating other potions. These potions yield four doses upon creation instead of the usual three.
+
+==Creation==
+{{Recipe
+|members = Yes
+|ticks = 0
+|ticksnote = Auto-filling is 3, then 4.
+|mat1 = Vial
+|mat2 = Half coconut
+|mat2cost = {{GEP|Coconut}}
+|mat2costnote = Value based on the price of a [[coconut]] instead of GE-untradeable half coconuts.
+|output1 = Coconut milk
+|output2 = Coconut shell
+|output2cost = {{GEP|Supercompost}} - {{GEP|Bucket}}
+|output2costnote = Value based on the price of a [[supercompost]] minus the price of a [[bucket]], instead of GE-untradeable Coconut shells
+}}
+
+==Products==
+{{Uses material list|Coconut milk}}
+
+==Item sources==
+{{Drop sources|Coconut milk}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|daterange = 9 – 23 August 2005
+|change = An "Empty" option was added.
+}}
+{{Subject changes footer}}
+
+{{Potions}}

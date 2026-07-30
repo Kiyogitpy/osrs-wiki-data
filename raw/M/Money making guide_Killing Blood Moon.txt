@@ -1,0 +1,74 @@
+{{Mmgtable
+|Activity = [[Moons of Peril]] (Blood Moon Only)
+|Image = [[File:Neypotzli.png|300px]]
+|Skill = 
+* {{SCP|Attack|75+}}, {{SCP|Strength|75+}}, {{SCP|Defence|75+}}
+* {{SCP|Prayer|70+}} recommended for [[Piety]].
+* {{SCP|Hunter|20+}} to catch [[Moss lizard]]s.
+* {{SCP|Cooking|30+}} to cook [[Cooked moss lizard]].
+* {{SCP|Herblore|38+}} to make [[Moonlight potion]].
+|Item =
+* Weapons: A Strong melee '''slash''' weapon, such as an [[Abyssal Whip]], [[Noxious halberd]], or better. Optionally, a '''slash-style''' special attack weapon such as the [[Burning claws]] would be beneficial.
+* Armour: High defence armour such as [[Torva armour]], [[Justiciar armour]], [[Barrows equipment]]
+* '''For recommended equipment and recommended inventory, see this page:'''
+* [[Moons_of_Peril/Strategies#Equipment]]
+Food & Potions: Supplies can be maintained by catching and cooking [[Moss Lizard]]s and making [[Moonlight potion]]s. However, a couple [[Super combat potion]]s, [[Prayer potion]]s, and [[Shark]]s can be brought to get started.
+|Quest = [[Perilous Moons]]
+|Experience1 = Combat
+|Experience1num = {{#expr: 500*1.175*4}}
+|Experience2 = Hitpoints
+|Experience2num = {{#expr: 500*1.175*4/3}}
+|Experience3 = Prayer
+|Experience3num = {{#expr: (169*(1/15)*5)+(9*(1/10)*225)}}
+|isperkill = y
+|kph = 19
+{{#vardefine:nonunique|{{#expr:(55/56)}}}}
+|Output1 = Dual macuahuitl
+|Output1num = {{#expr:1*(1/224)}}
+|Output2 = Blood moon helm
+|Output2num = {{#expr:1*(1/224)}}
+|Output3 = Blood moon chestplate
+|Output3num = {{#expr:1*(1/224)}}
+|Output4 = Blood moon tassets
+|Output4num = {{#expr:1*(1/224)}}
+|Output5 = Atlatl dart
+|Output5num = {{#var:nonunique}}*((72+120)/2)*(5/30)*1
+|Output6 = Wyrmling bones
+|Output6num = {{#var:nonunique}}*((42+54)/2)*(1/30)*1
+|Output7 = Swamp tar
+|Output7num = {{#var:nonunique}}*((79+119)/2)*(4/30)*1
+|Output8 = Water orb
+|Output8num = {{#var:nonunique}}*((30+45)/2)*(2/30)*1
+|Output9 = Supercompost
+|Output9num = {{#var:nonunique}}*((6+12)/2)*(3/30)*1
+|Output10 = Soft clay
+|Output10num = {{#var:nonunique}}*((15+25)/2)*(3/30)*1
+|Output11 = Grimy harralander
+|Output11num = {{#var:nonunique}}*((12+18)/2)*(3/30)*1
+|Output12 = Grimy irit leaf
+|Output12num = {{#var:nonunique}}*((12+18)/2)*(1/30)*1
+|Output13 = Maple seed
+|Output13num = {{#var:nonunique}}*((1+2)/2)*(2/30)*1
+|Output14 = Yew seed
+|Output14num = {{#var:nonunique}}*1*(1/30)*1
+|Location = [[Moons of Peril]]
+|Category = Combat/High
+|Intensity = High
+|Members = Yes
+|Details = This money-making guide is an alternative to completing all 3 Moons of Peril, having lower concentration required and no weapon switches needed (Special Attack Weapon excluded). Due to the Blood Moon's unique combat mechanics, '''players with lower combat skills (i.e. under 80s for Attack, Strength and Defence) may find completing only the Blood Moon to be less profitable than completing all three moons'''. The profit rate assumes you are averaging {{#var:kph}} [[Blood Moon]] kills per hour. This calculator's default estimate of 19 kills per hour assumes the player is using relatively strong equipment and high combat stats. Your actual profits will likely vary depending on your speed and luck. The default kph assumes non-degradable, strong slash weapons such as a Noxious Halberd, Abyssal Whip, or Blade of Saeldor. Mid game accounts should expect to see lower kills per hour, while max accounts with access to max melee and a [[Scythe of vitur]] can see higher kills per hour, however there is additional cost and upkeep to using this weapon for an extended period of time. Prayer experience is gained assuming the player uses gained [[Blessed bone shards]] and [[Sun-kissed bones]] with regular [[jug of blessed wine|Jugs of blessed wine]] for experience at the [[Libation bowl]].
+
+}}
+===Strategy===
+Recommended path is as follows:
+# Starting from the Lunar Chest after the first Blood Moon kill, return through the south door to the Ancient Prison.
+# Run north to the cooking stove and restore run energy.
+# Run east to the Blood Moon chamber and fight the boss. After defeating the boss, the player will be placed at the cooking stove in the Earthbound Cavern.
+# Stock up on food and potions if needed, then run south east through the cave entrance into the Streambound Cavern.
+# Run directly south to the Lunar Chest room and claim your reward.
+See the [[Moons of Peril]] article and the [[Moons of Peril/Strategies|strategy guide]] for additional information.
+
+===Notes===
+*Optionally 75 {{SCP|Hunter|Hunter}} can be used to catch [[moonlight moth]]s to restore prayer quickly in between each fight.
+*Higher Herblore is recommended as it increases the chance to get more doses and it increases the effectiveness of the potion.
+*Higher Cooking is recommended as it increases the chance to get multiple cuts of meat and increases the healing received.
+*For those without level 70 Prayer, [[Ultimate Strength]], [[Incredible Reflexes]], and [[Steel Skin]] will still suffice.

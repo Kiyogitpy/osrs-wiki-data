@@ -1,0 +1,324 @@
+{{External|rs|rsc|dw}}
+[[File:Skills tab.png|thumb|right|The skills interface.]]
+[[File:Stats icon.png|left|alt=Skills icon]] 
+'''Skills''' are a [[Player|player's]] attributes that can be advanced throughout the game. Skills are [[trained]] by repeating actions that give [[experience]] in the skill until enough experience is earned to advance to the next level. Skills range from cooking [[food]], to chopping [[trees]] and to casting [[magic]]. Some skills are "interlaced", meaning that they can be used together. For example, [[logs]] obtained from [[Woodcutting]] can be lit for [[Firemaking]], which can then be used to cook food for [[Cooking]].
+
+[[File:Skills level-up.gif|thumb|200px|A player levels up a skill.]]{{Listen
+|title = Level up fireworks
+|desc = The sound effect when a player levels up.
+|filename = Level up fireworks.ogg
+}}
+
+There are 24 different skills in ''[[Old School RuneScape]]''.
+
+All skills start out at level 1 except for [[Hitpoints]], which starts with level 10. Players can advance a skill to [[level 99]]. After that, they can increase their experience up to 200,000,000 but get no more levels for doing so. See [[Hiscores]] for the relative rankings of the different skills.
+
+Skills can be temporarily boosted through special equipment, items, [[Prayer]], or [[potions]].
+
+When viewing the skills interface, each skill has a numerator and a denominator. While their roles vary by skill, the numerator generally represents the acting level, while the denominator represents the base/actual level. The numerator can be increased or decreased by external factors, depending on the skill. 
+
+*For [[Hitpoints]], the numerator represents the player's current health, and the denominator represents the player's maximum health. The numerator can be raised by consuming [[food]].
+*For [[Prayer]], the numerator represents the player's current prayer points, and the denominator represents the player's maximum prayer points and prayer level. The numerator can be restored by praying at an [[altar]]. 
+*For all other skills, the numerator can be increased by using [[Temporary_skill_boost|boosts]] or decreased when a [[Temporary_skill_drain|drain]] is applied.
+
+For all skills except [[Prayer]], the numerator will always move back to the denominator on its own (i.e. regenerate if it has been decreased, or fall back down if it has been increased) given enough time.
+
+==Skills==
+===Free-to-play skills===
+There are 15 free-to-play skills:
+{| class="wikitable sortable align-center-1"
+! colspan=2 |Skill
+!Uses
+|-
+|{{SCP|Attack}}||[[Attack]]||Wielding stronger [[melee weapon]]s and hitting monsters more accurately in [[Melee]].
+|-
+|{{SCP|Strength}}||[[Strength]]||Dealing more melee damage and equipping certain weapons.
+|-
+|{{SCP|Defence}}||[[Defence]]||Wearing stronger [[armour]] and decreasing chance of being hit.
+|-
+|{{SCP|Ranged}}||[[Ranged]]||Equipping stronger [[ranged weapons]] and [[ranged armour|armour]]. It also increases ranged accuracy.
+|-
+|{{SCP|Prayer}}||[[Prayer]]||Activating temporary aids to assist in combat.
+|-
+|{{SCP|Magic}}||[[Magic]]||Casting various combat and utility [[spells]].
+|-
+|{{SCP|Runecraft}}||[[Runecraft]]||Creating [[runes]] used for casting [[Magic]].
+|-
+|{{SCP|Hitpoints}}||[[Hitpoints]]||Amount of damage you can withstand.
+|-
+|{{SCP|Crafting}}||[[Crafting]]||Creating items such as [[jewellery]], pottery, and ranged armour.
+|-
+|{{SCP|Mining}}||[[Mining]]||Obtaining [[ores]] and minerals from rocks.
+|-
+|{{SCP|Smithing}}||[[Smithing]]||Smelting ores into [[bars]] and forging bars into [[armour]] and [[weapons]].
+|-
+|{{SCP|Fishing}}||[[Fishing]]||Catching [[fish]].
+|-
+|{{SCP|Cooking}}||[[Cooking]]||Making and cooking [[food]].
+|-
+|{{SCP|Firemaking}}||[[Firemaking]]||Lighting fires using [[Firemaking#List_of_combustible_logs|logs]] and other resources.
+|-
+|{{SCP|Woodcutting}}||[[Woodcutting]]||Chopping down trees.
+|}
+
+===Members-only skills===
+There are 9 members-only skills:
+{| class="wikitable sortable align-center-1"
+! colspan=2 |Skill
+!Uses
+|-
+|{{SCP|Agility}}||[[Agility]]||Traversing [[shortcuts]] and improving the rate at which [[energy]] recharges and drains.
+|-
+|{{SCP|Herblore}}||[[Herblore]]||Cleaning and using [[herbs]] to create [[potions]].
+|-
+|{{SCP|Thieving}}||[[Thieving]]||Stealing from market stalls and chests and pickpocketing [[non-player characters]].
+|-
+|{{SCP|Fletching}}||[[Fletching]]||Creating [[ranged weapons]] and [[ammunition]].
+|-
+|{{SCP|Slayer}}||[[Slayer]]||Killing certain [[monsters]] that can't normally be defeated.
+|-
+|{{SCP|Farming}}||[[Farming]]||Planting and harvesting crops.
+|-
+|{{SCP|Construction}}||[[Construction]]||Building a [[player-owned house]].
+|-
+|{{SCP|Hunter}}||[[Hunter]]||Capturing wild [[Hunter creatures|animals and creatures]].
+|-
+|{{SCP|Sailing}}||[[Sailing]]||Navigating the seas on [[boat]]s, completing [[port tasks]], [[Shipwreck|salvaging shipwrecks]], and sea [[Sea charting|charting]].
+|}
+
+==Skill types==
+As defined by Jagex, there are four types of skills: Combat, Gathering, Production and Utility.{{CiteNews|url=https://secure.runescape.com/m=news/adding-a-new-skill-community-consultation?oldschool=1|title=Adding A New Skill: Community Consultation|newsdate=23 January 2022}} These categories are not absolute, with especially Magic and Sailing having capabilities that fall into most of the types.<!--Production - eg. Plank make, degrime, bones to x, enchantments, superheat item, charge orb; Utility - eg. teleports, cure plant, geomancy, fertile soil, magic imbue, offering spells; Gathering - eg. telegrab, hunter kit? too debateable to say *all* categories but it gets the point across. Another example would be thieving also being used as a gathering skill, sailing likely being multiple, fletching minigame involving gathering, HP also being utility for things like thieving and agi, fm used to produce ashes (wt and tempoross could be considered combat, but they're not part of the combat system so they're not really examples of combat skills)-->
+
+'''Combat skills''' -  A skill that directly integrates with the existing [[combat]] system and can improve your power in combat.
+:{{SCP|Attack|link=yes}}, {{SCP|Defence|link=yes}}, {{SCP|Hitpoints|link=yes}}, {{SCP|Magic|link=yes}}, {{SCP|Prayer|link=yes}}, {{SCP|Ranged|link=yes}}, and {{SCP|Strength|link=yes}}.
+'''Gathering skills''' - A skill that focuses on collecting resources generally to train Production skills.
+:{{SCP|Farming|link=yes}}, {{SCP|Fishing|link=yes}}, {{SCP|Hunter|link=yes}}, {{SCP|Mining|link=yes}}, and {{SCP|Woodcutting|link=yes}}.
+'''Production skills''' - A skill used to take raw resources and use them to make something useful. In Old School RuneScape, these tend to resemble real-life trades.
+:{{SCP|Cooking|link=yes}}, {{SCP|Crafting|link=yes}}, {{SCP|Fletching|link=yes}}, {{SCP|Herblore|link=yes}}, {{SCP|Runecraft|link=yes}}, and {{SCP|Smithing|link=yes}}.
+'''Utility skills''' - A skill that enhances gameplay mechanics in a unique way. These tend to expand a player's tool-kit in a way that is difficult to describe.
+:{{SCP|Agility|link=yes}}, {{SCP|Construction|link=yes}}, {{SCP|Firemaking|link=yes}},  {{SCP|Sailing}} [[Sailing]], {{SCP|Slayer|link=yes}}, and {{SCP|Thieving|link=yes}}.
+
+==Experience increase==
+The amount of [[experience]] needed for every level-up increases by approximately 10% per level. For example, 83 experience is required between levels 1 and 2, but 91 experience between levels 2 and 3 (10% of 83 is roughly 8, therefore the next level-up would require 91 experience). The required experience for each level-up grows exponentially; the growth of experience gaps between levels gets larger and larger at higher levels. The [[Experience|experience table]] indicates this clearly. Effectively, the required level-up experience doubles approximately every seven levels. For example, the experience needed for level 92 in a skill is almost exactly half of that needed to reach level 99.
+
+The experience required to go from level <math>L</math> to the next is 
+
+<math>\text{Total experience} = \left \lfloor \frac {\sum_{x = 1} ^ {L - 1} \left \lfloor x + 300 \times 2 ^ \frac {x} {7} \right \rfloor} {4} \right \rfloor,</math>
+
+where <math>\lfloor\cdot\rfloor</math> rounds down. By ignoring the inner rounding, we get the close and sometimes convenient approximation 
+
+<math>\text{Total experience} \approx \left \lfloor \frac{{L}^{2} - L}{8} + 75 \times \frac{{2}^{\frac{L-1}{7}}-1} {1 - \sqrt[7]{0.5}} \right \rfloor.</math>
+
+==History of release==
+{| class="wikitable align-center-1"
+! width="150px" colspan=2 | Skill
+! width="170px" | Release date
+! width="160px" | Time since previous skill was released
+! Notes
+|-
+|{{SCP|Sailing}}
+|[[Sailing]]
+|[[19 November]] [[2025]] ([[Update:Sailing is OUT TODAY!|Update]])
+|18 years, 11 months, 29 days
+|The only skill exclusive to Old School RuneScape.
+|-
+|{{SCP|Hunter}}||[[Hunter]]
+|[[21 November]] [[2006]] ([[Update:HUNTER SKILL!|Update]])
+|5 months, 21 days
+|The latest skill in the [[August 2007 Archive of RuneScape]].
+|-
+|{{SCP|Construction}}||[[Construction]]
+|[[31 May]] [[2006]] ([[Update:PLAYER-OWNED HOUSES!|Update]])
+|10 months, 20 days
+|Originally planned to be called '''[[RuneScape Classic#Carpentry|Carpentry]]'''.
+|-
+|{{SCP|Farming}}||[[Farming]]
+|[[11 July]] [[2005]] ([[Update:Farming|Update]])
+|5 months, 15 days
+|Originally planned to be released along with '''[[RuneScape Classic#Carpentry|Carpentry]]'''.
+|-
+|{{SCP|Slayer}}||[[Slayer]]
+|[[26 January]] [[2005]] ([[Update:Slayer Skill|Update]])
+|9 months, 28 days
+|
+|-
+|{{SCP|Runecraft}}||[[Runecraft]]
+|[[29 March]] [[2004]] ([[Update:RS2 Launched!|Update]])
+|1 year, 3 months, 17 days
+|Released alongside [[RuneScape 2]].
+|-
+|{{SCP|Agility}}||[[Agility]]
+|[[12 December]] [[2002]] ([[Update:Agility skill online|Update]])
+|7 months, 12 days
+|
+|-
+|{{SCP|Thieving}}||[[Thieving]]
+|rowspan="2"| [[30 April]] [[2002]] ([[Update:Latest RuneScape News (30 April 2002)|Update]])
+|rowspan="2"| 1 month, 5 days
+|Added to skill list on [[4 January]] [[2001]], but had no function or way to train until over a year later.
+|-
+|{{SCP|Carpentry}}||[[RuneScape Classic#Carpentry|Carpentry]]
+|Had no function or way to train on release. Removed from the skill list on [[12 December]] [[2002]]. Later re-added as '''[[Construction]]''' on [[31 May]] [[2006]].
+|-
+|{{SCP|Fletching}}||[[Fletching]]
+|[[25 March]] [[2002]] ([[Update:Latest RuneScape News (25 March 2002)|Update]])
+|26 days
+|
+|-
+|{{SCP|Herblore}}||[[Herblore]]
+|[[27 February]] [[2002]] ([[Update:Latest RuneScape News (27 February 2002)|Update]])
+|8 months, 16 days
+|Known as '''Herblaw''' in ''[[RuneScape Classic]]''. Added to skill list on [[4 January]] [[2001]], but had no function or way to train until over a year later.
+|-
+|{{SCP|Fishing}}||[[Fishing]]
+|[[11 June]] [[2001]] ([[Update:New fishing skill and more cooking|Update]])
+|18 days
+|
+|-
+|{{SCP|Magic}}||[[Magic]]
+|rowspan="2"| [[24 May]] [[2001]] ([[Update:New magic system online!|Update]])
+|rowspan="2"| 16 days
+|Initially divided into '''[[GoodMagic]]''' and '''[[EvilMagic]]''' at the time of release, [[4 January]] [[2001]].
+|-
+|{{SCP|Prayer}}||[[Prayer]]
+|Initially divided into '''[[PrayGood]]''' and '''[[PrayEvil]]''' at the time of release, [[4 January]] [[2001]]. When the two skills were combined, constant effect Magic spells were moved from the spellbooks into the prayer book.
+|-
+|{{SCP|Crafting}}||[[Crafting]]
+|[[8 May]] [[2001]] ([[Update:Runescape updated (8 May 2001)|Update]])
+|4 months, 4 days
+|
+|-
+|{{SCP|Attack}}||[[Attack]]
+|rowspan="16"| [[4 January]] [[2001]] ([[Update:Runescape beta is now online!|Update]])
+|rowspan="16"| Initial batch of skills.{{Citation needed}}
+|
+|-
+|{{SCP|Hitpoints}}||[[Hitpoints]]
+|Known as '''Hits''' at the time of release.
+|-
+|{{SCP|Cooking}}||[[Cooking]]
+|
+|-
+|{{SCP|Defence}}||[[Defence]]
+|
+|-
+|{{SCP|EvilMagic}}||[[EvilMagic]]
+|Removed from the skill list on [[10 May]] [[2001]]. Combined with '''[[GoodMagic]]''' into '''[[Magic]]''' skill on [[24 May]] [[2001]].
+|-
+|{{SCP|Firemaking}}||[[Firemaking]]
+|
+|-
+|{{SCP|GoodMagic}}||[[GoodMagic]]
+|Removed from the skill list on [[10 May]] [[2001]]. Combined with '''[[EvilMagic]]''' into '''[[Magic]]''' skill on [[24 May]] [[2001]].
+|-
+|{{SCP|Influence}}||[[RuneScape Classic#Influence|Influence]]
+|Removed and replaced with '''[[quest points]]''' on [[10 May]] [[2001]].
+|-
+|{{SCP|Mining}}||[[Mining]]
+|
+|-
+|{{SCP|PrayGood}}||[[PrayGood]]
+|Lacked any prayers on release but could still be trained. Removed from the skill list on [[10 May]] [[2001]]. Combined with '''[[PrayEvil]]''' into '''[[Prayer]]''' skill on [[24 May]] [[2001]], taking some of the constant effect Magic spells.
+|-
+|{{SCP|PrayEvil}}||[[PrayEvil]]
+|Lacked any prayers on release but could still be trained. Removed from the skill list on [[10 May]] [[2001]]. Combined with '''[[PrayGood]]''' into '''[[Prayer]]''' skill on [[24 May]] [[2001]], taking some of the constant effect Magic spells.
+|-
+|{{SCP|Ranged}}||[[Ranged]]
+|
+|-
+|{{SCP|Smithing}}||[[Smithing]]
+|
+|-
+|{{SCP|Strength}}||[[Strength]]
+|
+|-
+|{{SCP|Tailoring}}||[[RuneScape Classic#Tailoring|Tailoring]]
+|Had few functions or ways to train on release. Removed on [[10 May]] [[2001]]. Concepts were combined into '''[[Crafting]]''' on [[23 June]] [[2001]].
+|-
+|{{SCP|Woodcutting}}||[[Woodcutting]]
+|
+|}
+
+==Proposed skills==
+Several new skills have been proposed since the release of ''[[Old School RuneScape]]'', but so far only [[Sailing]] successfully passed a [[poll]] and was added to the game.
+
+===Artisan===
+{{Main|Artisan}}
+Artisan was developed in [[2014]] and was polled twice on [[Poll:Old School feature poll - Artisan and Bounty Hunter|17 July]] and [[Poll:Old School feature poll - Artisan Skill|21 August]]. Artisan would have been similar to [[Slayer]], but for skills, rather than combat. The skill would have involved getting tasks from Artisan masters, then gathering and crafting specific items to gain [[experience]]. Some content originally designed for Artisan was repurposed and released separately, such as [[Redwood Tree]]s and wieldable [[Pearl fishing rod|fishing rods]] from [[Aerial fishing]].
+
+===Warding===
+{{Main|Warding}}
+Warding was first announced at [[rsw:RuneFest 2018|RuneFest 2018]] and was developed over the course of [[2019]]. The skill would have involved creation of magical robes and armour using fabrics and vis. Warding was polled on [[Poll:Warding Skill|19 July]].
+
+===Shamanism===
+{{Main|Shamanism}}
+Shamanism was proposed in [[Update:Adding_A_New_Skill:_Introducing_Sailing,_Taming_and_Shamanism|March 2023]], alongside Taming and a redesigned Sailing, as a concept for a potential new skill to be developed. Shamanism would have focused on gathering materials and using them to craft items imbued with shamanistic magic, such as relics or totems. The Spirit Realm would have also been added, to be accessed through Shamanism. It was polled against Sailing and Taming on [[Poll:Skill_Pitches_Poll|4 April]], receiving the second most votes and losing to Sailing. Despite losing the poll, it was considered popular enough for the concept to be retained for potential development in the future.
+
+===Taming===
+{{Main|Taming}}
+Taming was proposed in [[Update:Adding_A_New_Skill:_Introducing_Sailing,_Taming_and_Shamanism|March 2023]], alongside Shamanism and a redesigned Sailing, as a concept for a potential new skill to be developed. Taming would have focused on taming creatures, which could be trained. Trained creatures would have been able to assist a player in a variety of ways, such as unlocking new areas, or assisting with other skills. It was polled against Sailing and Shamanism on [[Poll:Skill_Pitches_Poll|4 April]], where it received the least votes, resulting in the concept being scrapped.
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 11 March 2026
+|update = More from the Getting Around Poll
+|change = The "Level-up pop-up notifications" option on the Settings menu now has a third option, allowing you to opt into receiving pop-up dialogue boxes that list some features unlocked at your new level, similar to those the game had prior to 4 March 2026.
+}}
+{{Subject changes
+|date = 4 March 2026
+|update = Cow Boss and Skill Guide & Level-Up Changes
+|change =
+* We've improved the level-up messages system so that you won't miss what you unlocked when you're interrupted (e.g. you misclicked or you're attacked) and you can view at your convenience.
+** When you advance a level in a skill, the game will now invite you to open the skill guide via a chatbox message.
+** Upon opening the Skill Guide, you'll find a list of all the features you've unlocked for achieving a particular Skill level (for example Level 62 Agility).
+** The stats side-panel stone and the Skill icons will glow, indicating that you've got some level-up unlocks to view.
+* Additionally, the game is now able to check your stats and other completions, making it possible to highlight whether or not you satisfy the requirements for an entry in the Skill Guides.
+}}
+{{Subject changes
+|date = 26 March 2025
+|update = Poll 83 QoL Changes
+|change = All skill guides now feature a new tab named after the skill, providing an overview of what the skill is and the benefits of levelling it.
+}}
+{{Subject changes
+|date = 29 March 2023
+|update = Bounty Hunter Rewards Beta & More
+|change = A new Gameplay [[settings|setting]] has been added to allow players to disable the level-up interface.  
+}}
+{{Subject changes
+|date = 27 January 2021
+|update = Shades of Mort'ton Rework
+|change = Level up fireworks are now accompanied by a little sound effect.
+}}
+{{Subject changes
+|date = 25 October 2018
+|update = Halloween 2018 Event and Tutorial Island Improvements
+|change = The tab which shows a player's skills was renamed from Stats to Skills.
+}}
+{{Subject changes
+|date = 9 April 2015
+|update = Motherlode Expansion & More
+|change = You'll now see all level up messages when receiving more than one in a short amount of time.
+}}
+{{Subject changes
+|date = 30 January 2014
+|update = Release the Kraken!
+|poll = Old School feature poll 15: Rejuvenating the Wilderness
+|change = The Total Level panel on the Skills Interface now has a tooltip displaying your Total XP.
+}}
+{{Subject changes
+|date = 28 November 2013
+|update = Fairy rings & PvP Banking
+|poll = Content Poll 13: Slayer & Christmas
+|change = On your stats interface, the pop-up tooltips that show your current XP now use commas to make the numbers more readable.
+}}
+{{Subject changes footer}}
+
+==References==
+{{Reflist}}
+
+{{Skills}}
+[[Category:Mechanics]]
+
+{{Interface}}
+[[Category:Combat]]

@@ -1,0 +1,84 @@
+{{Infobox Item
+|name = Infernal shale
+|image = [[File:Infernal shale.png]]
+|release = [[14 May]] [[2025]]
+|update = Yama, the Master of Pacts: Out Today
+|members = Yes
+|quest = No
+|tradeable = No
+|bankable = Yes
+|equipable = No
+|stackable = No
+|noteable = No
+|options = Drop
+|examine = Flaky, chalky, and warm.
+|value = 80
+|weight = 1.814
+|id = 30846
+}}
+[[File:Infernal shale detail.png|150px|left]]
+'''Infernal shale''' is an ore that can be mined in the [[Chasm of Fire]] with level 78 [[Mining]], granting between 13.2 and 100 experience. It can be crushed into [[crushed infernal shale]] with a hammer and a chisel, which is necessary for the creation of [[oathplate armour]].
+
+The shale can be acquired by three different mining methods:
+* Mine the active [[infernal shale deposit]]. This is the slowest and least click-intensive method.
+* Mine the [[infernal shale rocks]] normally.
+* Use [[Jim's wet cloth]] to 3-tick mine the [[infernal shale rocks]].
+
+Each infernal shale can be crushed into 1–3 crushed infernal shale. When crushing them, it is recommended to do so with 9 or fewer shale in the inventory &ndash; in this case, the expected yield from each shale is 1.7 crushed shale, but with 10 or more in the inventory, the expected yield is only 1.4 crushed shale.
+
+Crushing the shale provides no experience, and it will not automatically process, so each infernal shale must be individually clicked. Repeatedly using a [[chisel]] on the very last shale in the inventory is the easiest way to process infernal shale.
+
+The [[Imcando hammer]] is an acceptable kind of hammer while equipped or in the inventory.
+
+==Crush yield==
+{{DropLogProject|kills=441}}
+
+The amount of crushed shale received varies depending on how many shale are in the inventory at crush time. With nine or fewer, each action always consumes exactly one infernal shale, and the expected yield is 1.7 crushed shale.
+
+{| class=wikitable style=text-align:center
+!{{plinkp|Crushed infernal shale}}
+!Chance
+|-
+|1 || 5/10
+|-
+|2 || 3/10
+|-
+|3 || 2/10
+|}
+
+With ten or more in the inventory, for each action there is a 50% chance to consume one shale and a 50% chance to consume two. From there, the chance to receive a given number of crushed shale is detailed below. Overall, the expected yield from one input shale is 1.4125 crushed shale.
+
+{| class=wikitable style=text-align:center
+!{{plinkp|Crushed infernal shale}}
+!Chance<br><small>One consumed</small>
+!Chance<br><small>Two consumed</small>
+|-
+|1 || 1/2 × 5/10 || {{NA}}
+|-
+|2 || 1/2 × 3/10 || 1/2 × 3/4
+|-
+|3 || 1/2 × 2/10 || 1/2 × 1/4
+|}
+
+==Money making==
+{{Mmgsection|Mining and crushing infernal shale (Infernal shale deposit)|Mining and crushing infernal shale (Infernal shale rocks)|Mining and crushing infernal shale (Tick manipulation)}}
+
+==Products==
+{{Uses material list|Infernal shale}}
+
+==Item sources==
+{{Drop sources|Infernal shale}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 29 May 2025
+|update = Yama CAs & More!
+|change = 
+* Crushing infernal shale now guarantees a return of at least the amount that you crushed.
+* The [[wet cloth]] can no longer be used to bypass the [[Mining]] requirement of infernal shale.
+* The [[infernal pickaxe]] no longer processes infernal shale.
+}}
+{{Subject changes footer}}
+
+{{Yama}}

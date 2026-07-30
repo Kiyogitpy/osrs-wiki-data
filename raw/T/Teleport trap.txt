@@ -1,0 +1,62 @@
+{{External|rs}}
+{{Infobox Construction
+|name = Teleport trap
+|image = [[File:teleport trap.gif]]
+|icon = [[File:Teleport trap icon.png]]
+|furniturename = Teleport trap
+|release = [[31 May]] [[2006]]
+|update = PLAYER-OWNED HOUSES!
+|level = 88
+|experience = 447
+|room = [[Dungeon (Construction)|Dungeon]]
+|hotspot = [[Trap space]]
+|flatpack = No
+|examine = Watch out!
+|id = 13360
+|itemid = 8147
+}}
+A '''teleport trap''' can be built in the [[Trap space]] of the [[Dungeon (Construction)|Dungeon]] in a [[player-owned house]]. It requires 88 [[Construction]] to build and gives 447 [[experience]] when built. The player must have a [[hammer]] and a [[saw]] in their inventory to build it.
+
+The trap takes up 2 spots. Players who fail to dodge the teleport trap will be teleported to the [[oubliette]]; if the dungeon does not contain an oubliette, players will be teleported to a random tile within the dungeon. If the dungeon contains multiple [[oubliette]]s, then players who fail to dodge the trap will be sent to the most expensive oubliette in the dungeon (or the one which was built last if multiple oubliettes are of equal value). Players who succeed in dodging the teleport trap will gain 20 [[Agility]] experience points, and jump to either side of the trap.
+
+By pausing immediately before it, and then running to the other side, players may pass the trap in one [[tick]] and therefore avoid it. This requires knowing the location of the trap. Initially the trap is undetectable, but after it is triggered it will have an "examine pitfall" right click option. Moreover, it may only be placed on a square adjacent to the central 2x2 squares of a room. Therefore, players may traverse the room safely by always using running over squares which may potentially hold a trap.
+
+==Creation==
+{{Recipe
+|skill1 = Construction
+|skill1lvl = 88
+|skill1boostable = Yes
+|skill1exp = 447
+|members = Yes
+|ticks = 5
+|mat1 = Coins
+|mat1quantity = 200000
+|mat1cost = 1
+|output1 = Teleport trap
+|output1pic = Teleport trap icon
+|output1cost = 0
+}}
+
+==Agility info==
+{{Agility info
+|level = 1
+|xp = 20
+|course = [[Dungeon (Construction)|POH dungeon]]
+|type = Obstacle
+}}
+
+===Success rate===
+The teleport trap has a 12% chance of being passed at level 1, 47% chance at level 50, and an 82% chance at level 99. This is a linear relationship. It is thus affected if your stats have been drained (i.e. by a marble trap by 5, causing a reduction in 3.9% chance) or boosted.{{CiteTwitter|author=Mod Ash|url=https://twitter.com/JagexAsh/status/1264612161684418562|date=24 May 2020|archiveurl=https://reldo.runescape.wiki/i/104992|archivedate=14 April 2021|quote=The teleport trap has a 12% chance of being passed at level 1, and an 82% chance at level 99.}}  [[Weight]] does not factor into the success rate. When evading the trap, there is a 50/50 chance that you will either evade forwards or backwards. 
+
+{{Skilling success chart
+|label=Teleport trap evasion chance
+|xlabel=Agility level
+|ylabel=Evasion chance
+|showbefore=no
+|label1=Teleport trap|low1=30|high1=210|req1=1|color1=#c0a816|image1=Teleport trap icon.png
+}}
+
+==References==
+{{Reflist}}
+
+{{Dungeon (Construction)}}

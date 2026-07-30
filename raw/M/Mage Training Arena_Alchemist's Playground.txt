@@ -1,0 +1,57 @@
+{{Safe activity}}
+[[File:Alchemist's Playground.png|300px|thumb|A player in the Alchemist's Playground.]]
+In the '''Alchemist's Playground''', six cupboards are searched for items on which players cast [[Low Level Alchemy|low]] or [[high level alchemy]] to convert into [[coins]]. The coins are then deposited into the [[Coin Collector]]. For each {{NoCoins|100}} coins deposited, the player will be rewarded with 1 [[Pizazz point]] and {{NoCoins|10}} coins, as well as 2 [[Magic]] [[experience]] per coin deposited.
+
+== Mechanics ==
+*The items are always found in the same clockwise order:
+**[[Leather boots (Mage Training Arena)|Leather boots]]
+**[[Adamant kiteshield (Mage Training Arena)|Adamant kiteshields]]
+**[[Adamant med helm (Mage Training Arena)|Adamant medium helmets]]
+**[[Emerald (Mage Training Arena)|Emeralds]]
+**[[Rune longsword (Mage Training Arena)|Rune longswords]]
+** Empty
+* The positions of the items in the cupboards, as well as the number of coins granted from casting an alchemy spell on them, is randomised every 60 seconds. The [[Alchemy Guardian]] will announce this just before each time it occurs.
+** Each item gets one of the following values: 1, 5, 8, 15, and 30. Item values are displayed in a table at the top right of the screen.
+** Though the ''positions'' of the items within the cupboards will always change, the items will always appear in the same ''order'' listed above. Thus it is less of a "randomisation" and more of a "rotation" of items.
+* Coins and most items that produce coins, like [[coin pouch]]es, '''cannot''' be brought into the room. One exception to this is the [[Infinite money bag]] that was added with [[Crack the Clue III]].
+** Attempting to deposit coins created through other means, such as the Infinite money bag, will result in the coins being removed from the player's inventory and a chat message stating {{Mes|You didn't create those coins from the items in this room!}}. When this happens no Pizazz points will be awarded.
+* When values change, a green arrow will occasionally appear next to an item in the table which means that casting an alchemy spell on that item will '''not''' consume any runes.
+* Low and high level alchemy always yield the same amount of coins; the only difference is the amount of Magic experience granted. Additionally, the low level alchemy spell is given the same cooldown as the high level variant.
+* 1 Pizazz point is awarded for every 100 coins deposited; any extra coins that carry over each 100-coin threshold gives the player ''that same %'' chance of receiving an extra point.
+** For example, depositing 250 coins would give 2 points and 50% chance of receiving an extra point.
+** Leaving the arena causes all coins earned to be automatically deposited into the coin collector and yields the appropriate amount of Pizazz points, Magic experience, and coins.
+* Coins earned as a reward from this activity are deposited directly into the player's [[bank]] account. [[Ultimate Iron]] players receive them into their inventory instead.
+
+==Strategy==
+[[File:Alchemist orientations.png|thumb|All possible item orientations within the six cupboards. Knowing one item location reveals other item locations.]]
+Both alchemy spells only require [[fire runes|fire]] and [[nature rune]]s, so bringing a [[staff of fire]] (or similar) or a charged [[tome of fire]] is recommended. Bringing a [[Bryophyta's staff]] and a [[Tome of fire]] will save the most runes. An [[Explorer's ring]] also provides 30 free casts of low or high alchemy per day.
+
+At the start of each rotation search any cupboard and thus determine the location of the 30-coin item (plugins can also be used for this). Then take and alchemise these items for the rest of the rotation; sets of 5 items can be taken at once from the cupboard if desired. Using this method allows around 16 - 18 items to be alchemised per rotation, giving 288 - 324 Pizazz points and 120,000 - 135,000 [[Magic]] experience per hour if casting [[High Level Alchemy|High level alchemy]].
+
+To improve efficiency, players can also keep a few extra of each item type in their inventory to alchemise while running to the correct cupboard. This increases the number of casts per rotation to around 19, giving 342 Pizazz points and 142,500 experience per hour.
+
+Either method consumes approximately 900 nature runes per hour, although the exact amount depends on how often the 30-coin item is also the item that is free to cast on. Following the methods mentioned above, the player can expect to spend between 9.6 and 11.4 hours (575 - 682 minutes) to reach the 3,275 required Alchemy points to purchase all rewards from the [[Rewards Guardian (Mage Training Arena)|Rewards Guardian]].
+
+If nature runes are limited, players can hop worlds to find worlds with free items.  This results in completely free point gathering but it is significantly slower than the above methods and is reliant on finding worlds with free items that have a high value.  With good RNG and focus players can achieve 50-100 points an hour.
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 8 May 2024
+|update = Project Rebalance: Skilling & Poll 81 MTA Changes
+|poll = Poll 81 - Mage Training Arena
+|change =
+* Players can now log out inside the Alchemist's Playground and retain their progress.
+* The [[pizazz point]] cap has increased from 8,000 to 16,000.
+* Limit of 12,000 coins in a single deposit was removed.
+* Players now have the chance to obtain extra pizzaz points if extra coins are deposited between thresholds. 
+** Any remainder coins now give you a corresponding percentage chance at an extra point.
+* The [[Alchemy Guardian]] is now static and visible from every cupboard you might be standing in front of.
+* The cupboards are now open by default and will only close for a moment when the items are being changed. This should make getting items from cupboards less frustrating!
+* Players will no longer be warned when casting [[Alchemy]] on untradeable items from within this room.
+* The Alchemy value and positions of items will now only change once a minute.
+* Players may now take up to 5 items at a time by right-clicking the cupboards.
+}}
+{{Subject changes footer}}
+
+{{Mage Training Arena}}

@@ -1,0 +1,54 @@
+{{External|rs|rsc=Burnt fish (sardine)}}
+{{Infobox Item
+|name = Burnt fish
+|image = [[File:Burnt fish (trout).png]]
+|release = [[11 June]] [[2001]]
+|update = New fishing skill and more cooking
+|members = No
+|quest = No
+|tradeable = Yes
+|equipable = No
+|stackable = No
+|noteable = Yes
+|options = Drop
+|examine = Oops!
+|value = 1
+|weight = 0.350
+|id = 343
+}}
+[[File:Burnt fish (trout) detail.png|left|130px]]
+'''Burnt fish''' is the result of accidentally [[burnt food|burning]] either [[raw giant carp]], [[raw trout]], [[raw cod]], [[raw pike]], or [[raw salmon]]. The [[burn rate]] while cooking these will decrease as players reach higher Cooking levels.
+* [[Giant carp]] stops being burnt at level 45.
+* [[Trout]] stops being burnt at level 49.
+* [[Cod]] stops being burnt at level 51.
+* [[Pike]] stops being burnt at level 54.
+* [[Salmon]] stops being burnt at level 58.
+
+The burnt fish has no use whatsoever. Like most other burnt food, it is tradeable to other players but not on the [[Grand Exchange]].
+
+==Creation==
+===Facility===
+{{Recipe
+|skill1 = Cooking
+|skill1lvl = 20
+|skill1boostable = Yes
+|skill1exp = 0
+|members = No
+|ticks = 1
+|ticksnote = Increases to 4 when using the Make-X functionality.
+|facilities = Cooking range
+|mat1 = Raw pike
+|output1 = Burnt fish (trout)
+|output1txt = Burnt fish
+|output1cost = No
+}}
+
+===Cooking chance===
+{{Skilling success chart|label=Pike cooking chance
+|label1=Fire or Range|low1=78|high1=412|req1=20|color1=gray|image1=Pike.png
+|label2=Lumbridge range|low2=88|high2=432|req2=20|color2=green|image2=Lumbridge Teleport.png
+|label3=Hosidius +5%|low3=90|high3=424|req3=20|color3=red|image3=Pike.png
+|label4=Hosidius +10%|low4=103|high4=437|req4=79|color4=blue|image4=Pike.png
+}}
+
+{{Burnt food}}

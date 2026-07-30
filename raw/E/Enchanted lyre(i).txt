@@ -1,0 +1,200 @@
+{{Infobox Item
+|name = Enchanted lyre(i)
+|image = [[File:Enchanted lyre(i).png]]
+|release = [[30 May]] [[2019]]
+|update = Poll 67 Updates and Hosidius Improvements
+|members = Yes
+|quest = No
+|tradeable = No
+|equipable = Yes
+|stackable = No
+|noteable = No
+|options = Play, Equip, Drop
+|wornoptions = Rellekka, Waterbirth Island, Neitiznot, Jatiszo{{sic}}
+|examine = This will teleport me to the Fremennik province when I play it.
+|value = 1000
+|weight = 1.814
+|id = 23458
+}}
+[[File:Enchanted lyre(i) detail.png|left|150x150px]]
+[[File:Lyre teleport.gif|thumb|200px|A player plays the lyre to teleport to the [[Fremennik Province]].]]
+An '''enchanted lyre(i)''' is an [[enchanted lyre]] that contains infinite [[teleport]] charges to [[Rellekka]]. When the [[Medium Fremennik Diary|hard Fremennik Diary]] is completed, the lyre can also teleport to [[Waterbirth Island]], and gains the ability to teleport to [[Jatizso]] and [[Neitiznot]] after completion of the [[elite Fremennik Diary]].
+
+{{Bug|If the hard or elite diaries are not completed, the left-click "Play" option has no effect, and the item must be right-clicked to teleport.}}
+
+==Combat stats==
+{{Infobox Bonuses
+|astab = 0
+|aslash = 0
+|acrush = 0
+|amagic = 0
+|arange = 0
+|dstab = 0
+|dslash = 0
+|dcrush = 0
+|dmagic = 0
+|drange = 0
+|str = 0
+|rstr = 0
+|mdmg = 0
+|prayer = 0
+|slot = weapon
+|speed = 4
+|attackrange = 1
+|combatstyle = Unarmed
+|image = [[File:Lyre equipped.png|110px]]
+|altimage = [[File:Enchanted lyre equipped female.png|110px]]
+}}
+
+{{CombatStyles|Unarmed|speed=4|attackrange=1}}
+
+==Teleportation options==
+{{Listen|title=[[Perfectly Tuned (Fremennik Trials)]]|desc=The jingle that plays when teleporting.|filename=Perfectly_Tuned_(Fremennik_Trials).ogg|align=right}}
+
+{{TeleportLocationTableHead}}
+{{TeleportLocationLine|name=[[Rellekka]]|x=2662|y=3644|r=2}}
+{{TeleportLocationLine|name=[[Waterbirth Island]]|note={{Efn|Requires completion of the [[hard Fremennik Diary]]|group=L}}|x=2551|y=3755|mtype=pin}}
+{{TeleportLocationLine|name=[[Jatizso]]|note={{Efn|Requires completion of the [[elite Fremennik Diary]]|group=L}}|x=2409|y=3809|mtype=pin}}
+{{TeleportLocationLine|name=[[Neitiznot]]|note={{Efn|Requires completion of the [[elite Fremennik Diary]]|group=L}}|x=2336|y=3802|mtype=pin}}
+{{TableBottom}}
+{{Notelist|group=L}}
+
+==Creation==
+Players can imbue their un-enchanted [[lyre]] after completion of [[The Fremennik Trials]] by offering [[Fossegrimen]] a one-off offering of 1,000 [[raw shark]]s, [[raw bass]], [[raw manta ray]]s, and [[raw sea turtle]]s, costing {{NoCoins|{{GEP|Raw shark|1000}}+{{GEP|Raw bass|1000}}+{{GEP|Raw manta ray|1000}}+{{GEP|Raw sea turtle|1000}}|c}}. Fossegrimen will accept both noted and un-noted offerings, and they can be given in increments; she will inform players of the remaining amount required to imbue the lyre. Should players lose the imbued lyre, they can obtain another un-enchanted lyre and summon Fossegrimen, where she will imbue the lyre free of charge.
+
+The offering cost will drop by 200 raw fish ({{NoCoins|{{GEP|Raw shark|200}}+{{GEP|Raw bass|200}}+{{GEP|Raw manta ray|200}}+{{GEP|Raw sea turtle|200}}|c}}) for each tier of the [[Fremennik Diary]] completed. However, she will not return any fish once a higher tier of the diary has been completed.
+
+<tabber>
+|-|No Diary=
+{{Recipe
+|notes = {{SCP|Quest}} Completion of [[The Fremennik Trials]]
+|members = Yes
+|ticks = 1
+|facilities = Fossegrimen
+|mat1 = Lyre
+|mat1cost = no
+|mat2 = Raw bass
+|mat2quantity = 1000
+|mat3 = Raw shark
+|mat3quantity = 1000
+|mat4 = Raw sea turtle
+|mat4quantity = 1000
+|mat5 = Raw manta ray
+|mat5quantity = 1000
+|output1 = Enchanted lyre(i)
+|output1cost = no
+|output1subtxt = No Diary
+}}
+|-|Easy=
+{{Recipe
+|notes = 
+{{SCP|Quest}} Completion of [[The Fremennik Trials]]</br>
+{{SCP|Diary}} Completion of the [[Easy Fremennik Diary]]
+|members = Yes
+|ticks = 1
+|facilities = Fossegrimen
+|mat1 = Lyre
+|mat1cost = no
+|mat2 = Raw bass
+|mat2quantity = 800
+|mat3 = Raw shark
+|mat3quantity = 800
+|mat4 = Raw sea turtle
+|mat4quantity = 800
+|mat5 = Raw manta ray
+|mat5quantity = 800
+|output1 = Enchanted lyre(i)
+|output1cost = no
+|output1subtxt = Easy Diary
+}}
+|-|Medium=
+{{Recipe
+|notes = 
+{{SCP|Quest}} Completion of [[The Fremennik Trials]]</br>
+{{SCP|Diary}} Completion of the [[Medium Fremennik Diary]]
+|members = Yes
+|ticks = 1
+|facilities = Fossegrimen
+|mat1 = Lyre
+|mat1cost = no
+|mat2 = Raw bass
+|mat2quantity = 600
+|mat3 = Raw shark
+|mat3quantity = 600
+|mat4 = Raw sea turtle
+|mat4quantity = 600
+|mat5 = Raw manta ray
+|mat5quantity = 600
+|output1 = Enchanted lyre(i)
+|output1cost = no
+|output1subtxt = Medium Diary
+}}
+|-|Hard=
+{{Recipe
+|notes = 
+{{SCP|Quest}} Completion of [[The Fremennik Trials]]</br>
+{{SCP|Diary}} Completion of the [[Hard Fremennik Diary]]
+|members = Yes
+|ticks = 1
+|facilities = Fossegrimen
+|mat1 = Lyre
+|mat1cost = no
+|mat2 = Raw bass
+|mat2quantity = 400
+|mat3 = Raw shark
+|mat3quantity = 400
+|mat4 = Raw sea turtle
+|mat4quantity = 400
+|mat5 = Raw manta ray
+|mat5quantity = 400
+|output1 = Enchanted lyre(i)
+|output1cost = no
+|output1subtxt = Hard Diary
+}}
+|-|Elite=
+{{Recipe
+|notes = 
+{{SCP|Quest}} Completion of [[The Fremennik Trials]]</br>
+{{SCP|Diary}} Completion of the [[Elite Fremennik Diary]]
+|members = Yes
+|ticks = 1
+|facilities = Fossegrimen
+|mat1 = Lyre
+|mat1cost = no
+|mat2 = Raw bass
+|mat2quantity = 200
+|mat3 = Raw shark
+|mat3quantity = 200
+|mat4 = Raw sea turtle
+|mat4quantity = 200
+|mat5 = Raw manta ray
+|mat5quantity = 200
+|output1 = Enchanted lyre(i)
+|output1cost = no
+|output1subtxt = Elite Diary
+}}
+</tabber>
+
+==Trivia==
+*The colour of the lyre's middle section changes according to the colour of the player's default boots, and thus can be changed by choosing a different colour from [[Yrsa]] in [[Rellekka]] or from a [[Wardrobe space|wardrobe]] built in the [[Player-owned house]]. The variants are shown below:
+<gallery>
+Lyre (shoe tone 0, brown) equipped male.png|Brown shoes
+Lyre (shoe tone 1, khaki) equipped male.png|Khaki shoes
+Lyre (shoe tone 2, ashen) equipped male.png|Ashen shoes
+Lyre (shoe tone 3, dark) equipped male.png|Dark shoes
+Lyre (shoe tone 4, terracotta) equipped male.png|Terracotta shoes
+Lyre (shoe tone 5, grey) equipped male.png|Grey shoes
+</gallery>
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 22 January 2025
+|update = Bank QoL & Mini Menu Improvements
+|change = The click options are available to be menu entry swapped regardless of diary completion.
+}}
+{{Subject changes footer}}
+
+{{The Fremennik Trials}}
+
+[[Category:Teleportation items]]

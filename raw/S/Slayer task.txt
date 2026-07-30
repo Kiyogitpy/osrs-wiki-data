@@ -1,0 +1,1244 @@
+{{External|rs=Slayer assignment}}
+{{Has calculator|Calculator:Slayer/Slayer task weight|nogetext=1}}
+{{Redirect|'Slayer table'|the table of Slayer unlocks|Slayer/Level up table}}
+A '''Slayer assignment''' is given by a [[Slayer master]]. Killing the assigned monsters grants players [[Slayer]] [[experience]].
+
+For some monsters, players may also be able to access more exclusive locations when assigned them as a task. These monsters can only be killed as part of a slayer assignment; attempting to kill them without the required task will prevent the player from doing so. 
+
+Some monsters can only be killed using the [[Slayer]] skill. For a list of these monsters, see [[Slayer monsters]].
+
+==Task weighting==
+Task weighting is the system that Slayer masters use to assign Slayer assignments. Each possible assignment has a weight value — the higher this value, the more likely that task will be assigned. The percentage chance of getting assigned a given Slayer task can be calculated using the formula
+
+::<math>\left(\frac{w}{S} \times 100\right)\%</math>
+
+where <math>w</math> is the task's weight and <math>S</math> is the sum of all weights for the particular Slayer master that the player has the requirements to be assigned. This means that the weights of blocked tasks, tasks that are toggled off, and tasks that the player does not have the Slayer level or quest requirements for are not added to the sum <math>S</math>.
+
+For example, below is a hypothetical list of monsters that a Slayer master may assign:
+{| class=wikitable
+|-
+!Monster!!Task weight
+|-
+|[[Spiritual creature]]s||8
+|-
+|[[Dark beast]]||10
+|-
+|[[Slayer task/TzHaar|TzHaar]]||9
+|-
+|[[Slayer task/Abyssal demons|Abyssal demon]]||10
+|-
+|[[Slayer task/Aviansie|Aviansie]]||6
+|-
+|[[Metal dragons]]||14
+|-
+|}
+
+If a player has level 85 Slayer, and has not unlocked TzHaar and Aviansie tasks via [[Slayer reward point]]s, then the list will be filtered so that the player can only be assigned abyssal demons, spiritual creatures, and metal dragons. The player cannot boost their Slayer level to obtain a task above their base Slayer level; eating a wild pie to boost to 90 Slayer (which means dark beasts can be attacked) will not make that task available.
+
+In this case, the total weight would be 32. The player would have a 31.25% chance of being assigned abyssal demons, 25% chance for spiritual creatures and a 43.75% chance of being assigned metal dragons.
+
+==List of assignments==
+{{Incomplete|Incomplete task list, needs ref notes for tasks with additional requirements.}}
+'''Note:''' Tasks assigned by [[Konar]] or [[Krystilia]] '''must''' be killed in their assigned locations in order to count towards their task.
+
+{| class="wikitable sortable align-center-4 align-center-9" 
+!{{SCP|Slayer}}
+!Monster
+!Location
+!Required Items
+![[Attribute]]
+!Attack style
+!Superior
+!Alternatives
+![[Slayer master]](s)
+|-
+|60
+|[[Slayer task/Aberrant spectres|Aberrant spectre]]s
+|[[Slayer Tower]], [[Stronghold Slayer Cave]]
+|{{plinkp|Nose peg}} {{plinkp|Slayer helmet}}
+|[[Undead (attribute)|Undead]]
+|[[Magic]]
+|[[Abhorrent spectre]], [[Repugnant spectre]]
+|[[Deviant spectre]]
+|{{chatlp|Vannaka}} {{chatlp|Chaeldar}} {{chatlp|Konar}} {{chatlp|Nieve}} {{chatlp|Duradel}}
+|-
+|85
+|[[Slayer task/Abyssal demons|Abyssal demon]]s
+|[[Slayer Tower]], [[Abyssal Area]], [[Catacombs of Kourend]]
+|{{NA}}
+|[[Demon (attribute)|Demon]]
+|[[Melee]]
+|[[Greater abyssal demon]]
+|[[Abyssal Sire]]
+|{{chatlp|Krystilia}} {{chatlp|Vannaka}} {{chatlp|Chaeldar}} {{chatlp|Konar}} {{chatlp|Nieve}} {{chatlp|Duradel}}
+|-
+|1
+|[[Slayer task/Ankou|Ankou]]
+|[[Stronghold of Security]], [[The Forgotten Cemetery]], [[Wilderness Slayer Cave]], [[Stronghold Slayer Cave]], [[Catacombs of Kourend]]
+|{{NA}}
+|[[Undead (attribute)|Undead]]
+|[[Melee]]
+|{{NA}}
+|{{NA}}
+|{{chatlp|Krystilia}} {{chatlp|Vannaka}} {{chatlp|Konar}}{{chatlp|Nieve}} {{chatlp|Duradel}}
+|-
+|78
+|[[Slayer task/Aquanites|Aquanites]]
+|[[Ynysdail Cavern]]
+|{{NA}}
+|{{NA}}
+|[[Magic]]
+|[[Elder Aquanite]]
+|{{NA}}
+|{{chatlp|Nieve}} {{chatlp|Duradel}}
+|-
+|92
+|[[Slayer task/Araxytes|Araxyte]]s
+|[[Morytania Spider Cave]]
+|{{NA}}
+|{{NA}}
+|[[Melee]]
+|[[Dreadborn Araxyte]]
+|[[Araxxor]]
+|{{chatlp|Nieve}} {{chatlp|Duradel}}
+|-
+|1
+|[[Slayer task/Aviansie|Aviansie]]{{efn|name=Points Unlock|Task must be unlocked with [[Slayer reward point]]s to be assigned.}}
+|[[God Wars Dungeon]]
+|{{SCP|Ranged}} or {{SCP|Magic}}{{efn|Ranged or magic is required to harm [[Aviansie]].}}
+|{{NA}}
+|[[Ranged]]
+|{{NA}}
+|[[Kree'arra]], [[Flight Kilisa]], [[Flockleader Geerin]], [[Wingman Skree]]
+|{{chatlp|Krystilia}} {{chatlp|Chaeldar}} {{chatlp|Konar}} {{chatlp|Nieve}} {{chatlp|Duradel}}
+|-
+|1
+|[[Slayer task/Bandits|Bandit]]s
+|[[Bandit Camp]]
+|{{NA}}
+|{{NA}}
+|[[Melee]]
+|{{NA}}
+|[[Black Heather]], [[Speedy Keith]], [[Donny the lad]]
+|{{chatlp|Krystilia}}
+|-
+|15
+|[[Slayer task/Banshees|Banshee]]s
+|[[Slayer Tower]]
+|{{plinkp|Earmuffs}} {{plinkp|Slayer helmet}}
+|[[Undead (attribute)|Undead]]
+|[[Magical melee]]
+|[[Screaming banshee]], [[Screaming twisted banshee]]
+|[[Twisted Banshee]]
+|{{chatlp|Turael}} {{chatlp|Spria}} {{chatlp|Mazchna}}
+|-
+|40
+|[[Slayer task/Basilisks|Basilisk]]s{{efn|name=Points Unlock 2|Task must be unlocked with [[Slayer reward point]]s to be assigned by Konar, Duradel and Nieve.}}
+|[[Fremennik Slayer Dungeon]]
+|{{plinkp|Mirror shield}} {{plinkp|V's shield}}
+|{{NA}}
+|[[Melee]]
+|[[Monstrous basilisk]], [[Basilisk Sentinel]]
+|[[Basilisk Knight]]s
+|{{chatlp|Vannaka}} {{chatlp|Chaeldar}} {{chatlp|Konar}} {{chatlp|Nieve}} {{chatlp|Duradel}}
+|-
+|1
+|[[Slayer task/Bats|Bat]]s
+|[[Paterdomus]], [[Morytania]], [[Coal Trucks]]
+|{{NA}}
+|{{NA}}
+|[[Melee]]
+|{{NA}}
+|[[Giant bat]], [[Albino bat]], [[Deathwing]]
+|{{chatlp|Turael}} {{chatlp|Spria}} {{chatlp|Mazchna}}
+|-
+|1
+|[[Slayer task/Bears|Bear]]s
+|[[East Ardougne]], south of [[Varrock]], south-east of [[Rellekka]] house portal
+|{{NA}}
+|{{NA}}
+|[[Melee]]
+|{{NA}}
+|[[Black bear]], [[Grizzly bear]], [[Grizzly bear cub]], [[Callisto]], [[Artio]]
+|{{chatlp|Krystilia}} {{chatlp|Turael}} {{chatlp|Spria}} {{chatlp|Mazchna}}
+|-
+|1
+|[[Slayer task/Birds|Bird]]s
+|Across west [[Lumbridge]] bridge, [[Port Sarim]] pier, south of [[Falador]]
+|{{NA}}
+|{{NA}}
+|[[Melee]]
+|{{NA}}
+|[[Bird]], [[Chicken]], [[Mounted terrorbird gnome]], [[Rooster]], [[Seagull]], [[Terrorbird]], [[Vulture]], [[Undead chicken]], [[Chompy bird|Chompy Bird]]
+|{{chatlp|Turael}} {{chatlp|Spria}}
+|-
+|1
+|[[Slayer task/Black demons|Black demon]]s
+|[[Taverley Dungeon]], [[Edgeville Dungeon]], [[Brimhaven Dungeon]], [[Catacombs of Kourend]]
+|{{NA}}
+|[[Demon (attribute)|Demon]]
+|[[Melee]]
+|{{NA}}
+|[[Demonic gorilla]], [[Balfrug Kreeyath]], [[Skotizo]], [[Porazdir]]
+|{{chatlp|Krystilia}} {{chatlp|Chaeldar}} {{chatlp|Konar}} {{chatlp|Nieve}} {{chatlp|Duradel}}
+|-
+|1
+|[[Slayer task/Black dragons|Black dragon]]s{{efn|name=Exception|The King Black Dragon does '''not''' count towards a black dragon task assigned by Krystilia.}}
+|[[Taverley Dungeon]], [[Lava Maze]], [[Evil Chicken's Lair]]
+|{{plinkp|Anti-dragon shield}} {{plinkp|Dragonfire shield}} {{plinkp|Antifire potion(4)}}
+|[[Draconic (attribute)|Draconic]], [[Fiery (attribute)|Fiery]]
+|[[Melee]], [[Dragonfire]]
+|{{NA}}
+|[[Baby black dragon]], [[King Black Dragon]], [[Brutal black dragon]]
+|{{chatlp|Krystilia}} {{chatlp|Konar}} {{chatlp|Nieve}} {{chatlp|Duradel}}
+|-
+|1
+|[[Black Knight]]s
+|[[Lava Maze]], north of [[Venenatis]]
+|{{NA}}
+|{{NA}}
+|[[Melee]]
+|{{NA}}
+|{{NA}}
+|{{chatlp|Krystilia}}
+|-
+|50
+|[[Slayer task/Bloodvelds|Bloodveld]]s
+|[[Slayer Tower]], [[God Wars Dungeon]], [[Meiyerditch|Meiyerditch Dungeon]], [[Stronghold Slayer Cave]], [[Catacombs of Kourend]], [[Iorwerth Dungeon]]
+|{{NA}}
+|[[Demon (attribute)|Demon]]
+|[[Magical melee]]
+|[[Insatiable Bloodveld]], [[Insatiable mutated Bloodveld]]
+|[[Mutated Bloodveld]]
+|{{chatlp|Krystilia}} {{chatlp|Vannaka}} {{chatlp|Chaeldar}} {{chatlp|Konar}} {{chatlp|Nieve}} {{chatlp|Duradel}}
+|-
+|1
+|[[Slayer task/Blue dragons|Blue dragon]]s
+|[[Taverley Dungeon]], [[Ogre Enclave]], [[Heroes' Guild]], [[Corsair Cove Dungeon]], [[Ruins of Tapoyauik]]
+|{{plinkp|Anti-dragon shield}} {{plinkp|Dragonfire shield}} {{plinkp|Antifire potion(4)}}
+|[[Draconic (attribute)|Draconic]], [[Fiery (attribute)|Fiery]]
+|[[Melee]], [[Dragonfire]]
+|{{NA}}
+|[[Baby blue dragon]], [[Brutal blue dragon]], [[Vorkath]]
+|{{chatlp|Vannaka}} {{chatlp|Chaeldar}} {{chatlp|Konar}} {{chatlp|Nieve}} {{chatlp|Duradel}}
+|-
+|47
+|[[Brine rat]]s
+|[[Brine Rat Cavern]]
+|{{NA}}
+|[[Rat (attribute)|Rat]]
+|[[Melee]]
+|{{NA}}
+|{{NA}}
+|{{chatlp|Vannaka}} {{chatlp|Chaeldar}} {{chatlp|Konar}} {{chatlp|Nieve}}
+|-
+|1
+|[[Catablepon]]
+|[[Stronghold of Security]]
+|{{NA}}
+|{{NA}}
+|[[Melee]], [[Magic]]
+|{{NA}}
+|{{NA}}
+|{{chatlp|Mazchna}}
+|-
+|7
+|[[Cave bug]]s
+|[[Lumbridge Swamp Caves]], [[Dorgesh-Kaan South Dungeon]]
+|{{plinkp|Bullseye lantern (lit)}}
+|{{NA}}
+|[[Melee]]
+|{{NA}}
+|{{NA}}
+|{{chatlp|Turael}} {{chatlp|Spria}} {{chatlp|Mazchna}}
+|-
+|10
+|[[Cave crawler]]s
+|[[Fremennik Slayer Dungeon]], [[Lumbridge Swamp Caves]], [[Dorgesh-Kaan South Dungeon]]
+|{{NA}}
+|{{NA}}
+|[[Melee]], [[Poison]]
+|[[Chasm Crawler]]
+|{{NA}}
+|{{chatlp|Turael}} {{chatlp|Spria}} {{chatlp|Mazchna}}
+|-
+|58
+|[[Slayer task/Cave horrors|Cave horror]]s
+|[[Mos Le'Harmless Cave]]
+|{{plinkp|Witchwood icon}} {{plinkp|Bullseye lantern (lit)}}
+|{{NA}}
+|[[Melee]], [[Magical melee]]
+|[[Cave abomination]]
+|{{NA}}
+|{{chatlp|Chaeldar}} {{chatlp|Nieve}} {{chatlp|Duradel}}
+|-
+|17
+|[[Cave slime]]s
+|[[Lumbridge Swamp Caves]], [[Dorgesh-Kaan South Dungeon]]
+|{{plinkp|Bullseye lantern (lit)}}
+|{{NA}}
+|[[Melee]], [[Poison]]
+|{{NA}}
+|{{NA}}
+|{{chatlp|Turael}} {{chatlp|Spria}} {{chatlp|Mazchna}}
+|-
+|87
+|[[Slayer task/Cave krakens|Cave kraken]]
+|[[Kraken Cove]]
+|{{NA}}
+|{{NA}}
+|[[Magic]]
+|{{NA}}
+|[[Kraken]]
+|{{chatlp|Chaeldar}} {{chatlp|Konar}} {{chatlp|Nieve}} {{chatlp|Duradel}}
+|-
+|1
+|[[Chaos druid]]s
+|[[Edgeville Dungeon]], [[Chaos Temple]]
+|{{NA}}
+|{{NA}}
+|[[Melee]]
+|{{NA}}
+|[[Elder Chaos druid]]
+|{{chatlp|Krystilia}}
+|-
+|25
+|[[Cockatrice]]s
+|[[Fremennik Slayer Dungeon]]
+|{{plinkp|Mirror shield}} {{plinkp|V's shield}}
+|{{NA}}
+|[[Melee]]
+|[[Cockathrice]]
+|{{NA}}
+|{{chatlp|Mazchna}} {{chatlp|Vannaka}}
+|-
+|1
+|[[Cow]]s
+|South of [[Falador]], north of [[Al Kharid]] gate, various locations
+|{{NA}}
+|{{NA}}
+|[[Melee]]
+|{{NA}}
+|[[Cow calf]], [[Undead cow]], [[Buffalo]], [[Brutus]]
+|{{chatlp|Turael}} {{chatlp|Spria}}
+|-
+|1
+|[[Slayer task/Crabs|Crabs]]
+|[[Fossil Island]], [[Ruins of Tapoyauik]], north of [[Rellekka]], [[Waterbirth Island]], west of [[Mount Quidamortem]], [[Isle of Souls]], [[Crabclaw Isle]], various locations
+|{{NA}}
+|{{NA}}
+|[[Melee]]
+|{{NA}}
+|[[Ammonite Crab]], [[Frost Crab]], [[King Sand Crab]], [[Rock Crab]], [[Sand Crab]], [[Swamp Crab]]
+|{{chatlp|Mazchna}} {{chatlp|Vannaka}} {{chatlp|Chaeldar}}
+|-
+|5
+|[[Crawling Hand]]s
+|[[Slayer Tower]]
+|{{NA}}
+|{{NA}}
+|[[Crush]]
+|[[Crushing hand]]
+|{{NA}}
+|{{chatlp|Turael}} {{chatlp|Spria}} {{chatlp|Mazchna}}
+|-
+|1
+|[[Crocodile]]s
+|Near [[River Elid|Elid]], southern shore of [[Kharidian Desert]]
+|{{NA}}
+|{{NA}}
+|[[Melee]]
+|{{NA}}
+|{{NA}}
+|{{chatlp|Vannaka}}
+|-
+|54
+|[[Slayer task/Custodian stalker|Custodian stalkers]]
+|[[Stalker Den]]
+|{{NA}}
+|{{NA}}
+|[[Crush]], [[Bleed]]
+|{{NA}}
+|{{NA}}
+|{{chatlp|Chaeldar}} {{chatlp|Nieve}}
+|-
+|1
+|[[Slayer task/Dagannoth|Dagannoth]]
+|[[Lighthouse]], [[Waterbirth Island Dungeon]], [[Catacombs of Kourend]], [[Jormungand's Prison]]
+|{{NA}}
+|{{NA}}
+|[[Ranged]] or [[Melee]]
+|{{NA}}
+|[[Dagannoth fledgeling]], [[Dagannoth spawn]], [[Dagannoth Prime]], [[Dagannoth Rex]], [[Dagannoth Supreme]]
+|{{chatlp|Vannaka}} {{chatlp|Chaeldar}} {{chatlp|Konar}} {{chatlp|Nieve}} {{chatlp|Duradel}}
+|-
+|90
+|[[Slayer task/Dark beast|Dark beasts]]
+|Path to [[Temple of Light]] ([[Mourner tunnels]]), [[Iorwerth Dungeon]]
+|{{NA}}
+|{{NA}}
+|[[Melee]], [[Ranged]]
+|[[Night beast]]
+|{{NA}}
+|{{chatlp|Konar}} {{chatlp|Nieve}} {{chatlp|Duradel}}
+|-
+|1
+|[[Dark warrior]]s
+|[[Dark Warriors' Fortress]]
+|{{NA}}
+|{{NA}}
+|[[Melee]]
+|{{NA}}
+|{{NA}}
+|{{chatlp|Krystilia}}
+|-
+|1
+|[[Slayer task/Dogs|Dogs]]
+|[[Ardougne]], [[McGrubor's Wood]], [[Black Arm Gang]] hideout in [[Brimhaven]], [[Brimhaven Dungeon]]
+|{{NA}}
+|{{NA}}
+|[[Melee]]
+|{{NA}}
+|[[Guard dog]], [[Wild dog]], [[Jackal]], [[Temple Guardian]]
+|{{chatlp|Turael}} {{chatlp|Spria}} {{chatlp|Mazchna}}
+|-
+|84
+|[[Slayer task/Drake|Drakes]]
+|[[Karuulm Slayer Dungeon]]
+| style="white-space:nowrap;" | {{plinkp|Boots of stone}} {{plinkp| Boots of brimstone}} {{plinkp|Granite boots}} or {{SCP|Diary}}{{efn|name=Elite Kourend|Boots of stone and its derivatives are not required with completion of the [[elite Kourend & Kebos Diary]].}}
+|[[Draconic (attribute)|Draconic]]
+|[[Melee]]
+|[[Guardian Drake]]
+|{{NA}}
+|{{chatlp|Konar}} {{chatlp|Nieve}} {{chatlp|Duradel}}
+|-
+|65
+|[[Slayer task/Dust devils|Dust devils]]
+|[[Smoke Dungeon]], [[Catacombs of Kourend]]
+|{{plinkp|Facemask}} {{plinkp|Slayer helmet}}
+|{{NA}}
+|[[Melee]]
+|[[Choke devil]]
+|{{NA}}
+|{{chatlp|Vannaka}} {{chatlp|Chaeldar}} {{chatlp|Konar}} {{chatlp|Nieve}} {{chatlp|Duradel}}
+|-
+|1
+|[[Slayer task/Dwarves|Dwarve]]s
+|[[Ice Mountain]], [[Mining Guild]], [[Keldagrim]], [[Dwarven Mine]], beneath [[White Wolf Mountain]], south of [[Yanille]]
+|{{NA}}
+|{{NA}}
+|[[Melee]]
+|{{NA}}
+|[[Black Guard]], [[Chaos dwarf]]
+|{{chatlp|Turael}} {{chatlp|Spria}}
+|-
+|1
+|[[Slayer task/Earth warriors|Earth Warrior]]s
+|[[Edgeville Dungeon]]
+|{{NA}}
+|{{NA}}
+|[[Melee]]
+|{{NA}}
+|{{NA}}
+|{{chatlp|Krystilia}}
+|-
+|1
+|[[Slayer task/Elves|Elves]]
+|[[Lletya]], [[Iorwerth Camp]], [[Prifddinas]], [[Iorwerth Dungeon]]
+|{{NA}}
+|{{NA}}
+|[[Melee]] or [[ranged]]
+|{{NA}}
+|[[Mourner]] (Lvl 108 variant only)
+|{{chatlp|Vannaka}} {{chatlp|Chaeldar}} {{chatlp|Nieve}} {{chatlp|Duradel}}
+|-
+|1
+|[[Ent]]s
+|Forests north and east of the [[Chaos Temple]]
+|{{NA}}
+|{{NA}}
+|[[Melee]]
+|{{NA}}
+|{{NA}}
+|{{chatlp|Krystilia}}
+|-
+|42
+|[[Fever spider]]s
+|[[Braindeath Island]] (brewery basement)
+|{{plinkp|Slayer gloves}}
+|{{NA}}
+|[[Melee]]
+|{{NA}}
+|{{NA}}
+|{{chatlp|Vannaka}} {{chatlp|Chaeldar}}
+|-
+|1
+|[[Slayer task/Fire giants|Fire giant]]s
+|[[Brimhaven Dungeon]], [[Deep Wilderness Dungeon]], [[Smoke Dungeon]], [[Waterfall Dungeon]], [[Stronghold Slayer Cave]], [[Catacombs of Kourend]]
+|{{NA}}
+|[[Fiery (attribute)|Fiery]]
+|[[Melee]]
+|{{NA}}
+|[[Branda the Fire Queen]]
+|{{chatlp|Krystilia}} {{chatlp|Vannaka}} {{chatlp|Chaeldar}} {{chatlp|Konar}} {{chatlp|Nieve}} {{chatlp|Duradel}}
+|-
+|1
+|[[Flesh Crawler]]s
+|[[Stronghold of Security]] (level 2)
+|{{NA}}
+|{{NA}}
+|[[Melee]]
+|{{NA}}
+|{{NA}}
+|{{chatlp|Mazchna}}
+|-
+|66
+|[[Slayer task/Fossil Island wyverns|Fossil Island Wyverns]]
+|[[Wyvern Cave]]
+|{{plinkp|Elemental shield}} {{plinkp|Mind shield}} {{plinkp|Dragonfire shield}} {{plinkp|Ancient wyvern shield}}
+|[[Draconic (attribute)|Draconic]]
+|[[Melee]], [[Ranged]], Icy breath
+|{{NA}}
+|[[Ancient wyvern]], [[Spitting wyvern]], [[Taloned wyvern]], [[Long-tailed wyvern]]
+|{{chatlp|Chaeldar}} {{chatlp|Konar}} {{chatlp|Nieve}} {{chatlp|Duradel}}
+|-
+|1
+|[[Frost dragon]]s
+|[[Grimstone Dungeon]]
+|{{plinkp|Anti-dragon shield}} {{plinkp|Dragonfire shield}} {{plinkp|Antifire potion(4)}}
+|[[Draconic (attribute)|Draconic]]
+|Melee, Icy Dragonfire
+|{{NA}}
+|{{NA}}
+|{{chatlp|Nieve}} {{chatlp|Duradel}}
+|-
+|75
+|[[Slayer task/Gargoyles|Gargoyle]]s
+|[[Slayer Tower]]
+|{{plinkp|Rock hammer}} {{plinkp|Rock thrownhammer}} {{plinkp|Granite hammer}}
+|[[Golem (attribute)|Golem]]
+|[[Melee]]
+|[[Marble gargoyle]]
+|[[Grotesque Guardians]]
+|{{chatlp|Vannaka}} {{chatlp|Chaeldar}} {{chatlp|Konar}} {{chatlp|Nieve}} {{chatlp|Duradel}}
+|-
+|1
+|[[Slayer task/Ghosts|Ghost]]s
+|[[Varrock Sewers]], [[Draynor Manor]], [[Melzar's Maze]], [[Stronghold of Security]], [[Taverley Dungeon]], [[West Ardougne]] (graveyard), [[Scorpius Shrine]], [[Lair of Tarn Razorlor (dungeon)|Lair of Tarn Razorlor]], [[Death Altar]], [[Haunted Mine]], near [[Clan Wars]], [[Forgotten Cemetery]], [[Catacombs of Kourend]]
+|{{NA}}
+|[[Undead (attribute)|Undead]]
+|[[Melee]]
+|{{NA}}
+|[[Tortured soul]]
+|{{chatlp|Turael}} {{chatlp|Spria}} {{chatlp|Mazchna}}
+|-
+|1
+|[[Ghoul]]s
+|West of [[Canifis]]
+|{{NA}}
+|{{NA}}
+|[[Melee]]
+|{{NA}}
+|{{NA}}
+|{{chatlp|Mazchna}} {{chatlp|Vannaka}}
+|-
+|1
+|[[Slayer task/Goblins|Goblin]]s
+|[[Lumbridge Caves]], [[Goblin Village]], [[Port Sarim]], around the [[Digsite]], [[Stronghold of Security]], [[Underground Pass (dungeon)|Underground Pass]], [[Goblin Cave]], [[Coal Trucks]], holes in [[Myreque Hideout]] in [[Mort Myre]], [[God Wars Dungeon]] ([[General Graardor|Bandos God Wars minions]]), cave near [[Observatory]], Dwarven coal mine, east of [[Barbarian Village]]<!-- +others? -->
+|{{NA}}
+|{{NA}}
+|[[Melee]]
+|{{NA}}
+|[[Sergeant Strongstack]], [[Sergeant Grimspike]], [[Sergeant Steelwill]], [[Cave goblin (monster)|Cave Goblin]]
+|{{chatlp|Turael}} {{chatlp|Spria}}
+|-
+|1
+|[[Slayer task/Greater demons|Greater demon]]s
+|[[Entrana Dungeon]], [[Brimhaven Dungeon]], [[Ogre Enclave]], [[Demonic Ruins]], [[Blighted Volcano]], [[Lava Maze Dungeon]], [[Catacombs of Kourend]], [[Isle of Souls Dungeon]]
+|{{NA}}
+|[[Demon (attribute)|Demon]]
+|[[Melee]]
+|{{NA}}
+|[[K'ril Tsutsaroth]], [[Tstanon Karlak]], [[Skotizo]], [[Tormented Demon|Tormented Demons]]
+|{{chatlp|Krystilia}} {{chatlp|Chaeldar}} {{chatlp|Konar}} {{chatlp|Nieve}} {{chatlp|Duradel}}
+|-
+|1
+|[[Slayer task/Green dragons|Green dragon]]s
+|West of the [[Dark Warriors' Fortress]], north of the [[Graveyard of Shadows]], South of the [[Lava Maze]], east from [[Black salamander (Hunter)|black salamander]] hunting area
+|{{plinkp|Anti-dragon shield}} {{plinkp|Dragonfire shield}} {{plinkp|Antifire potion(4)}}
+|[[Draconic (attribute)|Draconic]], [[Fiery (attribute)|Fiery]]
+|[[Melee]], [[Dragonfire]]
+|{{NA}}
+|[[Baby green dragon]], [[Brutal green dragon]], [[Elvarg]] 
+|{{chatlp|Krystilia}}
+|-
+|51
+|[[Slayer task/Gryphons|Gryphons]]
+|The Great Conch, north of [[The Summer Shore]]
+|{{plinkp|Tortugan shield}}
+|{{NA}}
+|[[Melee]]
+|[[Dire gryphon|Dire Gryphon]]
+|{{NA}}
+|{{chatlp|Vannaka}} {{chatlp|Chaeldar}} {{chatlp|Nieve}} {{chatlp|Duradel}}
+|-
+|33
+|[[Harpie bug swarm]]s
+|[[Karamja]]
+|{{plinkp|Lit bug lantern}}
+|{{NA}}
+|[[Melee]]
+|{{NA}}
+|{{NA}}
+|{{chatlp|Vannaka}}
+|-
+|1
+|[[Slayer task/Hellhounds|Hellhound]]s
+|[[Taverley Dungeon]], east of the [[Deserted Keep]], [[Karuulm Slayer Dungeon]], [[Witchaven Shrine Dungeon]], [[God Wars Dungeon]], [[Blighted Volcano]], [[Stronghold Slayer Cave]], [[Catacombs of Kourend]]
+|{{NA}}
+|[[Demon (attribute)|Demon]]
+|[[Melee]]
+|{{NA}}
+|[[Cerberus]]
+|{{chatlp|Krystilia}} {{chatlp|Vannaka}} {{chatlp|Chaeldar}} {{chatlp|Konar}} {{chatlp|Nieve}} {{chatlp|Duradel}}
+|-
+|1
+|[[Slayer task/Hill giants|Hill Giants]]
+|[[Deep Wilderness Dungeon]], [[Edgeville Dungeon]], [[Gnome Stronghold]], [[Lava Maze]], north of [[Observatory]], [[Taverley Dungeon]], [[Tree Gnome Village (location)|Tree Gnome Village]], [[Wilderness]], [[Catacombs of Kourend]]
+|{{NA}}
+|{{NA}}
+|[[Melee]]
+|{{NA}}
+|[[Cyclops]], [[Obor]]
+|{{chatlp|Krystilia}} {{chatlp|Mazchna}} {{chatlp|Vannaka}}
+|-
+|1
+|[[Slayer task/Hobgoblins|Hobgoblin]]s
+|[[Asgarnian Ice Dungeon]], [[Crandor]], [[Hobgoblin Peninsula]] near [[Crafting Guild]], [[Edgeville Dungeon]], [[God Wars Dungeon]], near [[Karamja Hunter area]], north of [[Outpost]], north of [[Rellekka]], [[Tree Gnome Village dungeon]], [[Waterbirth Island]], Wilderness [[Hobgoblin Mine]], [[Witchaven Dungeon]]
+|{{NA}}
+|{{NA}}
+|[[Melee]]
+|{{NA}}
+|{{NA}}
+|{{chatlp|Mazchna}} {{chatlp|Vannaka}}
+|-
+|95
+|[[Slayer task/Hydras|Hydra]]s
+|[[Karuulm Slayer Dungeon]]
+| style="white-space:nowrap;" | {{plinkp|Boots of stone}} {{plinkp| Boots of brimstone}} {{plinkp|Granite boots}} or {{SCP|Diary}}{{efn|name=Elite Kourend|Boots of stone and its derivatives are not required with completion of the [[elite Kourend & Kebos Diary]].}}
+|[[Draconic (attribute)|Draconic]]
+|[[Magic]], [[Ranged]], [[Poison]]
+|[[Colossal Hydra]]
+|[[Alchemical Hydra]]
+|{{chatlp|Konar quo Maten}}
+|-
+|1
+|[[Icefiend]]s
+|[[Ice Mountain]], [[God Wars Dungeon]], [[Wilderness God Wars Dungeon]]
+|{{NA}}
+|[[Demon (attribute)|Demon]]
+|[[Melee]], [[Magic]], [[Ranged]]
+|{{NA}}
+|{{NA}}
+|{{chatlp|Turael}} {{chatlp|Spria}}
+|-
+|1
+|[[Slayer task/Ice giants|Ice giants]]
+|[[Asgarnian Ice Caves]], [[Frozen Waste Plateau]], [[White Wolf Mountain]]
+|{{NA}}
+|{{NA}}
+|[[Melee]]
+|{{NA}}
+|[[Eldric the Ice King]]
+|{{chatlp|Krystilia}} {{chatlp|Vannaka}}
+|-
+|1
+|[[Ice warrior]]s
+|[[White Wolf Mountain]], [[Frozen Waste Plateau]], [[Asgarnian Ice Caves]]
+|{{NA}}
+|{{NA}}
+|[[Melee]]
+|{{NA}}
+|[[Icelord]]
+|{{chatlp|Krystilia}} {{chatlp|Mazchna}} {{chatlp|Vannaka}}
+|-
+|45
+|[[Infernal Mage]]s
+|[[Slayer tower]]
+|{{NA}}
+|{{NA}}
+|[[Magic]]
+|[[Malevolent Mage]]
+|{{NA}}
+|{{chatlp|Vannaka}}
+|-
+|52
+|[[Slayer task/Jellies|Jellies]]
+|[[Fremennik Slayer Dungeon]], [[Ruins of Tapoyauik]]
+|{{NA}}
+|{{NA}}
+|[[Magical melee]]
+|[[Vitreous Jelly]], [[Vitreous Warped Jelly]], [[Vitreous Chilled Jelly]]
+|[[Warped Jelly]], [[Chilled jelly]]
+|{{chatlp|Vannaka}} {{chatlp|Chaeldar}} {{chatlp|Konar}} 
+|-
+|1
+|[[Jungle horror]]s
+|[[Mos Le'Harmless]]
+|{{NA}}
+|{{NA}}
+|[[Melee]]
+|{{NA}}
+|{{NA}}
+|{{chatlp|Vannaka}} {{chatlp|Chaeldar}} 
+|-
+|1
+|[[Slayer task/Kalphites|Kalphites]]
+|[[Kalphite Lair]], [[Kalphite Cave]]
+|{{NA}}
+|[[Kalphite (attribute)|Kalphite]]
+|[[Melee]]
+|{{NA}}
+|[[Kalphite Queen]], [[Kalphite Worker]], [[Kalphite Soldier]], [[Kalphite Guardian]]
+|{{chatlp|Turael}} {{chatlp|Spria}} {{chatlp|Mazchna}} {{chatlp|Vannaka}} {{chatlp|Chaeldar}} {{chatlp|Konar}} {{chatlp|Nieve}} {{chatlp|Duradel}}
+|-
+|37
+|[[Killerwatt]]s
+|[[Killerwatt plane]]
+|{{plinkp|Insulated boots}}
+|{{NA}}
+|[[Magical melee]], [[ranged]]
+|{{NA}}
+|{{NA}}
+|{{chatlp|Mazchna}}
+|-
+|70
+|[[Slayer task/Kurasks|Kurasks]]
+|[[Fremennik Slayer Dungeon]], [[Iorwerth Dungeon]]
+|{{plinkp|Leaf-bladed spear}} {{plinkp|Magic Dart}} {{plinkp|Broad arrows}} {{plinkp|Broad bolts}}
+|[[Leafy (attribute)|Leafy]]
+|[[Melee]]
+|[[King kurask]]
+|{{NA}}
+|{{chatlp|Vannaka}} {{chatlp|Chaeldar}} {{chatlp|Konar}} {{chatlp|Duradel}} {{chatlp|Nieve}}
+|-
+|1
+|[[Lava dragon]]s
+|[[Lava Dragon Isle]]
+|{{plinkp|Anti-dragon shield}} {{plinkp|Dragonfire shield}} {{plinkp|Antifire potion(4)}}
+|[[Draconic (attribute)|Draconic]], [[Fiery (attribute)|Fiery]]
+|[[Melee]], [[Dragonfire]]
+|{{NA}}
+|{{NA}}
+|{{chatlp|Krystilia}}
+|-
+|1
+|[[Slayer task/Lesser demon|Lesser demon]]s
+|[[Wizards' Tower]], [[Karamja Dungeon]], [[Crandor]], [[Melzar's Maze]], [[Demonic Ruins]], [[Lava Maze]], [[Catacombs of Kourend]],[[Chasm of Fire]]
+|{{NA}}
+|[[Demon (attribute)|Demon]]
+|[[Melee]]
+|{{NA}}
+|[[Zakl'n Gritch]]
+|{{chatlp|Krystilia}} {{chatlp|Vannaka}} {{chatlp|Chaeldar}}
+|-
+|48
+|[[Slayer task/Lesser Nagua|Lesser Nagua]]
+|[[Neypotzli]], [[Ruins of Tapoyauik]], [[Tonali Cavern]]
+|{{NA}}
+|[[Spectral (attribute)|Spectral]]
+|[[Melee]], [[Magic]]
+|{{NA}}
+|[[Amoxliatl]]
+|{{chatlp|Chaeldar}} {{chatlp|Konar}}
+|-
+|1
+|[[Slayer task/Lizardmen|Lizardmen]]{{efn|name=Points Unlock}}
+|[[Lizardmen Settlement]], [[Lizardman canyon]]
+|{{NA}}
+|{{NA}}
+|[[Melee]], [[Ranged]]
+|{{NA}}
+|[[Lizardman brute]], [[Lizardman shaman]]
+|{{chatlp|Chaeldar}} {{chatlp|Konar}} {{chatlp|Nieve}} {{chatlp|Duradel}}
+|-
+|22
+|[[Slayer task/Lizards|Lizard]]s
+|[[Kharidian Desert]]
+|{{plinkp|Ice cooler}}
+|{{NA}}
+|[[Melee]]
+|{{NA}}
+|[[Desert Lizard]], [[Grimy Lizard]], [[Lizard]], [[Small Lizard]], [[Sulphur Lizard]]
+|{{chatlp|Turael}} {{chatlp|Spria}} {{chatlp|Mazchna}}
+|-
+|1
+|[[Magic axe]]s
+|[[Magic Axe Hut]]
+|{{plinkp|Lockpick}}
+|{{NA}}
+|[[Melee]]
+|{{NA}}
+|{{NA}}
+|{{chatlp|Krystilia}}
+|-
+|1
+|[[Mammoth]]s
+|West of the [[Chaos Temple]]
+|{{NA}}
+|{{NA}}
+|[[Melee]]
+|{{NA}}
+|{{NA}}
+|{{chatlp|Krystilia}}
+|-
+|1
+|[[Metal dragon]]s
+|Varies
+|{{plinkp|Anti-dragon shield}} {{plinkp|Dragonfire shield}} {{plinkp|Super antifire potion}}
+|{{NA}}
+|[[Melee]] (all), [[Ranged]] ([[mithril dragon|mithril]]/[[adamant dragon|adamant]]/[[rune dragon]]), [[Magic]] (mithril/adamant/rune), [[Dragonfire]]
+|{{NA}}
+|{{NA}}
+|{{chatlp|Konar}} {{chatlp|Nieve}} {{chatlp|Duradel}}
+|-
+|1
+|[[Minotaur]]s
+|[[Stronghold of Security]]
+|{{NA}}
+|{{NA}}
+|[[Melee]]
+|{{NA}}
+|{{NA}}
+|{{chatlp|Turael}} {{chatlp|Spria}}
+|-
+|32
+|[[Mogre]]s
+|[[Mudskipper Point]]
+|{{plinkp|Fishing explosive}}
+|{{NA}}
+|[[Melee]]
+|{{NA}}
+|{{NA}}
+|{{chatlp|Mazchna}} {{chatlp|Vannaka}}
+|-
+|39
+|[[Slayer task/Molanisks|Molanisk]]s
+|[[Dorgesh-Kaan South Dungeon]]
+|{{plinkp|Slayer bell}}
+|{{NA}}
+|[[Melee]]
+|{{NA}}
+|{{NA}}
+|{{chatlp|Vannaka}}
+|-
+|1
+|[[Slayer task/Monkeys|Monkey]]s
+|[[Karamja]], [[Mos Le'Harmless]], [[Ardougne Zoo]]
+|{{NA}}
+|{{NA}}
+|[[Melee]]
+|{{NA}}
+|[[Monkey Guard]], [[Monkey Archer]], [[Zombie monkey]] and more (like [[Padulah]])
+|{{chatlp|Turael}} {{chatlp|Spria}}
+|-
+|1
+|[[Slayer task/Moss giants|Moss giant]]s
+|[[Brimhaven Dungeon]], [[Crandor]], west of [[Fishing Guild]], [[Moss Giant Island]], [[Wilderness]], [[Varrock Sewers]], [[Pirates' Cove]], [[Glarial's Tomb]], [[Catacombs of Kourend]], [[Iorwerth Dungeon]]
+|{{NA}}
+|{{NA}}
+|[[Melee]]
+|{{NA}}
+|{{NA}}
+|{{chatlp|Krystilia}} {{chatlp|Vannaka}}
+|-
+|80
+|[[Slayer task/Nechryael|Nechryael]]
+|[[Slayer Tower]], [[Catacombs of Kourend]], [[Iorwerth Dungeon]]
+|{{NA}}
+|[[Demon (attribute)|Demon]]
+|[[Melee]]
+|[[Nechryarch]]
+|[[Greater Nechryael]]
+|{{chatlp|Vannaka}} {{chatlp|Konar}} {{chatlp|Nieve}} {{chatlp|Duradel}}
+|-
+|1
+|[[Slayer task/Ogres|Ogre]]s
+|[[Gu'Tanoth]], west of [[Yanille]], south of [[Castle Wars]], south of [[Gu'Tanoth]], [[Toban]]'s Island, [[Chaos Druid Tower]] dungeon, [[Clock Tower Dungeon]], [[Witchaven Dungeon]], [[Underground Pass (dungeon)|Underground Pass]], [[Combat Training Camp]], [[God Wars Dungeon]]
+|{{NA}}
+|{{NA}}
+|[[Melee]]
+|{{NA}}
+|[[Ogre chieftain]], [[Enclave guard]], [[Ogress Shaman]], [[Ogress Warrior]]
+|{{chatlp|Vannaka}}
+|-
+|1
+|[[Otherworldly being]]s
+|[[Zanaris]]
+|{{NA}}
+|{{NA}}
+|[[Melee]]
+|{{NA}}
+|{{NA}}
+|{{chatlp|Vannaka}}
+|-
+|1
+|[[Slayer task/Pirate|Pirate]]s
+|[[Pirates' Hideout]], [[Chaos Temple (Wilderness)]]
+|{{NA}}
+|{{NA}}
+|[[Melee]]
+|{{NA}}
+|{{NA}}
+|{{chatlp|Krystilia}}
+|-
+|30
+|[[Slayer task/Pyrefiends|Pyrefiend]]s
+|[[Fremennik Slayer Dungeon]], [[Smoke Dungeon]], [[God Wars Dungeon]], [[Wilderness God Wars Dungeon]]
+|{{NA}}
+|[[Demon (attribute)|Demon]], [[Fiery (attribute)|Fiery]]
+|[[Magical melee]]
+|[[Flaming pyrelord]], [[Infernal pyrelord]]
+|[[Pyrelord]]
+|{{chatlp|Mazchna}} {{chatlp|Vannaka}}
+|-
+|1
+|[[Slayer task/Rats|Rat]]s
+|Throughout Gielinor
+|{{NA}}
+|[[Rat (attribute)|Rat]]
+|[[Melee]]
+|{{NA}}
+|[[Giant rat]], [[Dungeon rat]], [[Crypt rat]], [[Brine rat]], [[Hell-Rat Behemoth]], [[Scurrius]]
+|{{chatlp|Turael}} {{chatlp|Spria}}
+|-
+|1
+|[[Slayer task/Red dragons|Red dragon]]s{{efn|name=Points Unlock}}
+|[[Brimhaven Dungeon]], [[Catacombs of Kourend]] (brutal variant)
+|{{plinkp|Anti-dragon shield}} {{plinkp|Dragonfire shield}} {{plinkp|Antifire potion(4)}}
+|[[Draconic (attribute)|Draconic]], [[Fiery (attribute)|Fiery]]
+|[[Melee]], [[Dragonfire]]
+|{{NA}}
+|[[Baby red dragon]]s, [[Brutal red dragon]]s
+|{{chatlp|Konar}} {{chatlp|Nieve}} {{chatlp|Duradel}}
+|-
+|1
+|[[Revenant]]s
+|[[Revenant Caves]]
+|{{NA}}
+|[[Undead]]
+|[[Melee]], [[Ranged]], [[Magic]]
+|{{NA}}
+|{{NA}}
+|{{chatlp|Krystilia}}
+|-
+|20
+|[[Rockslug]]s
+|[[Fremennik Slayer Dungeon]], [[Lumbridge Swamp Caves]], [[Dorgesh-Kaan South Dungeon]]
+|{{plinkp|Bag of salt}} or {{plinkp|Brine sabre}}
+|{{NA}}
+|[[Melee]]
+|[[Giant rockslug]]
+|{{NA}}
+|{{chatlp|Mazchna}}
+|-
+|1
+|[[Rogue]]s
+|[[Rogues' Castle]], south-west of [[Mage Arena]]
+|{{NA}}
+|{{NA}}
+|[[Melee]]
+|{{NA}}
+|{{NA}}
+|{{chatlp|Krystilia}}
+|-
+|1
+|[[Slayer task/Scabarites|Scabarite]]s
+|Dungeon under [[Sophanem]], dungeon east of the [[Agility Pyramid]]
+|{{NA}}
+|[[Kalphite (attribute)|Kalphite]]
+|[[Melee]], [[Magic]], [[Ranged]]
+|{{NA}}
+|[[Locust rider]]s, [[Scarab mage]]s, [[Scarab swarm]]s, [[Small scarab]]s
+|{{chatlp|Nieve}}
+|-
+|1
+|[[Slayer task/Scorpions|Scorpion]]s
+|[[Al Kharid Mine]], [[Dwarven mines]], [[Ardougne Zoo]] Scorpion Pit, [[Stronghold of Security]], [[Varrock Sewers]], [[Wilderness]], above [[Karamja Volcano]]
+|{{NA}}
+|{{NA}}
+|[[Melee]]
+|{{NA}}
+|[[King Scorpion]], [[Poison Scorpion]], [[Pit Scorpion]], [[Scorpia]], [[Lobstrosity]]
+|{{chatlp|Krystilia}} {{chatlp|Turael}} {{chatlp|Spria}} {{chatlp|Mazchna}}
+|-
+|1
+|[[Slayer task/Sea snakes|Sea snake]]s
+|[[Miscellania and Etceteria Dungeon|Miscellania & Etceteria Dungeon]]
+|{{NA}}
+|{{NA}}
+|[[Melee]] (and [[Ranged]] for Giant Sea Snake)
+|{{NA}}
+|[[Sea Snake Hatchling]], [[Sea Snake Young]], [[Giant Sea Snake]]
+|{{chatlp|Vannaka}}
+|-
+|1
+|[[Slayer task/Shades|Shade]]s
+|[[Mort'ton]], [[Shade Catacombs]], [[Temple Trekking]], [[Catacombs of Kourend]]
+|{{NA}}
+|[[Shade (attribute)|Shade]], [[Undead (attribute)|Undead]]
+|[[Melee]]
+|{{NA}}
+|[[Loar Shade|Loar]], [[Phrin Shade|Phryn]], [[Riyl shade|Riyl]], [[Asyn shade|Asyn]] and [[Fiyr shade]]s Also ghosts count.
+|{{chatlp|Mazchna}} {{chatlp|Vannaka}}
+|-
+|1
+|[[Shadow warrior]]s
+|[[Legends' Guild]] basement
+|{{NA}}
+|{{NA}}
+|[[Melee]]
+|{{NA}}
+|{{NA}}
+|{{chatlp|Vannaka}} {{chatlp|Chaeldar}}
+|-
+|72
+|[[Skeletal Wyvern]]s
+|[[Asgarnian Ice Dungeon]]
+|{{plinkp|Elemental shield}} {{plinkp|Mind shield}} {{plinkp|Dragonfire shield}}
+|[[Draconic (attribute)|Draconic]]
+|[[Melee]], [[Ranged]], Icy breath
+|{{NA}}
+|{{NA}}
+|{{chatlp|Chaeldar}} {{chatlp|Konar}} {{chatlp|Nieve}} {{chatlp|Duradel}}
+|-
+|1
+|[[Slayer task/Skeletons|Skeleton]]s
+|[[Edgeville Dungeon]], [[Draynor Sewers]], [[Karamja Volcano]], [[Ogre Enclave]], [[Stronghold of Security]], [[Taverley Dungeon]], [[Temple of Ikov (dungeon)|Temple of Ikov]], [[Varrock Sewers]], [[Waterfall Dungeon]], [[Wilderness Agility Course]], [[Barrows]], [[Melzar's Maze]], [[Blighted Volcano]], [[Ape Atoll Dungeon]], [[Underground Pass (dungeon)|Underground Pass]]
+|{{NA}}
+|[[Undead (attribute)|Undead]]
+|[[Melee]]
+|{{NA}}
+|[[Vet'ion]], [[Calvar'ion]]
+|{{chatlp|Krystilia}} {{chatlp|Turael}} {{chatlp|Spria}} {{chatlp|Mazchna}}
+|-
+|93
+|[[Slayer task/Smoke devils|Smoke devil]]s
+|[[Smoke Devil Dungeon]]
+|{{plinkp|Facemask}} {{plinkp|Slayer helmet}}
+|{{NA}}
+|[[Magical ranged]]
+|[[Nuclear smoke devil]]
+|[[Thermonuclear smoke devil]], [[Nuclear smoke devil]]
+|{{chatlp|Konar}} {{chatlp|Nieve}} {{chatlp|Duradel}}
+|-
+|1
+|[[Sourhog]]s
+|[[Sourhog Cave]]
+|{{plinkp|Reinforced goggles}} {{plinkp|Slayer helmet}}
+|{{NA}}
+|[[Melee]], [[Ranged]]
+|{{NA}}
+|{{NA}}
+|{{chatlp|Spria}}
+|-
+|1
+|[[Slayer task/Spiders|Spider]]s
+|[[Melzar's Maze]], [[Sorceress]]'s house, [[Lumbridge Castle]] basement, behind Lumbridge Castle, [[Stronghold of Security]], [[Ape Atoll]] temple, [[Ogre Enclave]], [[Wilderness]], [[Karamja]], [[Underground Pass (dungeon)|Underground Pass]], [[Morytania Spider Cave]]
+|{{NA}}
+|{{NA}}
+|[[Melee]]
+|{{NA}}
+|[[Giant spider]], [[Shadow spider]], [[Jungle spider]], [[Deadly red spider]], [[Poison spider]], [[Blessed spider]], [[Kalrag]], [[Crypt spider]], [[Temple Spider]], [[Sarachnis]], [[Spindel]],  [[Venenatis]], [[Araxyte]], [[Araxxor]]
+|{{chatlp|Krystilia}} {{chatlp|Turael}} {{chatlp|Spria}}
+|-
+|1
+|[[Slayer task/Spiritual creatures|Spiritual creature]]s
+|[[God Wars Dungeon]], [[Wilderness God Wars Dungeon]]
+|{{NA}}
+|{{NA}}
+|Varies with target
+|{{NA}}
+|{{NA}}
+|{{chatlp|Krystilia}} {{chatlp|Vannaka}} {{chatlp|Chaeldar}} {{chatlp|Nieve}} {{chatlp|Duradel}}
+|-
+|1
+|[[Slayer task/Suqah|Suqah]]s
+|[[Lunar Isle]]
+|{{NA}}
+|{{NA}}
+|[[Melee]], [[Magic]]
+|{{NA}}
+|{{NA}}
+|{{chatlp|Nieve}} {{chatlp|Duradel}}
+|-
+|40
+|[[Terror dog]]s
+|[[Tarn's Lair]]
+|{{NA}}
+|{{NA}}
+|[[Melee]]
+|{{NA}}
+|{{NA}}
+|{{chatlp|Vannaka}}
+|-
+|1
+|[[Slayer task/Trolls|Troll]]s
+|<!--All troll locations listed, as there is no monster called "Troll"-->[[Trollheim]], tunnel outside of [[Keldagrim]], [[Death Plateau (location)|Death Plateau]] ([[Mountain troll]]), icy islands north of [[Neitiznot]] and [[Jatizso]], [[Ice Path]] north of [[Trollheim]] ([[Ice troll]]s)
+|{{NA}}
+|{{NA}}
+|[[Melee]], [[Ranged]]
+|{{NA}}
+|[[Mountain troll]], [[Ice troll grunt]], [[Ice troll runt|Runt]], [[Ice troll male|Male]] and [[Ice troll female|Female]], [[Ice troll]], [[River troll]]
+|{{chatlp|Vannaka}} {{chatlp|Chaeldar}} {{chatlp|Konar}} {{chatlp|Nieve}} {{chatlp|Duradel}}
+|-
+|55
+|[[Slayer task/Turoth|Turoth]]
+|[[Fremennik Slayer Dungeon]]
+|{{plinkp|Leaf-bladed spear}} {{plinkp|Magic Dart}} {{plinkp|Broad arrows}} {{plinkp|Broad bolts}}
+|[[Leafy (attribute)|Leafy]]
+|[[Melee]]
+|[[Spiked Turoth]]
+|{{NA}}
+|{{chatlp|Vannaka}} {{chatlp|Chaeldar}} {{chatlp|Konar}} {{chatlp|Nieve}}
+|-
+|1
+|[[Slayer task/TzHaar|TzHaar]]{{efn|name=Points Unlock|Task must be unlocked with [[Slayer reward point]]s to be assigned.}}
+|[[Mor Ul Rek]]
+|{{NA}}
+|{{NA}}
+|[[Melee]], [[Ranged]], [[Magic]]
+|{{NA}}
+|[[TzTok-Jad]], [[TzKal-Zuk]]
+|{{chatlp|Chaeldar}} {{chatlp|Nieve}} {{chatlp|Duradel}}
+|-
+|1
+|[[Slayer task/Vampyres|Vampyre]]s{{efn|name=Points Unlock 3|Task must be unlocked with [[Slayer reward point]]s to be assigned by Chaeldar, Konar, Duradel and Nieve.}}
+|[[God Wars Dungeon]], [[Wilderness God Wars Dungeon]], [[Haunted Woods]], near [[Abandoned Mine]], [[Meyerditch]], [[Darkmeyer]], [[Vampyrium]]
+|{{plinkp|Silverlight}} or {{plinkp|Efaritay's aid}}{{efn|Silver weaponry or Efaritay's aid is required to harm [[vampyre (attribute)#Tier 2 Vampyres|tier 2 vampyres]].}}<br/>{{plinkp|Ivandis flail}} {{plinkp|Blisterwood flail}}{{plinkp|Hallowed flail}}{{plinkp|Sunspear}}{{efn|An ivandis flail, blisterwood flail, hallowed flail or sunspear is required to harm [[vampyre (attribute)#Tier 3 Vampyres|tier 3 vampyres]].}}
+|[[Vampyre (attribute)|Vampyre]]
+|[[Melee]]
+|{{NA}}
+|[[Vyrewatch]], [[Vyrewatch Sentinel]], [[Venator]]
+|{{Chatlp|Mazchna}} {{Chatlp|Vannaka}} {{Chatlp|Chaeldar}} {{Chatlp|Konar quo Maten}} {{Chatlp|Nieve}} {{Chatlp|Duradel}}
+|-
+|35
+|[[Slayer task/Wall beast|Wall Beasts]]
+|[[Lumbridge Swamp Caves]]
+|{{plinkp|Spiny helmet}} {{plinkp|Slayer helmet}}
+|{{NA}}
+|[[Melee]]
+|{{NA}}
+|{{NA}}
+|{{chatlp|Mazchna}}
+|-
+|56
+|[[Slayer task/Warped creature|Warped creatures]]{{efn|name=Points Unlock}}
+|[[Poison Waste Dungeon]]
+|{{plinkp|Crystal chime}} {{plinkp|Earmuffs}} {{plinkp|Slayer helmet}}
+|{{NA}}
+|[[Melee]], [[Ranged]]
+|[[Mutated Terrorbird]], [[Mutated Tortoise]]
+|{{NA}}
+|{{chatlp|Chaeldar}} {{chatlp|Konar}} {{chatlp|Nieve}} {{chatlp|Duradel}}
+|-
+|1
+|[[Slayer task/Waterfiends|Waterfiend]]s
+|[[Ancient Cavern]], [[Kraken Cove]], [[Iorwerth Dungeon]]
+|{{NA}}
+|[[Demon (attribute)|Demon]]
+|[[Magic]], [[Magical ranged]]
+|{{NA}}
+|{{NA}}
+|{{chatlp|Konar}} {{chatlp|Duradel}}
+|-
+|1
+|[[Werewolf|Werewolves]]
+|[[Canifis]], [[God Wars Dungeon]], [[Wilderness God Wars Dungeon]]
+|{{NA}}
+|{{NA}}
+|[[Melee]]
+|{{NA}}
+|{{NA}}
+|{{chatlp|Vannaka}}
+|-
+|1
+|[[Slayer task/Wolves|Wolves]]
+|[[Stronghold of Security]], [[White Wolf Mountain]], [[Feldip Hills]]
+|{{NA}}
+|{{NA}}
+|[[Melee]]
+|{{NA}}
+|[[Big Wolf]], [[Dire wolf]], [[Jungle wolf]], [[Desert Wolf]], [[Ice Wolf]]
+|{{chatlp|Turael}} {{chatlp|Spria}} {{chatlp|Mazchna}}
+|-
+|62
+|[[Slayer task/Wyrms|Wyrm]]s
+|[[Karuulm Slayer Dungeon]], [[Neypotzli]], [[Charred Island Dungeon]]
+| style="white-space:nowrap;" | {{plinkp|Boots of stone}} {{plinkp| Boots of brimstone}} {{plinkp|Granite boots}} or {{SCP|Diary}}{{efn|name=Elite Kourend|Boots of stone and its derivatives are not required with completion of the [[elite Kourend & Kebos Diary]].}}
+|[[Draconic (attribute)|Draconic]]
+|[[Melee]], [[Magical ranged]]
+|[[Shadow Wyrm]], [[Magma strykewyrm]]
+|[[Wyrmling]], [[Lava Strykewyrm]]
+|{{chatlp|Chaeldar}} {{chatlp|Konar}} {{chatlp|Nieve}} {{chatlp|Duradel}}
+|-
+|1
+|[[Slayer task/Zombies|Zombie]]s
+|[[Tree Gnome Village (location)|Tree Gnome Village]] dungeon, [[Entrana Dungeon]], [[Edgeville Dungeon]], [[Graveyard of Shadows]], [[Stronghold of Security]], [[Varrock Sewers]], [[Wizards' Guild]] basement, [[Draynor Sewers]], [[Lair of Tarn Razorlor (dungeon)|Lair of Tarn Razorlor]]
+|{{NA}}
+|[[Undead (attribute)|Undead]]
+|[[Melee]]
+|{{NA}}
+|Any [[zombie]]-class except [[Zogre]]s and [[Zombie monkey]]s
+|{{chatlp|Krystilia}} {{chatlp|Turael}} {{chatlp|Spria}} {{chatlp|Mazchna}}
+|-
+|57
+|[[Slayer task/Zygomites|Zygomite]]s
+|[[Fossil Island]], [[Zanaris]]
+|{{plinkp|Fungicide spray}} {{plinkp|Fungicide}}
+|{{NA}}
+|[[Magical melee]], [[Magical ranged]]
+|{{NA}}
+|[[Ancient Zygomite]]
+|{{chatlp|Chaeldar}} {{chatlp|Konar}} {{chatlp|Nieve}} {{chatlp|Duradel}}
+|}
+{{notelist}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 24 March 2016
+|update = White & Black Graceful
+|poll = Old School Content Poll 40: Vanilla LootShare & QoL
+|change = It is now possible to unlock the chance to receive a Lizardmen slayer task from Duradel, Nieve and Chaeldar. Unlocking this task costs 75 Slayer points.
+}}
+{{Subject changes
+|date = 10 September 2015
+|update = Slayer Assignment Rework
+|change = 
+*Gargoyles, nechryaels, abyssal demons, spiritual mages, spiritual rangers and spiritual warriors can now be assigned by Vannaka.
+*Chaeldar will now assign between 110 and 170 spirit creatures and aviansie.
+*Removed a number of terrible assignments from Duradel.
+*Duradel will now assign between 130 and 200 nechryaels, spiritual mages and spiritual rangers.
+*Nieve can now assign between 10 and 20 black dragons.
+*Nieve can now assign dark beasts.
+}}
+{{Subject changes
+|date = 3 September 2015
+|update = Barrows Features & Saradomin's Light
+|change = Players who click out of the dialogue by accident when being offered a Jad slayer task now have 1 minute where they can talk to the master and be re-offered this choice.
+}}
+{{Subject changes
+|date = 16 April 2015
+|update = Clan Wars Game Modes & More
+|change = Vultures now count toward a birds slayer task.
+}}
+{{Subject changes
+|date = 5 March 2015
+|update = Achievement Diaries
+|poll = Old School Achievement Diary Rewards Poll
+|change = You now receive 10% more [[Slayer]] [[experience]] when killing a creature on task in the [[Slayer Tower]] if you have completed the [[Morytania Elite Diary]].
+}}
+{{Subject changes footer}}
+[[Category:Slayer]]
+[[Category:Slayer task| ]]

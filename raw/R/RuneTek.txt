@@ -1,0 +1,60 @@
+{{External|rs}}
+'''RuneTek''' is the game engine used for ''Old School RuneScape'', which currently uses version 3 of RuneTek. The previous iteration, RuneTek 2, was used in ''RuneScape Classic''. RuneTek 4 was the engine that was used after the HD update on what is now ''RuneScape 3'', while the current version of that game uses RuneTek 7.
+
+=== Z-buffer ===
+With the addition of the [[Sailing]] skill, RuneScape's graphics rendering introduced a process known as ''z-buffering''.
+
+Previously, the game used a system of ''priority'' to determine which objects should be rendered on top. Because of this, the exact location of an object on in-game planes was less important than its priority. With z-buffering, the game now began to check the distance of each ''pixel'' on the screen from the game's camera, helping speed up rendering by having a dedicated cache to store colour values for the closest pixels to the camera. This change was essential for the release of Sailing, but because of the way objects were previously placed in 3D space, the z-buffer caused many new graphical glitches of its own.
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 18 February 2016
+|update = Dragon Claws & 3rd Birthday
+|change = The poly limit has been increased.
+}}
+{{Subject changes
+|date = 10 September 2015
+|update = Slayer Assignment Rework
+|poll = 
+|change = Resolved an engine issue causing players to turn invisible.
+}}
+{{Subject changes
+|date = 27 August 2015
+|update = Cerberus - The Hellhound Boss
+|poll = 
+|change = A number of fixes have been made to the engine that should resolve a majority of the issues introduced with the update last week.
+}}
+{{Subject changes
+|date = 12 February 2015
+|update = New Engine Feature & Tweaks
+|change = Implemented a new engine feature to be used in future updates; made some tweaks to help resolve some uncommon technical issues. 
+}}
+{{Subject changes
+|date = 20 February 2014
+|update = Happy Birthday!
+|change = 
+*The combat stance system has been overhauled to make players less likely to get put in a Defensive stance unexpectedly when switching weapons or autocasting spells.
+*The game engine team has been making adjustments following last week's rewrite of mouse-clicking. So far they've fixed the bug it introduced whereby the left-click 'Deposit' option on bank deposit boxes didn't work.
+}}
+{{Subject changes
+|date = 13 February 2014
+|update = Valentine's Day
+|change = The game's click-interpretation system has been rewritten to try and improve its behaviour when clicking multiple items rapidly.
+}}
+{{Subject changes
+|date = 17 December 2013
+|update = Christmas Holiday Event
+|poll = Old School feature poll 2 – April 2013
+|change = Routefinding calculations are now performed on the server, not the client. This especially improves the navigation for players trying to use melee against large monsters, as well as resolving numerous other navigation-related race conditions.
+}}
+{{Subject changes
+|date = 17 December 2013
+|update = Christmas Holiday Event
+|change = The game client is now more responsive for players trying to equip lots of items quickly.
+}}
+{{Subject changes footer}}
+
+{{Stub}}
+
+{{Mechanics}}

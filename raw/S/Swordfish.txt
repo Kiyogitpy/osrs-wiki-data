@@ -1,0 +1,72 @@
+{{External|rs|rsc}}
+{{Otheruses|cooked swordfish|the raw form|Raw swordfish}}
+{{Infobox Item
+|name = Swordfish
+|image = [[File:Swordfish.png]]
+|release = [[11 June]] [[2001]]
+|update = New fishing skill and more cooking
+|members = No
+|quest = No
+|tradeable = Yes
+|equipable = No
+|stackable = No
+|noteable = Yes
+|edible = Yes
+|options = Eat, Drop
+|examine = I'd better be careful eating this!
+|value = 80
+|weight = 0.450
+|exchange = Yes
+|id = 373
+}}
+[[File:Swordfish detail.png|left|180px]]
+'''Swordfish''' is a type of [[fish]] that restores 14 [[Hitpoints]] when eaten. It can be obtained by cooking [[raw swordfish]] on a [[fire]] or [[cooking range]], requiring level 45 [[Cooking]] and granting 140 [[experience]] when successful. When cooking there is a chance to fail, resulting in a [[burnt swordfish]]. The [[burn rate]] decreases as the player's Cooking level increases, and it will stop burning entirely at Cooking level 80 on ranges and level 86 on fires.
+
+Swordfish are one of the fish required by [[Caleb]] during the quest [[Family Crest]].
+
+When eaten, the message {{Mes|You eat the swordfish.}} is displayed. 
+
+Swordfish are the best single-serving food in free-to-play worlds with 2 more hitpoints than [[Lobster|lobsters]]. It is the fastest way to gain health in free-to-play worlds if eaten with an [[anchovy pizza]] in one [[tick]].
+
+==Creation==
+{{Recipe
+|skill1 = Cooking
+|skill1lvl = 45
+|skill1boostable = Yes
+|skill1exp = 140
+|members = No
+|ticks = 4
+|facilities = Cooking range
+|mat1 = Raw swordfish
+|output1 = Swordfish
+}}
+
+===Cooking chance===
+{{Skilling success chart|label=Swordfish cooking chance|showbefore=no
+|label1=Fire|low1=18|high1=292|req1=45|color1=orange|image1=Firemaking icon.png
+|label2=Range or cooking gauntlets|low2=30|high2=310|req2=45|color2=saddlebrown|image2=Cooking range icon.png
+|label3=Hosidius +5%|low3=42|high3=322|req3=45|color3=red|image3=Cooking range icon.png<!-- Cooking gauntlets have no effect at the Hosidius kitchen. -->
+|label4=Hosidius +10%|low4=55|high4=335|req4=79|color4=blue|image4=Cooking range icon.png
+}}
+
+==Item sources==
+{{Drop sources|Swordfish}}
+
+===Shop locations===
+{{Store locations list|Swordfish}}
+
+==Treasure Trails==
+*{{SherlockChallenge|Cooking a swordfish|elite}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 20 September 2018
+|update = Deadman Experience Cap Increase and Quality of Life Changes
+|poll =
+|change = The [[value]] was changed from 200 to 80 so that it would appear below more valuable items when on the ground.
+}}
+{{Subject changes footer}}
+
+{{Fish}}
+[[Category:Food]]

@@ -1,0 +1,120 @@
+{{Infobox Scenery
+|version1 = Before fishing
+|version2 = While fishing
+|name = Fishing spot
+|image = [[File:Fishing spot new.webp|300px]]
+|release = [[20 March]] [[2024]]
+|update = Varlamore: Part One
+|members = Yes
+|quest = No
+|location = Varies
+|options1 = Fish
+|options2 = Exit
+|examine = The key is to not cast a shadow on the water.
+|map = No
+|id1 = hist51368,62194
+|id2 = hist51369,62195
+}}
+River '''fishing spots''' can be found in the [[Streambound Cavern]] in [[Neypotzli]] and in [[Vampyrium]], and can be fished at for [[raw bream]] and [[leechfin]]s respectively. River fishing spots require aligning your net in the stream with where the fish are coming from to catch the most fish.
+
+Bream will always be caught if they swim into your net, whereas leechfin have a chance of slipping past the net.
+
+After 30 seconds of fishing without the player clicking on the fishing spot, you will time out and need to click again on the fishing spot.
+
+==Locations==
+{{ObjectTableHead}}
+{{ObjectLocLine
+|name = Fishing spot (Streambound Cavern)
+|location = [[Neypotzli]]
+|leagueRegion = Varlamore
+|members = Yes
+|mapID = 45
+|plane = 0
+|x:1501,y:9698
+|x:1521,y:9689
+|mtype=pin
+}}
+{{ObjectLocLine
+|name = Fishing spot (Leechfin)
+|location = [[Vampyrium]]
+|leagueRegion = 
+|members = Yes
+|mapID = -1
+|plane = 0
+|x:2710,y:7819
+|x:2721,y:7825
+|mtype=pin
+}}
+{{ObjectTableBottom}}
+
+==Bream==
+===Fishing info===
+{{Fishing info
+|name = Fishing spot
+|level = 20
+|xp = 20
+|tool = {{plink|Big fishing net}}
+|bait = No
+|dropversion = Bream
+}}
+
+===Main drops===
+{{DropsTableHead|dropversion = Bream}}
+{{DropsLineSkill|name=Raw bream|quantity=1-2|rarity=Always|skill=Fishing|level=20|gemw=no}}
+{{DropsTableBottom}}
+
+==Leechfin==
+A successful catch produces 33.2 Fishing XP and a [[leechfin]]. A failure gives 3 Fishing XP with the message {{mes|The fish slips past your net!}}
+
+{{Fishing info
+|version1 = Success
+|version2 = Failure
+|name = Fishing spot
+|level = 78
+|xp1 = 33.2
+|xp2 = 3.0
+|tool = {{plink|Big fishing net}}
+|bait = No
+|dropversion1 = Leechfin
+}}
+
+{{DropLogProject|kills=804244|success=yes}}
+
+{{Skilling success chart|label=Leechfin fishing chance|showbefore=no
+|label1=Leechfin|low1=30|high1=220|req1=78|color1=steelblue|image1=Leechfin.png
+}}
+
+===Main drops===
+{{DropsTableHead|dropversion=Leechfin}}
+{{DropsLineSkill|name=Leechfin|quantity=1|rarity=Always|skill=Fishing|level=78|gemw=no}}
+{{DropsTableBottom}}
+
+===Tertiary===
+{{DropsTableHead|dropversion=Leechfin}}
+{{DropsLineSkill|name=Heron|quantity=1|rarity=1/1845877|altrarity=1/1845352|altraritydash=yes|raritynotes=<ref group=d>The drop rate increases with Fishing level; see the [[pet calculator]] for more details.</ref>}}
+{{DropsTableBottom}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 8 July 2026
+|update = The Blood Moon Rises Tweaks & Fixes
+|change = 
+* [[Fishing]] experience given for every leechfin caught has been increased from 31.5 to 33.2.
+* Fishing experience given is now affected by the [[Angler's outfit]].
+* [[Cooking]] experience given for cutting leechfin into [[blood sac]]s has been increased from 2 to 20.
+* The chance of receiving a blood sac from cutting leechfin has been increased by 20%.
+}}
+{{Subject changes
+|date = 30 June 2026
+|update = The Blood Moon Rises - Out Today!
+|change = The behavior of river fishing spots was updated.
+}}
+{{Subject changes
+|date = 3 April 2024
+|update = Varlamore Tweaks & Drop Rates
+|change = Whilst fishing, aligning the net with the stream now guarantees one raw bream, with two being received if the player passes the [[skilling success rate|skilling success roll]].
+}}
+{{Subject changes footer}}
+
+{{Fishing spots}}

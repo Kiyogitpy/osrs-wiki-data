@@ -1,0 +1,192 @@
+{{Infobox Item
+|defver = 2
+|version1 = 1 dose
+|version2 = 2 dose
+|name1 = Sunlight moth mix (1)
+|name2 = Sunlight moth mix (2)
+|image1 = [[File:Sunlight moth mix (1).png]]
+|image2 = [[File:Sunlight moth mix (2).png]]
+|release = [[20 March]] [[2024]]
+|update = Varlamore: Part One
+|members = Yes
+|quest = No
+|tradeable = Yes
+|equipable = No
+|stackable = No
+|noteable = Yes
+|options = Drink, Empty, Drop
+|examine = There's a sunlight moth in here.
+|value = 30
+|weight = 0.020
+|exchange = Yes
+|id1 = 29210
+|id2 = 29192
+}}
+{{Synced switch
+|version1 = [[File:Sunlight moth mix (1) detail.png|100px|left]]
+|version2 = [[File:Sunlight moth mix (2) detail.png|100px|left]]
+}}
+A '''sunlight moth mix''' is a type of [[hunter's mix]] that players can drink to restore 6 + 20% of their reduced stats, as well as 8 [[Hitpoints]], but '''not''' including [[Prayer]]. If consumed in a [[multicombat area]], up to three players who are standing within two tiles of the drinker will receive the same effect, provided that they have [[Accept Aid]] toggled on. This effectively works as a cheaper [[Restore potion|restore]] potion, without requiring either [[Herblore]] levels or ingredients.
+
+They are made by using a jarred [[Sunlight moth (item)|sunlight moth]] with certain meats acquired from [[hunter creatures]]; doing so requires a [[pestle and mortar]], and does not appear to have any skill requirements associated to mix them.
+
+Similar to [[Guthix rest]], sunlight moth mix effectively functions as a potion, meaning players can use them to heal during combat without delaying their attacks. This makes them particularly useful for healing when attempting to kill bosses as quickly as possible for certain [[Combat Achievements|combat achievements]], especially when intentionally taking damage with [[vengeance]] and [[Ring of recoil|rings of recoil]].
+
+==Creation==
+<tabber>
+Wild kebbit =
+{{Recipe
+|skill1 = 
+|skill1lvl = 
+|skill1boostable =
+|skill1exp = 0
+|members = Yes
+|ticks = 3
+|tools = Pestle and mortar
+|mat1 = Sunlight moth (item)
+|mat2 = Raw wild kebbit 
+|output1 = Sunlight moth mix (2)
+|output1subtxt = Wild kebbit
+}}
+|-|
+Larupia =
+{{Recipe
+|skill1 = 
+|skill1lvl = 
+|skill1boostable =
+|skill1exp = 0
+|members = Yes
+|ticks = 3
+|tools = Pestle and mortar
+|mat1 = Sunlight moth (item)
+|mat2 = Raw larupia 
+|output1 = Sunlight moth mix (2)
+|output1subtxt = Larupia
+}}
+|-|
+Barb-tailed kebbit =
+{{Recipe
+|skill1 = 
+|skill1lvl = 
+|skill1boostable =
+|skill1exp = 0
+|members = Yes
+|ticks = 3
+|tools = Pestle and mortar
+|mat1 = Sunlight moth (item)
+|mat2 = Raw barb-tailed kebbit 
+|output1 = Sunlight moth mix (2)
+|output1subtxt = Barb-tailed kebbit
+}}
+|-|
+Graahk =
+{{Recipe
+|skill1 = 
+|skill1lvl = 
+|skill1boostable =
+|skill1exp = 0
+|members = Yes
+|ticks = 3
+|tools = Pestle and mortar
+|mat1 = Sunlight moth (item)
+|mat2 = Raw graahk
+|output1 = Sunlight moth mix (2)
+|output1subtxt = Graahk
+}}
+|-|
+Kyatt =
+{{Recipe
+|skill1 = 
+|skill1lvl = 
+|skill1boostable =
+|skill1exp = 0
+|members = Yes
+|ticks = 3
+|tools = Pestle and mortar
+|mat1 = Sunlight moth (item)
+|mat2 = Raw kyatt
+|output1 = Sunlight moth mix (2)
+|output1subtxt = Kyatt
+}}
+|-|
+Pyre fox =
+{{Recipe
+|skill1 = 
+|skill1lvl = 
+|skill1boostable =
+|skill1exp = 0
+|members = Yes
+|ticks = 3
+|tools = Pestle and mortar
+|mat1 = Sunlight moth (item)
+|mat2 = Raw pyre fox
+|output1 = Sunlight moth mix (2)
+|output1subtxt = Pyre fox
+}}
+|-|
+Sunlight antelope =
+{{Recipe
+|skill1 = 
+|skill1lvl = 
+|skill1boostable =
+|skill1exp = 0
+|members = Yes
+|ticks = 3
+|tools = Pestle and mortar
+|mat1 = Sunlight moth (item)
+|mat2 = Raw sunlight antelope
+|output1 = Sunlight moth mix (2)
+|output1subtxt = Sunlight antelope
+}}
+|-|
+Dashing kebbit =
+{{Recipe
+|skill1 = 
+|skill1lvl = 
+|skill1boostable =
+|skill1exp = 0
+|members = Yes
+|ticks = 3
+|tools = Pestle and mortar
+|mat1 = Sunlight moth (item)
+|mat2 = Raw dashing kebbit 
+|output1 = Sunlight moth mix (2)
+|output1subtxt = Dashing kebbit
+}}
+|-|
+Moonlight antelope =
+{{Recipe
+|skill1 = 
+|skill1lvl = 
+|skill1boostable =
+|skill1exp = 0
+|members = Yes
+|ticks = 3
+|tools = Pestle and mortar
+|mat1 = Sunlight moth (item)
+|mat2 = Raw moonlight antelope
+|output1 = Sunlight moth mix (2)
+|output1subtxt = Moonlight antelope
+}}
+|-|
+</tabber>
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 7 January 2026
+|update = QoL Tweaks & Fixes
+|change = The sunlight moth mix will no longer heal the player if they have zero [[hitpoints]].
+}}
+{{Subject changes
+|date = 3 April 2024
+|update = Varlamore Tweaks & Drop Rates
+|change = [[Group Ironmen]] can now correctly share hunter mixes and butterflies with their group.
+}}
+{{Subject changes footer}}
+
+==Trivia==
+*This mix shares the same inventory sprite as the [[sapphire glacialis mix]] and the [[moonlight moth mix]], despite the sunlight moth being yellow both in nature and inside the jar (before making the mix). 
+
+{{Jars}}
+[[Category:Potions]]

@@ -1,0 +1,165 @@
+{{Mmgtable
+|Activity = Killing [[Zulrah]]
+|Image = [[File:Fighting Zulrah.png|300px]]
+|Skill =
+* {{SCP|Defence|70+}} recommended
+* {{SCP|Ranged|80+}}, {{SCP|Magic}} (only magic 85+), {{SCP|Hitpoints}} recommended
+* {{SCP|Prayer|45+}} recommended
+|Item =
+* [[Armour/Magic armour|Magic]] and [[Ranged armour]] ([[Black d'hide armour|Black d'hide]]/[[Armadyl armour]], [[Mystic robes|Mystic]]/[[Ahrim the Blighted's equipment|Ahrim's robes]] or [[Void Knight equipment|Void]] with [[Void ranger helm|ranged]] and [[Void mage helm|mage helm]] recommended)
+* [[Ranged weapon]] ([[Toxic blowpipe]], [[Karil's crossbow]] or [[Magic shortbow (i)]] recommended) and projectiles
+* [[Magic weapon]] ([[Trident of the swamp]] recommended or [[Trident of the seas|Seas]]) and casting [[runes]]
+* Some food ([[monkfish]] or [[shark]] recommended)
+* Combo food ([[Karambwan]] or [[Chocolate bomb]] highly recommended)
+* 1 [[Extended anti-venom+]]
+* 1 [[Divine ranging potion]]
+* 1 [[Prayer potion]]
+* 1 [[Forgotten brew]] or [[Imbued heart]] (optional)
+* 1-2 [[Ring of recoil]]s or [[Ring of suffering (ri)]]
+* 1 [[Ring of dueling]] for [[Clan Wars]] teleport or [[Teleport to House]] tablets (with access to an ornate pool) (optional)
+* Runes for [[Vengeance]] spell (recommended)
+|Quest = Started [[Regicide]]
+|Intensity = High
+|Other = [[Fairy ring]] code {{Fairycode|BJS}} for access to [[Zul-Andra]] without using [[Zul-andra teleport]]s (requires {{SCP|Agility|76}} and '''completion''' of [[Regicide]] - boostable from level 71 with [[Summer pie]])
+|Experience1 = Combat
+|Experience1num = 2000
+|Experience2 = Hitpoints
+|Experience2num = 666.7
+|isperkill = y
+|kph = 20
+|Input1 = Zul-andra teleport
+|Input1num = 0.5
+|Input2 = Prayer potion(4)
+|Input2num = 0.5
+|Input3 = Divine ranging potion(4)
+|Input3num = 3/20
+|Input4 = Extended anti-venom+(4)
+|Input4num = 2.5/20
+|Input5 = Ring of recoil
+|Input5num = 0.5
+|Input6 = {{Cheap food}}
+|Input6num = 3
+|Input7 = Amethyst dart
+|Input7num = 6.5
+|Input8 = Zulrah's scales
+|Input8num = 87/20
+|Input9 = Trident of the swamp
+|Input9num = 26
+|Input9value = {{GEP|Zulrah's scales|1}} + {{GEP|Death rune|1}} + {{GEP|Chaos rune|1}} + {{GEP|Fire rune|5}}
+|Input10 = Magic potion(4)
+|Input10num = 3/20
+|Output1 = Zulrah's scales
+|Output1num = {{#expr:((199.5*(1) <!-- 100% drop-->)+2*(500*(5/249)<!-- drop table -->))}}
+|Output2 = Tanzanite fang
+|Output2num = {{#expr:1*(2/1024)}}
+|Output3 = Magic fang
+|Output3num = {{#expr:1*(2/1024)}}
+|Output4 = Serpentine visage
+|Output4num = {{#expr:1*(2/1024)}}
+|Output5 = Uncut onyx
+|Output5num = {{#expr:1*(2/1024)}}
+|Output6 = Dragon med helm
+|Output6num = {{#expr:2*(2/249)}}
+|Output7 = Dragon halberd
+|Output7num = {{#expr:1*2*(2/249)}}
+|Output8 = Law rune
+|Output8num = {{#expr:200*2*(12/249)}}
+|Output9 = Death rune
+|Output9num = {{#expr:250*2*(12/249)}}
+|Output10 = Chaos rune
+|Output10num = {{#expr:400*2*(12/249)}}
+|Output11 = Pure essence
+|Output11num = {{#expr:1500*2*(10/249)}}
+|Output12 = Toadflax
+|Output12num = {{#expr:25*2*(2/249)}}
+|Output13 = Snapdragon
+|Output13num = {{#expr:10*2*(2/249)}}
+|Output14 = Dwarf weed
+|Output14num = {{#expr:30*2*(2/249)}}
+|Output15 = Torstol
+|Output15num = {{#expr:10*2*(2/249)}}
+|Output16 = Flax
+|Output16num = {{#expr:1000*2*(10/249)}}
+|Output17 = Snakeskin
+|Output17num = {{#expr:35*2*(11/249)}}
+|Output18 = Dragonstone bolt tips
+|Output18num = {{#expr:12*2*(8/249)}}
+|Output19 = Yew logs
+|Output19num = {{#expr:35*2*(10/249)}}
+|Output20 = Coal
+|Output20num = {{#expr:200*2*(8/249)}}
+|Output21 = Runite ore
+|Output21num = {{#expr:2*2*(11/249)}}
+|Output22 = Magic seed
+|Output22num = {{#expr:1*2*(4/249)}}
+|Output23 = Calquat tree seed
+|Output23num = {{#expr:2*2*(6/249)}}
+|Output24 = Papaya tree seed
+|Output24num = {{#expr:3*2*(6/249)}}
+|Output25 = Palm tree seed
+|Output25num = {{#expr:1*2*(6/249)}}
+|Output26 = Toadflax seed
+|Output26num = {{#expr:2*2*(2/249)}}
+|Output27 = Snapdragon seed
+|Output27num = {{#expr:1*2*(2/249)}}
+|Output28 = Dwarf weed seed
+|Output28num = {{#expr:2*2*(2/249)}}
+|Output29 = Torstol seed
+|Output29num = {{#expr:1*2*(2/249)}}
+|Output30 = Spirit seed
+|Output30num = {{#expr:1*1*(1/249)}}
+|Output30value = {{SeedPackValue|5|spiritseed=Yes|hespori=No}}
+|Output31 = Zul-andra teleport
+|Output31num = {{#expr:4*2*(15/249)}}
+|Output32 = Dragon bones
+|Output32num = {{#expr:12*2*(8/249)}}
+|Output33 = Coconut
+|Output33num = {{#expr:20*2*(6/249)}}
+|Output34 = Swamp tar
+|Output34num = {{#expr:1000*2*(5/249)}}
+|Output35 = Grapes
+|Output35num = {{#expr:250*2*(6/249)}}
+|Output36 = Battlestaff
+|Output36num = {{#expr:10*2*(10/249)}}
+|Output37 = Antidote++(4)
+|Output37num = {{#expr:10*2*(9/249)}}
+|Output38 = Raw shark
+|Output38num = {{#expr:35*2*(4.5/249)}}
+|Output39 = Shark lure
+|Output39num = {{#expr:70*2*(4.5/249)}}
+|Output40 = Manta ray
+|Output40num = {{#expr:35*2*(3/249)}}
+|Output41 = Mahogany logs
+|Output41num = {{#expr:50*2*(8/249)}}
+|Output42 = Adamantite bar
+|Output42num = {{#expr:20*2*(8/249)}}
+|Output43 = Jar of swamp
+|Output43num = {{#expr:1*(1/3000)}}
+|Output44 = Rare drop table
+|Output44num = {{#expr:1*(10/249)}}
+|Output44value = {{RDTValue}}
+|Location = [[Zul-Andra]]
+|Category = Combat/High
+|Members = Yes
+|Details = 
+'''The profit rate assumes {{#var:kph}} kills per hour. Your actual profits may be higher or lower depending on your speed and luck.'''
+
+<!-- vardefine --><!--
+-->
+{{#vardefine:valueonekill|{{Average drop value|Zulrah|raw=y}}}}<!--
+-->
+
+[[Zulrah]] is a high level [[boss]] that requires relatively high [[combat]] stats and equipment to kill. Zulrah is commonly killed for its profitability due to its consistent drops averaging about {{Coins|floor({{#var:valueonekill}})}} per kill. At higher levels, it is possible to maintain 24 kills per hour with high concentration or using a [[Twisted bow]] as the primary weapon, at an average of two minutes per kill and approximately 30 seconds of banking, which in turn, increases gp per hour to about {{Coins|floor(24*{{#var:valueonekill}})}} (not including cost of supplies). With maximum stats and gear, upwards of 35 kills per hour can be achieved, resulting in {{Coins|floor(35*{{#var:valueonekill}})}} gp per hour before supplies.
+
+Typical gear includes the use of [[Void Knight equipment]] especially when ranging. [[Ahrim the Blighted's equipment|Ahrim's robes]] prove to be better than [[Void mage]] due to Ahrim's higher [[magical]] accuracy. However, void mage will suffice and are recommended to those who wish to switch less between gear during the fight.
+
+;Basic strategy
+
+*When Zulrah is '''green''', it attacks with '''Ranged''', spreads toxic fumes over the area, and spawns [[snakeling]]s who appear in the arena via white orbs. They have 1 [[Hitpoint]] but can deal heavy and accurate damage. Pray {{plinkp|Protect from Missiles|pic=Protect from Missiles overhead}}.
+*When Zulrah is '''turquoise''', it attacks with '''Magic''' and '''Ranged''', spreads toxic fumes, and spawns snakelings. Pray {{plinkp|Protect from Magic|pic=Protect from Magic overhead}}.
+*When Zulrah is '''crimson''', it attacks at the player's recent spot. If they are caught by the '''Melee''' attack, they will also be [[Stun (status)|stunned]]. Prayer is not required when Zulrah is in its crimson form.
+
+Towards the end of each attack pattern, Zulrah alternates between '''Magic''' and '''Ranged''' attacks (colloquially known as the ''[[Jad]] phase''). This phase appears identical to the green phase. Alternate between {{plinkp|Protect from Magic|pic=Protect from Magic overhead}} and {{plinkp|Protect from Missiles|pic=Protect from Missiles overhead}} prayers.
+}}
+{{Money making}}
+[[Category:MMG/Combat]]

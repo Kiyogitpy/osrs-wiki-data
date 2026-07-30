@@ -1,0 +1,13 @@
+==Burn duration==
+The duration in which burners stay lit are random and depend on the player's [[Firemaking]] level. The duration is <math>200 + firemakingLevel + A</math> ticks, in which <math>A</math> is a random number between 0 and <math display="inline">firemakingLevel - 1</math>.{{CiteTwitter|author=Mod Ash|url=https://twitter.com/JagexAsh/status/1052120197103005696|date=16 October 2018|archiveurl=https://reldo.runescape.wiki/i/105738|archivedate=28 May 2020|quote=200 cycles + your FM level + random number between 0 and your FM level, inclusive of 0 but not inclusive of your FM level. Really.
+So at level 70 that'd be 200 + 70 + (random number 0-69 inclusive), i.e. between 270 and 339.}}
+
+*At level 50, a burner would last between 250 and 299 ticks (150-179 seconds).
+*At level 85, a burner would last between 285 and 369 ticks (171-221 seconds).
+*At level 99, a burner would last between 299 and 397 ticks (179-238 seconds).
+
+Burners will extinguish once all players have left the house. For Group Ironmen, the burners will remain lit as long as one of the group players remains in the house - this player does not need to be the owner.
+
+==References==
+{{Reflist}}
+[[Category:Construction]]

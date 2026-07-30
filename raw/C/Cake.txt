@@ -1,0 +1,181 @@
+{{External|rs|rsc}}
+{{Infobox Item
+|version1 = Full
+|version2 = 2/3
+|version3 = Slice
+|name1 = Cake
+|name2 = 2/3 cake
+|name3 = Slice of cake
+|image1 = [[File:Cake.png]]
+|image2 = [[File:2-3 cake.png]]
+|image3 = [[File:Slice of cake.png]]
+|release = [[11 June]] [[2001]]
+|update = New fishing skill and more cooking
+|members = No
+|quest = No
+|tradeable = Yes
+|equipable = No
+|stackable = No
+|noteable = Yes
+|edible = Yes
+|options = Eat, Drop
+|examine1 = A plain sponge cake.
+|examine2 = Someone has eaten a big chunk of this cake.
+|examine3 = I'd rather have a whole cake.
+|value1 = 50
+|value2 = 30
+|value3 = 10
+|weight1 = 0.300
+|weight2 = 0.200
+|weight3 = 0.100
+|respawn = 100
+|exchange1 = Yes
+|exchange2 = No
+|exchange3 = No
+|id1 = 1891
+|id2 = 1893
+|id3 = 1895
+}}
+{{Synced switch
+|version1 = [[File:Cake detail.png|left|130x200px]]
+|version2 = [[File:2-3 cake detail.png|left|130x200px]]
+|version3 = [[File:Slice of cake detail.png|left|130x200px]]
+}}
+'''Cake''' is a type of [[food]] that restores 12 [[Hitpoints]] in total, 3 bites each healing for 4. It can be obtained by baking an [[uncooked cake]] on a [[cooking range]],  requiring level 40 [[Cooking]] and granting 180 experience when successful. When cooking there is a chance to fail, resulting in [[burnt cake]]. The [[burn rate]] decreases as the player's [[Cooking]] level increases, and it will stop burning entirely at Cooking level 74.
+
+Stealing a cake from the [[Ardougne Baker's Stall.|Ardougne Baker's Stall]] is an [[easy Ardougne Diary]] task.
+
+==Creation==
+{{Recipe
+|skill1 = Cooking
+|skill1lvl = 40
+|skill1boostable = Yes
+|skill1exp = 180
+|members = No
+|ticks = 1
+|ticksnote = Make-X is 1, then 3, then 4 ticks.
+|facilities = Cooking range
+|mat1 = Uncooked cake
+|mat1cost = {{GEP|Cake tin}}+{{GEP|Egg}}+{{GEP|Pot of flour}}+{{GEP|Bucket of milk}}
+|mat1costnote = calculated
+|output1 = Cake
+|output2 = Cake tin
+}}
+
+{{Instructions
+|step1 = Use an [[egg]], a [[bucket of milk]], and a [[pot of flour]] on a [[cake tin]] to make an [[uncooked cake]]
+|step2 = Cook the [[uncooked cake]] on a range to make a cake
+}}
+
+===Cooking chance===
+{{Skilling success chart|label=Cake cooking chance|xlabel=Cooking level
+|label1=Range|low1=38|high1=332|req1=40|color1=gray|image1=Cake.png
+|label2=Hosidius +5%|low2=50|high2=344|req2=40|color2=red|image2=Cake.png
+|label3=Hosidius +10%|low3=63|high3=357|req3=79|color3=blue|image3=Cake.png
+}}
+
+==Products==
+{{Uses material list|Cake}}
+
+==Item sources==
+===Cake===
+{{Drop sources|Cake}}
+
+====Shop locations====
+{{Store locations list|Cake}}
+
+===Slice of cake===
+{{Drop sources|Slice of cake}}
+
+====Spawns====
+{{ItemSpawnTableHead}}
+{{ItemSpawnLine|name=Slice of cake|location=[[Karamja]] - [[Moss Giant Island]]|members=Yes|2691,3218|2691,3203|leagueRegion=Karamja}}
+{{ItemSpawnTableBottom}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 29 May 2025
+|update = Yama CAs & More!
+|change = Cakes have been exempted from the [[Grand Exchange#Convenience fee and item sink|Grand Exchange convenience fee]].
+}}
+{{Subject changes
+|date = 26 February 2015
+|update = The Grand Exchange
+|change = Partially eaten versions of the item were made untradeable on the [[Trading Post]]/[[Grand Exchange]].
+}}
+{{Subject changes footer}}
+
+===Gallery (historical)===
+{{Switch infobox
+|text1 = Full
+|item1 =
+|text2 = 2/3
+|item2 =
+|text3 = Slice
+|item3 =
+}}
+{|style="text-align: center" cellpadding="15"
+|
+{{Synced switch
+|version1 = [[File:Cake detail (beta v1).png|center|300x150px]]
+|version2 = [[File:2-3 cake detail (beta).png|center|300x150px]]
+|version3 = [[File:Slice of cake detail (beta).png|center|300x150px]]
+}}
+|
+{{Synced switch
+|version1 = [[File:Cake detail (beta v2).png|center|300x150px]]
+|version2 = [[File:2-3 cake detail.png|center|300x150px]]
+|version3 = [[File:Slice of cake detail.png|center|300x150px]]
+}}
+|
+{{Synced switch
+|version1 = [[File:Cake detail.png|center|300x150px]]
+|version2 =  
+|version3 =  
+}}
+|-
+|
+{{Synced switch
+|version1 = [[File:Cake (beta v1).png|center]]
+|version2 = [[File:2-3 cake (beta).png|center]]
+|version3 = [[File:Slice of cake (beta).png|center]]
+}}
+|
+{{Synced switch
+|version1 = [[File:Cake (beta v2).png|center]]
+|version2 = [[File:2-3 cake.png|center]]
+|version3 = [[File:Slice of cake.png|center]]
+}}
+|
+{{Synced switch
+|version1 = [[File:Cake.png|center]]
+|version2 =  
+|version3 =  
+}}
+|-
+|
+{{Synced switch
+|version1 = RS2 Beta until<br/>January-March 2004
+|version2 = RS2 Beta
+|version3 = RS2 Beta
+}}
+|
+{{Synced switch
+|version1 = RS2 Beta after<br/>January-March 2004
+|version2 = 29 March 2004 –<br/>present
+|version3 = 29 March 2004 –<br/>present
+}}
+|
+{{Synced switch
+|version1 = March/April 2004 –<br/>present
+|version2 =  
+|version3 =  
+}}
+|}
+
+==Trivia==
+* The Cake item resembles the real-life Victoria {{WP|sponge cake}}, which is among the most popular cake types in [[Jagex]]'s native country of England. 
+
+[[Category:Food]]
+[[Category:Items exempt from Grand Exchange tax]]

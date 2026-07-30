@@ -1,0 +1,164 @@
+{{External|rs|rsc|dw}}
+'''Hitsplat''' is a term used to refer to the damage icon appearing above a player, an [[Non-player character|NPC]], or a [[monster]], while in [[combat]]. A hitsplat usually results in the reduction of [[hitpoints]]. A splat of [[disease]] usually results in a loss of [[skill]] points, but can also affect hitpoints. All hitsplats have a number in the centre, which displays the numerical positive or negative effect on a player's hit points or skill levels. 
+
+==Types of hitsplat==
+The colour of the hitsplat usually indicates the type of damage and the number inside the amount of damage dealt. Hitsplat depicts the magnitude affection of an attack, effect, however a block or miss will always induce a 0, but the randomisation result is never shown. Whenever a heavy damage is dealt, the same splat background is used, and it is possible for the number to overlap the splat's edge.
+
+Other player's hitsplats will appear in a tinted colour than the player's, and a [[maximum hit]] will appear "trimmed". These can be toggled off under the "Activities" section of the [[Settings]] interface.
+
+===Damage===
+{| class="wikitable align-left-4" style="text-align:center; width:600px;"
+! style="width:10%;" | Hitsplat
+! style="width:10%;" | Tinted
+! style="width:10%;" | Max
+! style="width:70%;" | Description
+|-
+|[[File:Damage hitsplat.png]]
+|[[File:Damage hitsplat (tinted).png]]
+|[[File:Damage hitsplat (max hit).png]]
+|Regular damage from [[Melee]], [[Magic]], [[Ranged]], [[Agility]] obstacles, [[Thieving]] traps, etc.
+|-
+|[[File:Zero damage hitsplat.png]]
+|[[File:Zero damage hitsplat (tinted).png]]
+|{{NA}}
+|A hit of zero; inflicts no damage. It usually indicates either a missed or blocked attack.
+|-
+|[[File:Shield hitsplat.png]]
+|[[File:Shield hitsplat (tinted).png]]
+|[[File:Shield hitsplat (max hit).png]]
+|Shown when damaging shields of various [[bosses]]; specifically, [[The Hueycoatl]], [[Kephri]], [[Verzik Vitur]], [[The Nightmare]], and [[Tempoross]].<br>Also shown to indicate the player was protected from an attack; specifically, the [[Moons of Peril]] (for flavour) and [[Yama]].
+|-
+|[[File:Armour hitsplat.png]]
+|[[File:Armour hitsplat (tinted).png]]
+|[[File:Armour hitsplat (max hit).png]]
+|Shown when damaging [[Zalcano]]'s stone armour.
+|-
+|[[File:Prayer drain hitsplat.png]]
+|[[File:Prayer drain hitsplat (tinted).png]]
+|[[File:Prayer drain hitsplat (max hit).png]]
+|Shown when draining a target's prayer. Namely against the [[Phantom Muspah]]'s prayer shield or from a [[Frost Nagua]] draining a player. Currently, the max hit variant is unused.
+|-
+|[[File:Charge hitsplat.png]]
+|[[File:Charge hitsplat (tinted).png]]
+|[[File:Charge hitsplat (max hit).png]]
+|Shown when [[The Nightmare]]'s [[Totem (The Nightmare)|totems]] are charged or "healed".
+|-
+|[[File:Uncharge hitsplat.png]]
+|[[File:Uncharge hitsplat (tinted).png]]
+|[[File:Uncharge hitsplat (max hit).png]]
+|Shown when The Nightmare's [[Totem (The Nightmare)|totems]] are uncharged or "damaged" by [[parasite]]s.
+|-
+|[[File:Poise hitsplat.png]]
+|[[File:Poise hitsplat (tinted).png]]
+|[[File:Poise hitsplat (max hit).png]]
+|Poise damage dealt to either [[Tumeken's Warden]] or [[Elidinis' Warden]] during the fight's second phase, in order to throw them off balance and eject their [[core]]s.
+|-
+|[[File:Warmth damage hitsplat.png]]
+|[[File:Warmth hitsplat (tinted).png]]
+|{{NA}}
+|The [[Wintertodt]]'s drain on the player's warmth meter.
+|-
+|[[File:Dodge hitsplat.png]]
+|[[File:Dodge hitsplat (tinted).png]]
+|{{NA}}
+|[[Dodge]]d damage from a negated non-typeless attack. Currently unused.
+|-
+|[[File:Ship hitsplat.png]]
+|[[File:Ship hitsplat (tinted).png]]
+|[[File:Ship hitsplat (max hit).png]]
+|Shown when damage to a Ship is dealt whilst [[Sailing]]. Max hitsplat is currently unused as only NPCs and terrain can damage boats.
+|}
+
+===Status===
+{| class="wikitable align-left-2" style="text-align:center; width:600px;"
+! style="width:10%;" | Hitsplat
+! style="width:90%;" | Description
+|-
+|[[File:Poison hitsplat.png]]
+|[[Poison]], which damages players at set intervals, and decreases over time. Can also indicate eating a [[poison karambwan]] as well as being harmed by [[Shilo mist]]. [[Green egg]]s fired at enemies in [[Barbarian Assault]] also show this.
+|-
+|[[File:Venom hitsplat.png]]
+|[[Venom]], which damages players at set intervals, and increases over time, up to a max of 20.
+|-
+|[[File:Disease hitsplat.png]]
+|[[Disease]], which drains a player's stats at set intervals, excluding [[Hitpoints]] and [[Prayer]].
+|-
+|[[File:Corruption hitsplat.png]]
+|[[Corruption (status)|Corruption]], which drains [[prayer points]] over a short period of time.
+|-
+|[[File:Bleed hitsplat.png]]
+|[[Bleed]] attack indicating damage dealt over time from [[Vardorvis]]' Swinging Axes attack or [[Custodia stalker]]s' special attack.
+|-
+|[[File:Burn hitsplat.png]]
+|[[Burn]], which can be inflicted on a target by wearing the full [[eclipse moon armour]] set or by the [[burning claws]] and [[scorching bow]] special attack. [[Yama]] can also inflict burns that use this hitsplat, but other burn effects, such as the Deep Burn attack from the [[Great Olm]], do not use this hitsplat.
+|-
+|[[File:Corrosion hitsplat.png]]
+|[[Corrosion]], which can be inflicted on the player from the spit of the [[Shellbane Gryphon]]. It will deal a small amount of damage to the player multiple times until it expires or the player unequips all of their equipment.
+|}
+
+===Other===
+{| class="wikitable align-left-2" style="text-align:center; width:600px;"
+! style="width:10%;" | Hitsplat
+! style="width:90%;" | Description
+|-
+|[[File:Heal hitsplat.png]]
+|Used to represent healing of [[hitpoints]], though it is mostly reserved for boss encounters. Also appears when repairing [[Sailing]] boats.
+|-
+|[[File:Sanity hitsplat.png]]
+|[[Sanity]] drain from [[Lost Soul]]s and [[the Whisperer]] within the [[Shadow Realm]].
+|-
+|[[File:Heal hitsplat (sanity).png]]
+|Used to represent the restoration of the player's [[sanity]].
+|-
+|[[File:Doom stack hitsplat.png]]
+|Doom, which is a possible handicap within the [[Fortis Colosseum]]. A certain amount of doom stacks will instantly kill the player depending on the handicaps taken.
+|-
+|[[File:Alt charge hitsplat.png]]
+|Alternate charge hitsplat representing:
+* Hitpoints and Defence restoration from [[glowing crystal]]s by [[Vasa Nistirio]]
+* Shield health restoration of [[Kephri]]'s scarab shield
+* Growth of the [[Palm of Resourcefulness]]
+|-
+|[[File:Alt uncharge hitsplat.png]]
+|Alternate uncharge hitsplat representing the [[Crocodile (Tombs of Amascut)|crocodile's]] damage towards the Palm of Resourcefulness.
+|}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 3 August 2022
+|update = Maximum Hitsplats & Clan Hall Changes
+|poll = Old School Content Poll 76: Game Improvements
+|change = [[Maximum hit]] hitsplats now have a unique appearance. By default, hits dealing lower than 10 damage will not have this appearance; this can be adjusted, or toggled off, within the [[Settings]].
+}}
+{{Subject changes
+|date = 28 April 2021
+|update = Arceuus Spellbook Beta and A Kingdom Divided Preparation
+|change = Hitsplat icons for shields, armour, healing, charging, and uncharging have been graphically updated.
+}}
+{{Subject changes
+|date = 26 March 2020
+|update = Game Improvements (26 March 2020)
+|poll = Old School Content Poll 70: Game Improvements
+|change = Hitsplats which show recoil damage dealt are no longer tinted.
+}}
+{{Subject changes
+|date = 5 March 2020
+|update = Phosani's Nightmare and Tinted Hitsplats
+|poll = Old School Content Poll 46: Wintertodt Rewards & Superior Slayer
+|change = Hitsplats dealt by other players can now be toggled to be tinted to a slightly different colour in order to make it clear which hits are the player's.
+}}
+{{Subject changes
+|date = 6 October 2016
+|update = The Hill Giant Boss
+|poll = 
+|change = Critical PvP hitsplats can now show how much damage was dealt, even if it is more than the target player's remaining HP. This does not affect how much damage or XP is actually awarded.
+}}
+{{Subject changes footer}}
+
+==Trivia==
+* Hitsplats persist for between one and two [[RuneScape clock|ticks]].
+* Within the game cache, there were several unused hitsplats that could be found ([[File:Violet hitsplat.png]] [[File:Pink hitsplat.png]] [[File:Yellow-green hitsplat.png]]), intended for potential future uses. These were later removed and replaced with tinted hitsplats to indicate other player's hitsplats.
+
+{{Combat Mechanics}}
+[[Category:Mechanics]]

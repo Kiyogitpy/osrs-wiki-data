@@ -1,0 +1,43 @@
+{{Infobox Scenery
+|name = Sandworm castings
+|image = [[File:Sandworm castings.png|250x250px]]
+|release = [[7 January]] [[2016]]
+|update = Zeah: Great Kourend
+|members = Yes
+|quest = No
+|location = North-eastern [[Port Piscarilius|Piscarilius]]
+|options = Dig
+|examine = Damp castings left by sandworms.
+|map = {{Map|mtype=pin|x:1848,y:3811|x:1846,y:3811|x:1847,y:3809|x:1842,y:3809|x:1839,y:3807|x:1845,y:3807|x:1840,y:3805|x:1842,y:3805|x:1845,y:3805|x:1839,y:3803|x:1844,y:3802|x:1841,y:3801|x:1839,y:3800|x:1842,y:3798|x:1842,y:3795}}
+|id = 27557
+|leagueRegion = kourend
+}}
+
+'''Sandworm castings''' can be found on the north-eastern beach of [[Port Piscarilius]]. They are the result of [[sandworms]] life, just as {{WP|Worm cast|in reality}}.
+
+When players have a [[spade]] and a [[bucket]] in their inventory, they can dig the castings with level 15 [[Hunter]] (not boostable). The bucket will then either be filled with [[bucket of sand|sand]] or [[bucket of sandworms|sand and sandworms]]. Obtaining sandworms will provide 10 [[Hunter]] [[experience]]. The chance of obtaining a bucket of sandworms scales with Hunter level.
+
+==Hunter info==
+{{Hunter info
+|name = Sandworm castings
+|level = 15
+|xp = 10
+|trap = {{plink|Spade}}
+|container = {{plink|Bucket}}
+|retaliation = No
+}}
+{{DropsTableHead}}
+{{DropsLineSkill|name=Bucket of sandworms|quantity=1|rarity=Varies|skill=Hunter}}
+{{DropsLineSkill|name=Bucket of sand|quantity=1|rarity=Varies|skill=Hunter}}
+{{DropsTableBottom}}
+===Catch rate===
+The chance of receiving a bucket of sandworms when digging up sandworm castings ranges from around 59% at level 15, up to about 70% at level 99 Hunter.{{CiteTwitter|author=Mod Ash|url=https://twitter.com/JagexAsh/status/794151107647913986|date=3 November 2016|archiveurl=https://reldo.runescape.wiki/i/107648|archivedate=22 January 2022}} If no sandworms are caught, a bucket of sand is received instead.
+{{Skilling success chart|label=Digging up sandworm castings|showbefore=no
+|label1=Bucket of sandworms|low1=148|high1=178|req1=15|color1=#b66440|image1=Bucket of sandworms.png
+|label2=Bucket of sand|low2=107|high2=77|req2=15|color2=#948354|image2=Bucket of sand.png
+}}{{^|Bucket of sand is in fact a guaranteed drop if the first roll fails; a cascading chart with a second roll set to 255/255 however does not play nice with requirement parameters.}}
+
+==References==
+{{Reflist}}
+
+{{Port Piscarilius}}

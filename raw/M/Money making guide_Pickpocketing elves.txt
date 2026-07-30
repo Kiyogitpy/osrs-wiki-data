@@ -1,0 +1,78 @@
+{{#vardefine:succ99|0.475}}{{#vardefine:succ85|0.373}}{{#vardefine:lvl99|{{#expr: {{#var:succ99}}*6000/({{#var:succ99}}*2+(1-{{#var:succ99}})*(0.6375*10+0.3625*2)) round 0}}}}{{#vardefine:lvl85|{{#expr: {{#var:succ85}}*6000/({{#var:succ85}}*2+(1-{{#var:succ85}})*(0.6375*10+0.3625*2)) round 0}}}}{{#vardefine:rate99|{{#expr:{{#var:lvl99}} * 0.93 round 0}}}}{{#vardefine:rate85|{{#expr:{{#var:lvl85}} * 0.93 round 0}}}}{{#vardefine:lvl85profit|
+{{#vardefine:lvl99xp|{{#expr:{{#var:rate99}}*353.3 round 0}}}}
+({{GEP|Enhanced crystal teleport seed|1/1024 * {{#var:rate85}}}} +
+(1/35 * {{#var:rate85}} * ({{GEP|Divine super combat potion(4)}} - {{GEP|Super combat potion(4)}}) * 2.5) +
+(1/1.219 * {{#var:rate85}} * (280 + 350) / 2) +
+{{GEP|Death rune| 1/16 * {{#var:rate85}} * 2}} +
+{{GEP|Nature rune|1/25.6 * {{#var:rate85}} * 3}} +
+{{GEP|Fire orb|1/64 * {{#var:rate85}}}} +
+{{GEP|Diamond|1/128 * {{#var:rate85}}}} +
+{{GEP|Gold ore|1/128 * {{#var:rate85}}}}) * 2
+}}
+
+{{Mmgtable
+|Activity = Pickpocketing [[Elf (Thieving)|Elves]]
+|Image = [[File:Cirdan.png|150px]]
+|Skill =
+* {{SCP|Thieving|85+}} (99 recommended)
+* {{SCP|Agility|50}} for [[Rogue equipment]]
+* {{SCP|Magic|47+}} recommended for [[Shadow Veil]]
+* Decent {{SCP|Hitpoints}}
+* {{SCP|Herblore|93}} recommended
+|Item =
+* [[Thieving cape]]
+* [[Rogue equipment]] for guaranteed double loot
+* [[Food]] 
+* [[Dodgy necklace]]s
+* [[Lava battlestaff]] and [[cosmic rune]]s to cast Shadow Veil
+|Quest = [[Song of the Elves]]<br>[[A Kingdom Divided]] to use [[Shadow Veil]]
+|Other = Completion of the [[Ardougne Diary#Hard|hard Ardougne Diary]]
+|isperkill = y
+|kph = 560
+|kph name = Successful pickpockets per hour
+|Experience1 = Thieving
+|Experience1num = 353.3
+|Experience2 = Magic
+|Experience2num = 58 * 60
+|Experience2isph = Yes
+|Input1 = Dodgy necklace
+|Input1num = 13 / 450
+|Input2 = Cosmic rune
+|Input2num = 300
+|Input2isph = Yes
+|Output1 = Enhanced crystal teleport seed
+|Output1num = 2 * 1 * 1/1024 <!-- rogue * qty * rate -->
+|Output2 = Crystal shard
+|Output2num = 2 * 1/35
+|Output2value = ({{GEP|Divine super combat potion(4)}}-{{GEP|Super combat potion(4)}})*2.5
+|Output3 = Coins
+|Output3num = 2 * (280 + 350) / 2 * 105/128 <!-- rogue * avg qty * rate -->
+|Output3value = 1
+|Output4 = Death rune
+|Output4num = 2 * 2 * 8/128
+|Output5 = Nature rune
+|Output5num = 2 * 3 * 5/128
+|Output6 = Fire orb
+|Output6num = 2 * 1 * 2/128
+|Output7 = Diamond
+|Output7num = 2 * 1 * 1/128
+|Output8 = Gold ore
+|Output8num = 2 * 1 * 1/128
+|Location = [[Prifddinas]]
+|Category = Skilling
+|SkillCategory = Thieving
+|Members = Yes
+|Intensity = High
+|Details = '''Note:''' The listed profit rate is calculated at {{SCP|Thieving|99}} while wearing full [[rogue equipment]] (requires {{SCP|Agility|50}}) with completion of the [[Ardougne Diary#Hard|Ardougne Diary (hard)]] while wearing the [[Thieving cape]] and casting [[Shadow Veil]] with {{SCP|Magic|99}}. Players with lower thieving will be caught more often, and players with lower [[Magic]] will consume more [[cosmic rune]]s per hour (up to 640 with the minimum {{SCP|Magic|47}}), both of which will reduce profit rate. The listed profit assumes {{#var:rate99}} successful pickpockets per hour, seeing two [[enhanced crystal teleport seed|teleport seeds]] roughly every {{#expr:1024/{{#var:rate99}} round 2}}  hours on average. At {{SCP|Thieving|85}} it is possible to achieve {{#var:rate85}} successful pickpockets per hour resulting in an average profit of {{coins|{{#var:lvl85profit}}}} per hour, seeing two teleport seeds roughly every {{#expr:1024/{{#var:rate85}} round 2}} hours.
+
+Pickpocketing [[Elf (Thieving)|elves]] in [[Prifddinas]] gives a chance of pickpocketing [[crystal shard]]s and enhanced crystal teleport seeds. Roughly 3% of the pickpockets will yield a crystal shard on top of the 1/1,024 chance for an enhanced crystal teleport seed. Wearing the full [[rogue equipment]] will double the amount of shards and teleport seeds obtained on a successful pickpocket. The value estimate for the crystal shards assumes they are used for making [[divine super combat potion]]s, requiring a herblore level of {{SCP|Herblore|97}}, or {{SCP|Herblore|93}} if boosting using [[botanical pies]]. Neither the time required for making these potions, nor the cost of purchasing botanical pies is included in the estimated profit per hour calculation. 
+
+At level 99 thieving, while wearing the [[Thieving cape]] and having at least the [[Ardougne Diary#Hard|hard Ardougne Diary]] completed, the player will have a 47.5% chance for a successful pickpocket. This means that, if the player is wearing [[dodgy necklace]]s and using [[Shadow Veil]], the maximum theoretical amount of pickpockets is roughly {{#var:lvl99}} per hour, but this does not include banking. At level 85 thieving with the [[Ardougne Diary#Hard|hard Ardougne Diary]] completed, the player will have a 37.3% chance for a successful pickpocket, meaning that the maximum theoretical amount of pickpockets is roughly {{#var:lvl85}} per hour.
+
+Players should attempt to trap [[Cirdan]], or another elf close to the bank. As the movement of the elf is random, it can take some time for the elf to walk to the desired spot. Potential traps include when Cirdan walks north of the yew tree that is west of the south-west bank or when Cirdan walks along the souther wall of the bank. Should the player trap Cirdan in a 1x1 tile he will respawn after an extended period, around 5 minutes. This can be alleviated by allowing him to walk which can achieved due to both spots being a easily blockable 1 tile wide path. Another option is for players to pickpocket [[Lindir]] located south of the [[Portal_(Player-owned_house)|player-owned house portal]] in Prifddinas, he will never leave his house. [[Mithrellas]] can be trapped behind the door of her house directly west of the player-owned house portal. The player can also make use of their [[ornate rejuvenation pool]] and the [[Redemption]] prayer for healing and extending thieving trips. 
+
+Players should consider bringing a partner or using world 378, which is the unofficial thieving world. With multiple people it is possible to block the elf from moving resulting in more pickpockets per hour. 
+
+One other method is to simply keep pickpocketing an elf close to the [[respawn point]] until death. Once [[dead]], the player can reclaim all items and keep pickpocketing. The player can make use of [[jugs of wine]], [[Rapid Heal]], and Redemption to extend lives.
+}}
+{{Money making}}

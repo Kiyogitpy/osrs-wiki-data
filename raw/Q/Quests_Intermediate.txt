@@ -1,0 +1,29 @@
+{{QuestClass|align=right}}
+[[File:Intermediate quests.jpg|left]]
+There is a total of 78 intermediate quests, 74 [[members]]' and 4 [[free-to-play]] in [[Old School RuneScape]]. Completing all free-to-play intermediate quests provides 9 quest points. Completing all intermediate quests provides the player with a total of 133 [[quest points]].
+
+==List of quests==
+<dpl>
+  namespace =
+  uses = Template:Infobox Quest
+  uses = Template:Quest rewards
+  category = Intermediate quests
+  order = ascending
+  notcategory = Future content
+  notcategory = Quick guides
+  include = {Infobox Quest}:name:members,{Quest details}:length,{Quest rewards}:qp,{Infobox Quest}:series
+  table = width="100%" class="wikitable qc-active sortable lighttable autosort=1²{comma}²a" | ,-,Name,Members,Length,Quest points,Series
+  tablerow = data-sort-value="²{#dplreplace:²{#dplreplace:%PAGE%|A\s|}²|The\s|}²"|[[%PAGE%]],%%,data-sort-value="²{#switch:%%|Short=1|Short – Medium=2|Short – Long=3|Medium=4|Medium – Long=5|Long=6|Very long=7}²"|%%,%%,²{#ifeq:%%|None|{{NA}}|%%}²
+</dpl>
+
+==See also==
+*[[Quests/Free-to-play|Free-to-play Quests]]
+*[[Quests/Members|Members' Quests]]
+*[[Quests/Experience rewards|Quest experience rewards]]
+*[[Quests/Requirements|Quest requirements]]
+*[[Quests/Skill requirements|Quest skill requirements]]
+*[[Quests/Series|Quest series]]
+*[[Optimal quest guide]]
+
+[[Category:Quests|*2]]
+[[Category:Intermediate quests| ]]

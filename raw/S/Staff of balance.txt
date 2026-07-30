@@ -1,0 +1,97 @@
+{{Infobox Item
+|name = Staff of balance
+|image = [[File:Staff of balance.png]]
+|release = [[29 August]] [[2019]]
+|update = Last Man Standing (2019)
+|aka = SoB
+|members = Yes
+|quest = No
+|tradeable = Yes
+|equipable = Yes
+|stackable = No
+|noteable = Yes
+|options = Wield, Drop
+|examine = A ghastly weapon with evil origins combined with an icon of balance.
+|value = 1000004
+|weight = 1.500
+|exchange = Yes
+|id = 24144
+}}
+[[File:Staff of balance detail.png|left|150px]]
+The '''staff of balance''' is a one-handed [[bladed staff]] which requires 75 [[Attack]] and 75 [[Magic]] to wield. It is created by bringing a [[Guthixian icon]] and a [[staff of the dead]] to [[Juna]] in the [[Chasm of Tears]]. This process is '''irreversible'''.
+
+The staff of balance inherits '''all''' of the staff of the dead's effects. The only differences between them is that the staff of balance [[autocast]]s the [[Claws of Guthix]] god spell rather than the [[Flames of Zamorak]] god spell, and is '''unable''' to autocast [[Arceuus_spellbook#Combat_spells|Arceuus combat spells]]. In addition, it counts as a Zamorakian item while in the [[God Wars Dungeon]] and in the [[Bandit Camp (Kharidian Desert)|Desert Bandit Camp]].
+
+The staff of balance '''cannot''' be upgraded with a [[magic fang]] to provide the additional magic attack bonus and toxic effect given to the [[toxic staff of the dead]].
+
+==Combat stats==
+{{Infobox Bonuses
+|astab = +55
+|aslash = +70
+|acrush = 0
+|amagic = +17
+|arange = 0
+|dstab = 0
+|dslash = +3
+|dcrush = +3
+|dmagic = +17
+|drange = 0
+|str = +72
+|rstr = 0
+|mdmg = +15
+|prayer = 0
+|slot = weapon
+|speed = 4
+|attackrange = 1
+|combatstyle = Bladed Staff
+|image = [[File:Staff of balance equipped male.png|150px]]
+|altimage = [[File:Staff of balance equipped female.png|150px]]
+}}
+{{CombatStyles|Bladed Staff|speed=4|attackrange=1}}
+{{Autocasting|standard=yes|arceuus=no|ancient=no|standard-comment=Includes [[Crumble Undead]], [[Magic Dart]], and [[Claws of Guthix]].}}
+==Special attack==
+[[File:Power of Balance.gif|thumb|170px|A player using the staff of balance's special attack, ''Power of Death''.]]
+The staff has a [[special attack]], ''Power of Death'', that halves all of the opponent's [[melee]] damage, consuming 100% of the player's special attack energy. Upon activating the special attack, a message will appear in the player's chatbox: {{mes|Spirits of deceased evildoers offer you their protection.|color=green}}
+
+The effect lasts for one minute after using the special attack, but will instantly end if the player takes damage while the staff is not equipped. In addition, the effect stacks with the PvP damage reduction effect of the [[Protect from Melee]] [[prayer]]. The effect '''does not''' stack with itself should the player manage to cast the effect more than once before the initial cast expires.
+
+The special attack '''cannot''' be used in legacy duels within the [[Emir's Arena]] if magic is disabled.
+
+This special attack is also shared with the [[staff of the dead]], [[staff of light]], and [[toxic staff of the dead]].
+
+==Creation==
+{{Recipe
+|facilities = Juna
+|members = Yes
+|ticks = 
+|mat1 = Staff of the dead
+|mat2 = Guthixian icon
+|mat2cost = no
+|output1 = Staff of balance
+}}
+
+==Used in recommended equipment==
+{{Used in recommended equipment|Staff of balance}}
+
+==Comparison between other magic weapons==
+{{Magic weapons comparison}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 12 September 2019
+|update = POH Board and PvP Balancing
+|poll =
+|change = Tooltip text for the staff's special attack has been added.
+}}
+{{Subject changes
+|date = 5 September 2019
+|update = PvP Balancing, LMS, and Elf Graphics
+|change = A [[special attack]] has been added, which is the same as the [[staff of the dead]].
+}}
+{{Subject changes footer}}
+
+{{Upgraded equipment}}
+{{Magic weapons}}
+[[Category:Weapons with Special attacks]]
+[[Category:Upgraded equipment]]

@@ -1,0 +1,53 @@
+{{External|rs|rsc=Stone (Wilderness Agility Course)}}
+{{Infobox Scenery
+|name = Stepping stone
+|image = [[File:Wilderness Agility Course (3).png]]
+|release = [[28 January]] [[2003]]
+|update = Dangerous Agility
+|members = Yes
+|quest = No
+|location = [[Wilderness Agility Course]]
+|options = Cross
+|examine = Hop, hop, hoppity hop, and then you fall in molten lava.
+|map = {{Map|name=Wilderness Agility Course|x=2999|y=3961|rectX=5|rectY=4|mtype=rectangle}}
+|id = 23556
+}}
+The '''stepping stone''' is an [[Agility]] obstacle found within the [[Wilderness Agility Course]]. Passing the obstacle grants 20 Agility [[experience]], and failing it causes the player to take damage based on their current health, according to the expression below.
+
+<math>\left\lfloor\text{Hitpoints}\times\frac{4}{20}\right\rfloor + 1</math>
+
+==Agility info==
+{{Agility info
+|name = Stepping stone
+|level = 1
+|xp = 20
+|course = [[Wilderness Agility Course]]
+|type = Obstacle
+}}
+===Success chance===
+The chance to successfully hop, hop, hoppity hop across the molten lava ranges from around 84.8% at level 52 Agility, up to a 98% success rate at level 99.{{CiteTwitter|author=Mod Ash|url=https://twitter.com/JagexAsh/status/1746232440815784164|date=13 January 2024|archiveurl=https://reldo.runescape.wiki/i/27963999|archivedate=12 May 2026|quote=Had a bit more time this afternoon, so...
+Chances are for levels 1 & 99 respectively, even though 1 is not permitted. Interpolate linearly between them. Rope swing: 78% - 98% Stepping stones: 71% - 98% Log balance: 78% - 98%}}
+{{Skilling success chart |label=Stepping stone|label1=Cross success rate|xlabel=Agility level|low1=180|high1=250|req1=1|color1=#151111|image1=Agility icon.png}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 24 April 2006
+|update = Wilderness graphical update
+|change = The scenery was graphically updated with graphical changes to the Wilderness.
+}}
+{{Subject changes footer}}
+
+===Gallery (historical)===
+{|style="text-align: center" cellpadding="15"
+|[[File:Stepping stone (Wilderness) (historical).png|center|150x150px]]
+|[[File:Stepping stone (Wilderness) (scenery).png|center|150x150px]]
+|-
+|29 March 2004 –<br>24 April 2006
+|24 April 2006 –<br>present
+|}
+
+==References==
+{{Reflist}}
+
+{{Agility course obstacles}}

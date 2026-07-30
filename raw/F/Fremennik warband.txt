@@ -1,0 +1,32 @@
+The '''Fremennik warband''' is a trio of enemies that spawn in during the [[Fortis Colosseum]]. Its members include:
+
+{| class="wikitable" style="text-align:center"
+|+Fremennik warband
+|-
+!Image
+!Name
+!Weakness
+!Attack style
+|-
+|[[File:Fremennik warband archer.png|x100px]]
+|[[Fremennik warband archer]]
+|{{SCP|Attack}}
+|{{SCP|Ranged}}
+|-
+|[[File:Fremennik warband seer.png|x100px]]
+|[[Fremennik warband seer]]
+|{{SCP|Ranged}}
+|{{SCP|Magic}}
+|-
+|[[File:Fremennik warband berserker.png|x100px]]
+|[[Fremennik warband berserker]]
+|{{SCP|Magic}}
+|{{SCP|Attack}}
+|}
+
+Attacking a warband member with the style they are weakest to will always result in a [[successful hit]] and will deal your maximum hit against them.
+
+The berserker attacks first, followed by the seer, then the archer, with a 1 tick interval between each attack. After the archer attacks, none will attack for three ticks before the berserker attacks again, repeating the cycle. If the player is moving when a warband member is scheduled to attack, the warband member will skip their attack and not attack until the next cycle in 6 ticks (unless their attack is also skipped in that cycle)
+
+
+{{Disambig}}

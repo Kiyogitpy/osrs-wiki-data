@@ -1,0 +1,162 @@
+{{External|rs}}
+{{Otheruses|def=no|the version used in [[The Gauntlet]]|Crystal pickaxe (The Gauntlet)}}
+{{Infobox Item
+|version1 = Active
+|version2 = Inactive
+|name1 = Crystal pickaxe
+|name2 = Crystal pickaxe (inactive)
+|image1 = [[File:Crystal pickaxe.png]]
+|image2 = [[File:Crystal pickaxe (inactive).png]]
+|release = [[25 July]] [[2019]]
+|update = Song of the Elves
+|members = Yes
+|quest = No
+|tradeable = No
+|equipable = Yes
+|stackable = No
+|noteable = No
+|options1 = Wield, Check, Revert, Drop
+|options2 = Wield, Revert, Drop
+|wornoptions1 = Check
+|wornoptions2 = None
+|examine = If rocks could feel fear, they'd fear this.
+|value = 520000
+|weight = 1.360
+|id1 = 23680
+|id2 = 23682
+|leagueRegion = Tirannwn&Desert,Tirannwn&Wilderness
+}}
+{{Synced switch
+|version1 = [[File:Crystal pickaxe detail.png|left|130px]]
+|version2 = [[File:Crystal pickaxe (inactive) detail.png|left|130px]]
+}}
+The '''crystal pickaxe''' is a [[pickaxe]] used in [[Mining]]. It requires 71 Mining and [[Song of the Elves]] to create and use, with 50 [[Agility]] and 70 [[Attack]] required to wield it. It possesses the same [[special attack]] as the [[dragon pickaxe]]. A charged crystal pickaxe provides a chance to mine an ore every three [[tick]]s (with an additional 1/4 chance to reduce this to two ticks); excluding waiting for ores to respawn or having to move to a new resource, the crystal pickaxe is effectively a 3.03% increase in overall mining speed compared to a [[dragon pickaxe]] or 9.09% compared to a [[rune pickaxe]]. An uncharged crystal pickaxe has the same mining capabilities as a dragon pickaxe.
+
+Players can create a crystal pickaxe via a [[singing bowl]] by combining a [[dragon pickaxe]], 120 [[crystal shard]]s, and a [[crystal tool seed]]. Doing so requires level 76 [[Smithing]] and [[Crafting]] to [[crystal singing|sing]] the crystal (the levels can be [[Temporary skill boost|boosted]]), and grants 6,000 experience in both skills. Players can configure the charges while the pickaxe is in their bank by right-clicking on Configure-Charges, as long as players have the required materials. If the player does not meet the Smithing and Crafting requirements, they can have [[Conwenna]] or [[Reese]] sing the crystal for them for an extra 60 crystal shards, for a total of 180.
+
+A dangerous death in PvP causes the crystal pickaxe to revert to a dragon pickaxe, which will then be dropped for the killer. All crystal shards will be lost should this happen.
+
+==Combat stats==
+{{Infobox Bonuses
+|version1 = Active
+|version2 = Inactive
+|astab = +38
+|aslash = -2
+|acrush = +32
+|amagic = 0
+|arange = 0
+|dstab = 0
+|dslash = +1
+|dcrush = 0
+|dmagic = 0
+|drange = 0
+|str = +42
+|rstr = 0
+|mdmg = 0
+|prayer = 0
+|slot = weapon
+|speed = 5
+|attackrange = 1
+|combatstyle = Pickaxe
+|image1 = [[File:Crystal pickaxe equipped.png|250px]]
+|image2 = [[File:Crystal pickaxe (inactive) equipped.png|250px]]
+|altimage1 = [[File:Crystal pickaxe equipped female.png|250px]]
+|altimage2 = [[File:Crystal pickaxe (inactive) equipped female.png|250px]]
+}}
+
+{{CombatStyles|Pickaxe|speed=5|attackrange=1}}
+
+==Creation==
+{{#vardefine:crystalshardvalue|{{#ifexpr:{{#vardefineecho:seedvalue|{{GEP|Enhanced crystal teleport seed}} / 150}} > {{#vardefineecho:divinesupercombatvalue|({{GEP|Divine super combat potion(4)}} - {{GEP|Super combat potion(4)}}) / 0.4}} | {{#var:seedvalue}} | {{#var:divinesupercombatvalue}}}} round 1}}
+{{Recipe
+|skill1 = Smithing
+|skill1lvl = 76
+|skill1boostable = Yes
+|skill1exp = 6,000
+|skill2 = Crafting
+|skill2lvl = 76
+|skill2boostable = Yes
+|skill2exp = 6,000
+|members = Yes
+|ticks = 3
+|ticksnote = Takes 3 ticks to create an entire inventory
+|facilities = Singing bowl
+|mat1 = Dragon pickaxe
+|mat2 = Crystal tool seed
+|mat3 = Crystal shard
+|mat3quantity = 120
+|mat3cost = {{#var:crystalshardvalue}}
+|mat3itemnote = Value based on {{#ifexpr:{{#var:seedvalue}} > {{#var:divinesupercombatvalue}} | the cost of obtaining by exchanging [[enhanced crystal teleport seed]]s with [[Amrod]] | the potential profit of using the crystal shards to create [[divine super combat potion]]s}}
+|output1 = Crystal pickaxe
+|output1cost = No
+}}
+
+==Special attack==
+[[File:Rock Knocker (crystal pickaxe).gif|frame|A player performs the crystal pickaxe's special attack, ''Rock Knocker''.]]
+The crystal pickaxe's [[special attack]], ''Rock Knocker'', temporarily boosts the player's [[Mining]] level by 3 (players will need to have 70 [[Attack]] and 50 [[Agility]] to utilise this special). This consumes 100% of the player's special attack energy.
+
+As long as a player can wield the pickaxe, requiring 50 Agility and 70 Attack, the special attack can be used to mine with the pickaxe starting at 70 Mining.
+
+Note that any levels boosted above 99 with the special attack will be treated as 99. Therefore, you will start to receive diminishing returns with the special attack at level 97 and 98, with there being no value in activating the special attack at level 99.
+
+==Charge consumption==
+When created, the crystal pickaxe starts off at 10,000 charges and consumes charges like all [[crystal equipment]], with one charge being consumed for each ore that is mined using it; once the pickaxe's charges have been fully depleted, it can still be used to mine, but will act like a dragon pickaxe. Wearing an [[elven signet]] or a [[celestial signet]] while using crystal equipment will provide a 10% chance to not consume charges.
+
+The crystal pickaxe does not consume charges for certain activities where it provides no benefit compared to other pickaxes, or to a dragon pickaxe:
+* Mining rocks in the [[Abyss]]
+* Mining through a rockfall obstacle or fighting the [[Guardian (Chambers of Xeric)|guardians]] with a pickaxe in the [[Chambers of Xeric]]
+* Mining the [[Boulder (Shaman Caves)|boulders]] in the [[Shaman Caves]]
+* Mining [[salt]]s in the [[Salt Mine]]
+* Mining the rubble in [[Burgh de Rott]] during [[In Aid of the Myreque]]
+* Mining dense essence in the [[dense essence mine]]
+* Mining the rockfalls at the [[Motherlode Mine]] (the ore veins do benefit)
+* Mining barriers or [[Het's Seal]] within the Path of Het in the [[Tombs of Amascut]]
+* Mining [[guardian fragments]] or [[guardian essence]] at [[Guardians of the Rift]] (provided your mining level has not been boosted) {{clarify|The crystal pickaxe doesn't use charges at GotR, but it likely mines faster as better pickaxes improve mining speed.}}
+
+{{bug|If the player's [[Mining]] level is visibly boosted, mining within Guardians of the Rift does consume charges, even after the boost decays. This can cease spontaneously but always stops when the player relogs.}}
+
+In order to add charges to the crystal pickaxe, [[crystal shard]]s must be used on it (this can be done before it is inactive as well), with each shard granting 100 charges, up to a maximum of 20,000 (200 shards).
+
+Using the shard cost of trading in [[Enhanced crystal teleport seed|enhanced crystal teleport seeds]] to [[Amrod]], the most efficient option for buying crystal shards directly, the cost per charge is {{Coins|{{GEP|Enhanced crystal teleport seed}}/15000}}. The cost per charge while using an [[elven signet]] or a [[celestial signet]] is {{Coins|{{GEP|Enhanced crystal teleport seed}}/16666.67}}.
+
+Dismantling a crystal pickaxe will return the [[dragon pickaxe]] and [[crystal tool seed]] to the player. Doing so will lose all crystal shard charges that were previously added.
+
+==Treasure Trails==
+{{EmoteClueHeader}}
+{{EmoteClue|tier=master|emote=Spin|location=West of the [[Soul Altar]]|item1=Crystal pickaxe|item2=helm of neitiznot|item3=rune boots|cost={{GEP|Dragon pickaxe}}+{{GEP|Crystal tool seed}}|variation=dragon pickaxe}}
+{{EmoteClueBottom}}
+
+==Used in recommended equipment==
+{{Used in recommended equipment|Crystal pickaxe}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 5 March 2025
+|update = Game Jam: Charges QoL
+|change = The Crystal pickaxe  supports a bank item option for changing charges.
+}}
+{{Subject changes
+|date = 27 February 2020
+|update = Game Improvements and Email Linking for Mobile Accounts
+|type =
+|change = The crystal pickaxe now consumes charges whilst mining in the [[Volcanic Mine]].
+}}
+{{Subject changes
+|date = 9 January 2020
+|update = Eating in the Bank
+|poll = Old School Content Poll 69: Game Improvements
+|change = 
+*The inactive crystal pickaxe can now be used as a dragon pickaxe.
+*Charges from the crystal pickaxe are no longer consumed when using the pickaxe for actions where their effect provides no extra benefits.
+}}
+{{Subject changes footer}}
+
+{{Upgraded equipment}}
+{{Pickaxe}}
+{{Crystal items}}
+[[Category:Weapons with Special attacks]]
+[[Category:Items with charges]]
+[[Category:Upgraded equipment]]
+[[Category:Temporary skill boost]]
+[[Category:Mining boosting items]]

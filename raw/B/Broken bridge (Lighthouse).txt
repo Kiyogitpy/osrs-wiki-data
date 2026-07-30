@@ -1,0 +1,41 @@
+{{Infobox Scenery
+|name = Broken bridge
+|image = [[File:Broken bridge (Lighthouse).png|300px]]
+|release = [[17 November]] [[2004]]
+|update = Horror From The Deep
+|members = Yes
+|quest = [[Horror from the Deep]]
+|location = East of the [[lighthouse]]
+|options = Cross
+|examine = I can jump off this one.
+|map = {{Map|name=Broken bridge|2596,3608|2598,3608|mtype=pin|zoom=3}}
+|id = 4615, 4616
+}}
+The '''broken bridge''' is an Agility obstacle which connects the [[Lighthouse]] to the [[Fremennik Province|Fremennik mainland]]. Crossing the bridge grants 0.5 [[Agility]] experience.
+
+Until it is repaired by the [[Player character|adventurer]] during [[Horror from the Deep]], it can be failed, causing the player to take 1 to 5 damage. The player's success rate scales with their Agility level, rising from 2% at level 1 to 100% at level 99.<ref>{{PlainCiteTwitter|author=Jagex. Mod Ash's Twitter account|url=https://twitter.com/JagexAsh/status/1794303009817792903|date=25 May 2024|quote=2% at level 1, 100% at level 99, interpolate between.|archiveurl=https://reldo.runescape.wiki/i/27963339|archivedate=7 April 2026}}</ref> Repairing the bridge requires a [[hammer]], 2 regular [[plank|planks]], and 60 [[steel nails]] (1 regular plank and 30 steel nails for each side). The bridge cannot be failed once it has been repaired. 
+
+==Agility info==
+===Broken===
+{{Agility info
+|name = Broken bridge
+|level = 1
+|xp = 1
+|failxp = 0.7
+|type = Obstacle
+}}
+{{Skilling success chart|label=Broken bridge success rate|lowlevel=0|showbefore=no
+|label1=Broken bridge|low1=5|high1=255|req1=1|color1=Black|image1=Agility icon.png
+}}
+
+===Repaired===
+{{Agility info
+|name = Broken bridge
+|level = 1
+|xp = 0.5
+|failxp =
+|type = Obstacle
+}}
+
+==References==
+{{reflist}}

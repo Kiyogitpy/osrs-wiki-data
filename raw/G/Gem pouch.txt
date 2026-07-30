@@ -1,0 +1,90 @@
+{{Infobox Item
+|version1 = Closed
+|version2 = Open
+|name1 = Gem pouch
+|name2 = Open gem pouch
+|image1 = [[File:Gem pouch.png]]
+|image2 = [[File:Open gem pouch.png]]
+|release = [[13 May]] [[2026]]
+|update = Sailing Changes and Gem Bag Expansion
+|members = Yes
+|quest = No
+|tradeable = No
+|placeholder = Yes
+|equipable = No
+|stackable = No
+|noteable = No
+|options1 = Fill, Open, Check, Empty, Destroy
+|options2 = Fill, Close, Check, Empty, Destroy
+|destroy = You will have to craft another gem pouch.
+|examine = You can carry uncut gems in here.
+|value = 100
+|alchable = No
+|weight = 1.000
+|id1 = 33384
+|id2 = 33386
+}}
+{{Synced switch
+|version1 = [[File:Gem pouch detail.png|left|155px]]
+|version2 = [[File:Open gem pouch detail.png|left|160px]]
+}}
+The '''gem pouch''' is a [[Gem containers|gem container]] created with level 12 [[Crafting]] by combining a [[bolt of linen]] with [[silk]] using a [[needle]] and [[thread]]. It can hold 5 of each (15 total) '''uncut''' [[gems]] of the following types:
+
+* [[Uncut opal]]
+* [[Uncut jade]]
+* [[Uncut red topaz]]
+
+A full gem pouch is worth {{Coins|5*({{GEP|Uncut opal}} + {{GEP|Uncut jade}} + {{GEP|Uncut red topaz}})}}. At level 39 [[Crafting]], players can upgrade the pouch to a [[gem satchel]], which holds up to 10 of the aforementioned gems.
+
+==Creation==
+{{Tabber
+|tab1 = Needle
+|tab2 = Costume needle
+|tab1content = {{Recipe
+|skill1 = Crafting
+|skill1lvl = 12
+|skill1boostable = 
+|skill1exp = 25
+|tools = Needle
+|members = yes
+|ticks = 0
+|mat1 = Bolt of linen
+|mat1quantity = 1
+|mat2 = Silk
+|mat2quantity = 1
+|mat3 = Thread
+|mat3quantity = 1
+|output1 = Gem pouch
+|output1cost = no
+|output1subtxt = Needle
+}}
+|tab2content = {{Recipe
+|skill1 = Crafting
+|skill1lvl = 12
+|skill1boostable = 
+|skill1exp = 25
+|tools = Costume needle
+|members = yes
+|ticks = 0
+|mat1 = Bolt of linen
+|mat1quantity = 1
+|mat2 = Silk
+|mat3quantity = 1
+|output1 = Gem pouch
+|output1cost = no
+|output1subtxt = Costume needle
+}}
+}}
+
+==Products==
+{{Uses material list|Gem pouch}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 3 June 2026
+|update = New Regional Worlds Launch TODAY!
+|change = You can now combine any required component with another to create the gem pouch, instead of being required to specifically use a needle, thread, or silk on the bolt of linen.
+}}
+{{Subject changes footer}}
+{{Storage Items}}

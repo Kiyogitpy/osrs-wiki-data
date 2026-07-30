@@ -1,0 +1,85 @@
+{{External|rs=Premade Short Green Guy|rsc=SGG (premade)}}
+{{Infobox Item
+|name = Premade sgg
+|image = [[File:Premade sgg.png]]
+|release = [[12 December]] [[2002]]
+|update = Agility skill online
+|members = Yes
+|quest = No
+|tradeable = Yes
+|equipable = No
+|stackable = No
+|noteable = Yes
+|options = Drink, Drop
+|examine = A premade Short Green Guy.
+|value = 30
+|weight = 0.450
+|exchange = Yes
+|id = 2038
+}}
+[[File:Premade sgg detail.png|left|120px]]
+A '''premade sgg''' is a drink that can be bought at [[Blurberry Bar]] in the south-east corner of the {{FloorNumber|uk=1}} of the [[Grand Tree]]. Premade drinks cannot be used in the [[Gnome Restaurant]] [[minigame]].
+
+Like the [[short green guy]], a premade sgg heals 5 hitpoints, boosts [[Strength]] by 5% + 1 levels, and reduces [[Attack]] by 2% - 3 levels when drunk.
+
+==Effects==
+===Strength Boost===
+Temporarily increases [[Strength]] by <math>\lfloor StrengthLevel \times \frac{5}{100} \rfloor + 1</math>
+{| class="wikitable" style="text-align:center"
+!{{SCP|Strength}} Level!!Boost
+|-
+|'''1-19'''||1
+|-
+|'''20-39'''||2
+|-
+|'''40-59'''||3
+|-
+|'''60-79'''||4
+|-
+|'''80-99'''||5
+|}
+===Attack Drain===
+Temporarily reduces [[Attack]] by <math>\lfloor AttackLevel \times \frac{2}{100} \rfloor + 3</math>
+{| class="wikitable" style="text-align:center"
+!{{SCP|Attack}} Level!!Boost
+|-
+|'''1-49'''||-3
+|-
+|'''50-99'''||-4
+|}
+==Shop locations==
+{{Store locations list|Premade sgg}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 7 August 2006
+|update = Gnome Cuisine
+|change = *The item was renamed from "Short green guy" to "Premade sgg".
+*The item was graphically updated with the rework of the [[Gnome Restaurant]].
+}}
+{{Subject changes
+|daterange = 9 – 23 August 2005
+|change = The item was renamed from "Sgg" to "Short green guy".
+}}
+{{Subject changes footer}}
+
+===Gallery (historical)===
+{|style="text-align: center" cellpadding="15"
+|[[File:Premade sgg detail (beta).png|center|300x150px]]
+|[[File:Premade sgg detail (historical).png|center|300x150px]]
+|[[File:Premade sgg detail.png|center|300x150px]]
+|-
+|[[File:Premade sgg (beta).png|center]]
+|[[File:Premade sgg (historical).png|center]]
+|[[File:Premade sgg.png|center]]
+|-
+|RuneScape 2<br/>Beta
+|29 March 2004 –<br/>7 August 2006
+|7 August 2006 –<br/>present
+|}
+
+{{Gnome cooking}}
+{{Alcoholic beverages}}
+[[Category:Temporary skill boost]]
+[[Category:Strength boosting items]]

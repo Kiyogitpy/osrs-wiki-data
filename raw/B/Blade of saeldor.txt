@@ -1,0 +1,200 @@
+{{External|rs}}
+{{Otheruses|def=no|other variants of the blade|Blade of saeldor (disambiguation)}}
+{{Infobox Item
+|defver = 2
+|version1 = Inactive
+|version2 = Charged
+|name1 = Blade of saeldor (inactive)
+|name2 = Blade of saeldor
+|image1 = [[File:Blade of saeldor (inactive).png]]
+|image2 = [[File:Blade of saeldor.png]]
+|release = [[25 July]] [[2019]]
+|update = Song of the Elves
+|members = Yes
+|quest = No
+|tradeable1 = Yes
+|tradeable2 = No
+|equipable = Yes
+|stackable = No
+|noteable1 = Yes
+|noteable2 = No
+|options1 = Wield, Drop
+|options2 = Wield, Check, Uncharge, Drop
+|wornoptions = Check
+|examine = A magical elven sword.
+|value = 5000000
+|weight = 1.814
+|exchange1 = Yes
+|exchange2 = No
+|id1 = 23997
+|id2 = 23995
+|leagueRegion = Tirannwn
+}}
+{{Synced switch
+|version1=[[File:Blade of saeldor (inactive) detail.png|left|140px]]
+|version2=[[File:Blade of saeldor detail.png|left|140px]]
+}}
+The '''blade of Saeldor''' is a one-handed sword that once belonged to [[Saeldor]], an elite elven warrior, that can be created from an [[enhanced crystal weapon seed]]. Requiring level 80 [[Attack]] to wield, it provides the highest strength and slash bonus out of any weapon for its [[attack speed]], surpassing the [[abyssal tentacle]] as the best [[slash weapon]]. It is tied for the strongest one-handed melee weapon with the [[Ghrazi rapier]] and the [[Inquisitor's mace]], though these weapons are weaker than [[Osmumten's fang]] against high-defence monsters.
+
+On unprotected death in [[Player killing|PvP]], the inactive blade is dropped, and all shards used to charge it will be lost. In [[PvM]] on the other hand, all current charges will be kept upon death.
+
+==Combat stats==
+{{Infobox Bonuses
+|version1 = Inactive
+|version2 = Charged
+|astab1 = 0
+|astab2 = +55
+|aslash1 = 0
+|aslash2 = +100
+|acrush = 0
+|amagic = 0
+|arange = 0
+|dstab = 0
+|dslash = 0
+|dcrush = 0
+|dmagic = 0
+|drange = 0
+|str1 = 0
+|str2 = +93
+|rstr = 0
+|mdmg = 0
+|prayer = 0
+|slot = weapon
+|speed = 4
+|attackrange = 1
+|combatstyle = Slash Sword
+|image1 = [[File:Blade of saeldor (inactive) equipped.png|160px]]
+|image2 = [[File:Blade of saeldor equipped.png|160px]]
+|altimage1 = [[File:Blade of saeldor (inactive) equipped female.png|160px]]
+|altimage2 = [[File:Blade of saeldor equipped female.png|160px]]
+}}
+
+{{CombatStyles|Slash Sword|speed=4|attackrange=1}}
+
+==Creation==
+Players can create the blade of Saeldor via a [[singing bowl]] by combining 100 [[crystal shard]]s and an [[enhanced crystal weapon seed]]. Doing so requires level 82 [[Smithing]] and [[Crafting]] to [[crystal singing|sing]] the crystal (the levels can be [[Temporary skill boost|boosted]]), and grants 5,000 experience in both skills. If the player does not meet the Smithing and Crafting requirements, they can have [[Conwenna]] or [[Reese]] sing the crystal for them for an extra 50 crystal shards, for a total of 150.
+{{#vardefine:crystalshardvalue|{{#ifexpr:{{#vardefineecho:seedvalue|{{GEP|Enhanced crystal teleport seed}} / 150}} > {{#vardefineecho:divinesupercombatvalue|({{GEP|Divine super combat potion(4)}} - {{GEP|Super combat potion(4)}}) / 0.4}} | {{#var:seedvalue}} | {{#var:divinesupercombatvalue}}}}}}
+{{Recipe
+|skill1 = Smithing
+|skill1lvl = 82
+|skill1boostable = Yes
+|skill1exp = 5,000
+|skill2 = Crafting
+|skill2lvl = 82
+|skill2boostable = Yes
+|skill2exp = 5,000
+|members = Yes
+|ticks = 5
+|ticksnote = Takes 5 ticks to create an entire inventory
+|facilities = Singing bowl
+|mat1 = Enhanced crystal weapon seed
+|mat2 = Crystal shard
+|mat2quantity = 100
+|mat2cost = {{#var:crystalshardvalue}}
+|mat2itemnote = Value based on {{#ifexpr:{{#var:seedvalue}} > {{#var:divinesupercombatvalue}} | the cost of obtaining by exchanging [[enhanced crystal teleport seed]]s with [[Amrod]] | the potential profit of using the crystal shards to create [[divine super combat potion]]s}}
+|output1 = Blade of saeldor
+|output1cost = {{GEP|Blade of saeldor (inactive)}} + {{#var:crystalshardvalue}} * (10000 / 100)
+|output1itemnote = Starts with 10,000 charges. Value is that of an inactive blade plus the cost of charging it. The tradeable inactive blade is worth {{Coins|{{GEP|Blade of saeldor (inactive)}}}}.
+}}
+{{Recipe
+|members = Yes
+|ticks = 0
+|mat1 = Blade of saeldor (c)
+|mat1cost = {{GEP|Blade of saeldor (inactive)}} + {{#var:crystalshardvalue}} * (100000 / 100)
+|output1 = Blade of saeldor (inactive)
+|output1pic = Blade of saeldor (inactive)
+|output1cost = {{GEP|Blade of saeldor (inactive)}}
+}}
+
+==Degradation==
+When created, the blade starts off at 10,000 charges and degrades like all [[crystal equipment]], with one charge being depleted for each hit, whether it is a successful one or not; once the blade's charges have been fully depleted, it will become inactive and lose its stat bonuses until more charges are added to it. Wearing an [[elven signet]] '''will not''' provide the chance to not consume charges.
+
+In order to add charges to the blade, [[crystal shard]]s must be used on it (this can be done before it is inactive as well), with each shard granting 100 charges, up to a maximum of 20,000. Unlike other crystal equipment, players cannot directly revert the blade to an [[enhanced crystal weapon seed]]. In order to receive the seed back, players must bring an inactive blade to a [[singing bowl]] to revert it, costing 250 crystal shards. This is not recommended, as players can just sell the inactive blade on the [[Grand Exchange]].
+
+Players can configure the charges while the weapon is in their bank by right-clicking on Configure-Charges, as long as players have the required materials.
+
+Using the shard value of making [[divine super combat potion]]s, the cost per charge is {{Coins|({{GEP|Divine super combat potion(4)}}-{{GEP|Super combat potion(4)}})*0.025}}. Using the shard cost of trading in [[enhanced crystal teleport seed]]s to [[Amrod]], the most efficient option for buying crystal shards directly, the cost per charge is {{Coins|{{GEP|Enhanced_crystal_teleport_seed}}*0.00006666666}}. As a comparison, the [[abyssal tentacle]] costs {{Coins|{{GEP|Abyssal whip|0.0001}}}} per charge.
+
+==Upgrading==
+The blade can be upgraded by [[Blade of saeldor (c)|corrupting]] it, which requires bringing the blade and 1,000 [[crystal shard]]s to a [[singing bowl]]. Doing so requires level 82 [[Smithing]] and [[Crafting]] (both levels can be [[Temporary skill boost|boosted]]), and grants no experience. If the player does not meet the Smithing and Crafting requirements, they can have [[Conwenna]] or [[Reese]] sing the crystal for them for an extra 500 crystal shards.
+
+The corrupted blade stays charged permanently, and does not consume any [[Crystal shard|crystal shards]]. While the infinite version is untradeable, it can be reverted to an uncharged state at any time, but the shards used will be permanently lost in doing so.
+
+Progress can also be made towards corruption through consuming charges with the blade, indicated through the "Check" option. Each 1% progress is equivalent to 1,000 charges used, which costs 10 crystal shards. Any combination of progress towards corruption, charges in the blade, and crystal shards can be used to meet the 1,000 crystal shard requirement to corrupt the blade. For example, a newly created blade will have 10,000 charges and only costs 900 crystal shards to corrupt. 
+
+If the blade reaches 100% progress towards corruption, it will still continue to consume charges until it is corrupted at the singing bowl, and the level 82 Smithing and Crafting requirements are still needed to avoid paying Conwenna or Reese an extra 500 crystal shards to corrupt it on the player's behalf.
+
+If purchasing crystal seeds to [[Crystal shard#Exchanging_seeds|exchange into shards]], the cost for corrupting the blade is {{Coins|{{Min|{{GEP|Crystal weapon seed}}/10|{{GEP|Crystal tool seed}}/100|{{GEP|Enhanced crystal teleport seed}}/150|{{GEP|Crystal armour seed}}/250|{{GEP|Enhanced crystal weapon seed}}/1500}}*1000}}.
+
+==Products==
+{{Uses material list|Blade of saeldor|Blade of saeldor (inactive)}}
+
+==Used in recommended equipment==
+{{Used in recommended equipment|Blade of saeldor}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 22 July 2026
+|update = Summer Sweep-Up Gear & PvM Changes
+|change = The Blade of Saeldor has received the following changes:
+* [[Slash attack]] bonus increased from +94 to +100.
+* [[Strength bonus]] increased from +89 to +93.
+}}
+{{Subject changes
+|date = 5 March 2025
+|update = Game Jam: Charges QoL
+|change = 
+* Charging the blade now contributes to the amount of [[crystal shard]]s required to upgrade it to a [[Blade of saeldor (c)|corrupted blade of Saeldor]].
+* The Blade of Saeldor supports a bank item option for changing charges.
+}}
+{{Subject changes
+|date = 14 August 2024
+|update = Slayer Partners
+|change = The Blade of Saeldor now has its original sound again.
+}}
+{{Subject changes
+|date = 7 August 2024
+|update = Poll 82 Changes
+|change = The weapon's attack sound was changed to that of firing a bow.
+}}
+{{Subject changes
+|date = 13 September 2023
+|update = The Path of Glouphrie
+|poll = 
+|change = The charged blade now has a right-click "Check" option whilst equipped.
+}}
+{{Subject changes
+|date = 11 May 2022
+|update = Equipment Rebalance Tier Changes & Poll 76
+|change = The blade of Saeldor now requires level 80 Attack to wield instead of level 75 Attack.
+}}
+{{Subject changes
+|date = 30 June 2021
+|update = Phosani's Nightmare
+|change = The blade is no longer obtained from [[The Gauntlet]]; in its place, the [[enhanced crystal weapon seed]] is now dropped instead, and the blade is crafted from the seed.
+}}
+{{Subject changes
+|date = 8 April 2020
+|update = Poll 70 Improvements
+|poll = Old School Content Poll 70: Game Improvements
+|change = The blade can now be made non-degradeable by bringing it and 1,000 crystal shards to a singing bowl.
+}}
+{{Subject changes
+|date = 22 August 2019
+|update = Kill Death Ratios and Web Slashing
+|poll = Crystal kit charges, Elves and the Iorwerth Dungeon
+|change = The number of charges the Blade of Saeldor receives per crystal shard has been increased from 25 to 100, and the maximum charges possible has been increased from 2,500 to 20,000.
+}}
+{{Subject changes footer}}
+
+==Trivia==
+*In {{WP|J.R.R. Tolkien}}'s constructed elvish language, {{WP|Sindarin}}, ''Saeldor'' means either "wise land" or "wise king".
+*In the [[Poll:Song of the Elves rewards|Song of the Elves rewards]] poll, the Blade of Saeldor was proposed to have a [[special attack]] called ''Saeldor's Strike'', which consumes 100% of the player's special attack energy and deals 50% additional damage, as well as knockback and stun the target like the [[dragon spear]]'s special attack does. It only received 70.5% votes in favour, 4.5% short of passing the poll.
+* In ''RuneScape 3'', the blade is available as a cosmetic weapon override.
+
+{{Slash weapons}}
+{{Crystal items}}
+{{The Gauntlet}}
+
+[[Category:Items with charges]]

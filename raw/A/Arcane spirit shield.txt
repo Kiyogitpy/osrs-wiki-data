@@ -1,0 +1,118 @@
+{{External|rs}}
+{{redirect3|Arc|For other uses, see [[Arceuus]], [[Arceuus spellbook]], [[Arclight]], or [[Arcane prayer scroll]]}}
+{{redirect2|Arcane|the music track|Arcane (music track)|the developer|Mod Arcane}}
+{{Infobox Item
+|name = Arcane spirit shield
+|image = [[File:Arcane spirit shield.png]]
+|release = [[16 October]] [[2014]]
+|update = Corporeal Beast
+|members = Yes
+|quest = No
+|tradeable = Yes
+|equipable = Yes
+|stackable = No
+|noteable = Yes
+|options = Wield, Drop
+|examine = An ethereal shield with an arcane sigil attached to it.
+|value = 2000000
+|weight = 2.000
+|exchange = Yes
+|id = 12825
+}}
+[[File:Arcane spirit shield detail.png|120px|left]]
+The '''arcane spirit shield''' requires 75 [[Defence]], 65 [[Magic]] and 70 [[Prayer]] to wield. 
+
+It is made by attaching an [[arcane sigil]], a rare drop from the [[Corporeal Beast]], to a [[blessed spirit shield]] using a [[hammer]] at an [[anvil]]; this process requires 90 [[Prayer]] and 85 [[Smithing]]. Players without the required skill levels to create the shield may ask [[Abbot Langley]] in the [[Edgeville Monastery]] to combine the sigil and the blessed spirit shield, for a fee of 1,500,000 coins.
+
+Abbot Langley can also remove the sigil from the shield, though this destroys the blessed spirit shield; this is usually done in order to use the sigil to fortify [[Elidinis' ward]] into an [[Elidinis' ward (f)|Elidinis' ward (f).]]
+
+The shield's defensive bonuses are identical to the [[blessed spirit shield]], but provides an additional Magic attack bonus of +20 and [[Magic damage]] bonus of +3%. Its counterpart, the [[spectral spirit shield]], instead provides a Magic defence bonus of +30 and a unique [[passive effect]].
+
+==Combat stats==
+{{Infobox Bonuses
+|astab = 0
+|aslash = 0
+|acrush = 0
+|amagic = +20
+|arange = 0
+|dstab = +53
+|dslash = +55
+|dcrush = +73
+|dmagic = +2
+|drange = +52
+|str = 0
+|rstr = 0
+|mdmg = 3
+|prayer = +3
+|slot = shield
+|image = [[File:Arcane spirit shield equipped.png|160px]]
+|altimage = [[File:Arcane spirit shield equipped female.png|165px]]
+}}
+
+==Creation==
+===Smithing===
+{{Recipe
+|skill1 = Prayer
+|skill1lvl = 90
+|skill1boostable = No
+|skill1exp = 0
+|skill2 = Smithing
+|skill2lvl = 85
+|skill2boostable = Yes
+|skill2exp = 1800
+|members = Yes
+|ticks = 
+|tools = Hammer
+|facilities = Anvil
+|mat1 = Blessed spirit shield
+|mat2 = Arcane sigil
+|output1 = Arcane spirit shield
+|output1subtxt = Smithing
+}}
+
+===Abbot Langley===
+{{Recipe
+|members = Yes
+|ticks = 
+|facilities = Abbot Langley
+|mat1 = Blessed spirit shield
+|mat2 = Arcane sigil
+|mat3 = Coins
+|mat3cost = 1
+|mat3quantity = 1500000
+|output1 = Arcane spirit shield
+|output1subtxt = Abbot Langley
+}}
+
+==Comparison==
+The shield has the same defensive bonuses as the blessed spirit shield, though it also gives a +20 Magic attack bonus and a +3% [[Magic damage]] bonus. This makes it the second best off-hand Magic attack item in the game, outclassed only by [[Elidinis' ward (f)]] at +25, which also offers a +5% [[Magic damage]] bonus. The ancient wyvern shield (+15) offers more defence against stab, slash and magic attacks when fully charged, but penalises ranged defence, unlike the arcane spirit shield.
+
+Like the other spirit shields, it also gives a small Prayer bonus and has no offensive penalties, making it suitable for all styles of combat. Its substantial Magic attack bonus, however, makes it most suited for mages.
+
+==Used in recommended equipment==
+{{Used in recommended equipment|Arcane spirit shield}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 29 May 2024
+|update = Project Rebalance: Combat Changes
+|change = The [[Magic damage]] bonus has been increased from 0% to 3%.
+}}
+{{Subject changes
+|date = 24 August 2022
+|update = Tombs of Amascut
+|poll = 
+|change = The arcane sigil can now be removed from the arcane spirit shield by speaking to Abbot Langley.
+}}
+{{Subject changes
+|date = 14 June 2018
+|update = Teleport Options & Tidying Up
+|change = The arcane spirit shield, along with the others, was made slightly clearer in-game. Characters with Body type B also now have their own unique model, reducing the distance between the shields and their bodies.
+}}
+{{Subject changes footer}}
+
+{{Corporeal Beast}}
+{{Magic armour}}
+{{Prayer items}}
+[[Category:Items subject to Grand Exchange item sink]]

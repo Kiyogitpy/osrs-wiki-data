@@ -1,0 +1,40 @@
+{{Mmgtable
+|Activity = Making dough
+|Image = {{#switch:{{MaxPrice|Pastry dough|Pizza base||format=item|link=n}}
+|Pastry dough = [[File:Pastry dough detail.png|250px]]
+|Pizza base = [[File:Pizza base detail.png|250px]]
+}}
+|Skill = {{SCP|Cooking|32}}
+|Item =
+* [[Chef's hat]]
+* [[Pot]]
+* [[Jug]]
+|Quest = None
+|Other = None
+|Other Benefits = None
+|isperkill = y
+|kph = 338 <!-- 13 inventories of focus -->
+|kph name = Dough per hour
+|Output1 = {{MaxPrice|var=item|Pizza base|Pastry dough|format=item|link=n}}
+|Location = [[Cooks' Guild]]
+|Category = Processing
+|Members = No
+|Intensity = High
+|Details = 
+Currently [[pizza base]] sells for {{Coins|{{GEP|Pizza base}}}} and [[pastry dough]] sells for {{Coins|{{GEP|Pastry dough}}}}, meaning making {{MaxPrice|var=item|Pizza base|Pastry dough|format=item}} provides more profit.
+
+Take 1 [[pot]] and [[jug]] from the top floor of the [[Cooks' Guild]] if required.
+# Pick 26 [[wheat]] from behind the guild building
+# Run to the top floor of the [[Cooks' Guild]]
+# Fill hopper with [[wheat]] then operate the hopper controls
+# Repeat with the remaining [[wheat]] in your inventory
+# Go to the bottom floor in between the [[sink]] and the [[flour bin]]
+# Use the [[jug]] on the sink
+# Fill the [[pot]] with flour from the mill. ''Note:'' Using the pot on the bin is not required
+# Use the [[jug of water]] on the [[pot of flour]]
+# Make {{MaxPrice|var=item|Pizza base|Pastry dough|format=item}}
+# Repeat steps 6-9 until the bin is empty
+# Deposit the {{MaxPrice|var=item|Pizza base|Pastry dough|format=item}} at [[Varrock#West_bank|Varrock west bank]]
+
+}}
+{{Money making}}

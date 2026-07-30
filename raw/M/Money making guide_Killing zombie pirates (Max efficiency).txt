@@ -1,0 +1,181 @@
+{{#vardefine:herbVal|{{#expr:1/128 * (32*{{GEP|Grimy guam leaf}} + 24*{{GEP|Grimy marrentill}} + 18*{{GEP|Grimy tarromin}} + 14*{{GEP|Grimy harralander}} + 11*{{GEP|Grimy ranarr weed}} + 8*{{GEP|Grimy irit leaf}} + 6*{{GEP|Grimy avantoe}} + 5*{{GEP|Grimy kwuarm}} + 4*{{GEP|Grimy cadantine}} + 3*{{GEP|Grimy lantadyme}} + 3*{{GEP|Grimy dwarf weed}})}}}}<!-- skipping whitespace
+-->{{#vardefine:druidsPerZombie|0.18}}
+{{MMGWarning|This method takes place in the Wilderness.}}
+{{Mmgtable
+|Activity = Killing [[Zombie pirate]]s
+|Version = Wilderness
+|Image = [[File:Chaos_Temple.png|500px]]
+|Skill =
+* {{SCP|Ranged|80+}} recommended for [[Venator bow]]
+* {{SCP|Prayer|37}} for [[Protect from magic]]
+|Item =
+* [[Venator bow]] (or [[Craw's bow]]/[[Webweaver bow]])
+* [[Dizana's quiver]] or [[Ava's Assembler]]
+* [[Elite Void Knight equipment]]
+* [[Venator ring]] or [[ring of the gods (i)]]
+* [[Dwarf multicannon]]
+* [[Burning amulet]]
+* [[Looting bag]]
+* [[Herb sack]]
+* [[Rune pouch]] (locked)
+* [[Salve amulet (ei)]]
+* [[Blighted]] food
+* [[Blighted super restores]], [[divine bastion potion]]s,<br>[[Prayer regeneration potion]]s
+|Quest = [[Dwarf Cannon]] <br> [[Animal magnetism]] for [[Ava's device|Ava's devices]] <br>
+[[Haunted mine]] for [[Salve amulet(ei)]]
+|Other =
+* [[Medium Wilderness Diary]]
+* [[Hard Western Provinces Diary]] for elite void
+|Other Benefits = Varies {{SCP|Combat}}
+|isperkill = y
+|kph = 1200
+|Input1 = Steel cannonball
+|Input1num = 1.8
+|Input2 = Burning amulet(5)
+|Input2num = .5
+|Input2isph = Yes
+|Input3 = Amethyst arrow
+|Input3num= .2
+|Input4 = Blighted manta ray
+|Input4num= 10
+|Input4isph = Yes
+|Input5 = Blighted super restore(4)
+|Input5num= 8
+|Input5isph = Yes
+|Input6 = Prayer regeneration potion(4)
+|Input6num= 1.5
+|Input6isph = Yes
+|Output1 = Blood rune
+|Output1num = 45*(4/378)
+|Output2 = Death rune
+|Output2num = 60*(4/378)
+|Output3 = Chaos rune
+|Output3num = 60*(4/378) + 7*(5/129)*{{#var:druidsPerZombie}}
+|Output4 = Mind rune
+|Output4num = 60*(4/378) + 22*(5/129)*{{#var:druidsPerZombie}}
+|Output5 = Battlestaff
+|Output5num = 2*(8/378)
+|Output6 = Adamant platebody
+|Output6num = 1*(6/378)
+|Output7 = Rune med helm
+|Output7num = 1*(6/378)
+|Output8 = Rune warhammer
+|Output8num = 1*(6/378)
+|Output9 = Rune battleaxe
+|Output9num = 1*(6/378)
+|Output10 = Rune longsword
+|Output10num = 1*(6/378)
+|Output11 = Rune sword
+|Output11num = 1*(6/378)
+|Output12 = Rune mace
+|Output12num = 1*(6/378)
+|Output13 = Dragon dagger
+|Output13num = 1*(1/378)
+|Output14 = Dragon longsword
+|Output14num =  1*(1/378)
+|Output15 = Dragon scimitar
+|Output15num =  1*(1/378)
+|Output16 = Blighted ancient ice sack
+|Output16num =  20*(12/378)
+|Output17 = Blighted anglerfish
+|Output17num = 10*(12/378)
+|Output18 = Blighted manta ray
+|Output18num = 10*(12/378)
+|Output19 = Blighted karambwan
+|Output19num = 10*(12/378)
+|Output20 = Blighted super restore(4)
+|Output20num = 2*(12/378)
+|Output21 = Zombie pirate key
+|Output21num = 1*(16/378)
+|Output22 = Coins
+|Output22num = 4500*(12/378) + (80*(7/129) + 250*(6/129))*{{#var:druidsPerZombie}}
+|Output22value = 1
+|Output23 = Steel cannonball
+|Output23num = 60*(12/378)
+|Output24 = Gold ore
+|Output24num = 10*(12/378)
+|Output25 = Adamant seeds
+|Output25num = 7.5*(8/378)
+|Output26 = Teleport anchoring scroll
+|Output26num = 1*(1/20000)
+|Output27 = Elder chaos hood
+|Output27num = 1/1419 * {{#var:druidsPerZombie}}
+|Output28 = Elder chaos robe
+|Output28num = 1/1419 * {{#var:druidsPerZombie}}
+|Output29 = Elder chaos top
+|Output29num = 1/1419 * {{#var:druidsPerZombie}}
+|Output30 = Herbs
+|Output30num = {{#var:druidsPerZombie}} * 55/129 * 2.18 <!--2.18 herb qty on average when rolling herb table-->
+|Output30value = {{#var:herbVal}} <!-- price of one roll on the herb drop table with 1x herb qty-->
+|Output30note = from the [[herb drop table]]
+|Location = [[Chaos Temple (Wilderness)]], in circa level 11-12 [[Wilderness]]
+|Category = Combat/Low
+|Members = Yes
+|Intensity = High
+|Details = '''The profit rate assumes {{#var:kph}} kills per hour. Your actual profits may be higher or lower depending on your speed and luck. Dying to PKers significantly reduces profit.'''
+
+[[Zombie pirates]] are found in the [[Wilderness]] at the [[Chaos Temple (Wilderness)]]. They reside in low-level Wilderness in multi-combat, constantly in combat with [[Elder Chaos druid|elder chaos druids]]. Both will constantly aggress the player, and the druids will repeatedly cast [[Tele Block]].
+
+Zombie pirates have a lucrative drop table, including alchables, runes, blighted supplies, and the very rare [[zombie champion scroll]]. They are the only monsters to drop the stackable [[adamant seeds]], [[Zombie pirate key|zombie pirate keys]], which can be used at the [[Zombie Pirate's Locker|zombie pirate's locker]], and very rarely the [[teleport anchoring scroll]]. When on a [[Slayer task/Zombies|zombie slayer task]] from [[Krystilia]], they may also drop [[Larran's keys]].
+
+==General strategy==
+{{Map|width=300|height=300|align=right|mtype=pin|icon=redPin|x=3245|y=3600|caption=Ideal cannon placement.}}
+
+A [[burning amulet]] can be used to quickly reach the Chaos Temple. Due to the dangerous nature of the area, shorter trips and frequent banking are advised. Pray [[Protect from Magic]] at all times to avoid taking damage from the chaos druids.
+
+Place a [[Dwarf multicannon|cannon]] at the spot shown on the map. It will kill zombie pirates and elder chaos druids at approximately a 4.5:1 ratio.
+
+Using the altar to restore prayer is an option, but potions may be preferable due to the time it takes to run to the altar and back cutting into potential profits.
+
+In the event of an attack by [[PKers]], abandon the cannon and choose an escape route:
+*Directly south, over the bridge towards the [[Wilderness ditch]].
+*North then south-east to cross the [[stepping stone]] [[shortcut]] (requiring level 72 [[Agility]]) if you are situated at the north side of the Chaos temple.
+*Running north-west to [[Ferox Enclave]] is not recommended, as PKers often come in pairs and block this route.
+
+==Gear setup==
+{{Equipment|align=right
+|head = Void ranger helm
+|cape = Blessed dizana's quiver
+|neck = Salve amulet(ei)
+|ammo = Dragon arrow 5;Dragon arrow
+|ammoquantity = 100
+|weapon = Venator bow
+|torso = Elite void top
+|legs = Elite void robe
+|shield = 
+|gloves = Void knight gloves
+|boots = Shayzien boots (5)
+|ring = Venator ring
+}}
+
+{{Inventory|align=right
+|Steel cannonball\1000|Phoenix necklace|Blighted manta ray|Saradomin brew(4)
+|Blighted manta ray|Saradomin brew(4)|Blighted manta ray|Saradomin brew(4)
+|Blighted manta ray|Blighted karambwan|Saradomin brew(4)|Blighted super restore(4)
+|Saradomin brew(4)|Blighted super restore(4)|Blighted super restore(4)|Blighted super restore(4)
+|Cannon base|Burning amulet|Blighted super restore(4)|Prayer regeneration potion(4)
+|Looting bag|Cannon stand|Divine bastion potion(4)|Open herb sack;Herb sack#Open
+|Cannon barrels|Cannon furnace|Divine bastion potion(4)|Divine rune pouch;Divine rune pouch#Locked}}
+
+{{Rune pouch|align=right
+|Nature rune\100
+|Fire rune\500
+|Air rune\100
+|Law rune\100
+}}
+Upon arriving, placing the cannon and disposing of burning amulet will open 5 inventory slots to alchemize loot. All other unstackable loot can be added to a closed [[looting bag]]. The druids commonly drop herbs, so it is recommended to also bring an [[herb sack]]. [[Air rune|Air]] and [[Law rune|law runes]] are useful for casting [[telekinetic grab]] to save time collecting loot, and can also double as a [[Camelot teleport]] for banking.
+
+A [[venator bow]] works especially well in this area due to its low [[Items Kept on Death#Guide risk value|risk]] and ability to hit multiple targets.
+
+Dying with this setup costs around {{nocoins|530000+500000+{{GEP|trouver parchment}}+400000|c}} in total: {{nocoins|530000}} to repair the [[Elite Void Knight equipment]], {{nocoins|500000+{{GEP|trouver parchment}}}} to re-obtain the rune pouch, and approximately {{nocoins|400000}} to replace lost supplies. The [[herb sack]] and [[salve amulet(ei)]] will go to a [[gravestone]] with no fee, but its contents will be granted to the player killer. Running further north past level 20 Wilderness is not advised, as the player would lose unprotected and non-locked items or pay a large fee for locked items.
+
+Locking a rune pouch with a [[trouver parchment]] is '''highly recommended''', as a regular (non-locked) [[rune pouch]] is always lost on death to a player, even below level 20 Wilderness.
+
+A large portion of risk (from 2.5m down to about 1m) can be mitigated by not bringing a locked rune pouch at the expense of 3 inventory slots. In that case it is advised to bank more frequently. The [[blessed Dizana's quiver]] and [[venator ring]] can also be downgraded to an [[Ava's assembler|assembler]] and [[ring of the gods (i)]], although both items will be protected upon death regardless. Upgrading boots is not advised as it poses only marginal benefit, yet increases risk by 250k gp by protecting over one Void item.
+
+==See also==
+{{Mmgsection|Killing zombie pirates (Budget)|mobname=zombie pirates}}
+}}
+
+{{Money making}}
+[[Category:MMG/Combat]]

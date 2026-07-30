@@ -1,0 +1,69 @@
+{{external|rs=Attuned crystal teleport seed}}
+{{Infobox Item
+|name = Eternal teleport crystal
+|image = [[File:Eternal teleport crystal.png]]
+|release = [[25 July]] [[2019]]
+|update = Song of the Elves
+|members = Yes
+|quest = No
+|tradeable = No
+|equipable = No
+|stackable = No
+|noteable = No
+|options = Lletya, Prifddinas, Toggle, Drop
+|examine = A powerful teleportation crystal.
+|value = 500
+|weight = 0.001
+|id = 23946
+}}
+[[File:Eternal teleport crystal detail.png|left|100px]]
+The '''eternal teleport crystal''' is an item that can be used to teleport to [[Lletya]] and [[Prifddinas]], in a similar fashion to the [[teleport crystal]], but with infinite charges. You cannot obtain it before completing [[Song of the Elves]].
+
+Players can create an eternal teleport crystal via a [[singing bowl]] by combining an [[enhanced crystal teleport seed]] and 100 [[crystal shard]]s. Doing so requires level 80 [[Smithing]] and [[Crafting]] to [[crystal singing|sing]] the crystal (the levels can be [[Temporary skill boost|boosted]]), and grants 5,000 experience in both skills. If the player does not meet the Smithing and Crafting requirements, they can have [[Conwenna]] or [[Reese]] sing the crystal for them for an extra 50 crystal shards, for a total of 150, you are also not granted the experience if made for you.
+
+==Creation==
+{{#vardefine:crystalshardvalue|{{#ifexpr:{{#vardefineecho:seedvalue|{{GEP|Enhanced crystal teleport seed}} / 150 round 0}} > {{#vardefineecho:divinesupercombatvalue|({{GEP|Divine super combat potion(4)}} - {{GEP|Super combat potion(4)}}) / 0.4}} | {{#var:seedvalue}} | {{#var:divinesupercombatvalue}}}}}}
+{{Recipe
+|skill1 = Smithing
+|skill1lvl = 80
+|skill1boostable = Yes
+|skill1exp = 5,000
+|skill2 = Crafting
+|skill2lvl = 80
+|skill2boostable = Yes
+|skill2exp = 5,000
+|members = Yes
+|ticks = 3
+|ticksnote = Takes 3 ticks to create an entire inventory
+|facilities = Singing bowl
+|mat1 = Enhanced crystal teleport seed
+|mat2 = Crystal shard
+|mat2quantity = 100
+|mat2cost = {{#var:crystalshardvalue}}
+|mat2itemnote = Value based on {{#ifexpr:{{#var:seedvalue}} > {{#var:divinesupercombatvalue}} | the cost of obtaining by exchanging [[enhanced crystal teleport seed]]s with [[Amrod]] | the potential profit of using the crystal shards to create [[divine super combat potion]]s}}
+|output1 = Eternal teleport crystal
+|output1cost = No
+}}
+
+==Teleportation options==
+{{TeleportLocationTableHead}}
+{{TeleportLocationLine|name=[[Lletya]]|x=2328|y=3170}}
+{{TeleportLocationLine|name=[[Prifddinas]]|x=3265|y=6067|mapID=29}}
+{{TableBottom}}
+{{Notelist|group=L}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 23 May 2024
+|update = Minigame Tweaks, Skilling Adjustments & more!
+|change = The left-click option on elven teleport crystals can now be toggled between [[Lletya]] and [[Prifddinas]].
+}}
+{{Subject changes
+|date = 2 April 2020
+|update = Easter Event (2 April 2020)
+|change = Eternal teleport crystals are now prioritised over a greater selection of other items upon death.
+}}
+{{Subject changes footer}}
+{{Crystal items}}
+{{Teleportation items}}

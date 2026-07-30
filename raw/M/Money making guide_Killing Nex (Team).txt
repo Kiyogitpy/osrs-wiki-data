@@ -1,0 +1,121 @@
+{{Mmgtable
+|Activity = Killing [[Nex]]
+|Image = [[File:Fighting Nex.png|300px]]
+|Skill =
+* {{SCP|Ranged|90+}} recommended
+* {{SCP|Defence|90+}} recommended
+* {{SCP|Magic|85+}} recommended for magic defence and [[resurrection spells|summoning thralls]]
+* {{SCP|Prayer|74+}} recommended for [[rigour]]
+|Item =
+* Ranged: [[Zaryte crossbow]] with [[Ruby dragon bolts (e)]], [[Masori armour|Fortified Masori armour]] or [[Armadyl armour]]<br/>
+[[Necklace of anguish]], [[Lightbearer]], [[Ava's assembler]], [[Zaryte vambraces]] or [[Ancient bracers]]<br/>
+[[Pegasian boots]] or [[Ancient d'hide boots]]<br/>
+* Other: (for attacking [[Nex#Bodyguards|Nex's minions]] and [[Blood reaver|Blood reavers]]): [[Twisted bow]] with [[Dragon arrows]] or [[Toxic blowpipe]] with [[Amethyst darts|Amethyst]] / [[Dragon darts|Dragon]] darts<br/>
+* Breaking ice prison: [[Stab]] or [[Crush]] weapons with high accuracy bonus - [[Dragon warhammer]], [[Osmumten's fang]], [[Inquisitor's mace]], [[Zamorakian hasta]]<br/>
+* Other: [[Rune pouch]] containing runes for [[resurrection spells|thralls]]
+* '''For recommended equipment and recommended inventory, see this page:'''
+* [[Nex/Strategies#Equipment]]<br/>
+|Quest =
+* Partial completion of [[Troll Stronghold]] (must have defeated [[Dad]]) or completion of [[easy Combat Achievements]]
+* [[The Frozen Door]] [[miniquest]]
+|Intensity = High
+|Other = None
+|Other Benefits = Varies {{SCP|Combat}}
+|isperkill = y
+{{#vardefine:regchance|0.9767}} <!-- Chance player will receive regular loot (i.e. no unique) -->
+|kph = 10
+|Input1 = Anglerfish
+|Input1num = 0.25
+|Input2 = Ranging potion(4)
+|Input2num = 0.75
+|Input3 = Saradomin brew(4)
+|Input3num = 3
+|Input4 = Sanfew serum(4)
+|Input4num = .125
+|Input5=Super restore(4)
+|Input5num=2.5
+|Input6=Ruby dragon bolts (e)
+|Input6num=12.2
+|Input7=Dragon arrow
+|Input7num=5
+|Input8 = Resurrect Greater Ghost
+|Input8num = 45
+|Input8value = {{GEP|Fire rune|10}} + {{GEP|Blood rune|5}} + {{GEP|Cosmic rune}}
+|Input8isph = true
+|Output1 = Zaryte vambraces
+|Output1num = {{#expr:1*(1/172)*(1/5)*(1.02)}} <!-- 10% bonus divided by number of players -->
+|Output2 = Nihil horn
+|Output2num = {{#expr:1*(1/258)*(1/5)*(1.02)}}
+|Output3 = Torva full helm (damaged)
+|Output3num = {{#expr:1*(1/258)*(1/5)*(1.02)}}
+|Output4 = Torva platebody (damaged)
+|Output4num = {{#expr:1*(1/258)*(1/5)*(1.02)}}
+|Output5 = Torva platelegs (damaged)
+|Output5num = {{#expr:1*(1/258)*(1/5)*(1.02)}}
+|Output6 = Ancient hilt
+|Output6num = {{#expr:1*(1/516)*(1/5)*(1.02)}}
+|Output7 = Blood rune
+|Output7num = {{#expr:2*((1/22)*130)*(1.02)*{{#var:regchance}}}}
+|Output8 = Death rune
+|Output8num = {{#expr:2*((1/22)*102)*(1.02)*{{#var:regchance}}}}
+|Output9 = Soul rune
+|Output9num = {{#expr:2*((1/22)*125)*(1.02)*{{#var:regchance}}}}
+|Output10 = Dragon bolts (unf)
+|Output10num = {{#expr:2*((1/22)*41)*(1.02)*{{#var:regchance}}}}
+|Output11 = Steel cannonball
+|Output11num = {{#expr:2*((1/22)*136)*(1.02)*{{#var:regchance}}}}
+|Output12 = Air rune
+|Output12num = {{#expr:2*((1/22)*595)*(1.02)*{{#var:regchance}}}}
+|Output13 = Fire rune
+|Output13num = {{#expr:2*((1/22)*746)*(1.02)*{{#var:regchance}}}}
+|Output14 = Water rune
+|Output14num = {{#expr:2*((1/22)*717)*(1.02)*{{#var:regchance}}}}
+|Output15 = Onyx bolts (e)
+|Output15num = {{#expr:2*((1/22)*16)*(1.02)*{{#var:regchance}}}}
+|Output16 = Air orb
+|Output16num = {{#expr:2*((1/22)*10)*(1.02)*{{#var:regchance}}}}
+|Output17 = Uncut ruby
+|Output17num = {{#expr:2*((1/22)*12)*(1.02)*{{#var:regchance}}}}
+|Output18 = Uncut diamond
+|Output18num = {{#expr:2*((1/22)*8)*(1.02)*{{#var:regchance}}}}
+|Output19 = Wine of zamorak
+|Output19num = {{#expr:2*((1/22)*7)*(1.02)*{{#var:regchance}}}}
+|Output20 = Coal
+|Output20num = {{#expr:2*((1/22)*47)*(1.02)*{{#var:regchance}}}}
+|Output21 = Runite ore
+|Output21num = {{#expr:2*((1/22)*12)*(1.02)*{{#var:regchance}}}}
+|Output22 = Nihil shard
+|Output22num = {{#expr:(((5/82)*16.5)+((8/209)*18)*(1.05))*(1.02)*{{#var:regchance}}}} <!--82.5 / 5 first roll qty, 90/5 second roll qty. Assume quotes shard rates are for each loot roll-->
+|Output23 = Blood essence
+|Output23num = {{#expr:2*((1/22)*1)*(1.02)*{{#var:regchance}}}}
+|Output24 = Coins
+|Output24num = {{#expr:2*((1/22)*14115)*(1.02)*{{#var:regchance}}}}
+|Output24value = 1
+|Output25 = Rune sword
+|Output25num = {{#expr:2*((1/22)*1)*(1.02)*{{#var:regchance}}}}
+|Output26 = Ancient ceremonial mask
+|Output26num = {{#expr:4*(1/1000)}}
+|Output27 = Ancient ceremonial top
+|Output27num = {{#expr:4*(1/1000)}}
+|Output28 = Ancient ceremonial legs
+|Output28num = {{#expr:4*(1/1000)}}
+|Output29 = Ancient ceremonial gloves
+|Output29num = {{#expr:4*(1/1000)}}
+|Output30 = Ancient ceremonial boots
+|Output30num = {{#expr:4*(1/1000)}}
+|Location = [[God Wars Dungeon#Ancient Prison|Ancient Prison]] in [[God Wars Dungeon]]
+|Category = Combat/High
+|Members = Yes
+|Details = [[File:God Wars Dungeon Route Map.png|thumb|right|Getting to the God Wars Dungeon.]]
+'''The profit rate assumes {{#var:kph}} kills per hour in a 5-man team. A reasonably efficient 5-man team ''can'' kill 11 [[Nex]] per hour, the average drop rate is 1 per 43.23 kills for a unique reward. Depending on team speed and size, your personal unique rolls per hour may vary greatly.
+
+It is highly-recommended to use [[resurrection spells|thralls]] when fighting [[Nex]] as they offer a sizeable increase in DPS during the fight due to their 100%-accurate attacks.
+
+Under the assumption that all 5 players are contributing equally towards killing [[Nex]]; <br/>For the 4 players each with 20% contribution, the drop rate is 1/215 for a unique drop. For the player with the MvP bonus with 22% contribution, the drop rate is 1/210.78. The chance of '''''at least''''' one of the 5 players receiving a unique drop per kill is 1/43.23.
+
+Unlike the other generals in [[God Wars Dungeon]], Nex has her own room, the [[God Wars Dungeon#Ancient Prison|Ancient Prison]], where she can be reached by first completing [[The Frozen Door]] [[miniquest]] and then using either an [[ecumenical key]] or by collecting 40 essence (this decreases with the completion of [[Combat Achievement]] tiers) of her followers. Once enough essence is obtained, the player can enter the boss room.
+
+For players who don't own a [[Zaryte crossbow]], [[Osmumten's fang]] can be very useful against [[Nex]]. However, you should pair it with a ranged weapon for her shadow, ice, and final phases otherwise you risk taking heavy damage or being unable to reach her. A stab/crush weapon should be taken in order to break ice prisons for your allies.
+}}
+{{Money making}}
+[[Category:MMG/Combat]]

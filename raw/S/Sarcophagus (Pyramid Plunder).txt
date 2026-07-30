@@ -1,0 +1,254 @@
+{{external|rs}}
+{{Infobox Scenery
+|version1 = Closed
+|version2 = Opening
+|version3 = Opened
+|name = Sarcophagus
+|image1 = [[File:Sarcophagus (Pyramid Plunder) (Closed).png|250x250px]]
+|image2 = [[File:Sarcophagus (Pyramid Plunder) (Closed).png|250x250px]]
+|image3 = [[File:Sarcophagus (Pyramid Plunder) (Opened).png|250x250px]]
+|release = [[17 July]] [[2006]]
+|update = Pyramid Plunder
+|members = Yes
+|quest = None
+|location = [[Jalsavrah Pyramid]]
+|options1 = Open
+|options2 = None
+|options3 = Search
+|examine1 = What treasures does this sarcophagus contain?
+|examine2 = It's opening....
+|examine3 = Has this sarcophagus been plundered yet?
+|map = {{Map|mapID=10129|x:1927,y:4464|x:1949,y:4468|x:1971,y:4455|x:1933,y:4456|x:1954,y:4446|x:1928,y:4431|x:1948,y:4431|x:1976,y:4432|mtype=pin}}
+|dropversion = Room 1,Room 2,Room 3,Room 4,Room 5,Room 6,Room 7,Room 8
+|id1 = 21255
+|id2 = 21257
+|id3 = 21256
+|leagueRegion = desert
+}}
+
+Several '''sarcophagi''' are found in the [[Jalsavrah Pyramid]] during the [[Pyramid Plunder]] [[minigame]]. Opening a closed sarcophagus gives [[strength]] [[experience]] and has a chance of awakening a [[mummy]] which will attack the [[player]] that searched the sarcophagus.
+
+Opened sarcophagi can be searched, which will give an artefact which can be sold to [[Simon Templeton]]. The chance of successfully opening a sarcophagus is affected by the player's current strength level.{{CiteTwitter|author=Mod Ash|url=https://twitter.com/JagexAsh/status/1405564579351040000|date=17 June 2021|archiveurl=https://reldo.runescape.wiki/i/109871|archivedate=17 June 2021|quote=Yes, your current Strength level does affect that.}}
+
+The chance of receiving a [[pharaoh's sceptre]] scales depending on the room where it is situated, upon searching the sarcophagus regardless of if the player fails or succeeds the search.
+
+Because most players in the Pyramid Plunder minigame are focused on [[Thieving]] experience, and because the mummy is quite strong, these sarcophagi are rarely opened.
+
+==Skill info==
+{{Skill info
+|version1 = Room 1
+|version2 = Room 2
+|version3 = Room 3
+|version4 = Room 4
+|version5 = Room 5
+|version6 = Room 6
+|version7 = Room 7
+|version8 = Room 8
+|dropversion1 = Room 1
+|dropversion2 = Room 2
+|dropversion3 = Room 3
+|dropversion4 = Room 4
+|dropversion5 = Room 5
+|dropversion6 = Room 6
+|dropversion7 = Room 7
+|dropversion8 = Room 8
+|skill1name = Thieving
+|skill1lvl1 = 21
+|skill1lvl2 = 31
+|skill1lvl3 = 41
+|skill1lvl4 = 51
+|skill1lvl5 = 61
+|skill1lvl6 = 71
+|skill1lvl7 = 81
+|skill1lvl8 = 91
+|skill1exp1 = 0
+|skill1exp2 = 0
+|skill1exp3 = 0
+|skill1exp4 = 0
+|skill1exp5 = 0
+|skill1exp6 = 0
+|skill1exp7 = 0
+|skill1exp8 = 0
+|skill2name = Strength
+|skill2lvl1 = 1
+|skill2lvl2 = 1
+|skill2lvl3 = 1
+|skill2lvl4 = 1
+|skill2lvl5 = 1
+|skill2lvl6 = 1
+|skill2lvl7 = 1
+|skill2lvl8 = 1
+|skill2exp1 = 20
+|skill2exp2 = 30
+|skill2exp3 = 50
+|skill2exp4 = 70
+|skill2exp5 = 100
+|skill2exp6 = 150
+|skill2exp7 = 225
+|skill2exp8 = 275
+}}
+
+==Chances==
+{{DropLogProject|jagex=yes|success=yes}}
+===Opening success chance===
+The chance to open the sarcophagus depends on your Strength level and the room level. Failing has no downside, other than needing to wait a few ticks until you can attempt again - you will automatically keep attempting to open it until successful.
+
+It is impossible for very low Strength levels to open the sarcophagus in the final rooms (level 1 in room 7, and levels 1-7 in room 8).
+{{Skilling success chart|label=Opening the sarcophagus|xlabel=Strength level|ylabel=Success chance
+|label1=Room 1 (21 Thieving)|low1=59|high1=249|req1=1
+|label2=Room 2 (31 Thieving)|low2=49|high2=239|req2=1
+|label3=Room 3 (41 Thieving)|low3=39|high3=229|req3=1
+|label4=Room 4 (51 Thieving)|low4=29|high4=219|req4=1
+|label5=Room 5 (61 Thieving)|low5=19|high5=209|req5=1
+|label6=Room 6 (71 Thieving)|low6=9|high6=199|req6=1
+|label7=Room 7 (81 Thieving)|low7=-1|high7=189|req7=1
+|label8=Room 8 (91 Thieving)|low8=-11|high8=179|req8=1
+}}<!-- low = 80 - roomThievingLevel; high = 270 - roomThievingLevel -->
+
+===Mummy chance===
+The chance to spawn a mummy upon opening the sarcophagus is (room number)/9. The [[pharaoh's sceptre]] only attempts to drop if a mummy does not spawn - the other loot is rolled regardless.
+
+==Loot==
+===Room 1===
+{{DropsTableHead|dropversion=Room 1|leagueRegion=Desert}}
+{{DropsLineSkill|name=Pottery scarab|quantity=1|rarity=1/4|skill=Thieving}}
+{{DropsLineSkill|name=Pottery statuette|quantity=1|rarity=1/2|skill=Thieving}}
+{{DropsLineSkill|name=Stone seal|quantity=1|rarity=1/4|skill=Thieving}}
+{{DropsLineSkill|name=Pharaoh's sceptre|quantity=1|rarity=1/4200|raritynotes={{CiteNews|url=https://secure.runescape.com/m=news/poll-80-toa-changes--dmm-tweaks?oldschool=1|title=Poll 80 ToA Changes & DMM Tweaks|newsdate=30 August 2023|name=news-poll-80-toa-changes--dmm-tweaks}}|skill=Thieving}}
+{{DropsTableBottom}}
+
+===Room 2===
+{{DropsTableHead|dropversion=Room 2|leagueRegion=Desert}}
+{{DropsLineSkill|name=Pottery statuette|quantity=1|rarity=1/2|skill=Thieving}}
+{{DropsLineSkill|name=Stone seal|quantity=1|rarity=1/2|skill=Thieving}}
+{{DropsLineSkill|name=Pharaoh's sceptre|quantity=1|rarity=1/2800|raritynotes={{NamedRef|news-poll-80-toa-changes--dmm-tweaks}}|skill=Thieving}}
+{{DropsTableBottom}}
+
+===Room 3===
+{{DropsTableHead|dropversion=Room 3|leagueRegion=Desert}}
+{{DropsLineSkill|name=Pottery statuette|quantity=1|rarity=1/4|skill=Thieving}}
+{{DropsLineSkill|name=Stone seal|quantity=1|rarity=1/2|skill=Thieving}}
+{{DropsLineSkill|name=Stone scarab|quantity=1|rarity=1/4|skill=Thieving}}
+{{DropsLineSkill|name=Pharaoh's sceptre|quantity=1|rarity=1/1600|raritynotes={{NamedRef|news-poll-80-toa-changes--dmm-tweaks}}|skill=Thieving}}
+{{DropsTableBottom}}
+
+===Room 4===
+{{DropsTableHead|dropversion=Room 4|leagueRegion=Desert}}
+{{DropsLineSkill|name=Stone seal|quantity=1|rarity=1/2|skill=Thieving}}
+{{DropsLineSkill|name=Stone scarab|quantity=1|rarity=1/2|skill=Thieving}}
+{{DropsLineSkill|name=Pharaoh's sceptre|quantity=1|rarity=1/950|raritynotes={{NamedRef|news-poll-80-toa-changes--dmm-tweaks}}|skill=Thieving}}
+{{DropsTableBottom}}
+
+===Room 5===
+{{DropsTableHead|dropversion=Room 5|leagueRegion=Desert}}
+{{DropsLineSkill|name=Stone seal|quantity=1|rarity=1/4|skill=Thieving}}
+{{DropsLineSkill|name=Stone scarab|quantity=1|rarity=1/2|skill=Thieving}}
+{{DropsLineSkill|name=Stone statuette|quantity=1|rarity=1/4|skill=Thieving}}
+{{DropsLineSkill|name=Pharaoh's sceptre|quantity=1|rarity=1/800|raritynotes={{NamedRef|news-poll-80-toa-changes--dmm-tweaks}}|skill=Thieving}}
+{{DropsTableBottom}}
+
+===Room 6===
+{{DropsTableHead|dropversion=Room 6|leagueRegion=Desert}}
+{{DropsLineSkill|name=Stone scarab|quantity=1|rarity=1/2|skill=Thieving}}
+{{DropsLineSkill|name=Stone statuette|quantity=1|rarity=1/2|skill=Thieving}}
+{{DropsLineSkill|name=Pharaoh's sceptre|quantity=1|rarity=1/750|raritynotes={{NamedRef|news-poll-80-toa-changes--dmm-tweaks}}|skill=Thieving}}
+{{DropsTableBottom}}
+
+===Room 7===
+{{DropsTableHead|dropversion=Room 7|leagueRegion=Desert}}
+{{DropsLineSkill|name=Stone scarab|quantity=1|rarity=1/4|skill=Thieving}}
+{{DropsLineSkill|name=Stone statuette|quantity=1|rarity=1/2|skill=Thieving}}
+{{DropsLineSkill|name=Gold seal|quantity=1|rarity=1/4|skill=Thieving}}
+{{DropsLineSkill|name=Pharaoh's sceptre|quantity=1|rarity=1/650|raritynotes={{NamedRef|news-poll-80-toa-changes--dmm-tweaks}}|skill=Thieving}}
+{{DropsTableBottom}}
+
+===Room 8===
+{{DropsTableHead|dropversion=Room 8|leagueRegion=Desert}}
+{{DropsLineSkill|name=Stone statuette|quantity=1|rarity=1/2|skill=Thieving}}
+{{DropsLineSkill|name=Gold seal|quantity=1|rarity=1/2|skill=Thieving}}
+{{DropsLineSkill|name=Pharaoh's sceptre|quantity=1|rarity=1/650|raritynotes={{NamedRef|news-poll-80-toa-changes--dmm-tweaks}}|skill=Thieving}}
+{{DropsTableBottom}}
+
+== Historical ==
+Before 30 August 2023, the player only had a chance of obtaining the sceptre if a mummy did not spawn. This meant the effective rates of obtaining a sceptre were far lower than stated.
+
+{| class="wikitable"
+!Room
+!Lvl Req
+!Start
+!24 March 2021
+!30 August 2023
+|-
+|'''1'''
+|{{SCP|Thieving|21+}}
+|1/1,250
+|1/4,375
+|1/4,200
+|-
+|'''2'''
+|{{SCP|Thieving|31+}}
+|1/1,429
+|1/3,214
+|1/2,800
+|-
+|'''3'''
+|{{SCP|Thieving|41+}}
+|1/1,667
+|1/2,083
+|1/1,600
+|-
+|'''4'''
+|{{SCP|Thieving|51+}}
+|1/2,000
+|1/1,500
+|1/950
+|-
+|'''5'''
+|{{SCP|Thieving|61+}}
+|1/2,500
+|1/1,625
+|1/800
+|-
+|'''6'''
+|{{SCP|Thieving|71+}}
+|1/3,333
+|1/2,167
+|1/750
+|-
+|'''7'''
+|{{SCP|Thieving|81+}}
+|1/5,000
+|1/3,250
+|1/650
+|-
+|'''8'''
+|{{SCP|Thieving|91+}}
+|1/10,000
+|1/6,500
+|1/650
+|-
+|'''Total'''
+|
+|1/278
+|1/311
+|1/126
+|}
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 30 August 2023
+|update = Poll 80 ToA Changes & DMM Tweaks
+|poll =
+|change =
+* The drop rate of the [[pharaoh's sceptre]] has been adjusted; previously, it was reduced once players reached the sixth room, and becoming four times rarer in the eighth room.
+* Sarcophagi will now roll the sceptre if players fail to open them.
+}}
+{{Subject changes footer}}
+
+==References==
+{{Reflist}}
+
+{{Pyramid Plunder}}
+{{Pyramids}}
+
+[[Category:Needs skilling success chart]]

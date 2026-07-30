@@ -1,0 +1,79 @@
+{{Infobox Scenery
+|defver = 2
+|version1 = Unbuilt
+|version2 = Built
+|name1 = Anvil space
+|name2 = Anvil
+|image1 = [[File:Anvil space.png|280px]]
+|image2 = [[File:Anvil (amenity).png|280px]]
+|release = [[19 November]] [[2025]]
+|update = Sailing is OUT TODAY!
+|members = Yes
+|quest = No
+|location = [[Charred Island]], [[Buccaneers' Haven]]
+|options1 = Build, Inspect
+|options2 = Smith
+|examine1 = I could build something here!
+|examine2 = Used for fashioning metal items.
+|map = No
+|id1 = 58656
+|id2 = 58657
+|leagueRegion = No
+}}
+An '''anvil''' is an [[island amenity]] that can be built in an anvil space on [[Charred Island]] and [[Buccaneers' Haven]] with level 43 [[Construction]], which can then be used to smith items through the [[Smithing]] skill.
+
+==Locations==
+{{ObjectTableHead}}
+{{ObjectLocLine
+|name = Anvil
+|location = [[Buccaneers' Haven]]
+|members = Yes
+|x:2059,y:3683
+|mapID = -1
+|mtype = pin
+|leagueRegion = N/A
+}}
+{{ObjectLocLine
+|name = Anvil
+|location = [[Charred Island]]
+|members = Yes
+|x:2645,y:2392
+|mapID = -1
+|mtype = pin
+|leagueRegion = N/A
+}}
+{{ObjectTableBottom}}
+
+==Creation==
+{{Recipe
+|skill1 = Construction
+|skill1lvl = 43
+|skill1exp = 50
+|members = Yes
+|tools = Saw, Hammer
+|mat1 = Iron bar
+|mat1quantity = 4
+|mat2 = Lead bar
+|mat2quantity = 4
+|output1 = Anvil (amenity)#Built{{!}}Anvil
+|output1cost = No
+|output1pic = Anvil icon
+|facilities = Anvil space
+}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 19 November 2025
+|update = Sailing is OUT TODAY!
+|change = The content was released.
+}}
+{{Subject changes
+|date = 5 November 2025
+|update = Sailing Technical Pre-Release
+|prerelease = yes
+|change = The object was added to the game, but was inaccessible.
+}}
+{{Subject changes footer}}
+
+{{Island amenities}}

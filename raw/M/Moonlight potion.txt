@@ -1,0 +1,131 @@
+{{Infobox Item
+|defver = 4
+|version1 = 1 dose
+|version2 = 2 dose
+|version3 = 3 dose
+|version4 = 4 dose
+|name1 = Moonlight potion(1)
+|name2 = Moonlight potion(2)
+|name3 = Moonlight potion(3)
+|name4 = Moonlight potion(4)
+|image1 = [[File:Moonlight potion(1).png]]
+|image2 = [[File:Moonlight potion(2).png]]
+|image3 = [[File:Moonlight potion(3).png]]
+|image4 = [[File:Moonlight potion(4).png]]
+|release = [[20 March]] [[2024]]
+|update = Varlamore: Part One
+|members = Yes
+|quest = No
+|tradeable = No
+|bankable = No
+|equipable = No
+|stackable = No
+|noteable = No
+|options = Drink, Empty, Drop
+|examine1 = 1 dose of a moonlight potion.
+|examine2 = 2 doses of a moonlight potion.
+|examine3 = 3 doses of a moonlight potion.
+|examine4 = 4 doses of a moonlight potion.
+|value1 = 250
+|value2 = 500
+|value3 = 750
+|value4 = 1000
+|alchable = No
+|weight = 0.020
+|id1 = 29083
+|id2 = 29082
+|id3 = 29081
+|id4 = 29080
+}}
+{{Synced switch
+|version1 = [[File:Moonlight potion(1) detail.png|120px|left]]
+|version2 = [[File:Moonlight potion(2) detail.png|120px|left]]
+|version3 = [[File:Moonlight potion(3) detail.png|120px|left]]
+|version4 = [[File:Moonlight potion(4) detail.png|120px|left]]
+}}
+A '''moonlight potion''' is a [[potion]] created by adding [[moonlight grub paste]] to a [[vial of water]]. A dose of the moonlight potion provides a [[temporary skill boost]] to [[Attack]], [[Strength]], [[Defence]], as well as restoring [[prayer points]]; the values of the boost vary depending on the player's [[Herblore]] level.
+
+The potion can have 2-4 doses on creation, with chances of each varying depending on the player's [[Herblore]] level.
+
+The potion cannot be taken out of [[Neypotzli]]. Doing so will revert the potion into a vial of water and the player will receive following message: {{Mes|The resources from Neypotzli fizzle to dust as they are severed from its magic.}}
+
+Unlike prayer potions, moonlights potions do '''not''' benefit from the effects of the [[Holy wrench]].
+
+==Creation==
+{{Recipe
+|skill1 = Herblore
+|skill1lvl = 38
+|skill1boostable = Yes
+|skill1exp = 0
+|members = Yes
+|ticks = 2
+|mat1 = Vial of water
+|mat2 = Moonlight grub paste
+|mat2cost = No
+|output1 = Moonlight potion(4)
+|output1cost = No
+}}
+
+==Effects==
+===Calculator===
+{{Calculator:Moonlight potion}}
+
+===Formulas===
+The moonlight potion calculates its boosts based on the player's base [[Prayer]], [[Attack]], [[Defence]], and [[Strength]] levels, as well as the player's current [[Herblore]] level when the potion is drunk. 
+
+For prayer points, the game calculates two formulas, one based on the player's Prayer level: <math>\lfloor PrayerLevel \times 0.25 \rfloor + 7</math>, and another based on the player's Herblore level: <math>\lfloor HerbloreLevel \times 0.3 \rfloor + 7</math> and takes the greater result as the amount of prayer points to restore. If the player's current Herblore level is less than 38 when the potion is drunk, it will not restore any prayer points.
+
+{|class=wikitable
+!colspan=2 | Prayer points formula (whichever is higher)
+|-
+|<math>\lfloor PrayerLevel \times \frac{1}{4} \rfloor + 7</math>
+|<math>\lfloor HerbloreLevel \times \frac{3}{10} \rfloor + 7</math>
+|}
+
+For the Attack boost, if the player has less than 45 Herblore the moonlight potion behaves like an [[attack potion]], and if the player has 45 Herblore or greater it behaves like a [[super attack potion]].
+
+{|class=wikitable
+!Herblore level!!Attack boost formula
+|-
+|{{SCP|Herblore|33-44}}||<math>\lfloor AttackLevel \times \frac{1}{10} \rfloor + 3</math>
+|-
+|{{SCP|Herblore|45+}}||<math>\lfloor AttackLevel \times \frac{15}{100} \rfloor + 5</math>
+|}
+
+For the Strength boost, if the player has less than 55 Herblore the moonlight potion behaves like a [[strength potion]], and if the player has 55 Herblore or greater it behaves like a [[super strength potion]].
+
+{|class=wikitable
+!Herblore level!!Strength boost formula
+|-
+|{{SCP|Herblore|33-54}}||<math>\lfloor StrengthLevel \times \frac{1}{10} \rfloor + 3</math>
+|-
+|{{SCP|Herblore|55+}}||<math>\lfloor StrengthLevel \times \frac{15}{100} \rfloor + 5</math>
+|}
+
+For the Defence boost, if the player has less than 66 Herblore the moonlight potion behaves like a [[defence potion]], and if the player has between 66 and 69 Herblore it behaves like a [[super defence potion]].
+
+However if the player has 70 or higher Herblore, the defence boost is even stronger than a super defence potion. Similar to other [[divine potion]] boosts, the entirety of this defence boost will disappear after the standard 5-minute timer, but WILL ALSO drain periodically as is consistent with other non-divine stat boosts until the 5-minute duration expires. (Note: attack and strength boosted in this way will NOT disappear entirely when the defence boost from the moonlight potion expires)
+
+{| class="wikitable"
+!Herblore level!!Defence boost formula
+|-
+|{{SCP|Herblore|33-65}}||<math>\lfloor DefenceLevel \times \frac{1}{10} \rfloor + 3</math>
+|-
+|{{SCP|Herblore|66-69}}||<math>\lfloor DefenceLevel \times \frac{15}{100} \rfloor + 5</math>
+|-
+|{{SCP|Herblore|70+}}||<math>\lfloor DefenceLevel \times \frac{2}{10} \rfloor + 7</math>
+|}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 21 March 2024
+|type = hotfix
+|change = Creating moonlight potions no longer gives Herblore experience.
+}}
+{{Subject changes footer}}
+
+{{Neypotzli}}
+[[Category:Attack boosting items]]
+[[Category:Defence boosting items]]
+[[Category:Strength boosting items]]

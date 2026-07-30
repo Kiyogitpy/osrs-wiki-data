@@ -1,0 +1,70 @@
+{{Infobox Ship Part
+|name = Iron cannon
+|image = [[File:Iron cannon.png|280px]]
+|icon = [[File:Iron cannon icon.png]]
+|type = [[Cannon (facility)|Cannon]]
+|release = [[19 November]] [[2025]]
+|update = Sailing is OUT TODAY!
+|members = Yes
+|hotspot = [[Facility hotspot|Facility]]
+|options = Operate, Check-ammunition, Reset-ammunition
+|examine = A solid cannon made of iron.
+|id = 59447
+|itemid = 32200
+}}
+'''Iron cannons''' are a type of [[Cannon (facility)|cannon]] that can be built on a [[boat]]. It can be built at specific [[facility hotspot]]s on the boat, requiring level 35 [[Sailing]] and 28 [[Construction]] to build, granting 328 Construction experience.
+
+The iron cannon attacks every 7 ticks, and can fire up to [[iron cannonballs]]. [[Crewmates]] with at least level 2 [[Privateering]] can be assigned to operate the cannon, as long as the player has the required '''unboosted''' Sailing level.
+
+Only one cannon can be built on a raft and skiff, while a sloop allows two.
+
+==Creation==
+{{Recipe
+|skill1 = Sailing
+|skill1lvl = 35
+|skill1boostable = Yes
+|skill1exp = 0
+|skill2 = Construction
+|skill2lvl = 28
+|skill2boostable = Yes
+|skill2exp = 328
+|members = Yes
+|ticks = 5
+|tools = Saw, Hammer
+|mat1 = Oak plank
+|mat1quantity = 4
+|mat2 = Iron nails
+|mat2quantity = 16
+|mat3 = Iron bar
+|mat3quantity = 8
+|output1 = Iron cannon
+|output1pic = Iron cannon icon
+}}
+
+==Comparison==
+{{Boat Cannon Stats}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 18 March 2026
+|update = Boat Combat Fixes
+|change = As part of the [[boat combat]] changes, iron cannons received the following adjustments:
+* Attack speed was decreased from 5 ticks (3s) to 7 ticks (4.2s).
+* Accuracy was increased from +35 to +42.
+* Strength was increased from +3 to +10.
+}}
+{{Subject changes
+|date = 10 December 2025
+|update = Christmas Event 2025
+|change = Cannons can now be used with a temporary sailing boost.
+}}
+{{Subject changes
+|date = 5 November 2025
+|update = Sailing Technical Pre-Release
+|change = The scenery was added to the game but unobtainable.
+}}
+{{Subject changes footer}}
+
+{{Shipbuilding}}
+{{Ship combat}}

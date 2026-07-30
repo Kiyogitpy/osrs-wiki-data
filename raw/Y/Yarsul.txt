@@ -1,0 +1,34 @@
+{{Infobox NPC
+|name = Yarsul
+|image = [[File:Yarsul.png|220px]]
+|release = [[22 June]] [[2017]]
+|update = Mining Guild Expansion
+|members = No
+|race = [[Dwarf]]
+|location = [[Mining Guild]]
+|shop = [[Yarsul's Prodigious Pickaxes]]
+|gender = Male
+|options = Talk-to, Trade
+|examine = He runs the guild's pickaxe shop.
+|map = {{Map|name=Yarsul|x=3031|y=9747|zoom=2|mapID=6|r=3|mtype=square}}
+|id = 7718
+|leagueRegion = Asgarnia
+}}
+[[File:Yarsul chathead.png|left]]
+'''Yarsul''' is the owner of the pickaxe store [[Yarsul's Prodigious Pickaxes]] in the [[Mining Guild]], requiring 60 [[Mining]] to access.
+
+==Stock==
+{{StoreTableHead|sellmultiplier=1000|buymultiplier=600|delta=20|bucket=No}}
+{{StoreLine|name=Bronze pickaxe|stock=6|restock=50}}
+{{StoreLine|name=Iron pickaxe|stock=5|restock=100}}
+{{StoreLine|name=Steel pickaxe|stock=4|restock=200}}
+{{StoreLine|name=Mithril pickaxe|stock=3|restock=300}}
+{{StoreLine|name=Adamant pickaxe|stock=2|restock=500}}
+{{StoreLine|name=Rune pickaxe|stock=1|restock=700}}
+{{StoreTableBottom}}
+
+==Dialogue==
+{{Hastranscript|npc}}
+
+{{Mining Guild}}
+[[Category:Dwarves]]

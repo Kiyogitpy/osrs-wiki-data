@@ -1,0 +1,88 @@
+{{Confuse|log pile|log basket}}
+{{Infobox Scenery
+|name = Log storage
+|image = [[File:Log storage.png|250x250px]]
+|release = [[28 June]] [[2018]]
+|update = Game Integrity Changes: Part 1
+|members = Yes
+|quest = No
+|location = ''see table''
+|options = Store, Preferences, Check
+|examine = A neat little shed for storing logs.
+|map = No
+|id = 31572
+}}
+
+'''Log storage''' units can be found at every [[Balloon transport system|balloon]] station. They are used to store logs, and are able to hold 100 each of [[Logs|Normal logs]], [[Oak logs]], [[Willow logs]], [[Yew logs]], and [[Magic logs]]. All log storages share the same contents. Players can interact with the log storages to store logs, change their preferences (whether the game uses logs from the storage or the player's inventory), and check the number of each log stored in the storages. '''The logs can be stored in noted form.''' Note that once logs are added they '''cannot be withdrawn.'''
+
+Filling the log storage entirely costs {{Coins|{{#expr:{{GEP|Logs|100}}+{{GEP|Oak logs|100}}+{{GEP|Willow logs|100}}+{{GEP|Yew logs|100}}+{{GEP|Magic logs|100}}}}}} coins, with [[Magic logs]] accounting for {{Coins|{{GEP|Magic logs|100}}}} of that cost.
+
+==Locations==
+{{ObjectTableHead}}
+{{ObjectLocLine
+|name = Log storage
+|location = North of the [[Crafting Guild]]
+|members = Yes
+|mapID = 0
+|plane = 0
+|x:2926,y:3304
+|mtype=pin
+|leagueRegion = asgarnia
+}}
+{{ObjectLocLine
+|name = Log storage
+|location = South of the [[Lumber Yard]]
+|members = Yes
+|mapID = 0
+|plane = 0
+|x:3299,y:3486
+|mtype=pin
+|leagueRegion = misthalin
+}}
+{{ObjectLocLine
+|name = Log storage
+|location = East of [[Castle Wars]]
+|members = Yes
+|mapID = 0
+|plane = 0
+|x:2458,y:3110
+|mtype=pin
+|leagueRegion = kandarin
+}}
+{{ObjectLocLine
+|name = Log storage
+|location = [[Taverley]]
+|members = Yes
+|mapID = 0
+|plane = 0
+|x:2936,y:3424
+|mtype=pin
+|leagueRegion = asgarnia
+}}
+{{ObjectLocLine
+|name = Log storage
+|location = [[Tree Gnome Stronghold]]
+|members = Yes
+|mapID = 0
+|plane = 0
+|x:2479,y:3461
+|mtype=pin
+|leagueRegion = kandarin
+}}
+{{ObjectLocLine
+|name = Log storage
+|location = [[Entrana]]
+|members = Yes
+|mapID = 0
+|plane = 0
+|x:2811,y:3358
+|mtype=pin
+|leagueRegion = asgarnia
+}}
+{{ObjectTableBottom}}
+
+==Transcript==
+{{hastranscript|scenery}}
+
+==Trivia==
+* When the log storages were initially released, their appearances resembled those of the many crates found all over [[Gielinor]]. They were [[Graphical updates|graphically updated]] to their current design in a later [[Update:Game Integrity Changes: Dragonfire|update]].

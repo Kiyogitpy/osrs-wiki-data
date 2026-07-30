@@ -1,0 +1,137 @@
+{{External|rs}}
+{{Infobox NPC
+|name = Ilfeen
+|image = [[File:Ilfeen.png|130px]]
+|release = [[22 February]] [[2005]]
+|update = Wilderness Capes, and Changes
+|members = Yes
+|race = [[Elf]]
+|location = [[Isafdar]], [[Prifddinas]]
+|gender = Female
+|options = Enchant, Talk-to
+|examine = A wandering elf.
+|map = {{Map|mtype=pin|x:2224,y:3211|x:2260,y:3213}}{{Map|name=Ilfeen|x=3237|y=6072|mapID=29|r=3|mtype=square}}
+|id = 8676,8769,8825,8827
+|leagueRegion = Tirannwn
+}}
+[[File:Ilfeen chathead.png|left]]
+'''Ilfeen''' is an elf who can enchant [[crystal weapon seed]]s, turning them into [[crystal equipment]]. If spoken to after completion of [[Roving Elves]], she will give players a book called [[Crystal singing for beginners]], which, after reading, will be placed in the bookcase of the player's [[Player-owned house]].
+
+Because of her understanding of crystal weapon seeds, she can enchant them into [[crystal bow]]s, [[crystal shield|shields]], [[crystal halberd|halberds]], or [[crystal saw|saws]] for a price.
+
+Since the release of the Song of the Elves quest, crystal equipment can not be sold on the Grand Exchange.
+
+==Enchantment costs==
+{{#vardefine:crystalshardvalue|{{#ifexpr:{{#vardefineecho:seedvalue|{{GEP|Enhanced crystal teleport seed}} / 150}} > {{#vardefineecho:divinesupercombatvalue|({{GEP|Divine super combat potion(4)}} - {{GEP|Super combat potion(4)}}) / 0.4}} | {{#var:seedvalue}} | {{#var:divinesupercombatvalue}}}}}}
+If the player has a [[crystal weapon seed]], Ilfeen can enchant it into a [[crystal bow]], [[crystal shield|shield]], or [[crystal halberd|halberd]] for coins. Having her sing halberds requires completion of the [[Hard Western Provinces Diary]]. Ilfeen '''cannot''' "recharge" the crystal items themselves, players must manually revert their item to a crystal weapon seed (except for the crystal saw, which cannot be manually reverted) and choose the item that they want to pay her for. Manually singing with [[Crystal shard|shards]] always costs {{NoCoins|({{#var:crystalshardvalue}} * 40) round 0|c}}, but the price Ilfeen charges depends on how many times she has previously been paid to enchant weapon seeds, down to a minimum price. Upon reaching the minimum price, the Enchant option is unlocked for quicker weapon seed enchanting.
+
+{|class="wikitable align-center-1 align-left-2" style="text-align:right"
+! rowspan="2" colspan="2" | Item
+! colspan="5" | Enchantment cost
+|-
+! First
+! Second
+! Third
+! Fourth
+! Fifth and thereafter
+|-
+| {{plinkt|Crystal bow}}
+| {{Coins|900,000}}
+| {{Coins|720,000}}
+| {{Coins|540,000}}
+| {{Coins|360,000}}
+| {{Coins|180,000}}
+|-
+| {{plinkt|Crystal halberd}}
+| rowspan="2" | {{Coins|750,000}}
+| rowspan="2" | {{Coins|600,000}}
+| rowspan="2" | {{Coins|450,000}}
+| rowspan="2" | {{Coins|300,000}}
+| rowspan="2" | {{Coins|150,000}}
+|-
+| {{plinkt|Crystal shield}}
+|}
+
+==Locations==
+*[[Isafdar]] (before [[Song of the Elves]])
+**The clearing north-east of where the text for "Isafdar" appears on the world map (just north-west of a leaf trap).
+**South of the [[Iorwerth Camp]] (just north-east of the leaf trap).
+*[[Prifddinas]], south of the [[house portal]] (after Song of the Elves)
+*[[Lletya]], in the south-east corner in the flax field (after reaching a certain point in Song of the Elves but before the completion of it)
+*The [[Underground Pass (dungeon)|Underground Pass]], before the final boss in Song of the Elves is defeated. While there, she will not enchant crystal weaponry.
+<gallery>
+Isafdar_map.png|Isafdar pathways
+Ilfeen_location.png|Prifddinas location
+</gallery>
+
+==Dialogue==
+{{Hastranscript|npc}}
+
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 5 September 2019
+|update = PvP Balancing, LMS, and Elf Graphics
+|change = Ilfeen's [[chathead]] was updated.
+}}
+{{Subject changes
+|date = 25 June 2015
+|update = Boss Room Counters & Platinum Tokens
+|change = Ilfeen now offers to recharge crystal seeds into Crystal halberds.
+}}
+{{Subject changes
+|date = 5 March 2015
+|update = Achievement Diaries
+|poll = Old School Achievement Diary Rewards Poll
+|change = Ilfeen can now enchant [[Crystal weapon seed|crystal seeds]] into [[crystal halberd]]s if you have completed the [[Hard Western Provinces Diary]].
+}}
+{{Subject changes
+|date = 5 December 2006
+|update = Treasure Trails, spiders and sheep
+|change = The NPC's eyes were fixed.
+}}
+{{Subject changes
+|date = 16 May 2006
+|update = Game engine upgraded!
+|change = The NPC's cape was reverted, but the eyes in their chathead were recoloured.
+}}
+{{Subject changes
+|date = 18 April 2006
+|update = Pest Control
+|change = The NPC's cape was recoloured to white.
+}}
+{{Subject changes footer}}
+
+===Gallery (historical)===
+{|style="text-align: center" cellpadding="15"
+|[[File:Ilfeen (historical v1).png|300x150px]]
+|[[File:Ilfeen (historical v2).png|300x150px]]
+|[[File:Ilfeen v1.png|300x150px]]
+|[[File:Ilfeen v1.png|300x150px]]
+|[[File:Ilfeen.png|300x150px]]
+|[[File:Ilfeen.png|300x150px]]
+|-
+|[[File:Ilfeen chathead (historical v1).png]]
+|[[File:Ilfeen chathead (historical v1).png]]
+|[[File:Ilfeen chathead (historical v2).png]]
+|[[File:Ilfeen chathead v1.png]]
+|[[File:Ilfeen chathead 2019.png]]
+|[[File:Ilfeen chathead.png]]
+|-
+|22 February 2005 –<br/>18 April 2006
+|18 April 2006 –<br/>16 May 2006
+|16 May 2006 –<br/>5 December 2006
+|5 December 2006 –<br/>25 July 2019
+|25 July 2019 -<br/>5 September 2019
+|5 September 2019 -<br/>present
+|}
+
+== Trivia ==
+*At both [[Isafdar]] locations she roams (before [[Song of the Elves]]), she appears for 5 minutes and is gone for 2:30 minutes. This means she can be at both locations simultaneously.
+
+{{Prifddinas}}
+{{Song of the Elves}}
+{{Isafdar}}
+[[Category:Elves]]
+[[Category:Serenists]]

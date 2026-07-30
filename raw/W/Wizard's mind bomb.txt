@@ -1,0 +1,95 @@
+{{External|rs|rsc=Wizard's Mind Bomb}}
+{{Infobox Item
+|name = Wizard's mind bomb
+|image = [[File:Wizard's mind bomb.png]]
+|release = [[6 April]] [[2001]]
+|update = Massive update!
+|aka = WMB
+|members = No
+|quest = No
+|tradeable = Yes
+|equipable = No
+|stackable = No
+|noteable = Yes
+|options = Drink, Drop
+|examine = It's got strange bubbles in it.
+|value = 2
+|weight = 0.550
+|exchange = Yes
+|id = 1907
+}}
+[[File:Wizard's mind bomb detail.png|left|130px]]
+The '''wizard's mind bomb''' is a type of [[ale]] that restores 1 [[Hitpoints|Hitpoint]] and [[Temporary skill boost|temporarily boosts]] [[Magic]] by +2 (+3 if level 50+ Magic) while [[Temporary skill drain|draining]] [[Attack]], [[Strength]] and [[Defence]] by <math>\lfloor Level \times 0.05\rfloor + 1</math> (see table below). It can be obtained through [[brewing]] at level 34 [[Cooking]], granting 314 experience per batch. It is brewed using 2 [[Bucket of water|buckets of water]], 2 [[barley malt]], 4 [[yanillian hops]], and a pot of [[ale yeast]]. It can also be bought from several shops.
+
+The stronger, mature version of the ale is the [[mature wmb]].
+
+It is required for the quest [[Dragon Slayer I]], and may also be used in [[Below Ice Mountain]] in place of a regular [[beer]].
+
+===Magic Boost===
+<math>\lfloor MagicLevel \times 0.02\rfloor + 2</math>
+{| class="wikitable" style="text-align:center"
+!{{SCP|Magic}} Level!!Boost
+|-
+|'''1-49'''||+2
+|-
+|'''50-99'''||+3
+|}
+
+===Stat Drain===
+<math>\lfloor Level \times 0.05\rfloor + 1</math>
+{| class="wikitable" style="text-align:center"
+!{{SCP|Overall}} Level!!Boost
+|-
+|'''1-19'''||-1
+|-
+|'''20-39'''||-2
+|-
+|'''40-59'''||-3
+|-
+|'''60-79'''||-4
+|-
+|'''80-99'''||-5
+|}
+
+==Creation==
+{{Recipe
+|skill1 = Cooking
+|skill1lvl = 34
+|skill1boostable = Yes
+|skill1exp = 314
+|members = Yes
+|ticks = 3
+|facilities = Brewery
+|mat1 = Bucket of water
+|mat1quantity = 2
+|mat2 = Barley malt
+|mat2quantity = 2
+|mat3 = Yanillian hops
+|mat3quantity = 4
+|mat4 = Ale yeast
+|mat5 = Beer glass
+|mat5quantity = 8
+|output1 = Wizard's mind bomb
+|output1quantity = 8
+}}
+{{Instructions
+|step1 = Use 2 [[bucket of water]] on the [[fermenting vat]]
+|step2 = Use 2 [[barley malt]] on the fermenting vat
+|step3 = ''Optional:'' Use 1 [[the stuff]] on the fermenting vat, increasing the chance to mature the ale from 5% to 64%
+|step4 = Use 4 [[yanillian hops]] on the fermenting vat
+|step5 = Use 1 [[ale yeast]] on the fermenting vat
+|step6 = Wait 1 to 1.5 days (or up to 5 days if the stuff was used) until the beer has fermented
+|step7 = Use 8 [[beer glass]]es on the completed ale in the fermenting vat
+}}
+
+==Item sources==
+{{Drop sources|Wizard's mind bomb}}
+===Shop locations===
+{{Store locations list|Wizard's mind bomb}}
+
+==Trivia==
+*According to the book Gielinor's flora - hops, its taste has been compared to warm tap water with a lot of fizz.
+
+{{Alcoholic beverages}}
+[[Category:Temporary skill boost]]
+[[Category:Magic boosting items]]

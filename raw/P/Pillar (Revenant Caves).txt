@@ -1,0 +1,62 @@
+{{Infobox Scenery
+|version1 = Easy
+|version2 = Medium
+|version3 = Hard
+|name = Pillar
+|image1 = [[File:Pillar (Revenant Caves easy).png|300px]]
+|image2 = [[File:Pillar (Revenant Caves, medium).png|300px]]
+|image3 = [[File:Pillar (Revenant Caves hard).png|300px]]
+|release = [[23 November]] [[2017]]
+|update = Mage Arena II, Revenant Caves & Deadman Beta
+|members = Yes
+|location = [[Revenant Caves]]
+|options = Jump to
+|examine = Don't look down.
+|map1 = {{Map|group=easy|x=3220|y=10087|r=7|zoom=1|mapID=-1|plane=0|mtype=square}}
+|map2 = {{Map|group=medium|3202,10196|3180,10210|3200,10136|r=7|zoom=1|mapID=-1|plane=0|mtype=square}}
+|map3 = {{Map|group=hard|x=3241|y=10145|r=7|zoom=1|mapID=-1|plane=0|mtype=square}}
+|id = 31561
+}}
+
+The '''pillar''' is an [[Agility]] [[shortcut]] found in multiple locations throughout the [[Revenant Caves]]. At different locations in the caves, the shortcut comes in three difficulties: easy, medium, and hard. The Agility level required to use each difficulty of the shortcut is 65, 75, and 89, respectively. It is possible to fail the shortcut, resulting in reduced Agility experience and the player taking 4-11 damage, however the player will still cross the shortcut.
+
+These shortcuts allow the player to quickly navigate the cave and can be very useful in an attempt to escape from [[player versus player]] combat. Players that are under the influence of a [[Stun (status)#Spells|bind]] effect however are prevented from making use of these shortcuts until 3 ticks before the freeze has worn off (that is, when it begins to thaw).
+
+==Agility info==
+{{Agility info
+|version1 = Easy
+|version2 = Medium
+|version3 = Hard
+|name = Pillar
+|level1 = 65
+|level2 = 75
+|level3 = 89
+|xp1 = 6.5
+|xp2 = 7.5
+|xp3 = 8.9
+|failxp1 = 3.5{{fact}}
+|failxp2 = 3.8{{fact}}
+|failxp3 = 4.5{{fact}}
+|type = Shortcut
+}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 30 July 2025
+|update = Varlamore: Bug Fixes & More
+|change = Fixed a bug that caused the Agility shortcuts in the Revenant Caves to float in midair.
+}}
+{{Subject changes
+|date = 20 September 2023
+|update = Poll 80 & Shooting Stars Changes
+|change = Players that are frozen or bound are prevented from using the Agility shortcuts in the Revenant Caves until 3 ticks before the bind's end.
+}}
+{{Subject changes footer}}
+
+==Trivia==
+*All three difficulties of the shortcut share the same object, despite their different Agility level requirements. This means that the game likely checks the player's location when determining the level requirement for the shortcut, rather than having different objects with separate requirements.
+
+{{Revenant Caves}}
+{{Agility shortcuts}}
+[[Category:Needs skilling success chart]]

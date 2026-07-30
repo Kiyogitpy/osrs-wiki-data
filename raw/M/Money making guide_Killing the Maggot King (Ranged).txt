@@ -1,0 +1,128 @@
+{{Mmgtable
+|Activity = Killing the [[Maggot King]] (Ranged)
+|Image = [[File:Fighting Maggot King.png|500px]]
+|Skill =
+* {{SCP|Attack|80+}}, {{SCP|Strength|85+}}, recommended
+* {{SCP|Ranged|80+}}
+* {{SCP|Prayer|74+}} recommended
+* {{SCP|Crafting|84}} to etch the [[Elder venator fang]]
+|Item = 
+* Ranged equipment and your best available [[crossbow]] using [[Ruby dragon bolts (e)]] or [[ruby bolts (e)]]
+* Melee equipment and a [[crush weapon]]
+* Other: [[Rune pouch]] containing runes for [[thrall]]s and [[death charge]]
+See the [[Maggot King/Strategies]]|Strategy Guide]] for more equipment suggestions
+|Quest = {{SCP|Quest}}[[Blood moon rises]] completed to access [[Vampyrium]]
+|Other =
+* Completion of [[King's ransom knight waves]] for [[Piety]]
+* [[Double death charge]] unlocked from [[Yama]]
+* [[Rigour]] unlocked
+* Completion of [[Dragon Slayer II]] for the [[Ava's assembler]]
+* [[A Kingdom Divided]] to use the [[Arceuus spellbook]]
+* [[Kandarin Hard Diary]] completed for increased bolt special activations
+
+|Other Benefits = Varies {{SCP|Combat}}
+|isperkill = y
+|kph = 20
+{{#vardefine:regchance|204.6/205.6}} <!-- Chance player will receive regular loot (i.e. no unique) -->
+|Input1 = Divine super combat potion(4)
+|Input1num = 3
+|Input1isph = true
+|Input2 = Divine ranging potion(4)
+|Input2num = 3
+|Input2isph = true
+|Input3 = {{Cheap food}}
+|Input3num = 3
+|Input4 = Super restore(4)
+|Input4num = 0.5
+|Input5 = Antidote++(4)
+|Input5num = 5/4
+|Input5isph = true
+|Input7 = Ruby dragon bolts (e)
+|Input7num = 6
+|Input8 = Craw's bow
+|Input8value = {{GEP|Revenant ether}}
+|Input8num = 6
+|Input9 = Resurrect Greater Ghost
+|Input9value = {{GEP|Fire rune|10}}+{{GEP|Blood rune|5}}+{{GEP|Aether rune}}
+|Input9num = 1.5
+|Input10 = Death Charge
+|Input10value = {{GEP|Blood rune}}+{{GEP|Aether rune}}+{{GEP|Death rune}}
+|Input10num = 3
+
+|Output1 = Elder venator fang
+|Output1value = {{GEP|Etched elder venator fang}}
+|Output1num = {{#expr:1*(1/340)}}
+|Output2 = Crimson kisten	
+|Output2num = {{#expr:1*(1/520)}}
+|Output3 = Uncut ruby
+|Output3num = {{#expr:9.5*(15/159)*{{#var:regchance}}}}
+|Output4 = Stymphike feather
+|Output4num = {{#expr:62.5*(10/159)*{{#var:regchance}}}}
+|Output5 = 	Mort myre fungus
+|Output5num = {{#expr:63*(10/159)*{{#var:regchance}}}}
+|Output6 = Adamantite ore
+|Output6num = {{#expr:35*(10/159)*{{#var:regchance}}}}
+|Output7 = Letvek
+|Output7num = {{#expr:28.5*(10/159)*{{#var:regchance}}}}
+|Output8 = Runite ore
+|Output8num = {{#expr:13.5*(5/159)*{{#var:regchance}}}}
+|Output9 = Blood sac
+|Output9value = {{GEP|Vial of blood|(1/50)}}
+|Output9num = {{#expr:9.5*(5/159)*{{#var:regchance}}}}
+|Output10 = Gold ore
+|Output10num = {{#expr:28*(5/159)*{{#var:regchance}}}}
+|Output11 = Mithril ore
+|Output11num = {{#expr:40*(5/159)*{{#var:regchance}}}}
+|Output12 = Orikalkum gravel
+|Output12num = {{#expr:4.5*(4/159)*{{#var:regchance}}}}
+|Output13 = Venator fang
+|Output13value = {{GEP|Dragon arrowtips}}
+|Output13num = {{#expr:145.5*(2/159)*{{#var:regchance}}}}
+|Output14 = Venator tooth
+|Output14value = {{GEP|Dragon dart tip}}
+|Output14num = {{#expr:198.5*(2/159)*{{#var:regchance}}}}
+|Output15 = Tarnished spear
+|Output15value = {{Average drop value|mob=Tarnished spear|mobname=tarnished spear|killname=polish|raw=yes}}
+|Output15num = {{#expr:1*(12/159)*{{#var:regchance}}}}
+|Output16 = Tarnished ring
+|Output16value = {{Average drop value|mob=Tarnished ring|mobname=tarnished ring|killname=polish|raw=yes}}
+|Output16num = {{#expr:1*(6/159)*{{#var:regchance}}}}
+|Output17 = Tarnished bracelet
+|Output17value = {{Average drop value|mob=Tarnished bracelet|mobname=tarnished bracelet|killname=polish|raw=yes}}
+|Output17num = {{#expr:1*(3/159)*{{#var:regchance}}}}
+|Output18 = Tarnished necklace
+|Output18value = {{Average drop value|mob=Tarnished necklace|mobname=tarnished necklace|killname=polish|raw=yes}}
+|Output18num = {{#expr:1*(3/159)*{{#var:regchance}}}}
+|Output19 = Tarnished amulet
+|Output19value = {{Average drop value|mob=Tarnished amulet|mobname=tarnished amulet|killname=polish|raw=yes}}
+|Output19num = {{#expr:1*(3/159)*{{#var:regchance}}}}
+|Output20 = Tarnished battleaxe
+|Output20value = {{Average drop value|mob=Tarnished battleaxe|mobname=tarnished battleaxe|killname=polish|raw=yes}}
+|Output20num = {{#expr:1*(2/159)*{{#var:regchance}}}}
+|Output21 = Tarnished longsword
+|Output21value = {{Average drop value|mob=Tarnished longsword|mobname=tarnished longsword|killname=polish|raw=yes}}
+|Output21num = {{#expr:1*(2/159)*{{#var:regchance}}}}
+|Output22 = Tarnished halberd
+|Output22value = {{Average drop value|mob=Tarnished halberd|mobname=tarnished halberd|killname=polish|raw=yes}}
+|Output22num = {{#expr:1*(2/159)*{{#var:regchance}}}}
+|Output23 = Tarnished 2h sword
+|Output23value = {{Average drop value|mob=Tarnished 2h sword|mobname=tarnished 2h sword|killname=polish|raw=yes}}
+|Output23num = {{#expr:1*(2/159)*{{#var:regchance}}}}
+
+|Category = Combat/High
+|Intensity = High
+|Members = Yes
+|Details = '''The profit rate assumes {{#var:kph}} kills per hour with max gear and combat stats. Your actual profits may be higher or lower depending on your actual kc/hour, your luck, and how fast you can bank in between trips.
+}}
+
+See [[Maggot King/Strategies]] for a guide on killing the maggot king.
+
+[[Magic]] or [[ranged]] are required for this boss, as the boss stands behind a wall at the beginning of the fight and cannot be reached with [[melee]]. The best options are ideally the [[harmonised nightmare staff]] coupled with [[fire Surge]] due to the boss' 80% [[elemental weakness]] to fire, or the [[zaryte crossbow]] coupled with [[ruby bolts (e)]] or [[ruby dragon bolts (e)]] because of the boss' high [[hitpoints]]. Using [[fire spells]] is more expensive, but can offer faster kill times, see [[Money making guide/Killing the Maggot King|here]] for a guide that assumes use of fire spells.
+
+It is strongly recommended to have saved the [[Aranei scout]] to access a faster transport to the boss, and to have constructed the bank chest on Vampyrium. Due to the large distance to the bank, maximising trip length can have a significant effect on kills per hour.
+
+The drop rates for the [[Crimson kisten]] and [[Elder venator fang]] are 1/520 and 1/340 respectively{{CiteNews|url=https://secure.runescape.com/m=news/a=13/the-blood-moon-rises--bank-tags-tweaks?oldschool=1#Rates|title=The Blood Moon Rises & Bank Tags Tweaks|newsdate=15july2026}}. The approximate chance of receiving a unique item per kill is ~1/205.82.
+{{Reflist}}
+{{clear}}
+{{Money making}}
+[[Category:MMG/Combat]]

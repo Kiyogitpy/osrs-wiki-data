@@ -1,0 +1,183 @@
+{{Infobox Monster
+|name = Guardian Drake
+|image = [[File:Guardian Drake.png|280px]]
+|release = [[23 July]] [[2020]]
+|update = Poll 71 and Ferox Enclave Updates
+|members = Yes
+|combat = 376
+|size = 5
+|examine = It's really winging the whole dragon thing, isn't it?
+|attributes = dragon
+|xpbonus =15 
+|flatarmour = 3
+|max hit = 35 (melee), 39+ (spec)
+|aggressive = No
+|poisonous = No
+|attack style = [[Ranged melee]], [[Ranged]]
+|attack speed = 4
+|slaylvl = 84
+|slayxp = 7087
+|cat = Drakes
+|assignedby = konar,nieve,duradel
+|hitpoints = 590
+|att = 270
+|str = 280
+|def = 200
+|mage = 300
+|range = 240
+|attbns = 0
+|strbns = 12
+|amagic = 0
+|mbns = 0
+|arange = 40
+|rngbns = 0
+|dstab = 20
+|dslash = 100
+|dcrush = 100
+|dmagic = 20
+|dlight = 150
+|dstandard = 150
+|dheavy = 0
+|elementalweaknesstype = Water
+|elementalweaknesspercent = 50
+|poisonresistance = 100
+|venomresistance = 100
+|id = 10400
+|leagueRegion = Kourend
+}}
+[[File:Drake icon.png|left]]
+The '''guardian drake''' is a [[superior]] variant of the [[drake]]. It has a chance of spawning after purchasing the unlock ''Bigger and Badder'' for 50 [[Slayer reward point]]s from any [[Slayer master]].
+
+Guardian drakes have two special attacks. They share the same special attack as regular drakes, launching volcanic breath at the player that hits four times in quick succession for up to 8 damage each. Players can dodge this attack by moving one tile away before the volcanic breath lands. 
+
+Guardian drakes may also attack with a special melee attack which [[stun (status)|stuns]] the player and is capable of hitting over 30 damage. This attack hits through prayer but can be avoided if the player steps out of melee range quickly enough; it can be predicted by the yellow gaps on the back lighting up. This special attack is only used when the player is in melee distance. Unlike regular drakes, the volcanic breath special is only used when the player is not in melee distance.
+
+==Drops==
+''In addition to 100% drops and tertiary drops, superior slayer monsters will always roll 3 additional items, of which only 1 roll may be from the superior unique table. The other rolls are performed on the regular counterpart's table; their displayed drop chances represent a single roll.''
+
+{{DropLogProject|kills=33664}}
+
+{{Average drop value}}
+
+{{Average drop value|brimstone=yes}}
+
+===100%===
+{{DropsTableHead}}
+{{DropsLine|name=Drake bones|quantity=1|rarity=Always}}
+{{DropsLine|name=Brimstone key|quantity=1|rarity=Always|raritynotes={{Refn|Brimstone keys are only dropped if killed on a [[Slayer task]] given by [[Konar quo Maten]].|group=d}}|gemw=No}}
+{{DropsTableBottom}}
+
+===Pre-roll===
+{{DropsTableHead}}
+{{DropsLine|name=Drake's tooth|quantity=1|rarity=1/512|raritynotes={{NamedRef|Drake uniques}}|rolls=3}}
+{{DropsLine|name=Drake's claw|quantity=1|rarity=1/512|raritynotes={{NamedRef|Drake uniques}}|rolls=3}}
+{{DropsLine|name=Dragon thrownaxe|quantity=100-200|rarity=1/2000|raritynotes={{CiteTwitter|author=Mod Munro|url=https://twitter.com/JagexMunro/status/1095752074099339264|date=13 February 2019|archiveurl=https://reldo.runescape.wiki/i/106227|archivedate=25 March 2019|quote=As I mentioned on the Q & A, here are the pictures of the drop rates for various parts of Kebos. This time with the correct drop rate for the pieces of the Brimstone Ring.|name=Drake uniques}}|rolls=3}}
+{{DropsLine|name=Dragon knife|quantity=100-200|rarity=1/2000|raritynotes={{NamedRef|Drake uniques}}|rolls=3}}
+{{DropsTableBottom}}
+
+===Weapons and armour===
+{{DropsTableHead}}
+{{DropsLine|name=Rune full helm|quantity=1|rarity=3/93|rolls=3}}
+{{DropsLine|name=Red d'hide body|quantity=1|rarity=2/93|rolls=3}}
+{{DropsLine|name=Black d'hide vambraces|quantity=1|rarity=1/93|rolls=3}}
+{{DropsLine|name=Mystic earth staff|quantity=1|rarity=1/93|rolls=3}}
+{{DropsLine|name=Dragon mace|quantity=1|rarity=1/93|rolls=3}}
+{{DropsTableBottom}}
+
+===Runes and ammunition===
+{{DropsTableHead}}
+{{DropsLine|name=Fire rune|quantity=100-200|rarity=10/93|rolls=3}}
+{{DropsLine|name=Nature rune|quantity=30-60|rarity=10/93|rolls=3}}
+{{DropsLine|name=Law rune|quantity=25-50|rarity=10/93|rolls=3}}
+{{DropsLine|name=Death rune|quantity=20-40|rarity=10/93|rolls=3}}
+{{DropsLine|name=Rune arrow|quantity=35-65|rarity=10/93|rolls=3}}
+{{DropsTableBottom}}
+
+===Standard herb drop table===
+{{HerbDropTableInfo|10/93}}
+{{DropsTableHead}}
+{{HerbDropLines|10/93|1|rolls=3}}
+{{DropsTableBottom}}
+
+===Herbs===
+''There is a 6/93 chance to get herbs from a separate drop table (3/93 each from the [[Useful herb drop table|useful herb]] and [[Combat herb drop table|combat herb]] tables).''
+{{#vardefine:herbbase|3/93 / 16}}
+{{DropsTableHead}}
+{{DropsLine|name=Grimy avantoe|quantity=1-3|rarity=1/{{#expr:1/(5*{{#var:herbbase}}) round 1}}|rolls=3}}
+{{DropsLine|name=Grimy kwuarm|quantity=1-3|rarity=1/{{#expr:1/(5*{{#var:herbbase}}) round 1}}|rolls=3}}
+{{DropsLine|name=Grimy ranarr weed|quantity=1-3|rarity=1/{{#expr:1/(4*{{#var:herbbase}}) round 1}}|rolls=3}}
+{{DropsLine|name=Grimy snapdragon|quantity=1-3|rarity=1/{{#expr:1/(4*{{#var:herbbase}}) round 1}}|rolls=3}}
+{{DropsLine|name=Grimy cadantine|quantity=1-3|rarity=1/{{#expr:1/(4*{{#var:herbbase}}) round 1}}|rolls=3}}
+{{DropsLine|name=Grimy dwarf weed|quantity=1-3|rarity=1/{{#expr:1/(4*{{#var:herbbase}}) round 1}}|rolls=3}}
+{{DropsLine|name=Grimy lantadyme|quantity=1-3|rarity=1/{{#expr:1/(3*{{#var:herbbase}}) round 1}}|rolls=3}}
+{{DropsLine|name=Grimy torstol|quantity=1-3|rarity=1/{{#expr:1/(3*{{#var:herbbase}}) round 1}}|rolls=3}}
+{{DropsTableBottom}}
+
+===Seeds===
+{{RareSeedDropTableInfo|1/93}}
+{{DropsTableHead}}
+{{RareSeedDropLines|1/93|rolls=3}}
+{{DropsTableBottom}}
+
+===Shark drop table===
+''There is a 4/93 chance of rolling the [[shark drop table]].''
+{{DropsTableHead}}
+{{DropsLine|name=Raw shark|quantity=4-6 (noted)|rarity=1.5/93|rolls=3}} <!-- 3/8 * 4/93 -->
+{{DropsLine|name=Shark lure|quantity=8;10;12|rarity=1.5/93|rolls=3}} <!-- 3/8 * 4/93 -->
+{{DropsLine|name=Raw anglerfish|quantity=4-6 (noted)|rarity=1/93|rolls=3}} <!-- 2/8 * 4/93 -->
+{{DropsTableBottom}}
+
+===Other===
+{{DropsTableHead}}
+{{DropsLine|name=Coins|quantity=1000-2000|rarity=4/93|gemw=No|rolls=3}}
+{{DropsLine|name=Diamond|quantity=3-6 (noted)|rarity=4/93|rolls=3}}
+{{DropsLine|name=Swordfish|quantity=1-2|rarity=4/93|rolls=3}}
+{{DropsLine|name=Coins|quantity=5000-7000|rarity=1/93|gemw=No|rolls=3}}
+{{DropsTableBottom}}
+
+===Gem drop table===
+{{GemDropTable|1/93|naturetalisman=yes|rolls=3}}
+
+===Tertiary===
+{{DropsTableHead}}
+{{DropsLineClue|type=hard|rarity=10/128|raritynotes={{NamedRef|Drake uniques}}}}
+{{DropsTableBottom}}
+
+===Superior Slayer tertiary===
+{{SuperiorDropTable|84}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 27 August 2025
+|update = Summer Sweep Up Slayer & More
+|change = Guardian Drakes now drop herbs unnoted instead of noted.
+}}
+{{Subject changes
+|date = 25 June 2025
+|update = Summer Sweep Up: Combat
+|change = * Guardian drake's heavy [[Ranged]] defence has been decreased from 150 to 0.
+* Guardian drake's [[Hitpoints]] have been decreased from 630 to 590.
+* Guardian drake's [[combat level]] has been decreased from 386 to 376.
+* [[Flat armour]] has been increased from 0 to 3.
+* Guardian drakes now have a 50% [[elemental weakness]] to [[water spells]].
+* Unnoted herbs now drop 1 at a time, down from 1-3, though they drop twice as commonly.
+* They now drop noted raw sharks and raw anglerfish, along with shark lures.
+}}
+{{Subject changes
+|date = 8 May 2024
+|update = Project Rebalance: Skilling & Poll 81 MTA Changes
+|change = Superior slayer monsters are now guaranteed to drop brimstone keys when on a task from Konar.
+}}
+{{Subject changes footer}}
+
+==Trivia==
+*The Guardian Drake has the highest [[combat level]] of all [[superior slayer monster]]s.
+
+==References==
+{{Reflist}}
+
+{{Slayer monsters}}
+{{Dragon}}
+[[Category:Slayer monsters that can only be fought on task]]
+[[Category:Monsters that take priority in combat]]

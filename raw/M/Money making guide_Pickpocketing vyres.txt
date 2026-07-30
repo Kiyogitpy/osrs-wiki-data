@@ -1,0 +1,80 @@
+{{Mmgtable
+|Activity = Pickpocketing [[Vyres]]
+|Image = [[File:Caninelle Draynar.png|150px]]
+|Skill =
+* [[Sins of the Father]] quest requirements
+* {{SCP|Thieving|82+}} (99 recommended)
+* {{SCP|Agility|50}} for [[Rogue equipment]]
+* {{SCP|Magic|47+}} recommended for [[Shadow Veil]]
+* Decent {{SCP|Hitpoints}}
+|Item =
+* [[Thieving cape]]
+* [[Rogue equipment]] for guaranteed double loot
+* [[Food]] (preferably wines)
+* [[Dodgy necklace]]s
+* [[Gem bag]]
+* [[Lava battlestaff]] and [[cosmic rune]]s to cast Shadow Veil
+|Quest = [[Sins of the Father]]<br>[[A Kingdom Divided]] to use [[Shadow Veil]]
+|Other = Completion of the [[Ardougne Diary#Hard|hard Ardougne Diary]]
+|isperkill = Yes
+|kph = 720
+|kph name = Successful pickpockets per hour
+|Experience1 = Thieving
+|Experience1num = 306.9
+|Experience2 = Magic
+|Experience2num = 58 * 60
+|Experience2isph = Yes
+|Input1 = Dodgy necklace
+|Input1num = 1/10 * .25 * (1 - .15) * (1 - .6055) <!-- Charges * Proc rate * Veil fail rate * Fail rate @ 99 w cape -->
+|Input2 = Cosmic rune
+|Input2num = 300
+|Input2isph = Yes
+|Output1 = Blood shard
+|Output1num =  2 * 1 * 1/5000 <!-- rogue * qty * rate -->
+|Output2 = Coins
+|Output2num = (230 + 272.5) * 109/132 <!-- Rogue's only gives 230 coins -->
+|Output2value = 1
+|Output3 = Death rune
+|Output3num = 2 * 2 * 8/132
+|Output4 = Blood rune
+|Output4num = 2 * 4 * 2/132
+|Output5 = Blood pint
+|Output5num = 2 * 1 * 6/132
+|Output6 = Uncut ruby
+|Output6num = 2 * 1 * 5/132
+|Output7 = Diamond
+|Output7num = 2 * 1 * 1/132
+|Output8 = Cooked mystery meat
+|Output8num = 2 * 1 * 1/132
+|Location = [[Darkmeyer]]
+|Category = Skilling
+|SkillCategory = Thieving
+|Members = Yes
+|Intensity = High
+|Details = 
+
+{{#vardefine:succ99|0.607}}
+{{#vardefine:succ82|0.462}}
+{{#vardefine:lvl99|{{#expr: {{#var:succ99}}*6000/({{#var:succ99}}*2+(1-{{#var:succ99}})*(0.6375*10+0.3625*4)) round 0}}}}
+{{#vardefine:lvl82|{{#expr: {{#var:succ82}}*6000/({{#var:succ82}}*2+(1-{{#var:succ82}})*(0.6375*10+0.3625*4)) round 0}}}}
+{{#vardefine:rate99|{{#var:lvl99}} * 0.85}}
+{{#vardefine:rate82|{{#var:lvl82}} * 0.85}}
+{{#vardefine:lvl82profit|
+({{GEP|Blood shard|1/5000 * {{#var:rate82}}}} +
+(1/1.211 * {{#var:rate82}} * (250 + 315) / 2) +
+{{GEP|Death rune| 1/16.5 * {{#var:rate82}} * 2}} +
+{{GEP|Blood rune|1/66 * {{#var:rate82}} * 4}} +
+{{GEP|Blood pint|1/22 * {{#var:rate82}}}} +
+{{GEP|Uncut ruby|1/26.4 * {{#var:rate82}}}} +
+{{GEP|Cooked mystery meat|1/132 * {{#var:rate82}}}} +
+{{GEP|Diamond|1/132 * {{#var:rate82}}}}) * 2
+}}
+
+'''Note:''' The listed profit rate is calculated at {{SCP|Thieving|99}} while wearing full [[Rogue equipment]] (requires {{SCP|Agility|50}}) with completion of the [[Ardougne Diary#Hard|Ardougne Diary (hard)]] and while wearing the [[Thieving cape]] and casting [[Shadow Veil]]. Players with lower Thieving will not achieve this profit rate. The listed profit assumes 722 successful pickpockets per hour. At level 82 Thieving it is possible to achieve about 459 successful pickpockets per hour resulting in an average profit of {{coins|{{#var:lvl82profit}}}} per hour.
+
+Pickpocketing [[Vyre|Vyres]] in [[Darkmeyer]] gives a chance of pickpocketing [[blood shard]]s and gems. There is a 1/5000 chance for a blood shard with each successful pickpocket. Wearing the full rogue equipment will double the amount of blood shards and other loot obtained while pickpocketing. It is recommended to pickpocket [[Vallessia von Pitt]] in her house to the south-east of the [[Hallowed Sepulchre]], which is close to the Hallowed Sepulchre's bank, does not require wearing a set of [[Vyre noble clothing]] and includes a table with a [[Jug of wine]] spawn on it. It is also very easy to corner her in the house to allow more efficient pickpocketing without the danger of any guards.
+
+At level 99 Thieving, while wearing the [[Thieving cape]] and having at least the [[Ardougne Diary#Hard|hard Ardougne Diary]] completed, the player will have a 60.7% chance for a successful pickpocket. If utilising [[dodgy necklace]]s, the maximum amount of pickpockets is roughly {{#var:lvl99}} per hour, not including banking. At level 82 Thieving with the [[Ardougne Diary#Hard|hard Ardougne Diary]] completed, the player will have a 46.2% chance for a successful pickpocket, meaning that the maximum amount of pickpockets is roughly {{#var:lvl82}} per hour.
+
+}}
+{{Money making}}

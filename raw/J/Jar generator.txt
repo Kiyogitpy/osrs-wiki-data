@@ -1,0 +1,57 @@
+{{External|rs}}
+{{Infobox Item
+|name = Jar generator
+|image = [[File:Jar generator.png]]
+|release = [[11 June]] [[2007]]
+|update = Impetuous Impulses
+|members = Yes
+|quest = No
+|tradeable = No
+|equipable = No
+|stackable = No
+|noteable = No
+|options = Impling-jar, Butterfly-jar, Check, Destroy
+|destroy = You will have to trade with Elnock to get a new jar generator.
+|examine = Creates butterfly and impling jars.
+|value = 600
+|weight = 1.000
+|id = 11258
+}}
+[[File:Jar generator detail.png|left|150px]]
+The '''jar generator''' can be obtained from [[Elnock Inquisitor]], and can be used to create either [[butterfly jar]]s or [[impling jar]]s. Only one jar generator can be owned at a time, and the player must use up or destroy their current generator before obtaining another. Attempting to obtain another while the player has one will lead to the choice to recharge the currently-owned generator instead, which costs the same as buying a new one. It is always lost upon death.
+
+In order to receive the generator, the player must trade Elnock:
+*Three [[essence impling jar]]s
+*Two [[eclectic impling jar]]s
+*One [[nature impling jar]]
+
+The jar generator begins with 100% charge. 3% charge is consumed when creating impling jars, and 1% when creating butterfly jars. When a jar generator runs out of charge, it disappears. Jar generators are very useful because they can hold 33 impling jars and one butterfly jar, or 100 butterfly jars, in one inventory slot.
+
+==Creation==
+===Elnock's exchange===
+{{Recipe
+|members = Yes
+|ticks = 1
+|facilities = Elnock Inquisitor
+|mat1 = Essence impling jar
+|mat1quantity = 3
+|mat2 = Eclectic impling jar
+|mat2quantity = 2
+|mat3 = Nature impling jar
+|output1 = Jar generator
+|output1cost = No
+}}
+
+==Products==
+{{Uses material list|Jar generator}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 15 February 2018
+|update = Farming Timer Rework & Skilling QoL
+|change = The "Butterfly-jar" and "Impling-jar" options were swapped, so Impling-jar is now first.
+}}
+{{Subject changes footer}}
+
+{{Impling}}

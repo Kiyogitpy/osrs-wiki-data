@@ -1,0 +1,266 @@
+{{redirect|Toxic|Toxic (disambiguation)}}
+[[File:Venomed.png|thumb|A player infected with venom at its maximum damage]]
+[[File:Venom hitpoints minimap.png|left]]
+'''Venom''' is a stronger form of [[poison]] that players and monsters suffer after they are successfully envenomed. When a target is envenomed, a number appears with a dark green [[hitsplat]] ([[File:Venom hitsplat.png]]) instead of a bright green one ([[File:Poison hitsplat.png]] which indicates [[poison]]), indicating the amount of damage the venom has dealt.
+
+[[Zulrah]] and its [[snakeling]]s, [[Vorkath]], [[Araxxor]] and its [[araxyte]]s, [[Doom of Mokhaiotl]]'s acid blood, [[Cursed Baboon|cursed baboon]]s, [[manticore]]s (when the Mantimayhem tier 2 or 3 handicap is active), and [[Spider (Ungael)|spiders]] in the [[Ungael]] laboratory are the only monsters able to inflict venom. Players are able to inflict venom upon their enemies by using [[Venom#Weaponry that can inflict venom|certain weaponry]].
+
+==Venom damage==
+Venom damage increases over time, increasing by a value of two for every time it strikes. Damage starts at one hit of 6 per 18 seconds and increases by 2 each time it hits, capping at 20 damage per hit after a little over 2 minutes. Venom will not dissipate on its own, and will only go away if cured with some form of [[antipoison]] or [[anti-venom]].
+
+Total venom damage (D<sub>1</sub> or D<sub>2</sub>) over time in seconds (T) can be calculated as:
+
+<math>\begin{align}
+t &= \left\lfloor \frac{T}{18} \right\rfloor \\
+D_1(t) &= (t+1)(t+6) & t \in [0, 7] \\
+D_2(t) &= 20t-36 & t \in (7, \infty)
+\end{align}</math>
+
+{| class="wikitable"
+!Time (seconds)<br/>since envenomed
+!Damage per<br/>instance
+!Total Damage
+|-
+|0||0||0
+|-
+|18||6||6
+|-
+|36||8||14
+|-
+|54||10||24
+|-
+|72||12||36
+|-
+|90||14||50
+|-
+|108||16||66
+|-
+|126||18||84
+|-
+|144||20||104
+|-
+|162||20||124
+|}
+
+==Curing venom==
+Drinking a dose of any strength of [[antipoison]] or using another [[Poison#Curing poison|method of curing poison]] will convert the venom to regular [[poison]], which starts at the same damage the venom had. To fully cure venom, players can drink another dose of antipoison. If the player is not currently envenomed, one dose of [[antidote++]] will provide immunity to venom for 18-36 seconds. Leaving your [[Player-owned house|POH]] will fully cure venom as well.
+
+One dose of [[anti-venom]] will completely cure venom and provide immunity for 36-54 seconds. [[Anti-venom+]] provides immunity to venom for three minutes. [[Extended anti-venom+]] provides immunity for approximately 6.3 minutes. 
+
+Eating a [[strange fruit]] will completely cure venom and provide immunity for about 18 seconds, but cannot be used to mitigate special attacks from a [[Dreadborn Araxyte]].{{CiteTwitter|author=Mod Ash|url=https://x.com/JagexAsh/status/1843245685053001872|date=7 October 2024|archiveurl=https://reldo.runescape.wiki/i/27963415|archivedate=7 October 2024|quote=It cures you instantly, and leaves a flag on you for ~18 secs to stop anything re-applying the standard poison/venom timers immediately after that. But that flag won't help with special attacks that do custom things that look like poison.}}
+
+Drinking a [[Guthix rest]] or [[Sanfew serum]], the secondary heal after eating [[cooked moonlight antelope]], casting the [[Cure Me]] on the [[Lunar Spellbook]], and using the [[prayer book]] from [[The Great Brain Robbery]] quest while wearing a [[holy symbol]] or [[hallowed symbol]], are all additional options to reduce venom to poison.
+
+Like with poison, clicking the hitpoints orb will automatically cure or reduce venom if the player has an appropriate item in their inventory, with potions being prioritised over other items.
+
+The [[Serpentine helm]], while worn, provides full immunity to being envenomed and poisoned.
+
+The [[Noxious halberd]] special attack completely cures venom, at the cost of 50% special attack energy.
+
+{| class="wikitable sortable"
+|+ Venom Immunity Length
+|-
+! colspan="2" rowspan="2" class="unsortable" |Potion
+! rowspan="2" |Seconds<br/>(per dose)
+! colspan="4" |Cost/Second
+|-
+!1 dose!!2 dose!!3 dose!!4 dose
+|-
+|{{plinkt|Antidote++}}
+|18-36
+|{{Coins|{{GEP|Antidote++(1)}}/27}}
+|{{Coins|{{GEP|Antidote++(2)}}/54}}
+|{{Coins|{{GEP|Antidote++(3)}}/81}}
+|{{Coins|{{GEP|Antidote++(4)}}/108}}
+|-
+|{{plinkt|Anti-venom}}
+|36-54
+|{{Coins|{{GEP|Anti-venom(1)}}/45}}
+|{{Coins|{{GEP|Anti-venom(2)}}/90}}
+|{{Coins|{{GEP|Anti-venom(3)}}/135}}
+|{{Coins|{{GEP|Anti-venom(4)}}/180}}
+|-
+|{{plinkt|Anti-venom+}}
+|216
+|{{Coins|{{GEP|Anti-venom+(1)}}/216}}
+|{{Coins|{{GEP|Anti-venom+(2)}}/432}}
+|{{Coins|{{GEP|Anti-venom+(3)}}/648}}
+|{{Coins|{{GEP|Anti-venom+(4)}}/864}}
+|-
+|{{plinkt|Extended anti-venom+}}
+|378
+|{{Coins|{{GEP|Extended anti-venom+(1)}}/378}}
+|{{Coins|{{GEP|Extended anti-venom+(2)}}/756}}
+|{{Coins|{{GEP|Extended anti-venom+(3)}}/1134}}
+|{{Coins|{{GEP|Extended anti-venom+(4)}}/1512}}
+|-
+|{{plinkt|Araxyte venom sac}}
+|0-18
+| colspan="4" align="center" |{{Coins|{{GEP|Araxyte venom sac}}/9.5}}
+|-
+|{{plinkt|Serpentine helm}}
+|∞
+| colspan="4" align="center" |{{Coins|{{GEP|Zulrah's scales|(11 + 1/9)}}/60}}
+|}
+
+==Weaponry that can inflict venom==
+{| class="wikitable sortable align-right-4 align-right-5"
+! colspan="2" |Weapon
+!Attack type
+!Base<br/>chance
+!With<br/>[[Serpentine helm]]
+|-
+|{{plinkt|Trident of the swamp}}
+|Magic attacks and combat spells
+|25%
+|{{efn|only against NPCs|name=NPCs}}100%
+|-
+|{{plinkt|Toxic staff of the dead}}
+|Melee attacks and combat spells
+|25%
+|{{efn|name=NPCs}}100%
+|-
+|{{plinkt|Toxic blowpipe}}
+|Ranged attacks and combat spells
+|25%
+|{{efn|name=NPCs}}100%
+|-
+|{{plinkt|Noxious halberd}}
+|Melee attacks
+|33%
+|50%
+|}{{notelist}}
+
+==Monsters susceptible or immune to venom==
+Exhaustive lists of monsters [[:Category:Monsters susceptible to venom|susceptible]] and [[:Category:Monsters immune to venom|immune]] to venom.
+
+==List of non-raid bosses immune to venom but susceptible to poison==
+The list below displays non-raid bosses that are immune to venom, in which venomous weapons will inflict regular [[poison]] instead:
+* [[Chaos Elemental]]
+* [[Dagannoth Prime]]
+* [[Dagannoth Rex]]
+* [[Dagannoth Supreme]]
+* [[Demonic gorilla]]
+* [[Doom of Mokhaiotl]]
+* [[Duke Sucellus]]
+* [[Giant Mole]]
+* [[Kalphite Queen]]
+* [[Kraken]]
+* [[The Leviathan]]
+* [[Scurrius]]
+* [[TzTok-Jad]]
+
+==List of non-raid bosses immune to venom and poison==
+The list below displays non-raid bosses that are immune to both venom '''AND''' poison:
+
+*[[Abyssal Sire]]
+*[[Alchemical Hydra]]
+*[[Araxxor]]
+*[[Blood Moon]]
+*[[Blue Moon]]
+*[[Callisto]]
+*[[Calvar'ion]]
+*[[Cerberus]]
+*[[Commander Zilyana]]
+*[[Corporeal Beast]]
+*[[Dawn]]
+*[[Dusk]]
+*[[Eclipse Moon]]
+*[[General Graardor]]
+*[[Glough]]
+*[[Hespori]]
+*[[K'ril Tsutsaroth]]
+*[[Keef]]
+*[[Kob]]
+*[[Kree'arra]]
+*[[Kruk]]
+*[[The Mimic]]
+*[[Nex]]
+*[[The Nightmare]]
+* [[Obor]]
+*[[Great Olm]]
+*[[Phantom Muspah]]
+*[[Phosani's Nightmare]]
+*[[Sarachnis]]
+*[[Scion]]
+*[[Skotizo]]
+*[[Spindel]]
+*[[Sol Heredit]]
+*[[Thermonuclear smoke devil]]
+*[[TzKal-Zuk]]
+*[[Vardorvis]]
+*[[Venenatis]]
+* [[Vet'ion]]
+*[[Vorkath]]
+*[[The Whisperer]]
+*[[Yama]]
+*[[Zulrah]]
+
+==Raid bosses and their immunity statuses to venom and poison==
+The list below displays [[raids]], and whether or not the bosses found within are immune to poison and venom, or are susceptible to it:
+
+* [[Chambers of Xeric]]
+** [[Skeletal Mystic]]s are susceptible to poison and venom across all modes
+** ALL other bosses in this raid are immune to both venom and poison across all modes
+* [[Theatre of Blood]]
+** Every boss in the Theatre of Blood is immune to both venom and poison across all modes
+* [[Tombs of Amascut]]
+** Every boss in the Tombs of Amascut is immune to both venom and poison across all Raid Levels
+
+==List of monsters immune to venom and poison==
+The list below displays monsters that are immune to both venom '''AND''' poison:
+
+*[[Adamant dragon]]
+*[[Basilisk Knight]]
+*[[Brutal dragons]]
+*[[Chicken]]
+*[[Cow]]
+*[[Drake]]
+*[[Fremennik warband archer]]
+*[[Fremennik warband berserker]]
+*[[Fremennik warband seer]]
+*[[Gargoyle#Basement|Gargoyles]] in the [[Slayer Tower]]'s basement (Gargoyles upstairs are not immune)
+*[[Juvinate]]
+*[[Mithril dragon]] 
+*[[Jaguar warrior]]
+*[[Javelin Colossus]]
+*[[Lizardman]]
+*[[Lizardman brute]]
+*[[Lizardman shaman]]
+*[[Manticore]]
+*[[Minotaur (Fortis Colosseum)]]
+*[[Rune dragon]]
+*[[Scion]]
+*[[Serpent shaman]]
+*[[Shockwave Colossus]]
+*[[Snakeling]]
+*[[Sourhog (A Porcine of Interest)]] (sourhogs after the quest are not immune)
+*[[Spawn]]
+*[[Smoke devil]]
+*[[Wyrm]]
+
+==Notes==
+* When an envenomed monster goes out of combat, the venom timer is paused and the monster becomes immune to venom until it is killed.{{CiteTwitter|author=Mod Ash|url=https://twitter.com/JagexAsh/status/1207758337342873601|date=19 December 2019|archiveurl=https://reldo.runescape.wiki/i/99626|archivedate=4 November 2021|quote=The timer is halted when it resets its behaviour, but is not likely to restart since the poison/venom was never actually removed. Long-standing issue going back to 2004, I think.}}
+*Venom and [[Poison]] make use of the same timer mechanic. As such, monsters can not simultaneously be envenomed and poisoned.
+*[[Chicken]]s and [[cow]]s have specific mechanics that make use of their venom/poison timers, and cannot be poisoned or envenomed as they use the timer mechanic to determine when to lay eggs and moo respectively.{{CiteTwitter|author=Mod Ash|url=https://twitter.com/JagexAsh/status/1507436322813878273|date=25 March 2022|archiveurl=https://reldo.runescape.wiki/i/99500|archivedate=27 March 2022|quote=NPC poison/venom is performed via timers. NPCs that use their timer for a different purpose, such as saying "quack" or "moo", therefore won't perform poison/venom code.}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 24 April 2024
+|update = Varlamore Tweaks, GameJam V Commences & More!
+|change = Standard [[poison]] attacks will no longer downgrade an inflicted venom effect on an NPC to a poison effect.
+}}
+{{Subject changes
+|date = 15 March 2023
+|update = The Last of Poll 78
+|poll= New Skill: Community Consultation and Poll 78
+|change = The Venom timer will now only reset after 54 seconds of being out of [[combat]], up from 18 seconds. 
+}}
+{{Subject changes footer}}
+
+==References==
+{{Reflist}}
+
+{{Status effects}}
+[[Category:Combat]]

@@ -1,0 +1,83 @@
+{{Sailing Beta Content|alpha}}
+{{Infobox Item
+|name = Larch plank
+|image = [[File:Larch plank.png]]
+|release = [[20 March]] [[2025]]
+|update = Sailing Alpha Live Now!
+|members = Yes
+|quest = No
+|tradeable = Yes
+|bankable = Yes
+|equipable = No
+|stackable = No
+|noteable = Yes
+|options = Drop
+|examine = A plank of hardy larch.
+|value = 1500
+|weight = 0.800
+|id = beta30824
+}}
+[[File:Larch plank detail.png|130px|left]]
+'''Larch planks''' were a type of plank in the [[March 2025 Sailing Alpha]], presumably intended for use in building ships and [[ship facilities]].
+
+They could have been received from [[salvage]] or by turning [[larch logs]] into planks.
+
+As seen in the [[Construction]] skill menu, with 53 Construction and 59 Sailing, larch planks could have been used to construct a larch hull and larch and adamant steering equipment. This was not possible in the alpha due to the Sailing level being capped.
+
+[[File:Larch in Construction skill menu during Sailing Alpha.png|thumb|left|Larch logs could be used to construct a larch hull and larch and adamant steering equipment.]]
+
+==Creation==
+===Plank make===
+<tabber>
+Plank Make=
+{{Recipe
+|skill1 = Magic
+|skill1lvl = 86
+|skill1boostable = Yes
+|skill1exp = 90
+|notes = {{SCP|Quest}} Completion of [[Dream Mentor]]
+|members = Yes
+|ticks = 5
+|ticksnote = Manual casting is 3 ticks, auto-casting is 5 ticks
+|mat1 = Larch logs
+|mat2 = Coins
+|mat2quantity = 1400
+|mat2cost = 1
+|mat3 = Nature rune
+|mat4 = Astral rune
+|mat4quantity = 2
+|mat5 = Earth rune
+|mat5quantity = 15
+|output1 = Larch plank
+|output1subtxt = Plank Make
+|bucket = no
+}}
+|-|
+Plank Make + Sawmill Voucher=
+{{Recipe
+|skill1 = Magic
+|skill1lvl = 86
+|skill1boostable = Yes
+|skill1exp = 90
+|notes = {{SCP|Quest}} Completion of [[Dream Mentor]]
+|members = Yes
+|ticks = 5
+|ticksnote = Manual casting is 3 ticks, auto-casting is 5 ticks
+|mat1 = Larch logs
+|mat2 = Coins
+|mat2quantity = 1400
+|mat2cost = 1
+|mat3 = Nature rune
+|mat4 = Astral rune
+|mat4quantity = 2
+|mat5 = Earth rune
+|mat5quantity = 15
+|mat6 = Sawmill voucher
+|output1 = Larch plank
+|output1quantity = 2
+|output1subtxt = Plank Make
+|bucket = no
+}}
+</tabber>
+
+{{Sailing pre-release content}}

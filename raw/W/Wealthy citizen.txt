@@ -1,0 +1,125 @@
+{{otheruses|the wealthy citizens in Civitas illa Fortis|other uses|Citizen (disambiguation)}}
+{{Infobox NPC
+|version1 = 1
+|version2 = 2
+|version3 = 3
+|version4 = 4
+|name = Wealthy citizen
+|image1 = [[File:Wealthy citizen (one).png|120px]]
+|image2 = [[File:Wealthy citizen (two).png|120px]]
+|image3 = [[File:Wealthy citizen (three).png|120px]]
+|image4 = [[File:Wealthy citizen (four).png|120px]]
+|release = [[20 March]] [[2024]]
+|update = Varlamore: Part One
+|members = Yes
+|race = [[Human]]
+|location = Bazaar
+|gender1 = Female
+|gender2 = Female
+|gender3 = Male
+|gender4 = Male
+|options = Pickpocket, Talk-to
+|examine = Looks to be flaunting a lot of wealth.
+|map = {{Map|name=Wealthy citizen|x:1684,y:3087|x:1685,y:3106|x:1717,y:3104|x:1680,y:3091|x:1711,y:3105|x:1675,y:3107|x:1680,y:3082|x:1680,y:3102|x:1714,y:3101|mapID=0|plane=0|mtype=pin}}
+|id1 = 13302
+|id2 = 13303
+|id3 = 13304
+|id4 = 13305
+|leagueRegion = Varlamore
+}}
+{{Synced switch
+|version1 = [[File:Wealthy citizen (one) chathead.png|left]]
+|version2 = [[File:Wealthy citizen (two) chathead.png|left]]
+|version3 = [[File:Wealthy citizen (three) chathead.png|left]]
+|version4 = [[File:Wealthy citizen (four) chathead.png|left]]
+}}
+'''Wealthy citizens''' are a wealthier class of [[Citizen (Civitas illa Fortis)|Fortis citizens]] found throughout [[Civitas illa Fortis]], [[Varlamore]]. They may be pickpocketed at 50 [[Thieving]], yielding 96 Thieving [[experience]] and 85 [[coins]]. They sometimes drop [[house keys]] which can be used in the [[stealing valuables]] activity.
+
+Every 84-99 seconds, three street urchins ([[Leo (Civitas illa Fortis)|Leo]] within the [[Bazaar]], [[Julia]] east of the Bazaar, and [[Aurelia]] south of the Bazaar) will simultaneously distract one each for approximately 20 seconds, coupled with a sound similar to those that play in some bank areas, and with the chat message {{mes|You notice an urchin distract a wealthy citizen nearby.|color=#a53fff}} During this time, players automatically pickpocket the NPC with a 100% success rate, and automatically stop once the wealthy citizen is no longer distracted.
+
+If the player is not present to notice an urchin begin a distraction (for example, due to world hopping), they will auto-pickpocket at a much slower rate for approximately 15 seconds, receiving the chat message: {{mes|Your hands are sweaty and keep dropping the items in the Citizen's pockets.|color=red}}
+
+== Pickpocketing ==
+===Pickpocket chance===
+{{DropLogProject|kills=333923|success=yes}}
+
+Note that pickpocket chance becomes 100% while the wealthy citizen is distracted.
+{{Skilling success chart|label=Wealthy citizen pickpocket chance|showbefore=no
+|label1=Normal|low1=35|high1=200|req1=50|color1=gray|image1=Thief Wealthy citizen.png
+|label2=Gloves of silence|low2=36|high2=210|req2=50|color2=darkblue|image2=Gloves of silence.png
+|label3=Ardougne Diary|low3=38|high3=220|req3=67|color3=black|image3=Ardougne cloak 3.png
+|label4=Thieving cape + Ardougne Diary|low4=41|high4=242|req4=99|color4=purple|image4=Thieving cape.png
+}}
+
+===Pickpocketing info===
+{{Thieving info
+|name = Wealthy citizen
+|level = 50
+|xp = 96
+|type = Pickpocket
+|timename = [[Stun_(status)#Thieving|Stun]] Timer
+|time = 4s
+|damage = 3
+}}
+
+===Loot===
+{{DropLogProject|kills=147715}}
+{{DropsTableHead}}
+{{DropsLineSkill|name=Coins|quantity=85|rarity=79/85|approx=yes|skill=Thieving}}
+{{DropsLineSkill|name=House keys|quantity=1|rarity=5/85|approx=yes|raritynotes=<ref group="d" name="fullinv">If you cannot fit this item in your inventory, you will not get this drop but will still be able to pickpocket.</ref><ref group="d" name="rogueoutfit">Wearing the full [[Rogue equipment]] will yield double the keys instead</ref>|skill=Thieving}}
+{{DropsLineClue|type=easy|rarity=1/85|raritynotes=<ref group="d" name="fullinv"/>|skill=Thieving}}
+{{DropsTableBottom}}
+
+===Tertiary===
+{{DropsTableHead}}
+{{DropsLineSkill
+|name=Rocky
+|quantity=1
+|skill=thieving
+|rarity=1/255961
+|altrarity=1/254736
+|altraritydash=yes
+|raritynotes=
+{{CiteTwitter
+|author=Mod Kieren
+|url=https://twitter.com/JagexKieren/status/780410304731709440
+|date=26 September 2016
+|archiveurl=https://reldo.runescape.wiki/i/104505
+|archivedate=26 May 2020
+|quote=Okay... first one! Thieving pet rates! Others soon :). Retweet! [https://pbs.twimg.com/media/CtSTBe9XEAABH3h.jpg]
+}}{{Refn|group=d| The drop rate increases with Thieving level; see [[Rocky#Drop_rates|Rocky]] page for more details.}}
+}}
+{{DropsTableBottom}}
+
+==Dialogue==
+{{Hastranscript|npc}}
+
+==Sound effects==
+{{SFXTableHead}}
+{{SFXLine|file=Picking.wav|desc=Pickpocket}}
+{{SFXLine|file=Coins jingle (4).wav|desc=Distracted}}
+{{SFXTableBottom}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 3 September 2025
+|update = Doom Combat Achievements
+|change = The NPCs' examine texts were changed from "Looks to be flaunting alot{{sic}} of wealth." to "Looks to be flaunting a lot of wealth."
+}}
+{{Subject changes
+|date = 25 September 2024
+|update = Varlamore: The Rising Darkness is OUT NOW
+|change = Wealthy citizens received a graphical update.
+}}
+{{Subject changes footer}}
+
+==Trivia==
+*Occasionally, a bug may occur where two wealthy citizens appear to respond to the orphans' distractions at the same time. Only one wealthy citizen will actually stand next to the orphan, but both of them will respond with overhead dialogue and emotes, and both will have automatic pickpocketing enabled for the same duration. It is currently unknown what causes this bug to occur.
+
+{{Pickpocket}}
+{{Stealing valuables}}
+{{Civitas illa Fortis}}
+
+==References==
+{{Reflist}}

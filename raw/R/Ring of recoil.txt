@@ -1,0 +1,147 @@
+{{External|rs|dw=Ring of Recoil}}
+{{Redirect|Recoil}}
+{{Infobox Item
+|name = Ring of recoil
+|image = [[File:Ring of recoil.png]]
+|release = [[20 April]] [[2004]]
+|update = Enchanting Rings
+|members = Yes
+|quest = No
+|tradeable = Yes
+|equipable = Yes
+|stackable = No
+|noteable = Yes
+|options = Wear, Break, Drop
+|wornoptions = Check
+|examine = An enchanted ring.
+|value = 900
+|weight = 0.006
+|exchange = Yes
+|id = 2550
+}}
+[[File:Ring of recoil detail.png|left|130px]]
+A '''ring of recoil''' is created by using [[Lvl-1 Enchant]] on a [[sapphire ring]]. When worn, a small percentage of [[damage]] received is dealt to the attacker; it has limited uses before it shatters. They can be used to charge a [[ring of suffering]] for the same recoil effect.
+
+==Combat stats==
+{{Infobox Bonuses
+|astab = 0
+|aslash = 0
+|acrush = 0
+|amagic = 0
+|arange = 0
+|dstab = 0
+|dslash = 0
+|dcrush = 0
+|dmagic = 0
+|drange = 0
+|str = 0
+|rstr = 0
+|mdmg = 0
+|prayer = 0
+|slot = ring
+|speed = 0
+}}
+
+==Effect==
+When worn, 10% + 1 of the damage received by the player (rounded down) is dealt to the attacker - the attacking entity must cause damage before the recoil effect takes place. This effect applies to both players and [[Non-player character|NPCs]]. The ring of recoil is capable of dealing up to 40 [[hitpoints]] of damage before shattering.
+
+To see the remaining damage the ring can deal, the player can check it, while equipped, in the [[Worn Equipment]] interface. The amount of damage left is kept track of for each player, not each ring; thus, a newly-equipped ring will have the same number of charges remaining as any other ring the player wears. If the player wishes to obtain a ring with 40 charges remaining, the player must use any ring of recoil completely until it shatters, or use the right-click "Break" option on a ring while in the [[inventory]].
+
+Rings of recoil can be used to charge a [[ring of suffering]] to grant it the same recoil effect, removing the need to carry multiple rings of recoil or continuously re-equip them in combat, in addition to the ring of suffering's substantial defensive bonuses. Noted rings of recoil may also be added to a ring of suffering for the same effect. Interestingly, when using a ring of recoil to charge a ring of suffering, the player's ring of recoil charge count will be reset to 40. It is unknown whether or not this is intentional.
+
+Some players, especially [[skill pure|skillers]], use the ring during combat in [[quests]] and other situations. In fact, the ring of recoil will usually result in more damage than the much more expensive [[berserker ring]], especially at lower [[Strength]] and [[Defence]] levels. The ring of recoil is especially useful against opponents with high attack speeds and low damage. The drawback to this method, however, is that NPCs killed with only ring of recoil damage will typically not drop any loot, bones, ashes, etc.
+
+Players who wear a ring of recoil with [[Dharok the Wretched's equipment|full Dharok's equipment]], an [[amulet of the damned]], and [[Vengeance]] activated may rebound 100% of damage taken from a hit onto their opponent. Such a case may prove itself extremely effective in [[PvP]] situations. Technically, if an opponent deals exactly 100 damage, you will reflect 101 points of damage, which is 101%. This is because the ring of recoil reflects 1 extra point of damage on any successful hit. However, because the damage reflected by each method is individually calculated, and the reflected damage is always rounded down to the nearest integer, you would often reflect slightly less damage than the full hit.
+
+===Immune monsters===
+{{Recoil immune}}
+
+==Creation==
+{{Recipe
+|skill1 = Magic
+|skill1lvl = 7
+|skill1boostable = Yes
+|skill1exp = 17.5
+|members = Yes
+|ticks = 3
+|ticksnote = Manual casting is 3 ticks, auto-casting is 7 ticks
+|mat1 = Sapphire ring
+|mat2 = Cosmic rune
+|mat3 = Water rune
+|output1 = Ring of recoil
+}}
+
+==Money making==
+{{Mmgsection|Enchanting sapphire rings}}
+
+==Item sources==
+{{Drop sources|Ring of recoil}}
+
+==Used in recommended equipment==
+{{Used in recommended equipment|Ring of recoil}}
+
+==Transcript==
+{{Hastranscript|item}}
+
+==Sound effects==
+{{SFXTableHead}}
+{{SFXLine|file=Equip fun.wav|desc=Wearing}}
+{{SFXLine|file=Glass break.wav|desc=Breaking by option<!-- not by normal use -->}}
+{{SFXTableBottom}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 3 April 2024
+|update = Varlamore Tweaks & Drop Rates
+|change = The ring of recoil now correctly loses charges against the [[Moons of Peril]] bosses.
+}}
+{{Subject changes
+|date = 9 March 2023
+|update = Even More Poll 78 Changes
+|poll = New Skill: Community Consultation and Poll 78
+|change = Rings of recoil have been added to magpie impling drop tables.
+}}
+{{Subject changes 
+|date = 6 December 2018
+|update = The Collection Log and Deadman Permadeath Beta
+|change = The item's inventory sprite was adjusted slightly.
+}}
+{{Subject changes
+|date = 2 July 2015
+|update = Clue Scroll Step Counter
+|change = Recoil damage will now always target the entity that caused the initial damage, rather than the most recent entity to deal damage.
+}}
+{{Subject changes
+|date = 19 March 2015
+|update = Boss Pets, Sets, Chat & More
+|poll = Old School Content Poll 30: Near Miss Poll
+|change = A 'break' option has been added to rings of recoil that will allow players to make sure the next ring of recoil that they equip will be able to deal a total of 40 points of damage. Also, the message a player receives as their ring shatters has been recoloured to make it more noticeable.
+}}
+{{Subject changes
+|date = 30 April 2007
+|update = 24 Carat Update
+|change = The item was graphically updated.
+}}
+{{Subject changes footer}}
+
+===Gallery (historical)===
+{|style="text-align: center" cellpadding="15"
+|[[File:Ring of recoil detail (historical).png|center|300x150px]]
+|[[File:Ring of recoil (v1) detail.png|center|300x150px]]
+|[[File:Ring of recoil detail.png|center|300x150px]]
+|-
+|[[File:Ring of recoil (historical).png|center]]
+|[[File:Ring of recoil v1.png|center]]
+|[[File:Ring of recoil.png|center]]
+|-
+|20 April 2004 –<br/>30 April 2007
+|30 April 2007 –<br/>6 December 2018
+|6 December 2018 –<br/>present
+|}
+
+
+{{Rings}}
+{{Sapphire}}
+
+[[Category:Items with charges]]

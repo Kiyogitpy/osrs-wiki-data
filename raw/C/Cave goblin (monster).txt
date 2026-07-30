@@ -1,0 +1,204 @@
+{{External|rs}}
+{{HasTask|Goblins}}
+{{Confuse|Cave goblin (Dorgesh-Kaan)}}
+{{Infobox Monster
+|version1 = Blue
+|version2 = Beige
+|version3 = Brown
+|version4 = Backpack
+|name = Cave goblin
+|image1 = [[File:Cave goblin (monster, blue).png|160px]]
+|image2 = [[File:Cave goblin (monster, beige).png|160px]]
+|image3 = [[File:Cave goblin (monster, brown).png|160px]]
+|image4 = [[File:Cave goblin (monster, backpack).png|160px]]
+|release = [[14 March]] [[2005]]
+|update = Lumbridge Swamp Caves
+|members = Yes
+|combat = 3
+|size = 1
+|examine = A goblin with big bulging eyes.
+|xpbonus = 0
+|flatarmour = 0
+|max hit = 1
+|aggressive = No
+|poisonous = No
+|attack style = [[Crush]]
+|attack speed = 4
+|respawn = 50
+|slayxp = 10
+|cat = Goblins
+|assignedby = turael,spria
+|hitpoints = 10
+|att = 1
+|str = 1
+|def = 1
+|mage = 1
+|range = 1
+|attbns = 0
+|strbns = 0
+|amagic = 0
+|mbns = 0
+|arange = 0
+|rngbns = 0
+|dstab = 0
+|dslash = 0
+|dcrush = 0
+|dmagic = 0
+|dlight = 0
+|dstandard = 0
+|dheavy = 0
+|elementalweaknesstype = Fire
+|elementalweaknesspercent = 40
+|poisonresistance = 0
+|venomresistance = 0
+|immunecannon = No
+|immunethrall = No
+|id1 = 6434
+|id2 = 6435
+|id3 = 6436
+|id4 = 6437
+}}
+{{Synced switch|version1=[[File:Cave goblin (monster) chathead.png|left]]|version2=[[File:Cave goblin (monster) chathead.png|left]]|version3=[[File:Cave goblin (monster) chathead.png|left]]|version4=[[File:Cave goblin (monster, backpack) chathead.png|left]]}}
+'''Cave goblins''' are [[goblin (race)|goblins]] of the [[Dorgeshuun]] who can be found in the [[Lumbridge Swamp Caves]]. They are friendly creatures and are willing to give many adventurers a [[lit torch]] (if the player has no light source) or a [[tinderbox]] (if the player does not have one) when spoken to after the player assures that they are not there to hurt the cave goblins. Upon being attacked, they will scream "Nooo!", "Don't hurt us!" or "Eeek!", and other nearby Cave goblins will try and flee.
+
+==Locations==
+{{LocTableHead}}
+{{LocLine
+|name = Cave goblin (monster)
+|location = [[Lumbridge Swamp Caves]]
+|levels = 3
+|members = Yes
+|mapID = 12
+|plane = 0
+|x:3246,y:9581|x:3247,y:9558|x:3253,y:9565|x:3256,y:9572
+|mtype = pin
+|leagueRegion = misthalin
+}}
+{{LocTableBottom}}
+
+==Drops==
+{{DropLogProject|kills=163776}}
+
+{{Average drop value}}
+===100%===
+{{DropsTableHead}}
+{{DropsLine|name=Bones|quantity=1|rarity=Always}}
+{{DropsTableBottom}}
+
+===Runes and ammunition===
+{{DropsTableHead}}
+{{DropsLine|name=Body rune|quantity=7|rarity=5/50}}
+{{DropsLine|name=Water rune|quantity=6|rarity=5/50}}
+{{DropsLine|name=Earth rune|quantity=4|rarity=5/50}}
+{{DropsTableBottom}}
+
+===Coins===
+{{DropsTableHead}}
+{{DropsLine|name=Coins|quantity=5|rarity=4/50|gemw=No}}
+{{DropsLine|name=Coins|quantity=9|rarity=4/50|gemw=No}}
+{{DropsLine|name=Coins|quantity=15|rarity=6/50|gemw=No}}
+{{DropsLine|name=Coins|quantity=20|rarity=5/50|gemw=No}}
+{{DropsLine|name=Coins|quantity=1|rarity=1/50|gemw=No}}
+{{DropsTableBottom}}
+
+===Other===
+{{DropsTableHead}}
+{{DropsLine|name=Nothing|rarity=6/50}}
+{{DropsLine|name=Hammer|quantity=1|rarity=4/50}}
+{{DropsLine|name=Brass necklace|quantity=1|rarity=1/50}}
+{{DropsLine|name=Tinderbox|quantity=1|rarity=4/50}}
+{{DropsTableBottom}}
+
+===Tertiary===
+{{DropsTableHead}}
+{{DropsLine|name=Cave goblin skull|quantity=1|rarity=1/4|raritynotes=<ref group=d>Cave goblin skulls are only dropped during [[Rag and Bone Man II]].</ref>|gemw=No}}
+{{DropsLineClue|type=beginner|rarity=1/64}}
+{{DropsLineClue|type=easy|rarity=1/128}}
+{{DropsLine|name=Goblin champion scroll|quantity=1|rarity=1/5000|gemw=No}}
+{{DropsTableBottom}}
+{{Reflist|group=d}}
+
+==Dialogue rewards==
+The following items can be obtained in dialogue with the cave goblins if the player is not already holding them.
+
+{{DropsTableHead}}
+{{DropsLineReward|name=Lit torch|quantity=1|rarity=Always|raritynotes=<ref group=d>Awarded through dialogue only if the player does not have a torch.</ref>|gemw=No}}
+{{DropsLineReward|name=Tinderbox|quantity=1|rarity=Always|raritynotes=<ref group=d>Awarded through dialogue only if the player does not have a tinderbox.</ref>}}
+{{DropsTableBottom}}
+{{Reflist|group=d}}
+
+==Dialogue==
+{{hastranscript|npc}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 25 June 2025
+|update = Summer Sweep Up: Combat
+|change = Cave goblins now have a 40% elemental weakness to [[fire spells]].
+}}
+{{Subject changes
+|date = 9 February 2022
+|update = Land of the Goblins
+|change = A number of items from the NPC's drop table were removed with the release of [[Land of the Goblins]]. These include items that the [[Dorgeshuun]] would not have been able to canonically acquire, such as the [[goblin book]] and [[air talisman]].
+}}
+{{Subject changes
+|date = 20 March 2007
+|update = Dorgesh-Kaan
+|change = The NPCs were graphically updated with the release of Dorgesh-Kaan.
+}}
+{{Subject changes footer}}
+===Gallery (historical)===
+<tabber>
+Blue=
+{|style="text-align: center" cellpadding="15"
+|[[File:Cave goblin (monster 1) (historical).png|300x150px]]
+|[[File:Cave goblin (monster, blue).png|300x150px]]
+|-
+|[[File:Cave goblin (monster) chathead (historical).png]]
+|[[File:Cave goblin (monster) chathead.png]]
+|-
+|14 March 2005 –<br/>20 March 2007
+|20 March 2007 –<br/>present
+|}
+|-|
+Beige=
+{|style="text-align: center" cellpadding="15"
+|[[File:Cave goblin (monster 2) (historical).png|300x150px]]
+|[[File:Cave goblin (monster, beige).png|300x150px]]
+|-
+|[[File:Cave goblin (monster) chathead (historical).png]]
+|[[File:Cave goblin (monster) chathead.png]]
+|-
+|14 March 2005 –<br/>20 March 2007
+|20 March 2007 –<br/>present
+|}
+|-|
+Brown=
+{|style="text-align: center" cellpadding="15"
+|[[File:Cave goblin (monster 3) (historical).png|300x150px]]
+|[[File:Cave goblin (monster, brown).png|300x150px]]
+|-
+|[[File:Cave goblin (monster) chathead (historical).png]]
+|[[File:Cave goblin (monster) chathead.png]]
+|-
+|14 March 2005 –<br/>20 March 2007
+|20 March 2007 –<br/>present
+|}
+|-|
+Backpack=
+{|style="text-align: center" cellpadding="15"
+|[[File:Cave goblin (monster 4) (historical).png|300x150px]]
+|[[File:Cave goblin (monster, backpack).png|300x150px]]
+|-
+|[[File:Cave goblin (monster) chathead (historical).png]]
+|[[File:Cave goblin (monster, backpack) chathead.png]]
+|-
+|14 March 2005 –<br/>20 March 2007
+|20 March 2007 –<br/>present
+|}
+|-|
+</tabber>
+
+{{Lumbridge Swamp Caves}}
+[[Category:Dorgeshuun]]

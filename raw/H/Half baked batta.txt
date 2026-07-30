@@ -1,0 +1,70 @@
+{{External|rs|rsc=Gnomebatta}}
+{{Infobox Item
+|name = Half baked batta
+|image = [[File:Half baked batta.png]]
+|release = [[12 December]] [[2002]]
+|update = Agility skill online
+|members = Yes
+|quest = No
+|tradeable = No
+|equipable = No
+|stackable = No
+|noteable = No
+|options = Prepare, Drop
+|examine = This gnome batta is in the early stages of preparation.
+|value = 2
+|weight = 0.250
+|id = 2249
+}}
+[[File:Half baked batta detail.png|left|130px]]
+A '''half baked batta''' is created by cooking a [[raw batta]] on a [[range]]. The raw ingredients can be added by selecting prepare and choosing a batta type. This creates a [[half made batta]].
+[[File:Gnome batta preparing interface.png|thumb|left|400px|The interface for preparing a batta.]]
+==Creation==
+{{Recipe
+|skill1 = Cooking
+|skill1lvl = 1
+|skill1boostable = 
+|skill1exp = 30
+|members = Yes
+|ticks = 4
+|ticksnote = If selecting "Make all", the number of ticks remains 4 for each half-baked batta made.
+|facilities = Cooking range
+|mat1 = Raw batta
+|mat1cost = No
+|output1 = Half baked batta
+|output1cost = No
+}}
+
+===Cooking chance===
+{{Skilling success chart|label=Half baked batta cooking chance
+|label1=Range|low1=118|high1=492|req1=1|color1=saddlebrown|image1=Half baked batta.png
+|label2=Hosidius +5%|low2=130|high2=504|req2=1|color2=red|image2=Half baked batta.png
+|label3=Hosidius +10%|low3=143|high3=517|req3=79|color3=blue|image3=Half baked batta.png
+}}
+
+==Products==
+{{Uses material list|Half baked batta}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 7 August 2006
+|update = Gnome Cuisine
+|change = *The item was graphically updated with the rework of the [[Gnome Restaurant]].
+*The "Inspect" option was removed, and replaced with the "Prepare" option.
+}}
+{{Subject changes footer}}
+
+===Gallery (historical)===
+{|style="text-align: center" cellpadding="15"
+|[[File:Half baked batta detail (historical).png|center|300x150px]]
+|[[File:Half baked batta detail.png|center|300x150px]]
+|-
+|[[File:Half baked batta (historical).png|center]]
+|[[File:Half baked batta.png|center]]
+|-
+|29 March 2004 ⁠–<br/>7 August 2006
+|7 August 2006 ⁠–<br/>present
+|}
+
+{{Gnome cooking}}

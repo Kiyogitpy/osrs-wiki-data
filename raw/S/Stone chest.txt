@@ -1,0 +1,97 @@
+{{Otheruses|the Lizardman Temple chests}}
+{{Infobox Scenery
+|name = Stone chest
+|image = [[File:Stone chest.png|300px]]
+|release = [[10 January]] [[2019]]
+|update = The Kebos Lowlands
+|members = Yes
+|quest = No
+|location = [[Lizardman Temple]]
+|options = Picklock
+|examine = An ancient stone chest. Maybe there's something inside it.
+|map = {{Map|name=Stone chest|x:1300,y:10085|x:1300,y:10089|x:1302,y:10087|plane=0|mapID=10102|mtype=pin|ptype=object}}
+|id = 34429
+|leagueRegion = Kourend
+}}
+'''Stone chests''' are thievable chests in the [[Lizardman Temple]] that require level 64 [[Thieving]] to steal from. Each stone chest yields 280 [[experience]], and the chest's loot respawns instantly. Because of this, players can expect to gain over 85,000 experience per hour by thieving from stone chests. These chests are the only non-combat method of obtaining a [[Xeric's talisman]].
+
+In order to save inventory space when looting the chest, it is recommended to bring a [[gem bag]], [[seed box]] and possibly also a [[costume needle]] or a [[needle]] and [[thread]] to sew the commonly obtained [[Xerician fabric|Xerician fabrics]] on the spot. Alternatively, you may bring a chisel and fletch the sapphires and rubies into bolt tips, which can stack with bolt tips obtained from the chest. Additionally, you may also want to bring a spade and some teleportation methods if you intend to solve any looted clue scrolls as soon as you get them.
+
+==Transportation==
+Three stone chests can be found by the [[Shayzien Infiltrator]] in the Lizardman Temple.
+
+There are multiple ways of accessing [[Molch]], with the village itself being located in the middle of the [[Kebos Lowlands]]. Some poison protection is recommended, since lizardmen near the entrance can poison you.
+
+*Players can teleport to the [[Farming Guild]] with a [[skills necklace]] or the [[Farming cape]] and walk south-east. If one lacks the 45 farming requirement, this teleport will place the player outside the guild.
+*Players can use the [[fairy ring]] {{fairycode|cir}} to teleport to the north of the Kebos Lowlands. This requires partial completion of [[Fairytale II - Cure a Queen]].
+*Players on the [[Arceuus spellbook]] can cast [[Battlefront Teleport]], which teleports players north-east of Molch. Players who lack the required Magic level may use the [[Battlefront teleport (tablet)|magic tablet]] equivalent.
+
+==Thieving info==
+{{Thieving info
+|name = Stone chest
+|level = 64
+|xp = 280
+|type = Chest
+|tool = [[Lockpick]]
+}}
+
+===Success chance===
+The chance of successfully opening the stone chest is 31.25% at level 64, and 60.55% at level 99, interpolating linearly in between. Carrying a [[lockpick]] increases the rate of success.{{CiteTwitter|author=Mod Ash|url=https://twitter.com/JagexAsh/status/1194739316460797955|date=13 November 2019|archiveurl=https://reldo.runescape.wiki/i/104042|archivedate=30 May 2020|quote=At level 99 your success chance is 60.4% without a lockpick, 70.2% with one. At level 50, it'd be about 19.2% and 29.0% respectively (though you'd still need level 64 to be allowed to try). Interpolate linearly between those.}}
+
+If players fail to loot the stone chest, there is a 1 in 8 chance{{CiteTwitter|author=Mod Ash|url=https://twitter.com/JagexAsh/status/1235135611067084800|date=4 March 2020|archiveurl=https://reldo.runescape.wiki/i/97260|archivedate=30 May 2020|quote=[Assuming you fail thieving the stone chests in the Lizardman Temple, what's the probability of getting teleported out?] 1/8}} to get teleported out of the Lizardman Temple.  The effects of Teleblock do not prevent this teleport from occurring.
+{{Skilling success chart|label=Stone chest thieving chance|showbefore=no
+|label1=Normal|low1=-56|high1=154|req1=64|color1=brown|image1=Lizardman fang.png
+|label2=Lockpick|low2=-31|high2=179|req2=64|color2=grey|image2=Lockpick.png
+}}
+
+==Drops==
+{{DropLogProject|kills=1213000|type=loots}}
+
+{{Average drop value|mob=stone chest|killname=opening}}
+
+===Bolt tips===
+''There is a 10/300 chance of rolling this bolt tips drop table.''
+{{DropsTableHead}}
+{{DropsLineSkill|name=Opal bolt tips|quantity=4-12|rarity=6/1110|skill=thieving}}
+{{DropsLineSkill|name=Jade bolt tips|quantity=4-12|rarity=2/1110|skill=thieving}}
+{{DropsLineSkill|name=Pearl bolt tips|quantity=4-12|rarity=6/1110|skill=thieving}}
+{{DropsLineSkill|name=Topaz bolt tips|quantity=4-12|rarity=2/1110|skill=thieving}}
+{{DropsLineSkill|name=Sapphire bolt tips|quantity=4-12|rarity=2/1110|skill=thieving}}
+{{DropsLineSkill|name=Emerald bolt tips|quantity=4-12|rarity=3/1110|skill=thieving}}
+{{DropsLineSkill|name=Ruby bolt tips|quantity=4-12|rarity=4/1110|skill=thieving}}
+{{DropsLineSkill|name=Diamond bolt tips|quantity=4-12|rarity=6/1110|skill=thieving}}
+{{DropsLineSkill|name=Dragonstone bolt tips|quantity=4-12|rarity=4/1110|skill=thieving}}
+{{DropsLineSkill|name=Onyx bolt tips|quantity=4-12|rarity=2/1110|skill=thieving}}
+{{DropsTableBottom}}
+
+===Seeds===
+{{UncommonSeedDropTableInfo|15/300}}
+{{DropsTableHead}}
+{{UncommonSeedDropLines|15/300|skill=Thieving}}
+{{DropsTableBottom}}
+
+===Other===
+{{DropsTableHead}}
+{{DropsLineSkill|name=Coins|quantity=20-260|rarity=100/300|gemw=No|skill=thieving}}
+{{DropsLineSkill|name=Xerician fabric|quantity=1|rarity=66/300|skill=thieving}}
+{{DropsLineSkill|name=Lizardman fang|quantity=1|rarity=85/300|skill=thieving}}
+{{DropsLineSkill|name=Uncut sapphire|quantity=1|rarity=12/300|skill=thieving}}
+{{DropsLineSkill|name=Uncut ruby|quantity=1|rarity=8/300|skill=thieving}}
+{{DropsLineClue|type=medium|rarity=3/300|raritynotes={{CiteTwitter|author=Mod Tide|url=https://twitter.com/JagexTide/status/1131933683714330624|date=24 May 2019|archiveurl=https://reldo.runescape.wiki/i/106558|archivedate=24 May 2019|quote=I know its been a while since the clue expansion but here is the information on clue scroll drop rates and loot chances! If anything changes I will keep you posted.}}}}
+{{DropsLineSkill|name=Xeric's talisman (inert)|quantity=1|rarity=1/300|raritynotes={{Refn|The [[Easy Kourend & Kebos Diary]] reward '''will not''' increase the drop rate of the talisman.|group=d}}{{CiteTwitter|author=Mod Ash|url=https://twitter.com/JagexAsh/status/1098247804634447872|date=20 February 2019|archiveurl=https://reldo.runescape.wiki/i/104531|archivedate=9 April 2022|quote=1/300 and no.}}|gemw=No|skill=thieving}}
+{{DropsTableBottom}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 20 March 2024
+|update = Varlamore: Part One
+|poll = 
+|change = The stone chests will no longer claim that you might have received a Medium Clue Scroll every time you loot them.
+}}
+{{Subject changes footer}}
+
+==References==
+{{Reflist}}
+
+{{Chests}}

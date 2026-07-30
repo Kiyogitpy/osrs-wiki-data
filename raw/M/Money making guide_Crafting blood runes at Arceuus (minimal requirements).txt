@@ -1,0 +1,90 @@
+{{#vardefine:essence|{{#expr:{{GEP|Blood essence}}}}}}
+{{#vardefine:bloodrune|{{#expr:{{GEP|Blood rune|1000}}}}}}
+{{Mmgtable
+|Activity = Crafting [[blood rune]]s at Arceuus
+|Category = Skilling
+|Image = [[File:Blood Altar (Kourend) location.png|300px]]
+|Intensity = Low
+|Item =
+* [[Chisel]]
+* Any [[pickaxe]]
+* [[Weight-reducing clothing]], full [[graceful]] recommended
+* [[Raiments of the Eye]] recommended
+* Activated [[blood essence]] recommended
+|Location = [[Blood Altar (Kourend)]]
+|Members = Yes
+|isperkill = y
+|kph = 7.5
+|kph name = Runs per hour
+|Experience1 = Runecraft
+|Experience1num = 
+{{#switch:{{min|{{#var:essence}}|{{#var:bloodrune}}}}<!--
+-->|{{#var:essence}}=49*97.7<!--
+-->|{{#var:bloodrune}}=51*97.7<!--
+-->}} 
+|Experience2 = Mining
+|Experience2num = {{#switch:{{min|{{#var:essence}}|{{#var:bloodrune}}}}<!--
+-->|{{#var:essence}}=49*12<!--
+-->|{{#var:bloodrune}}=51*12<!--
+-->}} 
+|Experience3 = Crafting
+|Experience3num =
+{{#switch:{{min|{{#var:essence}}|{{#var:bloodrune}}}}<!--
+-->|{{#var:essence}}=49*(8+8)<!--
+-->|{{#var:bloodrune}}=51*(8+8)<!--
+-->}} 
+|Input1 = Blood essence
+|Input1num = <!--
+-->{{#switch:{{min|{{#var:essence}}|{{#var:bloodrune}}}}<!--
+-->|{{#var:essence}}=49*4/2000<!--
+-->|{{#var:bloodrune}}=0<!--
+-->}}
+
+|Output1 = Blood rune
+|Output1num = 
+{{#switch:{{min|{{#var:essence}}|{{#var:bloodrune}}}}<!--
+-->|{{#var:essence}}=49*4<!--
+-->|{{#var:bloodrune}}=51*4<!--
+-->}} 
+|Output2 = Blood rune
+|Output2num = 
+{{#switch:{{min|{{#var:essence}}|{{#var:bloodrune}}}}<!--
+-->|{{#var:essence}}=49*4*0.5<!--
+-->|{{#var:bloodrune}}=0<!--
+-->}}
+|Output2note = bonus runes if using the activated [[blood essence]]
+|Quest = None
+|Skill =
+* {{SCP|Runecraft|77}}
+* {{SCP|Mining|38}} (to mine [[dense essence block]]s)
+* {{SCP|Crafting|38}} (to chip [[dark essence block]]s)
+* {{SCP|Agility|73+}} (highly recommended)
+|SkillCategory = Runecraft
+|Details = At average speeds, while wearing the Raiments of the Eye outfit, one can do about 7.5 trips to the [[Blood Altar (Kourend)|Blood Altar]] per hour, producing 204 blood runes on each.
+
+Players should mine an inventory full of [[dense essence block]]s at the [[dense runestone mine]], run to the [[Dark Altar]] to turn them into [[dark essence block]]s, and chip them with a chisel into [[dark essence fragments]]. Then, players should run back to the dense runestone mines and mine another inventory full of dense essence blocks, turn them into dark essence blocks, and run to the Blood Altar south-west of the dark altar.
+
+Once there, craft the fragments in the inventory into runes, chisel the remaining blocks, and runecraft them as well. Run back to the dense runestone mine (with 73 Agility, there is a [[shortcut]] available) and repeat.
+
+Wearing a full set of [[Raiments of the Eye]] grants the player 60% additional runes when crafting blood runes, adding to the profit made from this method. No additional experience is gained, however. It is advisable to bring a [[Ring of Endurance]] with at least 500 charges, as it will reduce the drain rate for run energy by 15%.
+
+Completing the [[Kourend & Kebos Diary#Medium|medium Kourend & Kebos Diary]] grants the player a 5% chance of mining an additional dense essence block, adding to the profit made from this method. No additional mining experience is awarded for the extra block.
+
+Completing the [[Kourend & Kebos Diary#Elite|elite Kourend & Kebos Diary]] grants the player 10% additional runes when crafting blood runes, adding to the profit made from this method. No additional experience is gained, however.
+
+Bringing along an activated [[blood essence]] grants a 50% chance to craft an extra blood rune per dark essence fragment for no additional experience, for a profit of {{NoCoins|{{GEP|Blood rune|1000}} - {{GEP|Blood essence}}|c}} per blood essence if used. Due to losing an inventory slot, this equates to 44% bonus runes per/hour and -4% Experience p/h. If bringing a stack of unactivated essence also, expect 38% bonus runes and -8% Experience p/h.
+}}
+==See also==
+{| class="wikitable align-center-1 align-right-3"
+! colspan="2" |[[Money making guide]]s
+! Profit/Hour
+|-
+|{{plinkt|Money making guide/Crafting blood runes at Arceuus (max)|pic=Rada's blessing 4|txt=Crafting blood runes at Arceuus (max)}}
+|{{Coins|{{#expr:{{GEP|Blood rune|1470 + 735 + 882 + 147}} - {{GEP|Blood essence|0.735}} round 0}}}}
+|-
+|{{plinkt|Money making guide/Crafting blood runes at Arceuus (no diary)|pic=Robe top of the eye|txt=Crafting blood runes at Arceuus (no diary)}}
+|{{Coins|{{#expr:{{GEP|Blood rune|1470 + 735 + 882}} - {{GEP|Blood essence|0.735}} round 0}}}}
+|-
+|{{plinkt|Money making guide/Crafting blood runes at Arceuus (minimal requirements)|pic=Blood essence|txt=Crafting blood runes at Arceuus (minimal requirements)}}
+|{{Coins|{{#expr:{{GEP|Blood rune|1470 + 735}} - {{GEP|Blood essence|0.735}} round 0}}}}
+|}

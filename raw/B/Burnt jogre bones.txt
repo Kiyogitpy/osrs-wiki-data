@@ -1,0 +1,114 @@
+{{External|rs}}
+{{Infobox Item
+|name = Burnt jogre bones
+|image = [[File:Burnt jogre bones.png]]
+|release = [[14 September]] [[2004]]
+|update = Tai Bwo Wannai Trio
+|members = Yes
+|quest = No
+|tradeable = No
+|equipable = No
+|stackable = No
+|noteable = No
+|options = Bury, Drop
+|examine = These blackened Jogre bones have been somehow burnt.
+|value = 1
+|weight = 0.800
+|id = 3127
+}}
+[[File:Burnt jogre bones detail.png|left|130px]]
+'''Burnt jogre bones''' are made by using [[jogre bones]] with a [[tinderbox]], [[furnace]], or [[Superheat Item]]. They are used in the [[Tai Bwo Wannai Trio]] [[quest]].
+
+Burnt jogre bones cannot be created by using jogre bones on a [[fire]]. Rather than becoming burnt, using jogre bones or burnt jogre bones on a fire prints the message {{mes|You heat the bones over the fire, but they don't look any different.}}
+
+When making burnt jogre bones, if a player selects the "light" option when right-clicking on jogre bones without level 30 [[Firemaking]] the player will receive the message ''"You need a firemaking level of 30 to burn Jogre bones. You could find some other way of burning them."'' hinting that you need to use a furnace to make burnt jogre bones.
+
+==Prayer info==
+{{Prayer info
+|name = Burnt jogre bones
+|level = 1
+|xp = 16
+|type = bone
+|libation = no
+}}
+
+==Creation==
+{{Tabber
+|tab1 = Tinderbox
+|tab2 = Furnace
+|tab3 = Superheat
+|tab1content = {{Recipe
+|skill1 = Firemaking
+|skill1lvl = 30
+|skill1boostable = Yes
+|skill1exp = 90
+|members = Yes
+|ticks = 
+|tools = Tinderbox
+|mat1 = Jogre bones
+|mat1quantity = 1
+|output1 = Burnt jogre bones
+|output1quantity = 1
+|output1cost = No
+|output1subtxt = Tinderbox
+}}
+|tab2content = {{Recipe
+|skill1 = Cooking
+|skill1lvl = 1
+|skill1exp = 25
+|members = Yes
+|ticks = 3
+|facilities = Furnace
+|mat1 = Jogre bones
+|mat1quantity = 1
+|output1 = Burnt jogre bones
+|output1quantity = 1
+|output1cost = No
+|output1subtxt = Furnace
+}}
+|tab3content = {{Recipe
+|skill1 = Magic
+|skill1lvl = 43
+|skill1boostable = Yes
+|skill1exp = 53
+|skill2 = Cooking
+|skill2lvl = 30
+|skill2boostable = No
+|skill2exp = 25
+|members = Yes
+|ticks = 3
+|mat1 = Jogre bones
+|mat1quantity = 1
+|mat2 = Nature rune
+|mat2quantity = 1
+|mat3 = Fire rune
+|mat3quantity = 4
+|output1 = Burnt jogre bones
+|output1quantity = 1
+|output1cost = No
+|output1subtxt = Superheat
+}}
+}}
+
+===Success chance===
+{{DropLogProject|jagex=yes|success=yes}}
+
+The chance of successfully lighting the jogre bones depends on your Firemaking level. This only applies to using a tinderbox - furnaces have no skill success check. If you fail to light the bones, you will automatically attempt to do so again in a few ticks.
+{{Skilling success chart|xlabel=Firemaking level|showbefore=no|highLevel=110
+|label1=Burning the jogre bones|low1=1|high1=255|req1=30|image1=Tinderbox.png
+}}
+
+==Products==
+{{Uses material list|Burnt jogre bones}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|daterange = June 2024 - July 2024
+|change = Ironmen can no longer pick up burnt jogre bones created by other players.
+}}
+{{Subject changes footer}}
+
+
+{{Bones}}
+{{Tai Bwo Wannai Trio}}

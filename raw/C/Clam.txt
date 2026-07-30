@@ -1,0 +1,60 @@
+{{otheruses|the clams found underwater|the ocean encounter|Giant clam}}
+{{Infobox Scenery
+|version1 = Closed
+|version2 = Opened
+|name = Clam
+|image1 = [[File:Clam.png|284px]]
+|image2 = [[File:Clam (opened).png|284px]]
+|release = [[7 September]] [[2017]]
+|update = Fossil Island
+|members = Yes
+|quest = [[Bone Voyage]]
+|location = [[Underwater]] area of [[Fossil Island]]
+|options1 = None
+|options2 = Search
+|examine1 = It's... sleeping?
+|examine2 = I wonder what's inside?
+|map = {{Map|3794,10297|3811,10293|3815,10285|3835,10281|3833,10268|3833,10258|3813,10249|3803,10247|3791,10269|3787,10256|3785,10266|3784,10272|3779,10274|3777,10242|3767,10246|3766,10264|3744,10242|3730,10242|3720,10247|3716,10248|plane=1|mapID=-1|mtype=pin}}
+|id1 = 30970
+|id2 = 30969
+}}
+'''Clams''' are located in the [[Underwater]] area of [[Fossil Island]]. They are part of the [[Underwater Agility and Thieving]] training activity. When in their opened state, players can search them for a chance to receive [[glistening tear]]s and [[mermaid's tear]]s. Successfully searching a clam also rewards a small amount of [[Agility]] and [[Thieving]] experience. Failing a search will either display the message {{Mes|You jerk back as something nibbles your hand.}} with no additional effect, or the message {{Mes|You jerk back as something nibbles your hand and lose some breath.}}, depleting the player's [[oxygen level]].
+
+Additionally, players can keep searching the same chest multiple times, until it closes. For these extra searches, there is a 1/8.5 chance {{Fact}} to receive one of each tear.
+
+==Skill info==
+{{Skill info
+|name = Clam
+|skill1name = Agility
+|skill2name = Thieving
+|skill1lvl = 1
+|skill2lvl = 1
+|skill1exp = 4.5
+|skill2exp = 4.5
+|loc = [[Underwater Agility and Thieving]]
+}}
+
+==Locations==
+{{ObjectTableHead}}
+{{ObjectLocLine
+|name = Chest
+|location = [[Underwater]], {{FloorNumber|uk=0}}
+|members = Yes
+|mapID = 30
+|plane = 0
+|3794,10297|3811,10293|3815,10285|3835,10281|3833,10268|3833,10258|3813,10249|3803,10247|3791,10269|3787,10256|3785,10266|3784,10272|3779,10274|3777,10242|3767,10246|3766,10264|3744,10242|3730,10242|3720,10247|3716,10248
+|mtype = pin
+|leagueRegion = misthalin
+}}
+{{ObjectTableBottom}}
+
+==Drops==
+{{DropsTableHead}}
+{{DropsLineSkill|name=Nothing|rarity=15/17|skill=Thieving}}
+{{DropsLineSkill|name=Mermaid's tear|quantity=1|rarity=2/17|raritynotes=<ref name="guaranteed" group="n">The first search after the blinking arrow moved is always successful, with subsequent searches having specified success chance.</ref>|skill=Thieving}}
+{{DropsLineSkill|name=Glistening tear|quantity=1|rarity=2/17|raritynotes=<ref name="guaranteed" group="n"/>|skill=Thieving}}
+{{FossilDropLines|fossil=6|numulite=20|access=2/17|skill=Thieving}}
+{{DropsTableBottom}}
+{{Reflist|group=n}}
+
+{{Fossil Island}}

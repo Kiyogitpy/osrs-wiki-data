@@ -1,0 +1,71 @@
+{{External|rs}}
+{{Infobox Construction
+|name = Steel-plated door
+|image = [[File:Steel-plated door built.png|250px]]
+|icon = [[File:Steel-plated door icon.png]]
+|furniturename = Door
+|release = [[31 May]] [[2006]]
+|update = PLAYER-OWNED HOUSES!
+|level = 84
+|experience = 800
+|room = [[Dungeon (Construction)|Dungeon]], [[Treasure Room]]
+|hotspot = [[Door space]]
+|flatpack = No
+|examine = A formidable steel door.
+|id = 13346, 13347
+|itemid = 8123
+}}
+The '''steel-plated door''' can be built in the [[Door space]] of the [[Dungeon (Construction)|Dungeon]] and [[Treasure Room]] in a [[player-owned house]]. It requires 84 [[Construction]] to build and gives 800 [[experience]] when built. The player must have a [[hammer]] and a [[saw]] in their inventory to build it.
+
+Successfully forcing the steel door open will give 15 [[Strength]] [[experience]], while successfully picking the door lock will grant 15 [[Thieving]] [[experience]].
+
+==Creation==
+{{Recipe
+|skill1 = Construction
+|skill1lvl = 84
+|skill1boostable =Yes 
+|skill1exp = 800
+|members = Yes
+|ticks = 5
+|tools = Saw, Hammer
+|mat1 = Oak plank
+|mat1quantity = 10
+|mat2 = Steel bar
+|mat2quantity = 10
+|output1 = Steel-plated door
+|output1pic = Steel-plated door icon
+|output1cost = 0
+}}
+
+==Skill info==
+{{Thieving info
+|version1 = Pick-lock
+|version2 = Force
+|level = 1
+|skill1name2 = Strength
+|xp = 15
+|tool1 = Lockpick
+|tool2 = None
+}}
+
+===Success chance - pick-lock===
+{{DropLogProject|jagex=yes|success=yes}}
+The chance of successfully picking the door's lock depends on your Thieving level, and if you are carrying a [[lockpick]].
+
+{{Skilling success chart
+|label1=Picking the lock|req1=1|low1=5|high1=125|image1=Marble door icon.png
+|label2=With lockpick|req2=1|low2=55|high2=125|image2=Lockpick.png
+}}
+
+===Success chance - forcing===
+{{DropLogProject|jagex=yes|success=yes}}
+The chance of successfully forcing open the door depends on your Strength level.
+
+{{Skilling success chart|xlabel=Strength level|ylabel=Success chance
+|label1=Forcing the door|low1=5|high1=125|image1=Strength.png
+}}
+
+{{See also|Calculator:Thieving/Dungeon door success}}
+
+{{Dungeon (Construction)}}
+{{Treasure room}}

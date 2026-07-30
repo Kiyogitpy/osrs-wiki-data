@@ -1,0 +1,87 @@
+{{Otheruses|crafting [[blood rune]]s at the [[Blood Altar]] in the [[Meiyerditch Laboratories]]|crafting blood runes at the recreated altar in [[Great Kourend]]|Blood Altar (Kourend)#Money making}}
+{{Mmgtable
+{{#vardefine:essence|{{#expr:{{GEP|Blood essence}}}}}}
+{{#vardefine:bloodrune|{{#expr:{{GEP|Blood rune|1000}}}}}}
+<!-- Calculates whether or not to use blood essence based on profitability. Increases XP / GP / hour but reduces the total output of blood runes. Lists as 0 in calcs. -->
+|Activity = Crafting [[blood rune]]s
+|Image = [[File:Blood Altar location.png|300px]]
+|Skill =
+* {{SCP|Runecraft|77}}
+* {{SCP|Agility|74}} for [[Cave (Meiyerditch Laboratories medium)|shortcut]]  (optional)
+* {{SCP|Mining|78}} and {{SCP|Agility|93}} for [[Cave (Meiyerditch Laboratories advanced)|quicker shortcut]] (optional)
+|Item =
+* [[Small pouch|Small]] through [[Giant pouch|giant]] [[Runecraft pouch]]es
+* Alternatively, a [[Colossal pouch]]
+* [[Blood tiara]], [[blood talisman]], [[catalytic tiara]], or [[catalytic talisman]]
+* Charged [[Amulet of glory|amulets of glory]]
+* [[Sailors_amulet|Sailors' amulet]]
+* [[Ring of dueling|rings of dueling]] (optional)
+* [[Weight-reducing clothing]]
+* [[Max cape]], [[Crafting cape]] or [[Construct. cape]] for teleports (optional)
+* [[Raiments of the Eye]] set for additional runes and to replace a tiara
+|Quest = <poem>
+* [[Sins of the Father]]
+* [[Enter the Abyss]] (if using the [[Abyss]])
+</poem>
+|Other = [[Elite Lumbridge & Draynor Diary]] (if using [[fairy rings]])
+|Experience1 = Runecraft
+|Experience1num =
+{{#switch:{{min|{{#var:essence}}|{{#var:bloodrune}}}}<!--
+-->|{{#var:essence}}=66*10.5<!--
+-->|{{#var:bloodrune}}=67*10.5<!--
+-->}}
+|kph = 70
+|kph name = Trips per hour 
+|isperkill = y
+|Input1 = Pure essence
+|Input1num = 
+{{#switch:{{min|{{#var:essence}}|{{#var:bloodrune}}}}<!--
+-->|{{#var:essence}}=66<!--
+-->|{{#var:bloodrune}}=67<!--
+-->}}
+|Input2 = Stamina potion(4)
+|Input2num = 4
+|Input2isph = y
+|Input3 = Blood essence
+|Input3num =<!--
+-->{{#switch:{{min|{{#var:essence}}|{{#var:bloodrune}}}}<!--
+-->|{{#var:essence}}=(66 * .5) / 1000<!--
+-->|{{#var:bloodrune}}=0<!--
+-->}}
+|Output1 = Blood rune
+|Output1num = 
+{{#switch:{{min|{{#var:essence}}|{{#var:bloodrune}}}}<!--
+-->|{{#var:essence}}=66<!--
+-->|{{#var:bloodrune}}=67<!--
+-->}}
+|Output2 = Blood rune
+|Output2num = 
+{{#switch:{{min|{{#var:essence}}|{{#var:bloodrune}}}}<!--
+-->|{{#var:essence}}=66*0.6<!--
+-->|{{#var:bloodrune}}=67*0.6<!--
+-->}}
+|Output2note = Extra runes from wearing a full set of [[Raiments of the Eye]]
+|Output3 = Blood rune
+|Output3num =
+{{#switch:{{min|{{#var:essence}}|{{#var:bloodrune}}}}<!--
+-->|{{#var:essence}}=66*0.5<!--
+-->|{{#var:bloodrune}}=0<!--
+-->}}
+|Output3note = Extra runes if using an activated [[blood essence]]
+|Location = [[Blood Altar]]
+|Category = Skilling
+|SkillCategory = Runecraft
+|Members = Yes
+|Intensity = High
+|Details = Optimal methods can net up to ~75 trips to the Blood Altar per hour, with each trip taking ~48 seconds. This involves wearing an [[amulet of eternal glory]] and [[quest point cape]], using a [[colossal pouch]] alongside full [[Raiments of the Eye]] with the hat set to function as a [[catalytic tiara|catalytic]] or [[blood tiara]], and an activated [[blood essence]]. Fill the pouch up completely and teleport using the [[quest point cape]] ([[Teleport to House]] or a [[max cape]] teleport to a [[player-owned house]] that contains a [[Fairy ring (Construction)|fairy ring]] can be used as a substitute; the quest cape teleport skips the house load time), and run to the nearby [[fairy ring]]. Go to fairy ring {{Fairycode|DLS}}, exit south, then north-east and south to the shortcut requiring 93 [[Agility]]. Take the shortcut to the east and enter the altar. Use all the essence possible. Teleport out to [[Edgeville]] using your worn [[amulet of eternal glory]] or [[sailors' amulet]] and bank there to repeat the process (any teleport close to a bank can be used as a substitute; the eternal glory or sailors' amulet saves 1 inventory space).
+
+[[Blood essence]] provides a 50% chance to craft additional runes per essence used for no additional experience, resulting in a profit of {{NoCoins|{{GEP|Blood rune|1000}} - {{GEP|Blood essence}}|c}} per blood essence if used. Only recommended if profitable.
+
+[[Raiments of the Eye]] grant 60% additional runes, and are highly recommended.
+
+The [[colossal pouch]] will need to be repaired by talking to the [[Dark Mage (Abyss)|Dark mage]] either in person in the Abyss or through [[NPC Contact]]. Like other pouches, it does not [[Essence pouch#Degrading|degrade]] if the player is wearing a [[Runecraft cape]] or [[max cape]] when filling it. Without that perk, it will need to be repaired every 8 trips.
+
+}}
+
+For players lacking 93 Agility or a Quest point cape, utilizing the Abyss is the most efficient alternative for crafting at the True Blood Altar. Starting at the Edgeville bank, fill your inventory and pouches with pure essence, run north into the Wilderness to the Mage of Zamorak, and teleport into the Abyss. After navigating an obstacle to reach the inner ring, enter the Blood rift to access the altar directly (requires Sins of the Father). A major advantage of this route is that the Dark mage is located in the center of the Abyss, allowing players to easily repair their pouches on the way to the rift without needing the NPC Contact spell. Once the runes are crafted, use an amulet of glory to teleport back to Edgeville and repeat the cycle.
+{{Money making}}

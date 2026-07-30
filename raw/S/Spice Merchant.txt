@@ -1,0 +1,34 @@
+{{Infobox NPC
+|name = Spice Merchant
+|image = [[File:Spice Merchant.png|120px]]
+|release = [[20 March]] [[2024]]
+|update = Varlamore: Part One
+|members = Yes
+|quest = [[Meat and Greet]]
+|location = [[Civitas illa Fortis]]
+|shop = [[Fortis Spice Stall]]
+|options = Talk-to, Trade
+|examine = Serving spices ranging from mild to 'I can't feel my tongue!'
+|map = {{Map|x=1686|y=3100|r=4|plane=0|mtype=square|mapID=-1}}
+|id = 13337
+|leagueRegion = Varlamore
+}}
+[[File:Spice Merchant chathead.png|left]]
+The '''Spice Merchant''' is the owner of the [[Fortis Spice Stall]], found in the south-east corner of the [[bazaar]] in [[Civitas illa Fortis]]. Players must also speak to the Spice Merchant during the [[Meat and Greet]] quest.
+
+The spice merchant will remember thieves for 10 minutes since last stealing from the Fortis Spice Stall. Logging out will not reset the duration. 
+
+==Stock==
+{{StoreTableHead|sellmultiplier=1000|buymultiplier=700|delta=20|bucket=No}}
+{{StoreLine|name=Knife|stock=5|restock=5}}
+{{StoreLine|name=Spice|stock=20|restock=100}}
+{{StoreLine|name=Garlic|stock=10|restock=10}}
+{{StoreTableBottom}}
+
+==Dialogue==
+{{hastranscript|npc}}
+
+{{Civitas illa Fortis}}
+{{Shops}}
+
+{{Meat and Greet}}

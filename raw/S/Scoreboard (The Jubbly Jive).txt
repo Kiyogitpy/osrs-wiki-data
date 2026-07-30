@@ -1,0 +1,43 @@
+{{Infobox Scenery
+|name = Scoreboard
+|image = [[File:Scoreboard (Barracuda Trials).png|250x250px]]
+|release = [[19 November]] [[2025]]
+|update = Sailing is OUT TODAY!
+|members = Yes
+|location = [[Backwater]]
+|options = View
+|examine = See your Barracuda Trial scores here.
+|map = {{Map|2434:3030|mtype=pin|mapID=-1}}
+|id = 58927
+}}
+A '''scoreboard''' can be found next to [[Gurtob]] in [[Backwater]] and displays [[Barracuda Trial]] statistics for [[the Jubbly Jive]], such as your current rank, best times for each rank, global completion numbers, and global best times.
+
+==Stats==
+As of [[1 July]] [[2026]], the global statistics are as shown in the table below:
+{| class="wikitable"
+|-
+! Rank !! Total completions !! Best Time (m:s)
+|-
+| Swordfish || {{+=|int|413,277|echo=2}} || 1:24.00
+|-
+| Shark || {{+=|int|661,632|echo=2}} || 2:14.40
+|-
+| Marlin || {{+=|int|1,101,176|echo=2}} || 3:31.20
+|-
+! Overall 
+| {{Formatexpr|{{#var:int}}}} || {{NA}}
+|-
+|}
+
+[[File:The Jubbly Jive scoreboard.png|thumb|none|Reading the scoreboard]]
+
+The following icons are displayed in the top right of the scoreboard depending on the player's currently highest cleared trial:
+<gallery mode="packed">
+Unranked detail.png|Unranked
+Swordfish rank detail.png|Swordfish
+Shark rank detail.png|Shark
+Marlin rank detail.png|Marlin
+</gallery>
+
+{{Barracuda Trials}}
+{{Global scoreboard}}

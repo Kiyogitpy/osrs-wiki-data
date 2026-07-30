@@ -1,0 +1,156 @@
+{{External|rs}}
+{{Infobox Item
+|version1 = Hot
+|version2 = Warm
+|version3 = Horrible
+|name = ??? mixture
+|image1 = [[File:??? mixture (hot).png]]
+|image2 = [[File:??? mixture (warm).png]]
+|image3 = [[File:??? mixture (horrible).png]]
+|release = [[27 June]] [[2005]]
+|update = Recruitment Drive
+|members = Yes
+|quest = [[Recruitment Drive]]
+|tradeable = No
+|bankable = No
+|equipable = No
+|stackable = No
+|noteable = No
+|options = Drop
+|examine1 = A very hot vial of something or other. The label says 'Cupric Sulfate'.
+|examine2 = A very warm vial of something or other. It's a bit lumpy.
+|examine3 = It looks horrible. I think I messed something up.
+|value = 1
+|weight = 0.056
+|id1 = 5589
+|id2 = 5590
+|id3 = 5591
+}}
+{{Synced switch
+|version1 = [[File:??? mixture (hot) detail.png|left|120px]]
+|version2 = [[File:??? mixture (warm) detail.png|left|120px]]
+|version3 = [[File:??? mixture (horrible) detail.png|left|120px]]
+}}
+The '''??? mixture''' is a [[quest items|quest item]] used only in [[Recruitment Drive]]. It is made by incorrectly mixing ingredients together during [[Miss Cheevers]]'s trial. There are three ??? mixtures obtainable during the quest, none of which are useful in completing the challenge. Because many of the ingredients cannot be retrieved after use, it is likely that the challenge must be restarted if a ??? mixture is created.
+
+The hot mixture is made by using [[cupric sulfate]] on the [[vial of liquid]]. The warm mixture is made by using [[gypsum]] on a vial of liquid. The horrible mixture is made by adding cupric sulfate to anything else, or to another hot mixture.
+
+==Creation==
+===Hot===
+Using any filled vial on an existing hot ??? mixture will turn it into a horrible ??? mixture.
+{{Recipe
+|notes = {{SCP|Quest}} Partial completion of [[Recruitment Drive]]
+|members = Yes
+|ticks = 
+|mat1 = Cupric sulfate
+|mat1cost = No
+|mat2 = Vial of liquid
+|mat2cost = No
+|output1 = ??? mixture#Hot
+|output1txt = ??? mixture
+|output1pic = ??? mixture (hot)
+|output1cost = No
+|output2 = Vial
+}}
+
+===Warm===
+{{Recipe
+|notes = {{SCP|Quest}} Partial completion of [[Recruitment Drive]]
+|members = Yes
+|ticks = 
+|mat1 = Gypsum
+|mat1cost = No
+|mat2 = Vial of liquid
+|mat2cost = No
+|output1 = ??? mixture#Warm
+|output1txt = ??? mixture
+|output1pic = ??? mixture (warm)
+|output1cost = No
+|output2 = Vial
+}}
+
+===Horrible===
+Using any filled vial (except for nitrous oxide and warm ??? mixture) on an existing horrible ??? mixture will empty the contents into that mixture, resulting in no changes. 
+<tabber>
+Sodium chloride=
+{{Recipe
+|notes = {{SCP|Quest}} Partial completion of [[Recruitment Drive]]
+|members = Yes
+|ticks = 
+|mat1 = Cupric sulfate
+|mat1cost = No
+|mat2 = Sodium chloride
+|mat2cost = No
+|output1 = ??? mixture#Horrible
+|output1txt = ??? mixture
+|output1pic = ??? mixture (horrible)
+|output1cost = No
+|output2 = Vial
+}}
+|-|
+Gypsum=
+{{Recipe
+|notes = {{SCP|Quest}} Partial completion of [[Recruitment Drive]]
+|members = Yes
+|ticks = 
+|mat1 = Cupric sulfate
+|mat1cost = No
+|mat2 = Gypsum
+|mat2cost = No
+|output1 = ??? mixture#Horrible
+|output1txt = ??? mixture
+|output1pic = ??? mixture (horrible)
+|output1cost = No
+|output2 = Vial
+}}
+|-|
+Acetic acid=
+{{Recipe
+|notes = {{SCP|Quest}} Partial completion of [[Recruitment Drive]]
+|members = Yes
+|ticks = 
+|mat1 = Cupric sulfate
+|mat1cost = No
+|mat2 = Acetic acid
+|mat2cost = No
+|output1 = ??? mixture#Horrible
+|output1txt = ??? mixture
+|output1pic = ??? mixture (horrible)
+|output1cost = No
+|output2 = Vial
+}}
+|-|
+Cupric ore powder=
+{{Recipe
+|notes = {{SCP|Quest}} Partial completion of [[Recruitment Drive]]
+|members = Yes
+|ticks = 
+|mat1 = Cupric sulfate
+|mat1cost = No
+|mat2 = Cupric ore powder
+|mat2cost = No
+|output1 = ??? mixture#Horrible
+|output1txt = ??? mixture
+|output1pic = ??? mixture (horrible)
+|output1cost = No
+|output2 = Vial
+}}
+|-|
+Tin ore powder=
+{{Recipe
+|notes = {{SCP|Quest}} Partial completion of [[Recruitment Drive]]
+|members = Yes
+|ticks = 
+|mat1 = Cupric sulfate
+|mat1cost = No
+|mat2 = Tin ore powder
+|mat2cost = No
+|output1 = ??? mixture#Horrible
+|output1txt = ??? mixture
+|output1pic = ??? mixture (horrible)
+|output1cost = No
+|output2 = Vial
+}}
+</tabber>
+
+{{Recruitment Drive}}

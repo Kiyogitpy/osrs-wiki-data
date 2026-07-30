@@ -1,0 +1,203 @@
+{{Infobox Scenery
+|version1 = Giant (attached)
+|version2 = Giant (unattached)
+|version3 = Large
+|version4 = Medium
+|version5 = Small
+|name1 = Giant Boulder
+|name2 = Giant Boulder
+|name3 = Large Boulder
+|name4 = Medium Boulder
+|name5 = Small Boulder
+|image1 = [[File:Giant Boulder (attached).png|220px]]
+|image2 = [[File:Giant Boulder (unattached).png|220px]]
+|image3 = [[File:Large Boulder.png|220px]]
+|image4 = [[File:Medium Boulder.png|220px]]
+|image5 = [[File:Small Boulder.png|220px]]
+|release = [[7 September]] [[2017]]
+|update = Fossil Island
+|members = Yes
+|location = [[Volcanic Mine]]
+|options = Mine
+|examine1 = It's attached.
+|examine2 = Giant, but it still floats.
+|examine3 = Not such a giant boulder anymore.
+|examine4 = It's getting smaller, maybe there are goodies in the middle, like a piñata.
+|examine5 = Rich with minerals.
+|map1 = {{Map|mtype=pin|mapID=30|icon=greyPin|x=3807|y=10167|plane=1|height=500|group=1|title=Giant (attached)|x:3791,y:10127,icon:redPin|x:3807,y:10127,icon:redPin|x:3823,y:10127,icon:redPin
+|x:3791,y:10136,title:Giant (unattached)|x:3807,y:10136,title:Giant (unattached)|x:3823,y:10136,title:Giant (unattached)
+|x:3791,y:10149,title:Large|x:3807,y:10149,title:Large|x:3823,y:10149,title:Large
+|x:3791,y:10172,title:Medium|x:3807,y:10172,title:Medium|x:3823,y:10172,title:Medium
+|x:3807,y:10200,title:Small|x:3823,y:10198,title:Small|x:3791,y:10196,title:Small
+}}
+|map2 = {{Map|mtype=pin|mapID=30|icon=greyPin|x=3807|y=10167|plane=1|height=500|group=2|title=Giant (unattached)|x:3791,y:10136,icon:redPin|x:3807,y:10136,icon:redPin|x:3823,y:10136,icon:redPin
+|x:3791,y:10127,title:Giant (attached)|x:3807,y:10127,title:Giant (attached)|x:3823,y:10127,title:Giant (attached)
+|x:3791,y:10149,title:Large|x:3807,y:10149,title:Large|x:3823,y:10149,title:Large
+|x:3791,y:10172,title:Medium|x:3807,y:10172,title:Medium|x:3823,y:10172,title:Medium
+|x:3807,y:10200,title:Small|x:3823,y:10198,title:Small|x:3791,y:10196,title:Small
+}}
+|map3 = {{Map|mtype=pin|mapID=30|icon=greyPin|x=3807|y=10167|plane=1|height=500|group=3|title=Large|x:3791,y:10149,icon:redPin|x:3807,y:10149,icon:redPin|x:3823,y:10149,icon:redPin
+|x:3791,y:10127,title:Giant (attached)|x:3807,y:10127,title:Giant (attached)|x:3823,y:10127,title:Giant (attached)
+|x:3791,y:10136,title:Giant (unattached)|x:3807,y:10136,title:Giant (unattached)|x:3823,y:10136,title:Giant (unattached)
+|x:3791,y:10172,title:Medium|x:3807,y:10172,title:Medium|x:3823,y:10172,title:Medium
+|x:3807,y:10200,title:Small|x:3823,y:10198,title:Small|x:3791,y:10196,title:Small
+}}
+|map4 = {{Map|mtype=pin|mapID=30|icon=greyPin|x=3807|y=10167|plane=1|height=500|group=4|title=Medium|x:3791,y:10172,icon:redPin|x:3807,y:10172,icon:redPin|x:3823,y:10172,icon:redPin
+|x:3791,y:10127,title:Giant (attached)|x:3807,y:10127,title:Giant (attached)|x:3823,y:10127,title:Giant (attached)
+|x:3791,y:10136,title:Giant (unattached)|x:3807,y:10136,title:Giant (unattached)|x:3823,y:10136,title:Giant (unattached)
+|x:3791,y:10149,title:Large|x:3807,y:10149,title:Large|x:3823,y:10149,title:Large
+|x:3807,y:10200,title:Small|x:3823,y:10198,title:Small|x:3791,y:10196,title:Small
+}}
+|map5 = {{Map|mtype=pin|mapID=30|icon=greyPin|x=3807|y=10167|plane=1|height=500|group=5|title=Small|x:3807,y:10200,icon:redPin|x:3823,y:10198,icon:redPin|x:3791,y:10196,icon:redPin
+|x:3791,y:10127,title:Giant (attached)|x:3807,y:10127,title:Giant (attached)|x:3823,y:10127,title:Giant (attached)
+|x:3791,y:10136,title:Giant (unattached)|x:3807,y:10136,title:Giant (unattached)|x:3823,y:10136,title:Giant (unattached)
+|x:3791,y:10149,title:Large|x:3807,y:10149,title:Large|x:3823,y:10149,title:Large
+|x:3791,y:10172,title:Medium|x:3807,y:10172,title:Medium|x:3823,y:10172,title:Medium
+}}
+|id1 = 31034
+|id2 = 31035
+|id3 = 31036
+|id4 = 31037
+|id5 = 31038
+|leagueRegion = misthalin
+}}
+The '''boulder''' is a rock which can be [[Mining|mined]] during the [[Volcanic Mine]] [[minigame]], yielding ore fragments and points for [[Petrified Pete's Ore Shop]], among other resources.
+
+If fewer than ten players are participating, one giant boulder will spawn in the mine's central channel. If there are ten or more players, a boulder will spawn in both the east and west channels. With twenty or more present, a boulder will spawn in all three channels.
+
+The boulder has a set amount of "hitpoints" that scales with number of players in the game, approximately 40 HP per player for all stages except the final small boulder which has 60 HP. Each time a player mines it, it loses 1 HP. When its hitpoints reach 0, the boulder shrinks and floats north to the next resting spot.
+
+Unlike the larger boulders, players deal boosted damage to the small boulder if there are any other players in the game ''not'' mining it.{{Fact|Not sure how much it's boosted, or if the boost % varies with # players not mining}}
+
+Should players manage to completely mine the boulder, it will fall into a lava vortex at the northern end of the mine, and all players will earn an additional 100 points.
+
+==Mining info==
+{{Mining info
+|name = Boulder
+|level = 50
+|xp = Varies
+|tool = [[Pickaxe]]
+|time = NA
+}}
+<!--
+SKILLING SUCCESS CHART GOES HERE
+-->
+On a successful mining attempt, the boulder grants [[Mining]] [[experience]], reward points for [[Petrified Pete's Ore Shop]], and either one ore fragment or just the [[game message]] {{Mes|You chip off a part of the boulder.}} The chance to receive an ore fragment increases as the boulder becomes smaller, providing increased access to its mineral-rich core. If there is no available inventory space when an ore fragment is rolled, only 1 point and 5 experience will be awarded.
+
+{| class="wikitable align-center-2"
+!Stage
+!Fragment<br>chance
+|-
+|Giant (attached)
+|class="table-bg-orange" | 1/20
+|-
+|Giant (unattached)
+|class="table-bg-yellow" | 1/12
+|-
+|Large
+|class="table-bg-yellow" |1/8
+|-
+|Medium
+|class="table-bg-green" |1/5
+|-
+|Small
+|class="table-bg-green" | 1/3
+|}
+{| class="wikitable align-left-2" style="text-align:center;"
+!colspan=2|Ore fragment
+!Mining level<br/>to obtain
+!Points
+!Experience
+|-
+|{{plinkp|Nothing|pic=Bank filler}}
+|"Part of the boulder"
+|50
+|1
+|5
+|-
+|{{plinkt|Iron ore fragment}}
+|50
+|15
+|10
+|-
+|{{plinkt|Silver ore fragment}}
+|50
+|20
+|20
+|-
+|{{plinkt|Coal fragment}}
+|50
+|25
+|30
+|-
+|{{plinkt|Gold ore fragment}}
+|50
+|34
+|40
+|-
+|{{plinkt|Mithril ore fragment}}
+|55
+|44
+|60
+|-
+|{{plinkt|Adamantite ore fragment}}
+|70
+|55
+|100
+|-
+|{{plinkt|Runite ore fragment}}
+|85
+|70
+|150
+|}
+
+When an ore fragment is rolled, the likelihood of obtaining each fragment type varies with Mining level. Bear in mind '''only invisible boosts''' provide improvements over level 99:
+{{Skilling success chart|label=Volcanic Mine ore fragments|xlabel=Mining level|cascade=yes|showbefore=no
+|label1=Runite ore fragment|low1=-10|high1=80|req1=85|color1=steelblue|image1=Runite ore fragment.png
+|label2=Adamantite ore fragment|low2=-90|high2=90|req2=70|color2=seagreen|image2=Adamantite ore fragment.png
+|label3=Mithril ore fragment|low3=-75|high3=150|req3=55|color3=slateblue|image3=Mithril ore fragment.png
+|label4=Gold ore fragment|low4=-40|high4=160|req4=50|color4=goldenrod|image4=Gold ore fragment.png
+|label5=Coal fragment|low5=-20|high5=170|req5=50|color5=black|image5=Coal fragment.png
+|label6=Silver ore fragment|low6=0|high6=185|req6=50|color6=silver|image6=Silver ore fragment.png
+|label7=Iron ore fragment|low7=0|high7=510|req7=50|color7=maroon|image7=Iron ore fragment.png <!-- default roll when all other rolls fail -->
+|highLevel=103}}
+
+==Drops==
+{{DropLogProject|kills=9145646}}
+{{DropsTableHead}}
+{{DropsLineSkill|name=Nothing|quantity=1|rarity=Varies|skill=Mining|raritynotes=<ref name=nothing>The chance to receive any ore fragment increases as the boulder becomes smaller.</ref>}}
+{{DropsLineSkill|name=Iron ore fragment|quantity=1|rarity=Varies|skill=Mining|raritynotes=<ref name=frag>The chance to receive each fragment type varies with Mining level.</ref>}}
+{{DropsLineSkill|name=Silver ore fragment|quantity=1|rarity=Varies|skill=Mining|raritynotes=<ref name=frag/>}}
+{{DropsLineSkill|name=Coal fragment|quantity=1|rarity=Varies|skill=Mining|raritynotes=<ref name=frag/>}}
+{{DropsLineSkill|name=Gold ore fragment|quantity=1|rarity=Varies|skill=Mining|raritynotes=<ref name=frag/>}}
+{{DropsLineSkill|name=Mithril ore fragment|quantity=1|rarity=Varies|skill=Mining|raritynotes=<ref name=frag/>}}
+{{DropsLineSkill|name=Adamantite ore fragment|quantity=1|rarity=Varies|skill=Mining|raritynotes=<ref name=frag/>}}
+{{DropsLineSkill|name=Runite ore fragment|quantity=1|rarity=Varies|skill=Mining|raritynotes=<ref name=frag/>}}
+{{DropsTableBottom}}
+{{reflist}}
+
+===Conditional drops===
+Upon receiving a fragment, there is a 1/10 chance to additionally receive either calcite or pyrophosphite; then if that roll fails, the fossil table is accessed to determine whether fossils or numulite are rewarded.{{CiteTwitter|author=Mod Maz|url=https://twitter.com/JagexMaz/status/917370777510572032|date=9 October 2017|archiveurl=https://reldo.runescape.wiki/i/98380|archivedate=9 July 2019|quote=Fossil probabilities![https://pbs.twimg.com/media/DLsnz63X4AATjaS.jpg]|name=Maz}}
+====Minerals====
+{{DropsTableHead}}
+{{DropsLineSkill|name=Calcite|quantity=1-4|rarity=1/20|skill=Mining}}
+{{DropsLineSkill|name=Pyrophosphite|quantity=1-4|rarity=1/20|skill=Mining}}
+{{DropsTableBottom}}
+
+====Fossils====
+{{DropsTableHead}}
+{{FossilDropLines|fossil=5|numulite=4|skill=Mining|access=9/10}}
+{{DropsTableBottom}}
+
+====Other====
+{{See also|Calculator:Skill pet chance|l1=Skilling pet chance calculator}}
+There is a chance to receive the Rock golem [[pet]] upon mining a fragment, scaling from 1/58,750 at Mining level 50 to 1/57,525 at level 99.
+{{DropsTableHead}}
+{{DropsLineSkill|name=Rock golem|quantity=1|rarity=1/58000|approx=Yes|skill=Mining|raritynotes={{CiteTwitter|author=Mod Maz|url=https://twitter.com/JagexMaz/status/917361748713275393|date=9 October 2017|archiveurl=https://reldo.runescape.wiki/i/27963971|archivedate=3 May 2026|quote=Fossil Island Golem Chance [https://pbs.twimg.com/media/DLsfokSXcAEewRT.jpg]}}}}
+{{DropsTableBottom}}
+
+==References==
+{{Reflist}}
+
+{{Mining}}
+{{Fossil Island}}

@@ -1,0 +1,289 @@
+==Forestry events spawn frequency==
+A single location with a few trees actively being chopped is likely to see somewhere between roughly 3-7 Events per hour on average. These events could happen almost as quickly as back-to-back spawning, or there could be gaps of 20 minutes or more between them. Places that have more trees being actively chopped on will tend to see more frequent spawns.
+
+The frequency of events is determined by the Woodcutting level of the tree and the players surrounding it. A standard Woodcutting [[Skilling success rate|skill roll]] is 4 ticks. Note that any of the nine events that spawn are determined by the success of the skilling roll. For example, a [[Struggling sapling (Forestry event)|Struggling Sapling Event]] spawns at the end of the despawn time of a felled tree. Below are the maximum skill rolls each player can get with the following trees:
+
+{| class="wikitable"
+|+Skill rolls per cycle - floor(Despawn time (s)/2.4)
+!Tree
+!Despawn time
+!Respawn time
+!Skill rolls<ref group="t">Despawn time / 2.4</ref>
+!Despawn/Respawn Cycles<ref group="t">3600 / (Despawn time + Respawn time)</ref>
+!Skill rolls/Hour<ref group="t">Skill rolls <math>\times</math> Despawn/Respawn cycles</ref>
+|-
+|[[Oak tree]]
+|27 seconds
+|8.4 seconds
+|11
+|101.69
+|1118
+|-
+|[[Willow tree]]
+|30 seconds
+|8.4 seconds
+|12
+|93.75
+|1125
+|-
+|[[Teak tree]]
+|30 seconds
+|9 seconds
+|12
+|92.31
+|1107
+|-
+|[[Maple tree]]
+|1 minute
+|35.4 seconds
+|25
+|37.74
+|943
+|-
+|[[Hollow tree]]
+|36 seconds
+|25.8 seconds
+|15
+|58.25
+|873
+|-
+|[[Mahogany tree]]
+|1 minute
+|8.4 seconds
+|25
+|52.63
+|1315
+|-
+|[[Arctic pine tree]]
+|1 minute, 24 seconds
+|8.4 seconds
+|35
+|38.96
+|1363
+|-
+|[[Yew tree]]
+|1 minute, 54 seconds
+|59.4 seconds
+|47
+|20.76
+|975
+|-
+|[[Magic tree]]
+|3 minutes, 54 seconds
+|1 minute, 59.4 seconds
+|97
+|10.19
+|988
+|-
+|[[Redwood tree]]
+|4 minutes, 24 seconds
+|1 minute, 59.4 seconds
+|110
+|9.39
+|1032
+|}
+{{Reflist|group="t"}}
+
+Please note that the time between events is between 40-120 seconds. Certain events have longer max event times in which the player or players must complete the event quickly to maximise anima-bark rates.
+
+===Example: Three [[Yew tree|Yew trees]] at [[Seers' Village]] church vs six Yew trees at [[Flax field#Seers' Village|flax field]]===
+To quantify how much more frequently Forestry events spawn near the Flax field compared to the Seers' Village church, consider the following:
+
+* Events trigger based on Woodcutting skill rolls, which occur every 4 ticks (2.4 seconds) per player. Each tree provides an independent chance to roll an event.
+
+* '''Tree Density Difference:'''
+** Seers' Village Church: 3 Yew trees
+** Seers' Village Flax Field: 6 Yew trees
+
+* '''Skill Rolls Per Hour for Yew Trees:'''
+** A single Yew tree provides 975 skill rolls per hour. With 3 trees at the church, the total is: 3 trees × 975 skill rolls per hour = 2,925 skill rolls per hour.
+** With 6 trees at the Flax field, the total is: 6 trees × 975 skill rolls per hour = 5,850 skill rolls per hour.
+
+* '''Event Rate Scaling:'''
+** Assuming each skill roll has an independent chance of triggering an event, doubling the number of trees should roughly double the number of event rolls per hour. If a player at the church gets X events per hour, a player at the flax field (with twice the number of trees) should get 2X events per hour, assuming at least 10 players are actively cutting all available trees.
+
+== Interacting with the various Forestry Events ==
+
+* [[Beehive (Forestry event)|Bees/Hives event]]- Put logs into the hives when they appear. The chance to get beehive parts is on each hive completion that you helped to build.
+* [[Enchantment Ritual|Dryad/Ritual event]]- Stand in the "odd one out" spot that appears. RuneLite "Woodcutting" plugin will highlight the correct one, or just follow the crowd.
+* [[Flowering Tree (Forestry event)|Flowers event]]- Find the two correct flowers and take the pollen you get back and forth between them. Periodically, the cycle will shift and you'll need to seek out the next flower pair.
+* [[Woodcutting Leprechaun (Forestry event)|Leprechaun event]]- Briefly stand in the rainbows when they appear. Bank with the Leprechaun, if needed.
+* [[Poachers (Forestry event)|Poachers/Fox event]]- Click the traps that spawn to disarm them, saving the fox.
+* [[Pheasant Control|Pheasant/Egg event]]- Click the nest that has no bird in it to steal an egg, then hand it to the forester. Repeat until the event ends. The birds will occasionally leave and return, and will briefly stun and steal back an egg from players adjacent to the nest upon their return.
+* [[Rising roots|Roots event]]- Chop the tree roots that spawn to receive Xp/Anima. A little bit after the event begins, a Root that looks different (and offers better rewards) will appear in the cycles, and you will want to be chopping it. RuneLite "Woodcutting" plugin highlights will show this root more easily.
+* [[Struggling sapling (Forestry event)|Sapling event]]- Click the various piles three times to make fertilizer, then click the sapling to use it. Figuring out the right combination of ingredients will give more Xp/Anima. RuneLite "Woodcutting" plugin highlights will make this much easier, and players will often post the right code in-game chat once it is known.
+
+* [[Friendly Ent (Forestry event)|Friendly Ent event]]- Prune the ents that appear using a trim style which will result in the haircut they ask for. It is recommended (if on RuneLite) to menu entry swap "Top" to be the left click option and "Back" to be the shift-click option, as all ents can be pruned using one of these two styles, and pruning this way is much faster.
+** Using the [[RuneLite]] client, it is recommended to set the left-click action to the "prune top" option and set the shift left-click action to the "prune back" option (or vice-versa), and one of those options will always be able to successfully prune an entling faster than right-clicking and choosing a prune option. It is also recommended to set both the left-click and shift-left click options on pruned entlings to the "walk here" option for easier pruning, in cases where the entlings stand on top of one another. The "[[Guide:Forestry Events Meta|ForestryCC]]" Friends Chat-channel created a standard operating procedure where a single entling is prioritised to be fully pruned before moving on to the next highest request. This ensures at least one entling is fully pruned, granting a 20% chance of spawning an [[Bird nest (egg)|egg nest]] per each fully pruned entling. The priority is as follows:
+
+{| class="wikitable" style="text-align:center;"
+!Request/Prune Action
+!Priority (1 - Highest, 4 - Lowest)
+|-
+|Short on top! (Prune top)
+|1
+|-
+|A leafy mullet!  (Prune top)
+|2
+|-
+|Short back and sides! (Prune back)
+|3
+|-
+|Breezy at the back! (Prune back)
+|4
+|}
+
+* In cases where multiple entlings have a {{Overhead|Short on top!}} or any other request listed above, prune the entling that most players are interacting with. This will ensure the priority is kept the same throughout the event.
+
+* NPC Highlights also found using the RuneLite client can also be used to set different colour highlighting on the unfinished and finished entlings for easier visual differentiation.
+
+==Rewards per event==
+Below is a table of rewards, scaled assuming '''level 50''' in every skill and no extra bonuses (such as skilling outfits). The math underlying the experience and bark numbers is based on the formulas published on the individual event pages. "Actions per event" is subjective based on a low sample size and may need adjustment.
+
+{| class="wikitable sortable"
+|-
+! style="width: 16%;" | Event
+! style="width: 14%;" | Typical actions per event<ref group="e">The player's play style and level of attention may greatly affect this number.</ref>
+! style="width: 14%;" | Rewards per correct action (average)
+! style="width: 14%;" | Bonus at end
+! style="width: 14%;" | Total rewards<ref group="e">No more than 256 bark is ever rewarded, but it is useful to see the relative rate at which different events accumulate rewards.</ref>
+! style="width: 14%;" | Additional benefits
+! style="width: 14%;" | Eligibility for full bonus
+|-
+| [[Rising roots|Rising Roots]]
+| 30<br/>(5 chops * 6 roots)
+| 10.5 {{plinkp|anima-infused bark}} bark<br/>{{#expr:1.2*50 round 1}} {{SCP|Woodcutting}} xp
+| {{NA}}
+| {{#expr:30*10.5 round 1}} {{plinkp|anima-infused bark}} bark<br/>{{#expr:30*1.2*50 round 1}} {{SCP|Woodcutting}} xp
+| {{NA}}
+| {{NA}}
+|-
+| [[Struggling sapling (Forestry event)|Struggling Sapling]]
+| 16
+| 11.5 {{plinkp|anima-infused bark}} bark<br/>102.5 {{SCP|Woodcutting}} xp<br/>35 {{SCP|Farming}} xp
+| 190 {{plinkp|anima-infused bark}} bark<br/>{{#expr:50*1.0*100/2.5 round 1}} {{SCP|Woodcutting}} xp
+| {{#expr:16*11.5 + 190 round 1}} {{plinkp|anima-infused bark}} bark<br/>{{#expr:16*102.5 + 50*1.0*100/2.5 round 1}} {{SCP|Woodcutting}} xp<br/>{{#expr:16*35 round 1}} {{SCP|Farming}} xp
+| 15-20 leaves
+| 1 mulch and 70%+ '''average''' nutritional value
+|-
+| [[Flowering Tree (Forestry event)|Flowering Tree]]
+| 30
+| 3 {{plinkp|anima-infused bark}} bark<br/>{{#expr:3 + 0.2*50 round 1}} {{SCP|Woodcutting}} xp
+| {{#expr:30*3*3/4 round 1}} {{plinkp|anima-infused bark}} bark<br/>{{#expr:0.5*50*28 round 1}} {{SCP|Woodcutting}} xp
+| {{#expr:30*3 + 30*3*3/4 round 1}} {{plinkp|anima-infused bark}} bark?<br/>{{#expr:30*(3 + 0.2*50) + 0.5*50*28 round 1}} {{SCP|Woodcutting}} xp
+| 1-5 seeds or strange fruit
+| 1 pollination on each of 4 pairs
+|-
+| [[Woodcutting Leprechaun (Forestry event)|Woodcutting Leprechaun]]
+| 6
+| {{#expr:2.5*22.5 round 1}} {{plinkp|anima-infused bark}} bark<br/>{{#expr:2.5*1.5*50 round 1}} {{SCP|Woodcutting}} xp
+| {{NA}}
+| {{#expr:6*2.5*22.5 round 1}} {{plinkp|anima-infused bark}} bark<br/>{{#expr:6*2.5*1.5*50 round 1}} {{SCP|Woodcutting}} xp
+| Deposit box
+| {{NA}}
+|-
+| [[Beehive (Forestry event)|Beehive]]<ref group="e">This assumes one of: oak/willow/maple/teak/mahogany logs</ref>
+| 60<br/>(10 logs * 6 hives)
+| 4 {{plinkp|anima-infused bark}} bark per log<br/>27.5 {{plinkp|anima-infused bark}} bark per hive<br/>{{#expr:0.575*50 round 1}} {{SCP|Woodcutting}} xp per log<br/>{{#expr:5.45*50 - 0.02*(50^2) round 1}} {{SCP|Woodcutting}} xp per hive<br/>{{#expr:0.3*50 round 1}} {{SCP|Construction}} xp per log
+| {{NA}}
+| {{#expr:60*4 + 6*27.5 round 1}} {{plinkp|anima-infused bark}} bark<br/>{{#expr:60*0.575*50 + 6*(5.45*50 - 0.02*(50^2)) round 1}} {{SCP|Woodcutting}} xp<br/>{{#expr:60*0.3*50 round 1}} {{SCP|Construction}} xp
+| {{#expr:6*2/3 round 1}} sturdy parts
+| {{NA}}
+|-
+| [[Friendly Ent (Forestry event)|Friendly Ent]]
+| 30<ref group="e">Players using the Menu Entry Swapper plugin for Entlings are likely to exceed this number significantly, especially in the case of a highly scaled Entling spawn.</ref>
+| 4.5 {{plinkp|anima-infused bark}} bark<br/>{{#expr:0.5*50 round 1}} {{SCP|Woodcutting}} xp<br/>{{#expr:0.2*50 round 1}} {{SCP|Fletching}} xp
+| {{#expr:5*25 round 1}} {{plinkp|anima-infused bark}} bark<br/>{{#expr:50*5*3 round 1}} {{SCP|Woodcutting}} xp
+| {{#expr:30*4.5 + 5*25 round 1}} {{plinkp|anima-infused bark}} bark<br/>{{#expr:30*0.5*50 + 50*5*3 round 1}} {{SCP|Woodcutting}} xp<br/>{{#expr:30*0.2*50 round 1}} {{SCP|Fletching}} xp
+| 1 egg nest (100%)<br/>~20 leaves
+| Attempt to trim any entling
+|-
+| [[Poachers (Forestry event)|Poachers]]
+| 15
+| 11.5 {{plinkp|anima-infused bark}} bark<br/>{{#expr:1.5*50 round 1}} {{SCP|Woodcutting}} xp<br/>{{#expr:0.5*50 round 1}} {{SCP|Hunter}} xp
+| 160 {{plinkp|anima-infused bark}} bark<br/>{{#expr:400 + 14.5*50 round 1}} {{SCP|Woodcutting}} xp
+| {{#expr:15*11.5 + 160 round 1}} {{plinkp|anima-infused bark}} bark<br/>{{#expr:15*1.5*50 + 400 + 14.5*50 round 1}} {{SCP|Woodcutting}} xp<br/>{{#expr:15*0.5*50 round 1}} {{SCP|Hunter}} xp
+| Fox whistle (1/30)
+| 1 trap disarmed
+|-
+| [[Enchantment Ritual]]
+| 8
+| 20.5 {{plinkp|anima-infused bark}} bark<br/>{{#expr:60 + 2*50 round 1}} {{SCP|Woodcutting}} xp
+| {{#expr:8*18 round 1}} {{plinkp|anima-infused bark}} bark<br/>{{#expr:55 + 8*2*50 round 1}} {{SCP|Woodcutting}} xp
+| {{#expr:8*20.5 + 8*18 round 1}} {{plinkp|anima-infused bark}} bark<br/>{{#expr:8*(60 + 2*50) + 55 + 8*2*50 round 1}} {{SCP|Woodcutting}} xp
+| Petal garland (1/30)
+| 1 ritual circle (for garland) or all 8 (for bark)
+|-
+| [[Pheasant Control]]
+| 30
+| 8.5 {{plinkp|anima-infused bark}} bark<br/>{{#expr:1.2*50 round 1}} {{SCP|Woodcutting}} xp<br/>{{#expr:0.5*50 round 1}} {{SCP|Thieving}} xp
+| {{NA}}
+| {{#expr:30*8.5 round 1}} {{plinkp|anima-infused bark}} bark<br/>{{#expr:30*1.2*50 round 1}} {{SCP|Woodcutting}} xp<br/>{{#expr:30*0.5*50 round 1}} {{SCP|Thieving}} xp
+| {{#expr:24/2 round 1}} feathers<br/>Golden pheasant egg (1/30 avg)
+| {{NA}}
+|}
+<references group="e" />
+
+==Suggested equipment==
+{{Equipment
+|align = right
+|buttons = no
+|head = 
+|cape = Forestry kit
+|neck = Strung rabbit foot
+|ammo = Rada's blessing 4
+|weapon = Dragon felling axe
+|torso = Polar camo top
+|legs = Polar camo legs
+|shield = 
+|gloves = Twitcher's gloves
+|boots = Boots of lightness
+|ring = Lightbearer
+}}
+
+'''Note:''' Any type of Forestry or Lumberjack clothing piece (except the [[Twitcher's gloves|Twitcher's Gloves]]) can be stored inside the Forestry kit if the player purchases and uses the [[clothes pouch blueprint]] on the Forestry kit.
+{{Recommended equipment
+| style = Forestry
+| head1 = {{Plink|Forestry hat}} or <br>{{Plink|Lumberjack hat}}
+| head2 = 
+| neck1 = {{Plink|Strung rabbit foot}}
+| neck2 = 
+| cape1 = {{plink|Forestry kit}} with or without <br> {{Plink|Woodcutting cape}} inside
+| cape2 = {{plink|Woodcutting cape}}
+| body1 = {{Plink|Forestry top}} or <br> {{Plink|Lumberjack top}}
+| body2 = 
+| legs1 = {{Plink|Forestry legs}} or <br> {{Plink|Lumberjack legs}}
+| legs2 = 
+| weapon1 = {{Plink|3rd age axe}} or<br> {{Plink|Dragon axe}} or<br> {{Plink|Crystal axe}}
+| weapon2 = {{Plink|Rune axe}}
+| weapon3 = {{Plink|Adamant axe|}}
+| 2h1 = {{Plink|3rd age felling axe}} or<br> {{Plink|Dragon felling axe}} or<br> {{Plink|Crystal felling axe}}
+| 2h2 = {{Plink|Rune felling axe}}
+| 2h3 = {{Plink|Adamant felling axe}}
+| shield1 = {{Plink|Book of the dead}}
+| shield2 = {{Plink|Kharedst's memoirs}}
+| ammo1 = {{Plink|Rada's blessing 4}}
+| ammo2 = {{plink|Rada's blessing 3}}
+| ammo3 = {{Plink|Rada's blessing 2}}
+| hands1 = {{plink|Twitcher's gloves}}
+| hands2 = 
+| feet1 = {{Plink|Forestry boots}} or<br> {{Plink|Lumberjack boots}}
+| feet2 = 
+| ring1 = {{Plink|Lightbearer}}
+| ring2 = {{Plink|Elven signet}} or <br>{{Plink|Celestial signet}} <ref group=d>Recommended if using any [[Crystal equipment]] to avoid losing charges.</ref>
+| ring3 = {{Plink|Ring of endurance}}
+}}
+<references group="d"/>
+
+===Equipment Notes===
+* Wearing either the [[Forestry outfit]] or the [[Lumberjack outfit]] full sets gives the same full set 2.5% experience bonus. The Forestry kit can hold both these outfits, and may be beneficial to wear weight-reducing clothing.
+* It is recommended to use a [[felling axe]] if needing to level up in [[Woodcutting]] faster. This is due to the bonus 10% Woodcutting experience that players can earn if they also have [[Forester's ration|Forester's rations]] in their inventory or inside their [[Forestry kit]].
+* A [[strung rabbit foot]] requires level 24 [[Hunter]] to wear and has a chance of obtaining [[Bird nest|bird nests]] that have [[Bird nest (egg)|eggs]] or [[Bird nest (ring)|rings]] at a 3/95 rate rather than seeds at a 3/100 rate{{CiteTwitter|author=Mod Ash|url=https://twitter.com/JagexAsh/status/1055815273763217414|date=26 October 2018|archiveurl=https://reldo.runescape.wiki/i/102252|archivedate=26 May 2020|quote=If you've got the rabbit foot necklace, pick number 0-94 inclusive. Otherwise, pick number 0-99 inclusive. 0 = red egg, 1 = blue egg, 2 = green egg, 3-34 = ring, otherwise it's seeds.}}. This effect can stack with wearing a pair of [[twitcher's gloves]]{{CiteTwitter|author=Mod Ash|url=https://twitter.com/JagexAsh/status/1717889793286132101|date=27 October 2023|archiveurl=https://reldo.runescape.wiki/i/27964013|archivedate=13 May 2026|quote=[Do the twitcher's gloves stack with the strung rabbits foot?] Looks like the effects can stack, yes, if I'm reading my colleagues' code correctly.}}.
+* [[Rada's blessing]] ([[Rada's blessing 3|3]] or [[Rada's blessing 4|4]] recommended) may be worn due to players gathering near the [[Magic tree|magic trees]] to the south-east or [[Yew tree|yew trees]] to the west of the [[Kourend Woodland]] teleport the blessing provides.
+* A [[Lightbearer]] ring is recommended if [[Guide:Forestry Events Meta|multispotting]] two trees to get the most anima bark.
+* Players are recommended to have the [[Standard spellbook]] enabled to teleport to different locations if part of the Forestry-dedicated [[Chat-channel|friends chat]].
+
+==References==
+{{Reflist}}
+
+[[Category:Forestry]]

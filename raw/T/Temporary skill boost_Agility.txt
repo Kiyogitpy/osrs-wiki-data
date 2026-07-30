@@ -1,0 +1,55 @@
+{{#ifeq:{{PAGENAME}}|Temporary skill boost|===Agility===|}}
+{| class="wikitable align-center-1"
+! colspan="2" |Boost
+!Level<br/>increase
+!Visibility
+!Other info
+|-
+|{{plinkt|Agility cape}}
+|1
+|Visible
+|The Agility cape acts as a [[Graceful cape]].
+Once per day the cape can be used to restore the player's run energy to 100% and provide the effect of a [[stamina potion]] for one minute.
+|-
+|{{plinkt|Elven dawn}}
+|1
+|Visible
+|{{SCP|Hitpoints|link=yes}} 1
+{{SCP|Strength|link=yes}} - 1
+|-
+|{{plinkt|Sunbeam ale}}
+|1
+|Visible
+|{{SCP|Hitpoints|link=yes}} 1
+{{SCP|Strength|link=yes}} 1
+
+{{SCP|Attack|link=yes}} - 5
+|-
+|{{plinkt|Bottle of suqah-free cola}}
+|1
+|Visible
+|All skills except {{SCP|Hitpoints|link=yes}} and {{SCP|Prayer|link=yes}} 1<br/>Fully restores {{SCP|Hitpoints|link=yes}}<br/>'''Cannot be reobtained after use, and must be consumed on a boat.'''
+|-
+|{{plinkt|Agility potion}}
+|3
+|Visible
+|{{NA}}
+|-
+|{{plinkt|Agility mix}}
+|3
+|Visible
+|{{SCP|Hitpoints|link=yes}} 6 per dose.
+Requires the [[Barbarian Training]] [[miniquest]].
+|-
+|{{plinkt|Spicy stew}}<br/>([[yellow spice]])
+|±0-5
+|Visible
+|{{SCP|Hitpoints|link=yes}} 11<br/>Depending on type of stew, any skill except [[Hitpoints]] can be boosted or reduced by 0 to 5 levels randomly.
+|-
+|{{plinkt|Summer pie}}
+|5
+|Visible
+|{{SCP|Hitpoints|link=yes}} 11 per bite.<br/>Restores [[run energy]] by 10%.
+|}{{#ifeq:{{PAGENAME}}|Agility||[[Category:Agility]]
+[[Category:Temporary skill boost]]
+}}<!-- categorisation is done by [[Template:Infobox Skill]] -->

@@ -1,0 +1,320 @@
+{{Infobox Item
+|name = Nature offerings
+|image = [[File:Nature offerings.png]]
+|release = [[28 June]] [[2023]]
+|update = Forestry: The Way of the Forester - Part One
+|members = Yes
+|quest = No
+|tradeable = Yes
+|equipable = No
+|stackable = Yes
+|noteable = No
+|options = Drop
+|examine = A sacrifice to nature in the hope of an increase of yield in logs.
+|value = 20
+|weight = 0.000
+|exchange = Yes
+|id = 28152
+}}
+[[File:Nature offerings detail.png|left|130px]]
+'''Nature offerings''' are a stackable item used in [[Woodcutting]]. When in the inventory or stored in a [[forestry kit]], there is a 60%&ndash;80% chance of receiving an additional log after receiving logs from chopping trees.{{CiteNews|url=https://secure.runescape.com/m=news/forestry-the-way-of-the-forester---part-one?oldschool=1|title=Forestry: The Way of the Forester - Part One|newsdate=28 June 2023|quote=Nature Offerings give you a 60-80% chance to receive an additional log while chopping trees.|notes=Note: The 60% chance with one player has been corroborated via in-game testing.}} Offerings are consumed regardless of whether they yield an additional log; when they do, no additional experience is awarded.
+
+Nature offerings do work on [[infected roots]] and will give a chance at receiving an additional [[demon tear]]. Two offerings will be consumed if both a log and a tear are gathered in one action.
+
+If a player is chopping a tree alone, they have a 60% chance to receive an additional log. Chopping with other players on the same tree will increase the chance by 2% with one other chopper, up to 20% more (80% total) with 10 or more other players.{{CiteVideo|author=Old School RuneScape|title=Forestry! <nowiki>|</nowiki> OSRS Q&A Livestream June 9th|url=0S7uADWCGdE&t=1853|timestamp=30:53|date=12 June 2023|notes=See {{Section|Update:Forestry Q%26A Summary 09/06/23|Question #13}}.}}
+
+Nature offerings have no effect when chopping [[sulliuscep]]s or [[bruma roots]] and will not be consumed. They will also have no effect when chopping other trees without at least two open inventory slots to receive the extra log; extra logs will '''not''' drop on the ground, however the nature offering will still be consumed.
+
+Offerings can be created by purchasing [[ritual mulch]] from the [[Forestry Shop]] and combining it with one of the following herbs: [[avantoe]], [[kwuarm]], [[snapdragon]], [[cadantine]], [[lantadyme]], [[dwarf weed]], or [[torstol]]. However, both [[Huasca|clean]] and [[grimy huasca]] do not work with ritual mulch. Creating nature offerings requires levels 68 [[Woodcutting]] and 50 [[Farming]], with each set producing 40 nature offerings.
+
+==Value==
+One ritual mulch and one herb produces 40 nature offerings, which in turn produce on average 32 "bonus" logs when chopping trees alongside ten or more other players (24 if chopping solo). The value of a ritual mulch is equal to 10 maple logs and 150 [[anima-infused bark]] (equivalent to ten [[sawmill voucher]]s), with an approximate combined gp value of {{Coins|{{#vardefineecho:mulchprice|{{#expr:{{GEP|Maple logs|10}} + {{GEP|Sawmill voucher|10}}}}}}}}. Adding that price to each herb type and dividing the sum by 32 (or 24 if solo) gives the effective price of each bonus log gathered via nature offerings;
+
+{|class="wikitable sortable autosort=2,a"
+!colspan=2 | Herb  !! Cost/log (group) !! Cost/log (solo)
+|-
+|{{plinkt|Grimy avantoe|txt=Avantoe}} || {{Coins|{{#expr:({{#var:mulchprice}} + {{GEP|Grimy avantoe}})/32 round 0}}}}|| {{Coins|{{#expr:({{#var:mulchprice}} + {{GEP|Grimy avantoe}})/24 round 0}}}}
+|-
+|{{plinkt|Grimy kwuarm|txt=Kwuarm}} || {{Coins|{{#expr:({{#var:mulchprice}} + {{GEP|Grimy kwuarm}})/32 round 0}}}}|| {{Coins|{{#expr:({{#var:mulchprice}} + {{GEP|Grimy kwuarm}})/24 round 0}}}}
+|-
+|{{plinkt|Grimy snapdragon|txt=Snapdragon}} || {{Coins|{{#expr:({{#var:mulchprice}} + {{GEP|Grimy snapdragon}})/32 round 0}}}}|| {{Coins|{{#expr:({{#var:mulchprice}} + {{GEP|Grimy snapdragon}})/24 round 0}}}}
+|-
+|{{plinkt|Grimy cadantine|txt=Cadantine}} ||{{Coins|{{#expr:({{#var:mulchprice}} + {{GEP|Grimy cadantine}})/32 round 0}}}}||{{Coins|{{#expr:({{#var:mulchprice}} + {{GEP|Grimy cadantine}})/24 round 0}}}}
+|-
+|{{plinkt|Grimy lantadyme|txt=Lantadyme}} ||{{Coins|{{#expr:({{#var:mulchprice}} + {{GEP|Grimy lantadyme}})/32 round 0}}}}||{{Coins|{{#expr:({{#var:mulchprice}} + {{GEP|Grimy lantadyme}})/24 round 0}}}}
+|-
+|{{plinkt|Grimy dwarf weed|txt=Dwarf weed}} ||{{Coins|{{#expr:({{#var:mulchprice}} + {{GEP|Grimy dwarf weed}})/32 round 0}}}}||{{Coins|{{#expr:({{#var:mulchprice}} + {{GEP|Grimy dwarf weed}})/24 round 0}}}}
+|-
+|{{plinkt|Grimy torstol|txt=Torstol}} ||{{Coins|{{#expr:({{#var:mulchprice}} + {{GEP|Grimy torstol}})/32 round 0}}}}||{{Coins|{{#expr:({{#var:mulchprice}} + {{GEP|Grimy torstol}})/24 round 0}}}}
+|}
+
+<!--The price per log when directly buying mulch from the [[Grand Exchange]] is {{Coins|({{GEP|Nature offerings|40}})/32 round 0}} or {{Coins|({{GEP|Nature offerings|40}})/24 round 0}} when not in a group.-->
+
+==Creation==
+Either clean or grimy herbs can be used to create nature offerings.
+
+===Clean===
+<tabber>
+Avantoe=
+{{Recipe
+|skill1 = Farming
+|skill1lvl = 50
+|skill1boostable = Yes
+|skill1exp = 0
+|skill2 = Woodcutting
+|skill2lvl = 68
+|skill2boostable = Yes
+|skill2exp = 0
+|ticks = 3
+|members = Yes
+|mat1 = Ritual mulch
+|mat2 = Avantoe
+|output1 = Nature offerings
+|output1quantity = 40
+}}
+|-|
+Kwuarm=
+{{Recipe
+|skill1 = Farming
+|skill1lvl = 50
+|skill1boostable = Yes
+|skill1exp = 0
+|skill2 = Woodcutting
+|skill2lvl = 68
+|skill2boostable = Yes
+|skill2exp = 0
+|ticks = 3
+|members = Yes
+|mat1 = Ritual mulch
+|mat2 = Kwuarm
+|output1 = Nature offerings
+|output1quantity = 40
+}}
+|-|
+Snapdragon=
+{{Recipe
+|skill1 = Farming
+|skill1lvl = 50
+|skill1boostable = Yes
+|skill1exp = 0
+|skill2 = Woodcutting
+|skill2lvl = 68
+|skill2boostable = Yes
+|skill2exp = 0
+|ticks = 3
+|members = Yes
+|mat1 = Ritual mulch
+|mat2 = Snapdragon
+|output1 = Nature offerings
+|output1quantity = 40
+}}
+|-|
+Cadantine=
+{{Recipe
+|skill1 = Farming
+|skill1lvl = 50
+|skill1boostable = Yes
+|skill1exp = 0
+|skill2 = Woodcutting
+|skill2lvl = 68
+|skill2boostable = Yes
+|skill2exp = 0
+|ticks = 3
+|members = Yes
+|mat1 = Ritual mulch
+|mat2 = Cadantine
+|output1 = Nature offerings
+|output1quantity = 40
+}}
+|-|
+Lantadyme=
+{{Recipe
+|skill1 = Farming
+|skill1lvl = 50
+|skill1boostable = Yes
+|skill1exp = 0
+|skill2 = Woodcutting
+|skill2lvl = 68
+|skill2boostable = Yes
+|skill2exp = 0
+|ticks = 3
+|members = Yes
+|mat1 = Ritual mulch
+|mat2 = Lantadyme
+|output1 = Nature offerings
+|output1quantity = 40
+}}
+|-|
+Dwarf weed=
+{{Recipe
+|skill1 = Farming
+|skill1lvl = 50
+|skill1boostable = Yes
+|skill1exp = 0
+|skill2 = Woodcutting
+|skill2lvl = 68
+|skill2boostable = Yes
+|skill2exp = 0
+|ticks = 3
+|members = Yes
+|mat1 = Ritual mulch
+|mat2 = Dwarf weed
+|output1 = Nature offerings
+|output1quantity = 40
+}}
+|-|
+Torstol=
+{{Recipe
+|skill1 = Farming
+|skill1lvl = 50
+|skill1boostable = Yes
+|skill1exp = 0
+|skill2 = Woodcutting
+|skill2lvl = 68
+|skill2boostable = Yes
+|skill2exp = 0
+|ticks = 3
+|members = Yes
+|mat1 = Ritual mulch
+|mat2 = Torstol
+|output1 = Nature offerings
+|output1quantity = 40
+}}
+</tabber>
+
+===Grimy===
+<tabber>
+Grimy avantoe=
+{{Recipe
+|skill1 = Farming
+|skill1lvl = 50
+|skill1boostable = Yes
+|skill1exp = 0
+|skill2 = Woodcutting
+|skill2lvl = 68
+|skill2boostable = Yes
+|skill2exp = 0
+|ticks = 3
+|members = Yes
+|mat1 = Ritual mulch
+|mat2 = Grimy avantoe
+|output1 = Nature offerings
+|output1quantity = 40
+}}
+|-|
+Grimy kwuarm=
+{{Recipe
+|skill1 = Farming
+|skill1lvl = 50
+|skill1boostable = Yes
+|skill1exp = 0
+|skill2 = Woodcutting
+|skill2lvl = 68
+|skill2boostable = Yes
+|skill2exp = 0
+|ticks = 3
+|members = Yes
+|mat1 = Ritual mulch
+|mat2 = Grimy kwuarm
+|output1 = Nature offerings
+|output1quantity = 40
+}}
+|-|
+Grimy snapdragon=
+{{Recipe
+|skill1 = Farming
+|skill1lvl = 50
+|skill1boostable = Yes
+|skill1exp = 0
+|skill2 = Woodcutting
+|skill2lvl = 68
+|skill2boostable = Yes
+|skill2exp = 0
+|ticks = 3
+|members = Yes
+|mat1 = Ritual mulch
+|mat2 = Grimy snapdragon
+|output1 = Nature offerings
+|output1quantity = 40
+}}
+|-|
+Grimy cadantine=
+{{Recipe
+|skill1 = Farming
+|skill1lvl = 50
+|skill1boostable = Yes
+|skill1exp = 0
+|skill2 = Woodcutting
+|skill2lvl = 68
+|skill2boostable = Yes
+|skill2exp = 0
+|ticks = 3
+|members = Yes
+|mat1 = Ritual mulch
+|mat2 = Grimy cadantine
+|output1 = Nature offerings
+|output1quantity = 40
+}}
+|-|
+Grimy lantadyme=
+{{Recipe
+|skill1 = Farming
+|skill1lvl = 50
+|skill1boostable = Yes
+|skill1exp = 0
+|skill2 = Woodcutting
+|skill2lvl = 68
+|skill2boostable = Yes
+|skill2exp = 0
+|ticks = 3
+|members = Yes
+|mat1 = Ritual mulch
+|mat2 = Grimy lantadyme
+|output1 = Nature offerings
+|output1quantity = 40
+}}
+|-|
+Grimy dwarf weed=
+{{Recipe
+|skill1 = Farming
+|skill1lvl = 50
+|skill1boostable = Yes
+|skill1exp = 0
+|skill2 = Woodcutting
+|skill2lvl = 68
+|skill2boostable = Yes
+|skill2exp = 0
+|ticks = 3
+|members = Yes
+|mat1 = Ritual mulch
+|mat2 = Grimy dwarf weed
+|output1 = Nature offerings
+|output1quantity = 40
+}}
+|-|
+Grimy torstol=
+{{Recipe
+|skill1 = Farming
+|skill1lvl = 50
+|skill1boostable = Yes
+|skill1exp = 0
+|skill2 = Woodcutting
+|skill2lvl = 68
+|skill2boostable = Yes
+|skill2exp = 0
+|ticks = 3
+|members = Yes
+|mat1 = Ritual mulch
+|mat2 = Grimy torstol
+|output1 = Nature offerings
+|output1quantity = 40
+}}
+</tabber>
+
+==See also==
+*[[Forester's ration]]
+
+==References==
+{{Reflist}}
+
+{{Forestry}}

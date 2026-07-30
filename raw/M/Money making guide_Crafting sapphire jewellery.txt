@@ -1,0 +1,53 @@
+{{Mmgtable
+|Activity = Crafting sapphire jewellery
+|Image = {{#switch:{{MaxPrice|Sapphire ring|Sapphire necklace|Sapphire amulet (u)|format=item|link=n}}
+|Sapphire ring = [[File:Sapphire ring detail.png|250px]]
+|Sapphire necklace = [[File:Sapphire necklace detail.png|250px]]
+|Sapphire amulet (u) = [[File:Sapphire amulet (u) detail.png|250px]]
+}}
+|Skill = {{SCP|Crafting|20}}
+|Item = {{#switch:{{MaxPrice|Sapphire ring|Sapphire necklace|Sapphire amulet (u)|format=item|link=n}}
+|Sapphire ring = [[Ring mould]]
+|Sapphire necklace = [[Necklace mould]]
+|Sapphire amulet (u) = [[Amulet mould]]
+}}<br/>{{Coins|{{#expr:ceil(1200*({{GEP|Gold bar}}+{{GEP|Sapphire}})/30000)}}*10000}}+
+|Quest = None
+|Other = None
+|Experience1 = Crafting
+|Experience1num = {{#switch:{{MaxPrice|Sapphire ring|Sapphire necklace|Sapphire amulet (u)|format=item|link=n}}
+|Sapphire ring = 40
+|Sapphire necklace = 55
+|Sapphire amulet (u) = 65
+}}
+|isperkill = y
+|kph = 1200
+|kph name = {{#switch:{{MaxPrice|Sapphire ring|Sapphire necklace|Sapphire amulet (u)|format=item|link=n}}
+|Sapphire ring = Rings
+|Sapphire necklace = Necklaces
+|Sapphire amulet (u) = Unstrung amulets
+}} per hour
+|Input1 = Gold bar
+|Input2 = Sapphire
+|Output1 = {{MaxPrice|var=item|Sapphire ring|Sapphire necklace|Sapphire amulet (u)|format=item|link=n}}
+|Location = [[Edgeville]]
+|Category = Skilling
+|SkillCategory = Crafting
+|Members = No
+|Intensity = Low
+|Details =
+This guide assumes {{#var:kph}} pieces crafted each hour. Each [[Gold bar]] costs {{Coins|{{GEP|Gold bar}}}}, each [[Sapphire]] costs {{Coins|{{GEP|Sapphire}}}}.
+
+It is recommended to use the [[Edgeville furnace]], as it is the closest one to a bank without requirements. Each inventory takes approximately 40 seconds to complete, for an hourly rate of around 80–100 trips. Ideally one should only turn sprint on when returning to the bank to save up on stamina, as the outputs are noticeably lighter than the inputs. It is also recommended to have no armour equipped, as the extra weight severely increases stamina drain.
+
+[[High Level Alchemy]] can be cast on the jewellery, requiring 55 [[Magic]] and [[nature rune]]s.
+}}
+{| class="wikitable"
+!colspan=2|Item!!{{SCP|Crafting}} Level!!Profit!![[File:High Level Alchemy.png]][[High Level Alchemy|HA]] Profit
+|-
+|{{plinkt|Sapphire ring}}||20||{{Coins|{{GEP|Sapphire ring}}-{{GEP|Gold bar}}-{{GEP|Sapphire}}}}||{{Coins|{{HA|Sapphire ring}}-{{GEP|Gold bar}}-{{GEP|Sapphire}}-{{GEP|Nature rune}}}}
+|-
+|{{plinkt|Sapphire necklace}}||22||{{Coins|{{GEP|Sapphire necklace}}-{{GEP|Gold bar}}-{{GEP|Sapphire}}}}||{{Coins|{{HA|Sapphire necklace}}-{{GEP|Gold bar}}-{{GEP|Sapphire}}-{{GEP|Nature rune}}}}
+|-
+|{{plinkt|Sapphire amulet (u)}}||24||{{Coins|{{GEP|Sapphire amulet (u)}}-{{GEP|Gold bar}}-{{GEP|Sapphire}}}}||{{Coins|{{HA|Sapphire amulet (u)}}-{{GEP|Gold bar}}-{{GEP|Sapphire}}-{{GEP|Nature rune}}}}
+|}
+{{Money making}}

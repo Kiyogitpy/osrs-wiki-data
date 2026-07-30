@@ -1,0 +1,48 @@
+{{Infobox Item
+|name = Rainbow crab meat
+|image = [[File:Rainbow crab meat.png]]
+|release = [[19 November]] [[2025]]
+|update = Sailing is OUT TODAY!
+|members = Yes
+|quest = No
+|tradeable = Yes
+|equipable = No
+|stackable = No
+|noteable = Yes
+|options = Eat, Drop
+|examine = This looks tricky to eat.
+|value = 300
+|weight = 0.350
+|exchange = Yes
+|id = 31703
+}}
+[[File:Rainbow crab meat detail.png|130px|left]]
+'''Rainbow crab meat''' is a type of [[food]] that restores 19 [[Hitpoints]] when eaten. It can be obtained by cooking [[raw rainbow crab meat]] on a [[fire]] or [[cooking range]], requiring level 77 [[Cooking]] and granting 200 experience when successful.
+
+When cooking there is a chance to fail, resulting in [[burnt rainbow crab meat]]. The [[burn rate]] decreases as the player's Cooking level increases, and it will only stop burning at level 98 (96 if the elite [[Kourend & Kebos Diary]] has been completed) when cooking at the [[Hosidius Kitchen]].
+
+==Creation==
+{{Recipe
+|skill1 = Cooking
+|skill1lvl = 77
+|skill1boostable = Yes
+|skill1exp = 200
+|members = Yes
+|ticks = 1
+|ticksnote = Increases to 4 with the use of the Make-X functionality.
+|facilities = Cooking range
+|mat1 = Raw rainbow crab meat
+|output1 = Rainbow crab meat
+}}
+
+===Cooking chance===
+{{DropLogProject|jagex=yes|success=yes}}
+
+{{Skilling success chart|label=Rainbow crab meat cooking chance|showbefore=no
+|label1=Fire|low1=-325|high1=230|req1=77|color1=orange|image1=Firemaking icon.png
+|label2=Range|low2=-325|high2=250|req2=77|color2=saddlebrown|image2=Cooking range icon.png
+|label3=Hosidius +5%|low3=-313|high3=262|req3=77|color3=red|image3=Cooking range icon.png
+|label4=Hosidius +10%|low4=-300|high4=275|req4=77|color4=blue|image4=Cooking range icon.png
+}}
+
+{{Crab trapping}}

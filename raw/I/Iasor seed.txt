@@ -1,0 +1,59 @@
+{{Infobox Item
+|name = Iasor seed
+|image = [[File:Iasor seed 1.png]] [[File:Iasor seed 2.png]] [[File:Iasor seed 3.png]] [[File:Iasor seed 4.png]] [[File:Iasor seed 5.png]]
+|release = [[10 January]] [[2019]]
+|update = The Kebos Lowlands
+|members = Yes
+|quest = No
+|tradeable = No
+|equipable = No
+|stackable = Yes
+|noteable = No
+|options = Drop
+|examine = Plant this in an anima farming patch.
+|value = 1000
+|weight = 0.000
+|id = 22883
+|leagueRegion = Kourend
+}}
+[[File:Iasor seed detail.png|left|150px]]
+'''Iasor seeds''' are a type of [[anima seed]] requiring level 76 Farming to plant. They are obtained exclusively from the [[Hespori]], and can only be planted in the [[anima patch]] within the intermediate tier of the [[Farming Guild]]. Planting an iasor seed gives 100 [[Farming]] [[experience]].
+
+From the moment the seed is planted, the iasor plant will decrease the chance of farming patches becoming [[Disease (Farming)|diseased]] during growth by 80%{{CiteTwitter|author=Mod Ash|url=https://twitter.com/JagexAsh/status/1116719428006236162|date=12 April 2019|archiveurl=https://archive.is/S8rwJ|archivedate=28 May 2020|quote=Attas affects everything except itself and compost bins. Iasor reduces the chance to 20% of what it would otherwise have been, from what I can see in the code. For Kronos info, I'd suggest trying Kieren.}} worldwide. This effect stacks with the effect provided by [[ultracompost]].<ref>{{PlainCiteTwitter|author=Mod Ash|url=https://x.com/JagexAsh/status/1841765407968903625|date=3 October 2024|archiveurl=https://archive.is/ttYmb|archivedate=3 October 2024|quote=They stack, so if you've got both in effect, you're a LOT less likely to get disease.}}</ref> The plant will provide this effect for approximately 3.5 days (8 x 640 mins) before dying. To maximise the duration of the plant's effects, it is recommended to plant it ~10 minutes after the [[Farming tick]] occurs in the following times (UTC):
+*Day 1: 12:00 AM, 10:40 AM, 9:20 PM
+*Day 2: 8:00 AM, 6:40 PM
+*Day 3: 5:20 AM, 4:00 PM
+*Day 4: 2:40 AM, 1:20 PM
+The next growth stage will occur in approximately '''{{#expr:floor((640-floor(({{#time:U}} mod 38400) / 60)) / 60)}} hours and {{#expr:(640-floor(({{#time:U}} mod 38400) / 60)) mod 60}} minutes''' {{Purge|(refresh)|hover=The timer uses the clock from the site cache. Click to refresh it for a more accurate time.}}. When (after refreshing) this timer indicates 10 hours and 40 minutes, this signifies a [[Farming#Growth timing|Farming tick]] just occurred (due to the Farming tick varying between accounts, it is recommended to wait another 15 minutes).
+
+Once the iasor plant reaches its eighth growth stage (~74 hours after planting), it will begin to take on a withered appearance, indicating the plant will die in the next growth stage, though the benefits will remain until death. In order to reap the iasor plant's benefits again, players must clear the anima patch and plant another iasor seed. The plant cannot be resurrected with the [[Resurrect Crops]] spell. Players can remove the plant before the plant dies by using a spade on the anima patch, being prompted ''"are you sure you want to dig up this patch?"''
+
+==Farming information ==
+{{Farming page|Iasor plant}}
+
+==Item sources==
+{{Drop sources|Iasor seed}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 17 January 2019
+|update = Kebos Graphical Changes and Other Fixes
+|change = [[Anima seed]]s no longer give hints about growing them in plant pots when attempting to plant them in non-anima patches, as that is not how they grow.
+}}
+{{Subject changes footer}}
+
+==Gallery==
+<gallery captionalign="center" widths="120">
+Iasor seed 1 detail.png|One iasor seed
+Iasor seed 2 detail.png|Two iasor seeds
+Iasor seed 3 detail.png|Three iasor seeds
+Iasor seed 4 detail.png|Four iasor seeds
+Iasor seed detail.png|Five iasor seeds
+</gallery>
+==Trivia==
+*Iasor seeds are likely named after the Ancient Greek goddess of recuperation, [[wikipedia:Iaso|Iaso]].
+==References==
+{{Reflist}}
+{{Seeds}}
+[[Category:Collection log items]]

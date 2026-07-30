@@ -1,0 +1,47 @@
+{{Mmgtable
+|Activity = Mining [[adamantite ore]]
+|Image = [[File:Adamantite ore detail.png|210px]]
+|Skill = {{SCP|Mining|70+}}
+|Item =
+* [[Dragon pickaxe|Dragon]] or [[Crystal_pickaxe|Crystal pickaxe]]
+* [[Varrock armour 3]] for double ore chance
+* [[Superior mining gloves|Superior]] or [[Expert mining gloves]] for extra ores per rock
+* [[Celestial ring]] for mining boost - additionally, can be charged with [[Star dust]] for chance at double ores
+* [[Celestial signet]], or [[Elven_signet|Elven signet]] if using Crystal Pickaxe
+|Quest = None. Hard Varrock diaries if using Varrock Armour 3.
+|Other = Access to the [[Mining Guild]] (below [[Falador]]) 
+|Experience1 = Mining
+|Experience1num = 95
+|isperkill = y
+|kph = 160
+|kph name = Ore per hour
+|Output1 = Adamantite ore
+|Output2 = Unidentified minerals
+|Output2num = {{#expr:1*(1/30)}}
+|Output2value = {{#vardefineecho:clayorgems|<!--
+-->{{#vardefine:clayprofit|{{GEP|Soft clay|10}}}}<!--
+-->{{#vardefine:gemprofit|{{#expr:{{Average drop value|Bag full of gems|raw=y}} / 20}}}}}}<!--
+-->{{max|{{#var:clayprofit}}|{{#var:gemprofit}}}}
+|Output2note = *        
+|Location = [[Mining Guild]], [[Dwarven Mine]]
+|Category = Skilling
+|SkillCategory = Mining
+|Intensity = Low
+|Members = Yes
+|Details = {{Map|name=Money making guide/Mining adamantite ore (free-to-play)|x=3019|y=3339|caption=The above-ground Mining Guild entrance|align=right|r=4|mtype=square}}
+[[File:Mining Guild interior.png|thumb|250px|Inside the Mining Guild.]]
+P2P players looking to gather [[adamantite ore]] as efficiently as possible should do so within the [[Mining Guild]]. The [[Mining Guild]] features eight adamantite rocks, an invisible +7 boost to mining, a 50% reduced rock respawn timer, and 1/30 chance per adamantite rock to acquire [[Unidentified minerals]], which can be exchanged for [[mining gloves]] and its variants, which are useful for acquiring additional ore, or for clay packs, providing ~6% additional profit. There are also two mining rocks outside the P2P zone.
+
+Optimal rates include utilising the recommended items, especially Varrock Armour 3, the [[Celestial Ring]], and the [[Superior mining gloves|Superior]] / [[Expert mining gloves]]. Higher level players can also utilise the [[Mining Cape]].
+
+At level 80 players should expect to mine between 150-180 ores per hour with the proper equipment. 
+See image for a recommended potential "path" for mining ore. 
+[[File:Adamantite Ore Mining Path (Mining Guild).png|thumb|250px|A potential mining path for Adamantite Ore]]
+==Notes==
+Adamantite ore respawns every two minutes within the P2P portion of the Mining Guild.
+
+====World Hopping====
+At around level 80 mining you may find yourself waiting for adamantite ore to respawn. For optimal rates you should hop worlds when this happens- ideally, hop between two uncrowded worlds. This is more reliable than randomly hopping in a single direction, allowing you to increase your rates while eliminating the risk of hopping to a random world that is already inhabited or mined out. 
+
+}}
+{{Money making}}

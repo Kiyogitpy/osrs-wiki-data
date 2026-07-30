@@ -1,0 +1,90 @@
+{{Mmgtable
+|Activity = Catching [[infernal eel]]s
+|Image = [[File:Infernal eel detail.png|100px]]
+|Skill = {{SCP|Fishing|80}} (99 recommended) <br/> {{SCP|Herblore|25}} (For oily fishing rod)
+|Item =
+* {{plink|Oily fishing rod}}
+* {{plink|Fishing bait}}
+* {{plink|Hammer}}
+* {{plink|Ice gloves}}
+* Recommended:
+* {{plink|Lightbearer}} for more often temporary fishing boost
+* {{plink|Dragon harpoon}} for temporary fishing boost
+* {{plinkp|Rada's blessing 4}} [[Rada's blessing]] for increased yield
+* {{plinkp|Angler hat}}[[Angler's outfit]] for increased experience
+|Quest = None
+|Other =
+* Completed [[TzHaar Fight Cave]]
+* Completion of [[Karamja Diary#Easy|easy Karamja Diary]] tasks (strongly recommended)
+* Access to oily fishing rod requires either [[Priest in Peril]] or partial completion of [[Heroes' Quest]].
+|Intensity = Low
+|Experience1 = Fishing
+|Experience1num = 95
+|isperkill = y
+|kph = {{#vardefineecho:catches|287}}
+|kph name = Eels per hour
+|Input1 = Fishing bait
+|Input1num = 1
+|Output1 = Onyx bolt tips
+|Output1num = 2/35
+|Output2 = Lava scale shard
+|Output2num = (1+5)/2 * 4/35 <!-- avg qty * rarity -->
+|Output3 = {{#vardefineecho:best|{{#switch:
+{{Max
+|{{#expr:{{GEP|Toktz-xil-ak}} / 52000}}
+|{{#expr:{{GEP|Toktz-xil-ek}} / 32500}}
+|{{#expr:{{GEP|Tzhaar-ket-om}} / 65001}}
+|{{#expr:{{GEP|Toktz-mej-tal}} / 45500}}
+|{{#expr:{{GEP|Tzhaar-ket-em}} / 39000}}
+|{{#expr:{{GEP|Obsidian cape}} / 78000}}
+|{{#expr:{{GEP|Toktz-ket-xil}} / 58500}}
+|{{#expr:{{GEP|Obsidian helmet}} / 73216}}
+|{{#expr:{{GEP|Obsidian platebody}} / 109200}}
+|{{#expr:{{GEP|Obsidian platelegs}} / 87100}}
+|{{#expr:{{GEP|Uncut onyx}} / 260000}}
+}}
+|{{#expr:{{GEP|Toktz-xil-ak}} / 52000}} = Toktz-xil-ak
+|{{#expr:{{GEP|Toktz-xil-ek}} / 32500}} = Toktz-xil-ek
+|{{#expr:{{GEP|Tzhaar-ket-om}} / 65001}} = Tzhaar-ket-om
+|{{#expr:{{GEP|Toktz-mej-tal}} / 45500}} = Toktz-mej-tal
+|{{#expr:{{GEP|Tzhaar-ket-em}} / 39000}} = Tzhaar-ket-em
+|{{#expr:{{GEP|Obsidian cape}} / 78000}} = Obsidian cape
+|{{#expr:{{GEP|Toktz-ket-xil}} / 58500}} = Toktz-ket-xil
+|{{#expr:{{GEP|Obsidian helmet}} / 73216}} = Obsidian helmet
+|{{#expr:{{GEP|Obsidian platebody}} / 109200}} = Obsidian platebody
+|{{#expr:{{GEP|Obsidian platelegs}} / 87100}} = Obsidian platelegs
+|{{#expr:{{GEP|Uncut onyx}} / 260000}} = Uncut onyx
+}}}}<!-- rarity * average qty / item cost-->
+|Output3num = {{#expr:(29/35)*17/{{#switch:{{#var:best}}
+|Toktz-xil-ak = 52000
+|Toktz-xil-ek = 32500
+|Tzhaar-ket-om = 65001
+|Toktz-mej-tal = 45500
+|Tzhaar-ket-em = 39000
+|Obsidian cape = 78000
+|Toktz-ket-xil = 58500
+|Obsidian helmet = 73216
+|Obsidian platebody = 109200
+|Obsidian platelegs = 87100
+|Uncut onyx = 260000
+}}
+}}
+|Output3note = from [[Tokkul]]
+|Location = [[Mor Ul Rek]] south-east corner
+|Category = Skilling
+|SkillCategory = Fishing
+|Members = Yes
+|Details = 
+'''These calculations assume around {{#var:catches}} catches an hour. At maximum efficiency and concentration, players are able to catch and process up to 375 eels per hour.'''
+
+These calculations are based on having level 99 [[Fishing]] and maintaining a moderate amount of efficiency. Assuming the same intensity, a player with level 90 Fishing could expect to catch around 270 eels an hour. Additionally, players could wield their highest available [[Rada's blessing 4]] for up to 8% chance of catching two eels at once. Lastly, access to [[Karamja gloves 1]] is assumed for the significant [[Tokkul]] discount (and therefore a higher conversion rate of Tokkul to GP).
+
+The primary source of profit from [[infernal eel]]s comes from [[onyx bolt tips]]; although [[Lava scale shard]]s and [[Tokkul]] are still a sizable amount of profit. The strategy for fishing is simple; whenever the inventory fills, the player smashes the eels with a hammer until the inventory is empty, then continues to fish infernal eels.
+
+There is no delay in smashing eels so one can spam click to use a hammer on the last eel in the inventory. However, players can simply wait after smashing one eel, as the character will automatically smash the remainder; though it will be at a highly reduced rate. In either case, due to the time it takes for a full inventory of infernal eels to smash, this is considered a very low-attention profit method.
+
+It is also worth mentioning additional profit may be acquired by completion of [[Clue bottle]]s. Players can expect extended periods of time catching infernal eels without banking. As such, most trips will net several Clue Bottles. This, of course, increases profit margins considerably and provides enough breaks from active playing.
+
+As a last reminder, it may be noted, that the GP/Tokkul conversion rate varies depending on the time of purchase. Conversely, [[uncut onyx]], maintains a very steady price; it may therefore not be the best GP/Tokkul conversion at a certain time. When spending Tokkul, it is advisable to check alternative items on [[Tokkul#Spending Tokkul|this page]].
+}}
+{{Money making}}

@@ -1,0 +1,180 @@
+This page lists out all [[weapons]] that can be set to automatically cast spells, whether from a [[spellbook]] (in the case of [[Weapons/Categories#Staff|staves]] and [[bladed staves]]) or using their own built-in spell (in the case of [[powered staves]] and [[salamanders]]). 
+
+==Weapons with autocasting==
+
+The following weapon types provide the option to [[autocast]] various combat spells from specific [[spellbook]]s in addition to several [[melee]] attack styles.
+
+===Staves===
+{{CombatStyles|Staff}}
+{{CombatStylesDisplay|Staff}}
+
+===Bladed staves===
+{{CombatStyles|Bladed Staff}}
+{{CombatStylesDisplay|Bladed Staff}}
+
+==Weapons with built-in spells==
+
+The following weapons require ammunition and will not allow the player to attack otherwise.
+
+===Powered staves===
+These weapons only offer magic-based attacks
+{{CombatStyles|Powered Staff}}
+{{CombatStylesDisplay|Powered Staff}}
+
+===Salamanders===
+In addition to a magic-based attack, salamanders can be set to deal [[Attack_types#Ranged_types|standard ranged]] and [[Attack_types#Melee_types|slash melee]] attacks using the same ammunition. 
+{{CombatStyles|Salamander}}
+{{CombatStylesDisplay|Salamander}}
+
+==Best Magic attack bonus==
+
+{| class="mw-collapsible wikitable align-center-2" style="width: 100%;"<!--
+-->{{#vardefine:int|0}}{{#vardefine:1hweap|0}}{{#vardefine:2hweap|0}}{{#vardefine:shield|0}}{{#vardefine:1htotal|0}}{{#vardefine:2htotal|0}}
+|-
+! width=0% |Slot
+! width=0% |Image
+! width=10% |Item
+! width=0% |Magic<br/>bonus
+! width=100% |Notes
+|-
+|{{plinkp|Worn Equipment#Head slot|pic=Head slot}}
+|{{plinkt|Ancestral hat}}
+| {{+=|int|+8|echo=2}}
+|Requires {{SCP|Magic|75}} and {{SCP|Defence|65}} to wear, and gives +3% Magic damage. The [[3rd age mage hat]] provides the same accuracy bonus and only requires {{SCP|Magic|65}} and {{SCP|Defence|30}} to wear, but has no [[Melee]] [[Defence]] or [[Magic]] damage bonuses.
+|-
+|{{plinkp|Worn Equipment#Neck slot|pic=Neck slot}}
+|{{plinkt|3rd age amulet}}
+| {{+=|int|+15|echo=2}}
+|Requires {{SCP|Magic|65}} and {{SCP|Defence|30}} to wear. An [[Occult necklace]] may be preferred due to its 5% Magic damage bonus and lower cost, at the cost of 3 Magic Attack.
+|-
+|{{plinkp|Worn Equipment#Body slot|pic=Body slot}}
+|{{plinkt|Ancestral robe top}}
+| {{+=|int|+35|echo=2}}
+|Requires {{SCP|Magic|75}} and {{SCP|Defence|65}} to wear, and gives +3% Magic damage.
+|-
+|{{plinkp|Worn Equipment#Legs slot|pic=Legs slot}}
+|{{plinkt|Ancestral robe bottom}}
+| {{+=|int|+26|echo=2}}
+|Requires {{SCP|Magic|75}} and {{SCP|Defence|65}} to wear, and gives +3% Magic damage.
+|-
+|{{plinkp|Worn Equipment#Boots slot|pic=Boots slot}}
+|{{plinkt|Avernic treads (max)}}
+| {{+=|int|+8|echo=2}}
+|Requires {{SCP|Magic|75}} and {{SCP|Defence|75}} to wear.
+|-
+|{{plinkp|Worn Equipment#Cape slot|pic=Cape slot}}
+|{{plinkt|God capes#Imbuing|txt=Imbued god cape|pic=Imbued saradomin cape}}
+| {{+=|int|+15|echo=2}}
+|Requires {{SCP|Magic|75}} and completion of [[Mage Arena II]] [[miniquest]] to be worn, and gives +2% Magic damage.
+|-
+|{{plinkp|Worn Equipment#Shield slot|pic=Shield slot}}
+|{{plinkt|Elidinis' ward (f)}}
+| {{#vardefineecho:shield|+25}}
+|Requires {{SCP|Magic|80}}, {{SCP|Defence|80}}, and {{SCP|Prayer|80}} to be worn.
+|-
+|{{plinkp|Worn Equipment#Hands slot|pic=Hands slot}}
+|{{plinkt|Confliction gauntlets}}
+| {{+=|int|+20|echo=2}}
+|Requires {{SCP|Hitpoints|90}} to wear, and gives +7% Magic damage.
+|-
+|{{plinkp|Worn Equipment#Ring slot|pic=Ring slot}}
+|{{plinkt|Magus ring}}
+| {{+=|int|+15|echo=2}}
+|Requires partial completion of [[Desert Treasure II - The Fallen Empire]] to wear, and gives +2% Magic damage.
+|-
+|{{plinkp|Worn Equipment#Weapon slot|pic=Weapon slot}}
+|{{plinkt|Purging staff}}
+| {{#vardefineecho:1hweap|+37}}
+|Requires {{SCP|Magic|77}} and {{SCP|Attack|50}} to wield, and gives +10% Magic damage. Doubles demonbane bonuses of [[Demonbane spells]].
+|-
+|{{plinkp|Worn Equipment#Two-handed items|pic=2h slot}}
+|{{plinkt|Tumeken's shadow}}
+| {{#vardefineecho:2hweap|+35}}
+|Requires {{SCP|Magic|85}} to wield, and has a passive effect that triples the magic accuracy bonuses when using its built-in spell. 
+|-
+! colspan="3" |TOTAL<!--
+-->{{+=|1htotal|{{#var:int}}+{{#var:1hweap}}+{{#var:shield}}}}{{+=|2htotal|({{#var:int}}+{{#var:2hweap}})*3}}
+| style="text-align:left;" | '''+{{max|{{#var:1htotal}}|{{#var:2htotal}}}}'''
+| style="text-align:left;" | +{{min|{{#var:1htotal}}|{{#var:2htotal}}}} if using a [[Purging staff]] and [[Elidinis' ward (f)]]. This is the highest possible accuracy bonus as of the release of [[The Final Dawn]] when casting any spell other than the built-in spell of [[Tumeken's shadow]]. 
+|}
+
+==Best Magic defence bonus==
+
+{| class="mw-collapsible wikitable align-center-2" style="width: 100%;"<!--
+-->{{#vardefine:int|0}}{{#vardefine:1hweap|0}}{{#vardefine:2hweap|0}}{{#vardefine:shield|0}}{{#vardefine:1htotal|0}}{{#vardefine:2htotal|0}}
+|-
+! width=0% |Slot
+! width=0% |Image
+! width=10% |Item
+! width=0% |Magic<br/>bonus
+! width=100% |Notes
+|-
+|{{plinkp|Worn Equipment#Head slot|pic=Head slot}}
+|{{plinkt|Masori mask (f)}}
+| {{+=|int|+12|echo=2}}
+|Requires {{SCP|Defence|80}} and {{SCP|Ranged}} to wear.
+|-
+|{{plinkp|Worn Equipment#Neck slot|pic=Neck slot}}
+|{{plinkt|Amulet of fury}}
+| {{+=|int|+15|echo=2}}
+|
+|-
+|{{plinkp|Worn Equipment#Body slot|pic=Body slot}}
+|{{plinkt|Masori body (f)}}
+| {{+=|int|+74|echo=2}}
+|Requires {{SCP|Defence|80}} and {{SCP|Ranged}} to wear.
+|-
+|{{plinkp|Worn Equipment#Legs slot|pic=Legs slot}}
+|{{plinkt|Masori chaps (f)}}
+| {{+=|int|+46|echo=2}}
+|Requires {{SCP|Defence|80}} and {{SCP|Ranged}} to wear.
+|-
+|{{plinkp|Worn Equipment#Boots slot|pic=Boots slot}}
+|{{plinkt|Avernic treads (max)}}
+| {{+=|int|+11|echo=2}}
+|Requires {{SCP|Magic|75}} and {{SCP|Defence|75}} to wear.
+|-
+|{{plinkp|Worn Equipment#Cape slot|pic=Cape slot}}
+|{{plinkt|God capes#Imbuing|txt=Imbued god cape|pic=Imbued saradomin cape}}
+| {{+=|int|+15|echo=2}}
+|Requires {{SCP|Magic|75}} and completion of [[Mage Arena II]] [[miniquest]] to be worn.
+|-
+|{{plinkp|Worn Equipment#Shield slot|pic=Shield slot}}
+|{{plinkt|Spectral spirit shield}}
+| {{#vardefineecho:shield|+30}}
+|Requires {{SCP|Magic|65}}, {{SCP|Defence|75}}, and {{SCP|Prayer|70}}.
+|-
+|{{plinkp|Worn Equipment#Hands slot|pic=Hands slot}}
+|{{plinkt|3rd age vambraces}}
+| {{+=|int|+9|echo=2}}
+|Requires {{SCP|Ranged|65}} and {{SCP|Defence|45}} to wear.
+|-
+|{{plinkp|Worn Equipment#Ring slot|pic=Ring slot}}
+|{{plinkt|Ring of suffering (i)}}
+| {{+=|int|+20|echo=2}}
+|The [[ring of suffering]] initially gives +10 [[Defence bonus]]. However, players can imbue their ring via [[Soul Wars]] or the [[Nightmare Zone]] to double the ring's bonuses to +20. Requires {{SCP|Hitpoints|75}} to wear.
+|-
+|{{plinkp|Worn Equipment#Weapon slot|pic=Weapon slot}}
+|{{plinkt|Purging staff}}
+| {{#vardefineecho:1hweap|+25}}
+|Requires {{SCP|Magic|77}} and {{SCP|Attack|50}} to wield.
+|-
+! colspan="3" |TOTAL<!--
+-->{{+=|1htotal|{{#var:int}}+{{#var:1hweap}}+{{#var:shield}}}}{{+=|2htotal|{{#var:int}}+{{#var:2hweap}}}}
+| style="text-align:left;" | '''+{{max|{{#var:1htotal}}|{{#var:2htotal}}}}'''
+|
+|}
+
+==Magic weapons comparison==
+This table contains some of the most popular magic weapons, along with a summary of their stats, price, and other notable features (such as which spells they are able to autocast).
+{{Magic weapons comparison}}
+
+==See also==
+*[[Stab weapons]]
+*[[Slash weapons]]
+*[[Crush weapons]]
+*[[Ranged weapons]]
+
+{{Weapon}}
+{{Magic weapons}}
+[[Category:Weapon types]]

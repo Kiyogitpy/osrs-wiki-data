@@ -1,0 +1,87 @@
+{{External|rs=Silvthril rod}}
+{{Infobox Item
+|version1 = Unenchanted
+|version2 = Enchanted
+|name = Silvthrill rod
+|image1 = [[File:Silvthrill rod.png]]
+|image2 = [[File:Silvthrill rod (e).png]]
+|release = [[22 March]] [[2006]]
+|update = In Aid of the Myreque
+|members = Yes
+|quest = [[In Aid of the Myreque]]
+|tradeable = No
+|equipable = No
+|stackable = No
+|noteable = No
+|options = Inspect, Drop
+|examine1 = A silvery rod of mithril and silver with a sapphire on the top.
+|examine2 = An enchanted rod of mithril and silver with a sapphire on the top.
+|value = 1
+|weight = 0.001
+|id1 = 7637
+|id2 = 7638
+}}
+{{Synced switch
+|version1 = [[File:Silvthrill rod detail.png|left|120px]]
+|version2 = [[File:Silvthrill rod (e) detail.png|left|120px]]
+}}
+A '''silvthrill rod''' is an item made by using a [[silver bar]], [[mithril bar]], and a [[sapphire]] on a [[furnace]] with a [[rod mould]] in the inventory. It is then enchanted with [[Lvl-1 Enchant]], and dipped it into the [[River Salve]], with a [[rope]], via the well underneath [[Paterdomus]] and it will become a [[Rod of ivandis|rod of Ivandis]]. 
+
+An [[Enchant sapphire or opal]] tablet '''cannot''' be used to enchant the rod; the [[Standard spellbook]] spell must be cast by the player.
+[[File:Enchanting silvthrill rod.gif|frame|left|A player enchants the rod.]]
+As a rod of Ivandis, the weapon has 10 charges in the form of a [[Special attacks|special attack]] used to freeze [[vampyres]], allowing you to use a [[Guthix balance]] potion on them. If a Guthix balance potion is used, the vampyre will either be destroyed, become angry (stronger, but vulnerable to all attacks) or they will be returned to human form.
+
+It is used during the [[In Aid of the Myreque]] quest.
+==Creation==
+<tabber>
+Unenchanted=
+{{Recipe
+|skill1 = Crafting
+|skill1lvl = 25
+|skill1boostable = Yes
+|skill1exp = 55
+|notes = {{SCP|Quest}} Partial completion of [[In Aid of the Myreque]]
+|members = Yes
+|ticks = 
+|tools = Rod mould
+|facilities = Furnace
+|mat1 = Silver bar
+|mat2 = Mithril bar
+|mat3 = Sapphire
+|output1 = Silvthrill rod
+|output1cost = No
+}}
+|-|
+Enchanted=
+{{Recipe
+|skill1 = Magic
+|skill1lvl = 7
+|skill1boostable = Yes
+|skill1exp = 17.5
+|notes = {{SCP|Quest}} Partial completion of [[In Aid of the Myreque]]
+|members = Yes
+|ticks = 1
+|ticksnote = Manual casting is 3 ticks, auto-casting is 7 ticks
+|mat1 = Silvthrill rod
+|mat1cost = No
+|mat2 = Cosmic rune
+|mat3 = Water rune
+|output1 = Silvthrill rod (e)
+|output1cost = No
+}}
+</tabber>
+
+==Products==
+{{Uses material list|Silvthrill rod (e)}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 4 June 2020
+|update = Darkmeyer
+|change = The "Look-at" option was renamed to "Inspect".
+}}
+{{Subject changes footer}}
+
+{{Silver}}
+{{In Aid of the Myreque}}

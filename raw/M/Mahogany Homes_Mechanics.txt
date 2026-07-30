@@ -1,0 +1,438 @@
+This page details the underlying mechanics of the [[Mahogany Homes]] minigame.
+
+==Hotspot layouts==
+When the player is assigned a contract in Mahogany Homes, they will be tasked with repairing or replacing a selection of furniture in an [[NPC]]'s home. The player is not assigned furniture at random within a home. Rather, the player is randomly assigned one of a few pre-determined "layouts" to fix for each NPC. There generally exists 3 possible layouts per NPC, and each NPC has different possible layouts per difficulty tier, with the following exceptions:
+
+* The Beginner and Novice tiers share the same exact layouts, except that one layout in the Beginner tier was taken from [[Norman]] (leaving him with 2 layouts) and given to [[Tau]] (leaving him with 4 layouts).
+* [[Bob (Mahogany Homes)|Bob]] and [[Jeff (Mahogany Homes)|Jeff]] only have 2 layouts each in the Expert tier.
+* [[Sarah (Mahogany Homes)|Sarah]] only has 2 possible layouts, and has the same layouts for each difficulty tier.
+
+Your assigned layout for a given contract is tracked with [[Varbit|varbits]] 10554-10561 in the game client. Each varbit corresponds to one furniture item within an NPC's home, and not all varbits are used for all NPCs. These varbits can have the following values:
+
+''Note: Need a dev to verify the information in this table''
+
+{| class="wikitable"
+! Value !! Meaning
+|-
+| '''3''' || The furniture needs to be removed
+|-
+| '''2''' || The furniture has been removed and needs to be built (the "hotspot" is visible)
+|-
+| '''1''' || The furniture needs to be repaired (like clocks, sinks - these are marked with "Repair" in the table below)
+|-
+| '''0''' || Completed, or did not need repairs
+|-
+|}
+
+Expand the following tables to see all possible hotspot layouts and esimated costs for each difficulty tier. In cases where there are multiple hotspots for the same item in the same house an indicator has been added for (N)orth, (S)outh, (E)ast, (W)est, (U)pstairs, or (D)ownstairs.
+
+===Beginner===
+The average cost for a Beginner contract is 10.06 {{ilink|Plank|pic=Plank|txt=Planks}} and 0.40 {{ilink|Steel bar|pic=Steel bar|txt=Steel bars}}, or {{Coins| {{#expr:( 10.09 * {{GEP|Plank}} + 0.40 * {{GEP|Steel bar}} )}} }}.
+
+The average reward for a Beginner contract is {{SCP|Construction|879.3xp}}. With a full [[Carpenter's outfit]], the average reward increases to {{SCP|Construction|888.8xp}}.
+
+{| class="wikitable"
+! Region !! Homeowner !! colspan="2" | [[RuneScape:Varbit/10554|(10554)]] !! colspan="2" | [[RuneScape:Varbit/10555|(10555)]] !! colspan="2" | [[RuneScape:Varbit/10556|(10556)]] !! colspan="2" | [[RuneScape:Varbit/10557|(10557)]] !! colspan="2" | [[RuneScape:Varbit/10558|(10558)]] !! colspan="2" | [[RuneScape:Varbit/10559|(10559)]] !! colspan="2" | [[RuneScape:Varbit/10560|(10560)]] !! colspan="2" | [[RuneScape:Varbit/10561|(10561)]] !! Planks !! Bars !! XP
+|-
+| [[Ardougne]] || [[Jess]] || Drawers (W) || <sup>2</sup>{{plinkp|Plank}} || Drawers (E) || <sup>2</sup>{{plinkp|Plank}} || Cabinet (W) || <sup>2</sup>{{plinkp|Plank}} || Cabinet (E) || <sup>2</sup>{{plinkp|Plank}} ||  ||  ||  ||  || Grandfather clock || <sup>1</sup>{{plinkp|Plank}}<br/><sup>Repair</sup> || Bathtub || <sup>1</sup>{{plinkp|Steel bar}}<br/><sup>&nbsp;Repair&nbsp;</sup> || 9 || 1 || 927.5
+|-
+| [[Ardougne]] || [[Jess]] ||  ||  ||  ||  || Cabinet (W) || <sup>2</sup>{{plinkp|Plank}} || Cabinet (E) || <sup>2</sup>{{plinkp|Plank}} || Bed || <sup>3</sup>{{plinkp|Plank}} || Table || <sup>3</sup>{{plinkp|Plank}} || Grandfather clock || <sup>1</sup>{{plinkp|Plank}}<br/><sup>Repair</sup> ||  ||  || 11 || 0 || 852.5
+|-
+| [[Ardougne]] || [[Jess]] || Drawers (W) || <sup>2</sup>{{plinkp|Plank}} || Drawers (E) || <sup>2</sup>{{plinkp|Plank}} ||  ||  ||  ||  || Bed || <sup>3</sup>{{plinkp|Plank}} || Table || <sup>3</sup>{{plinkp|Plank}} || Grandfather clock || <sup>1</sup>{{plinkp|Plank}}<br/><sup>Repair</sup> ||  ||  || 11 || 0 || 852.5
+|-
+! colspan="15" style="text-align:right;" | Estimated cost: !! colspan="3" | 9 - 11 planks !! colspan="3" | 0 - 1 bars (33%)
+|-
+| [[Ardougne]] || [[Noella]] || Dresser || <sup>2</sup>{{plinkp|Plank}} || Cupboard || <sup>2</sup>{{plinkp|Plank}} || Hat stand || <sup>1</sup>{{plinkp|Plank}}<br/><sup>Repair</sup> ||  ||  || Drawers || <sup>2</sup>{{plinkp|Plank}} || Table (W) || <sup>3</sup>{{plinkp|Plank}} ||  ||  || Grandfather clock || <sup>1</sup>{{plinkp|Plank}}<br/><sup>Repair</sup> || 11 || 0 || 957.5
+|-
+| [[Ardougne]] || [[Noella]] || Dresser || <sup>2</sup>{{plinkp|Plank}} || Cupboard || <sup>2</sup>{{plinkp|Plank}} ||  ||  || Mirror || <sup>1</sup>{{plinkp|Plank}}<br/><sup>Repair</sup> ||  ||  || Table (W) || <sup>3</sup>{{plinkp|Plank}} || Table (E) || <sup>3</sup>{{plinkp|Plank}} || Grandfather clock || <sup>1</sup>{{plinkp|Plank}}<br/><sup>Repair</sup> || 12 || 0 || 980
+|-
+| [[Ardougne]] || [[Noella]] ||  ||  ||  ||  || Hat stand || <sup>1</sup>{{plinkp|Plank}}<br/><sup>Repair</sup> || Mirror || <sup>1</sup>{{plinkp|Plank}}<br/><sup>Repair</sup> || Drawers || <sup>2</sup>{{plinkp|Plank}} || Table (W) || <sup>3</sup>{{plinkp|Plank}} || Table (E) || <sup>3</sup>{{plinkp|Plank}} || Grandfather clock || <sup>1</sup>{{plinkp|Plank}}<br/><sup>Repair</sup> || 11 || 0 || 1062.5
+|-
+! colspan="15" style="text-align:right;" | Estimated cost: !! colspan="3" | 11 - 12 planks !! colspan="3" |
+|-
+| [[Ardougne]] || [[Ross]] || Range || <sup>1</sup>{{plinkp|Steel bar}}<br/><sup>&nbsp;Repair&nbsp;</sup> || Drawers (N) || <sup>2</sup>{{plinkp|Plank}} || Drawers (S) || <sup>2</sup>{{plinkp|Plank}} || Double bed || <sup>3</sup>{{plinkp|Plank}} || Hat stand || <sup>1</sup>{{plinkp|Plank}}<br/><sup>Repair</sup> ||  ||  ||  ||  ||  ||  || 8 || 1 || 905
+|-
+| [[Ardougne]] || [[Ross]] ||  ||  || Drawers (N) || <sup>2</sup>{{plinkp|Plank}} || Drawers (S) || <sup>2</sup>{{plinkp|Plank}} || Double bed || <sup>3</sup>{{plinkp|Plank}} || Hat stand || <sup>1</sup>{{plinkp|Plank}}<br/><sup>Repair</sup> || Bed || <sup>2</sup>{{plinkp|Plank}} || Mirror || <sup>1</sup>{{plinkp|Plank}}<br/><sup>Repair</sup> ||  ||  || 11 || 0 || 957.5
+|-
+| [[Ardougne]] || [[Ross]] ||  ||  || Drawers (N) || <sup>2</sup>{{plinkp|Plank}} || Drawers (S) || <sup>2</sup>{{plinkp|Plank}} ||  ||  || Hat stand || <sup>1</sup>{{plinkp|Plank}}<br/><sup>Repair</sup> || Bed || <sup>2</sup>{{plinkp|Plank}} || Mirror || <sup>1</sup>{{plinkp|Plank}}<br/><sup>Repair</sup> ||  ||  || 8 || 0 || 890
+|-
+! colspan="15" style="text-align:right;" | Estimated cost: !! colspan="3" | 8 - 11 planks !! colspan="3" | 0 - 1 bars (33%)
+|-
+| [[Falador]] || [[Larry (Mahogany Homes)|Larry]] ||  ||  || Drawers (N) || <sup>2</sup>{{plinkp|Plank}} || Drawers (S) || <sup>2</sup>{{plinkp|Plank}} || Table (D) || <sup>3</sup>{{plinkp|Plank}} || Hat stand || <sup>1</sup>{{plinkp|Plank}}<br/><sup>Repair</sup> || Table (U) || <sup>3</sup>{{plinkp|Plank}} ||  ||  ||  ||  || 11 || 0 || 852.5
+|-
+| [[Falador]] || [[Larry (Mahogany Homes)|Larry]] || Range || <sup>1</sup>{{plinkp|Steel bar}}<br/><sup>&nbsp;Repair&nbsp;</sup> || Drawers (N) || <sup>2</sup>{{plinkp|Plank}} || Drawers (S) || <sup>2</sup>{{plinkp|Plank}} || Table (D) || <sup>3</sup>{{plinkp|Plank}} || Hat stand || <sup>1</sup>{{plinkp|Plank}}<br/><sup>Repair</sup> ||  ||  ||  ||  ||  ||  || 8 || 1 || 905
+|-
+| [[Falador]] || [[Larry (Mahogany Homes)|Larry]] ||  ||  || Drawers (N) || <sup>2</sup>{{plinkp|Plank}} || Drawers (S) || <sup>2</sup>{{plinkp|Plank}} || Table (D) || <sup>3</sup>{{plinkp|Plank}} || Hat stand || <sup>1</sup>{{plinkp|Plank}}<br/><sup>Repair</sup> || Table (U) || <sup>3</sup>{{plinkp|Plank}} || Grandfather clock || <sup>1</sup>{{plinkp|Plank}}<br/><sup>Repair</sup> ||  ||  || 12 || 0 || 980
+|-
+! colspan="15" style="text-align:right;" | Estimated cost: !! colspan="3" | 8 - 12 planks !! colspan="3" | 0 - 1 bars (33%)
+|-
+| [[Falador]] || [[Norman]] ||  ||  || Grandfather clock || <sup>1</sup>{{plinkp|Plank}}<br/><sup>Repair</sup> || Table || <sup>3</sup>{{plinkp|Plank}} || Double bed || <sup>2</sup>{{plinkp|Plank}} || Bookshelf || <sup>2</sup>{{plinkp|Plank}} || Drawers || <sup>3</sup>{{plinkp|Plank}} ||  ||  ||  ||  || 11 || 0 || 852.5
+|-
+| [[Falador]] || [[Norman]] || Range || <sup>1</sup>{{plinkp|Steel bar}}<br/><sup>&nbsp;Repair&nbsp;</sup> || Grandfather clock || <sup>1</sup>{{plinkp|Plank}}<br/><sup>Repair</sup> || Table || <sup>3</sup>{{plinkp|Plank}} || Double bed || <sup>2</sup>{{plinkp|Plank}} ||  ||  || Drawers || <sup>3</sup>{{plinkp|Plank}} || Small table || <sup>2</sup>{{plinkp|Plank}} ||  ||  || 11 || 1 || 972.5
+|-
+! colspan="15" style="text-align:right;" | Estimated cost: !! colspan="3" | 11 planks !! colspan="3" | 0 - 1 bars (50%)
+|-
+| [[Falador]] || [[Tau]] || Sink || <sup>1</sup>{{plinkp|Steel bar}}<br/><sup>&nbsp;Repair&nbsp;</sup> ||  ||  || Table (N) || <sup>3</sup>{{plinkp|Plank}} || Cupboard || <sup>2</sup>{{plinkp|Plank}} || Shelves (W) || <sup>2</sup>{{plinkp|Plank}} || Shelves (E) || <sup>2</sup>{{plinkp|Plank}}|| ||  ||  ||  || 9 || 1 || 822.5
+|-
+| [[Falador]] || [[Tau]] || Sink || <sup>1</sup>{{plinkp|Steel bar}}<br/><sup>&nbsp;Repair&nbsp;</sup> || Table (S) || <sup>3</sup>{{plinkp|Plank}} ||  ||  || Cupboard || <sup>2</sup>{{plinkp|Plank}} || Shelves (W) || <sup>2</sup>{{plinkp|Plank}} || Shelves (E) || <sup>2</sup>{{plinkp|Plank}} || Hat stand || <sup>1</sup>{{plinkp|Plank}}<br/><sup>Repair</sup> ||  ||  || 10 || 1 || 950
+|-
+| [[Falador]] || [[Tau]] || Sink || <sup>1</sup>{{plinkp|Steel bar}}<br/><sup>&nbsp;Repair&nbsp;</sup> || Table (S) || <sup>3</sup>{{plinkp|Plank}} ||  ||  || Cupboard || <sup>2</sup>{{plinkp|Plank}} || Shelves (W) || <sup>2</sup>{{plinkp|Plank}} ||  ||  || Hat stand || <sup>1</sup>{{plinkp|Plank}}<br/><sup>Repair</sup> ||  ||  || 8 || 1 || 905
+|-
+| [[Falador]] || [[Tau]] ||  ||  || Table (S) || <sup>3</sup>{{plinkp|Plank}} || Table (N) || <sup>3</sup>{{plinkp|Plank}} || Cupboard || <sup>2</sup>{{plinkp|Plank}} || Shelves (W) || <sup>2</sup>{{plinkp|Plank}} || Shelves (E) || <sup>2</sup>{{plinkp|Plank}} ||  ||  ||  ||  || 12 || 0 || 770
+|-
+! colspan="15" style="text-align:right;" | Estimated cost: !! colspan="3" | 8 - 12 planks !! colspan="3" | 0 - 1 bars (75%)
+|-
+| [[Hosidius]] || [[Barbara]] || Grandfather clock || <sup>1</sup>{{plinkp|Steel bar}}<br/><sup>&nbsp;Repair&nbsp;</sup> ||  ||  || Table || <sup>2</sup>{{plinkp|Plank}} || Drawers || <sup>3</sup>{{plinkp|Plank}} || Bed || <sup>2</sup>{{plinkp|Plank}} ||  ||  ||  ||  ||  ||  || 7 || 1 || 777.5
+|-
+| [[Hosidius]] || [[Barbara]] || Grandfather clock || <sup>1</sup>{{plinkp|Steel bar}}<br/><sup>&nbsp;Repair&nbsp;</sup> || Range || <sup>1</sup>{{plinkp|Plank}}<br/><sup>Repair</sup> ||  ||  ||  ||  ||  ||  || Chair (N) || <sup>1</sup>{{plinkp|Plank}} || Chair (S) || <sup>1</sup>{{plinkp|Plank}} ||  ||  || 3 || 1 || 792.5
+|-
+| [[Hosidius]] || [[Barbara]] ||  ||  || Range || <sup>1</sup>{{plinkp|Plank}}<br/><sup>Repair</sup> || Table || <sup>2</sup>{{plinkp|Plank}} || Drawers || <sup>3</sup>{{plinkp|Plank}} || Bed || <sup>2</sup>{{plinkp|Plank}} ||  ||  ||  ||  ||  ||  || 8 || 0 || 785
+|-
+! colspan="15" style="text-align:right;" | Estimated cost: !! colspan="3" | 3 - 8 planks !! colspan="3" | 0 - 1 bars (67%)
+|-
+| [[Hosidius]] || [[Leela (Mahogany Homes)|Leela]] ||  ||  ||  ||  ||  ||  || Double bed || <sup>3</sup>{{plinkp|Plank}} || Table (U) || <sup>3</sup>{{plinkp|Plank}} || Mirror || <sup>1</sup>{{plinkp|Plank}}<br/><sup>Repair</sup> || Cupboard || <sup>2</sup>{{plinkp|Plank}} ||  ||  || 9 || 0 || 807.5
+|-
+| [[Hosidius]] || [[Leela (Mahogany Homes)|Leela]] || Small table (N) || <sup>2</sup>{{plinkp|Plank}} || Small table (S) || <sup>2</sup>{{plinkp|Plank}} || Sink || <sup>1</sup>{{plinkp|Steel bar}}<br/><sup>&nbsp;Repair&nbsp;</sup> || Double bed || <sup>3</sup>{{plinkp|Plank}} ||  ||  || Mirror || <sup>1</sup>{{plinkp|Plank}}<br/><sup>Repair</sup> ||  ||  ||  ||  || 8 || 1 || 905
+|-
+| [[Hosidius]] || [[Leela (Mahogany Homes)|Leela]] ||  ||  ||  ||  || Sink || <sup>1</sup>{{plinkp|Steel bar}}<br/><sup>&nbsp;Repair&nbsp;</sup> || Double bed || <sup>3</sup>{{plinkp|Plank}} || Table (U) || <sup>3</sup>{{plinkp|Plank}} || Mirror || <sup>1</sup>{{plinkp|Plank}}<br/><sup>Repair</sup> || Cupboard || <sup>2</sup>{{plinkp|Plank}} ||  ||  || 9 || 1 || 927.5
+|-
+! colspan="15" style="text-align:right;" | Estimated cost: !! colspan="3" | 8 - 9 planks !! colspan="3" | 0 - 1 bars (67%)
+|-
+| [[Hosidius]] || [[Mariah]] || Table || <sup>3</sup>{{plinkp|Plank}} || Sink || <sup>1</sup>{{plinkp|Steel bar}}<br/><sup>&nbsp;Repair&nbsp;</sup> || Cooking shelves || <sup>2</sup>{{plinkp|Plank}} || Cupboard || <sup>2</sup>{{plinkp|Plank}} || Bed || <sup>2</sup>{{plinkp|Plank}} || Small table (W) || <sup>2</sup>{{plinkp|Plank}} ||  ||  ||  ||  || 11 || 1 || 867.5
+|-
+| [[Hosidius]] || [[Mariah]] ||  ||  ||  ||  ||  ||  || Cupboard || <sup>2</sup>{{plinkp|Plank}} || Bed || <sup>2</sup>{{plinkp|Plank}} || Small table (W) || <sup>2</sup>{{plinkp|Plank}} || Small table (E) || <sup>2</sup>{{plinkp|Plank}} || Hat stand || <sup>1</sup>{{plinkp|Plank}}<br/><sup>Repair</sup> || 9 || 0 || 807.5
+|-
+| [[Hosidius]] || [[Mariah]] ||  ||  || Sink || <sup>1</sup>{{plinkp|Steel bar}}<br/><sup>&nbsp;Repair&nbsp;</sup> || Cooking shelves || <sup>2</sup>{{plinkp|Plank}} || Cupboard || <sup>2</sup>{{plinkp|Plank}} || Bed || <sup>2</sup>{{plinkp|Plank}} ||  ||  ||  ||  || Hat stand || <sup>1</sup>{{plinkp|Plank}}<br/><sup>Repair</sup> || 7 || 1 || 882.5
+|-
+! colspan="15" style="text-align:right;" | Estimated cost: !! colspan="3" | 7 - 11 planks !! colspan="3" | 0 - 1 bars (67%)
+|-
+| [[Varrock]] || [[Bob (Mahogany Homes)|Bob]] || Large table || <sup>4</sup>{{plinkp|Plank}} ||  ||  || Cabinet (S) || <sup>2</sup>{{plinkp|Plank}} ||  ||  || Bookcase (S) || <sup>2</sup>{{plinkp|Plank}} || Bookcase (N) || <sup>2</sup>{{plinkp|Plank}} || Wardrobe || <sup>2</sup>{{plinkp|Plank}} || Drawers || <sup>2</sup>{{plinkp|Plank}} || 14 || 0 || 815
+|-
+| [[Varrock]] || [[Bob (Mahogany Homes)|Bob]] || Large table || <sup>4</sup>{{plinkp|Plank}} || Grandfather clock || <sup>1</sup>{{plinkp|Plank}}<br/><sup>Repair</sup> || Cabinet (S) || <sup>2</sup>{{plinkp|Plank}} || Cabinet (N) || <sup>2</sup>{{plinkp|Plank}} ||  ||  ||  ||  || Wardrobe || <sup>2</sup>{{plinkp|Plank}} || Drawers || <sup>2</sup>{{plinkp|Plank}} || 13 || 0 || 897.5
+|-
+| [[Varrock]] || [[Bob (Mahogany Homes)|Bob]] || Large table || <sup>4</sup>{{plinkp|Plank}} || Grandfather clock || <sup>1</sup>{{plinkp|Plank}}<br/><sup>Repair</sup> || Cabinet (S) || <sup>2</sup>{{plinkp|Plank}} || Cabinet (N) || <sup>2</sup>{{plinkp|Plank}} || Bookcase (S) || <sup>2</sup>{{plinkp|Plank}} || Bookcase (N) || <sup>2</sup>{{plinkp|Plank}} ||  ||  ||  ||  || 13 || 0 || 897.5
+|-
+! colspan="15" style="text-align:right;" | Estimated cost: !! colspan="3" | 13 - 14 planks !! colspan="3" |
+|-
+| [[Varrock]] || [[Jeff (Mahogany Homes)|Jeff]] ||  ||  ||  ||  || Shelves || <sup>2</sup>{{plinkp|Plank}} || Bed || <sup>3</sup>{{plinkp|Plank}} || Drawers || <sup>2</sup>{{plinkp|Plank}} || Dresser || <sup>2</sup>{{plinkp|Plank}} || Mirror || <sup>1</sup>{{plinkp|Plank}}<br/><sup>Repair</sup> || Chair || <sup>1</sup>{{plinkp|Plank}} || 11 || 0 || 852.5
+|-
+| [[Varrock]] || [[Jeff (Mahogany Homes)|Jeff]] || Table || <sup>3</sup>{{plinkp|Plank}} || Bookcase || <sup>2</sup>{{plinkp|Plank}} || Shelves || <sup>2</sup>{{plinkp|Plank}} ||  ||  ||  ||  || Dresser || <sup>2</sup>{{plinkp|Plank}} || Mirror || <sup>1</sup>{{plinkp|Plank}}<br/><sup>Repair</sup> || Chair || <sup>1</sup>{{plinkp|Plank}} || 11 || 0 || 852.5
+|-
+| [[Varrock]] || [[Jeff (Mahogany Homes)|Jeff]] || Table || <sup>3</sup>{{plinkp|Plank}} || Bookcase || <sup>2</sup>{{plinkp|Plank}} || Shelves || <sup>2</sup>{{plinkp|Plank}} || Bed || <sup>3</sup>{{plinkp|Plank}} || Drawers || <sup>2</sup>{{plinkp|Plank}} ||  ||  || Mirror || <sup>1</sup>{{plinkp|Plank}}<br/><sup>Repair</sup> ||  ||  || 13 || 0 || 897.5
+|-
+! colspan="15" style="text-align:right;" | Estimated cost: !! colspan="3" | 11 - 13 planks !! colspan="3" |
+|-
+| [[Varrock]] || [[Sarah (Mahogany Homes)|Sarah]] || Table || <sup>3</sup>{{plinkp|Plank}} || Bed || <sup>2</sup>{{plinkp|Plank}} || Dresser || <sup>2</sup>{{plinkp|Plank}} || Small table || <sup>2</sup>{{plinkp|Plank}} || Range || <sup>1</sup>{{plinkp|Steel bar}}<br/><sup>&nbsp;Repair&nbsp;</sup> || Shelves || <sup>3</sup>{{plinkp|Plank}} ||  ||  ||  ||  || 12 || 1 || 867.5
+|-
+| [[Varrock]] || [[Sarah (Mahogany Homes)|Sarah]] || Table || <sup>3</sup>{{plinkp|Plank}} || Bed || <sup>2</sup>{{plinkp|Plank}} || Dresser || <sup>2</sup>{{plinkp|Plank}} || Small table || <sup>2</sup>{{plinkp|Plank}} ||  ||  || Shelves || <sup>3</sup>{{plinkp|Plank}} ||  ||  ||  ||  || 12 || 0 || 747.5
+|-
+! colspan="15" style="text-align:right;" | Estimated cost: !! colspan="3" | 12 planks !! colspan="3" | 0 - 1 bars (50%)
+|}
+
+===Novice===
+The average cost for a Novice contract is 10.09 {{ilink|Oak plank|pic=Oak plank|txt=Oak planks}} and 0.40 {{ilink|Steel bar|pic=Steel bar|txt=Steel bars}}, or {{Coins| {{#expr:( 10.09 * {{GEP|Oak plank}} + 0.40 * {{GEP|Steel bar}} )}} }}.
+
+The average reward for a Novice contract is {{SCP|Construction|1,894.1xp}}. With a full [[Construction outfit]], the average reward increases to {{SCP|Construction|1,910.2xp}}.
+
+{| class="wikitable"
+! Region !! Homeowner !! colspan="2" | [[RuneScape:Varbit/10554|(10554)]] !! colspan="2" | [[RuneScape:Varbit/10555|(10555)]] !! colspan="2" | [[RuneScape:Varbit/10556|(10556)]] !! colspan="2" | [[RuneScape:Varbit/10557|(10557)]] !! colspan="2" | [[RuneScape:Varbit/10558|(10558)]] !! colspan="2" | [[RuneScape:Varbit/10559|(10559)]] !! colspan="2" | [[RuneScape:Varbit/10560|(10560)]] !! colspan="2" | [[RuneScape:Varbit/10561|(10561)]] !! Planks !! Bars !! XP
+|-
+| [[Ardougne]] || [[Jess]] || Drawers (W) || <sup>2</sup>{{plinkp|Oak plank}} || Drawers (E) || <sup>2</sup>{{plinkp|Oak plank}} ||  ||  ||  ||  || Bed || <sup>3</sup>{{plinkp|Oak plank}} || Table || <sup>3</sup>{{plinkp|Oak plank}} || Grandfather clock || <sup>1</sup>{{plinkp|Oak plank}}<br/><sup>Repair</sup> ||  ||  || 11 || 0 || 1890
+|-
+| [[Ardougne]] || [[Jess]] ||  ||  ||  ||  || Cabinet (W) || <sup>2</sup>{{plinkp|Oak plank}} || Cabinet (E) || <sup>2</sup>{{plinkp|Oak plank}} || Bed || <sup>3</sup>{{plinkp|Oak plank}} || Table || <sup>3</sup>{{plinkp|Oak plank}} || Grandfather clock || <sup>1</sup>{{plinkp|Oak plank}}<br/><sup>Repair</sup> ||  ||  || 11 || 0 || 1890
+|-
+| [[Ardougne]] || [[Jess]] || Drawers (W) || <sup>2</sup>{{plinkp|Oak plank}} || Drawers (E) || <sup>2</sup>{{plinkp|Oak plank}} || Cabinet (W) || <sup>2</sup>{{plinkp|Oak plank}} || Cabinet (E) || <sup>2</sup>{{plinkp|Oak plank}} ||  ||  ||  ||  || Grandfather clock || <sup>1</sup>{{plinkp|Oak plank}}<br/><sup>Repair</sup> || Bathtub || <sup>1</sup>{{plinkp|Steel bar}}<br/><sup>&nbsp;Repair&nbsp;</sup> || 9 || 1 || 1914
+|-
+! colspan="15" style="text-align:right;" | Estimated cost: !! colspan="3" | 9 - 11 planks !! colspan="3" | 0 - 1 bars (33%)
+|-
+| [[Ardougne]] || [[Noella]] || Dresser || <sup>2</sup>{{plinkp|Oak plank}} || Cupboard || <sup>2</sup>{{plinkp|Oak plank}} || Hat stand || <sup>1</sup>{{plinkp|Oak plank}}<br/><sup>Repair</sup> ||  ||  || Drawers || <sup>2</sup>{{plinkp|Oak plank}} || Table (W) || <sup>3</sup>{{plinkp|Oak plank}} ||  ||  || Grandfather clock || <sup>1</sup>{{plinkp|Oak plank}}<br/><sup>Repair</sup> || 11 || 0 || 2002
+|-
+| [[Ardougne]] || [[Noella]] ||  ||  ||  ||  || Hat stand || <sup>1</sup>{{plinkp|Oak plank}}<br/><sup>Repair</sup> || Mirror || <sup>1</sup>{{plinkp|Oak plank}}<br/><sup>Repair</sup> || Drawers || <sup>2</sup>{{plinkp|Oak plank}} || Table (W) || <sup>3</sup>{{plinkp|Oak plank}} || Table (E) || <sup>3</sup>{{plinkp|Oak plank}} || Grandfather clock || <sup>1</sup>{{plinkp|Oak plank}}<br/><sup>Repair</sup> || 11 || 0 || 2114
+|-
+| [[Ardougne]] || [[Noella]] || Dresser || <sup>2</sup>{{plinkp|Oak plank}} || Cupboard || <sup>2</sup>{{plinkp|Oak plank}} ||  ||  || Mirror || <sup>1</sup>{{plinkp|Oak plank}}<br/><sup>Repair</sup> ||  ||  || Table (W) || <sup>3</sup>{{plinkp|Oak plank}} || Table (E) || <sup>3</sup>{{plinkp|Oak plank}} || Grandfather clock || <sup>1</sup>{{plinkp|Oak plank}}<br/><sup>Repair</sup> || 12 || 0 || 2050
+|-
+! colspan="15" style="text-align:right;" | Estimated cost: !! colspan="3" | 11 - 12 planks !! colspan="3" |
+|-
+| [[Ardougne]] || [[Ross]] ||  ||  || Drawers (N) || <sup>2</sup>{{plinkp|Oak plank}} || Drawers (S) || <sup>2</sup>{{plinkp|Oak plank}} || Double bed || <sup>3</sup>{{plinkp|Oak plank}} || Hat stand || <sup>1</sup>{{plinkp|Oak plank}}<br/><sup>Repair</sup> || Bed || <sup>2</sup>{{plinkp|Oak plank}} || Mirror || <sup>1</sup>{{plinkp|Oak plank}}<br/><sup>Repair</sup> ||  ||  || 11 || 0 || 2002
+|-
+| [[Ardougne]] || [[Ross]] || Range || <sup>1</sup>{{plinkp|Steel bar}}<br/><sup>&nbsp;Repair&nbsp;</sup> || Drawers (N) || <sup>2</sup>{{plinkp|Oak plank}} || Drawers (S) || <sup>2</sup>{{plinkp|Oak plank}} || Double bed || <sup>3</sup>{{plinkp|Oak plank}} || Hat stand || <sup>1</sup>{{plinkp|Oak plank}}<br/><sup>Repair</sup> ||  ||  ||  ||  ||  ||  || 8 || 1 || 1866
+|-
+| [[Ardougne]] || [[Ross]] ||  ||  || Drawers (N) || <sup>2</sup>{{plinkp|Oak plank}} || Drawers (S) || <sup>2</sup>{{plinkp|Oak plank}} ||  ||  || Hat stand || <sup>1</sup>{{plinkp|Oak plank}}<br/><sup>Repair</sup> || Bed || <sup>2</sup>{{plinkp|Oak plank}} || Mirror || <sup>1</sup>{{plinkp|Oak plank}}<br/><sup>Repair</sup> ||  ||  || 8 || 0 || 1858
+|-
+! colspan="15" style="text-align:right;" | Estimated cost: !! colspan="3" | 8 - 11 planks !! colspan="3" | 0 - 1 bars (33%)
+|-
+| [[Falador]] || [[Larry (Mahogany Homes)|Larry]] ||  ||  || Drawers (N) || <sup>2</sup>{{plinkp|Oak plank}} || Drawers (S) || <sup>2</sup>{{plinkp|Oak plank}} || Table (D) || <sup>3</sup>{{plinkp|Oak plank}} || Hat stand || <sup>1</sup>{{plinkp|Oak plank}}<br/><sup>Repair</sup> || Table (U) || <sup>3</sup>{{plinkp|Oak plank}} || Grandfather clock || <sup>1</sup>{{plinkp|Oak plank}}<br/><sup>Repair</sup> ||  ||  || 12 || 0 || 2050
+|-
+| [[Falador]] || [[Larry (Mahogany Homes)|Larry]] || Range || <sup>1</sup>{{plinkp|Steel bar}}<br/><sup>&nbsp;Repair&nbsp;</sup> || Drawers (N) || <sup>2</sup>{{plinkp|Oak plank}} || Drawers (S) || <sup>2</sup>{{plinkp|Oak plank}} || Table (D) || <sup>3</sup>{{plinkp|Oak plank}} || Hat stand || <sup>1</sup>{{plinkp|Oak plank}}<br/><sup>Repair</sup> ||  ||  ||  ||  ||  ||  || 8 || 1 || 1866
+|-
+| [[Falador]] || [[Larry (Mahogany Homes)|Larry]] ||  ||  || Drawers (N) || <sup>2</sup>{{plinkp|Oak plank}} || Drawers (S) || <sup>2</sup>{{plinkp|Oak plank}} || Table (D) || <sup>3</sup>{{plinkp|Oak plank}} || Hat stand || <sup>1</sup>{{plinkp|Oak plank}}<br/><sup>Repair</sup> || Table (U) || <sup>3</sup>{{plinkp|Oak plank}} ||  ||  ||  ||  || 11 || 0 || 1890
+|-
+! colspan="15" style="text-align:right;" | Estimated cost: !! colspan="3" | 8 - 12 planks !! colspan="3" | 0 - 1 bars (33%)
+|-
+| [[Falador]] || [[Norman]] || Range || <sup>1</sup>{{plinkp|Steel bar}}<br/><sup>&nbsp;Repair&nbsp;</sup> ||  ||  || Table || <sup>3</sup>{{plinkp|Oak plank}} || Double bed || <sup>2</sup>{{plinkp|Oak plank}} || Bookshelf || <sup>2</sup>{{plinkp|Oak plank}} || Drawers || <sup>3</sup>{{plinkp|Oak plank}} ||  ||  ||  ||  || 10 || 1 || 1850
+|-
+| [[Falador]] || [[Norman]] || Range || <sup>1</sup>{{plinkp|Steel bar}}<br/><sup>&nbsp;Repair&nbsp;</sup> || Grandfather clock || <sup>1</sup>{{plinkp|Oak plank}}<br/><sup>Repair</sup> || Table || <sup>3</sup>{{plinkp|Oak plank}} || Double bed || <sup>2</sup>{{plinkp|Oak plank}} ||  ||  || Drawers || <sup>3</sup>{{plinkp|Oak plank}} || Small table || <sup>2</sup>{{plinkp|Oak plank}} ||  ||  || 11 || 1 || 2010
+|-
+| [[Falador]] || [[Norman]] ||  ||  || Grandfather clock || <sup>1</sup>{{plinkp|Oak plank}}<br/><sup>Repair</sup> || Table || <sup>3</sup>{{plinkp|Oak plank}} || Double bed || <sup>2</sup>{{plinkp|Oak plank}} || Bookshelf || <sup>2</sup>{{plinkp|Oak plank}} || Drawers || <sup>3</sup>{{plinkp|Oak plank}} ||  ||  ||  ||  || 11 || 0 || 1890
+|-
+! colspan="15" style="text-align:right;" | Estimated cost: !! colspan="3" | 10 - 11 planks !! colspan="3" | 0 - 1 bars (67%)
+|-
+| [[Falador]] || [[Tau]] ||  ||  || Table (S) || <sup>3</sup>{{plinkp|Oak plank}} || Table (N) || <sup>3</sup>{{plinkp|Oak plank}} || Cupboard || <sup>2</sup>{{plinkp|Oak plank}} || Shelves (W) || <sup>2</sup>{{plinkp|Oak plank}} || Shelves (E) || <sup>2</sup>{{plinkp|Oak plank}} ||  ||  ||  ||  || 12 || 0 || 1826
+|-
+| [[Falador]] || [[Tau]] || Sink || <sup>1</sup>{{plinkp|Steel bar}}<br/><sup>&nbsp;Repair&nbsp;</sup> || Table (S) || <sup>3</sup>{{plinkp|Oak plank}} ||  ||  || Cupboard || <sup>2</sup>{{plinkp|Oak plank}} || Shelves (W) || <sup>2</sup>{{plinkp|Oak plank}} ||  ||  || Hat stand || <sup>1</sup>{{plinkp|Oak plank}}<br/><sup>Repair</sup> ||  ||  || 8 || 1 || 1866
+|-
+| [[Falador]] || [[Tau]] || Sink || <sup>1</sup>{{plinkp|Steel bar}}<br/><sup>&nbsp;Repair&nbsp;</sup> || Table (S) || <sup>3</sup>{{plinkp|Oak plank}} ||  ||  || Cupboard || <sup>2</sup>{{plinkp|Oak plank}} || Shelves (W) || <sup>2</sup>{{plinkp|Oak plank}} || Shelves (E) || <sup>2</sup>{{plinkp|Oak plank}} || Hat stand || <sup>1</sup>{{plinkp|Oak plank}}<br/><sup>Repair</sup> ||  ||  || 10 || 1 || 1962
+|-
+! colspan="15" style="text-align:right;" | Estimated cost: !! colspan="3" | 8 - 12 planks !! colspan="3" | 0 - 1 bars (67%)
+|-
+| [[Hosidius]] || [[Barbara]] ||  ||  || Range || <sup>1</sup>{{plinkp|Oak plank}}<br/><sup>Repair</sup> || Table || <sup>2</sup>{{plinkp|Oak plank}} || Drawers || <sup>3</sup>{{plinkp|Oak plank}} || Bed || <sup>2</sup>{{plinkp|Oak plank}} ||  ||  ||  ||  ||  ||  || 8 || 0 || 1746
+|-
+| [[Hosidius]] || [[Barbara]] || Grandfather clock || <sup>1</sup>{{plinkp|Steel bar}}<br/><sup>&nbsp;Repair&nbsp;</sup> || Range || <sup>1</sup>{{plinkp|Oak plank}}<br/><sup>Repair</sup> ||  ||  ||  ||  ||  ||  || Chair (N) || <sup>1</sup>{{plinkp|Oak plank}} || Chair (S) || <sup>1</sup>{{plinkp|Oak plank}} ||  ||  || 3 || 1 || 1626
+|-
+| [[Hosidius]] || [[Barbara]] || Grandfather clock || <sup>1</sup>{{plinkp|Steel bar}}<br/><sup>&nbsp;Repair&nbsp;</sup> ||  ||  || Table || <sup>2</sup>{{plinkp|Oak plank}} || Drawers || <sup>3</sup>{{plinkp|Oak plank}} || Bed || <sup>2</sup>{{plinkp|Oak plank}} ||  ||  ||  ||  ||  ||  || 7 || 1 || 1706
+|-
+! colspan="15" style="text-align:right;" | Estimated cost: !! colspan="3" | 3 - 8 planks !! colspan="3" | 0 - 1 bars (67%)
+|-
+| [[Hosidius]] || [[Leela (Mahogany Homes)|Leela]] ||  ||  ||  ||  || Sink || <sup>1</sup>{{plinkp|Steel bar}}<br/><sup>&nbsp;Repair&nbsp;</sup> || Double bed || <sup>3</sup>{{plinkp|Oak plank}} || Table (U) || <sup>3</sup>{{plinkp|Oak plank}} || Mirror || <sup>1</sup>{{plinkp|Oak plank}}<br/><sup>Repair</sup> || Cupboard || <sup>2</sup>{{plinkp|Oak plank}} ||  ||  || 9 || 1 || 1914
+|-
+| [[Hosidius]] || [[Leela (Mahogany Homes)|Leela]] ||  ||  ||  ||  ||  ||  || Double bed || <sup>3</sup>{{plinkp|Oak plank}} || Table (U) || <sup>3</sup>{{plinkp|Oak plank}} || Mirror || <sup>1</sup>{{plinkp|Oak plank}}<br/><sup>Repair</sup> || Cupboard || <sup>2</sup>{{plinkp|Oak plank}} ||  ||  || 9 || 0 || 1794
+|-
+| [[Hosidius]] || [[Leela (Mahogany Homes)|Leela]] || Small table (N) || <sup>2</sup>{{plinkp|Oak plank}} || Small table (S) || <sup>2</sup>{{plinkp|Oak plank}} || Sink || <sup>1</sup>{{plinkp|Steel bar}}<br/><sup>&nbsp;Repair&nbsp;</sup> || Double bed || <sup>3</sup>{{plinkp|Oak plank}} ||  ||  || Mirror || <sup>1</sup>{{plinkp|Oak plank}}<br/><sup>Repair</sup> ||  ||  ||  ||  || 8 || 1 || 1866
+|-
+! colspan="15" style="text-align:right;" | Estimated cost: !! colspan="3" | 8 - 9 planks !! colspan="3" | 0 - 1 bars (67%)
+|-
+| [[Hosidius]] || [[Mariah]] || Table || <sup>3</sup>{{plinkp|Oak plank}} || Sink || <sup>1</sup>{{plinkp|Steel bar}}<br/><sup>&nbsp;Repair&nbsp;</sup> || Cooking shelves || <sup>2</sup>{{plinkp|Oak plank}} || Cupboard || <sup>2</sup>{{plinkp|Oak plank}} || Bed || <sup>2</sup>{{plinkp|Oak plank}} || Small table (W) || <sup>2</sup>{{plinkp|Oak plank}} ||  ||  ||  ||  || 11 || 1 || 1898
+|-
+| [[Hosidius]] || [[Mariah]] ||  ||  ||  ||  ||  ||  || Cupboard || <sup>2</sup>{{plinkp|Oak plank}} || Bed || <sup>2</sup>{{plinkp|Oak plank}} || Small table (W) || <sup>2</sup>{{plinkp|Oak plank}} || Small table (E) || <sup>2</sup>{{plinkp|Oak plank}} || Hat stand || <sup>1</sup>{{plinkp|Oak plank}}<br/><sup>Repair</sup> || 9 || 0 || 1794
+|-
+| [[Hosidius]] || [[Mariah]] ||  ||  || Sink || <sup>1</sup>{{plinkp|Steel bar}}<br/><sup>&nbsp;Repair&nbsp;</sup> || Cooking shelves || <sup>2</sup>{{plinkp|Oak plank}} || Cupboard || <sup>2</sup>{{plinkp|Oak plank}} || Bed || <sup>2</sup>{{plinkp|Oak plank}} ||  ||  ||  ||  || Hat stand || <sup>1</sup>{{plinkp|Oak plank}}<br/><sup>Repair</sup> || 7 || 1 || 1818
+|-
+! colspan="15" style="text-align:right;" | Estimated cost: !! colspan="3" | 7 - 11 planks !! colspan="3" | 0 - 1 bars (67%)
+|-
+| [[Varrock]] || [[Bob (Mahogany Homes)|Bob]] || Large table || <sup>4</sup>{{plinkp|Oak plank}} || Grandfather clock || <sup>1</sup>{{plinkp|Oak plank}}<br/><sup>Repair</sup> || Cabinet (S) || <sup>2</sup>{{plinkp|Oak plank}} || Cabinet (N) || <sup>2</sup>{{plinkp|Oak plank}} || Bookcase (S) || <sup>2</sup>{{plinkp|Oak plank}} || Bookcase (N) || <sup>2</sup>{{plinkp|Oak plank}} ||  ||  ||  ||  || 13 || 0 || 1986
+|-
+| [[Varrock]] || [[Bob (Mahogany Homes)|Bob]] || Large table || <sup>4</sup>{{plinkp|Oak plank}} ||  ||  || Cabinet (S) || <sup>2</sup>{{plinkp|Oak plank}} ||  ||  || Bookcase (S) || <sup>2</sup>{{plinkp|Oak plank}} || Bookcase (N) || <sup>2</sup>{{plinkp|Oak plank}} || Wardrobe || <sup>2</sup>{{plinkp|Oak plank}} || Drawers || <sup>2</sup>{{plinkp|Oak plank}} || 14 || 0 || 1922
+|-
+| [[Varrock]] || [[Bob (Mahogany Homes)|Bob]] || Large table || <sup>4</sup>{{plinkp|Oak plank}} || Grandfather clock || <sup>1</sup>{{plinkp|Oak plank}}<br/><sup>Repair</sup> || Cabinet (S) || <sup>2</sup>{{plinkp|Oak plank}} || Cabinet (N) || <sup>2</sup>{{plinkp|Oak plank}} ||  ||  ||  ||  || Wardrobe || <sup>2</sup>{{plinkp|Oak plank}} || Drawers || <sup>2</sup>{{plinkp|Oak plank}} || 13 || 0 || 1986
+|-
+! colspan="15" style="text-align:right;" | Estimated cost: !! colspan="3" | 13 - 14 planks !! colspan="3" |
+|-
+| [[Varrock]] || [[Jeff (Mahogany Homes)|Jeff]] ||  ||  ||  ||  || Shelves || <sup>2</sup>{{plinkp|Oak plank}} || Bed || <sup>3</sup>{{plinkp|Oak plank}} || Drawers || <sup>2</sup>{{plinkp|Oak plank}} || Dresser || <sup>2</sup>{{plinkp|Oak plank}} || Mirror || <sup>1</sup>{{plinkp|Oak plank}}<br/><sup>Repair</sup> || Chair || <sup>1</sup>{{plinkp|Oak plank}} || 11 || 0 || 1890
+|-
+| [[Varrock]] || [[Jeff (Mahogany Homes)|Jeff]] || Table || <sup>3</sup>{{plinkp|Oak plank}} || Bookcase || <sup>2</sup>{{plinkp|Oak plank}} || Shelves || <sup>2</sup>{{plinkp|Oak plank}} || Bed || <sup>3</sup>{{plinkp|Oak plank}} || Drawers || <sup>2</sup>{{plinkp|Oak plank}} ||  ||  || Mirror || <sup>1</sup>{{plinkp|Oak plank}}<br/><sup>Repair</sup> ||  ||  || 13 || 0 || 1986
+|-
+| [[Varrock]] || [[Jeff (Mahogany Homes)|Jeff]] || Table || <sup>3</sup>{{plinkp|Oak plank}} || Bookcase || <sup>2</sup>{{plinkp|Oak plank}} || Shelves || <sup>2</sup>{{plinkp|Oak plank}} ||  ||  ||  ||  || Dresser || <sup>2</sup>{{plinkp|Oak plank}} || Mirror || <sup>1</sup>{{plinkp|Oak plank}}<br/><sup>Repair</sup> || Chair || <sup>1</sup>{{plinkp|Oak plank}} || 11 || 0 || 1890
+|-
+! colspan="15" style="text-align:right;" | Estimated cost: !! colspan="3" | 11 - 13 planks !! colspan="3" |
+|-
+| [[Varrock]] || [[Sarah (Mahogany Homes)|Sarah]] || Table || <sup>3</sup>{{plinkp|Oak plank}} || Bed || <sup>2</sup>{{plinkp|Oak plank}} || Dresser || <sup>2</sup>{{plinkp|Oak plank}} || Small table || <sup>2</sup>{{plinkp|Oak plank}} || Range || <sup>1</sup>{{plinkp|Steel bar}}<br/><sup>&nbsp;Repair&nbsp;</sup> || Shelves || <sup>3</sup>{{plinkp|Oak plank}} ||  ||  ||  ||  || 11 || 1 || 1898
+|-
+| [[Varrock]] || [[Sarah (Mahogany Homes)|Sarah]] || Table || <sup>3</sup>{{plinkp|Oak plank}} || Bed || <sup>2</sup>{{plinkp|Oak plank}} || Dresser || <sup>2</sup>{{plinkp|Oak plank}} || Small table || <sup>2</sup>{{plinkp|Oak plank}} ||  ||  || Shelves || <sup>3</sup>{{plinkp|Oak plank}} ||  ||  ||  ||  || 11 || 0 || 1778
+|-
+! colspan="15" style="text-align:right;" | Estimated cost: !! colspan="3" | 11 planks !! colspan="3" | 0 - 1 bars (50%)
+|}
+
+=== Adept ===
+
+The average cost for an Adept contract is 11.63 {{ilink|Teak plank|pic=Teak plank|txt=Teak planks}} and 0.49 {{ilink|Steel bar|pic=Steel bar|txt=Steel bars}}, or {{Coins| {{#expr:( 11.63 * {{GEP|Teak plank}} + 0.49 * {{GEP|Steel bar}} )}} }}.
+
+The average reward for an Adept contract is {{SCP|Construction|3,260.2xp}}. With a full [[Construction outfit]], the average reward increases to {{SCP|Construction|3,285.4xp}}.
+
+{| class="wikitable"
+! Region !! Homeowner !! colspan="2" | [[RuneScape:Varbit/10554|(10554)]] !! colspan="2" | [[RuneScape:Varbit/10555|(10555)]] !! colspan="2" | [[RuneScape:Varbit/10556|(10556)]] !! colspan="2" | [[RuneScape:Varbit/10557|(10557)]] !! colspan="2" | [[RuneScape:Varbit/10558|(10558)]] !! colspan="2" | [[RuneScape:Varbit/10559|(10559)]] !! colspan="2" | [[RuneScape:Varbit/10560|(10560)]] !! colspan="2" | [[RuneScape:Varbit/10561|(10561)]] !! Planks !! Bars !! XP
+|-
+| [[Ardougne]] || [[Jess]] || Drawers (W) || <sup>2</sup>{{plinkp|Teak plank}} || Drawers (E) || <sup>2</sup>{{plinkp|Teak plank}} || Cabinet (W) || <sup>2</sup>{{plinkp|Teak plank}} || Cabinet (E) || <sup>2</sup>{{plinkp|Teak plank}} || Bed || <sup>3</sup>{{plinkp|Teak plank}} ||  ||  || Grandfather clock || <sup>1</sup>{{plinkp|Teak plank}}<br/><sup>Repair</sup> ||  ||  || 12 || 0 || 3232
+|-
+| [[Ardougne]] || [[Jess]] || Drawers (W) || <sup>2</sup>{{plinkp|Teak plank}} || Drawers (E) || <sup>2</sup>{{plinkp|Teak plank}} || Cabinet (W) || <sup>2</sup>{{plinkp|Teak plank}} || Cabinet (E) || <sup>2</sup>{{plinkp|Teak plank}} || Bed || <sup>3</sup>{{plinkp|Teak plank}} || Table || <sup>3</sup>{{plinkp|Teak plank}} || Grandfather clock || <sup>1</sup>{{plinkp|Teak plank}}<br/><sup>Repair</sup> || Bathtub || <sup>1</sup>{{plinkp|Steel bar}}<br/><sup>&nbsp;Repair&nbsp;</sup> || 15 || 1 || 3568
+|-
+| [[Ardougne]] || [[Jess]] || Drawers (W) || <sup>2</sup>{{plinkp|Teak plank}} || Drawers (E) || <sup>2</sup>{{plinkp|Teak plank}} || Cabinet (W) || <sup>2</sup>{{plinkp|Teak plank}} || Cabinet (E) || <sup>2</sup>{{plinkp|Teak plank}} || Bed || <sup>3</sup>{{plinkp|Teak plank}} ||  ||  || Grandfather clock || <sup>1</sup>{{plinkp|Teak plank}}<br/><sup>Repair</sup> || Bathtub || <sup>1</sup>{{plinkp|Steel bar}}<br/><sup>&nbsp;Repair&nbsp;</sup> || 12 || 1 || 3352
+|-
+! colspan="15" style="text-align:right;" | Estimated cost: !! colspan="3" | 12 - 15 planks !! colspan="3" | 0 - 1 bars (67%)
+|-
+| [[Ardougne]] || [[Noella]] || Dresser || <sup>2</sup>{{plinkp|Teak plank}} || Cupboard || <sup>2</sup>{{plinkp|Teak plank}} ||  ||  || Mirror || <sup>1</sup>{{plinkp|Teak plank}}<br/><sup>Repair</sup> || Drawers || <sup>2</sup>{{plinkp|Teak plank}} || Table (W) || <sup>3</sup>{{plinkp|Teak plank}} || Table (E) || <sup>3</sup>{{plinkp|Teak plank}} ||  ||  || 13 || 0 || 3304
+|-
+| [[Ardougne]] || [[Noella]] || Dresser || <sup>2</sup>{{plinkp|Teak plank}} || Cupboard || <sup>2</sup>{{plinkp|Teak plank}} || Hat stand || <sup>1</sup>{{plinkp|Teak plank}}<br/><sup>Repair</sup> || Mirror || <sup>1</sup>{{plinkp|Teak plank}}<br/><sup>Repair</sup> || Drawers || <sup>2</sup>{{plinkp|Teak plank}} || Table (W) || <sup>3</sup>{{plinkp|Teak plank}} || Table (E) || <sup>3</sup>{{plinkp|Teak plank}} || Grandfather clock || <sup>1</sup>{{plinkp|Teak plank}}<br/><sup>Repair</sup> || 15 || 0 || 3684
+|-
+| [[Ardougne]] || [[Noella]] || Dresser || <sup>2</sup>{{plinkp|Teak plank}} || Cupboard || <sup>2</sup>{{plinkp|Teak plank}} || Hat stand || <sup>1</sup>{{plinkp|Teak plank}}<br/><sup>Repair</sup> || Mirror || <sup>1</sup>{{plinkp|Teak plank}}<br/><sup>Repair</sup> || Drawers || <sup>2</sup>{{plinkp|Teak plank}} || Table (W) || <sup>3</sup>{{plinkp|Teak plank}} ||  ||  ||  ||  || 11 || 0 || 3278
+|-
+! colspan="15" style="text-align:right;" | Estimated cost: !! colspan="3" | 11 - 15 planks !! colspan="3" |
+|-
+| [[Ardougne]] || [[Ross]] || Range || <sup>1</sup>{{plinkp|Steel bar}}<br/><sup>&nbsp;Repair&nbsp;</sup> || Drawers (N) || <sup>2</sup>{{plinkp|Teak plank}} || Drawers (S) || <sup>2</sup>{{plinkp|Teak plank}} ||  ||  || Hat stand || <sup>1</sup>{{plinkp|Teak plank}}<br/><sup>Repair</sup> || Bed || <sup>2</sup>{{plinkp|Teak plank}} || Mirror || <sup>1</sup>{{plinkp|Teak plank}}<br/><sup>Repair</sup> ||  ||  || 8 || 1 || 3182
+|-
+| [[Ardougne]] || [[Ross]] || Range || <sup>1</sup>{{plinkp|Steel bar}}<br/><sup>&nbsp;Repair&nbsp;</sup> || Drawers (N) || <sup>2</sup>{{plinkp|Teak plank}} || Drawers (S) || <sup>2</sup>{{plinkp|Teak plank}} || Double bed || <sup>3</sup>{{plinkp|Teak plank}} || Hat stand || <sup>1</sup>{{plinkp|Teak plank}}<br/><sup>Repair</sup> || Bed || <sup>2</sup>{{plinkp|Teak plank}} || Mirror || <sup>1</sup>{{plinkp|Teak plank}}<br/><sup>Repair</sup> ||  ||  || 11 || 1 || 3398
+|-
+| [[Ardougne]] || [[Ross]] || Range || <sup>1</sup>{{plinkp|Steel bar}}<br/><sup>&nbsp;Repair&nbsp;</sup> || Drawers (N) || <sup>2</sup>{{plinkp|Teak plank}} || Drawers (S) || <sup>2</sup>{{plinkp|Teak plank}} || Double bed || <sup>3</sup>{{plinkp|Teak plank}} || Hat stand || <sup>1</sup>{{plinkp|Teak plank}}<br/><sup>Repair</sup> ||  ||  ||  ||  ||  ||  || 8 || 1 || 3064
+|-
+! colspan="15" style="text-align:right;" | Estimated cost: !! colspan="3" | 8 - 11 planks !! colspan="3" | 1 bar (100%)
+|-
+| [[Falador]] || [[Larry (Mahogany Homes)|Larry]] ||  ||  || Drawers (N) || <sup>2</sup>{{plinkp|Teak plank}} || Drawers (S) || <sup>2</sup>{{plinkp|Teak plank}} || Table (D) || <sup>3</sup>{{plinkp|Teak plank}} || Hat stand || <sup>1</sup>{{plinkp|Teak plank}}<br/><sup>Repair</sup> || Table (U) || <sup>3</sup>{{plinkp|Teak plank}} ||  ||  ||  ||  || 11 || 0 || 3160
+|-
+| [[Falador]] || [[Larry (Mahogany Homes)|Larry]] || Range || <sup>1</sup>{{plinkp|Steel bar}}<br/><sup>&nbsp;Repair&nbsp;</sup> || Drawers (N) || <sup>2</sup>{{plinkp|Teak plank}} || Drawers (S) || <sup>2</sup>{{plinkp|Teak plank}} ||  ||  || Hat stand || <sup>1</sup>{{plinkp|Teak plank}}<br/><sup>Repair</sup> || Table (U) || <sup>3</sup>{{plinkp|Teak plank}} || Grandfather clock || <sup>1</sup>{{plinkp|Teak plank}}<br/><sup>Repair</sup> ||  ||  || 9 || 1 || 3254
+|-
+| [[Falador]] || [[Larry (Mahogany Homes)|Larry]] || Range || <sup>1</sup>{{plinkp|Steel bar}}<br/><sup>&nbsp;Repair&nbsp;</sup> || Drawers (N) || <sup>2</sup>{{plinkp|Teak plank}} || Drawers (S) || <sup>2</sup>{{plinkp|Teak plank}} || Table (D) || <sup>3</sup>{{plinkp|Teak plank}} || Hat stand || <sup>1</sup>{{plinkp|Teak plank}}<br/><sup>Repair</sup> || Table (U) || <sup>3</sup>{{plinkp|Teak plank}} || Grandfather clock || <sup>1</sup>{{plinkp|Teak plank}}<br/><sup>Repair</sup> ||  ||  || 12 || 1 || 3470
+|-
+! colspan="15" style="text-align:right;" | Estimated cost: !! colspan="3" | 9 - 12 planks !! colspan="3" | 0 - 1 bars (67%)
+|-
+| [[Falador]] || [[Norman]] || Range || <sup>1</sup>{{plinkp|Steel bar}}<br/><sup>&nbsp;Repair&nbsp;</sup> || Grandfather clock || <sup>1</sup>{{plinkp|Teak plank}}<br/><sup>Repair</sup> || Table || <sup>3</sup>{{plinkp|Teak plank}} || Double bed || <sup>2</sup>{{plinkp|Teak plank}} || Bookshelf || <sup>2</sup>{{plinkp|Teak plank}} || Drawers || <sup>3</sup>{{plinkp|Teak plank}} || Small table || <sup>2</sup>{{plinkp|Teak plank}} ||  ||  || 13 || 1 || 3424
+|-
+| [[Falador]] || [[Norman]] ||  ||  || Grandfather clock || <sup>1</sup>{{plinkp|Teak plank}}<br/><sup>Repair</sup> || Table || <sup>3</sup>{{plinkp|Teak plank}} || Double bed || <sup>2</sup>{{plinkp|Teak plank}} ||  ||  || Drawers || <sup>3</sup>{{plinkp|Teak plank}} || Small table || <sup>2</sup>{{plinkp|Teak plank}} ||  ||  || 11 || 0 || 3160
+|-
+| [[Falador]] || [[Norman]] || Range || <sup>1</sup>{{plinkp|Steel bar}}<br/><sup>&nbsp;Repair&nbsp;</sup> ||  ||  || Table || <sup>3</sup>{{plinkp|Teak plank}} ||  ||  || Bookshelf || <sup>2</sup>{{plinkp|Teak plank}} || Drawers || <sup>3</sup>{{plinkp|Teak plank}} || Small table || <sup>2</sup>{{plinkp|Teak plank}} ||  ||  || 10 || 1 || 3090
+|-
+! colspan="15" style="text-align:right;" | Estimated cost: !! colspan="3" | 10 - 13 planks !! colspan="3" | 0 - 1 bars (67%)
+|-
+| [[Falador]] || [[Tau]] ||  ||  || Table (S) || <sup>3</sup>{{plinkp|Teak plank}} || Table (N) || <sup>3</sup>{{plinkp|Teak plank}} || Cupboard || <sup>2</sup>{{plinkp|Teak plank}} || Shelves (W) || <sup>2</sup>{{plinkp|Teak plank}} || Shelves (E) || <sup>2</sup>{{plinkp|Teak plank}} ||  ||  ||  ||  || 12 || 0 || 3114
+|-
+| [[Falador]] || [[Tau]] ||  ||  || Table (S) || <sup>3</sup>{{plinkp|Teak plank}} || Table (N) || <sup>3</sup>{{plinkp|Teak plank}} || Cupboard || <sup>2</sup>{{plinkp|Teak plank}} || Shelves (W) || <sup>2</sup>{{plinkp|Teak plank}} || Shelves (E) || <sup>2</sup>{{plinkp|Teak plank}} || Hat stand || <sup>1</sup>{{plinkp|Teak plank}}<br/><sup>Repair</sup> ||  ||  || 13 || 0 || 3304
+|-
+| [[Falador]] || [[Tau]] || Sink || <sup>1</sup>{{plinkp|Steel bar}}<br/><sup>&nbsp;Repair&nbsp;</sup> || Table (S) || <sup>3</sup>{{plinkp|Teak plank}} ||  ||  || Cupboard || <sup>2</sup>{{plinkp|Teak plank}} || Shelves (W) || <sup>2</sup>{{plinkp|Teak plank}} || Shelves (E) || <sup>2</sup>{{plinkp|Teak plank}} ||  ||  ||  ||  || 9 || 1 || 3018
+|-
+! colspan="15" style="text-align:right;" | Estimated cost: !! colspan="3" | 9 - 13 planks !! colspan="3" | 0 - 1 bars (33%)
+|-
+| [[Hosidius]] || [[Barbara]] ||  ||  || Range || <sup>1</sup>{{plinkp|Teak plank}}<br/><sup>Repair</sup> || Table || <sup>2</sup>{{plinkp|Teak plank}} || Drawers || <sup>3</sup>{{plinkp|Teak plank}} || Bed || <sup>2</sup>{{plinkp|Teak plank}} || Chair (N) || <sup>1</sup>{{plinkp|Teak plank}} || Chair (S) || <sup>1</sup>{{plinkp|Teak plank}} ||  ||  || 10 || 0 || 3088
+|-
+| [[Hosidius]] || [[Barbara]] || Grandfather clock || <sup>1</sup>{{plinkp|Steel bar}}<br/><sup>&nbsp;Repair&nbsp;</sup> ||  ||  || Table || <sup>2</sup>{{plinkp|Teak plank}} || Drawers || <sup>3</sup>{{plinkp|Teak plank}} || Bed || <sup>2</sup>{{plinkp|Teak plank}} || Chair (N) || <sup>1</sup>{{plinkp|Teak plank}} || Chair (S) || <sup>1</sup>{{plinkp|Teak plank}} ||  ||  || 9 || 1 || 3018
+|-
+| [[Hosidius]] || [[Barbara]] || Grandfather clock || <sup>1</sup>{{plinkp|Steel bar}}<br/><sup>&nbsp;Repair&nbsp;</sup> || Range || <sup>1</sup>{{plinkp|Teak plank}}<br/><sup>Repair</sup> || Table || <sup>2</sup>{{plinkp|Teak plank}} || Drawers || <sup>3</sup>{{plinkp|Teak plank}} || Bed || <sup>2</sup>{{plinkp|Teak plank}} || Chair (N) || <sup>1</sup>{{plinkp|Teak plank}} || Chair (S) || <sup>1</sup>{{plinkp|Teak plank}} ||  ||  || 10 || 1 || 3208
+|-
+! colspan="15" style="text-align:right;" | Estimated cost: !! colspan="3" | 9 - 10 planks !! colspan="3" | 0 - 1 bars (67%)
+|-
+| [[Hosidius]] || [[Leela (Mahogany Homes)|Leela]] || Small table (N) || <sup>2</sup>{{plinkp|Teak plank}} || Small table (S) || <sup>2</sup>{{plinkp|Teak plank}} ||  ||  || Double bed || <sup>3</sup>{{plinkp|Teak plank}} ||  ||  || Mirror || <sup>1</sup>{{plinkp|Teak plank}}<br/><sup>Repair</sup> || Cupboard || <sup>2</sup>{{plinkp|Teak plank}} ||  ||  || 10 || 0 || 3088
+|-
+| [[Hosidius]] || [[Leela (Mahogany Homes)|Leela]] || Small table (N) || <sup>2</sup>{{plinkp|Teak plank}} || Small table (S) || <sup>2</sup>{{plinkp|Teak plank}} || Sink || <sup>1</sup>{{plinkp|Steel bar}}<br/><sup>&nbsp;Repair&nbsp;</sup> || Double bed || <sup>3</sup>{{plinkp|Teak plank}} ||  ||  || Mirror || <sup>1</sup>{{plinkp|Teak plank}}<br/><sup>Repair</sup> || Cupboard || <sup>2</sup>{{plinkp|Teak plank}} ||  ||  || 10 || 1 || 3208
+|-
+| [[Hosidius]] || [[Leela (Mahogany Homes)|Leela]] ||  ||  ||  ||  || Sink || <sup>1</sup>{{plinkp|Steel bar}}<br/><sup>&nbsp;Repair&nbsp;</sup> || Double bed || <sup>3</sup>{{plinkp|Teak plank}} || Table (U) || <sup>3</sup>{{plinkp|Teak plank}} || Mirror || <sup>1</sup>{{plinkp|Teak plank}}<br/><sup>Repair</sup> || Cupboard || <sup>2</sup>{{plinkp|Teak plank}} ||  ||  || 9 || 1 || 3136
+|-
+! colspan="15" style="text-align:right;" | Estimated cost: !! colspan="3" | 9 - 10 planks !! colspan="3" | 0 - 1 bars (67%)
+|-
+| [[Hosidius]] || [[Mariah]] || Table || <sup>3</sup>{{plinkp|Teak plank}} ||  ||  || Cooking shelves || <sup>2</sup>{{plinkp|Teak plank}} || Cupboard || <sup>2</sup>{{plinkp|Teak plank}} ||  ||  || Small table (W) || <sup>2</sup>{{plinkp|Teak plank}} || Small table (E) || <sup>2</sup>{{plinkp|Teak plank}} || Hat stand || <sup>1</sup>{{plinkp|Teak plank}}<br/><sup>Repair</sup> || 12 || 0 || 3232
+|-
+| [[Hosidius]] || [[Mariah]] || Table || <sup>3</sup>{{plinkp|Teak plank}} || Sink || <sup>1</sup>{{plinkp|Steel bar}}<br/><sup>&nbsp;Repair&nbsp;</sup> || Cooking shelves || <sup>2</sup>{{plinkp|Teak plank}} || Cupboard || <sup>2</sup>{{plinkp|Teak plank}} || Bed || <sup>2</sup>{{plinkp|Teak plank}} || Small table (W) || <sup>2</sup>{{plinkp|Teak plank}} || Small table (E) || <sup>2</sup>{{plinkp|Teak plank}} || Hat stand || <sup>1</sup>{{plinkp|Teak plank}}<br/><sup>Repair</sup> || 14 || 1 || 3496
+|-
+| [[Hosidius]] || [[Mariah]] || Table || <sup>3</sup>{{plinkp|Teak plank}} || Sink || <sup>1</sup>{{plinkp|Steel bar}}<br/><sup>&nbsp;Repair&nbsp;</sup> || Cooking shelves || <sup>2</sup>{{plinkp|Teak plank}} || Cupboard || <sup>2</sup>{{plinkp|Teak plank}} || Bed || <sup>2</sup>{{plinkp|Teak plank}} || Small table (W) || <sup>2</sup>{{plinkp|Teak plank}} ||  ||  ||  ||  || 11 || 1 || 3162
+|-
+! colspan="15" style="text-align:right;" | Estimated cost: !! colspan="3" | 11 - 14 planks !! colspan="3" | 0 - 1 bars (67%)
+|-
+| [[Varrock]] || [[Bob (Mahogany Homes)|Bob]] || Large table || <sup>4</sup>{{plinkp|Teak plank}} ||  ||  || Cabinet (S) || <sup>2</sup>{{plinkp|Teak plank}} ||  ||  || Bookcase (S) || <sup>2</sup>{{plinkp|Teak plank}} || Bookcase (N) || <sup>2</sup>{{plinkp|Teak plank}} || Wardrobe || <sup>2</sup>{{plinkp|Teak plank}} || Drawers || <sup>2</sup>{{plinkp|Teak plank}} || 14 || 0 || 3258
+|-
+| [[Varrock]] || [[Bob (Mahogany Homes)|Bob]] || Large table || <sup>4</sup>{{plinkp|Teak plank}} || Grandfather clock || <sup>1</sup>{{plinkp|Teak plank}}<br/><sup>Repair</sup> || Cabinet (S) || <sup>2</sup>{{plinkp|Teak plank}} || Cabinet (N) || <sup>2</sup>{{plinkp|Teak plank}} || Bookcase (S) || <sup>2</sup>{{plinkp|Teak plank}} || Bookcase (N) || <sup>2</sup>{{plinkp|Teak plank}} || Wardrobe || <sup>2</sup>{{plinkp|Teak plank}} || Drawers || <sup>2</sup>{{plinkp|Teak plank}} || 17 || 0 || 3592
+|-
+| [[Varrock]] || [[Bob (Mahogany Homes)|Bob]] || Large table || <sup>4</sup>{{plinkp|Teak plank}} || Grandfather clock || <sup>1</sup>{{plinkp|Teak plank}}<br/><sup>Repair</sup> || Cabinet (S) || <sup>2</sup>{{plinkp|Teak plank}} || Cabinet (N) || <sup>2</sup>{{plinkp|Teak plank}} ||  ||  ||  ||  || Wardrobe || <sup>2</sup>{{plinkp|Teak plank}} || Drawers || <sup>2</sup>{{plinkp|Teak plank}} || 13 || 0 || 3304
+|-
+! colspan="15" style="text-align:right;" | Estimated cost: !! colspan="3" | 13 - 17 planks !! colspan="3" |
+|-
+| [[Varrock]] || [[Jeff (Mahogany Homes)|Jeff]] || Table || <sup>3</sup>{{plinkp|Teak plank}} || Bookcase || <sup>2</sup>{{plinkp|Teak plank}} || Shelves || <sup>2</sup>{{plinkp|Teak plank}} || Bed || <sup>3</sup>{{plinkp|Teak plank}} || Drawers || <sup>2</sup>{{plinkp|Teak plank}} || Dresser || <sup>2</sup>{{plinkp|Teak plank}} || Mirror || <sup>1</sup>{{plinkp|Teak plank}}<br/><sup>Repair</sup> || Chair || <sup>1</sup>{{plinkp|Teak plank}} || 16 || 0 || 3520
+|-
+| [[Varrock]] || [[Jeff (Mahogany Homes)|Jeff]] || Table || <sup>3</sup>{{plinkp|Teak plank}} || Bookcase || <sup>2</sup>{{plinkp|Teak plank}} || Shelves || <sup>2</sup>{{plinkp|Teak plank}} ||  ||  ||  ||  || Dresser || <sup>2</sup>{{plinkp|Teak plank}} || Mirror || <sup>1</sup>{{plinkp|Teak plank}}<br/><sup>Repair</sup> || Chair || <sup>1</sup>{{plinkp|Teak plank}} || 11 || 0 || 3160
+|-
+| [[Varrock]] || [[Jeff (Mahogany Homes)|Jeff]] || Table || <sup>3</sup>{{plinkp|Teak plank}} || Bookcase || <sup>2</sup>{{plinkp|Teak plank}} || Shelves || <sup>2</sup>{{plinkp|Teak plank}} || Bed || <sup>3</sup>{{plinkp|Teak plank}} || Drawers || <sup>2</sup>{{plinkp|Teak plank}} ||  ||  || Mirror || <sup>1</sup>{{plinkp|Teak plank}}<br/><sup>Repair</sup> ||  ||  || 13 || 0 || 3304
+|-
+! colspan="15" style="text-align:right;" | Estimated cost: !! colspan="3" | 11 - 16 planks !! colspan="3" |
+|-
+| [[Varrock]] || [[Sarah (Mahogany Homes)|Sarah]] || Table || <sup>3</sup>{{plinkp|Teak plank}} || Bed || <sup>2</sup>{{plinkp|Teak plank}} || Dresser || <sup>2</sup>{{plinkp|Teak plank}} || Small table || <sup>2</sup>{{plinkp|Teak plank}} || Range || <sup>1</sup>{{plinkp|Steel bar}}<br/><sup>&nbsp;Repair&nbsp;</sup> || Shelves || <sup>3</sup>{{plinkp|Teak plank}} ||  ||  ||  ||  || 12 || 1 || 3162
+|-
+| [[Varrock]] || [[Sarah (Mahogany Homes)|Sarah]] || Table || <sup>3</sup>{{plinkp|Teak plank}} || Bed || <sup>2</sup>{{plinkp|Teak plank}} || Dresser || <sup>2</sup>{{plinkp|Teak plank}} || Small table || <sup>2</sup>{{plinkp|Teak plank}} ||  ||  || Shelves || <sup>3</sup>{{plinkp|Teak plank}} ||  ||  ||  ||  || 12 || 0 || 3042
+|-
+! colspan="15" style="text-align:right;" | Estimated cost: !! colspan="3" | 12 planks !! colspan="3" | 0 - 1 bars (50%)
+|}
+
+===Expert===
+The average cost for an Expert contract is 12.85 {{ilink|Mahogany plank|pic=Mahogany plank|txt=Mahogany planks}} and 0.52 {{ilink|Steel bar|pic=Steel bar|txt=Steel bars}}, or {{Coins| {{#expr:( 12.85 * {{GEP|Mahogany plank}} + 0.52 * {{GEP|Steel bar}} )}} }}.
+
+The average reward for an Expert contract is {{SCP|Construction|4,378.8xp}}. With a full [[Construction outfit]], the average reward increases to {{SCP|Construction|4,419.6xp}}.
+
+{| class="wikitable"
+! Region !! Homeowner !! colspan="2" | [[RuneScape:Varbit/10554|(10554)]] !! colspan="2" | [[RuneScape:Varbit/10555|(10555)]] !! colspan="2" | [[RuneScape:Varbit/10556|(10556)]] !! colspan="2" | [[RuneScape:Varbit/10557|(10557)]] !! colspan="2" | [[RuneScape:Varbit/10558|(10558)]] !! colspan="2" | [[RuneScape:Varbit/10559|(10559)]] !! colspan="2" | [[RuneScape:Varbit/10560|(10560)]] !! colspan="2" | [[RuneScape:Varbit/10561|(10561)]] !! Planks !! Bars !! XP
+|-
+| [[Ardougne]] || [[Jess]] || Drawers (W) || <sup>2</sup>{{plinkp|Mahogany plank}} || Drawers (E) || <sup>2</sup>{{plinkp|Mahogany plank}} || Cabinet (W) || <sup>2</sup>{{plinkp|Mahogany plank}} || Cabinet (E) || <sup>2</sup>{{plinkp|Mahogany plank}} || Bed || <sup>3</sup>{{plinkp|Mahogany plank}} || Table || <sup>3</sup>{{plinkp|Mahogany plank}} ||  ||  || Bathtub || <sup>1</sup>{{plinkp|Steel bar}}<br/><sup>&nbsp;Repair&nbsp;</sup> || 14 || 1 || 4438
+|-
+| [[Ardougne]] || [[Jess]] || Drawers (W) || <sup>2</sup>{{plinkp|Mahogany plank}} || Drawers (E) || <sup>2</sup>{{plinkp|Mahogany plank}} || Cabinet (W) || <sup>2</sup>{{plinkp|Mahogany plank}} || Cabinet (E) || <sup>2</sup>{{plinkp|Mahogany plank}} || Bed || <sup>3</sup>{{plinkp|Mahogany plank}} || Table || <sup>3</sup>{{plinkp|Mahogany plank}} || Grandfather clock || <sup>1</sup>{{plinkp|Mahogany plank}}<br/><sup>Repair</sup> || Bathtub || <sup>1</sup>{{plinkp|Steel bar}}<br/><sup>&nbsp;Repair&nbsp;</sup> || 15 || 1 || 4678
+|-
+| [[Ardougne]] || [[Jess]] || Drawers (W) || <sup>2</sup>{{plinkp|Mahogany plank}} || Drawers (E) || <sup>2</sup>{{plinkp|Mahogany plank}} || Cabinet (W) || <sup>2</sup>{{plinkp|Mahogany plank}} || Cabinet (E) || <sup>2</sup>{{plinkp|Mahogany plank}} || Bed || <sup>3</sup>{{plinkp|Mahogany plank}} || Table || <sup>3</sup>{{plinkp|Mahogany plank}} || Grandfather clock || <sup>1</sup>{{plinkp|Mahogany plank}}<br/><sup>Repair</sup> ||  ||  || 15 || 0 || 4558
+|-
+! colspan="15" style="text-align:right;" | Estimated cost: !! colspan="3" | 14 - 15 planks !! colspan="3" | 0 - 1 bars (67%)
+|-
+| [[Ardougne]] || [[Noella]] || Dresser || <sup>2</sup>{{plinkp|Mahogany plank}} || Cupboard || <sup>2</sup>{{plinkp|Mahogany plank}} ||  ||  || Mirror || <sup>1</sup>{{plinkp|Mahogany plank}}<br/><sup>Repair</sup> || Drawers || <sup>2</sup>{{plinkp|Mahogany plank}} || Table (W) || <sup>3</sup>{{plinkp|Mahogany plank}} || Table (E) || <sup>3</sup>{{plinkp|Mahogany plank}} || Grandfather clock || <sup>1</sup>{{plinkp|Mahogany plank}}<br/><sup>Repair</sup> || 14 || 0 || 4574
+|-
+| [[Ardougne]] || [[Noella]] || Dresser || <sup>2</sup>{{plinkp|Mahogany plank}} || Cupboard || <sup>2</sup>{{plinkp|Mahogany plank}} || Hat stand || <sup>1</sup>{{plinkp|Mahogany plank}}<br/><sup>Repair</sup> || Mirror || <sup>1</sup>{{plinkp|Mahogany plank}}<br/><sup>Repair</sup> || Drawers || <sup>2</sup>{{plinkp|Mahogany plank}} || Table (W) || <sup>3</sup>{{plinkp|Mahogany plank}} || Table (E) || <sup>3</sup>{{plinkp|Mahogany plank}} || Grandfather clock || <sup>1</sup>{{plinkp|Mahogany plank}}<br/><sup>Repair</sup> || 15 || 0 || 4814
+|-
+| [[Ardougne]] || [[Noella]] || Dresser || <sup>2</sup>{{plinkp|Mahogany plank}} || Cupboard || <sup>2</sup>{{plinkp|Mahogany plank}} || Hat stand || <sup>1</sup>{{plinkp|Mahogany plank}}<br/><sup>Repair</sup> || Mirror || <sup>1</sup>{{plinkp|Mahogany plank}}<br/><sup>Repair</sup> || Drawers || <sup>2</sup>{{plinkp|Mahogany plank}} || Table (W) || <sup>3</sup>{{plinkp|Mahogany plank}} ||  ||  || Grandfather clock || <sup>1</sup>{{plinkp|Mahogany plank}}<br/><sup>Repair</sup> || 12 || 0 || 4478
+|-
+! colspan="15" style="text-align:right;" | Estimated cost: !! colspan="3" | 12 - 15 planks !! colspan="3" |
+|-
+| [[Ardougne]] || [[Ross]] ||  ||  || Drawers (N) || <sup>2</sup>{{plinkp|Mahogany plank}} || Drawers (S) || <sup>2</sup>{{plinkp|Mahogany plank}} || Double bed || <sup>3</sup>{{plinkp|Mahogany plank}} || Hat stand || <sup>1</sup>{{plinkp|Mahogany plank}}<br/><sup>Repair</sup> || Bed || <sup>2</sup>{{plinkp|Mahogany plank}} || Mirror || <sup>1</sup>{{plinkp|Mahogany plank}}<br/><sup>Repair</sup> ||  ||  || 11 || 0 || 4238
+|-
+| [[Ardougne]] || [[Ross]] || Range || <sup>1</sup>{{plinkp|Steel bar}}<br/><sup>&nbsp;Repair&nbsp;</sup> || Drawers (N) || <sup>2</sup>{{plinkp|Mahogany plank}} || Drawers (S) || <sup>2</sup>{{plinkp|Mahogany plank}} || Double bed || <sup>3</sup>{{plinkp|Mahogany plank}} || Hat stand || <sup>1</sup>{{plinkp|Mahogany plank}}<br/><sup>Repair</sup> || Bed || <sup>2</sup>{{plinkp|Mahogany plank}} || Mirror || <sup>1</sup>{{plinkp|Mahogany plank}}<br/><sup>Repair</sup> ||  ||  || 11 || 1 || 4358
+|-
+| [[Ardougne]] || [[Ross]] || Range || <sup>1</sup>{{plinkp|Steel bar}}<br/><sup>&nbsp;Repair&nbsp;</sup> || Drawers (N) || <sup>2</sup>{{plinkp|Mahogany plank}} || Drawers (S) || <sup>2</sup>{{plinkp|Mahogany plank}} || Double bed || <sup>3</sup>{{plinkp|Mahogany plank}} || Hat stand || <sup>1</sup>{{plinkp|Mahogany plank}}<br/><sup>Repair</sup> || Bed || <sup>2</sup>{{plinkp|Mahogany plank}} ||  ||  ||  ||  || 10 || 1 || 4118
+|-
+! colspan="15" style="text-align:right;" | Estimated cost: !! colspan="3" | 10 - 11 planks !! colspan="3" | 0 - 1 bars (67%)
+|-
+| [[Falador]] || [[Larry (Mahogany Homes)|Larry]] ||  ||  || Drawers (N) || <sup>2</sup>{{plinkp|Mahogany plank}} || Drawers (S) || <sup>2</sup>{{plinkp|Mahogany plank}} || Table (D) || <sup>3</sup>{{plinkp|Mahogany plank}} || Hat stand || <sup>1</sup>{{plinkp|Mahogany plank}}<br/><sup>Repair</sup> || Table (U) || <sup>3</sup>{{plinkp|Mahogany plank}} || Grandfather clock || <sup>1</sup>{{plinkp|Mahogany plank}}<br/><sup>Repair</sup> ||  ||  || 12 || 0 || 4350
+|-
+| [[Falador]] || [[Larry (Mahogany Homes)|Larry]] || Range || <sup>1</sup>{{plinkp|Steel bar}}<br/><sup>&nbsp;Repair&nbsp;</sup> || Drawers (N) || <sup>2</sup>{{plinkp|Mahogany plank}} || Drawers (S) || <sup>2</sup>{{plinkp|Mahogany plank}} || Table (D) || <sup>3</sup>{{plinkp|Mahogany plank}} || Hat stand || <sup>1</sup>{{plinkp|Mahogany plank}}<br/><sup>Repair</sup> || Table (U) || <sup>3</sup>{{plinkp|Mahogany plank}} || Grandfather clock || <sup>1</sup>{{plinkp|Mahogany plank}}<br/><sup>Repair</sup> ||  ||  || 12 || 1 || 4470
+|-
+| [[Falador]] || [[Larry (Mahogany Homes)|Larry]] || Range || <sup>1</sup>{{plinkp|Steel bar}}<br/><sup>&nbsp;Repair&nbsp;</sup> || Drawers (N) || <sup>2</sup>{{plinkp|Mahogany plank}} || Drawers (S) || <sup>2</sup>{{plinkp|Mahogany plank}} || Table (D) || <sup>3</sup>{{plinkp|Mahogany plank}} || Hat stand || <sup>1</sup>{{plinkp|Mahogany plank}}<br/><sup>Repair</sup> || Table (U) || <sup>3</sup>{{plinkp|Mahogany plank}} || Grandfather clock || <sup>1</sup>{{plinkp|Mahogany plank}}<br/><sup>Repair</sup> ||  ||  || 12 || 1 || 4470
+|-
+! colspan="15" style="text-align:right;" | Estimated cost: !! colspan="3" | 12 planks !! colspan="3" | 0 - 1 bars (67%)
+|-
+| [[Falador]] || [[Norman]] || Range || <sup>1</sup>{{plinkp|Steel bar}}<br/><sup>&nbsp;Repair&nbsp;</sup> || Grandfather clock || <sup>1</sup>{{plinkp|Mahogany plank}}<br/><sup>Repair</sup> || Table || <sup>3</sup>{{plinkp|Mahogany plank}} || Double bed || <sup>2</sup>{{plinkp|Mahogany plank}} || Bookshelf || <sup>2</sup>{{plinkp|Mahogany plank}} || Drawers || <sup>3</sup>{{plinkp|Mahogany plank}} || Small table || <sup>2</sup>{{plinkp|Mahogany plank}} ||  ||  || 13 || 1 || 4454
+|-
+| [[Falador]] || [[Norman]] || Range || <sup>1</sup>{{plinkp|Steel bar}}<br/><sup>&nbsp;Repair&nbsp;</sup> ||  ||  || Table || <sup>3</sup>{{plinkp|Mahogany plank}} || Double bed || <sup>2</sup>{{plinkp|Mahogany plank}} || Bookshelf || <sup>2</sup>{{plinkp|Mahogany plank}} || Drawers || <sup>3</sup>{{plinkp|Mahogany plank}} || Small table || <sup>2</sup>{{plinkp|Mahogany plank}} ||  ||  || 12 || 1 || 4214
+|-
+| [[Falador]] || [[Norman]] ||  ||  || Grandfather clock || <sup>1</sup>{{plinkp|Mahogany plank}}<br/><sup>Repair</sup> || Table || <sup>3</sup>{{plinkp|Mahogany plank}} || Double bed || <sup>2</sup>{{plinkp|Mahogany plank}} || Bookshelf || <sup>2</sup>{{plinkp|Mahogany plank}} || Drawers || <sup>3</sup>{{plinkp|Mahogany plank}} || Small table || <sup>2</sup>{{plinkp|Mahogany plank}} ||  ||  || 13 || 0 || 4334
+|-
+! colspan="15" style="text-align:right;" | Estimated cost: !! colspan="3" | 12 - 13 planks !! colspan="3" | 0 - 1 bars (67%)
+|-
+| [[Falador]] || [[Tau]] || Sink || <sup>1</sup>{{plinkp|Steel bar}}<br/><sup>&nbsp;Repair&nbsp;</sup> || Table (S) || <sup>3</sup>{{plinkp|Mahogany plank}} || Table (N) || <sup>3</sup>{{plinkp|Mahogany plank}} || Cupboard || <sup>2</sup>{{plinkp|Mahogany plank}} || Shelves (W) || <sup>2</sup>{{plinkp|Mahogany plank}} || Shelves (E) || <sup>2</sup>{{plinkp|Mahogany plank}} ||  ||  ||  ||  || 12 || 1 || 4214
+|-
+| [[Falador]] || [[Tau]] ||  ||  || Table (S) || <sup>3</sup>{{plinkp|Mahogany plank}} || Table (N) || <sup>3</sup>{{plinkp|Mahogany plank}} || Cupboard || <sup>2</sup>{{plinkp|Mahogany plank}} || Shelves (W) || <sup>2</sup>{{plinkp|Mahogany plank}} || Shelves (E) || <sup>2</sup>{{plinkp|Mahogany plank}} || Hat stand || <sup>1</sup>{{plinkp|Mahogany plank}}<br/><sup>Repair</sup> ||  ||  || 13 || 0 || 4334
+|-
+| [[Falador]] || [[Tau]] || Sink || <sup>1</sup>{{plinkp|Steel bar}}<br/><sup>&nbsp;Repair&nbsp;</sup> || Table (S) || <sup>3</sup>{{plinkp|Mahogany plank}} || Table (N) || <sup>3</sup>{{plinkp|Mahogany plank}} || Cupboard || <sup>2</sup>{{plinkp|Mahogany plank}} || Shelves (W) || <sup>2</sup>{{plinkp|Mahogany plank}} || Shelves (E) || <sup>2</sup>{{plinkp|Mahogany plank}} || Hat stand || <sup>1</sup>{{plinkp|Mahogany plank}}<br/><sup>Repair</sup> ||  ||  || 13 || 1 || 4454
+|-
+! colspan="15" style="text-align:right;" | Estimated cost: !! colspan="3" | 12 - 13 planks !! colspan="3" | 0 - 1 bars (67%)
+|-
+| [[Hosidius]] || [[Barbara]] || Grandfather clock || <sup>1</sup>{{plinkp|Steel bar}}<br/><sup>&nbsp;Repair&nbsp;</sup> || Range || <sup>1</sup>{{plinkp|Mahogany plank}}<br/><sup>Repair</sup> || Table || <sup>2</sup>{{plinkp|Mahogany plank}} || Drawers || <sup>3</sup>{{plinkp|Mahogany plank}} || Bed || <sup>2</sup>{{plinkp|Mahogany plank}} || Chair (N) || <sup>1</sup>{{plinkp|Mahogany plank}} || Chair (S) || <sup>1</sup>{{plinkp|Mahogany plank}} ||  ||  || 10 || 1 || 4118
+|-
+| [[Hosidius]] || [[Barbara]] || Grandfather clock || <sup>1</sup>{{plinkp|Steel bar}}<br/><sup>&nbsp;Repair&nbsp;</sup> ||  ||  || Table || <sup>2</sup>{{plinkp|Mahogany plank}} || Drawers || <sup>3</sup>{{plinkp|Mahogany plank}} || Bed || <sup>2</sup>{{plinkp|Mahogany plank}} || Chair (N) || <sup>1</sup>{{plinkp|Mahogany plank}} || Chair (S) || <sup>1</sup>{{plinkp|Mahogany plank}} ||  ||  || 9 || 1 || 3878
+|-
+| [[Hosidius]] || [[Barbara]] ||  ||  || Range || <sup>1</sup>{{plinkp|Mahogany plank}}<br/><sup>Repair</sup> || Table || <sup>2</sup>{{plinkp|Mahogany plank}} || Drawers || <sup>3</sup>{{plinkp|Mahogany plank}} || Bed || <sup>2</sup>{{plinkp|Mahogany plank}} || Chair (N) || <sup>1</sup>{{plinkp|Mahogany plank}} || Chair (S) || <sup>1</sup>{{plinkp|Mahogany plank}} ||  ||  || 10 || 0 || 3998
+|-
+! colspan="15" style="text-align:right;" | Estimated cost: !! colspan="3" | 9 - 10 planks !! colspan="3" | 0 - 1 bars (67%)
+|-
+| [[Hosidius]] || [[Leela (Mahogany Homes)|Leela]] || Small table (N) || <sup>2</sup>{{plinkp|Mahogany plank}} || Small table (S) || <sup>2</sup>{{plinkp|Mahogany plank}} ||  ||  || Double bed || <sup>3</sup>{{plinkp|Mahogany plank}} || Table (U) || <sup>3</sup>{{plinkp|Mahogany plank}} || Mirror || <sup>1</sup>{{plinkp|Mahogany plank}}<br/><sup>Repair</sup> || Cupboard || <sup>2</sup>{{plinkp|Mahogany plank}} ||  ||  || 13 || 0 || 4334
+|-
+| [[Hosidius]] || [[Leela (Mahogany Homes)|Leela]] || Small table (N) || <sup>2</sup>{{plinkp|Mahogany plank}} || Small table (S) || <sup>2</sup>{{plinkp|Mahogany plank}} || Sink || <sup>1</sup>{{plinkp|Steel bar}}<br/><sup>&nbsp;Repair&nbsp;</sup> || Double bed || <sup>3</sup>{{plinkp|Mahogany plank}} || Table (U) || <sup>3</sup>{{plinkp|Mahogany plank}} || Mirror || <sup>1</sup>{{plinkp|Mahogany plank}}<br/><sup>Repair</sup> || Cupboard || <sup>2</sup>{{plinkp|Mahogany plank}} ||  ||  || 13 || 1 || 4454
+|-
+| [[Hosidius]] || [[Leela (Mahogany Homes)|Leela]] || Small table (N) || <sup>2</sup>{{plinkp|Mahogany plank}} || Small table (S) || <sup>2</sup>{{plinkp|Mahogany plank}} || Sink || <sup>1</sup>{{plinkp|Steel bar}}<br/><sup>&nbsp;Repair&nbsp;</sup> || Double bed || <sup>3</sup>{{plinkp|Mahogany plank}} || Table (U) || <sup>3</sup>{{plinkp|Mahogany plank}} ||  ||  || Cupboard || <sup>2</sup>{{plinkp|Mahogany plank}} ||  ||  || 12 || 1 || 4214
+|-
+! colspan="15" style="text-align:right;" | Estimated cost: !! colspan="3" | 12 - 13 planks !! colspan="3" | 0-1 bars (67%)
+|-
+| [[Hosidius]] || [[Mariah]] || Table || <sup>3</sup>{{plinkp|Mahogany plank}} || Sink || <sup>1</sup>{{plinkp|Steel bar}}<br/><sup>&nbsp;Repair&nbsp;</sup> || Cooking shelves || <sup>2</sup>{{plinkp|Mahogany plank}} || Cupboard || <sup>2</sup>{{plinkp|Mahogany plank}} || Bed || <sup>2</sup>{{plinkp|Mahogany plank}} || Small table (W) || <sup>2</sup>{{plinkp|Mahogany plank}} || Small table (E) || <sup>2</sup>{{plinkp|Mahogany plank}} || Hat stand || <sup>1</sup>{{plinkp|Mahogany plank}}<br/><sup>Repair</sup> || 14 || 1 || 4566
+|-
+| [[Hosidius]] || [[Mariah]] || Table || <sup>3</sup>{{plinkp|Mahogany plank}} ||  ||                                                                        || Cooking shelves || <sup>2</sup>{{plinkp|Mahogany plank}} || Cupboard || <sup>2</sup>{{plinkp|Mahogany plank}} || Bed || <sup>2</sup>{{plinkp|Mahogany plank}} || Small table (W) || <sup>2</sup>{{plinkp|Mahogany plank}} || Small table (E) || <sup>2</sup>{{plinkp|Mahogany plank}} || Hat stand || <sup>1</sup>{{plinkp|Mahogany plank}}<br/><sup>Repair</sup> || 14 || 0 || 4446
+|-
+| [[Hosidius]] || [[Mariah]] || Table || <sup>3</sup>{{plinkp|Mahogany plank}} || Sink || <sup>1</sup>{{plinkp|Steel bar}}<br/><sup>&nbsp;Repair&nbsp;</sup> || Cooking shelves || <sup>2</sup>{{plinkp|Mahogany plank}} || Cupboard || <sup>2</sup>{{plinkp|Mahogany plank}} || Bed || <sup>2</sup>{{plinkp|Mahogany plank}} || Small table (W) || <sup>2</sup>{{plinkp|Mahogany plank}} || Small table (E) || <sup>2</sup>{{plinkp|Mahogany plank}} ||  ||  || 13 || 1 || 4326
+|-
+! colspan="15" style="text-align:right;" | Estimated cost: !! colspan="3" | 13 - 14 planks !! colspan="3" | 0-1 bars (67%)
+|-
+| [[Varrock]] || [[Bob (Mahogany Homes)|Bob]] || Large table || <sup>4</sup>{{plinkp|Mahogany plank}} || Grandfather clock || <sup>1</sup>{{plinkp|Mahogany plank}}<br/><sup>Repair</sup> || Cabinet (S) || <sup>2</sup>{{plinkp|Mahogany plank}} || Cabinet (N) || <sup>2</sup>{{plinkp|Mahogany plank}} || Bookcase (S) || <sup>2</sup>{{plinkp|Mahogany plank}} || Bookcase (N) || <sup>2</sup>{{plinkp|Mahogany plank}} || Wardrobe || <sup>2</sup>{{plinkp|Mahogany plank}} || Drawers || <sup>2</sup>{{plinkp|Mahogany plank}} || 17 || 0 || 4782
+|-
+| [[Varrock]] || [[Bob (Mahogany Homes)|Bob]] || Large table || <sup>4</sup>{{plinkp|Mahogany plank}} ||  ||  || Cabinet (S) || <sup>2</sup>{{plinkp|Mahogany plank}} || Cabinet (N) || <sup>2</sup>{{plinkp|Mahogany plank}} || Bookcase (S) || <sup>2</sup>{{plinkp|Mahogany plank}} || Bookcase (N) || <sup>2</sup>{{plinkp|Mahogany plank}} || Wardrobe || <sup>2</sup>{{plinkp|Mahogany plank}} || Drawers || <sup>2</sup>{{plinkp|Mahogany plank}} || 16 || 0 || 4542
+|-
+! colspan="15" style="text-align:right;" | Estimated cost: !! colspan="3" | 16 - 17 planks !! colspan="3" |
+|-
+| [[Varrock]] || [[Jeff (Mahogany Homes)|Jeff]] || Table || <sup>3</sup>{{plinkp|Mahogany plank}} || Bookcase || <sup>2</sup>{{plinkp|Mahogany plank}} || Shelves || <sup>2</sup>{{plinkp|Mahogany plank}} || Bed || <sup>3</sup>{{plinkp|Mahogany plank}} || Drawers || <sup>2</sup>{{plinkp|Mahogany plank}} || Dresser || <sup>2</sup>{{plinkp|Mahogany plank}} || Mirror || <sup>1</sup>{{plinkp|Mahogany plank}}<br/><sup>Repair</sup> || Chair || <sup>1</sup>{{plinkp|Mahogany plank}} || 16 || 0 || 4670
+|-
+| [[Varrock]] || [[Jeff (Mahogany Homes)|Jeff]] || Table || <sup>3</sup>{{plinkp|Mahogany plank}} || Bookcase || <sup>2</sup>{{plinkp|Mahogany plank}} || Shelves || <sup>2</sup>{{plinkp|Mahogany plank}} || Bed || <sup>3</sup>{{plinkp|Mahogany plank}} || Drawers || <sup>2</sup>{{plinkp|Mahogany plank}} || Dresser || <sup>2</sup>{{plinkp|Mahogany plank}} ||  ||  || Chair || <sup>1</sup>{{plinkp|Mahogany plank}} || 15 || 0 || 4430
+|-
+! colspan="15" style="text-align:right;" | Estimated cost: !! colspan="3" | 15 - 16 planks !! colspan="3" |
+|-
+| [[Varrock]] || [[Sarah (Mahogany Homes)|Sarah]] || Table || <sup>3</sup>{{plinkp|Mahogany plank}} || Bed || <sup>2</sup>{{plinkp|Mahogany plank}} || Dresser || <sup>2</sup>{{plinkp|Mahogany plank}} || Small table || <sup>2</sup>{{plinkp|Mahogany plank}} || Range || <sup>1</sup>{{plinkp|Steel bar}}<br/><sup>&nbsp;Repair&nbsp;</sup> || Shelves || <sup>3</sup>{{plinkp|Mahogany plank}} ||  ||  ||  ||  || 12 || 1 || 4102
+|-
+| [[Varrock]] || [[Sarah (Mahogany Homes)|Sarah]] || Table || <sup>3</sup>{{plinkp|Mahogany plank}} || Bed || <sup>2</sup>{{plinkp|Mahogany plank}} || Dresser || <sup>2</sup>{{plinkp|Mahogany plank}} || Small table || <sup>2</sup>{{plinkp|Mahogany plank}} ||  ||  || Shelves || <sup>3</sup>{{plinkp|Mahogany plank}} ||  ||  ||  ||  || 12 || 0 || 3982
+|-
+! colspan="15" style="text-align:right;" | Estimated cost: !! colspan="3" | 12 planks !! colspan="3" | 0 - 1 bars (50%)
+|}
+
+{{Mahogany Homes}}

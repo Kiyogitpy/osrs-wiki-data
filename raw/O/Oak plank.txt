@@ -1,0 +1,130 @@
+{{External|rs|dw=Oak Plank}}
+{{Infobox Item
+|name = Oak plank
+|image = [[File:Oak plank.png]]
+|release = [[31 May]] [[2006]]
+|update = PLAYER-OWNED HOUSES!
+|members = Yes
+|quest = No
+|tradeable = Yes
+|equipable = No
+|stackable = No
+|noteable = Yes
+|options = Drop
+|examine = A plank of sturdy oak.
+|value = 250
+|weight = 0.800
+|exchange = Yes
+|id = 8778
+}}
+[[File:Oak plank detail.png|left|130px]]
+'''Oak planks''' are a type of [[planks|plank]] in the [[Construction]] [[skill]]. Each plank gives 60 Construction [[experience]] when used. 
+
+A single oak plank is worth on average of ~175 experience when used in novice [[Mahogany Homes]] contracts (including completion bonus), and 150 experience when used to fix the [[Bridge (Hallowed Sepulchre)|broken bridges]] in the [[Hallowed Sepulchre]], also requiring [[mithril nails]]. 
+
+Oak planks are most commonly obtained from hunting [[Eclectic implings]], fighting [[Vet'ion]]/[[Calvar'ion]], and as a common reward from [[Clue scroll (elite)|elite]] [[clue scroll]]s.
+
+==Creation==
+===Sawmill===
+<tabber>
+Sawmill=
+{{Recipe
+|members = Yes
+|ticks = 1
+|facilities = Sawmill
+|mat1 = Oak logs
+|mat2 = Coins
+|mat2quantity = 250
+|mat2cost = 1
+|output1 = Oak plank
+|output1subtxt = Sawmill
+}}
+|-|
+Sawmill + Sawmill coupon=
+{{Recipe
+|members = Yes
+|ticks = 1
+|facilities = Sawmill
+|mat1 = Oak logs
+|mat2 = Sawmill coupon (oak plank)
+|output1 = Oak plank
+|output1subtxt = Sawmill + Sawmill coupon
+}}
+|-|
+Sawmill + Sawmill voucher=
+{{Recipe
+|members = Yes
+|ticks = 1
+|facilities = Sawmill
+|mat1 = Oak logs
+|mat2 = Coins
+|mat3 = Sawmill voucher
+|mat2quantity = 250
+|mat2cost = 1
+|output1 = Oak plank
+|output1quantity = 2
+|output1subtxt = Sawmill + Sawmill voucher
+}}
+</tabber>
+
+===Plank make===
+<tabber>
+Plank Make=
+{{Recipe
+|skill1 = Magic
+|skill1lvl = 86
+|skill1boostable = Yes
+|skill1exp = 90
+|notes = {{SCP|Quest}} Completion of [[Dream Mentor]]
+|members = Yes
+|ticks = 5
+|ticksnote = Manual casting is 3 ticks, auto-casting is 5 ticks
+|mat1 = Oak logs
+|mat2 = Coins
+|mat2quantity = 175
+|mat2cost = 1
+|mat3 = Nature rune
+|mat4 = Astral rune
+|mat4quantity = 2
+|mat5 = Earth rune
+|mat5quantity = 15
+|output1 = Oak plank
+|output1subtxt = Plank Make
+}}
+|-|
+Plank Make + Sawmill voucher=
+{{Recipe
+|skill1 = Magic
+|skill1lvl = 86
+|skill1boostable = Yes
+|skill1exp = 90
+|notes = {{SCP|Quest}} Completion of [[Dream Mentor]]
+|members = Yes
+|ticks = 5
+|ticksnote = Manual casting is 3 ticks, auto-casting is 6 ticks
+|mat1 = Oak logs
+|mat2 = Coins
+|mat2quantity = 175
+|mat2cost = 1
+|mat3 = Nature rune
+|mat4 = Astral rune
+|mat4quantity = 2
+|mat5 = Earth rune
+|mat5quantity = 15
+|mat6 = Sawmill voucher
+|output1 = Oak plank
+|output1quantity = 2
+|output1subtxt = Plank Make + Sawmill voucher
+}}
+</tabber>
+
+==Money making==
+{{Mmgsection|Making oak planks}}
+
+==Products==
+{{Uses material list|Oak plank}}
+
+==Item sources==
+{{Drop sources|Oak plank}}
+
+{{Construction items}}

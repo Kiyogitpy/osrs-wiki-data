@@ -1,0 +1,84 @@
+{{Map|align=right|width=200|height=480|x=3867|y=6305|mapID=-1|zoom=1|caption=World entities' actual positions on the map.}}
+A '''world entity''' is a portion of the map that is projected onto another location, typically the [[ocean]]. Named entities are denoted by pink text in the right-click [[Choose Option]] menu. Players and NPCs can move relative to a world entity and interact with items and objects placed inside it, while the entity itself is free to rotate and move across the map. Currently, the only examples of world entities are [[boats]] belonging to players and NPCs, and [[Deep sea trawling#Shoals|trawling shoals]].
+
+==List of world entities==
+{| class="wikitable align-center-1 align-center-2"
+!Type
+![[Minimap#Markers|Icon]]
+!Name
+!Crew
+|-
+|1
+|[[File:Map icon - Raft.png]]
+|[[Raft]]
+|Players, [[crewmates]]
+|-
+|rowspan=2 | 2
+|rowspan=2 | [[File:Map icon - Skiff.png]]
+|[[Skiff]]
+|Players, crewmates
+|-
+|style="text-align:left;" | [[Skiff (Will and Anne)]]
+|style="text-align:left;" | Players, [[Will]], [[Anne]]
+|-
+|3
+|[[File:Map icon - Sloop.png]]
+|[[Sloop]]
+|Players, crewmates
+|-
+|4
+|{{NA}}
+|[[Deep sea trawling#Shoals|Trawling shoals]]
+|{{NA}}
+|-
+|6
+|[[File:Map icon - Charter ship.png]]
+|[[Charter ship (patrolling boat)|Charter ship (underway)]]
+|[[Trader Crewmember (Sailing, boat)|Trader crewmembers]]
+|-
+|7
+|[[File:Map icon - Charter ship.png]]
+|[[Pirate ship (Rock Island Prison)]]
+|[[Pirate (Rock Island Prison)|Pirates]]
+|-
+|8
+|[[File:Map icon - Charter ship.png]]
+|[[Strange ship]]
+|[[Sailor (Strange ship)]]
+|-
+|10
+|[[File:Map icon - Skiff.png]]
+|[[Skiff (Barracuda Trials)]]
+|
+|-
+|rowspan=2 | 11
+|rowspan=2 | [[File:Map icon - Skiff.png]]
+|[[Skiff (Captain Reuben)]]
+|[[Captain Reuben]]
+|-
+|style="text-align:left;" | [[Bank boat]]
+|style="text-align:left;" | [[Banker (Bank boat)|Banker]], [[Bank Crab#Bank boat|bank crab]]
+|-
+|rowspan=3 | 12
+|rowspan=3 | [[File:Map icon - Sloop.png]]
+|[[Pirate ship (Feldip Gulf)]]
+|[[Pirate captain (Feldip Gulf)|Pirate captain]], [[Pirate (Feldip Gulf)|pirates]]
+|-
+|style="text-align:left;" | [[Pirate ship (Captain Cotus)]]
+|style="text-align:left;" | [[Captain Cotus]], [[Pirate (Great Sound)|pirates]]
+|-
+|style="text-align:left;" | [[Fremennik ship (Captain Darvald)]]
+|style="text-align:left;" | [[Captain Darvald]], [[Fremennik warrior]]s
+|}
+
+==Movement==
+[[File:Boat directions.png|thumb|right|250px|The 16 directions a world entity may move.]]
+World entities appear to rotate and translate relative to the ocean, but in reality they are stationary rectangles located far off to the north-east, oriented with the bow facing south, being projected onto the map players see. As such, players and NPCs can move ''relative to the entity'' in the typical fashion &ndash; one or two [[Game square|tiles]] at a time along a cartesian grid, when walking or running.
+
+The entities themselves, when projected onto the game world, may be oriented along one of 16 directions, and travel an integer multiple of 0.25 tiles every [[tick]]. Players can interact with external objects, items, and NPCs from within a world entity, and even with such things located on other world entities. For example, they may [[telegrab]] items on the shore from a boat, or speak to [[Rum-dashed Ralph]] aboard his sloop. Nothing fundamentally prohibits such interactions, but certain actions may be disallowed, such as telegrabbing an item sitting on another player's boat.
+
+When two or more world entities overlap, typically only one will continue rendering, and the rest will appear as shadows passing unimpeded beneath. In the case of [[charter ship (patrolling boat)|charter ships]], they do not cause boats to appear as shadows, but will block the movement of any entity sailing into it.
+
+[[File:World entity relative movement.mp4|thumb|left|loop|400px|The player moves relative to the boat while the boat moves relative to the game world.]]
+
+{{Mechanics}}

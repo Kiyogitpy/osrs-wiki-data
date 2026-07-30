@@ -1,0 +1,45 @@
+{{Infobox NPC
+|name = Fishing spot
+|image = [[File:Fishing spot new.webp|300px]]
+|release = [[24 September]] [[2002]]
+|update = Tutorial island
+|members = No
+|location = [[Tutorial Island]]
+|options = Net
+|examine = I can see fish swimming in the water.
+|map = No
+|id = 3317,9478
+|leagueRegion = Misthalin
+}}
+'''Fishing spots''' can be found on [[Tutorial Island]]. These spots are used to introduce the player to fishing and only [[Raw shrimps (Tutorial Island)|shrimps]] can be caught.
+
+==Location==
+{{ObjectTableHead}}
+{{ObjectLocLine
+|name = Fishing spot (Tutorial Island)
+|location = [[Tutorial Island]]
+|members = No
+|mapID = 0
+|plane = 0
+|x:3099,y:3090|x:3101,y:3092|x:3103,y:3092
+|mtype = pin
+|leagueRegion = misthalin
+}}
+
+{{ObjectTableBottom}}
+
+==Fish==
+{{Fishing info
+|name = Fishing spot
+|level = 1
+|xp = 10
+|tool = {{plink|Small fishing net}}
+|bait = Nothing
+|bucket = No
+}}
+{{DropsTableHead}}
+{{DropsLineSkill|name=Raw shrimps (Tutorial Island)|quantity=1|rarity=Always|skill=Fishing|level=1}}
+{{DropsTableBottom}}
+
+{{Tutorial Island}}
+{{Fishing spots}}

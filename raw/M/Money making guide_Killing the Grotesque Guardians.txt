@@ -1,0 +1,227 @@
+{{Mmgtable
+|Activity = Killing [[Grotesque Guardians]]
+|Image = [[File:Fighting_Grotesque_Guardians.png|300px]]
+|Skill =
+* {{SCP|Slayer|75}}
+* {{SCP|Combat|90+}}
+* {{SCP|Prayer|43+}}
+* ({{SCP|Prayer|70+}} and {{SCP|Defence|70+}} recommended to use [[Piety]])
+|Item =
+* Weapons: [[Abyssal Whip]] or better for [[Dusk]], [[Toxic Blowpipe]] for [[Dawn]]
+* Special attack weapon: [[crystal halberd]], [[Saradomin godsword]] or [[dragon claws]]
+* Armour: [[Slayer helmet (i)]], [[Melee equipment]] and [[Ranged equipment]]
+* Food & Potions: [[Shark]]s, [[Divine super combat potion]]s, [[Prayer potion]]s, [[Divine ranging potion]]s
+* Other: A [[rock hammer]] or equivalent
+* See [[Grotesque Guardians/Strategies]] for detailed equipment.
+|Quest = [[Priest in Peril]]
+|Other = Having unlocked the roof with a [[brittle key]]<br />A [[gargoyle]] [[slayer task]]<br />[[King's Ransom]] and having completed the [[Knight Waves Training Grounds]] to use [[Piety]] is recommended
+|Experience1 = Combat
+|Experience1num = 1800
+|Experience2 = Ranged
+|Experience2num = 1800
+|Experience3 = Hitpoints
+|Experience3num = 1200
+|Experience4 = Slayer
+|Experience4num = 1350
+|isperkill = y
+|kph = 24
+|Input1 = Divine super combat potion(4)
+|Input1num = 3
+|Input1isph = y
+|Input2 = Divine ranging potion(4)
+|Input2num = 3
+|Input2isph = y
+|Input3 = Prayer potion(4)
+|Input3num = 10
+|Input3isph = y
+|Input4 = {{Cheap food}}
+|Input4num = 70
+|Input4isph = y
+|Input5 = Zulrah's scales
+|Input5num = 800
+|Input5isph = y
+|Input6 = Amethyst dart
+|Input6num = 160
+|Input6isph = y
+|Output1 = Granite maul
+|Output1num = 1*2*(1/250)
+|Output2 = Granite gloves
+|Output2num = 1*2*(1/500)
+|Output3 = Granite ring
+|Output3num = 1*2*(1/500)
+|Output4 = Granite hammer
+|Output4num = 1*2*(1/750)
+|Output5 = Black tourmaline core
+|Output5num = 1*2*(1/1000)
+|Output6 = Mushroom potato
+|Output6num = 5*2*(10/142)
+|Output7 = Saradomin brew(4)
+|Output7num = 2*2*(8/142)
+|Output8 = Magic potion(2)
+|Output8num = 1*2*(6/142)
+|Output9 = Ranging potion(2)
+|Output9num = 1*2*(6/142)
+|Output10 = Super combat potion(2)
+|Output10num = 1*2*(6/142)
+|Output11 = Prayer potion(4)
+|Output11num = 1.5*2*(4/142)
+|Output12 = Rune pickaxe
+|Output12num = 1*2*(6/142)
+|Output13 = Rune full helm
+|Output13num = 1*2*(5/142)
+|Output14 = Rune platelegs
+|Output14num = 1*2*(5/142)
+|Output15 = Rune 2h sword
+|Output15num = 1*2*(4/142)
+|Output16 = Rune battleaxe
+|Output16num = 1*2*(3/142)
+|Output17 = Dragon longsword
+|Output17num = 1*2*(1/142)
+|Output18 = Adamant boots
+|Output18num = 1*2*(1/142)
+|Output19 = Dragon med helm
+|Output19num = 1*2*(1/142)
+|Output20 = Gold ore
+|Output20num = 45*2*(7/142)
+|Output21 = Adamantite bar
+|Output21num = 32.5*2*(6/142)
+|Output22 = Coal
+|Output22num = 215*2*(5/142)
+|Output23 = Gold bar
+|Output23num = 42.5*2*(6/142)
+|Output24 = Mithril bar
+|Output24num = 40*2*(6/142)
+|Output25 = Runite ore
+|Output25num = 4.5*2*(4/142)
+|Output26 = Runite bar
+|Output26num = 4*2*(3/142)
+|Output27 = Chaos rune
+|Output27num = 125*2*(8/142)
+|Output28 = Death rune
+|Output28num = 110*2*(5/142)
+|Output29 = Dragon dart tip
+|Output29num = 20*2*(5/142)
+|Output30 = Diamond bolt tips
+|Output30num = 125*2*(3/142)
+|Output31 = Dragonstone bolt tips
+|Output31num = 30*2*(2/142)
+|Output32 = Onyx bolt tips
+|Output32num = 12.5*2*(2/142)
+|Output33 = Dragon arrowtips
+|Output33num = 100*2*(1/142)
+|Output34 = Soul rune
+|Output34num = 30*2*(1/142)
+|Output35 = Raw shark
+|Output35num = 20*2*(1.5/142)
+|Output36 = Shark lure
+|Output36num = 40*2*(1.5/142)
+|Output37 = Raw sea turtle
+|Output37num = 20*2*(1/142)
+|Output38 = Coins
+|Output38num = 2*(15000*(10/142) + 25000*(5/142))
+|Output38value = 1
+|Output39 = Crystal key
+|Output39num = 1*2*(5/142)
+|Output40 = Jar of stone
+|Output40num = 1*(1/5000)
+|Location = Top floor in the [[Slayer Tower]]
+|Category = Combat/High
+|Intensity = High
+|Members = Yes
+|Details = '''The listed profit rate assumes {{#var:kph}} kills per hour, but over 30 is possible with maxed stats and gear. Your expected profit will vary depending on your kills per hour.'''
+<!--vardefine-->
+{{#vardefine:oneGuardianLoot|{{#expr:
+
+{{#vardefineecho:guardianUniq|{{#expr:
+2 * (
+1/250*{{GEP|Granite maul}} +
+1/500*{{GEP|Granite gloves}} +
+1/500*{{GEP|Granite ring}} +
+1/750*{{GEP|Granite hammer}} +
+1/1000*{{GEP|Black tourmaline core}} +
+1/5000*{{GEP|Jar of stone}}
+)
+}}}} +
+
+{{#vardefineecho:guardianReg|{{#expr:
+2 * (
+(10/142) * 5 * 1 * {{GEP|Mushroom potato}} +
+(8/142) * 2 * 1 * {{GEP|Saradomin brew(4)}} +
+(6/142) * 1 * 1 * {{GEP|Magic potion(2)}} +
+(6/142) * 1 * 1 * {{GEP|Ranging potion(2)}} +
+(6/142) * 1 * 1 * {{GEP|Super combat potion(2)}} +
+(4/142) * 1.5 * 1 * {{GEP|Prayer potion(4)}} +
+(6/142) * 1 * 1 * {{GEP|Rune pickaxe}} +
+(5/142) * 1 * 1 * {{GEP|Rune full helm}} +
+(5/142) * 1 * 1 * {{GEP|Rune platelegs}} +
+(4/142) * 1 * 1 * {{GEP|Rune 2h sword}} +
+(3/142) * 1 * 1 * {{GEP|Rune battleaxe}} +
+(1/142) * 1 * 1 * {{GEP|Dragon longsword}} +
+(1/142) * 1 * 1 * {{GEP|Adamant boots}} +
+(1/142) * 1 * 1 * {{GEP|Dragon med helm}} +
+(7/142) * 45 * 1 * {{GEP|Gold ore}} +
+(6/142) * 32.5 * 1 * {{GEP|Adamantite bar}} +
+(5/142) * 215 * 1 * {{GEP|Coal}} +
+(6/142) * 42.5 * 1 * {{GEP|Gold bar}} +
+(6/142) * 40 * 1 * {{GEP|Mithril bar}} +
+(4/142) * 4.5 * 1 * {{GEP|Runite ore}} +
+(3/142) * 4 * 1 * {{GEP|Runite bar}} +
+(8/142) * 125 * 1 * {{GEP|Chaos rune}} +
+(5/142) * 110 * 1 * {{GEP|Death rune}} +
+(5/142) * 20 * 1 * {{GEP|Dragon dart tip}} +
+(3/142) * 125 * 1 * {{GEP|Diamond bolt tips}} +
+(2/142) * 30 * 1 * {{GEP|Dragonstone bolt tips}} +
+(2/142) * 12.5 * 1 * {{GEP|Onyx bolt tips}} +
+(1/142) * 100 * 1 * {{GEP|Dragon arrowtips}} +
+(1/142) * 30 * 1 * {{GEP|Soul rune}} +
+(1.5/142) * 20 * 1 * {{GEP|Raw shark}} +
+(1.5/142) * 100 * 1 * {{GEP|Shark lure}} +
+(1/142) * 20 * 1 * {{GEP|Raw sea turtle}} +
+(10/142) * 15000 * 1 + (5/142) * 25000 * 1 +
+(5/142) * 1 * 1 * {{GEP|Crystal key}}
+)
+ }}}}
+}} }}<!--
+
+-->{{#vardefine:costs|{{#expr:
+3*{{GEP|Divine super combat potion(4)}} +
+3*{{GEP|Divine ranging potion(4)}} +
+10*{{GEP|Prayer potion(4)}} +
+70*{{GEP|Shark}} +
+800*{{GEP|Zulrah's scales}} +
+160*{{GEP|Amethyst dart}}
+}}}}<!--
+
+-->
+The most expensive [[Grotesque Guardian]] drops are the [[Granite maul]] ({{Coins|floor({{GEP|Granite maul}})}}), [[Granite hammer]] ({{Coins|floor({{GEP|Granite hammer}})}}), [[Black tourmaline core]] ({{Coins|floor({{GEP|Black tourmaline core}})}}), and the [[Jar of stone]] ({{Coins|floor({{GEP|Jar of stone}})}}).
+
+The average Grotesque Guardian kill is worth {{Coins|floor({{#var:oneGuardianLoot}})}}. If the player does not receive a unique drop, the average kill is worth only {{Coins|floor({{#var:guardianReg}})}}.
+
+In addition to the tradeable loot, players have a guaranteed drop of 50 to 100 [[granite dust]] per kill. The dust can be used to increase the maximum hit of [[steel cannonball]]s from 30 to 35 through the creation of [[granite cannonball]]s.
+
+==Strategy==
+See the [[Grotesque Guardians]] article and the [[Grotesque Guardians/Strategies|strategy guide]] for additional information.
+}}
+
+<!--MMG template returns a string and needs to convert to number to use kph
+{| class="wikitable"
+|-
+!Morytania Diary
+!Slayer XP/Hour
+|-
+|None
+|{{formatnum:{{#expr:1.000*1350*{{#var:kph}} round 0}}}}
+|-
+|Easy
+|{{formatnum:{{#expr:1.025*1350*{{#var:kph}} round 0}}}}
+|-
+|Medium
+|{{formatnum:{{#expr:1.050*1350*{{#var:kph}} round 0}}}}
+|-
+|Hard
+|{{formatnum:{{#expr:1.075*1350*{{#var:kph}} round 0}}}}
+|-
+|Elite
+|{{formatnum:{{#expr:1.100*1350*{{#var:kph}} round 0}}}}
+|}-->
+{{Money making}}

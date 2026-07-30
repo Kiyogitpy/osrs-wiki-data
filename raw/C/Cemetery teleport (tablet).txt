@@ -1,0 +1,77 @@
+{{otheruses|the teleport tablet|the teleport spell|Cemetery Teleport}}
+{{Infobox Item
+|name = Cemetery teleport
+|image = [[File:Cemetery teleport (tablet).png]]
+|release = [[12 May]] [[2016]]
+|update = Necromancy Teleport Tablets
+|members = Yes
+|quest = No
+|tradeable = Yes
+|equipable = No
+|stackable = Yes
+|noteable = No
+|options = Break, Configure, Drop
+|examine = A teleport to the Cemetery in level 31 Wilderness.
+|value = 1
+|weight = 0.000
+|exchange = Yes
+|gemwname = Cemetery teleport (tablet)
+|id = 19627
+}}
+[[File:Cemetery teleport (tablet) detail.png|left|130px]]
+'''Cemetery teleport''' is a [[magic tablet]] that can be broken by players to [[Teleportation|teleport]] to [[The Forgotten Cemetery]] in level 31 [[Wilderness]].
+
+Because this tablet teleports players to the Wilderness, a warning will appear upon clicking the "Break" option on the tablet. This can be toggled by right-clicking the "Configure" option.
+
+Players with 71 [[Magic]] can create this item on the [[Lectern (Arceuus)|Arceuus lectern]] in the [[Ouditor]]'s house with 1 [[law rune]], 1 [[soul rune]], 1 [[blood rune]], and a [[dark essence block]] instead of the soft clay normally required for teleport tablets. Making the teleport tablet grants 82 Magic [[experience]].
+
+[[File:Teleport Tablet.gif|left|thumb|130px|A player breaking a teleport tablet]]
+As with all magic tablets, players '''do not''' need to have the relevant Magic level to use this tablet, and will not receive any experience for doing so.
+
+==Destination==
+{{Map|2980,3763|mtype=square|r=2|align=left}}{{clear|left}}
+
+==Creation==
+{{Recipe
+|skill1 = Magic
+|skill1lvl = 71
+|skill1boostable = Yes
+|skill1exp = 82
+|notes = [[File:Arceuus_spellbook.png]][[Arceuus spellbook]] active
+|members = Yes
+|ticks = 2
+|ticksnote = Auto-creating is 2, then 4 ticks
+|facilities = Lectern (Arceuus)
+|mat1 = Law rune
+|mat2 = Soul rune
+|mat3 = Blood rune
+|mat4 = Dark essence block
+|mat4cost = No
+|output1 = Cemetery teleport (tablet)
+|output1txt = Cemetery teleport
+}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 7 October 2020
+|update = Blowpipe Ammo Changes and Small Fixes
+|poll =
+|change = The "Break" option on the tablet is now a left-click option, and will warn players if they really wish to teleport into the Wilderness. A new right-click "Configure" option can remove and reactivate the warning at will.
+}}
+{{Subject changes
+|date = 30 September 2020
+|update = Last Poll 72 Updates
+|poll =
+|change = The tablet's "Break" option is now right-click to reduce [[luring]], with the confirmation message upon breaking being removed.
+}}
+{{Subject changes
+|date = 12 October 2017
+|update = Dragon Slayer II reqs, QoL and a look at the coming weeks!
+|poll =
+|change = The examine text was changed. Previously, it was "''A tablet containing a magic spell.''"
+}}
+{{Subject changes footer}}
+
+{{Magic tablet}}
+{{Teleportation items}}

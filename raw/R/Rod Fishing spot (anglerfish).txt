@@ -1,0 +1,59 @@
+{{Infobox NPC
+|name = Rod Fishing spot
+|image = [[File:Fishing spot new.webp|300px]]
+|release = [[7 January]] [[2016]]
+|update = Zeah: Great Kourend
+|members = Yes
+|location = [[Port Piscarilius]]
+|options = Bait
+|examine = I can see fish swimming in the water.
+|map = No
+|id = 6825
+|leagueRegion = Kourend
+}}
+'''Fishing spots''' can be found on [[Great Kourend]]. These spots are the only fishing spots where you can fish [[Raw anglerfish]]. Anglerfish fishing spots have a highly random movement timer, ranging from as little as 8 ticks (4.8 seconds) up to 830 ticks (approximately 8.3 minutes), making them considered an unreliable AFK fishing option.
+
+==Location==
+{{ObjectTableHead}}
+{{ObjectLocLine
+|name = Fishing spot (anglerfish)
+|location = [[Port Piscarilius]]
+|members = Yes
+|mapID = 0
+|plane = 0
+|x:1826,y:3770|x:1827,y:3770|x:1833,y:3769
+|mtype = pin
+|leagueRegion = kourend
+}}
+
+{{ObjectTableBottom}}
+
+==Fish==
+{{Fishing info
+|version1 = Sandworm
+|version2 = Diabolic worm
+|name = Raw anglerfish
+|level = 82
+|xp1 = 120
+|xp2 = 79.2
+|tool = {{plink|Fishing rod}}<br />OR<br />{{plink|Pearl fishing rod}}
+|bait1 = {{plink|Sandworms}}
+|bait2 = {{plink|Diabolic worms}}
+|bucket = No
+}}
+{{DropsTableHead}}
+{{DropsLineSkill|name=Raw anglerfish|quantity=1|rarity=Always|skill=Fishing|level=82}}
+{{DropsTableBottom}}
+
+=== Conditional drops ===
+The following table shows items which can additionally be received upon a successful resource roll.
+{{DropsTableHead}}
+{{DropsLineSkill|name=Clue bottle (beginner)|quantity=1|rarity=Rare|skill=Fishing}}
+{{DropsLineSkill|name=Clue bottle (easy)|quantity=1|rarity=Rare|skill=Fishing}}
+{{DropsLineSkill|name=Clue bottle (medium)|quantity=1|rarity=Rare|skill=Fishing}}
+{{DropsLineSkill|name=Clue bottle (hard)|quantity=1|rarity=Rare|skill=Fishing}}
+{{DropsLineSkill|name=Clue bottle (elite)|quantity=1|rarity=Rare|skill=Fishing}}
+{{DropsLineSkill|name=Heron|quantity=1|rarity=Very rare|skill=Fishing}}
+{{DropsTableBottom}}
+
+{{Fishing spots}}

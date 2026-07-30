@@ -1,0 +1,101 @@
+{{Infobox Item
+|version1 = Closed
+|version2 = Open
+|name1 = Small meat pouch
+|name2 = Small meat pouch (open)
+|image1 = [[File:Small meat pouch.png]]
+|image2 = [[File:Small meat pouch (open).png]]
+|release1 = [[20 March]] [[2024]]
+|release2 = [[24 April]] [[2024]]
+|update1 = Varlamore: Part One
+|update2 = Varlamore Tweaks, GameJam V Commences & More!
+|members = Yes
+|quest = No
+|tradeable = No
+|equipable = No
+|stackable = No
+|noteable = No
+|options1 = Fill, Empty, Check, Open, Destroy
+|options2 = Fill, Empty, Check, Close, Destroy
+|examine = A small pouch for carrying raw meat.
+|value = 3000
+|weight = 1.000
+|id1 = 29295
+|id2 = 29462
+}}
+{{Synced switch
+|version1 = [[File:Small meat pouch detail.png|left|130px]]
+|version2 = [[File:Small meat pouch (open) detail.png|left|130px]]
+}}
+The '''small meat pouch''' is an item that can store up to 14 pieces of [[hunter meat]]. It is made with level 35 [[Crafting]] from 4 [[fox fur]], as well as a [[needle]] and [[thread]]; doing so grants 30 Crafting experience.
+
+Players can right-click to open the pouch, which will have hunter meats that the player acquires to be automatically placed inside the pouch, provided there is space for it. Players can check the contents of the pouch by selecting the "Check" right-click option, which tells the number of meats the player has inside. The pouch '''does not''' store [[raw bird meat]], despite being acquired from hunting. Players may empty the pouch by right-clicking "Empty" on the item within a [[bank]], whilst the bank or [[Bank deposit box|deposit box]] interface is open, or on the top floor of the Hunters' Guild. However, players '''cannot''' empty their meat pouches into their inventory whilst inside both [[Mor Ul Rek]]'s outer and inner parts of the city.
+
+It can be upgraded into a [[large meat pouch]] with 65 [[Crafting]] and 3 [[sunlight antelope fur]]. If you already own a large meat pouch, the items stored by a small pouch will '''overwrite''' those pouches during this process and may delete items from the game.
+
+The pouch shares its inventory with every small meat pouch you own. This means creating multiple pouches will not let you store more meat. If you have multiple pouches in your inventory, and destroy any of the other small meat pouches, all contents throughout your inventory and bank will be removed (You can however use a large meat pouch to store meat and craft multiple small meat pouches during a [[Pyre fox]] [[Hunters' Rumours]] and cast [[High Level Alchemy]] to make 1,800 coins every 4 [[fox fur]] you get). If you cast High Level Alchemy on a small meat pouch full of meat and then craft a new one the meat will remain in the pouch.
+
+==Creation==
+{{Tabber
+|tab1 = Needle
+|tab2 = Costume needle
+|tab1content = 
+{{Recipe
+|skill1 = Crafting
+|skill1lvl = 35
+|skill1boostable = yes
+|skill1exp = 30
+|tools = Needle
+|members = yes
+|ticks = 3
+|mat1 = Fox fur
+|mat1quantity = 4
+|mat2 = Thread
+|mat2quantity = 0.2
+|output1 = Small meat pouch
+|output1cost = no
+|output1subtxt = Needle
+}}
+|tab2content =
+{{Recipe
+|skill1 = Crafting
+|skill1lvl = 35
+|skill1boostable = yes
+|skill1exp = 30
+|tools = Costume needle
+|members = yes
+|ticks = 3
+|mat1 = Fox fur
+|mat1quantity = 4
+|output1 = Small meat pouch
+|output1cost = no
+|output1subtxt = Costume needle
+}}
+}}
+
+==Products==
+{{Uses material list|Small meat pouch}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 4 June 2025
+|update = Poll 84, AFK Timers & More
+|change = The pouch can now be emptied when near banks or on the top floor of the Hunters' Guild.
+}}
+{{Subject changes
+|date = 24 April 2024
+|update = Varlamore Tweaks, GameJam V Commences & More!
+|change =
+* The pouch can now be opened or closed. When open, the pouch will fill up with their respective resources.
+* The pouch can now be emptied directly into the [[bank]].
+}}
+{{Subject changes
+|date = 3 April 2024
+|update = Varlamore Tweaks & Drop Rates
+|change = Players can no longer withdraw meats from the pouch outside of a bank.
+}}
+{{Subject changes footer}}
+
+{{Storage Items}}
+{{Hunter}}

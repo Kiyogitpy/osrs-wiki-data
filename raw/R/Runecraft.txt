@@ -1,0 +1,879 @@
+{{External|rs=Runecrafting|dw=Runecrafting}}
+{{Otheruses|def=no|a list of all requirements and unlockables within the Runecraft skill|Runecraft/Level up table}}
+{{Has calculator|Calculator:Runecraft}}
+{{Has skill guide|members=Pay-to-play Runecraft training|free=Free-to-play Runecraft training|iron=Ironman Guide/Runecraft|UIM=Ultimate Ironman Guide/Runecraft}}
+{{Infobox Skill
+|name = Runecraft
+|image = [[File:Runecraft icon.png]]
+|release = [[29 March]] [[2004]]
+|update = RS2 Launched!
+|aka = Runecrafting, RC
+|members = No
+|type = Production
+}}
+[[File:Runecraft icon (detail).png|left]]
+'''Runecraft''', also called '''Runecrafting''', is a [[skill]] that allows players to craft their own [[runes]] for [[Magic]] [[List of spells|spells]]. This classically involves bringing [[essence]] to various [[runic altar]]s, which can be located and entered using their respective [[talisman]]s. 
+
+The [[experience]] earned from making runes is small, and due to the need for constant running and banking, it is fairly click and attention intensive. That being said, the constant demand for different types of runes can make it reasonably profitable to train the skill.
+
+Runecraft can also be trained at the [[Guardians of the Rift]] minigame, unlocked after the [[Temple of the Eye]] quest. At high Runecraft levels, the [[Blood Altar (Kourend)|Blood]] and [[Soul Altar]] in [[Arceuus]] are another alternative way to train the skill, with a slightly different process of mining the nearby [[dense runestone]] to create the appropriate essence. Other alternatives include collecting and handing in [[sulphurous essence]] drops, or delivering books in the [[Arceuus Library|Arceuus Library.]]
+
+{{Listen
+|align = right
+|title = [[Runecraft Level Up!]]
+|filename = Runecraft Level Up!.ogg
+|desc = The music that plays when levelling up.}}
+
+{{Listen
+|align = right
+|title = [[Runecraft Level Up! (Unlocks)]]
+|filename = Runecraft Level Up! (Unlocks).ogg
+|desc = The music that plays when levelling up and unlocking new content.}}
+
+==Crafting runes==
+In the Runecraft skill, magical [[runes]] are crafted by binding the magical energy from [[runic altar]]s into magical stones. These stones are called essence. There are various types of essence, with each of these types being able to be crafted in a selection of runes.
+{| class="wikitable sortable align-center-1 align-center-2 align-right-4"
+! rowspan="2" |{{skill clickpic|Runecraft}}<br/>Level
+! rowspan="2" colspan="2" |Rune
+! rowspan="2" |Exp
+! rowspan="2" |Essence<br/>required
+! rowspan="2" |GE Price
+! colspan="2" |Members?
+|-
+!Use
+!Craft
+|-
+|1
+|{{plinkt|Air rune|txt=Air}}
+|5
+|[[Rune essence|Normal]]/[[Pure essence|Pure]]
+|{{Coins|{{GEP|Air rune}}}}
+|{{members|no}}
+|{{members|no}}
+|-
+|2
+|{{plinkt|Mind rune|txt=Mind}}
+|5.5
+|[[Rune essence|Normal]]/[[Pure essence|Pure]]
+|{{Coins|{{GEP|Mind rune}}}}
+|{{members|no}}
+|{{members|no}}
+|-
+|5
+|{{plinkt|Water rune|txt=Water}}
+|6
+|[[Rune essence|Normal]]/[[Pure essence|Pure]]
+|{{Coins|{{GEP|Water rune}}}}
+|{{members|no}}
+|{{members|no}}
+|-
+|6
+|{{plinkt|Mist rune|txt=Mist}}
+|data-sort-value="8.5"|8&nbsp;/&nbsp;8.5{{Refn|The experience gained from creating this rune changes based on which altar you use to create them. Note a 50% chance of failure, so this is the experience per rune created, not per essence used.|name=VariableXP|group=a}}
+|[[Pure essence|Pure]]
+|{{Coins|{{GEP|Mist rune}}}}
+|{{members|Yes}}
+|{{members|Yes}}
+|-
+|9
+|{{plinkt|Earth rune|txt=Earth}}
+|6.5
+|[[Rune essence|Normal]]/[[Pure essence|Pure]]
+|{{Coins|{{GEP|Earth rune}}}}
+|{{members|no}}
+|{{members|no}}
+|-
+|10
+|{{plinkt|Dust rune|txt=Dust}}
+|data-sort-value="9"|8.3&nbsp;/&nbsp;9{{Refn|name=VariableXP|group=a}}
+|[[Pure essence|Pure]]
+|{{Coins|{{GEP|Dust rune}}}}
+|{{members|Yes}}
+|{{members|Yes}}
+|-
+|13
+|{{plinkt|Mud rune|txt=Mud}}
+|data-sort-value="9.5"|9.3&nbsp;/&nbsp;9.5{{Refn|name=VariableXP|group=a}}
+|[[Pure essence|Pure]]
+|{{Coins|{{GEP|Mud rune}}}}
+|{{members|Yes}}
+|{{members|Yes}}
+|-
+|14
+|{{plinkt|Fire rune|txt=Fire}}
+|7
+|[[Rune essence|Normal]]/[[Pure essence|Pure]]
+|{{Coins|{{GEP|Fire rune}}}}
+|{{members|no}}
+|{{members|no}}
+|-
+|15
+|{{plinkt|Smoke rune|txt=Smoke}}
+|data-sort-value="9.5"|8.5&nbsp;/&nbsp;9.5{{Refn|name=VariableXP|group=a}}
+|[[Pure essence|Pure]]
+|{{Coins|{{GEP|Smoke rune}}}}
+|{{members|Yes}}
+|{{members|Yes}}
+|-
+|19
+|{{plinkt|Steam rune|txt=Steam}}
+|data-sort-value="10"|9.3&nbsp;/&nbsp;10{{Refn|name=VariableXP|group=a}}
+|[[Pure essence|Pure]]
+|{{Coins|{{GEP|Steam rune}}}}
+|{{members|Yes}}
+|{{members|Yes}}
+|-
+|20
+|{{plinkt|Body rune|txt=Body}}
+|7.5
+|[[Rune essence|Normal]]/[[Pure essence|Pure]]
+|{{Coins|{{GEP|Body rune}}}}
+|{{members|no}}
+|{{members|no}}
+|-
+|23
+|{{plinkt|Lava rune|txt=Lava}}
+|data-sort-value="10.5"|10&nbsp;/&nbsp;10.5{{Refn|name=VariableXP|group=a}}
+|[[Pure essence|Pure]]
+|{{Coins|{{GEP|Lava rune}}}}
+|{{members|Yes}}
+|{{members|Yes}}
+|-
+|27
+|{{plinkt|Cosmic rune|txt=Cosmic}}
+|8
+|[[Pure essence|Pure]]
+|{{Coins|{{GEP|Cosmic rune}}}}
+|{{members|no}}
+|{{members|yes}}
+|-
+|33
+|{{plinkt|Sunfire rune|txt=Sunfire}}
+|9
+|[[Pure essence|Pure]]
+|{{Coins|{{GEP|Sunfire rune}}}}
+|{{members|yes}}
+|{{members|yes}}
+|-
+|35
+|{{plinkt|Chaos rune|txt=Chaos}}
+|8.5
+|[[Pure essence|Pure]]
+|{{Coins|{{GEP|Chaos rune}}}}
+|{{members|no}}
+|{{members|yes}}
+|-
+|40
+|{{plinkt|Astral rune|txt=Astral}}
+|8.7
+|[[Pure essence|Pure]]
+|{{Coins|{{GEP|Astral rune}}}}
+|{{members|yes}}
+|{{members|yes}}
+|-
+|44
+|{{plinkt|Nature rune|txt=Nature}}
+|9
+|[[Pure essence|Pure]]
+|{{Coins|{{GEP|Nature rune}}}}
+|{{members|no}}
+|{{members|yes}}
+|-
+|54
+|{{plinkt|Law rune|txt=Law}}
+|9.5
+|[[Pure essence|Pure]]
+|{{Coins|{{GEP|Law rune}}}}
+|{{members|no}}
+|{{members|yes}}
+|-
+|65
+|{{plinkt|Death rune|txt=Death}}
+|10
+|[[Pure essence|Pure]]
+|{{Coins|{{GEP|Death rune}}}}
+|{{members|no}}
+|{{members|yes}}
+|-
+|77
+|{{plinkt|Blood rune|txt=Blood}}
+|10.5
+|[[Pure essence|Pure]]
+|{{Coins|{{GEP|Blood rune}}}}
+|{{members|yes}}
+|{{members|yes}}
+|-
+|77
+|{{plinkt|Blood rune|txt=Blood}}<br />([[Kourend]])
+|23.8
+|[[Dark essence block|Dark]]
+|{{Coins|{{GEP|Blood rune}}}}
+|{{members|yes}}
+|{{members|yes}}
+|-
+|90
+|{{plinkt|Soul rune|txt=Soul}}
+|29.7
+|[[Dark essence block|Dark]]
+|{{Coins|{{GEP|Soul rune}}}}
+|{{members|yes}}
+|{{members|yes}}
+|-
+|90
+|{{plinkt|Aether rune|txt=Aether}}
+|20
+|[[Pure essence|Pure]]
+|{{Coins|{{GEP|Aether rune}}}}
+|{{members|yes}}
+|{{members|yes}}
+|-
+|95
+|{{plinkt|Wrath rune|txt=Wrath}}
+|8
+|[[Pure essence|Pure]]
+|{{Coins|{{GEP|Wrath rune}}}}
+|{{members|yes}}
+|{{members|yes}}
+|}
+{{Reflist|group=a}}
+
+==Essence==
+The types of essence are [[rune essence]], [[pure essence]], [[daeyalt essence]], [[dark essence fragments]], and [[blood essence]]. Besides these types of essence, there are three types of [[Runecrafting cores|cores]] that can be crafted into specific runes.
+
+===Rune essence===
+[[File:Rune essence detail.png|right|90px]]
+Rune essence can be used to craft [[Air rune|air]], [[Mind rune|mind]], [[Water rune|water]], [[Earth rune|earth]], [[Fire rune|fire]], and [[body rune]]s.
+
+====Obtaining====
+Rune essence can be acquired by mining and from [[Rune essence#Drop sources|monster drops]].
+
+Mining rune essence requires completion of the {{SCP|Quest}} [[Rune Mysteries]] quest. After completing this quest, a [[Rune essence mine#Teleportation and accessing the mine|selection of wizards]] can teleport the player to the [[rune essence mine]], where the player can mine the [[Rune Essence (rock)|Rune Essence]] to obtain rune essence for the Runecraft skill.
+
+Rune essence can be obtained by mining by [[free-to-play]] players and by [[members]] that have a [[Mining]] level lower than 30.
+
+===Pure essence===
+[[File:Pure essence detail.png|right|90px]]
+[[Pure essence]] can be used to craft [[Air rune|air]], [[Mind rune|mind]], [[Water rune|water]], [[Earth rune|earth]], [[Fire rune|fire]], and [[body rune]]s as well as [[Cosmic rune|cosmic]], [[Chaos rune|chaos]], [[Astral rune|astral]], [[Nature rune|nature]], [[Law rune|law]], [[Death rune|death]], [[Blood rune|blood]], and [[wrath rune]]s.
+
+Pure essence can be obtained by mining and from [[Pure essence#Drop sources|monster drops]].
+
+Mining pure essence requires completion of the {{SCP|Quest}} [[Rune Mysteries]] quest. After completing this quest, a [[Rune essence mine#Teleportation and accessing the mine|selection of wizards]] can teleport the player to the [[rune essence mine]], where the player can mine the [[Rune Essence (rock)|Rune Essence]] to obtain pure essence for the Runecraft skill.
+
+Pure essence can be obtained by mining only by [[members]] that are level 30 or higher in the [[Mining]] skill. However, [[free-to-play]] players can obtain via trading with other players.
+
+===Daeyalt essence===
+[[File:Daeyalt essence detail.png|right|90px]]
+[[Daeyalt essence]] can be used instead of pure essence, to craft the same runes as with pure essence. Doing so grants a 50% bonus in experience gained from creating these runes. This effect also applies to runes crafted at the [[Ourania Altar]].
+
+Daeyalt essence can only be obtained from the [[Daeyalt essence mine]] in [[Darkmeyer]]. Access to the essence mine requires completion of [[Sins of the Father]]. Shards can be converted to daeyalt essence by trading [[Noranna Tytanin]] located near the entrance of the mine at a 1:1 ratio. Any essence received is sent to the bank. To trade in the shards for daeyalt essence, a version of the [[vyre noble disguise]] needs to be worn.
+
+===Dark essence fragments===
+[[File:Dark essence fragments detail.png|right|90px]]
+[[Dark essence fragments]] can be used to craft [[Blood rune|blood]] and [[soul rune]]s.
+
+Collecting dark essence fragments requires level 38 [[Mining]] and 38 [[Crafting]] or higher. The ability to use the dark essence fragments to craft runes requires level 77 Runecraft or higher.
+
+Dark essence fragments require a few steps to obtain. In the [[dense essence mine]] mine the [[dense runestone]]s to obtain [[dense essence block]]s. This requires a [[pickaxe]] and a [[chisel]]. Bring these dense essence blocks to the [[Dark Altar]] to bind its energy into the blocks. This will turn the dense essence blocks into [[dark essence block]]s. Use a chisel on the dark essence blocks to obtain dark essence fragments.
+
+===Blood essence===
+[[File:Blood_essence_detail.png|right|90px]]
+[[Blood essence]] cannot be used to craft runes; instead, it offers the chance to craft an extra [[blood rune]] per pure essence, daeyalt essence or dark essence fragment when activated.
+
+Blood essence is an uncommon drop from both [[Nex]] and the [[Tombs of Amascut]]. It can also be obtained as a rare drop from certain monsters in the [[God Wars Dungeon#Ancient Prison|Ancient Prison]], and may be found inside the [[Intricate pouch]] reward from the [[Guardians of the Rift]] minigame.
+
+===Cores===
+[[File:Mind core detail.png|right|90px]]
+[[Runecrafting cores|Cores]] can be used to craft [[mind rune]]s (using [[Mind core]]s), [[body rune]]s (using [[Body core]]s) and [[chaos rune]]s (using [[Chaos core]]s). For each type of rune, the corresponding core must be used. A runecrafting core yields 11 times the amount of runes crafted and 10 times the experience compared to a pure or rune essence. Players with higher runecraft levels will yield even more essence, based on their ability to create [[Runecraft#Multiple_runes|multiple runes per essence]]. For example, at level 2 runecraft, one mind core would give 11 mind runes and 55 experience, and at level 98 runecraft, one mind core would give 88 mind runes, but still gives 55 experience.
+
+Cores are dropped by the [[Golem (Ruins of Camdozaal)|golems]] in the [[Ruins of Camdozaal]]. Each core is dropped by the corresponding golem.
+* Mind cores are dropped by [[Mind Golem]]s.
+* Body cores are dropped by [[Body Golem]]s.
+* Chaos cores are dropped by [[Chaos Golem]]s.
+
+==Talismans==
+{{Main|Talisman}}
+[[File:Air talisman detail.png|right|90px]]
+[[Talisman]]s are quite important to the Runecraft skill, as they are the keys used to access most altars. Each one is magically attuned to the [[runic altar]] that shares its name. An [[air talisman]], for example, is attuned to the [[Air Altar]]. Using the Locate function on the talisman will point the player in the direction of its corresponding altar. A player may then use the talisman only on its corresponding [[mysterious ruins]] to reach the altar inside. Talismans can be acquired from drops or by [[trading]] with other players.
+
+Corresponding talismans exist for the [[Air Altar|Air]], [[Mind Altar|Mind]], [[Water Altar|Water]], [[Earth Altar|Earth]], [[Fire Altar|Fire]], [[Body Altar|Body]], [[Cosmic Altar|Cosmic]], [[Chaos Altar|Chaos]], [[Nature Altar|Nature]], [[Law Altar|Law]], [[Death Altar|Death]], [[Blood Altar|Blood]] and [[Wrath Altar|Wrath Altars]].
+
+=== Elemental and Catalytic talismans ===
+[[Elemental talisman|Elemental]] and [[Catalytic talisman|catalytic talismans]] are more powerful and versatile versions of other talismans. The elemental talisman grants access to the Air, Water, Earth and Fire Altars, while the catalytic talisman grants access to the Mind, Body, Cosmic, Chaos, Nature, Law, Death, Blood, and Wrath Altars. Their Locate function, however, will only point players towards the closest Altar of its type, and will cease to function entirely if the player is equidistant from multiple Altars. 
+
+===Talisman tiaras===
+[[File:Tiara detail.png|right|90px]]
+Any talisman can be fused with a [[tiara]] into a talisman tiara. This creates a wearable item that lets the player left-click on the corresponding mysterious ruins to enter, saving an inventory space when runecrafting. 
+
+Elemental and catalytic talismans must be combined with a [[gold tiara]] to create [[Elemental tiara|Elemental tiaras]] and [[Catalytic tiara|Catalytic tiaras]].
+
+==Essence pouches==
+{{Main|Essence pouch}}
+[[Essence pouch]]es hold varying amounts of [[rune essence|rune]], [[pure essence|pure]], [[daeyalt essence|daeyalt]], or [[guardian essence]]. Essence pouches can be used to take larger loads when crafting runes or mining essence.
+
+Essence pouches decay with use, and must be repaired by visiting the [[Dark Mage (Abyss)|Dark mage]] in the centre of the Abyss (or by contacting him with the [[NPC Contact]] [[Lunar spell]]) or they will disappear. The pouches do not have to be brought directly to the Dark Mage in order to be repaired; any and all pouches that are stored in the bank will also be repaired.
+
+Essence pouches are dropped by monsters in the [[Abyss]] and the [[Abyssal Area]] after completion of the [[Enter the Abyss]] [[miniquest]]. 
+
+{| class="wikitable align-center-1"
+! colspan="2" |Type
+!Runecraft Level
+!Capacity
+!Cumulative capacity
+!Uses before decay (approx.)
+!Dropped or Obtained by
+|-
+|{{plinkt|Small pouch}}
+|1
+|3
+|3
+|No decay
+|[[Abyssal guardian]], [[Abyssal leech|leech]], [[Abyssal walker|walker]], or [[Dark Mage (Abyss)|Dark mage]]
+|-
+|{{plinkt|Medium pouch}}
+|25
+|6
+|9
+|45
+|[[Abyssal guardian]], [[Abyssal leech|leech]], [[Abyssal walker|walker]]
+|-
+|{{plinkt|Large pouch}}
+|50
+|9
+|18
+|29
+|[[Abyssal guardian]], [[Abyssal leech|leech]], [[Abyssal walker|walker]]
+|-
+|{{plinkt|Giant pouch}}
+|75
+|12
+|30
+|10
+|[[Abyssal guardian]], [[Abyssal leech|leech]], [[Abyssal walker|walker]]
+|-
+|{{plinkt|Colossal pouch}}
+|25-85{{note|Capacity varies based on Runecrafting level, ranging from 8 at level 25 to 40 at level 85. It degrades after 320 essence stored, for 8 uses at level 85.}}
+|40
+|40
+|8
+|Created using all previous pouches and an [[abyssal needle]]
+|}
+
+==Other equipment==
+[[File:Raiments of the eye equipped male.png|thumb|120px|Raiments of the Eye]]
+Aside from talismans and the wearable tiaras, some other equipment is useful in the Runecraft skill.
+
+The [[Raiments of the Eye]] robes provide 10% extra runes per piece, with a 20% bonus for wearing the full set, resulting in 60% more runes crafted per essence. 
+
+The [[binding necklace]] is an enchanted [[emerald necklace]] item that gives the wearer a 100% success rate in making [[combination rune]]s.
+
+The [[abyssal bracelet]] is an enchanted [[diamond bracelet]] that prevents the player from becoming [[skulled]] when entering the [[Abyss]].
+
+Weight reducing armour such as the [[Graceful outfit]] is often used before unlocking the Raiments of the Eye to reduce energy draining while running to altars.
+
+==Altars==
+{{main|Runic altar}}
+[[Runic altar]]s are locations at which players can use the Runecraft skill to turn essence into runes. Each altar corresponds to a different type of rune. 
+
+===Regular altars===
+[[File:Nature Altar inside.png|thumb|right|300px|Inside the Nature Altar.]]
+Most altars are located in another dimension, accessible through mysterious ruins scattered across the surface of [[Gielinor]]. This includes the [[Air Altar|Air]], [[Mind Altar|Mind]], [[Water Altar|Water]], [[Earth Altar|Earth]], [[Fire Altar|Fire]], [[Body Altar|Body]], [[Cosmic Altar|Cosmic]], [[Chaos Altar|Chaos]], [[Nature Altar|Nature]], [[Law Altar|Law]], [[Death Altar|Death]], [[Blood Altar|Blood]], and [[Wrath Altar|Wrath]] altars. The [[Astral Altar]] is the only regular altar that is not accessed through mysterious ruins.
+
+Mysterious ruins are not labelled on the [[world map]]. Players can discover the ruins' location by using the Locate function on a [[talisman]]. A [[talisman]], [[tiara]], or [[runecraft cape]] is required to actually enter the ruins and use the altars.
+
+When a player clicks on the altar, all essence in their inventory are converted to a type of rune (depending on the altar), and they gain Runecraft experience. They can also enchant a [[tiara]] if they have a normal tiara and talisman in their inventory. Use either the tiara or the talisman on the altar to combine them into an enchanted tiara.
+
+===Kourend Blood and Soul Altars===
+The [[Blood Altar (Kourend)|Blood]] and [[Soul Altar|Soul]] altars can be found in [[Arceuus]], near the [[dense essence mine]]. No talisman or tiara is needed to use these altars as they are in the regular dimension. These two altars are not considered regular altars in the lore as they were created by the power of the nearby [[Dark Altar]]. These two altars also do not use [[pure essence]], rather, runes are made with [[dark essence fragments]], which can be obtained by mining [[Dense essence block|dense essence blocks]] from the dense essence mine, infusing them with the Dark Altar's power to create [[Dark essence block|dark essence blocks]], and using a [[chisel]] on the blocks to create the fragments. 
+
+===Ourania Altar===
+The [[Ourania Altar]], also known as the [[Zamorak Magical Institute|ZMI]] Altar, converts [[pure essence]] into an assortment of random runes, with a chance of bonus runes being created if players have the [[medium Ardougne Diary]] completed. The altar, which requires no talisman or tiara to enter, gives roughly 1.7 times the normal experience for each pure essence used. Rune essence cannot be used. Players do not need a specific Runecraft level in order to craft at this altar, but the chance of crafting higher-levelled runes increases with a higher Runecraft level. Players cannot craft [[Sunfire rune|sunfire runes]] or [[wrath rune|wrath runes]] through the Ourania Altar; these are the only runes uncraftable at the Altar outside of combination runes.
+
+==Abyss==
+{{Main|Abyss}}
+[[FIle:Abyssal leech.png|right|90px]]
+The [[Abyss]] is a special region that provides access to most [[runic altars]] without the need for a [[talisman]]. Access to the Abyss requires completion of the [[Enter the Abyss]] [[miniquest]]. The Abyss consists of two rings: a dangerous outer ring in a [[multiway combat zone]] and a safe inner ring with rifts leading to the runic altars. Aside from the [[abyssal monster]]s inhabiting it, using the Abyss is also dangerous because players who enter the Abyss will have their [[Prayer]] points drained to 0, and players who enter without wearing an [[Abyssal bracelet]] will also be immediately given a [[skull (status)|skull]].
+
+==Official worlds==
+The following [[Server#Themed servers/worlds|official worlds]] are assigned to Runecraft training or minigames:
+
+{| class="wikitable sortable" style="text-align: left;"
+!World
+!Location
+!Members
+!Activity
+{{WorldLine|327|Germany|mems=yes|Ourania Altar}}
+{{WorldLine|425|Australia|mems=yes|Guardians of the Rift}}
+{{WorldLine|445|United States (west)|mems=yes|Guardians of the Rift}}
+{{WorldLine|459|Germany|mems=yes|Guardians of the Rift}}
+{{WorldLine|464|Germany|mems=yes|Guardians of the Rift}}
+{{WorldLine|478|United States (east)|mems=yes|Guardians of the Rift}}
+{{WorldLine|480|United States (east)|mems=yes|Ourania Altar}}
+{{WorldLine|490|United States (east)|mems=yes|Guardians of the Rift}}
+{{WorldLine|492|United States (east)|mems=yes|Guardians of the Rift}}
+{{WorldLine|507|United Kingdom|mems=yes|Guardians of the Rift}}
+{{WorldLine|513|United Kingdom|mems=yes|Zeah Runecrafting}}
+{{WorldLine|522|United Kingdom|mems=yes|Guardians of the Rift}}
+{{WorldLine|534|Australia|mems=yes|Guardians of the Rift}}
+|}
+
+==Multiple runes==
+As a player's Runecraft level increases, they can make more [[runes]]. However, they only earn [[experience]] based on the amount of essence they use. The number of runes made from the essence in a player's inventory in an action that gains a level is determined by the player's level before the runecrafting action, even if crafting the same amount of essence one piece at a time would yield more runes. For example, a player with a Runecraft level of 22 will craft 3 air runes for each [[pure essence]] used.
+
+The [[Raiments of the Eye]], obtainable from playing [[Guardians of the Rift]], grant 10% more runes per piece, with a 20% set bonus for a total of 60% when the full outfit is worn.
+
+{| class="wikitable align-left-2" style="text-align:center;"
+|-
+! colspan=2 |Rune
+!Lvl for 1x
+!Lvl for 2x!!Lvl for 3x!!Lvl for 4x!!Lvl for 5x!!Lvl for 6x!!Lvl for 7x!!Lvl for 8x!!Lvl for 9x!!Lvl for 10x
+|-
+|{{plinkt|Air rune|txt=Air}}
+|1||11||22||33||44||55||66||77||88||99
+|-
+|{{plinkt|Mind rune|txt=Mind}}
+|2||14||28||42||56||70||84||98||-||-
+|-
+|{{plinkt|Water rune|txt=Water}}
+|5||19||38||57||76||95||-||-||-||-
+|-
+|{{plinkt|Earth rune|txt=Earth}}
+|9||26||52||78||104{{efn|
+Players can only craft five [[earth runes]] per essence with a base Runecraft level of 99 and a +5 boost from an orange [[spicy stew]]. Earth runes are currently the only runes with a multiple-rune crafting level requirement higher than 99 that is reachable with existing boosts.}}||-||-||-||-||-
+|-
+|{{plinkt|Fire rune|txt=Fire}}
+|14||35||70||-||-||-||-||-||-||-
+|-
+|{{plinkt|Body rune|txt=Body}}
+|20||46||92||-||-||-||-||-||-||-
+|-
+|{{plinkt|Cosmic rune|txt=Cosmic}}
+|27||59||-||-||-||-||-||-||-||-
+|-
+|{{plinkt|Sunfire rune|txt=Sunfire}}
+|33||49||98||-||-||-||-||-||-||-
+|-
+|{{plinkt|Chaos rune|txt=Chaos}}
+|35||74||-||-||-||-||-||-||-||-
+|-
+|{{plinkt|Astral rune|txt=Astral}}
+|40||82||-||-||-||-||-||-||-||-
+|-
+|{{plinkt|Nature rune|txt=Nature}}
+|44||91||-||-||-||-||-||-||-||-
+|-
+|{{plinkt|Law rune|txt=Law}}
+|54||95||-||-||-||-||-||-||-||-
+|-
+|{{plinkt|Death rune|txt=Death}}
+|65||99||-||-||-||-||-||-||-||-
+|}
+{{notelist}}
+
+===Runic extracts===
+Players can use [[runic extract]]s, a catalyst obtained from the [[Scar essence mine]], to craft additional bonus runes when crafting runes. 
+
+The following table outlines the cost and bonus runes per extract:
+{{Scar extract table}}
+
+The following table outlines the cost per rune when using extracts:
+
+{| class="wikitable sortable align-center-1 align-center-2 align-right-4"
+! colspan="2" |Rune
+! colspan="2" |Extract
+! |Extract Cost/Rune
+! |GE Price
+! |Shop Price
+! |GE Profit
+! |Shop Profit
+|-
+|{{plinkt|Air rune|txt=Air}}
+|{{plinkt|Warped extract|txt=Warped}}
+|{{Coins|5}}
+|{{Coins|{{GEP|Air rune}}}}
+|{{Coins|{{#invoke:ShopPrice|getLowestPrice|Air rune}}}}
+|{{Coins|{{GEP|Air rune}} - 5}}
+|{{Coins|{{#invoke:ShopPrice|getLowestPrice|Air rune}} - 5}}
+|-
+|{{plinkt|Mind rune|txt=Mind}}
+|{{plinkt|Warped extract|txt=Warped}}
+|{{Coins|5}}
+|{{Coins|{{GEP|Mind rune}}}}
+|{{Coins|{{#invoke:ShopPrice|getLowestPrice|Mind rune}}}}
+|{{Coins|{{GEP|Mind rune}} - 5}}
+|{{Coins|{{#invoke:ShopPrice|getLowestPrice|Mind rune}} - 5}}
+|-
+|{{plinkt|Water rune|txt=Water}}
+|{{plinkt|Warped extract|txt=Warped}}
+|{{Coins|5}}
+|{{Coins|{{GEP|Water rune}}}}
+|{{Coins|{{#invoke:ShopPrice|getLowestPrice|Water rune}}}}
+|{{Coins|{{GEP|Water rune}} - 5}}
+|{{Coins|{{#invoke:ShopPrice|getLowestPrice|Water rune}} - 5}}
+|-
+|{{plinkt|Earth rune|txt=Earth}}
+|{{plinkt|Warped extract|txt=Warped}}
+|{{Coins|5}}
+|{{Coins|{{GEP|Earth rune}}}}
+|{{Coins|{{#invoke:ShopPrice|getLowestPrice|Earth rune}}}}
+|{{Coins|{{GEP|Earth rune}} - 5}}
+|{{Coins|{{#invoke:ShopPrice|getLowestPrice|Earth rune}} - 5}}
+|-
+|{{plinkt|Fire rune|txt=Fire}}
+|{{plinkt|Warped extract|txt=Warped}}
+|{{Coins|5}}
+|{{Coins|{{GEP|Fire rune}}}}
+|{{Coins|{{#invoke:ShopPrice|getLowestPrice|Fire rune}}}}
+|{{Coins|{{GEP|Fire rune}} - 5}}
+|{{Coins|{{#invoke:ShopPrice|getLowestPrice|Fire rune}} - 5}}
+|-
+|{{plinkt|Body rune|txt=Body}}
+|{{plinkt|Warped extract|txt=Warped}}
+|{{Coins|5}}
+|{{Coins|{{GEP|Body rune}}}}
+|{{Coins|{{#invoke:ShopPrice|getLowestPrice|Body rune}}}}
+|{{Coins|{{GEP|Body rune}} - 5}}
+|{{Coins|{{#invoke:ShopPrice|getLowestPrice|Body rune}} - 5}}
+|-
+|{{plinkt|Cosmic rune|txt=Cosmic}}
+|{{plinkt|Twisted extract|txt=Twisted}}
+|{{Coins|100}}
+|{{Coins|{{GEP|Cosmic rune}}}}
+|{{Coins|{{#invoke:ShopPrice|getLowestPrice|Cosmic rune}}}}
+|{{Coins|{{GEP|Cosmic rune}} - 100}}
+|{{Coins|{{#invoke:ShopPrice|getLowestPrice|Cosmic rune}} - 100}}
+|-
+|{{plinkt|Chaos rune|txt=Chaos}}
+|{{plinkt|Twisted extract|txt=Twisted}}
+|{{Coins|100}}
+|{{Coins|{{GEP|Chaos rune}}}}
+|{{Coins|{{#invoke:ShopPrice|getLowestPrice|Chaos rune}}}}
+|{{Coins|{{GEP|Chaos rune}} - 100}}
+|{{Coins|{{#invoke:ShopPrice|getLowestPrice|Chaos rune}} - 100}}
+|-
+|{{plinkt|Sunfire rune|txt=Sunfire}}
+|{{plinkt|Twisted extract|txt=Twisted}}
+|{{Coins|100}}
+|{{Coins|{{GEP|Sunfire rune}}}}
+|Not Sold
+|{{Coins|{{GEP|Sunfire rune}} - 100}}
+|N/A
+|-
+|{{plinkt|Astral rune|txt=Astral}}
+|{{plinkt|Mangled extract|txt=Mangled}}
+|{{Coins|200}}
+|{{Coins|{{GEP|Astral rune}}}}
+|{{Coins|{{#invoke:ShopPrice|getLowestPrice|Astral rune}}}}
+|{{Coins|{{GEP|Astral rune}} - 200}}
+|{{Coins|{{#invoke:ShopPrice|getLowestPrice|Astral rune}} - 200}}
+|-
+|{{plinkt|Nature rune|txt=Nature}}
+|{{plinkt|Mangled extract|txt=Mangled}}
+|{{Coins|200}}
+|{{Coins|{{GEP|Nature rune}}}}
+|{{Coins|{{#invoke:ShopPrice|getLowestPrice|Nature rune}}}}
+|{{Coins|{{GEP|Nature rune}} - 200}}
+|{{Coins|{{#invoke:ShopPrice|getLowestPrice|Nature rune}} - 200}}
+|-
+|{{plinkt|Law rune|txt=Law}}
+|{{plinkt|Mangled extract|txt=Mangled}}
+|{{Coins|200}}
+|{{Coins|{{GEP|Law rune}}}}
+|{{Coins|{{#invoke:ShopPrice|getLowestPrice|Law rune}}}}
+|{{Coins|{{GEP|Law rune}} - 200}}
+|{{Coins|{{#invoke:ShopPrice|getLowestPrice|Law rune}} - 200}}
+|-
+|{{plinkt|Death rune|txt=Death}}
+|{{plinkt|Mangled extract|txt=Mangled}}
+|{{Coins|200}}
+|{{Coins|{{GEP|Death rune}}}}
+|{{Coins|{{#invoke:ShopPrice|getLowestPrice|Death rune}}}}
+|{{Coins|{{GEP|Death rune}} - 200}}
+|{{Coins|{{#invoke:ShopPrice|getLowestPrice|Death rune}} - 200}}
+|-
+|{{plinkt|Blood rune|txt=Blood}}
+|{{plinkt|Scarred extract|txt=Scarred}}
+|{{Coins|400}}
+|{{Coins|{{GEP|Blood rune}}}}
+|{{Coins|{{#invoke:ShopPrice|getLowestPrice|Blood rune}}}}
+|{{Coins|{{GEP|Blood rune}} - 400}}
+|{{Coins|{{#invoke:ShopPrice|getLowestPrice|Blood rune}} - 400}}
+|-
+|{{plinkt|Soul rune|txt=Soul}}
+|{{plinkt|Scarred extract|txt=Scarred}}
+|{{Coins|400}}
+|{{Coins|{{GEP|Soul rune}}}}
+|{{Coins|{{#invoke:ShopPrice|getLowestPrice|Soul rune}}}}
+|{{Coins|{{GEP|Soul rune}} - 400}}
+|{{Coins|{{#invoke:ShopPrice|getLowestPrice|Soul rune}} - 400}}
+|-
+|{{plinkt|Aether rune|txt=Aether}}
+|{{plinkt|Scarred extract|txt=Scarred}}
+|{{Coins|400}}
+|{{Coins|{{GEP|Aether rune}}}}
+|Not Sold
+|{{Coins|{{GEP|Soul rune}} - 400}}
+|N/A
+|-
+|{{plinkt|Wrath rune|txt=Wrath}}
+|{{plinkt|Scarred extract|txt=Scarred}}
+|{{Coins|400}}
+|{{Coins|{{GEP|Wrath rune}}}}
+|Not Sold
+|{{Coins|{{GEP|Wrath rune}} - 400}}
+|N/A
+|}
+
+==Combination runes==
+[[Members]] can combine two elemental runes into a combination rune. To craft combination runes, a player needs to take existing [[runes]] that are one half of the combination, with a matching [[talisman]] (not a [[tiara]]), along with an equal amount of [[pure essence]] to the [[Runic altar|altar]] which comprises the other half of the combination. Use the existing runes or the talisman for the existing runes on the altar. This has a 50% chance of success per rune, and any failed runes are simply destroyed. The talisman will be consumed regardless of how many runes are made. Wearing a [[binding necklace]] grants a 100% chance of successfully creating combination runes.
+
+The player may use the [[Lunar spell]] [[Magic Imbue]] to make combination runes without needing the opposing talisman. Using binding necklaces and Magic Imbue to craft [[lava rune]]s offers the highest Runecraft [[experience]] per hour.
+
+{| class="wikitable align-left-3" style="text-align:center;"
+!{{SCP|Runecraft}} Level
+! colspan=2 |Rune
+!Combination
+!Exp (Low)
+!Exp (High)
+!GE Price
+|-
+|6
+|{{plinkt|Mist rune}}
+|{{plinkp|Air rune}} + {{plinkp|Water rune}}
+|8
+|8.5
+|{{Coins|{{GEP|Mist rune}}}}
+|-
+|10
+|{{plinkt|Dust rune}}
+|{{plinkp|Air rune}} + {{plinkp|Earth rune}}
+|8.3
+|9
+|{{Coins|{{GEP|Dust rune}}}}
+|-
+|13
+|{{plinkt|Mud rune}}
+|{{plinkp|Water rune}} + {{plinkp|Earth rune}}
+|9.3
+|9.5
+|{{Coins|{{GEP|Mud rune}}}}
+|-
+|15
+|{{plinkt|Smoke rune}}
+|{{plinkp|Air rune}} + {{plinkp|Fire rune}}
+|8.5
+|9.5
+|{{Coins|{{GEP|Smoke rune}}}}
+|-
+|19
+|{{plinkt|Steam rune}}
+|{{plinkp|Water rune}} + {{plinkp|Fire rune}}
+|9.3
+|10
+|{{Coins|{{GEP|Steam rune}}}}
+|-
+|23
+|{{plinkt|Lava rune}}
+|{{plinkp|Earth rune}} + {{plinkp|Fire rune}}
+|10
+|10.5
+|{{Coins|{{GEP|Lava rune}}}}
+|}
+
+Players receive less experience at the lower-levelled altars. For example, making mist runes at the Air Altar will give 8 experience for each rune made, while making them at the Water Altar will give 8.5 experience for each rune made.
+
+==Infusing==
+[[File:Pegasian crystal detail.png|right|90px]]
+The three crystals dropped by [[Cerberus]], being the [[Primordial crystal|primordial]], [[Pegasian crystal|pegasian]], and [[eternal crystal]], can be infused to the [[dragon boots]], [[ranger boots]], and [[infinity boots]] respectively to create the [[primordial boots]], [[pegasian boots]], and [[eternal boots]]. This process requires level 60 in both Runecraft and [[Magic]], and grants 200 experience in both skills.
+
+[[Splitbark armour]] can also be infused into [[Swampbark armour]] at the [[Nature Altar]] after reading the [[Runescroll of swampbark]] or into [[Bloodbark armour]] at the [[Blood Altar|true Blood Altar]] or [[Blood Altar (Kourend)|false Blood Altar]] after reading the [[Runescroll of bloodbark]].
+
+[[Desiccated page]]s can also be infused into [[burnt page]]s at the [[Book of Eternal Flame]] or into [[soaked page]]s at the [[Book of Storms]] or into [[soiled page]]s at the [[Book of Earthen Might]].
+
+==Runecraft pet==
+[[File:Rift guardian (follower, fire).png|right|90px]]
+{{Main|Rift guardian}}
+The [[Rift guardian]] is a skilling [[pet]] that can be obtained while training Runecraft. The chances of getting it are dependent on the player's Runecraft level, the rune the player is crafting, and the number of essence used.
+
+==Temporary boosts==
+{{main|Temporary skill boost}}
+{{:Temporary skill boost/Runecraft}}
+Temporary boosts do not allow players to use higher tier essence pouches.
+
+==Quests==
+{{Sync}}
+
+===Quests requiring Runecraft===
+{| class="wikitable sortable qc-active lighttable mw-collapsible" style="text-align:center;"
+!Quest
+!Runecraft<br/>requirement
+!Other requirements
+|-
+|[[Temple of the Eye]]||{{SCP|Runecraft|10}}||-
+|-
+|[[Perilous Moons]]||{{SCP|Runecraft|20}}||{{SCP|Construction|10}}, {{SCP|Fishing|20}}, {{SCP|Hunter|20}}, {{SCP|Slayer|48}}
+|-
+|[[The Slug Menace]]||{{SCP|Runecraft|30}}||{{SCP|Crafting|30}}, {{SCP|Slayer|30}}, {{SCP|Thieving|30}}
+|-
+|[[What Lies Below]]||{{SCP|Runecraft|35}}||{{SCP|Mining|42}} (unless you have access to the Abyss)
+|-
+|[[Devious Minds]]||{{SCP|Runecraft|50}}||{{SCP|Smithing|65}}, {{SCP|Fletching|50}}
+|-
+|[[The Final Dawn]]||{{SCP|Runecraft|52}}||{{SCP|Thieving|66}}, {{SCP|Fletching|52}}
+|-
+|[[The Fremennik Exiles]]||{{SCP|Runecraft|55}}||{{SCP|Crafting|65}}, {{SCP|Slayer|60}}, {{SCP|Smithing|60}}, {{SCP|Fishing|60}}
+|-
+|[[Desert Treasure II - The Fallen Empire]]||{{SCP|Runecraft|60}}||{{SCP|Firemaking|75}}, {{SCP|Magic|75}}, {{SCP|Thieving|70}}, {{SCP|Herblore|62}}, {{SCP|Construction|60}}
+|-
+|}
+
+===Quests rewarding Runecraft experience===
+{{Main|Quest experience rewards}}
+
+{| class="wikitable sortable qc-active lighttable mw-collapsible" style="text-align:center;"
+!Quest
+!Experience<br/>reward
+!Runecraft<br/>requirement
+!Other requirements
+|-
+|[[The Ascent of Arceuus]]
+|{{+=|RunecraftExp|500|echo=2}}
+| -
+|{{SCP|Hunter|12}}
+|-
+|[[Enter the Abyss]]<br/>([[Miniquests|miniquest]])||{{+=|RunecraftExp|1,000|echo=2}}||-||-
+|-
+|[[The Slug Menace]]||{{+=|RunecraftExp|3,500|echo=2}}||{{SCP|Runecraft|30}}||{{SCP|Crafting|30}}, {{SCP|Slayer|30}}, {{SCP|Thieving|30}}
+|-
+|[[Perilous Moons]]||{{+=|RunecraftExp|5,000|echo=2}}||{{SCP|Runecraft|20}}||{{SCP|Construction|10}}, {{SCP|Fishing|20}}, {{SCP|Hunter|20}}, {{SCP|Slayer|48}}
+|-
+|[[Temple of the Eye]]||{{+=|RunecraftExp|5,000|echo=2}}{{efn|An additional 4,210 Runecraft XP is gained during the quest, for a total of 9,210 XP.}}||{{SCP|Runecraft|10}}||-
+|-
+|[[Devious Minds]]||{{+=|RunecraftExp|5,000|echo=2}}||{{SCP|Runecraft|50}}||{{SCP|Smithing|65}}, {{SCP|Fletching|50}}
+|-
+|[[Lunar Diplomacy]]||{{+=|RunecraftExp|5,000|echo=2}}||-||{{SCP|Crafting|61}}, {{SCP|Defence|40}}, {{SCP|Firemaking|49}}, {{SCP|Herblore|5}}, {{SCP|Magic|65}}, {{SCP|Mining|60}}, {{SCP|Woodcutting|55}}
+|-
+|[[The Eyes of Glouphrie]]||{{+=|RunecraftExp|6,000|echo=2}}||-||{{SCP|Construction|5}}, {{SCP|Magic|46}}
+|-
+|[[What Lies Below]]||{{+=|RunecraftExp|8,000|echo=2}}||{{SCP|Runecraft|35}}||{{SCP|Mining|42}} (unless you have access to the Abyss)
+|-
+|[[The Final Dawn]]||{{+=|RunecraftExp|25,000|echo=2}}||{{SCP|Runecraft|52}}||{{SCP|Thieving|66}}, {{SCP|Fletching|52}}
+|-
+|[[The Fremennik Exiles]]||{{+=|RunecraftExp|30,000|echo=2}}||{{SCP|Runecraft|55}}||{{SCP|Crafting|65}}, {{SCP|Slayer|60}}, {{SCP|Smithing|60}}, {{SCP|Fishing|60}}
+|-
+!Total
+!{{formatnum:{{#var:RunecraftExp}}}}
+! colspan="2" |
+|}
+{{notelist}}
+
+===Diaries requiring Runecraft===
+{{main|Achievement_Diary#Runecraft}}
+{| class="wikitable sortable lighttable mw-collapsible" style="text-align:center;"
+!Diary
+!Runecraft<br/>requirement
+!Other requirements for<br/> tasks requiring runecraft
+|-
+|[[Ardougne_Diary#Hard|Ardougne Hard Diary]]
+|{{SCP|Runecraft|65}}
+| -
+|-
+|[[Falador_Diary#Hard|Falador Hard Diary]]
+|{{SCP|Runecraft|56}}{{efn|Lower with [[Raiments of the Eye]] set|name=raiments}}
+| -
+|-
+|[[Falador_Diary#Elite|Falador Elite Diary]]
+|{{SCP|Runecraft|88}}{{efn|name=raiments}}
+| -
+|-
+|[[Fremennik_Diary#Elite|Fremennik Elite Diary]]
+|{{SCP|Runecraft|82}}
+| -
+|-
+|[[Karamja_Diary#Hard|Karamja Hard Diary]]
+|{{SCP|Runecraft|44}}
+| -
+|-
+|[[Karamja_Diary#Elite|Karamja Elite Diary]]
+|{{SCP|Runecraft|91}}
+| -
+|-
+|[[Kourend_%26_Kebos_Diary#Elite|Kourend & Kebos Elite Diary]]
+|{{SCP|Runecraft|77}}
+|{{SCP|Mining|38}}, {{SCP|Crafting|38}}
+|-
+|[[Lumbridge_%26_Draynor_Diary#Easy|Lumbridge & Draynor Easy Diary]]
+|{{SCP|Runecraft|5}}
+| -
+|-
+|[[Lumbridge_%26_Draynor_Diary#Medium|Lumbridge & Draynor Medium Diary]]
+|{{SCP|Runecraft|23}}
+| -
+|-
+|[[Lumbridge_%26_Draynor_Diary#Hard|Lumbridge & Draynor Hard Diary]]
+|{{SCP|Runecraft|59}}
+| -
+|-
+|[[Lumbridge_%26_Draynor_Diary#Elite|Lumbridge & Draynor Elite Diary]]
+|{{SCP|Runecraft|76}}{{efn|name=raiments}}
+| -
+|-
+|[[Varrock_Diary#Easy|Varrock Easy Diary]]
+|{{SCP|Runecraft|9}}
+| -
+|-
+|[[Varrock_Diary#Elite|Varrock Elite Diary]]
+|{{SCP|Runecraft|78}}{{efn|name=raiments}}
+| -
+|}
+{{notelist}}
+
+
+===Skill choice===
+Upon completing any of the following quests, players may choose to allocate experience to Runecraft. These rewards usually come in the form of items, such as lamps or books, and are independent of any experience rewards directly received for completing the quest.
+{{SkillChoice|Runecraft}}
+
+==Level up messages==
+{{hastranscript|skill}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 11 June 2025
+|update = Misc Galore & Yama Tweaks
+|change = The Runecrafting Skill Guide has been updated to show the specific elements that make up each combination rune.
+}}
+{{Subject changes
+|date = 23 March 2022
+|update = Guardians of the Rift Launch
+|poll = Old School Content Poll 76: Game Improvements
+|change = The pre-existing delay after using Essence on Runecraft Altars has been removed.
+}}
+{{Subject changes
+|date = 14 April 2021
+|update = Below Ice Mountain
+|poll = Below Ice Mountain
+|change = Runecrafting cores have been added to the game.
+}}
+{{Subject changes
+|date = 18 May 2017
+|update = Imbue Your Sceptre, Double Your Deaths, and get 3 for 2 on membership
+|poll = Old School Content Poll 52: World Map
+|change = 
+* Players with level 95 Runecraft can now craft double [[law rune]]s.
+* Players with level 99 Runecraft can now craft double [[death rune]]s.
+}}
+{{Subject changes
+|date = 23 February 2017
+|update = Shift-Click Drop & QoL
+|poll = Quality of Life - Ten Skilling Suggestions
+|change = Essence pouches will no longer degrade if a Runecrafting skillcape or Max cape is worn while filling the pouch. Existing pouches which are degraded will not be repaired in any way with this change, but they will also not degrade any further whilst a Runecrafting skillcape or Max cape is worn.
+}}
+{{Subject changes footer}}
+
+==See also==
+* [[Runecraft/Experience table]], a list of all Runecraft experience sources
+* [[Runecraft/Level up table]], a list of all requirements and unlockables within the Runecraft skill
+
+{{Runecraft}}
+{{Skills}}
+[[Category:Free-to-play skills]]

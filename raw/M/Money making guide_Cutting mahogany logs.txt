@@ -1,0 +1,51 @@
+{{#ifexpr:{{GEP|Mahogany logs|350}} - {{GEP|Ring of dueling(8)|2}} > {{GEP|Mahogany logs|350}} - {{GEP|Trading sticks|4796}}
+|{{#vardefine:items|[[Ring of dueling]]<br/>[[Amulet of glory]]<br/>[[Monkey greegree]]<br/>[[Log basket]]}}
+{{#vardefine:quests|Partial completion of [[Monkey Madness I]]}}
+{{#vardefine:other|None}}
+{{#vardefine:input|Ring of dueling(8)}}
+{{#vardefine:inputnum|(1/8)/27}}
+{{#vardefine:location|[[Ape Atoll]]}}
+|{{#vardefine:items|[[Trading sticks]]}}
+{{#vardefine:quests|[[Jungle Potion]] and [[Tai Bwo Wannai Cleanup]]}}
+{{#vardefine:other|Completion of the [[Karamja Diary#Elite|elite Karamja tasks]] to enter [[Hardwood Grove]] for free}}
+{{#vardefine:input|Trading stick}}
+{{#vardefine:inputnum|4796}}
+{{#vardefine:location|[[Hardwood Grove]]}}
+}}<!--
+-->{{Mmgtable
+|Activity = Cutting [[mahogany logs]]
+|Image = [[File:Mahogany tree.png|150px]]
+|Skill = {{SCP|Woodcutting|50}}
+|Item =
+[[Rune axe|Rune]] or [[Dragon axe]]
+{{#var:items}}
+|Quest = {{#var:quests}}
+|Other = {{#var:other}}
+|isperkill = y
+|kph = 350
+|kph name = Logs cut per hour
+|Experience1 = Woodcutting
+|Experience1num = 125
+|Input1 = {{#var:input}}
+|Input1num = {{#var:inputnum}}
+|Output1 = Mahogany logs
+|Output1num = 1
+|Location = {{#var:location}}
+|Category = Skilling
+|SkillCategory = Woodcutting
+|Members = Yes
+|Intensity = Low
+|Details = [[Mahogany tree]]s are relatively sparse. A good area to cut them is {{#var:location}}. Depending on levels, players can chop 300-400 mahogany logs ({{NoCoins|{{GEP|Mahogany logs|300}}}}-{{NoCoins|{{GEP|Mahogany logs|400}}}} coins) per hour.
+
+To [[Ape Atoll#Travel|get to Ape Atoll]], use [[Daero]] as in [[Monkey Madness I]], otherwise after [[Recipe for Disaster#Awowogei|freeing Awowogei]] in Recipe for Disaster, use [[Ape Atoll Teleport (standard)|Ape Atoll Teleport]]. After a full inventory, bank at either [[Al Kharid]] or [[Castle Wars]]. After completing [[Monkey Madness II]] and acquiring the [[Royal seed pod]] can use this to take the [[Gnome glider]] from [[Tree Gnome Stronghold]] to ape atoll and run south. You do not need a [[Greegree]], just an axe and the seed pod.
+
+To use the Hardwood Grove, pay [[Murcaily]] 100 trading sticks each time to enter, and pay [[Rionasta]] 270 trading sticks to bank each inventory of 27 logs. It will cost 370 trading sticks total per inventory, and after completing the [[elite Karamja Diary]], it costs 270 trading sticks.
+
+Players with 55 Farming can cut mahogany logs grown in the three [[hardwood tree]] [[farming patch]]es on [[Fossil Island]], which is much closer to a bank, however it requires initial time for the trees to grow. The shortcut between the bank and trees requires 70 [[Agility]].
+
+With access to [[Fairy Rings]], one viable method is to cut them on the [[Isle of Souls]], just west of fairy ring BJP, and bank them in [[Shayzien]] near fairy ring DJR.
+
+A method with no quest requirements is using a [[skills necklace]] to teleport to the [[Farming Guild]], go around to the north to the trees and using a [[ring of dueling]] to bank at [[Castle Wars]]. This method takes a longer time, but benefits from no quest requirements.
+}}
+
+{{Money making}}

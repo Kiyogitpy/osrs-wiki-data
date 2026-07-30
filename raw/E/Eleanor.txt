@@ -1,0 +1,31 @@
+{{Infobox NPC
+|name = Eleanor
+|image = [[File:Eleanor.png|120px]]
+|release = [[19 November]] [[2025]]
+|update = Sailing is OUT TODAY!
+|members = Yes
+|race = [[Human]]
+|location = [[Port Roberts]]
+|shop = [[Port Roberts Gem Stall]]
+|gender = Female
+|options = Talk-to, Trade
+|examine = Can cut deals and gems in equal measure.
+|map = {{Map|name=Doria|x=1870|y=3288|r=2|mtype=square}}
+|id = 14909
+|leagueRegion = No
+}}
+[[File:Eleanor chathead.png|left]]
+'''Eleanor''' is a [[gem trader]] who runs the [[Port Roberts Gem Stall|gem stall]] in [[Port Roberts]].
+
+==Stock==
+{{StoreTableHead|sellmultiplier=1000|buymultiplier=700|delta=30|bucket=No}}
+{{StoreLine|name=Sapphire|stock=2|restock=15000|sell=375}}
+{{StoreLine|name=Emerald|stock=1|restock=35000|sell=750}}
+{{StoreLine|name=Ruby|stock=1|restock=2000|sell=1500}}
+{{StoreLine|name=Diamond|stock=0|restock=4000}}
+{{StoreTableBottom}}
+
+==Dialogue==
+{{Hastranscript|npc}}
+
+{{Port Roberts}}

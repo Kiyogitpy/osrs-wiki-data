@@ -1,0 +1,108 @@
+{{Mmgtable
+|Activity = Killing [[The Hueycoatl|Hueycoatl]]
+|Image = [[File:Fighting the Hueycoatl.png|300px]]
+|Skill =
+* {{SCP|Attack|80+}}, {{SCP|Strength|90+}}recommended
+* {{SCP|Prayer|70+}} recommended for [[Piety]]
+* {{SCP|Magic|76+}} recommended for [[Thrall]]s
+|Item =
+* Melee: [[Dragon hunter lance]] (set to crush),<br/>[[Inquisitor's great helm]], [[Amulet of rancour]], [[Inquisitor's hauberk]], [[Inquisitor's plateskirt]],<br/>[[Ultor ring]] or [[Berserker ring (i)]], [[Primordial boots]], [[Fire cape]] or [[Infernal cape]], [[Ferocious gloves]] or [[Barrows gloves]]
+* Tail Phase: [[Blood moon armour]] and [[Dual macuahuitl]]
+* Other: [[Rune pouch]] containing runes for [[Resurrection spells|thralls]]
+* Special attack: [[Burning claws]] or [[Dragon claws]]
+* '''For recommended equipment and recommended inventory, see this page:'''
+* [[The Hueycoatl/Strategies#Equipment|The Hueycoatl/Strategies]]
+|Quest =
+* Completion of [[Children of the Sun]] for access to [[Varlamore]]
+|Intensity = High
+|Other = 
+* Food & Potions: [[Divine super combat potion]]s, [[Prayer potion]]s,<br/> [[Anglerfish]] or other high healing food
+|Experience1 = Combat
+|Experience1num = (2500*1.6+250*1.15+400*1.175)*4
+|Experience2 = Hitpoints
+|Experience2num = (2500*1.6+250*1.15+400*1.175)*4/3
+|Experience3 = Prayer
+|Experience3num = 270*100/22
+|isperkill = y
+|kph = 7
+|Input1 = Prayer potion(4)
+|Input1num = 3.75
+|Input2 = {{Cheap food}}
+|Input2num = 2
+|Input3 = Divine super combat potion(4)
+|Input3num = 0.5
+|Input4 = Resurrect Greater Ghost
+|Input4num = 8
+|Input4value = {{GEP|Blood rune|5}} + {{GEP|Cosmic rune|1}} + {{GEP|Fire rune|10}}
+|Output1 = Big bones
+|Output1num = 1
+|Output2 = Hueycoatl hide
+|Output2num = (3*(11/315))
+|Output3 = Tome of earth (empty)
+|Output3num = (1*(1/90))
+|Output4 = Dragon hunter wand
+|Output4num = (1*(1/105))
+|Output5 = Rune mace
+|Output5num = (26*(3/68))
+|Output6 = Rune scimitar
+|Output6num = (20*(3/68))
+|Output7 = Adamant platebody
+|Output7num = (30*(3/68))
+|Output8 = Rune plateskirt
+|Output8num = (20*(1/34))
+|Output9 = Death rune
+|Output9num = (450*(3/68))
+|Output10 = Earth rune
+|Output10num = (3000*(1/34))
+|Output11 = Cosmic rune
+|Output11num = (400*(1/34))
+|Output12 = Nature rune
+|Output12num = (400*(1/34))
+|Output13 = Avantoe seed
+|Output13num = (20*(3/68))
+|Output14 = Kwuarm seed
+|Output14num = (20*(3/68))
+|Output15 = Lantadyme seed
+|Output15num = (60*(1/34))
+|Output16 = Huasca seed
+|Output16num = (20*(1/34))
+|Output17 = Toadflax seed
+|Output17num = (40*(1/34))
+|Output18 = Torstol seed
+|Output18num = (20*(1/34))
+|Output19 = Ranarr seed
+|Output19num = (20*(1/34))
+|Output20 = Soiled page
+|Output20num = (80*(5/68))
+|Output21 = Adamant bolts(unf)
+|Output21num = (300*(3/68))
+|Output22 = Air orb
+|Output22num = (80*(3/68))
+|Output23 = Raw shark
+|Output23num = (180*(3/68))
+|Output24 = Sunfire splinters
+|Output24num = (350*(3/68))
+|Output25 = Dragon bones
+|Output25num = (40*(3/68))
+|Output26 = Steel cannonball
+|Output26num = (1200*(3/68))
+|Output27 = Adamantite ore
+|Output27num = (120*(1/34))
+|Output28 = Rune dart tip
+|Output28num = (120*(1/34))
+|Output29 = Limpwurt root
+|Output29num = (200*(1/34))
+|Location = [[The Darkfrost]]
+|Category = Combat/High
+|Members = Yes
+|Details = 
+'''The profit rate assumes {{#var:kph}} kills per hour. Depending on luck and kill speed, your personal profit per hour may vary.  Fewer prayer potions can be used to slightly increase profits if the player chooses to flick their prayers. This also assumes the player is not using alt accounts to power the pillars.
+
+[[The Hueycoatl]] is located on [[the Darkfrost]] in [[Varlamore]]. She is coiled around the mountain, which places the player inside an instance when entered. The fight can be done with a group of up to 20 players with the loot being split by damage dealt.
+
+Players can also expect to receive {{#expr:(100*(1/22)) round 1}} [[Sun-kissed bones]] per kill which are untradeable, but provide {{#expr:(100*225*(1/22)) round 0}} Prayer experience when offered with [[jug of blessed wine|jugs of blessed wine]] or {{#expr:(270*100*(1/22)) round 0}} Prayer experience when offered with [[jug of blessed sunfire wine|jugs of blessed sunfire wine]].
+
+For recommended equipment and recommended inventory, see this page: [[The Hueycoatl/Strategies#Equipment|The Hueycoatl/Strategies]]
+}}
+{{Money making}}
+[[Category:MMG/Combat]]

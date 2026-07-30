@@ -1,0 +1,56 @@
+{{External|rs=Ore Seller}}
+{{Infobox Shop
+|name = Ore seller.
+|image = [[File:Ore seller..png|300px]]
+|release = [[23 August]] [[2005]]
+|update = Blast Furnace
+|members = Yes
+|icon = No
+|location = [[Blast Furnace]] in [[Keldagrim]]
+|owner = [[Ordan]]
+|special = Mining shop
+|map = {{Map|name=Ore seller.|mapID=10022|x=1936|y=4966|z=0|r=3|mtype=square}}
+|leagueRegion = Fremennik
+}}
+'''Ore seller''', run by [[Ordan]], can be found downstairs in the [[Blast Furnace]] factory in the eastern side of [[Keldagrim]]. This shop stocks [[ore]] used for [[Smithing]], and has static prices regardless of stock for all account types, including overstocked ores. 
+
+In addition to the regular restock timer, the store is visited by a [[Dwarven Miner]] every 27 seconds (45t). When the miner visits, one type of ore will be restocked by a random amount between 20 and 40. If the shop already has 100 or more ore of a chosen type, the extra are "sent to storage". This won't increase the stock over 100 of the type of ore.
+
+==Stock==
+{{StoreTableHead|sellmultiplier=1500|buymultiplier=400|delta=0}}
+{{StoreLine|name=Copper ore|stock=100|restock=200}}
+{{StoreLine|name=Tin ore|stock=100|restock=200}}
+{{StoreLine|name=Iron ore|stock=100|restock=200}}
+{{StoreLine|name=Mithril ore|stock=100|restock=200}}
+{{StoreLine|name=Silver ore|stock=100|restock=200}}
+{{StoreLine|name=Gold ore|stock=100|restock=200}}
+{{StoreLine|name=Coal|stock=100|restock=200}}
+{{StoreTableBottom}}
+
+==Money making==
+{{Mmgsection|Buying iron ore from Ordan}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 11 January 2023
+|update = Secrets of the North & More!
+|poll = Old School Content Poll 77: Quality of Life
+|change = Ore prices at Ordan's Shop now remain static for all players.
+}}
+{{Subject changes
+|date = 30 November 2022
+|update = The Garden of Death & More
+|poll = Old School Content Poll 77: Quality of Life
+|change = 
+* [[Ironman mode|Ironman]] players can now buy and sell [[ores]] at a fixed price from Ordan's Shop when the items are overstocked.
+* Ordan's shop now resets its contents towards the default stock faster than before. The previous time was sixteen hours and forty minutes for one ore to restock naturally.
+}}
+{{Subject changes footer}}
+
+==Trivia==
+*Ordan will only comment on sending the overstocked ores to storage if no ores are added to any version of the shop. If one has full stock and the other does not, he will still just say {{Overhead|Thanks.}}.
+
+{{Blast Furnace}}
+{{Keldagrim}}
+{{Shops}}

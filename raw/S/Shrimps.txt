@@ -1,0 +1,64 @@
+{{External|rs|rsc=Shrimp}}
+{{Otheruses|cooked shrimps|the raw version|raw shrimps}}
+{{Infobox Item
+|name = Shrimps
+|image = [[File:Shrimps.png]]
+|release = [[11 June]] [[2001]]
+|update = New fishing skill and more cooking
+|members = No
+|quest = No
+|tradeable = Yes
+|equipable = No
+|stackable = No
+|noteable = Yes
+|edible = Yes
+|options = Eat, Drop
+|examine = Some nicely cooked shrimp.
+|value = 5
+|weight = 0.100
+|exchange = Yes
+|id = 315
+}}
+[[File:Shrimps detail.png|left|100px]]
+'''Shrimp''' is a type of fish that restores 3 [[Hitpoints]] when eaten. It can be obtained by cooking [[raw shrimp]] on a [[fire]] or [[cooking range]], granting 30 [[experience]] when successful. When cooking there is a chance to fail, resulting in [[burnt shrimp]]. The [[burn rate]] decreases as the player's [[Cooking]] level increases. Shrimp is one of a number of foods with a reduced burn rate while using the [[Cooking range (Lumbridge Castle)|Lumbridge Castle range]] with [[Cook's Assistant]] completed. It will stop burning entirely at Cooking level 34, or 31 when using the Lumbridge range.
+
+Shrimp are one of the fish required by [[Caleb]] in the quest [[Family Crest]].
+
+[[Rick]] can make shrimps for the player in a [[player-owned house]].
+
+==Creation==
+===Facility===
+{{Recipe
+|skill1 = Cooking
+|skill1lvl = 1
+|skill1exp = 30
+|members = No
+|ticks = 4
+|facilities = Cooking range
+|mat1 = Raw shrimps
+|output1 = Shrimps
+}}
+
+===Cooking chance===
+{{Skilling success chart|label=Shrimps cooking chance|xlabel=Cooking level
+|label1=Fire or Range|low1=128|high1=512|req1=1|color1=gray|image1=Shrimps.png
+|label2=Lumbridge range|low2=138|high2=532|req2=1|color2=green|image2=Lumbridge Teleport.png
+|label3=Hosidius +5%|low3=140|high3=524|req3=1|color3=red|image3=Shrimps.png
+|label4=Hosidius +10%|low4=153|high4=537|req4=84|color4=blue|image4=Shrimps.png
+}}
+
+==Item sources==
+{{Drop sources|Shrimps}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 29 May 2025
+|update = Yama CAs & More!
+|change = Shrimps have been exempted from the [[Grand Exchange#Convenience fee and item sink|Grand Exchange convenience fee]].
+}}
+{{Subject changes footer}}
+
+{{Fish}}
+[[Category:Food]]
+[[Category:Items exempt from Grand Exchange tax]]

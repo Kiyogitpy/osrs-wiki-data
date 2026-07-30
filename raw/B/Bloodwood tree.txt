@@ -1,0 +1,169 @@
+{{external|rs|dw=Bloodwood Tree}}
+{{Infobox Scenery
+|version1 = Normal
+|version2 = Partially cut
+|version3 = Cut
+|name = Bloodwood tree
+|image1 = [[File:Bloodwood tree (normal).png|250x250px]]
+|image2 = [[File:Bloodwood tree (partial).png|250x250px]]
+|image3 = [[File:Bloodwood tree (cut).png|250x250px]]
+|release = [[30 June]] [[2026]]
+|update = The Blood Moon Rises - Out Today!
+|members = Yes
+|quest = No
+|location = [[Vampyrium]]
+|options = Tap
+|options1 = Chop
+|examine1 = A rather red tree.
+|examine2 = A rather red tree. It looks like it's bleeding.
+|examine3 = A rather red tree. It looks like it's bleeding.
+|map = {{Map|name=Bloodwood tree|2700,7824|2693,7822|2698,7819|2604,7780|2600,7783|2596,7779|mtype=pin|mapID=-1}}
+|id1 = 40798
+|id2 = 40799
+|id3 = 40800
+|leagueRegion = morytania
+}}
+'''Bloodwood trees''' are a special type of [[tree]] native to [[Vampyrium]], requiring completion of [[The Blood Moon Rises]]. Chopping them requires 77 [[Woodcutting]] and an empty [[bucket]], yielding [[bloodwood sap]] which can be used to upgrade [[arrow]]s into [[seeking arrows]]; an [[aranei bucket dealer]] standing near the two bloodwood tree locations will supply buckets free of charge via their "Take" or "Take-many" [[option]]s.
+
+Unlike traditional woodcutting, chopping bloodwood trees is far more click-intensive; efficiently chopping bloodwood trees involves clicking multiple times a tick to wound a tree, and managing the bleeding of multiple trees at once. When cut efficiently using a 2-tick cycle, approximately 90-100 buckets of bloodwood sap can be obtained per hour.
+
+Alternatively, the [[engorged bloodwood tree]] can also be chopped as a lower-intensity alternative more similar to traditional woodcutting, although at considerably reduced rates of sap, offering only ~20 buckets per hour.
+
+When using the [[Bucket of bloodwood sap|bloodwood sap]] to make [[sap-treated redwood logs]], an hour's worth of bloodwood sap can make up to 10,500 [[seeking arrow shaft]]s. These can then be [[Fletching|fletched]] into powerful [[seeking arrows]] for combat or profit. Using this method, an hour's worth of chopping can yield enough sap to profit {{Coins|{{GEP|Seeking amethyst arrow|10500}} - {{GEP|Amethyst arrow|10500}}- {{GEP|Redwood logs|100}}}} for [[seeking amethyst arrow]]s and {{Coins|{{GEP|Seeking dragon arrow|10500}} - {{GEP|Dragon arrow|10500}} - {{GEP|Redwood logs|100}}}} for [[seeking dragon arrow]]s{{efn|These numbers are not currently accurate, since the seeking arrows are a new addition to the game, and [[Grand_Exchange#Guide_prices|GE prices]] haven't yet settled}}. However, keep in mind that processing the [[sap-treated logs]] and fletching the [[seeking arrows]] takes time, which reduces hourly profit rates.
+{{notelist}}
+
+==Tree locations==
+{{ObjectTableHead}}
+{{ObjectLocLine
+|name = Bloodwood tree
+|location = East of the [[Apsul Hunting Ground]]
+|members = Yes
+|x:2604,y:7780|x:2600,y:7783|x:2596,y:7779
+|mapID = -1
+|mtype = pin
+|leagueRegion = N/A
+}}
+{{ObjectLocLine
+|name = Bloodwood tree
+|location = South of the [[Ruined Village]]
+|members = Yes
+|x:2700,y:7824|x:2693,y:7822|x:2698,y:7819
+|mapID = -1
+|mtype = pin
+|leagueRegion = N/A
+}}
+{{ObjectTableBottom}}
+
+==Woodcutting info==
+{{Woodcutting info
+|name = Bloodwood tree
+|level = 77
+|xp = 1364
+|tool = [[Axe]]
+|time = 0 seconds
+}}
+
+{{DropsTableHead}}
+{{DropsLineSkill|name=Bucket of bloodwood sap|quantity=1|rarity=Always|skill=Woodcutting}}
+{{DropsTableBottom}}
+
+===Conditional drops===
+The following table shows items that can be received in addition to the main resource.
+
+{{DropsTableHead}}
+{{DropsLineSkill|name=Beaver|quantity=1|rarity=1/967358|altrarity=1/966808|altraritydash=yes|skill=Woodcutting|raritynotes=<ref group=d>The drop rate increases with Woodcutting level; see the [[pet calculator]] for more details.</ref>}}
+{{DropsTableBottom}}
+
+==Mechanics==
+===Wounding a tree===
+[[File:Cutting bloodwood tree.mp4|thumb|autoplay|loop|Efficiently cutting a bloodwood tree]]
+Bloodwood trees are chopped individually between players, meaning that a group of players can chop the same tree without interfering with each other. This however doesn't improve the woodcutting rate as it usually does with other trees.
+
+To start, players must click on the tree with an empty [[bucket]] in the inventory. This places the bucket on the tree, which cannot be retrieved until it is filled with [[Bucket of bloodwood sap|bloodwood sap]]. Players then need to click on their character to pull back their axe.
+
+Every chop requires the player to pull the axe back twice, however both clicks can be performed on the same tick. Once the axe is fully pulled back, click the tree to chop it. Efficiently cutting a bloodwood tree is a two tick cycle: Clicking the tree, clicking the player character twice, then repeating.
+
+An efficient chopping cycle will result in a smooth animation of the player character swinging their axe as if they were cutting a regular tree. The amount of chops required is dependent on the player's [[Woodcutting]] level and the [[axe]] used.
+
+Bloodwood trees do not drop any nests nor leaves, and do not trigger any [[Forestry]] events. Additionally, the [[lumberjack outfit]] and its variants ''do not'' increase experience gained, and [[forester's ration]]s are not consumed if using felling axes. However, visible Woodcutting boosts '''do''' improve the chopping rates.
+
+(The following table is built over level 85 rates but is '''not''' accurate due to the chopping rate being also dependent on the Woodcutting level as well the differences between axes.)
+
+{| class="wikitable"
+|+Chops per tree (85 Woodcutting)
+!
+![[Axe]]
+![[Felling axe]]
+|-
+!Bronze
+|37
+|34
+|-
+!Iron
+|33
+|30
+|-
+!Steel
+|31
+|28
+|-
+!Black
+|41
+|38
+|-
+!Mithril
+|29
+|26
+|-
+!Adamant
+|27
+|24
+|-
+!Rune
+|25
+|22
+|-
+!Dragon
+|23
+|20
+|-
+!Crystal
+|22
+|19
+|}
+
+===Draining wounded trees===
+[[File:Draining bloodwood tree.gif|thumb|width=220x220|A wounded bloodwood tree filling a bucket with sap.]]
+Once a bloodwood tree has been fully wounded, sap will start draining into the bucket; while this occurs, the tree's health bar will steadily deplete, allowing players to work on wounding another tree if they so desire.
+
+To maximize chopping rates when chopping all three trees, tap the two bleeding trees only when both have fully depleted their health bars. This will allow players to always have a new tree to chop once the current tree has finished being wounded. A bleeding tree's health bar will drain in roughly half the time it takes to wound a tree, making the half-way point of the current tree a good indicator for when to tap the other trees.
+
+Every time players tap a tree, they will gain some Woodcutting experience, for a total of 1,364 per tree. Once the bucket is full, click on the tree to pick it up, then replace it with another bucket. Swapping buckets occurs automatically if players were already focused on that tree from a previous tap.
+
+Players may scale their experience rates by chopping one, two, or all three trees at the same time. Chopping all 3 trees at the same time can net upwards of 220k Woodcutting experience per hour. If chopping all 3 trees at the same time, the location south of the [[Ruined Village]] is slightly better, since all 3 trees there are exactly 4 tiles away from each other.
+
+==Gallery==
+<gallery mode="packed" heights="200" style="text-align:left">
+Bloodwood tree concept art.png|Concept art of bloodwood trees, by [[Mod Grub]].
+</gallery>
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 22 July 2026
+|update = Summer Sweep-Up Gear & PvM Changes
+|change = The [[dragon axe (or)]] is now correctly recognised as a dragon axe by bloodwood trees.
+}}
+{{Subject changes
+|date = 15 July 2026
+|update = The Blood Moon Rises & Bank Tags Tweaks
+|change =
+* Added the [[engorged bloodwood tree]], a lower-intensity alternative to bloodwood trees in exchange for reduced Woodcutting XP and bloodwood sap.
+* Reduced crystal shard consumption when using the [[crystal axe]] at bloodwood trees to 10%.{{Clarify|Does this mean one charge is used per 10 chops, or does each chop now have a 10% chance to use a charge?}}
+* Fixed an issue where claiming a full bucket of bloodwood sap with a full inventory could cause the bucket and its contents to be lost.
+* Buckets placed by bloodwood trees now remain between logins.
+}}
+{{Subject changes footer}}
+
+{{Trees}}
+{{Vampyrium}}

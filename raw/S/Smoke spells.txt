@@ -1,0 +1,94 @@
+{{External|rs}}
+{{Cleanup}}
+'''Smoke spells''' are one of four types of [[Ancient Magicks#Combat spells|Ancient Magicks]] combat spells and the only type of spells that can inflict [[poison]] on their targets. They are the weakest of the Ancient Magicks, but can be used to provide passive damage on longer fights through poison damage.
+
+Smoke spells have a 1/8 chance to poison on a successful hit. When using the multi-target spells, poison can be inflicted on up to nine targets in a 3x3 grid around the targeted enemy. [[Poison severity]] for the lower-level spells ([[Smoke Rush]] and [[Smoke Burst]]) is 10, while poison severity for the higher-level spells ([[Smoke Blitz]] and [[Smoke Barrage]]) is 20. Poison severity decreases once and inflicts <math>\lfloor \frac{Severity + 4}{5} \rfloor</math> poison damage every 30 [[tick]]s (18 seconds). All variants of the [[ancient sceptre]] increase poison severity by 10%.
+
+When used with a [[smoke ancient sceptre]], smoke spells additionally reduce a poisoned target's healing by 20% for 6 seconds, after taking damage from a smoke spell.
+
+Due to the low damage dealt by smoke spells, they are not commonly used outside of specific scenarios. Other methods of applying poison (such as a [[serpentine helm]] or poisoned [[dragon dagger]]) are generally more reliable, and [[thrall]]s generally provide better damage over time than poison from smoke spells.
+
+=== Smoke spells ===
+{| class="wikitable" style="text-align:center;"
+!Icon
+![[Mobile]]<br />icon
+!Spell
+!Level
+!Runes
+!Base XP
+!Max damage<br />(without bonuses)
+! colspan="2" |Initial poison damage<ref name=":0" group="a">Using any [[Ancient sceptre#Quartz upgrades|Ancient sceptre variation]].</ref>
+! colspan="2" |Total poison damage<ref name=":0" group="a" />
+|-
+|[[File:Smoke Rush.png]]
+|[[File:Smoke Rush icon (mobile).png]]
+|[[Smoke Rush]]
+|{{SCP|Magic|50}}
+|{{RuneReq|Air=1|Fire=1|Chaos=2|Death=2}}
+|30
+|13
+| rowspan="2" |2
+| rowspan="2" |3 <ref group="a">For the first hit.</ref>
+| rowspan="2" |15
+| rowspan="2" |18 <ref group="a">Lasts for a total of 3 minutes and 20 seconds. Dealing 7 poison damage within the first minute, 6 poison damage the next.</ref>
+|-
+|[[File:Smoke Burst.png]]
+|[[File:Smoke Burst icon (mobile).png]]
+|[[Smoke Burst]]
+|{{SCP|Magic|62}}
+|{{RuneReq|Air=2|Fire=2|Chaos=4|Death=2}}
+|36
+|17
+|-
+|[[File:Smoke Blitz.png]]
+|[[File:Smoke Blitz icon (mobile).png]]
+|[[Smoke Blitz]]
+|{{SCP|Magic|74}}
+|{{RuneReq|Blood=2|Air=2|Death=2|Fire=2}}
+|42
+|23
+| rowspan="2" |4
+| rowspan="2" |5 <ref group="a">For the first two hits.</ref>
+| rowspan="2" |50
+| rowspan="2" |60 <ref group="a">Lasts for a total of 6 minutes and 36 seconds. Dealing 14 poison damage within the first minute, 12 poison damage the next.</ref>
+|-
+|[[File:Smoke Barrage.png]]
+|[[File:Smoke Barrage icon (mobile).png]]
+|[[Smoke Barrage]]
+|{{SCP|Magic|86}}
+|{{RuneReq|Blood=2|Death=4|Fire=4|Air=4}}
+|48
+|27
+|}
+<references group="a" responsive="0" />
+
+=== Smoke ancient sceptre ===
+The related [[smoke ancient sceptre]] has the added effect of reducing a [[poison]]ed target's healing by 20% for 10 [[tick]]s (6 seconds) after taking damage from a smoke spell.
+
+The target does not need to have been poisoned from smoke spells specifically for the smoke ancient sceptre's effect to trigger. For example, an [[abyssal tentacle]] (25% chance to poison on a successful hit, or 50% when using its [[special attack]]) or [[emerald bolts (e)]] (55% chance to poison) could be used to poison an enemy, then the smoke ancient sceptre could be used when a boss begins to heal. Gear with a high chance or guarantee to poison (such as using a [[serpentine helm]] with [[Venom#Weaponry that can inflict venom|toxic weapons]]) can be very effective here. To increase accuracy for the smoke ancient sceptre, weapons that drain enemy stats (for example, the [[accursed sceptre]] or [[eye of ayak]] special attacks) can also be used.
+
+In practical use, there are very few encounters with healing mechanics where the smoke ancient sceptre could be effective, aside from potentially [[PvP]] combat. Most [[boss]]es with healing phases are also immune to poison, and those that are not either heal too sporadically, too briefly, or with too high of a [[Magic Defence]] to make the smoke ancient sceptre effective. Some situations where the effect can be moderately useful are against [[Scorpia]], [[revenants]], and [[Scurrius]].
+
+==Gallery==
+<gallery>
+Smoke Rush.gif|Smoke Rush
+Smoke Burst.gif|Smoke Burst
+Smoke Blitz.gif|Smoke Blitz
+Smoke Barrage.gif|Smoke Barrage
+</gallery>
+
+{{clear}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 12 September 2013
+|update = Patch Notes (12 September 2013)
+|change = The smoke spells on the Ancient Magicks spellbook no longer try to poison creatures that are immune to poison.
+}}
+{{Subject changes footer}}
+
+
+{{Ancient Magicks}}
+[[Category:Spells]]
+[[Category:Members' spells]]

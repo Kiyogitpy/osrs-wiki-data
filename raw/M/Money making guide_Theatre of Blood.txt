@@ -1,0 +1,168 @@
+{{Mmgtable
+|Activity = Completing the [[Theatre of Blood]] (trio)
+|Image = [[File:Fighting Nylocas hordes.png|300px]]
+|Skill =
+* {{SCP|Attack|95+}}, {{SCP|Strength|99}}, {{SCP|Defence|95+}}, {{SCP|Hitpoints|95+}}, {{SCP|Ranged|99}} recommended
+* {{SCP|Magic|94+}}
+* {{SCP|Prayer|77+}} recommended
+|Item =
+'''See [[Theatre of Blood/Strategies]] for recommended equipment and inventory'''
+* Melee: [[Scythe of vitur]]<br/>[[Amulet of torture]], [[Berserker ring (i)]], [[Fire cape]] or [[Infernal cape]]<br/>[[Dragon warhammer]] or [[Bandos Godsword]], [[Crystal halberd]] and/or [[Dragon claws]]
+* Range: [[Toxic blowpipe]] with [[Amethyst dart]]s or better<br/>[[Necklace of anguish]], [[Ava's assembler]]
+* Mage: [[Trident of the swamp]] or [[Sanguinesti staff]]<br/>[[Occult necklace]], [[God_capes#Imbuing|Imbued god cape]]<br/>[[Imbued heart]]
+* Armour: [[Elite Void Knight equipment]] with all 3 helmets, [[Primordial boots]], [[Ferocious gloves]], [[Bandos chestplate]], [[Bandos tassets]], [[Neitiznot faceguard]] or [[Serpentine helm]] (optional)
+* Food & Potions: [[Super combat potion]]s, [[Ranging potion]]s, [[Saradomin brew]]s, [[Super restore]]s
+* Other: [[Rune pouch]] containing runes for [[Ice barrage]], [[Spellbook swap]], [[Vengeance]], or thralls
+|Quest = [[Priest in Peril]] completed to access Morytania<br/>[[Desert Treasure I]] to use [[Ancient Magicks]]<br/>[[Western_Provinces_Diary#Hard|Hard Western Provinces diary]] to use [[Elite Void Knight equipment]] and the [[Crystal halberd]]
+|Other = [[King's Ransom]] to use [[Piety]] (strongly recommended)<br/>[[Rigour]] and [[Augury]] unlocked (strongly recommended)<br/>Completion of [[Dragon Slayer II]] for the [[Ava's assembler]] and [[Ferocious gloves]]<br/>Completion of [[Recipe for Disaster]] for [[Barrows gloves]] (if not using [[Ferocious gloves]])<br/> Completion of [[Mage Arena II]] to use imbued [[God capes]] <br/>[[Lunar Diplomacy]] completed to use [[Lunar spells]] such as [[Vengeance]] and [[Boost Potion Share]]<br/> Completion of [[Haunted Mine]] and [[Lair of Tarn Razorlor]] to use the [[Salve amulet (e)]] (strongly recommended)
+|Other Benefits = Varied {{SCP|Combat}}
+|isperkill = y
+|kph = 3
+{{#vardefine:regchance|0.963}} <!-- Chance player will receive regular loot (i.e. no unique) -->
+|Input1 = Super combat potion(4)
+|Input1num = 1.5
+|Input2 = Divine super combat potion(4)
+|Input2num = 1
+|Input3 = Ranging potion(4)
+|Input3num = .5
+|Input4 = Super restore(4)
+|Input4num = 1
+|Input5 = Zulrah's scales
+|Input5num = 27
+|Input6 = Dragon dart
+|Input6num = 8
+|Input7 = Black chinchompa
+|Input7num = 7
+|Input8 = Ice Barrage
+|Input8num = 6
+|Input8value = {{GEP|Blood rune|2}} + {{GEP|Death rune|4}}
+|Input9 = Resurrect Greater Ghost
+|Input9num = 6
+|Input9value = {{GEP|Blood rune|5}} + {{GEP|Cosmic rune|1}} + {{GEP|Lava rune|10}}
+|Input10 = Spellbook Swap
+|Input10num = 6
+|Input10value = {{GEP|Cosmic rune|2}}+{{GEP|Law rune}}+{{GEP|Astral rune|3}}
+|Input11 = Vengeance
+|Input11num = 15
+|Input11value = {{GEP|Astral rune|4}} + {{GEP|Lava rune|10}} + {{GEP|Death rune|2}}
+|Input12 = Scythe of vitur
+|Input12num = 220
+|Input12value = {{GEP|Vial of blood|1/100}} + {{GEP|Blood rune|2}}
+|Input12note = (Charges)
+|Input13 = Dragon arrow
+|Input13num = 8
+|Input14 = Anglerfish
+|Input14num = 2
+
+|Output1 = Scythe of vitur (uncharged)
+|Output1num = {{#expr:1*(1/172.9)*(1/3)}}
+|Output2 = Avernic defender hilt
+|Output2num = {{#expr:1*(8/172.9)*(1/3)}}
+|Output3 = Ghrazi rapier
+|Output3num = {{#expr:1*(2/172.9)*(1/3)}}
+|Output4 = Sanguinesti staff (uncharged)
+|Output4num = {{#expr:1*(2/172.9)*(1/3)}}
+|Output5 = Justiciar faceguard
+|Output5num = {{#expr:1*(2/172.9)*(1/3)}}
+|Output6 = Justiciar chestguard
+|Output6num = {{#expr:1*(2/172.9)*(1/3)}}
+|Output7 = Justiciar legguards
+|Output7num = {{#expr:1*(2/172.9)*(1/3)}}
+|Output8 = Runite ore
+|Output8num = {{#expr:3*((1/30)*66)*{{#var:regchance}}}}
+|Output9 = Rune battleaxe
+|Output9num = {{#expr:3*((1/30)*4)*{{#var:regchance}}}}
+|Output10 = Rune platebody
+|Output10num = {{#expr:3*((1/30)*4)*{{#var:regchance}}}}
+|Output11 = Rune chainbody
+|Output11num = {{#expr:3*((1/30)*4)*{{#var:regchance}}}}
+|Output12 = Palm tree seed
+|Output12num = {{#expr:3*((1/30*3))*{{#var:regchance}}}}
+|Output13 = Yew seed
+|Output13num = {{#expr:3*((1/30)*3)*{{#var:regchance}}}}
+|Output14 = Magic seed
+|Output14num = {{#expr:3*((1/30)*3)*{{#var:regchance}}}}
+|Output15 = Mahogany seed
+|Output15num = {{#expr:3*((1/30)*11)*{{#var:regchance}}}}
+|Output16 = Molten glass
+|Output16num = {{#expr:3*((1/30)*220)*{{#var:regchance}}}}
+|Output17 = Vial of blood
+|Output17num = {{#expr:3*((1/15)*52.5)*{{#var:regchance}}}}
+|Output18 = Death rune
+|Output18num = {{#expr:3*((1/30)*550)*{{#var:regchance}}}}
+|Output19 = Blood rune
+|Output19num = {{#expr:3*((1/30)*550)*{{#var:regchance}}}}
+|Output20 = Swamp tar
+|Output20num = {{#expr:3*((1/30)*550)*{{#var:regchance}}}}
+|Output21 = Potato cactus
+|Output21num = {{#expr:3*((1/30)*55)*{{#var:regchance}}}}
+|Output22 = Battlestaff
+|Output22num = {{#expr:3*((1/30)*16.5)*{{#var:regchance}}}}
+|Output23 = Adamantite ore
+|Output23num = {{#expr:3*((1/30)*143)*{{#var:regchance}}}}
+|Output24 = Wine of zamorak
+|Output24num = {{#expr:3*((1/30)*55)*{{#var:regchance}}}}
+|Output25 = Coal
+|Output25num = {{#expr:3*((1/30)*550)*{{#var:regchance}}}}
+|Output26 = Gold ore
+|Output26num = {{#expr:3*((1/30)*330)*{{#var:regchance}}}}
+|Output27 = Grimy ranarr weed
+|Output27num = {{#expr:3*((1/30)*33)*{{#var:regchance}}}}
+|Output28 = Grimy toadflax
+|Output28num = {{#expr:3*((1/30)*40.5)*{{#var:regchance}}}}
+|Output29 = Grimy irit leaf
+|Output29num = {{#expr:3*((1/30)*37)*{{#var:regchance}}}}
+|Output30 = Grimy avantoe
+|Output30num = {{#expr:3*((1/30)*44)*{{#var:regchance}}}}
+|Output31 = Grimy kwuarm
+|Output31num = {{#expr:3*((1/30)*39.5)*{{#var:regchance}}}}
+|Output32 = Grimy dwarf weed
+|Output32num = {{#expr:3*((1/30)*26)*{{#var:regchance}}}}
+|Output33 = Grimy snapdragon
+|Output33num = {{#expr:3*((1/30)*29.5)*{{#var:regchance}}}}
+|Output34 = Grimy cadantine
+|Output34num = {{#expr:3*((1/30)*55)*{{#var:regchance}}}}
+|Output35 = Grimy lantadyme
+|Output35num = {{#expr:3*((1/30)*28.5)*{{#var:regchance}}}}
+|Output36 = Grimy torstol
+|Output36num = {{#expr:3*((1/30)*22)*{{#var:regchance}}}}
+|Category = Combat/High
+|Intensity = High
+|Members = Yes
+|Details = '''The profit rate assumes {{#var:kph}} kills per hour in trios with 0 deaths. Your actual profits may be higher or lower depending on your actual kc/hour, your group size, the number of deaths per raid and luck. {{#var:kph}} kills per hour requires minimal downtime, few mistakes and efficient strategies. The supply cost given is the average supply cost for each role (Mage, Melee Freeze, Ranger, Melee).'''
+}}
+{{#var:regChance}}
+Most of the profit from Theatre (nearly 90%) comes from the raid's unique drops. The chance of a unique being received is 10.99% for a deathless raid regardless of group size, and is decreased for every death and per skipped room (which is 0 for nearly all raids). Upon receiving a unique drop, it is given to one of the players in the raid at random (with the MVP having a higher chance). The weighting for unique drops is:
+{| class="wikitable align-left-2" style="text-align:center;"
+|-
+! colspan="2" |Item
+!Weighting (% chance)
+![[GE]] Price
+|-
+|{{plinkt|Avernic defender hilt}}
+| rowspan="1" |8/19 (42.1%)
+|{{Coins|{{GEP|Avernic defender hilt|1}}}}
+|-
+|{{plinkt|Justiciar faceguard}}
+| rowspan="5" |2/19 (10.5%)
+|{{Coins|{{GEP|Justiciar faceguard|1}}}}
+|-
+|{{plinkt|Justiciar chestguard}}
+|{{Coins|{{GEP|Justiciar chestguard|1}}}}
+|-
+|{{plinkt|Justiciar legguards}}
+|{{Coins|{{GEP|Justiciar legguards|1}}}}
+|-
+|{{plinkt|Sanguinesti staff (uncharged)}}
+|{{Coins|{{GEP|Sanguinesti staff (uncharged)|1}}}}
+|-
+|{{plinkt|Ghrazi rapier}}
+|{{Coins|{{GEP|Ghrazi rapier|1}}}}
+|-
+|{{plinkt|Scythe of vitur (uncharged)}}
+| rowspan="1" |1/19 (5.26%)
+|{{Coins|{{GEP|Scythe of vitur (uncharged)|1}}}}
+|}
+This page assumes that you are using a Scythe of vitur for melee, a Twisted bow and Toxic blowpipe (dragon darts) for ranged, and a Sanguinesti staff for magic.
+{{Money making}}
+[[Category:MMG/Combat]]

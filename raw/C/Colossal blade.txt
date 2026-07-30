@@ -1,0 +1,101 @@
+{{Infobox Item
+|name = Colossal blade
+|image = [[File:Colossal blade.png]]
+|release = [[8 June]] [[2022]]
+|update = Giants' Foundry
+|members = Yes
+|quest = No
+|tradeable = No
+|equipable = Yes
+|stackable = No
+|noteable = 
+|options = Wield, Drop
+|examine = It takes a lot of guts to wield a blade this big.
+|value = 225000
+|alchable = No
+|weight = 30.000
+|id = 27021
+|leagueRegion = Desert
+}}
+[[File:Colossal blade detail.png|left|130px]]
+The '''colossal blade''' is a [[two-handed sword]] purchased from the [[Giants' Foundry]] [[Giants' Foundry Reward Shop|reward shop]] for 5,000 [[Foundry Reputation]], requiring level 60 [[Attack]] to wield.
+
+The colossal blade's stats are similar to those of the [[barrelchest anchor]], with a slightly higher [[slash weapons|slash]] bonus than the anchor's [[Crush weapons|crush]] bonus. Although it lacks a [[Special attacks|special attack]], it has a passive effect to make up for it on larger size monsters. The blade also has much lower requirements compared to the barrelchest anchor, which also requires 40 [[Strength]], in addition to 50 [[Prayer]] and 40 [[Ranged]] for completion of [[The Great Brain Robbery]] quest. Due to this, the blade can be used as a substitute for the anchor on low Prayer, 60 Attack, [[player killing]] builds. The 16, 31, and 44 Prayer builds for example, will benefit from this.
+
+The colossal blade only has to be unlocked once; if lost in any situation, it can be re-obtained from [[Perdu]] for {{Coins|300000}} as long as you do not have another copy of this item. If lost in PVP, the item will drop as {{Coins|225000}} for the killer. 
+
+==Combat stats==
+{{Infobox Bonuses
+|astab = -4
+|aslash = 98
+|acrush = 65
+|amagic = -4
+|arange = 0
+|dstab = 0
+|dslash = 0
+|dcrush = 0
+|dmagic = 0
+|drange = -1
+|str = 100
+|rstr = 0
+|mdmg = 0
+|prayer = 0
+|slot = 2h
+|speed = 6
+|attackrange = 1
+|combatstyle = 2h Sword
+|image = [[File:Colossal blade equipped male.png|200px]]
+|altimage = [[File:Colossal blade equipped female.png|200px]]
+}}
+
+{{CombatStyles|2h Sword|speed=6|attackrange=1}}
+
+==Passive effect==
+The colossal blade has a [[passive effect]] that increases the wielder's maximum hit against larger enemies, calculated as <math>\text{MaxHit} + [2 \times \text{min(MonsterSize,5)}]</math>, meaning max hit is increased by double the monster's size value, but at most by 10 (at a monster size of 5). The <math>\text{MonsterSize}</math> is the number of [[Game square|game squares]] on one side of the monster's occupied space. Example: [[Sarachnis]] is a size 5x5 monster and the <math>\text{MonsterSize}</math> is 5. This bonus does stack with the bonus granted by [[Black mask]].
+
+==Shop locations==
+{{Store locations list|Colossal blade}}
+
+==Sound effects==
+{{SFXTableHead}}
+{{SFXLine|file=Equip blunt.wav|desc=Wielding}}
+{{SFXLine|file=Barrelchest anchor attack.wav|desc=Attacking}}
+{{SFXTableBottom}}
+
+==Used in recommended equipment==
+{{Used in recommended equipment|Colossal blade}}
+
+==Gallery==
+<gallery mode="packed" heights="200" style="text-align:left">
+Colossal blade - walk animation.gif|A player walks while holding the colossal blade.
+Colossal blade - run animation.gif|A player runs while holding the colossal blade.
+</gallery>
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 22 June 2022
+|update = Pride 2022, Pet Reclaim Changes & New Mobile Client!
+|change =
+* The item's [[value]] has been increased from 60,000 to 225,000.
+* Can be reclaimed from Perdu.{{CiteReddit|author=Mod Light|url=https://www.reddit.com/r/2007scape/comments/vnc55m/unranked_gim_changes_more_weekly_game_update_june/ie64n8a/|title=Unranked GIM Changes & More! - Weekly Game Update, June 29th 2022 - *Apple Pencil Fixed*|quote=That went in last week, sorry that it got missed from the newspost.|date=29 June 2022|archiveurl=https://reldo.runescape.wiki/i/97307|archivedate=3 April 2023|notes=In response to the comment "Any news about being able to reclaim Colossal Blade from Perdu?"}}
+}}
+{{Subject changes
+|date = 15 June 2022
+|update = Giants' Foundry Changes
+|change = 
+* The weight of the item has been increased from 3.628 kg to 30 kg.
+* The sound effects whilst using the item now uses those of the [[Barrelchest anchor]].
+}}
+{{Subject changes footer}}
+
+==Trivia==
+* The examine text is a reference to the character Guts of {{WP|Kentaro Miura| Kentaro Miura's}} 1989 manga ''[[wikipedia:Berserk (manga)|Berserk]]'', where the main protagonist wields a similarly sized sword.{{CiteReddit|author=Mod Sarnie|url=https://reddit.com/r/2007scape/comments/v7ly5f/comment/ibldjdw/|title=Giants' Foundry - Weekly Game Update (June 8th 2022)|quote=How could I not :D|date=8 June 2022|archiveurl=https://reldo.runescape.wiki/i/106265|archivedate=10 January 2023|notes=In response to the comment "Berserk reference spotted! :D"}}
+
+==References==
+{{reflist}}
+
+{{Giants' Foundry}}
+{{Slash weapons}}
+[[Category:Walk animation modifiers]]
+[[Category:Collection log items]]

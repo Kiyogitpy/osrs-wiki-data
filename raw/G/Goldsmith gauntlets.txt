@@ -1,0 +1,89 @@
+{{External|rs=Goldsmith gauntlets (historical)|rsc=Gauntlets of goldsmithing}}
+{{Infobox Item
+|name = Goldsmith gauntlets
+|image = [[File:Goldsmith gauntlets.png]]
+|release = [[9 April]] [[2002]]
+|update = New members quest online!
+|members = Yes
+|quest = [[Family Crest]]
+|tradeable = No
+|equipable = Yes
+|stackable = No
+|noteable = No
+|options = Wear, Destroy
+|destroy = '''Before Family Pest:''' You can obtain another set of goldsmithing gauntlets from Dimintheis.<br/>'''After Family Pest:''' You can obtain another set of goldsmithing gauntlets from Avan.
+|examine = These gauntlets empower the bearer whilst making gold.
+|value = 1
+|weight = 0.226
+|id = 776
+|leagueRegion = Fremennik&Desert
+}}
+[[File:Goldsmith gauntlets detail.png|left|130px]]
+'''Goldsmith gauntlets''' are one of the three possible glove rewards from [[Family Crest]] quest, along with [[Chaos gauntlets]] and [[Cooking gauntlets]]. They can be obtained by bringing the magical [[steel gauntlets]] (along with 25,000 [[coins]]) to [[Avan]], who can be found in the [[Al Kharid mine]] (no cost if the gauntlets are still steel). The message "Avan takes your gauntlets, takes out a small hammer, and pounds them into a slightly new shape, then hands them to you." appears as this happens. The Goldsmith gauntlets increase the experience gained from smelting [[gold ore]] into a [[gold bar]], from 22.5 to 56.2 experience — about 2.5 times as much as without the gauntlets.
+
+Casting the [[Superheat Item|Superheat Item spell]] on a [[gold ore]] while wearing the gauntlets gives 56.2 [[Smithing]] experience and 53 [[Magic]] experience.
+
+If the gauntlets are lost, they can be re-obtained for no charge from [[Dimintheis]] south of eastern [[Varrock]] entrance. Goldsmith gauntlets are always lost on death and cannot be stored in death storages.
+
+After the mini quest [[Family Pest]] has been completed, the player can claim the goldsmith gauntlets from [[Avan]] at any time. They will not be charged 25,000 coins for additional pairs, and may own multiple forms of the Family Crest gauntlets simultaneously. They can also be claimed in [[free-to-play]] [[Server|worlds]] but cannot be equipped in free-to-play.
+
+==Combat stats==
+{{Infobox Bonuses
+|astab = +2
+|aslash = +2
+|acrush = +2
+|amagic = 0
+|arange = 0
+|dstab = +8
+|dslash = +9
+|dcrush = +7
+|dmagic = 0
+|drange = 0
+|str = +2
+|rstr = 0
+|mdmg = 0
+|prayer = 0
+|slot = hands
+|image = [[File:Goldsmith gauntlets equipped.png|130px]]
+|altimage = [[File:Goldsmith gauntlets equipped female.png|130px]]
+}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 18 February 2016
+|update = Dragon Claws & 3rd Birthday
+|change = The item was renamed from "Goldsmith gauntlet" to "Goldsmith gauntlets".
+}}
+{{Subject changes
+|date = 16 April 2015
+|update = Clan Wars Game Modes & More
+|change = The experience boost from goldsmith gauntlets is now correctly applied when using gold ore on a furnace.
+}}
+{{Subject changes
+|date = 12 March 2015
+|update = Diary Skillcape Emote
+|change = Goldsmith gauntlets' experience increase is now correctly applied when your Varrock armour smelts two bars at once.
+}}
+{{Subject changes
+|date = 30 April 2007
+|update = 24 Carat Update
+|change = Goldsmith gauntlets experience boosting effect now applies when smelting gold in [[Blast Furnace]].
+}}
+{{Subject changes
+|date = 6 September 2005
+|update = New shortcuts and prayers
+|change = The "Drop" option was replaced with a "Destroy" option.
+}}
+{{Subject changes footer}}
+
+==Trivia==
+*The XP boost very likely has been bugged ever since its inception in ''Old School RuneScape''. This came to light after the release of [[Sailing]] when using the [[Superheat Item]] spell on gold ore only gave 33.7 Smithing XP, revealing that the gauntlets adds the boosted XP to the original amount instead of replacing it (22.5 + (22.5 * 1.5).{{CiteReddit|author=Mod Husky|title=Goldsmith gauntlets are not providing their full experience boost after today's update.|url=https://old.reddit.com/r/2007scape/comments/1oprff7/goldsmith_gauntlets_are_not_providing_their_full/|date=19 November 2025|archiveurl=https://reldo.runescape.wiki/i/27963252|archivedate=25 December 2025|quote=Heya, sorry about that, it should now be fixed!~Insert Husky dev ramble~Looking at the code before and after, it genuinely seems like the goldsmith gauntlets giving 56.2 was a bug that has just been left in as old as time, the script was calling to give XP twice in two different places. (Speculation on my part at least)So when someone rewrote superheating to have a much nicer and more readable centralized piece of script they had missed that second part farther down.In general with projects that go on as long as sailing we are encouraged to tidy up old code as it can save a lot of time in the long-term and make bugs less likely to happen, so that's why on updates such as this something seemingly unrelated can sometimes be affected.
+}}
+
+==References==
+{{Reflist}}
+
+{{Family Crest}}
+{{Skilling outfits}}
+[[Category:Gloves]]

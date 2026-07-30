@@ -1,0 +1,81 @@
+{{Mmgtable
+|Activity = [[Moons of Peril]]
+|Image = [[File:Neypotzli.png|300px]]
+|Skill = 
+* {{SCP|Attack|70+}}, {{SCP|Strength|70+}}, {{SCP|Defence|70+}} recommended for Melee
+* {{SCP|Prayer|70+}} recommended for [[Piety]]
+* {{SCP|Hunter|20+}} to catch [[Moss lizard]]s
+* {{SCP|Cooking|30+}} to cook [[Cooked moss lizard]]
+* {{SCP|Herblore|38+}} to make [[Moonlight potion]]s
+* {{SCP|Hunter|50+}} {{SCP|Cooking|50+}} {{SCP|Herblore|50+}} strongly recommended
+|Item =
+* Weapons: A Strong melee weapon for each combat style (Slash, Stab, Crush), and a high hitting weapon, such as a [[Godsword]]
+* Armour: High defence armour such as [[Torva armour]], [[Justiciar armour]], [[Barrows equipment]]
+* '''For recommended equipment and recommended inventory, see this page:'''
+* [[Moons_of_Peril/Strategies#Equipment]]
+Food & Potions: Supplies can be maintained by catching and cooking [[Moss Lizard]]s and making [[Moonlight potion]]s
+|Quest = [[Perilous Moons]]
+|Experience1 = Combat
+|Experience1num = {{#expr:1500*1.175*4}}
+|Experience2 = Hitpoints
+|Experience2num = {{#expr:1500*1.175*4/3}}
+|isperkill = y
+|kph = 10
+{{#vardefine:nonunique|{{#expr:(55/56)^3}}}}<!--Common loot cannot be rolled if a unique is rolled.-->
+|Output1 = Eclipse atlatl
+|Output1num = {{#expr:1*(1/224)}}
+|Output2 = Eclipse moon helm
+|Output2num = {{#expr:1*(1/224)}}
+|Output3 = Eclipse moon chestplate
+|Output3num = {{#expr:1*(1/224)}}
+|Output4 = Eclipse moon tassets
+|Output4num = {{#expr:1*(1/224)}}
+|Output5 = Dual macuahuitl
+|Output5num = {{#expr:1*(1/224)}}
+|Output6 = Blood moon helm
+|Output6num = {{#expr:1*(1/224)}}
+|Output7 = Blood moon chestplate
+|Output7num = {{#expr:1*(1/224)}}
+|Output8 = Blood moon tassets
+|Output8num = {{#expr:1*(1/224)}}
+|Output9 = Blue moon spear
+|Output9num = {{#expr:1*(1/224)}}
+|Output10 = Blue moon helm
+|Output10num = {{#expr:1*(1/224)}}
+|Output11 = Blue moon chestplate
+|Output11num = {{#expr:1*(1/224)}}
+|Output12 = Blue moon tassets
+|Output12num = {{#expr:1*(1/224)}}
+|Output13 = Atlatl dart
+|Output13num = {{#var:nonunique}}*((72+120)/2)*(5/30)*6
+|Output14 = Wyrmling bones
+|Output14num = {{#var:nonunique}}*((42+54)/2)*(1/30)*6
+|Output15 = Swamp tar
+|Output15num = {{#var:nonunique}}*((79+119)/2)*(4/30)*6
+|Output16 = Water orb
+|Output16num = {{#var:nonunique}}*((30+45)/2)*(2/30)*6
+|Output17 = Supercompost
+|Output17num = {{#var:nonunique}}*((6+12)/2)*(3/30)*6
+|Output18 = Soft clay
+|Output18num = {{#var:nonunique}}*((15+25)/2)*(3/30)*6
+|Output19 = Grimy harralander
+|Output19num = {{#var:nonunique}}*((12+18)/2)*(3/30)*6
+|Output20 = Grimy irit leaf
+|Output20num = {{#var:nonunique}}*((12+18)/2)*(1/30)*6
+|Output21 = Maple seed
+|Output21num = {{#var:nonunique}}*((1+2)/2)*(2/30)*6
+|Output22 = Yew seed
+|Output22num = {{#var:nonunique}}*1*(1/30)*6
+|Location = [[Moons of Peril]]
+|Category = Combat/High
+|Intensity = High
+|Members = Yes
+|Details = '''The profit rate assumes you are averaging {{#var:kph}} kills per hour. This calculator's default estimate of 10 kills per hour assumes the player kills all 3 bosses, is using relatively strong, non-degradable equipment and high combat stats. Your actual profits will vary depending on your speed and luck.'''
+
+A player using [[Bandos armour]] and a [[Zamorakian hasta]] can expect to reach 10 kills per hour, but with maxed combat stats, high end armour and a [[Scythe of vitur]] upwards of 14 kills per hour is achievable, albeit with a significant input cost.
+
+The food and potions obtainable within Neypotzli improve with your fishing, cooking, hunter and herblore levels. Aiming for a minimum level of 50 is recommended.
+
+Optional: with 85 {{SCP|Hunter|Hunter}} (or 75 with a butterfly net), players can catch [[moonlight moth]]s to restore prayer in between bosses.
+
+}}

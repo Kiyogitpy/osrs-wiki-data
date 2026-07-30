@@ -1,0 +1,116 @@
+{{confuse|Infernal shale deposit}}
+{{Infobox Scenery
+|version1 = Variant 1
+|version2 = Variant 2
+|name = Infernal shale rocks
+|image1 = [[File:Infernal shale rocks.png|220px]]
+|image2 = [[File:Infernal shale rocks (2).png|220px]]
+|release = [[14 May]] [[2025]]
+|update = Yama, the Master of Pacts: Out Today
+|members = Yes
+|quest = No
+|location = [[Chasm of Fire]]
+|options = Mine
+|respawn = 9
+|icon = [[File:Map icon - Rock 2.png]]
+|examine = A rocky outcrop.
+|map = {{Map|name=Infernal shale rocks|mapID=-1|plane=0|x=1445|y=10085
+|mtype:line,stroke:#f0ff00,1461:10093,1461:10091
+|mtype:rectangle,rectX:12,rectY:12,1469:10095
+
+}}
+|id1 = 56359
+|id2 = 56360
+|leagueRegion = Kourend
+}}
+'''Infernal shale rocks''' are a type of protruding rock containing [[infernal shale]]. They can be found inside the north-east section of the bottom level in the [[Chasm of Fire]], and require level 78 [[Mining]] to mine. The rocks can only be accessed after speaking to [[Yama]] and agreeing to sign his contract. With a chisel and hammer, the mined infernal shale can be broken down into [[crushed infernal shale]].
+
+Infernal shale rocks take {{ticks|9}} to respawn and seem to be between iron and coal in time to mine. The amount of Mining experience the rocks give is not a fixed amount, but rather one of 10 possible values ranging from 13.2 to 100 per shale mined. [[Mining enhancers]] do not benefit infernal shale.{{CiteNews|url=https://secure.runescape.com/m=news/yama-the-master-of-pacts-out-today?oldschool=1|title=Yama, the Master of Pacts: Out Today|newsdate=14 May 2025|quote=Mining boosters do not benefit Infernal Shale.}}
+
+Infernal shale rocks can be mined at a faster rate with the use of [[Jim's wet cloth]], obtained from [[Jim]] after signing his contract. The player must click the rock to mine it shortly after they finish wiping their brow, resulting in a powerful swing that can usually instantly mine the rock, depending on the player's Mining level. If the rock is clicked too soon while the player is still wiping their forehead, the player will receive the message {{Mes|You can't swing a pickaxe whilst wiping your forehead!}}. Although superficially similar to other [[Tick manipulation#3-tick Mining|3-tick Mining]] methods, the click rhythm when using the cloth is very different to standard tick manipulation methods, and attempting to use the same timing in other locations will result in no benefit or active detriment to the player's experience rates.
+
+One simple way to time mining the rocks is to first wipe with Jim's wet cloth, then move to the next rock, and finally click to mine the rock. This can be repeated in a steady rhythm across three available rocks, and will yield roughly 40–50k Mining experience per hour with decent execution.
+
+Starting another cycle by wiping with Jim's wet cloth on the same game tick that the player would receive the infernal shale from a previous cycle can yield rates of over 60k Mining experience per hour.
+
+==Locations==
+{{ObjectTableHead}}
+{{ObjectLocLine
+|name = Deposits
+|location = [[Chasm of Fire]]
+|members = Yes
+|mapID = -1
+|zoom = 3
+|mtype = pin
+|1464,10094|1464,10096|1466,10097|1472,10098|1473,10097|1468,10092|1467,10090 <!--variant 1-->
+|1464,10095|1465,10097|1470,10098|1471,10098|1473,10096|1468,10093|1468,10091|1466,10090 <!--variant 2-->
+|leagueRegion = Kourend
+}}
+{{ObjectTableBottom}}
+
+==Mining info==
+{{Skill info
+|name = Infernal shale rock
+|skill1name = Mining
+|skill1lvl = 78
+|skill1exp = 13–100
+|tool = [[Pickaxe]]
+}}
+
+Mining an infernal shale may grant any of the following amounts of Mining experience:
+
+{| class="wikitable" style="text-align:center"
+! {{SCP|Mining}} &nbsp; XP
+! {{plinkp|Prospector kit|pic=Prospector helmet}} +2.5%
+! Chance
+|-
+| 13.2 || 13.5
+| class="table-bg-yellow" | 1/11
+|-
+| 19.6 || 20.0
+| class="table-bg-yellow" | 1/11
+|-
+| 21.7 || 22.2
+| class="table-bg-yellow" | 1/11
+|-
+| 27.5 || 28.1
+| class="table-bg-yellow" | 1/11
+|-
+| 30.0 || 30.7
+| class="table-bg-yellow" | 1/11
+|-
+| 32.5 || 33.3
+| class="table-bg-yellow" | 1/11
+|-
+| 38.3 || 39.2
+| class="table-bg-yellow" | 1/11
+|-
+| 40.4 || 41.4
+| class="table-bg-yellow" | 1/11
+|-
+| 46.8 || 47.9
+| class="table-bg-yellow" | 1/11
+|-
+| 100.0 || 102.5
+| class="table-bg-green" | 2/11
+|-
+! 42.73
+! 43.75
+! Average
+|}
+
+===Pre roll drops===
+{{MiningPreGemDropTable}}
+
+===Main drops===
+{{DropsTableHead}}
+{{DropsLineSkill|name=Infernal shale|quantity=1|rarity=Always|skill=Mining}}
+{{DropsTableBottom}}
+
+==Money making==
+{{Mmgsection|Mining and crushing infernal shale (Infernal shale deposit)|Mining and crushing infernal shale (Infernal shale rocks)|Mining and crushing infernal shale (Tick manipulation)}}
+
+==References==
+{{Reflist}}
+
+{{Chasm of Fire}}

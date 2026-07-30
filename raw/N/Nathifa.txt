@@ -1,0 +1,41 @@
+{{external|rs}}
+{{Infobox NPC
+|name = Nathifa
+|image = [[File:Nathifa.png|130px]]
+|release = [[10 January]] [[2007]]
+|update = Contact!
+|members = Yes
+|race = [[Human]]
+|location = [[Sophanem]]
+|shop = [[Nathifa's Bake Stall.]]
+|gender = Female
+|options = Talk-to, Trade
+|examine = The local baker.
+|map = {{Map|name=Nathifa|x=3304|y=2770|r=2|mtype=square}}
+|id = 3890
+|leagueRegion = Desert
+}}
+[[File:Nathifa chathead.png|Nathifa|left]]
+'''Nathifa''' is a merchant located in [[Sophanem]]. She runs her shop, [[Nathifa's Bake Stall]], which is similar to the stalls in [[East Ardougne|Ardougne]]; however, the stall cannot be stolen from. The shop also stocks [[waterskin]]s in addition to baked goods.
+
+==Stock==
+{{StoreTableHead|sellmultiplier=1000|buymultiplier=550|delta=10|bucket=No}}
+{{StoreLine|name=Bread|stock=10|restock=100}}
+{{StoreLine|name=Cake|stock=3|restock=800}}
+{{StoreLine|name=Chocolate slice|bucketname=Chocolate cake#Slice|stock=8|gemw=no|restock=200}}
+{{StoreLine|name=Waterskin(4)|stock=50|restock=100}}
+{{StoreTableBottom}}
+
+==Dialogue==
+{{hastranscript|NPC}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 27 April 2022
+|update = Beneath Cursed Sands
+|change = The examine text has been changed; previously, it was "''The baker.''"
+}}
+{{Subject changes footer}}
+
+{{Sophanem}}

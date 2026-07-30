@@ -1,0 +1,165 @@
+{{Infobox Item
+|version1 = Closed
+|version2 = Open
+|name1 = Reagent pouch
+|name2 = Open reagent pouch
+|image1 = [[File:Reagent pouch.png]]
+|image2 = [[File:Open reagent pouch.png]]
+|release = [[25 September]] [[2024]]
+|update = Varlamore: The Rising Darkness is OUT NOW
+|members = Yes
+|quest = No
+|tradeable = No
+|equipable = No
+|stackable = No
+|noteable = No
+|options1 = Fill, Open, Empty, Check, Destroy
+|options2 = Fill, Close, Empty, Check, Destroy
+|destroy = You will need to buy another one. You also lose all items inside{{sic}}
+|examine = A pouch for storing herblore potion ingredients.
+|value = 100
+|alchable = No
+|weight = 2.000
+|id1 = 29996
+|id2 = 29998
+|leagueRegion = Varlamore
+}}
+{{Synced switch
+|version1 = [[File:Reagent pouch detail.png|left|140px]]
+|version2 = [[File:Open reagent pouch detail.png|left|140px]]
+}}
+The '''reagent pouch''' is a storage item purchased from the [[Mixology Rewards]] shop with 13,800 [[Mox resin]], 11,200 [[Aga resin]], and 15,100 [[Lye resin]], which are earned from participating in the [[Mastering Mixology]] minigame.
+
+The pouch, requiring level 81 [[Herblore]] to use, holds up to 26 of each [[Herblore secondaries|Herblore secondary ingredient]]. When making herblore potions '''near a [[bank]]''', the secondary ingredients will be used directly out of the bag, allowing for 26 potions to be made at a time instead of 14.
+
+However, it is not possible to use unfinished potions directly on the pouch, necessitating a single unit of the secondary in question to make potions. For example, should the player want to make prayer potions, they would need 1 [[snape grass]], the pouch (filled with 26 snape grass), and 26 [[Ranarr potion (unf)|unfinished ranarr potions]] in their inventory. The player would then use the snape grass on the ranarr potion with the pouch open to start making potions.
+
+Players can fill their reagent pouch by selecting the "Fill" option, or by right-clicking the "Fill from inventory" option when the [[bank]] or [[Bank deposit box|deposit box]] interface is open. Players can right-click on the "Open" option to open the pouch, which will have secondaries that the player acquires automatically placed inside the pouch, provided there is space for them. Players can also check the contents of the pouch by selecting the "Check" right-click option, which states the number of each secondary ingredient the player has inside the pouch. Players can empty the pouch into their inventory by selecting the right-click "Empty" option, provided they are close enough to a bank. When the bank or deposit box interface is open and there are no compatible secondary ingredients in the player's inventory, the player can right-click on the "Empty to bank" option, which will empty all secondaries within the pouch into the player's bank.
+
+==Methods==
+Here is an easy method for making 26 potions per inventory with minimal management:
+
+'''Setup:''' 
+#Withdraw the reagent pouch and lock the inventory slot it occupies to prevent it from being deposited.
+#Withdraw a single secondary to the last inventory slot and lock it.
+#Withdraw amount should be set to "All".
+#Make sure the pouch is open.
+
+'''Cycle:'''
+#Withdraw "All" secondaries.
+#Select "Fill" option on the pouch (swap the left-click option to "Fill").
+#Deposit all (everything except the reagent pouch and the secondary on the last inventory slot should go to the bank). 
+##(Optional) If using the [[Prescription goggles]], use the Empty Containers button in the bank interface to deposit any conserved secondaries.
+#Withdraw "All" unfinished potions.
+#Make 26 potions.
+#Deposit all.
+#Repeat the cycle.
+Note: When creating a variety of potions that use different secondaries, multiple sets of 26 secondaries can be stored inside the reagent pouch, allowing for more than 26 potions to be made before the pouch needs to be emptied again.
+
+==Storable items==
+{|class="wikitable align-center-1 align-center-3"
+! colspan="4" |Items
+|-
+|{{plinkt|Eye of newt}}||{{plinkt|Unicorn horn dust}}
+|-
+|{{plinkt|Limpwurt root}}||{{plinkt|Red spiders' eggs}}
+|-
+|{{plinkt|Chocolate dust}}||{{plinkt|White berries}}
+|-
+|{{plinkt|Toad's legs}}||{{plinkt|Goat horn dust}}
+|-
+|{{plinkt|Snape grass}}||{{plinkt|Mort myre fungus}}
+|-
+|{{plinkt|Dragon scale dust}}||{{plinkt|Yew roots}}
+|-
+|{{plinkt|Wine of zamorak}}||{{plinkt|Potato cactus}}
+|-
+|{{plinkt|Magic roots}}||{{plinkt|Crushed nest}}
+|-
+|{{plinkt|Crushed superior dragon bones}}||{{plinkt|Ashes}}
+|-
+|{{plinkt|Gorak claw powder}}||{{plinkt|Jangerberries}}
+|-
+|{{plinkt|Kebbit teeth dust}}||{{plinkt|Lily of the sands}}
+|-
+|{{plinkt|Nail beast nails}}||{{plinkt|Poison ivy berries}}
+|-
+|{{plinkt|Silver dust}}||{{plinkt|Aldarium}}
+|-
+|{{plinkt|Cactus spine}}||{{plinkt|Caviar}}
+|-
+|{{plinkt|Roe}}||{{plinkt|Demonic tallow}}
+|-
+|{{plinkt|Squid paste}}||{{plinkt|Haddock eye}}
+|}
+
+===Notable non-storeable items===
+* Un-crushed versions of items, such as [[unicorn horn]]s and [[superior dragon bones]].
+* [[Stackable items|Stackable]] secondary ingredients, such as [[nihil dust]] and [[amylase crystal]]s.
+* Some [[quest]]-only secondary ingredients, including [[blamish snail slime]], [[pharmakos berries]], and [[ground bat bones]].
+* [[Herb]]s used as secondaries, such as those used in [[Guthix rest]], and [[torstol]] used in [[Super combat potion|super combat potions]] and [[anti-venom+]].
+* Any [[Flowers|flower]], as used in [[imp repellent]].
+* [[Snake weed]], as used in [[Relicym's balm]] and [[Sanfew serum]].
+* [[Cave nightshade]], as used in [[Weapon poison(++)|weapon poison++]].
+* [[Garlic]], as used in [[Guthix balance]].
+* [[Cotton yarn]], as used in [[Haemostatic dressing]]
+
+==Gallery==
+<gallery mode="packed" heights="250" style="text-align:left">
+Mastering Mixology - rewards concept art.png|Concept art of various mixology rewards, by [[Mod Jerv]].
+</gallery>
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 27 August 2025
+|update = Summer Sweep Up Slayer & More
+|change = 
+* With the bank interface open, the pouch will now automatically show either a "Fill" or "Empty" option depending on your inventory.
+* The pouch now works correctly when making potions at bank chests or other non-standard banks.
+* Secondary ingredients are now correctly handled when making [[weapon poison(+)]] and [[weapon poison(++)]].
+}}
+{{Subject changes
+|date = 30 April 2025
+|update = Poll 84: Batch II
+|change = [[Lily of the sands]] will now be correctly used from the reagent pouch when making [[menaphite remedy|menaphite remedies]].
+}}
+{{Subject changes
+|date = 16 October 2024
+|update = Halloween 2024
+|change = [[Caviar]] and [[roe]] can now be added to a reagent pouch.
+}}
+{{Subject changes
+|date = 2 October 2024
+|update = Rewards and XP Improvements - Varlamore: The Rising Darkness
+|poll =
+|change = 
+* The resin costs for the pouch have been adjusted:
+** Mox resin: 16,350 -> 13,800
+** Aga resin: 10,650 -> 11,200
+** Lye resin: 22,600 -> 15,100
+* The following items are now compatible with the reagent pouch:
+** [[Ashes]]
+** [[Gorak claw powder]]
+** [[Jangerberries]]
+** [[Kebbit teeth dust]]
+** [[Lily of the sands]]
+** [[Nail beast nails]]
+** [[Poison ivy berries]]
+** [[Silver dust]]
+}}
+{{Subject changes
+|date = 27 September 2024
+|type = hotfix 
+|change = Players can now only withdraw supplies from the reagent pouch while at a bank.
+}}
+{{Subject changes footer}}
+
+==Trivia==
+*Upon reaching level 81 Herblore, the level-up message incorrectly names the Reagent pouch as the "Secondary Pouch."
+*When chopping [[Sulliusceps]], collected [[Mort myre fungi]] is not automatically placed inside an open pouch, and must be manually filled.
+*Despite ashes being storable in the Reagent pouch, they cannot be used while inside the pouch to create [[Serum 207|Serum 207s]] (or [[Unfinished potion|unfinished potions]]).
+
+{{Mastering Mixology}}
+{{Storage Items}}
+[[Category:Collection log items]]

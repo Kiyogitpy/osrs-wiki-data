@@ -1,0 +1,37 @@
+{{External|rs}}
+{{Infobox NPC
+|name = Solihib
+|image = [[File:Solihib.png|187px]]
+|release = [[6 December]] [[2004]]
+|update = Monkey Madness
+|members = Yes
+|race = [[Monkey]]
+|location = [[Marim]]
+|shop = [[Solihib's Food Stall]]
+|gender = Male
+|options = Talk-to, Trade
+|examine = The food merchant of Ape Atoll.
+|map = {{Map|name=Solihib|2768,2789|mtype=pin}}
+|id = 5249
+|leagueRegion = Kandarin
+}}
+[[File:Solihib chathead.png|left]]
+'''Solihib''' runs the thievable [[Solihib's Food Stall]] in the middle of [[Marim]], [[Ape Atoll]]. [[Monkey Madness I]] is required to access him.
+
+If the player attempts to talk or trade with him without holding a [[monkey greegree]], a ninja monkey guard would appear and arrest the player, throwing them in jail. However, if the player is quick enough, they could hold the greegree before the guard reach them, and the guard would simply vanish.
+
+Players can steal from the stall, but can only get [[bananas]]. Players must be in [[human]] form to steal from his stall.
+
+==Stock==
+{{StoreTableHead|sellmultiplier=1000|buymultiplier=500|delta=20|bucket=No}}
+{{StoreLine|name=Monkey nuts|stock=200|restock=100}}
+{{StoreLine|name=Banana|stock=1000|restock=1000}}
+{{StoreLine|name=Banana stew|stock=10|sell=300|restock=100}}
+{{StoreLine|name=Monkey bar|stock=20|sell=50|restock=100}}
+{{StoreTableBottom}}
+
+==Dialogue==
+{{hastranscript|NPC}}
+
+{{Ape Atoll}}
+[[Category:Monkeys]]

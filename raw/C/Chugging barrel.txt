@@ -1,0 +1,99 @@
+{{Infobox Item
+|version1 = Disassembled
+|version2 = Assembled
+|name1 = Chugging barrel (disassembled)
+|name2 = Chugging barrel
+|image1 = [[File:Chugging barrel (disassembled).png]]
+|image2 = [[File:Chugging barrel.png]]
+|release = [[25 September]] [[2024]]
+|update = Varlamore: The Rising Darkness is OUT NOW
+|aka = Pre-pot device
+|members = Yes
+|quest = No
+|tradeable1 = Yes
+|tradeable2 = No
+|equipable = No
+|stackable = No
+|noteable1 = Yes
+|noteable2 = No
+|options1 = Assemble, Drop
+|options2 = Drink, Open, Dismantle, Destroy
+|destroy1 = N/A
+|destroy2 = You can buy another barrel from the Mixology lab on Aldarin or another player.
+|examine1 = Can be assembled to consume multiple potions.
+|examine2 = Used to store and drink multiple potions.
+|value1 = 1000
+|value2 = 100
+|alchable = No
+|weight = 0.453
+|exchange1 = Yes
+|exchange2 = No
+|id1 = 30002
+|id2 = 30000
+|leagueRegion = Varlamore
+}}
+{{Synced switch
+|version1 = [[File:Chugging barrel (disassembled) detail.png|150px|left]]
+|version2 = [[File:Chugging barrel detail.png|150px|left]]
+}}
+The '''chugging barrel''' is a tradeable item that allows players to consume up to five potions in a single click. It is purchased from the [[Mixology Rewards]] shop in a disassembled state, but does not require the player to have done the mini-game to assemble and use, with 17,250 [[Mox resin]], 14,000 [[Aga resin]], and 18,600 [[Lye resin]], which are earned from participating in the [[Mastering Mixology]] minigame. The barrel is only tradeable in its disassembled state (where it cannot store potions); players must use the 'Assemble' option in order for the barrel to become useable. While the assembled barrel is untradeable, it is possible to dismantle the barrel at any time, although doing so will cause all potions currently stored inside to be lost.
+
+The barrel can be filled by using up to five different potions on the item itself or via the bank loadout interface; a maximum of 100 doses per potion can be stored. Players can set up to four different loadouts in a bank for the barrel, as well as reorder the potions consumed, filling, and emptying the barrel. Potions and [[Potions#Barbarian_Mixes|barbarian mixes]] can be stored, but [[Hunter's mix|hunter mixes]] cannot. Reordering potions allows players to consume potions in a specific order, such as [[Saradomin brew]]s before [[super restore]]s, allowing for stats to be boosted correctly. Vials will not be consumed after using all the contents inside the vial. When loading from presets, the barrel will pull from whichever interface is opened (i.e, if looking at potion storage when loading, the barrel will pull potions from pot storage). While it may be beneficial for certain players to place their [[super attack]], [[Super strength|strength]], and [[Super defence|defence]] potions inside the barrel and drink it as if it were a [[super combat potion]], it is recommended to buy super combat potions since they are cheaper than the barrel.
+
+'''The barrel may only be used within a [[bank]] or next to a [[bank chest]].''' Certain bank interfaces, such as [[Eniola]], do not allow the use of the barrel. 
+
+[[Ultimate Ironmen]] are able to store potion doses inside the chugging barrel and consume potions from it. However, they cannot set loadouts as it requires the use of a bank interface to do so. Its contents are also preserved even when the barrel is lost or deleted on death, able to be accessed after assembling a new chugging barrel. This allows it to be used for [[ghost storage]], although due to the time investment to reobtain the barrel, this is not very useful.
+
+The chugging barrel cannot be stored in [[Chambers of Xeric]] storage if accidentally brought into the raid. A disassembled chugging barrel can be stored in a [[Looting Bag]].
+
+==Sound effects==
+{{SFXTableHead}}
+{{SFXLine|file=Grinding.wav|desc=Assembling/Dismantling}}
+{{SFXLine|file=Chugging barrel drink.wav|desc=Drinking}}
+{{SFXTableBottom}}
+
+==Transcript==
+{{Hastranscript|item}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 24 September 2025
+|update = Interface Uplift
+|change = 
+* Chugging barrels will now pull [[potions]] directly from both your [[bank]] and potion storage.
+* There is a new bank setting to control whether the chugging barrell pulls from both sources or only the one currently open.
+}}
+{{Subject changes
+|date = 9 October 2024
+|update = Wintertodt Updates & Varlamore Drop Rates
+|change = An issue was fixed in which the scroll bar would not consistently appear when configuring the chugging barrel within the bank interface.
+}}
+{{Subject changes
+|date = 2 October 2024
+|update = Rewards and XP Improvements - Varlamore: The Rising Darkness
+|change = 
+* The item was renamed from "Pre-pot device" to "Chugging barrel".
+* The chugging barrel can now be used at the [[Theatre of Blood]], [[Nex]], and [[Mastering Mixology]] banks.
+* A bug in which [[extended anti-venom+]] potions were not working correctly with the chugging barrel has been fixed.
+* The resin costs for the barrel has been adjusted:
+** Mox resin: 20,700 -> 17,250
+** Aga resin: 13,450 -> 14,000
+** Lye resin: 28,550 -> 18,600
+}}
+{{Subject changes footer}}
+
+==Gallery==
+<gallery mode="packed" heights="200" style="text-align:left">
+Chugging barrel interface.png|The chugging barrel's interface when opened.
+Chugging barrel - potion load-out interface.png|The configuration interface in the bank.
+Drinking chugging barrel.gif|Chugging the barrel.
+Mastering Mixology - rewards concept art.png|Concept art of various mixology rewards, by [[Mod Jerv]].
+</gallery>
+
+==Trivia==
+*If a player attempts to store the chugging barrel while the storage interface is open, the message {{mes|Don't be silly.}} appears in the chatbox.
+*The animation for assembling and disassembling the chugging barrel is that of using a [[mortar and pestle]], but with empty hands.
+*You can drink a saradomin brew, armadyl brew, and 3 different barbarian mixes, restoring a total of (16 + 11 + 6 + 6 + 6) = 45 hitpoints in a single click, the highest possible in game outside raids.
+{{Mastering Mixology}}
+[[Category:Collection log items]]

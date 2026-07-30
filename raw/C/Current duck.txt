@@ -1,0 +1,65 @@
+{{Multi Infobox
+|text1 = Item
+|item1 = 
+{{Infobox Item
+|name = Current duck
+|image = [[File:Current duck.png]]
+|release = [[19 November]] [[2025]]
+|update = Sailing is OUT TODAY!
+|members = Yes
+|quest = No
+|tradeable = No
+|equipable = No
+|stackable = No
+|noteable = No
+|options = Track-current, Inspect, Dismiss
+|destroy = You can get him back from the cargo hold on your boat.
+|examine = Used to track current flow at sea. There is simply no other way to achieve this.
+|value = 50
+|alchable = No
+|weight = 0.453
+|id = 31805
+|leagueRegion = No
+}}
+|text2 = NPC
+|item2 = 
+{{Infobox NPC
+|version1 = Moving
+|version2 = Collect
+|name = Current duck
+|image = [[File:Current duck (NPC).png|280px]]
+|release = [[19 November]] [[2025]]
+|update = Sailing is OUT TODAY!
+|members = Yes
+|location = [[Ocean]]
+|gender = Male
+|options1 = None
+|options2 = Collect
+|examine1 = A friendly floaty duck. Chase for current current data.
+|examine2 = A friendly floaty duck. Collect for current current data.
+|map = No
+|id1 = 15152
+|id2 = 15153
+|leagueRegion = No
+}}
+}}
+[[File:Current duck detail.png|130px|left]]
+The '''current duck''' is a friendly floaty duck who helps the player with [[Sea charting/Current|charting currents at sea]]. The ability to chart currents is unlocked upon completion of [[Current Affairs]], which requires a [[Sailing]] level of 22.
+
+The current duck follows currents until reaching a predetermined end point indicated with message {{mes|Your current duck comes to a stop.|colour=blue}}. It will despawn two minutes after it comes to a stop. The current duck will reappear in the tools compartment of the cargo hold on a player's boat once it is placed in the water, however it will not be retrievable from there until the current one despawns or is picked up. The current duck cannot be placed in a [[menagerie]].
+
+Telekinetic grab does not work on the current duck.
+[[File:Current duck location ripples.png|thumb|left|200px|Ripples at sea from which a current duck can be placed.]]
+
+==Dialogue==
+{{Hastranscript|npc}}
+
+==Trivia==
+* The current duck's appearance is based on that of the {{Wp|bufflehead}}, a species of sea duck native to North America.
+* The current duck is a reference to the {{Wp|Friendly Floatees spill}} where a variety of plastic bath toys, including ducks, washed into the Pacific Ocean and were used to study ocean current.
+* The triple meaning of ''current'' is referenced in the examine text of the [[lightning rod]] charting object: "Current ducks become past ducks when measuring this type of current."
+
+{{Sea charting}}
+{{Current Affairs}}
+
+[[Category:Quest items]]

@@ -1,0 +1,93 @@
+{{Otheruses|the attackable monsters|the non-attackable buffalos|Buffalo (saddle)}}
+{{Infobox Monster
+|name = Buffalo
+|image = [[File:Buffalo.png|280px]]
+|release = [[20 March]] [[2024]]
+|update = Varlamore: Part One
+|members = Yes
+|combat = 9
+|size = 2
+|examine = In a world of cows, be a buffalo.
+|xpbonus = 
+|max hit = 2
+|aggressive = No
+|poisonous = No
+|attack style = [[Crush]]
+|attack speed = 4
+|slayxp = 20
+|cat = Cows
+|assignedby = Turael, Spria
+|hitpoints = 20
+|att = 6
+|str = 6
+|def = 1
+|mage = 1
+|range = 1
+|attbns = 0
+|strbns = 0
+|amagic = 0
+|mbns = 0
+|arange = 0
+|rngbns = 0
+|dstab = -21
+|dslash = -21
+|dcrush = -21
+|dmagic = -21
+|dlight = -21
+|dstandard = -21
+|dheavy = -21
+|poisonresistance = 100
+|venomresistance = 100
+|id = 13004
+}}
+'''Buffalos''' are farm animals found on the [[Ortus Farm]], alongside [[chicken]]s and [[alpaca]]s.
+
+As part of the bovidae family, they are Varlamore's equivalent of a [[cow]] from the mainland, and will count towards a cow slayer task. Giving or feeding a buffalo something it doesn't like will result in a chat message saying, {{Mes|The buffalo doesn't want that.}} One [[dairy buffalo]] can also be found on the farm; attempting to milk a regular buffalo with a bucket results in the message {{mes|Only dairy buffalo are suitable for milking.}}
+
+Killing a specific buffalo on a specific day of the week while wearing [[Nettles#Gloves|gloves that protect you from nettles]] can result in the buffalo dropping a [[Token (Varlamore)|token]], accompanied by the chat message {{mes|The buffalo drops a small token.}} See [[Token (Varlamore)]] for more information.
+
+==Locations==
+{{LocTableHead}}
+{{LocLine
+|name = Buffalo
+|location = [[Ortus Farm]]
+|levels = 9
+|members = Yes
+|x:1604,y:3089|x:1607,y:3086|x:1607,y:3092|x:1609,y:3099|x:1610,y:3088|x:1610,y:3095|x:1612,y:3084|x:1613,y:3091|x:1613,y:3100|x:1615,y:3096|x:1566,y:3114|x:1567,y:3111|x:1567,y:3117|x:1570,y:3113|x:1571,y:3120|x:1573,y:3117|x:1574,y:3122|x:1576,y:3115|x:1577,y:3120|x:1581,y:3115|x:1583,y:3118|x:1585,y:3114
+|mtype = pin
+|leagueRegion = Varlamore
+}}
+{{LocTableBottom}}
+
+==Drops==
+{{Average drop value}}
+
+===100%===
+{{DropsTableHead}}
+{{DropsLine|name=Bones|quantity=1|rarity=Always}}
+{{DropsLine|name=Raw beef|quantity=1|rarity=Always}}
+{{DropsLine|name=Token (Varlamore)|quantity=1|rarity=Varies}}
+{{DropsTableBottom}}
+
+===Tertiary===
+{{DropsTableHead}}
+{{DropsLineClue|type=beginner|rarity=}}
+{{DropsLineClue|type=easy|rarity=}}
+{{DropsTableBottom}}
+
+==Dialogue==
+{{Hastranscript|npc}}
+
+==Sound effects==
+{{SFXTableHead}}
+{{SFXLine|file=Bison death.wav|desc=Dying}}
+{{SFXLine|file=Bison attack.wav|desc=Attacking}}
+{{SFXLine|file=Bison hit.wav|desc=Being attacked}}
+{{SFXLine|file=Cow mooing.wav|desc=Mooing}}
+{{SFXLine|file=Bison grunt (1).wav|desc=Ambient noise|area=yes}}
+{{SFXLine|file=Bison grunt (2).wav|desc=Ambient noise|area=yes}}
+{{SFXLine|file=Bison grunt (3).wav|desc=Ambient noise|area=yes}}
+{{SFXLine|file=Bison grunt (4).wav|desc=Ambient noise|area=yes}}
+{{SFXTableBottom}}
+
+{{Ortus Farm}}

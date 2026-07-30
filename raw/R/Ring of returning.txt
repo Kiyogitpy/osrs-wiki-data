@@ -1,0 +1,159 @@
+{{External|rs=Ring of respawn}}
+{{Infobox Item
+|defver = 5
+|version1 = (1)
+|version2 = (2)
+|version3 = (3)
+|version4 = (4)
+|version5 = (5)
+|name1 = Ring of returning(1)
+|name2 = Ring of returning(2)
+|name3 = Ring of returning(3)
+|name4 = Ring of returning(4)
+|name5 = Ring of returning(5)
+|image = [[File:Ring of returning.png]]
+|release = [[2 February]] [[2017]]
+|update = Silver Jewellery, Tournament World & QoL!
+|members = Yes
+|quest = No
+|tradeable = Yes
+|equipable = Yes
+|stackable = No
+|noteable = Yes
+|options = Wear, Rub, Drop
+|wornoptions = Rub
+|examine = This ring returns you to your spawn point.
+|value = 1275
+|weight = 0.006
+|exchange1 = No
+|exchange2 = No
+|exchange3 = No
+|exchange4 = No
+|exchange5 = Yes
+|id1 = 21138
+|id2 = 21136
+|id3 = 21134
+|id4 = 21132
+|id5 = 21129
+}}
+[[File:Ring of returning detail.png|left|130px]]
+A '''ring of returning''' is a [[jade ring]] enchanted via the [[Lvl-2 Enchant]] spell. When rubbed, the player will be teleported to their current [[respawn point]]. The ring will provide five charges before degrading to dust.
+
+When teleporting using the ring, the message {{Mes|You rub the ring...}} will be displayed, followed by a message with the number of charges remaining, ex. {{Mes|Your ring of returning has three uses left.|colour=Purple}} If using the last charge on the ring, the message {{Mes|Your ring of returning crumbles away.|colour=Purple}} will be displayed instead.
+
+The ring will not work past 20 [[Wilderness]].
+
+The ring of returning is one of the few pieces of teleportation jewellery excluded from [[jewellery box]]es, so players must retain a ring if they wish to utilise its features. 
+
+==Combat stats==
+{{Infobox Bonuses
+|version1 = (1)
+|version2 = (2)
+|version3 = (3)
+|version4 = (4)
+|version5 = (5)
+|astab = 0
+|aslash = 0
+|acrush = 0
+|amagic = 0
+|arange = 0
+|dstab = 0
+|dslash = 0
+|dcrush = 0
+|dmagic = 0
+|drange = 0
+|str = 0
+|rstr = 0
+|mdmg = 0
+|prayer = 0
+|slot = ring
+}}
+
+==Creation==
+{{Recipe
+|skill1 = Magic
+|skill1lvl = 27
+|skill1boostable = Yes
+|skill1exp = 37
+|members = Yes
+|ticks = 1
+|ticksnote = Manual casting is 3 ticks, auto-casting is 7 ticks
+|mat1 = Jade ring
+|mat2 = Cosmic rune
+|mat3 = Air rune
+|mat3quantity = 3
+|output1 = Ring of returning(5)
+}}
+
+==Teleportation options==
+{{TeleportLocationTableHead}}
+{{TeleportLocationLine|name=[[Lumbridge]]|x=3221|y=3219|r=2}}
+{{TeleportLocationLine|name=[[Camelot]]|x=2758|y=3480|r=2}}
+{{TeleportLocationLine|name=[[Falador]]|x=2971|y=3338|r=2}}
+{{TeleportLocationLine|name=[[Edgeville]]|x=3095|y=3470|r=2}}
+{{TeleportLocationLine|name=[[Prifddinas]]|x=3264|y=6076|r=2|mapID=29}}
+{{TeleportLocationLine|name=[[Ferox Enclave]]|x=3150|y=3635|r=2}}
+{{TeleportLocationLine|name=[[Kourend Castle]]|x=1629|y=3673|r=2}}
+{{TeleportLocationLine|name=[[Civitas illa Fortis]]|x=1681|y=3134|r=2}}
+{{TableBottom}}
+
+==Price per teleport==
+Because the high alchemy value is the same regardless of the number of charges, some of the cost of usage can be reclaimed by alching when one charge remains.
+
+{| class="wikitable align-center-1"
+! colspan="2" |Item
+!Ring Cost
+!Cost Per Teleport
+!Cost if Alching<ref group="n">Assuming a [[staff of fire]] or variant is used.</ref>
+|-
+|{{plinkp|Ring of returning}}||Ring of returning(5)
+|{{Coins|{{GEP|Ring of returning(5)}}}}
+|{{Coins|(- {{GEP|Ring of returning(5)}}) / 5 round 0}}
+|{{Coins|(765 - ({{GEP|Ring of returning(5)}} + {{GEP|Nature rune}})) / 4 round 0}}
+|}
+<references group="n" />
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 9 March 2023
+|update = Even More Poll 78 Changes
+|change = The inventory icon has been re-centred.
+}}
+{{Subject changes
+|date = 31 August 2017
+|update = Fossil Island Kudos Display, the Champion's Cape, and much more.
+|change = Partially charged versions of the item could now be turned into bank placeholders.
+}}
+{{Subject changes 
+|date = 16 February 2017
+|update = Party Pete's Birthday Bash
+|change = The item's inventory sprite was rotated, so that unenchanted silver jewellery now has non-standard angles instead.
+}}
+{{Subject changes
+|date = 9 February 2017
+|update = Colourful Golems & Graphical Improvements
+|change = The "Rub" and "Use" options were switched so Use is now first.
+}}
+{{Subject changes footer}}
+
+===Gallery (historical)===
+{|style="text-align: center" cellpadding="15"
+|[[File:Ring of returning detail v1.png|center|300x150px]]
+|[[File:Ring of returning detail v2.png|center|300x150px]]
+|[[File:Ring of returning detail.png|center|300x150px]]
+|-
+|[[File:Ring of returning v1.png|center]]
+|[[File:Ring of returning v2.png|center]]
+|[[File:Ring of returning.png|center]]
+|-
+|2 February 2017 –<br/>16 February 2017
+|16 February 2017 –<br/>9 March 2023
+|9 March 2023 –<br/>present
+|}
+
+{{Rings}}
+{{Jade}}
+{{Teleportation items}}
+
+[[Category:Items with charges]]

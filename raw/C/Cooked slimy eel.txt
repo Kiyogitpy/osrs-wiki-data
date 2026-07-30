@@ -1,0 +1,55 @@
+{{External|rs}}
+{{Infobox Item
+|name = Cooked slimy eel
+|image = [[File:Cooked slimy eel.png]]
+|release = [[14 October]] [[2004]]
+|update = Morytania Expansion
+|members = Yes
+|quest = No
+|tradeable = Yes
+|equipable = No
+|stackable = No
+|noteable = Yes
+|edible = Yes
+|options = Eat, Drop
+|examine = A cooked slimy eel - not delicious, but pretty nutritious.
+|value = 1
+|weight = 2.000
+|exchange = Yes
+|id = 3381
+}}
+[[File:Cooked slimy eel detail.png|left|100px]]
+'''Cooked slimy eel''' is a type of [[fish]] that restores 6 to 10 [[Hitpoints]] when eaten. It can be obtained by cooking [[raw slimy eel]]s on a [[fire]] or [[cooking range]], requiring level 28 [[Cooking]] and granting 95 [[experience]] when successful. When cooking there is a chance to fail, resulting in a [[burnt eel]]. The [[burn rate]] decreases as the player's Cooking level increases, and it will stop burning entirely at Cooking level 61.
+
+==Creation==
+{{Recipe
+|skill1 = Cooking
+|skill1lvl = 28
+|skill1boostable = Yes
+|skill1exp = 95
+|members = Yes
+|ticks = 1
+|ticksnote = Auto-cooking is 1, then 3, then 4 ticks
+|facilities = Cooking range
+|mat1 = Raw slimy eel
+|output1 = Cooked slimy eel
+}}
+
+===Cooking chance===
+{{Skilling success chart|label=Cooked slimy eel cooking chance
+|label1=Fire or Range|low1=63|high1=382|req1=28|color1=gray|image1=Cooked slimy eel.png
+|label2=Hosidius +5%|low2=75|high2=394|req2=28|color2=red|image2=Cooked slimy eel.png
+|label3=Hosidius +10%|low3=88|high3=407|req3=79|color3=blue|image3=Cooked slimy eel.png
+}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 5 July 2005
+|update = Magic Carpet Ride
+|change = *The item was renamed from "Cooked slimey{{sic}} eel" to "Cooked slimy eel".
+*The item's examine was changed from "''A cooked slimey{{sic}} eel - not delicious, but pretty nutritious.''" to "''A cooked slimy eel - not delicious, but pretty nutritious.''"
+}}
+{{Subject changes footer}}
+
+{{Fish}}

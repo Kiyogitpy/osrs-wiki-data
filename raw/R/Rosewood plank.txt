@@ -1,0 +1,109 @@
+{{Infobox Item
+|name = Rosewood plank
+|image = [[File:Rosewood plank.png]]
+|release = [[19 November]] [[2025]]
+|update = Sailing is OUT TODAY!
+|members = Yes
+|quest = No
+|tradeable = Yes
+|equipable = No
+|stackable = No
+|noteable = Yes
+|options = Drop
+|examine = A plank of exotic rosewood.
+|value = 1500
+|weight = 0.800
+|exchange = Yes
+|id = 31438
+}}
+[[File:Rosewood plank detail.png|130px|left]]
+'''Rosewood planks''' are a type of [[planks|plank]] used in the [[Sailing]] [[skill]] for [[shipbuilding]], in various recipes for facilities and as the best tier of [[core boat parts]], surpassing [[ironwood plank|ironwood]].
+
+==Creation==
+===Sawmill===
+<tabber>
+Sawmill=
+{{Recipe
+|members = Yes
+|ticks = 1
+|facilities = Sawmill
+|mat1 = Rosewood logs
+|mat2 = Coins
+|mat2quantity = 7500
+|mat2cost = 1
+|output1 = Rosewood plank
+|output1subtxt = Sawmill
+}}
+|-|
+Sawmill + Sawmill voucher=
+{{Recipe
+|members = Yes
+|ticks = 1
+|facilities = Sawmill
+|mat1 = Rosewood logs
+|mat2 = Coins
+|mat3 = Sawmill voucher
+|mat2quantity = 7500
+|mat2cost = 1
+|output1 = Rosewood plank
+|output1quantity = 2
+|output1subtxt = Sawmill + Sawmill voucher
+}}
+</tabber>
+
+===Plank Make===
+<tabber>
+Plank Make=
+{{Recipe
+|skill1 = Magic
+|skill1lvl = 86
+|skill1boostable = Yes
+|skill1exp = 90
+|notes = {{SCP|Quest}} Completion of [[Dream Mentor]]
+|members = Yes
+|ticks = 5
+|ticksnote = Manual casting is 3 ticks, auto-casting is 5 ticks
+|mat1 = Rosewood logs
+|mat2 = Coins
+|mat2quantity = 5250
+|mat2cost = 1
+|mat3 = Nature rune
+|mat4 = Astral rune
+|mat4quantity = 2
+|mat5 = Earth rune
+|mat5quantity = 15
+|output1 = Rosewood plank
+|output1subtxt = Plank Make
+}}
+|-|
+Plank Make + Sawmill voucher=
+{{Recipe
+|skill1 = Magic
+|skill1lvl = 86
+|skill1boostable = Yes
+|skill1exp = 90
+|notes = {{SCP|Quest}} Completion of [[Dream Mentor]]
+|members = Yes
+|ticks = 5
+|ticksnote = Manual casting is 3 ticks, auto-casting is 6 ticks
+|mat1 = Rosewood logs
+|mat2 = Coins
+|mat2quantity = 5250
+|mat2cost = 1
+|mat3 = Nature rune
+|mat4 = Astral rune
+|mat4quantity = 2
+|mat5 = Earth rune
+|mat5quantity = 15
+|mat6 = Sawmill voucher
+|output1 = Rosewood plank
+|output1quantity = 2
+|output1subtxt = Plank Make + Sawmill voucher
+}}
+</tabber>
+
+==Products==
+{{Uses material list|Rosewood plank}}
+
+{{Sailing resources}}
+{{Sailing}}

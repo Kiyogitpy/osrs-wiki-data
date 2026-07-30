@@ -1,0 +1,87 @@
+{{otheruses|the item purchased from [[Petrified Pete's Ore Shop]]|the item purchased from the [[Giants' Foundry Reward Shop]]|Ore pack (Giants' Foundry)}}
+{{Infobox Item
+|name = Ore pack
+|image = [[File:Ore pack (Volcanic Mine).png]]
+|release = [[25 January]] [[2023]]
+|update = Wilderness Boss Rework
+|members = Yes
+|quest = No
+|tradeable = No
+|equipable = No
+|stackable = No
+|noteable = 
+|options = Open, Destroy
+|destroy = You can purchase another one from Petrified Pete.
+|examine = Filled to the brim with ore.
+|value = 40
+|alchable = No
+|weight = 1.000
+|id = 27693
+}}
+[[File:Ore pack (Volcanic Mine) detail.png|left|150px]]
+'''Ore packs''' are an item purchased from the [[Volcanic Mine]] [[Petrified Pete's Ore Shop|reward shop]] for 4,000 points. A pack contains an assortment of ores such that their total point value, had they been purchased directly from the shop instead, never exceeds 3,300. Since the packs always cost more points than their contents, they should never be purchased except by players looking to obtain a [[Dragon pickaxe (broken)|broken dragon pickaxe]] which they drop at a rate of 1/100 openings.
+
+==Loot==
+{{DropLogProject|kills=6406}}
+
+{{DropsTableHead|leagueRegion=Misthalin}}
+{{DropsLineReward|name=Iron ore|quantity=0-71 (noted)|rolls=|rarity=Common}}
+{{DropsLineReward|name=Coal|quantity=0-10 (noted)|rolls=|rarity=Common}}
+{{DropsLineReward|name=Silver ore|quantity=0-10 (noted)|rolls=|rarity=Common}}
+{{DropsLineReward|name=Gold ore|quantity=0-8 (noted)|rolls=|rarity=Common}}
+{{DropsLineReward|name=Mithril ore|quantity=0-7 (noted)|rolls=|rarity=Common}}
+{{DropsLineReward|name=Adamantite ore|quantity=0-6 (noted)|rolls=|rarity=Common}}
+{{DropsLineReward|name=Runite ore|quantity=0-3 (noted)|rolls=|rarity=Common}}
+{{DropsLineReward|name=Dragon pickaxe (broken)|quantity=1|rolls=|rarity=1/100}}
+{{DropsTableBottom}}
+
+==Ore type distribution==
+''The probabilities in this section are an estimation based on the data of opening {{#vardefineecho:packs|3193}} ore packs, totaling {{#vardefineecho:totalore| 
+{{#expr:
+{{#vardefineecho:iron|64047}}+
+{{#vardefineecho:coal|18976}}+
+{{#vardefineecho:silver|17134}}+
+{{#vardefineecho:gold|13360}}+
+{{#vardefineecho:mith|11750}}+
+{{#vardefineecho:addy|4948}}+
+{{#vardefineecho:rune|1436}}
+}}}} ores being obtained.''
+{| class="wikitable"
+|+
+! colspan="2" | Ore type
+! Amount per pack
+|-
+| {{plinkt|Iron ore}}
+| {{#expr:({{#var:iron}})/{{#var:packs}} round 2}}
+|-
+| {{plinkt|Coal}}
+| {{#expr:({{#var:coal}})/{{#var:packs}} round 2}}
+|-
+| {{plinkt|Silver ore}}
+| {{#expr:({{#var:silver}})/{{#var:packs}} round 2}}
+|-
+| {{plinkt|Gold ore}}
+| {{#expr:({{#var:gold}})/{{#var:packs}} round 2}}
+|-
+| {{plinkt|Mithril ore}}
+| {{#expr:({{#var:mith}})/{{#var:packs}} round 2}}
+|-
+| {{plinkt|Adamantite ore}}
+| {{#expr:({{#var:addy}})/{{#var:packs}} round 2}}
+|-
+| {{plinkt|Runite ore}}
+| {{#expr:({{#var:rune}})/{{#var:packs}} round 2}}
+|}
+
+On average, including the chance of a broken dragon pickaxe, each ore pack is worth {{NoCoins|{{#vardefineecho:packvalue|
+{{#expr:({{#var:gold}}*{{GEP|Gold ore}}+{{#var:silver}}*{{GEP|Silver ore}}+{{#var:coal}}*{{GEP|Coal}}+{{#var:iron}}*{{GEP|Iron ore}}+{{#var:mith}}*{{GEP|Mithril ore}}+{{#var:addy}}*{{GEP|Adamantite ore}}+{{#var:rune}}*{{GEP|Runite ore}})/{{#var:packs}}+({{Max|{{GEP|Dragon pickaxe}}-2500000|300000}})*1/100 round 2}}}}|c}}, or {{NoCoins|{{#var:packvalue}} / 4000|c}} per point.
+
+For comparison, buying runite ore is worth {{NoCoins|{{GEP|Runite ore}}/855|c}} per point, or {{NoCoins|{{#vardefineecho:runeoreeq|{{GEP|Runite ore}}/855*4000}}|c}} for 4,000 points worth of runite ore.
+
+Choosing to buy an ore pack therefore sacrifices {{NoCoins|{{#vardefineecho:loss|{{#expr:{{#var:runeoreeq}}-{{#var:packvalue}}}}}}|c}} worth of points.
+
+==Shop locations==
+{{Store locations list|Ore pack (Volcanic Mine)}}
+
+{{Fossil Island}}
+[[Category:Volcanic Mine]]

@@ -1,0 +1,127 @@
+{{External|rs}}
+{{Infobox Item
+|name = Spectral spirit shield
+|image = [[File:Spectral spirit shield.png]]
+|release = [[16 October]] [[2014]]
+|update = Corporeal Beast
+|aka = SSS
+|members = Yes
+|quest = No
+|tradeable = Yes
+|equipable = Yes
+|stackable = No
+|noteable = Yes
+|options = Wield, Drop
+|examine = An ethereal shield with a spectral sigil attached to it.
+|value = 2000000
+|weight = 2.000
+|exchange = Yes
+|id = 12821
+}}
+[[File:Spectral spirit shield detail.png|left|120px]]
+
+The '''spectral spirit shield''' is a shield which requires 75 [[Defence]], 70 [[Prayer]] and 65 [[Magic]] to wield. 
+
+It is made by attaching a [[spectral sigil]], a rare drop from the [[Corporeal Beast]], to a [[blessed spirit shield]] using a [[hammer]] at an [[anvil]]; this process requires 90 [[Prayer]] and 85 [[Smithing]]. Players without the required skill levels to create the shield may ask [[Abbot Langley]] in the [[Edgeville Monastery]] to combine the sigil and the blessed spirit shield, for a fee of 1,500,000 coins.
+
+The shield's melee and ranged defensive bonuses are identical to the [[blessed spirit shield]], but has a magic defence bonus of +30, the highest of any shield in the game. Its counterpart, the [[arcane spirit shield]], instead provides a magic attack bonus of +20. The spectral spirit shield also has a unique [[passive effect]].
+
+==Combat stats==
+{{Infobox Bonuses
+|astab = 0
+|aslash = 0
+|acrush = 0
+|amagic = 0
+|arange = 0
+|dstab = +53
+|dslash = +55
+|dcrush = +73
+|dmagic = +30
+|drange = +52
+|str = 0
+|rstr = 0
+|mdmg = 0
+|prayer = +3
+|slot = shield
+|image = [[File:Spectral spirit shield equipped.png|150px]]
+|altimage = [[File:Spectral spirit shield equipped female.png|155px]]
+}}
+
+==Passive effect==
+The spectral spirit shield reduces the effectiveness of most [[Prayer]] draining attacks (outside of [[PvP]] encounters) by 50%. 
+
+Some examples:
+* [[Summoned Soul]]s during the [[Cerberus]] fight will only drain 15 Prayer points when the shield is equipped instead of 30.
+** If the shield is used alongside the [[Ward of Arceuus]] spell, the [[Summoned Soul|Summoned Souls]] will only drain 10 Prayer points.
+* The prayer smash attack from [[K'ril Tsutsaroth]] drains 25% of his target's current Prayer points instead of 50%.
+* The Prayer point drain on successful attacks at [[Nex]] are halved.
+* When worn against [[spinolyp]]s' magic attack and the [[Kalphite Queen]]'s ranged attack, one point of prayer is drained 50% of the time on average.{{CiteTwitter|author=Mod Ash|url=https://twitter.com/JagexAsh/status/832192803232944128|date=16 February 2017|archiveurl=https://reldo.runescape.wiki/i/103958|archivedate=28 May 2020|quote=[Does the spectral buff include the 1 pray drain from spinolyps?] It does, but it randomly rounds up and down so that on average you get about 50% the drain from before.}}
+* The periodic Prayer point drain at [[Barrows]] is halved.
+
+===Exceptions===
+The spectral spirit shield's passive effect does not work against the following attacks:
+* [[Smite]]
+* [[Corruption (status)|Corruption]] status effect
+* [[Sulphur Nagua]] special attack
+* The Deadly Prayers invocation in the [[Tombs of Amascut]]
+* The Blasphemy modifier in the [[Fortis Colosseum]]
+
+==Creation==
+===Smithing===
+{{Recipe
+|skill1 = Prayer
+|skill1lvl = 90
+|skill1boostable = No
+|skill1exp = 0
+|skill2 = Smithing
+|skill2lvl = 85
+|skill2boostable = Yes
+|skill2exp = 1800
+|members = Yes
+|ticks = 4
+|tools = Hammer
+|facilities = Anvil
+|mat1 = Blessed spirit shield
+|mat2 = Spectral sigil
+|output1 = Spectral spirit shield
+|output1subtxt = Smithing
+}}
+
+===Abbot Langley===
+{{Recipe
+|members = Yes
+|ticks = 
+|facilities = Abbot Langley
+|mat1 = Blessed spirit shield
+|mat2 = Spectral sigil
+|mat3 = Coins
+|mat3cost = 1
+|mat3quantity = 1500000
+|output1 = Spectral spirit shield
+|output1subtxt = Abbot Langley
+}}
+
+==Used in recommended equipment==
+{{Used in recommended equipment|Spectral spirit shield}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 14 June 2018
+|update = Teleport Options & Tidying Up
+|change = The spectral spirit shield, along with the others, was made slightly clearer in-game. Characters with Body type B also now have their own unique model, reducing the distance between the shields and their bodies.
+}}
+{{Subject changes
+|date = 16 February 2017
+|update = Party Pete's Birthday Bash
+|poll = Quality of Life - Ten PvM Suggestions
+|change = The special effect was expanded to all prayer draining attacks instead of only working against [[Summoned Soul]]s.
+}}
+{{Subject changes footer}}
+
+==References==
+{{reflist}}
+
+{{Corporeal Beast}}
+{{Prayer items}}
+[[Category:Items subject to Grand Exchange item sink]]

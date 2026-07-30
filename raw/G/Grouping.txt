@@ -1,0 +1,280 @@
+[[File:Grouping.png|thumb|204px|The Grouping interface.]]
+[[File:Grouping icon.png|left]]
+The '''Grouping''' tab can be found in the [[chat-channel]] tab. Players can select an activity from the drop down menu and join a chat-channel to help them find other players. Players cannot be in two chat-channels at the same time, so joining another chat-channel will automatically remove them from any channel that they were in previously.
+
+The Grouping tab can also [[teleport]] players to various minigame locations, excluding the [[Volcanic Mine]] (provided that they meet the requirements to access them). These minigame teleports take 22 ticks (13.2 seconds) to complete and have a 20-minute cooldown. They ''cannot'' be cast from [[PvP]] worlds, the [[wilderness]], [[player-owned house]], [[Emir's Arena]], or from various other minigames. The minigame teleport cooldown is shared with the [[Minigame Teleport]] spell but not shared with the [[Home Teleport]]'s 30 minute cooldown.
+
+==Activities==
+
+{| class="wikitable align-center-3"
+!Activity
+!Chat channel
+!World
+!Teleport<ref name=tele group=d>For the teleport locations, refer to [[Minigame Teleport]]</ref>
+|-
+|[[Barbarian Assault]]
+|Osrs Ba
+|306
+|{{Yes}}
+|-
+|[[Blast Furnace]]
+|Osrs Bf
+|357
+|{{Yes}}
+|-
+|[[Bounty Hunter]]
+|{{NA}}
+|{{NA}}
+|{{Yes}}
+|-
+|[[Burthorpe Games Room]]
+|Osrs Bgr 
+|491
+|{{Yes}}
+|-
+|[[Castle Wars]]
+|Osrs Castle 
+|334
+|{{Yes}}
+|-
+|[[Clan Wars]]
+|Osrs Clw 
+|394
+|{{Yes}}
+|-
+|[[Dagannoth Kings]]
+|Osrs Dkings
+|{{NA}}
+|{{No}}
+|-
+|[[Fishing Trawler]]
+|Osrs Ft
+|370
+|{{Yes}}
+|-
+|[[Giants' Foundry]]
+|Osrs Gf Cc
+|{{NA}}
+|{{Yes}}
+|-
+|[[God Wars|God Wars Dungeon]]
+|Osrs Gwd
+|{{NA}}
+|{{No}}
+|-
+|[[Guardians of the Rift]]
+|Osrs Gotr Cc
+|{{NA}}
+|{{Yes}}
+|-
+|[[Last Man Standing]]
+|Osrs Lms Cc<ref group=d>The player needs to have a minimum ranking in LMS to join</ref>
+|{{NA}}
+|{{Yes}}
+|-
+|[[Mage Training Arena]]
+|Osrs Mtacc
+|{{NA}}
+|{{Yes}}
+|-
+|[[Mastering Mixology]]
+|{{NA}}
+|470
+|{{Yes}}
+|-
+|[[Nightmare Zone]]
+|Osrs Nmz
+|{{NA}}
+|{{Yes}}
+|-
+|[[Pest Control]]
+|Osrs Pc
+|334
+|{{Yes}}
+|-
+|[[Player-owned house|Player Owned Houses]]
+|Osrs Poh
+|330
+|{{No}}
+|-
+|[[Rat Pits]]
+|Osrs Ratpits
+|377
+|{{Yes}}
+|-
+|[[Royal Titans]]
+|Osrs Rt
+|567
+|{{No}}
+|-
+|[[Shades of Mort'ton]]
+|Osrs Shades
+|470
+|{{Yes}}
+|-
+|[[Shield of Arrav]]
+|Osrs Soa
+|{{NA}}
+|{{No}}
+|-
+|[[Shooting Stars]]
+|Osrs Star Cc
+|{{NA}}
+|{{No}}
+|-
+|[[Sorceress's Garden]]
+|{{NA}}
+|471
+|{{Yes}}
+|-
+|[[Soul Wars]]
+|Osrs Sw Cc
+|320
+|{{Yes}}
+|-
+|[[Theatre of Blood]]
+|Osrs Tob Cc
+|376
+|{{No}}
+|-
+|[[Tithe Farm]]
+|Osrs Tithe
+|{{NA}}
+|{{Yes}}
+|-
+|[[Tombs of Amascut]]
+|Osrs Toa Cc
+|338
+|{{No}}
+|-
+|[[Trouble Brewing]]
+|Osrs Tb
+|304
+|{{Yes}}
+|-
+|[[TzHaar Fight Pit]]
+|Osrs Tfp
+|362
+|{{Yes}}
+|-
+|[[Volcanic Mine]]
+|Os Volcmine
+|{{NA}}
+|{{No}}
+|}
+
+{{Reflist|group=d}}
+<!-- enum 848 is activity name, 849 is chat-channel, 850 is world suggested; can be viewed from https://chisel.weirdgloop.org/structs/index.html?type=enums&id=849 -->
+
+Players can also open up an interface for finding duels in the [[PvP Arena]] via the button in the top-right. The preferred fight [[world]] location can be changed via the options menu, being able to choose between US, UK, and Australia.
+
+[[Player-owned house]]s are listed for events such as [[house parties]] or hosting [[gilded altar]]s.
+
+The [[Shield of Arrav]] chat-channel is used to help players find a partner to complete the quest. It is also used to find a partner for completing the [[Heroes' Quest]].
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 18 March 2026
+|update = Boat Combat Fixes
+|change =
+* Fixed a spelling error in the new minigame teleport menu. Previously, "Wilderness" was incorrectly spelled as "Wildernes"{{sic}}.
+* The new minigame teleport menu is now in proper alphabetical order.
+}}
+{{Subject changes
+|date = 11 March 2026
+|update = More from the Getting Around Poll
+|change = 
+* The [[Minigame Teleport]] spell has been added to all spellbooks, which shares the same function and cooldown as the grouping tab's teleport button.
+* A Minigame Teleport option was added for Bounty Hunter, Mastering Mixology and Sorceress's Garden.
+}}
+{{Subject changes
+|date = 17 December 2025
+|update = More Sailing and Interface Changes
+|change = The teleport button in the grouping tab will now appear grey if it is on cooldown.
+}}
+{{Subject changes
+|date = 24 September 2025
+|update = Interface Uplift
+|change = The grouping tab's suggested worlds section has been converted to a button to hop directly to the activity's suggested world.
+}}
+{{Subject changes
+|date = 12 February 2025
+|update = Royal Titans Feedback & 12th Birthday Celebrations
+|change = An option for the [[Royal Titans]] has been added to the Grouping list.
+}}
+{{Subject changes
+|date = 8 May 2024 
+|update = Project Rebalance: Skilling & Poll 81 MTA Changes
+|change = An option for the [[Mage Training Arena]] has been added to the Grouping list.
+}}
+{{Subject changes
+|date = 13 July 2022
+|update = Emir's Arena: Full Launch
+|change = A new interface for finding duels in the [[PvP Arena]] has been added.
+}}
+{{Subject changes
+|date = 6 October 2021
+|update = Group Ironman
+|change = The Minigame Interface is now called "Grouping" and the icon is no longer a red star.
+}}
+{{Subject changes
+|date = 21 July 2021
+|update = Combat Achievements
+|change = The Minigame Interface is now in the Clan/Social Panel instead of the Quest Panel.
+}}
+{{Subject changes
+|date = 25 June 2015
+|update = Boss Room Counters & Platinum Tokens
+|poll = Old School Content Poll 34: XP droplets & Slayer
+|change = The destinations of the games room minigame teleport and games necklace teleport have been switched. 
+}}
+{{Subject changes
+|date = 18 June 2015
+|update = Multiple Clues & Midsummer
+|change = Fixed a click-through issue with the minigame chat-channel drop down menu.
+}}
+{{Subject changes
+|date = 21 May 2015
+|update = World Switcher & RotG (i)
+|change = The Minigame grouping panel is now listed in alphabetical order.
+}}
+{{Subject changes
+|date = 21 August 2014
+|update = In-Game Polls & Pet Insurance
+|poll = Old School feature poll - Content Poll 23
+|change = The minigame group finder interface has been redesigned and you can now utilise the teleports without joining the related chat channel.
+}}
+{{Subject changes
+|date = 24 July 2014
+|update = F2P Trial Expansion & More
+|poll = Old School feature poll - Content Poll 22
+|change = 
+*A Clan Wars minigame channel has been added to the minigame channel list. 
+*The Phoenix & Black Arm gang grouping chat channels have been replaced by a single chat called Shield of Arrav.
+}}
+{{Subject changes
+|date = 6 March 2014
+|update = Teletabs, Clues and Poll 17
+|poll = Old School feature poll 16
+|change = A minigame grouping chat has been added for finding [[player-owned house]] parties.
+}}
+{{Subject changes
+|date = 6 February 2014
+|update = Quick-prayers & Loot Broadcast
+|change = The minigames panel can now recognise if you are in one of the chat-channels that were added last week, and its Teleport button now works more reliably after logging out.
+}}
+{{Subject changes
+|date = 30 January 2014
+|update = Release the Kraken!
+|poll = Old School feature poll 15: Rejuvenating the Wilderness
+|change = Channels have been added to the minigame grouping system for [[God Wars Dungeon]] groups, [[Waterbirth Island]] groups and [[Phoenix Gang]]/[[Black Arm Gang]] pairings.
+}}
+{{Subject changes
+|date = 9 January 2014
+|update = Minigame Grouping
+|change = The Minigame Group Finder panel was added to the game.
+}}
+{{Subject changes footer}}
+
+{{Interface}}

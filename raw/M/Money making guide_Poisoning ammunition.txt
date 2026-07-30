@@ -1,0 +1,109 @@
+{{Mmgtable
+{{#vardefine:best|{{#invoke:AmmoPoisonProfit|main}}}}
+{{#vardefine:bestProfit|{{#explode:{{#var:best}}|{{!}}|0}}}}
+{{#vardefine:bestInput|{{#explode:{{#var:best}}|{{!}}|1}}}}
+{{#vardefine:bestPoison|{{#explode:{{#var:best}}|{{!}}|2}}}}
+{{#vardefine:bestOutput|{{#explode:{{#var:best}}|{{!}}|3}}}}
+{{#vardefine:bestVolume|{{#explode:{{#var:best}}|{{!}}|4}}}}|Activity = Poisoning ammo
+|Image = [[File:{{#var:bestPoison}}.png]] + [[File:{{#var:bestInput}}.png]] = [[File:{{#var:bestOutput}}.png]]
+|Item = {{Coins|{{GEP|{{#var:bestInput}}|5000}}+{{GEP|{{#var:bestPoison}}|1000}}}} starting capital (recommended)
+|Intensity = Moderate
+|Skill = None
+|isperkill = y
+|kph = 1000
+|kph name = Sets poisoned per hour
+|Input1 = {{#var:bestPoison}}
+|Input1num = 1
+|Input2 = {{#var:bestInput}}
+|Input2num = 5
+|Output1 = {{#var:bestOutput}}
+|Output1num = 5
+|Location = [[Grand exchange]]
+|Category = Processing
+|Members = Yes
+|Details =[[Weapon poison (disambiguation)|Weapon poison]]s can be used to poison various [[ammunition]]s, most ammo is more valuable on the [[Grand Exchange]] after being poisoned, but many variants can have low trade volume. This guide will automatically show the highest profiting ammo that is '''above 5,000''' daily volume, but it can still be advisable to diversify which ammo you poison to be able to sell all of it. Before purchasing materials, please consult the table below and check prices in game by buying and selling small amounts first.
+
+Withdraw 26 {{#var:bestPoison}} and all of your chosen ammo from the bank and use one on the other. They can be processed as fast as the player can click, but this guide's default assumes on average processing 1 set of items per [[tick]] (0.6s), which should be more reasonable to expect over a longer period of time. It is recommended to position the unpoisoned ammo in the bottom right of the inventory, as poison is automatically used from the top of the inventory no matter which one is used.
+
+Currently, it is optimal to make {{plink|{{#var:bestOutput}}}}, for a per-item profit of {{Coins|{{#var:bestProfit}}}}, and it is currently trading at a volume of {{nocoins|{{#var:bestVolume}}}} per day.<small>{{Purge}}</small>
+<hr/>}}
+===Poison Price and Volume Guide===
+
+The below table details a selection of poisonable ammo that can be potentially profitable and usually has at least some consistent trade volume. It can be useful to move on to other ammo to poison if the currently highlighted option is no longer selling. Sorting the below table by "Profit" or "Volume" can help in deciding an alternative method.
+
+All prices are calculated using current [[Grand Exchange]] market prices, meaning the actual profit per hour may vary from what is stated here, especially for lower volume items. If you notice a discrepancy between profits listed here and profits listed on guide pages, it is possibly a caching issue. You can force this page to update by clicking {{Purge|here|tag=span|noinplace=true}}.
+
+{| class="wikitable sortable"
+|+ Poisoning Ammo Profitability
+|-
+! Input Ammo
+! Poison
+! Output
+! Input Cost 
+! Output Value
+! Profit Per Set (-tax)
+! Output Daily Volume
+|-
+| {{plink|Dragon arrow}} x 5 || {{plink|Weapon poison}} || {{plink|Dragon arrow(p)}} x 5 || {{Coins|{{GEP|Dragon arrow|5}}+{{GEP|Weapon poison}}}} || {{Coins|{{GEP|Dragon arrow(p)|5}}}} || {{Coins|{{GEP|Dragon arrow(p)|4.9}}-({{GEP|Dragon arrow|5}}+{{GEP|Weapon poison}})}} || {{GEVolume|Dragon arrow(p)}}
+|-
+| {{plink|Dragon arrow}} x 5 || {{plink|Weapon poison(+)}} || {{plink|Dragon arrow(p+)}} x 5 || {{Coins|{{GEP|Dragon arrow|5}}+{{GEP|Weapon poison(+)}}}} || {{Coins|{{GEP|Dragon arrow(p+)|5}}}} || {{Coins|{{GEP|Dragon arrow(p+)|4.9}}-({{GEP|Dragon arrow|5}}+{{GEP|Weapon poison}})}} || {{GEVolume|Dragon arrow(p+)}}
+|-
+| {{plink|Dragon arrow}} x 5 || {{plink|Weapon poison(++)}} || {{plink|Dragon arrow(p++)}} x 5 || {{Coins|{{GEP|Dragon arrow|5}}+{{GEP|Weapon poison(++)}}}} || {{Coins|{{GEP|Dragon arrow(p++)|5}}}} || {{Coins|{{GEP|Dragon arrow(p++)|4.9}}-({{GEP|Dragon arrow|5}}+{{GEP|Weapon poison(++)}})}} || {{GEVolume|Dragon arrow(p++)}}
+|-
+| {{plink|Amethyst arrow}} x 5 || {{plink|Weapon poison}} || {{plink|Amethyst arrow(p)}} x 5 || {{Coins|{{GEP|Amethyst arrow|5}}+{{GEP|Weapon poison}}}} || {{Coins|{{GEP|Amethyst arrow(p)|5}}}} || {{Coins|{{GEP|Amethyst arrow(p)|4.9}}-({{GEP|Amethyst arrow|5}}+{{GEP|Weapon poison}})}} || {{GEVolume|Amethyst arrow(p)}}
+|-
+| {{plink|Amethyst arrow}} x 5 || {{plink|Weapon poison(+)}} || {{plink|Amethyst arrow(p+)}} x 5 || {{Coins|{{GEP|Amethyst arrow|5}}+{{GEP|Weapon poison(+)}}}} || {{Coins|{{GEP|Amethyst arrow(p+)|5}}}} || {{Coins|{{GEP|Amethyst arrow(p+)|4.9}}-({{GEP|Amethyst arrow|5}}+{{GEP|Weapon poison}})}} || {{GEVolume|Amethyst arrow(p+)}}
+|-
+| {{plink|Amethyst arrow}} x 5 || {{plink|Weapon poison(++)}} || {{plink|Amethyst arrow(p++)}} x 5 || {{Coins|{{GEP|Amethyst arrow|5}}+{{GEP|Weapon poison(++)}}}} || {{Coins|{{GEP|Amethyst arrow(p++)|5}}}} || {{Coins|{{GEP|Amethyst arrow(p++)|4.9}}-({{GEP|Amethyst arrow|5}}+{{GEP|Weapon poison(++)}})}} || {{GEVolume|Amethyst arrow(p++)}}
+|-
+| {{plink|Rune arrow}} x 5 || {{plink|Weapon poison}} || {{plink|Rune arrow(p)}} x 5 || {{Coins|{{GEP|Rune arrow|5}}+{{GEP|Weapon poison}}}} || {{Coins|{{GEP|Rune arrow(p)|5}}}} || {{Coins|{{GEP|Rune arrow(p)|4.9}}-({{GEP|Rune arrow|5}}+{{GEP|Weapon poison}})}} || {{GEVolume|Rune arrow(p)}}
+|-
+| {{plink|Rune arrow}} x 5 || {{plink|Weapon poison(+)}} || {{plink|Rune arrow(p+)}} x 5 || {{Coins|{{GEP|Rune arrow|5}}+{{GEP|Weapon poison(+)}}}} || {{Coins|{{GEP|Rune arrow(p+)|5}}}} || {{Coins|{{GEP|Rune arrow(p+)|4.9}}-({{GEP|Rune arrow|5}}+{{GEP|Weapon poison}})}} || {{GEVolume|Rune arrow(p+)}}
+|-
+| {{plink|Rune arrow}} x 5 || {{plink|Weapon poison(++)}} || {{plink|Rune arrow(p++)}} x 5 || {{Coins|{{GEP|Rune arrow|5}}+{{GEP|Weapon poison(++)}}}} || {{Coins|{{GEP|Rune arrow(p++)|5}}}} || {{Coins|{{GEP|Rune arrow(p++)|4.9}}-({{GEP|Rune arrow|5}}+{{GEP|Weapon poison(++)}})}} || {{GEVolume|Rune arrow(p++)}}
+|-
+| {{plink|Dragon dart}} x 5 || {{plink|Weapon poison}} || {{plink|Dragon dart(p)}} x 5 || {{Coins|{{GEP|Dragon dart|5}}+{{GEP|Weapon poison}}}} || {{Coins|{{GEP|Dragon dart(p)|5}}}} || {{Coins|{{GEP|Dragon dart(p)|4.9}}-({{GEP|Dragon dart|5}}+{{GEP|Weapon poison}})}} || {{GEVolume|Dragon dart(p)}}
+|-
+| {{plink|Dragon dart}} x 5 || {{plink|Weapon poison(+)}} || {{plink|Dragon dart(p+)}} x 5 || {{Coins|{{GEP|Dragon dart|5}}+{{GEP|Weapon poison(+)}}}} || {{Coins|{{GEP|Dragon dart(p+)|5}}}} || {{Coins|{{GEP|Dragon dart(p+)|4.9}}-({{GEP|Dragon dart|5}}+{{GEP|Weapon poison}})}} || {{GEVolume|Dragon dart(p+)}}
+|-
+| {{plink|Dragon dart}} x 5 || {{plink|Weapon poison(++)}} || {{plink|Dragon dart(p++)}} x 5 || {{Coins|{{GEP|Dragon dart|5}}+{{GEP|Weapon poison(++)}}}} || {{Coins|{{GEP|Dragon dart(p++)|5}}}} || {{Coins|{{GEP|Dragon dart(p++)|4.9}}-({{GEP|Dragon dart|5}}+{{GEP|Weapon poison(++)}})}} || {{GEVolume|Dragon dart(p++)}}
+|-
+| {{plink|Amethyst dart}} x 5 || {{plink|Weapon poison}} || {{plink|Amethyst dart(p)}} x 5 || {{Coins|{{GEP|Amethyst dart|5}}+{{GEP|Weapon poison}}}} || {{Coins|{{GEP|Amethyst dart(p)|5}}}} || {{Coins|{{GEP|Amethyst dart(p)|4.9}}-({{GEP|Amethyst dart|5}}+{{GEP|Weapon poison}})}} || {{GEVolume|Amethyst dart(p)}}
+|-
+| {{plink|Amethyst dart}} x 5 || {{plink|Weapon poison(+)}} || {{plink|Amethyst dart(p+)}} x 5 || {{Coins|{{GEP|Amethyst dart|5}}+{{GEP|Weapon poison(+)}}}} || {{Coins|{{GEP|Amethyst dart(p+)|5}}}} || {{Coins|{{GEP|Amethyst dart(p+)|4.9}}-({{GEP|Amethyst dart|5}}+{{GEP|Weapon poison}})}} || {{GEVolume|Amethyst dart(p+)}}
+|-
+| {{plink|Amethyst dart}} x 5 || {{plink|Weapon poison(++)}} || {{plink|Amethyst dart(p++)}} x 5 || {{Coins|{{GEP|Amethyst dart|5}}+{{GEP|Weapon poison(++)}}}} || {{Coins|{{GEP|Amethyst dart(p++)|5}}}} || {{Coins|{{GEP|Amethyst dart(p++)|4.9}}-({{GEP|Amethyst dart|5}}+{{GEP|Weapon poison(++)}})}} || {{GEVolume|Amethyst dart(p++)}}
+|-
+| {{plink|Rune dart}} x 5 || {{plink|Weapon poison}} || {{plink|Rune dart(p)}} x 5 || {{Coins|{{GEP|Rune dart|5}}+{{GEP|Weapon poison}}}} || {{Coins|{{GEP|Rune dart(p)|5}}}} || {{Coins|{{GEP|Rune dart(p)|4.9}}-({{GEP|Rune dart|5}}+{{GEP|Weapon poison}})}} || {{GEVolume|Rune dart(p)}}
+|-
+| {{plink|Rune dart}} x 5 || {{plink|Weapon poison(+)}} || {{plink|Rune dart(p+)}} x 5 || {{Coins|{{GEP|Rune dart|5}}+{{GEP|Weapon poison(+)}}}} || {{Coins|{{GEP|Rune dart(p+)|5}}}} || {{Coins|{{GEP|Rune dart(p+)|4.9}}-({{GEP|Rune dart|5}}+{{GEP|Weapon poison}})}} || {{GEVolume|Rune dart(p+)}}
+|-
+| {{plink|Rune dart}} x 5 || {{plink|Weapon poison(++)}} || {{plink|Rune dart(p++)}} x 5 || {{Coins|{{GEP|Rune dart|5}}+{{GEP|Weapon poison(++)}}}} || {{Coins|{{GEP|Rune dart(p++)|5}}}} || {{Coins|{{GEP|Rune dart(p++)|4.9}}-({{GEP|Rune dart|5}}+{{GEP|Weapon poison(++)}})}} || {{GEVolume|Rune dart(p++)}}
+
+|-
+| {{plink|Adamant dart}} x 5 || {{plink|Weapon poison}} || {{plink|Adamant dart(p)}} x 5 || {{Coins|{{GEP|Adamant dart|5}}+{{GEP|Weapon poison}}}} || {{Coins|{{GEP|Adamant dart(p)|5}}}} || {{Coins|{{GEP|Adamant dart(p)|4.9}}-({{GEP|Adamant dart|5}}+{{GEP|Weapon poison}})}} || {{GEVolume|Adamant dart(p)}}
+|-
+| {{plink|Adamant dart}} x 5 || {{plink|Weapon poison(+)}} || {{plink|Adamant dart(p+)}} x 5 || {{Coins|{{GEP|Adamant dart|5}}+{{GEP|Weapon poison(+)}}}} || {{Coins|{{GEP|Adamant dart(p+)|5}}}} || {{Coins|{{GEP|Adamant dart(p+)|4.9}}-({{GEP|Adamant dart|5}}+{{GEP|Weapon poison}})}} || {{GEVolume|Adamant dart(p+)}}
+|-
+| {{plink|Adamant dart}} x 5 || {{plink|Weapon poison(++)}} || {{plink|Adamant dart(p++)}} x 5 || {{Coins|{{GEP|Adamant dart|5}}+{{GEP|Weapon poison(++)}}}} || {{Coins|{{GEP|Adamant dart(p++)|5}}}} || {{Coins|{{GEP|Adamant dart(p++)|4.9}}-({{GEP|Adamant dart|5}}+{{GEP|Weapon poison(++)}})}} || {{GEVolume|Adamant dart(p++)}}
+|-
+| {{plink|Dragon knife}} x 5 || {{plink|Weapon poison}} || {{plink|Dragon knife(p)}} x 5 || {{Coins|{{GEP|Dragon knife|5}}+{{GEP|Weapon poison}}}} || {{Coins|{{GEP|Dragon knife(p)|5}}}} || {{Coins|{{GEP|Dragon knife(p)|4.9}}-({{GEP|Dragon knife|5}}+{{GEP|Weapon poison}})}} || {{GEVolume|Dragon knife(p)}}
+|-
+| {{plink|Dragon knife}} x 5 || {{plink|Weapon poison(+)}} || {{plink|Dragon knife(p+)}} x 5 || {{Coins|{{GEP|Dragon knife|5}}+{{GEP|Weapon poison(+)}}}} || {{Coins|{{GEP|Dragon knife(p+)|5}}}} || {{Coins|{{GEP|Dragon knife(p+)|4.9}}-({{GEP|Dragon knife|5}}+{{GEP|Weapon poison}})}} || {{GEVolume|Dragon knife(p+)}}
+|-
+| {{plink|Dragon knife}} x 5 || {{plink|Weapon poison(++)}} || {{plink|Dragon knife(p++)}} x 5 || {{Coins|{{GEP|Dragon knife|5}}+{{GEP|Weapon poison(++)}}}} || {{Coins|{{GEP|Dragon knife(p++)|5}}}} || {{Coins|{{GEP|Dragon knife(p++)|4.9}}-({{GEP|Dragon knife|5}}+{{GEP|Weapon poison(++)}})}} || {{GEVolume|Dragon knife(p++)}}
+|-
+| {{plink|Dragon javelin}} x 5 || {{plink|Weapon poison}} || {{plink|Dragon javelin(p)}} x 5 || {{Coins|{{GEP|Dragon javelin|5}}+{{GEP|Weapon poison}}}} || {{Coins|{{GEP|Dragon javelin(p)|5}}}} || {{Coins|{{GEP|Dragon javelin(p)|4.9}}-({{GEP|Dragon javelin|5}}+{{GEP|Weapon poison}})}} || {{GEVolume|Dragon javelin(p)}}
+|-
+| {{plink|Dragon javelin}} x 5 || {{plink|Weapon poison(+)}} || {{plink|Dragon javelin(p+)}} x 5 || {{Coins|{{GEP|Dragon javelin|5}}+{{GEP|Weapon poison(+)}}}} || {{Coins|{{GEP|Dragon javelin(p+)|5}}}} || {{Coins|{{GEP|Dragon javelin(p+)|4.9}}-({{GEP|Dragon javelin|5}}+{{GEP|Weapon poison}})}} || {{GEVolume|Dragon javelin(p+)}}
+|-
+| {{plink|Dragon javelin}} x 5 || {{plink|Weapon poison(++)}} || {{plink|Dragon javelin(p++)}} x 5 || {{Coins|{{GEP|Dragon javelin|5}}+{{GEP|Weapon poison(++)}}}} || {{Coins|{{GEP|Dragon javelin(p++)|5}}}} || {{Coins|{{GEP|Dragon javelin(p++)|4.9}}-({{GEP|Dragon javelin|5}}+{{GEP|Weapon poison(++)}})}} || {{GEVolume|Dragon javelin(p++)}}
+|-
+| {{plink|Runite bolts}} x 5 || {{plink|Weapon poison}} || {{plink|Runite bolts (p)}} x 5 || {{Coins|{{GEP|Runite bolts|5}}+{{GEP|Weapon poison}}}} || {{Coins|{{GEP|Runite bolts (p)|5}}}} || {{Coins|{{GEP|Runite bolts (p)|4.9}}-({{GEP|Runite bolts|5}}+{{GEP|Weapon poison}})}} || {{GEVolume|Runite bolts (p)}}
+|-
+| {{plink|Runite bolts}} x 5 || {{plink|Weapon poison(+)}} || {{plink|Runite bolts (p+)}} x 5 || {{Coins|{{GEP|Runite bolts|5}}+{{GEP|Weapon poison(+)}}}} || {{Coins|{{GEP|Runite bolts (p+)|5}}}} || {{Coins|{{GEP|Runite bolts (p+)|4.9}}-({{GEP|Runite bolts|5}}+{{GEP|Weapon poison}})}} || {{GEVolume|Runite bolts (p+)}}
+|-
+| {{plink|Runite bolts}} x 5 || {{plink|Weapon poison(++)}} || {{plink|Runite bolts (p++)}} x 5 || {{Coins|{{GEP|Runite bolts|5}}+{{GEP|Weapon poison(++)}}}} || {{Coins|{{GEP|Runite bolts (p++)|5}}}} || {{Coins|{{GEP|Runite bolts (p++)|4.9}}-({{GEP|Runite bolts|5}}+{{GEP|Weapon poison(++)}})}} || {{GEVolume|Runite bolts (p++)}}
+|}
+
+{{Money making}}

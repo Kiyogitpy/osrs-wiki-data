@@ -1,0 +1,120 @@
+{{Infobox Item
+|version1 = Unpoisoned
+|version2 = Poison
+|version3 = Poison+
+|version4 = Poison++
+|name1 = Amethyst javelin
+|name2 = Amethyst javelin(p)
+|name3 = Amethyst javelin(p+)
+|name4 = Amethyst javelin(p++)
+|image1 = [[File:Amethyst javelin.png]]
+|image2 = [[File:Amethyst javelin(p).png]]
+|image3 = [[File:Amethyst javelin(p+).png]]
+|image4 = [[File:Amethyst javelin(p++).png]]
+|release = [[22 June]] [[2017]]
+|update = Mining Guild Expansion
+|members = Yes
+|quest = No
+|tradeable = Yes
+|equipable = Yes
+|stackable = Yes
+|noteable = No
+|options = Wield, Drop
+|examine = An amethyst tipped javelin.
+|value = 420
+|weight = 0.000
+|exchange = Yes
+|id1 = 21318
+|id2 = 21320
+|id3 = 21322
+|id4 = 21324
+}}
+{{Synced switch
+|version1 = [[File:Amethyst javelin detail.png|left|100px]]
+|version2 = [[File:Amethyst javelin(p) detail.png|left|100px]]
+|version3 = [[File:Amethyst javelin(p+) detail.png|left|100px]]
+|version4 = [[File:Amethyst javelin(p++) detail.png|left|100px]]
+}}
+'''Amethyst javelins''' are a type of [[Ranged]] ammunition used by the [[light ballista]] and the [[heavy ballista]]. They are the second-strongest type of [[javelin]], surpassed only by the [[dragon javelin]]. As with most [[javelin]]s, they can be [[Poison#Weapon poisoning|poisoned]].
+
+They can be fletched by attaching [[amethyst javelin tips]] to [[javelin shaft]]s at level 84 [[Fletching]], granting 202.5 experience per 15 javelins made.
+
+==Combat stats==
+{{Infobox Bonuses
+|version1 = Unpoisoned
+|version2 = Poison
+|version3 = Poison+
+|version4 = Poison++
+|astab = 0
+|aslash = 0
+|acrush = 0
+|amagic = 0
+|arange = 0
+|dstab = 0
+|dslash = 0
+|dcrush = 0
+|dmagic = 0
+|drange = 0
+|str = 0
+|rstr = 135
+|mdmg = 0
+|prayer = 0
+|slot = ammo
+}}
+
+==Creation==
+{{Switch infobox
+|text1 = Unpoisoned
+|item1 = {{Recipe
+|skill1 = Fletching
+|skill1lvl = 84
+|skill1boostable = Yes
+|skill1exp = 202.5
+|members = Yes
+|ticks = 1
+|mat1 = Amethyst javelin tips
+|mat1quantity = 15
+|mat2 = Javelin shaft
+|mat2quantity = 15
+|output1 = Amethyst javelin
+|output1quantity = 15
+}}
+|text2 = Poison
+|item2 = {{Recipe
+|members = Yes
+|ticks = 0
+|mat1 = Amethyst javelin
+|mat1quantity = 5
+|mat2 = Weapon poison
+|mat2quantity = 1
+|output1 = Amethyst javelin(p)
+|output1quantity = 5
+}}
+|text3 = Poison+
+|item3 = {{Recipe
+|members = Yes
+|ticks = 0
+|mat1 = Amethyst javelin
+|mat1quantity = 5
+|mat2 = Weapon poison(+)
+|mat2quantity = 1
+|output1 = Amethyst javelin(p+)
+|output1quantity = 5
+}}
+|text4 = Poison++
+|item4 = {{Recipe
+|members = Yes
+|ticks = 0
+|mat1 = Amethyst javelin
+|mat1quantity = 5
+|mat2 = Weapon poison(++)
+|mat2quantity = 1
+|output1 = Amethyst javelin(p++)
+|output1quantity = 5
+}}
+}}
+
+{{Javelin}}
+{{Amethyst}}
+
+[[Category:Weapons that inflict poison]]

@@ -1,0 +1,243 @@
+{{Otheruses|def=no|other variants of the bow|Bow of faerdhinen (disambiguation)}}
+{{Infobox Item
+|name = Bow of faerdhinen (c)
+|image = [[File:Bow of faerdhinen (c).png]]
+|release = [[30 June]] [[2021]]
+|update = Phosani's Nightmare
+|aka = Bowfa
+|members = Yes
+|quest = No
+|tradeable = No
+|equipable = Yes
+|stackable = No
+|noteable = No
+|options = Wield, Uncharge, Drop
+|examine = A magical elven bow, corrupted through the addition of too many shards.
+|value = 5000000
+|alchable = No
+|weight = 1.500
+|id = 25867
+|leagueRegion = Tirannwn
+}}
+[[File:Bow of faerdhinen (c) detail.png|left|140px]]
+The '''bow of Faerdhinen (c)''' is a corrupted version of the [[Bow of Faerdhinen]] that does not [[Degradation|degrade]], with its appearance altered to resemble the corrupted crystal seen within the [[Corrupted Gauntlet]]. The bow's colours may be changed to other colours of the [[Elven Clans]] by buying crystals from [[Lliann's Wares]] in [[Prifddinas]], which cost 500,000 coins each. It can also be reverted to its original colour by using the [[crystal of Hefin]] on any variant of the corrupted bow.
+
+The bow can be upgraded by bringing it and 2,000 [[crystal shard]]s to a [[singing bowl]]. Doing so requires level 82 [[Smithing]] and [[Crafting]] (the levels can be [[Temporary skill boost|boosted]]), and grants no experience. If the player does not meet the Smithing and Crafting requirements, they can have [[Conwenna]] or [[Reese]] sing the crystal in their stead for an extra 1,000 crystal shards. Excess charges in the bow will be taken into account; for example, a newly created bow with 10,000 charges will require 1,900 crystal shards to corrupt and a fully charged bow will only cost 1,800 crystal shards to upgrade. 
+
+Alternatively, the [[Bow of Faerdhinen]] can be corrupted passively through use: each time the bow is recharged with [[crystal shard]]s, the amount contributes toward the 1,900-shard corruption requirement. Once this cumulative amount is reached, the bow can be corrupted at the singing bowl with the level requirements or have Conwenna corrupt it for you for the 1000 shard price.
+
+In addition, players can corrupt the [[Bow of Faerdhinen]] at a discounted crystal shard cost with both the current charges and corruption percentage progress being taken into account. It is important to note that in order for this to work, players must still have the full 2,000 crystal shards in their inventory as well as having the skill requirements (the levels can be [[Temporary skill boost|boosted]]) at the time of corruption in order to proceed. Only then, the discounted crystal shard cost will be calculated and excess shards will not be consumed.
+
+Upon creating the corrupted bow, the chatbox message states "''With the help of the crystal bowl, you sing a dark song which corrupts the crystals.''"
+
+While untradeable, the bow can be uncharged, but the crystal shards used to upgrade it will '''not''' be returned.
+
+Like its regular variant, the bow requires level 80 [[Ranged]] and 70 [[Agility]] to wield, and provides the highest Ranged Attack and Ranged Strength bonus out of any weapon for its [[attack speed]]. It also benefits from damage and accuracy boosts when [[crystal armour]] is equipped. Each [[crystal armour]] piece equipped grants additional bonus accuracy and damage, adding up to a total 15% damage and 30% accuracy bonus when the full set is equipped.
+
+When using crystal armour, the bow provides similar damage per second to the [[twisted bow]] and [[toxic blowpipe]]; however, these weapons excel against targets with high Magic level and low Defence respectively. Unlike the twisted bow or toxic blowpipe, the corrupted bow of Faerdhinen suffers no significant drawback and provides consistent performance due to its high accuracy and damage per shot, along with its moderate attack speed, long range, and unlimited ammunition.
+
+==Combat stats==
+{{Infobox Bonuses
+|astab = 0
+|aslash = 0
+|acrush = 0
+|amagic = 0
+|arange = +128
+|dstab = 0
+|dslash = 0
+|dcrush = 0
+|dmagic = 0
+|drange = 0
+|str = 0
+|rstr = +106
+|mdmg = 0
+|prayer = 0
+|slot = 2h
+|speed = 5
+|attackrange = 10
+|combatstyle = Bow
+|image = [[File:Bow of faerdhinen (c) equipped male.png|180px]]
+|altimage = [[File:Bow of faerdhinen (c) equipped female.png|180px]]
+}}
+
+{{CombatStyles|Bow|speed=5|attackrange=10}}
+
+==Creation==
+{{#vardefine:crystalshardvalue|{{#ifexpr:{{#vardefineecho:seedvalue|{{GEP|Enhanced crystal teleport seed}} / 150}} > {{#vardefineecho:divinesupercombatvalue|({{GEP|Divine super combat potion(4)}} - {{GEP|Super combat potion(4)}}) / 0.4}} | {{#var:seedvalue}} | {{#var:divinesupercombatvalue}}}}}}
+
+===Upgrade===
+{{Recipe
+|skill1 = Smithing
+|skill1lvl = 82
+|skill1boostable = Yes
+|skill1exp = 0
+|skill2 = Crafting
+|skill2lvl = 82
+|skill2boostable = Yes
+|skill2exp = 0
+|members = Yes
+|ticks = 3
+|ticksnote = Takes 3 ticks to create an entire inventory
+|facilities = Singing bowl
+|mat1 = Bow of faerdhinen
+|mat1cost = {{GEP|Bow of faerdhinen (inactive)}}
+|mat2 = Crystal shard
+|mat2quantity = 2000
+|mat2cost = {{#var:crystalshardvalue}}
+|mat2costnote = Value based on {{#ifexpr:{{#var:seedvalue}} > {{#var:divinesupercombatvalue}} | the cost of obtaining by exchanging [[enhanced crystal teleport seed]]s with [[Amrod]] | the potential profit of using the crystal shards to create [[divine super combat potion]]s}}
+|mat2quantitynote = Quantity is the cost for a fully inactive bow. Excess charges in the bow will reduce the cost to corrupt by the number of shards required to give that many charges at a rate of 1 shard per 100 charges.
+|output1 = Bow of faerdhinen (c)
+|output1cost = {{GEP|Bow of faerdhinen (inactive)}}
+|output1costnote = Value based on the cost for a fully inactive bow
+|output1subtxt = Upgrade
+}}
+
+===Full process===
+{{Recipe
+|skill1 = Smithing
+|skill1lvl = 82
+|skill1boostable = Yes
+|skill1exp = 5,000
+|skill2 = Crafting
+|skill2lvl = 82
+|skill2boostable = Yes
+|skill2exp = 5,000
+|members = Yes
+|ticks = 5
+|ticksnote = Takes 5 ticks to create an entire inventory, and 3 ticks to corrupt an entire inventory
+|facilities = Singing bowl
+|mat1 = Enhanced crystal weapon seed
+|mat2 = Crystal shard
+|mat2quantity = 2000
+|mat2cost = {{#var:crystalshardvalue}}
+|mat2costnote = Value based on {{#ifexpr:{{#var:seedvalue}} > {{#var:divinesupercombatvalue}} | the cost of obtaining by exchanging [[enhanced crystal teleport seed]]s with [[Amrod]] | the potential profit of using the crystal shards to create [[divine super combat potion]]s}}
+|output1 = Bow of faerdhinen (c)
+|output1cost = {{GEP|Enhanced crystal weapon seed}}
+|output1costnote = Value based on the cost for an enhanced crystal weapon seed
+|output1subtxt = Full process
+}}
+
+===Recolour===
+{{Tabber
+|tab1 = Amlodd
+|tab1content = {{Recipe
+|members = Yes
+|ticks = 0
+|mat1 = Bow of faerdhinen (c) (Amlodd)
+|mat1cost = {{GEP|Bow of faerdhinen (inactive)}}
+|mat2 = Crystal of hefin
+|mat2cost = 500,000
+|output1 = Bow of faerdhinen (c)
+|output1cost = {{GEP|Bow of faerdhinen (inactive)}}
+|output1subtxt = Recolour (Amlodd)
+}}
+|tab2 = Cadarn
+|tab2content = {{Recipe
+|members = Yes
+|ticks = 0
+|mat1 = Bow of faerdhinen (c) (Cadarn)
+|mat1cost = {{GEP|Bow of faerdhinen (inactive)}}
+|mat2 = Crystal of hefin
+|mat2cost = 500,000
+|output1 = Bow of faerdhinen (c)
+|output1cost = {{GEP|Bow of faerdhinen (inactive)}}
+|output1subtxt = Recolour (Cadarn)
+}}
+|tab3 = Crwys
+|tab3content = {{Recipe
+|members = Yes
+|ticks = 0
+|mat1 = Bow of faerdhinen (c) (Crwys)
+|mat1cost = {{GEP|Bow of faerdhinen (inactive)}}
+|mat2 = Crystal of hefin
+|mat2cost = 500,000
+|output1 = Bow of faerdhinen (c)
+|output1cost = {{GEP|Bow of faerdhinen (inactive)}}
+|output1subtxt = Recolour (Crwys)
+}}
+|tab4 = Iorwerth
+|tab4content = {{Recipe
+|members = Yes
+|ticks = 0
+|mat1 = Bow of faerdhinen (c) (Iorwerth)
+|mat1cost = {{GEP|Bow of faerdhinen (inactive)}}
+|mat2 = Crystal of hefin
+|mat2cost = 500,000
+|output1 = Bow of faerdhinen (c)
+|output1cost = {{GEP|Bow of faerdhinen (inactive)}}
+|output1subtxt = Recolour (Iorwerth)
+}}
+|tab5 = Ithell
+|tab5content = {{Recipe
+|members = Yes
+|ticks = 0
+|mat1 = Bow of faerdhinen (c) (Ithell)
+|mat1cost = {{GEP|Bow of faerdhinen (inactive)}}
+|mat2 = Crystal of hefin
+|mat2cost = 500,000
+|output1 = Bow of faerdhinen (c)
+|output1cost = {{GEP|Bow of faerdhinen (inactive)}}
+|output1subtxt = Recolour (Ithell)
+}}
+|tab6 = Meilyr
+|tab6content = {{Recipe
+|members = Yes
+|ticks = 0
+|mat1 = Bow of faerdhinen (c) (Meilyr)
+|mat1cost = {{GEP|Bow of faerdhinen (inactive)}}
+|mat2 = Crystal of hefin
+|mat2cost = 500,000
+|output1 = Bow of faerdhinen (c)
+|output1cost = {{GEP|Bow of faerdhinen (inactive)}}
+|output1subtxt = Recolour (Meilyr)
+}}
+|tab7 = Trahaearn
+|tab7content = {{Recipe
+|members = Yes
+|ticks = 0
+|mat1 = Bow of faerdhinen (c) (Trahaearn)
+|mat1cost = {{GEP|Bow of faerdhinen (inactive)}}
+|mat2 = Crystal of hefin
+|mat2cost = 500,000
+|output1 = Bow of faerdhinen (c)
+|output1cost = {{GEP|Bow of faerdhinen (inactive)}}
+|output1subtxt = Recolour (Trahaearn)
+}}
+}}
+
+==Products==
+{{Uses material list|Bow of faerdhinen (c)}}
+
+==Comparison between other ranged weapons==
+{{Ranged weapons comparison}}
+
+==Treasure Trails==
+{{EmoteClueHeader}}
+{{EmoteClue|tier=master|emote=Bow|location=North-west tent in the [[Iorwerth Camp]]|item1=Bow of faerdhinen (c)|cost={{GEP|Enhanced crystal weapon seed}}|variation=crystal bow}}}}
+{{EmoteClueBottom}}
+
+==Sound effects==
+{{SFXTableHead}}
+{{SFXLine|file=Equip fun.wav|desc=Wielding}}
+{{SFXLine|file=Crystal bow attack.wav|desc=Attacking}}
+{{SFXTableBottom}}
+
+==Used in recommended equipment==
+{{Used in recommended equipment|Bow of faerdhinen}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 11 May 2022
+|update = Equipment Rebalance Tier Changes & Poll 76
+|change = The bow of Faerdhinen now requires level 80 Ranged and 70 Agility to wield instead of level 75 Ranged and 70 Agility.
+}}
+{{Subject changes footer}}
+
+==Trivia==
+* This bow is currently one of only a few ranged weapons in ''Old School RuneScape'' to have unlimited ammo and durability, the others being the [[tonalztics of Ralos]] or [[Morrigan's throwing axe (bh)|Morrigan's throwing axe]].
+
+{{Ranged weapons}}
+{{Crystal items}}
+{{The Gauntlet}}
+[[Category:Lliann's Wares]]

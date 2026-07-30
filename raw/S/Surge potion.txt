@@ -1,0 +1,107 @@
+{{External|rs=Adrenaline potion}}
+{{Infobox Item
+|defver = 4
+|version1 = 1 dose
+|version2 = 2 dose
+|version3 = 3 dose
+|version4 = 4 dose
+|bucketname1 = (1)
+|bucketname2 = (2)
+|bucketname3 = (3)
+|bucketname4 = (4)
+|name1 = Surge potion(1)
+|name2 = Surge potion(2)
+|name3 = Surge potion(3)
+|name4 = Surge potion(4)
+|image1 = [[File:Surge potion(1).png]]
+|image2 = [[File:Surge potion(2).png]]
+|image3 = [[File:Surge potion(3).png]]
+|image4 = [[File:Surge potion(4).png]]
+|release = [[14 May]] [[2025]]
+|update = Yama, the Master of Pacts: Out Today
+|members = Yes
+|quest = No
+|tradeable = No
+|equipable = No
+|stackable = No
+|noteable = Yes
+|options = Drink, Empty, Drop
+|examine1 = 1 dose of surge potion.
+|examine2 = 2 doses of surge potion.
+|examine3 = 3 doses of surge potion.
+|examine4 = 4 doses of surge potion.
+|value1 = 40
+|value2 = 90
+|value3 = 170
+|value4 = 250
+|weight1 = 0.030
+|weight2 = 0.030
+|weight3 = 0.030
+|weight4 = 0.035
+|id1 = 30884
+|id2 = 30881
+|id3 = 30878
+|id4 = 30875
+}}
+{{Synced switch
+|version1 = [[File:Surge potion(1) detail.png|left|130px]]
+|version2 = [[File:Surge potion(2) detail.png|left|130px]]
+|version3 = [[File:Surge potion(3) detail.png|left|130px]]
+|version4 = [[File:Surge potion(4) detail.png|left|130px|class=pageimage]]
+}}
+A '''surge potion''' is an untradeable [[Herblore#Potions|potion]] made by using [[demonic tallow]] on a [[torstol potion (unf)]], requiring 81 [[Herblore]] and granting 185 Herblore experience. Making the potion gives the game message {{mes|You mix the tallow with a bit of your blood into the potion.}}
+
+==Mechanics==
+[[File:Drinking surge potion.gif|frame|A player drinks a dose of surge potion.]]
+Surge potions restore 25% [[special attack]] energy per dose, but can only be drunk once every five minutes. Attempting to drink another dose before the cooldown expires results in a game message stating {{mes|You are still full of adrenaline. You'll be able to drink in [time remaining].}} When the cooldown expires, a game message will appear stating {{mes|You now feel capable of drinking another dose of surge potion.|colour=#ff3045}}
+
+The cooldown timer will pause in the following situations:
+* Between waves in the [[Fortis Colosseum]] and [[Inferno]]
+* Between rooms in the [[Theatre of Blood]]
+* Between delve levels at the [[Doom of Mokhaiotl]]
+
+The cooldown timer can be removed in the following situations:
+* [[Dying]] (including in safe minigames and when resurrected by diary perks)
+* Entering and exiting a [[raid]] or the Fortis Colosseum
+* Using the [[free-for-all portal]] in [[Ferox Enclave]]
+* Drinking from any [[pool space|pool]] in a [[player-owned house]]
+
+The cooldown timer '''will not''' pause or be removed during these situations
+* Between waves in the [[TzHaar Fight Cave]]
+* Between rooms in the [[Tombs of Amascut]]
+* Dying in the [[Theatre of Blood]] or [[Tombs of Amascut]]
+* Praying at the [[Elidinis Statuette]]
+
+Attempting to drink the potion with 100% special attack energy will produce the message {{mes|Drinking this would have no effect.}}
+
+==Creation==
+{{Recipe
+|skill1 = Herblore
+|skill1lvl = 81
+|skill1boostable = Yes
+|skill1exp = 185
+|members = Yes
+|ticks = 2
+|mat1 = Torstol potion (unf)
+|mat2 = Demonic tallow
+|output1 = Surge potion(3)
+|output1cost = No
+}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 4 June 2025
+|update = Poll 84, AFK Timers & More
+|change = Surge potions can now be stored in [[Tiny storage unit|storage units]] within the [[Chambers of Xeric]].
+}}
+{{Subject changes
+|date = 29 May 2025
+|update = Yama CAs & More!
+|change = Surge potion now has a 6-tick delay when used in PVP areas. The special attack energy will not restore if a player has moved more than 15 tiles away. Additionally, the potion cannot be used if you're already at 100% special attack energy.
+}}
+{{Subject changes footer}}
+
+{{Yama}}
+{{Potions}}
+[[Category:Items storable in the potion storage]]

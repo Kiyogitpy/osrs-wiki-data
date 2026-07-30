@@ -1,0 +1,64 @@
+{{External|rs|rsc=Bad wine}}
+{{Infobox Item
+|name = Jug of bad wine
+|image = [[File:Jug of bad wine.png]]
+|release = [[11 June]] [[2001]]
+|update = New fishing skill and more cooking
+|members = No
+|quest = No
+|tradeable = No
+|equipable = No
+|stackable = No
+|noteable = No
+|options = Drink, Drop
+|examine = Oh dear, this wine is terrible!
+|value = 1
+|weight = 1.500
+|id = 1991
+}}
+[[File:Jug of bad wine detail.png|left|130px]]
+A '''jug of bad wine''' is obtained when a player attempts to ferment [[grapes]] or [[Zamorak's grapes]] and fails, similar to burning food. To ferment grapes, a [[Cooking]] level of at least 35 is needed. Fermenting grapes is no longer failed at a Cooking level of 68, while Zamorak's grapes cease to fail at level 98.
+
+A player does not receive any Cooking [[experience]] when the player's [[unfermented wine]] or [[Zamorak's unfermented wine]] goes bad. Players can drink the bad wine, but this will temporarily reduce the player's [[Attack]] level by 3. This is more than the 2 level reduction from [[wine]], and it also does not heal. Drinking more jugs of bad wine will stack this effect.
+
+Should players wish to get rid of all their jugs of bad wine from their bank, the [[incinerator]] can destroy stacks of items from within the bank interface.
+==Creation==
+===Normal wine===
+{{Recipe
+|skill1 = Cooking
+|skill1lvl = 35
+|skill1boostable = Yes
+|skill1exp = 0
+|members = No
+|ticks = 20
+|ticksnote = Resets to 20 every time a new unfermented wine is made
+|mat1 = Unfermented wine
+|mat1cost = No
+|output1 = Jug of bad wine
+|output1cost = No
+}}
+===Wine of Zamorak===
+{{Recipe
+|skill1 = Cooking
+|skill1lvl = 65
+|skill1boostable = Yes
+|skill1exp = 0
+|members = Yes
+|ticks = 20
+|ticksnote = Resets to 20 every time a new unfermented wine is made
+|mat1 = Zamorak's unfermented wine
+|mat1cost = No
+|output1 = Jug of bad wine
+|output1cost = No
+}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 22 January 2007
+|update = The Lair of Tarn Razorlor
+|change = The item was made untradeable.
+}}
+{{Subject changes footer}}
+
+{{Jugs}}

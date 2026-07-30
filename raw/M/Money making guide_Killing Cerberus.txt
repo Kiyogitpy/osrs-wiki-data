@@ -1,0 +1,193 @@
+{{Mmgtable
+|Activity = Killing [[Cerberus]]
+|Image = [[File:Fighting Cerberus.png|300px]]
+|Skill =
+* {{SCP|Slayer|91}}
+* {{SCP|Attack|85+}}, {{SCP|Strength}}, {{SCP|Defence}} recommended
+* {{SCP|Prayer|70+}} recommended
+|Item =
+* '''For recommended equipment and recommended inventory, see this page:'''
+* [[Cerberus/Strategies#Equipment|Cerberus Strategies (Equipment)]]
+|Quest = None
+|Intensity = High
+|Other = [[King's Ransom]] to use [[Piety]]<br/>
+[[Hellhound]] slayer task required
+|Experience1 = Combat
+|Experience1num = 2760
+|Experience2 = Hitpoints
+|Experience2num = 920
+|Experience3 = Slayer
+|Experience3num = 690
+|isperkill = y
+|kph = 50
+|Input1 = Divine super combat potion(4)
+|Input1num = 3
+|Input1isph = y
+|Input2 = Prayer potion(4)
+|Input2num = 36
+|Input2isph = y
+|Input3 = {{Cheap food}}
+|Input3num = 56
+|Input3isph = y
+|Output1 = Primordial crystal
+|Output1num = 1*(1/520)
+|Output2 = Pegasian crystal
+|Output2num = 1*(1/520)
+|Output3 = Eternal crystal
+|Output3num = 1*(1/520)
+|Output4 = Smouldering stone
+|Output4num = 1*(1/520)
+|Output5 = Rune platebody
+|Output5num = 1*(5/130)
+|Output6 = Rune chainbody
+|Output6num = 1*(4/130)
+|Output7 = Rune 2h sword
+|Output7num = 1*(4/130)
+|Output8 = Black d'hide body
+|Output8num = 1*(3/130)
+|Output9 = Rune axe
+|Output9num = 1*(3/130)
+|Output10 = Rune pickaxe
+|Output10num = 1*(3/130)
+|Output11 = Battlestaff
+|Output11num = 6*(3/130)
+|Output12 = Rune full helm
+|Output12num = 1*(3/130)
+|Output13 = Lava battlestaff
+|Output13num = 1*(2/130)
+|Output14 = Rune halberd
+|Output14num = 1*(2/130)
+|Output15 = Fire rune
+|Output15num = 300*(6/130)
+|Output16 = Soul rune
+|Output16num = 100*(6/130)
+|Output17 = Pure essence
+|Output17num = 300*(5/130)
+|Output18 = Blood rune
+|Output18num = 60*(4/130)
+|Output19 = Runite bolts (unf)
+|Output19num = 40*(4/130)
+|Output20 = Steel cannonball
+|Output20num = 50*(4/130)
+|Output21 = Death rune
+|Output21num = 100*(3/130)
+|Output22 = Super restore(4)
+|Output22num = 2*(6/130)
+|Output23 = Grimy torstol
+|Output23num = 6*(4/130)
+|Output24 = Torstol seed
+|Output24num = 3*(2/130)
+|Output25 = Ranarr seed
+|Output25num = 2*(2/130)
+|Output26 = Coal
+|Output26num = 120*(6/130)
+|Output27 = Runite ore
+|Output27num = 5*(3/130)
+|Output28 = Summer pie
+|Output28num = 3*(6/130)
+|Output29 = Uncut diamond
+|Output29num = 5*(3/130)
+|Output30 = Unholy symbol
+|Output30num = 1*(5/130)
+|Output31 = Dragon bones
+|Output31num = 20*(5/130)
+|Output32 = Wine of zamorak
+|Output32num = 15*(5/130)
+|Output33 = Ashes
+|Output33num = 50*(4/130)
+|Output34 = Fire orb
+|Output34num = 20*(4/130)
+|Output35 = Ensouled hellhound head
+|Output35num = 1*(1/15)
+|Output36 = Jar of souls
+|Output36num = 1*(1/2000)
+|Output37 = Rare drop table
+|Output37num = 1*(3/130)
+|Output37value = {{RDTValue}}
+|Output38 = Coins
+|Output38num = 15000*(5/130)
+|Output38value = 1
+|Output39 = Infernal ashes
+|Output39num = 1
+|Output40 = Key master teleport
+|Output40num = 7*(2/130)
+|Location = [[Cerberus' Lair]]
+|Category = Combat/High
+|Members = Yes
+|Details = 
+
+'''The profit rate assumes {{#var:kph}} kills per hour. Your actual profits may be higher or lower depending on your speed and luck.'''
+The rates listed assumed max melee with an [[Emberlight]]. A [[Twisted bow]], [[Arclight]], or [[Abyssal bludgeon]] setup can expect closer to 40 kills per hour, and a [[Scythe of Vitur]] should expect about 52, but will reduce profit due to its cost to use.
+
+'''Cerberus can only be killed on a [[Slayer task]].'''
+<!--vardefine--><!--
+-->{{#vardefine:onecerbLoot|{{#expr:
+
+{{#vardefineecho:cerbUniq|{{#expr:
+(1/520)*
+(
+  {{GEP|Primordial crystal|1}} +
+  {{GEP|Pegasian crystal|1}} +
+  {{GEP|Eternal crystal|1}} +
+  {{GEP|Smouldering stone|1}}
+)
+}}}} +
+
+{{#vardefineecho:cerbReg|{{#expr:
+(1/130)*
+(
+  5*{{GEP|Rune platebody|1}} +
+  3*{{GEP|Black d'hide body|1}} +
+  3*{{GEP|Rune axe|1}} +
+  4*{{GEP|Rune chainbody|1}} +
+  4*{{GEP|Rune 2h sword|1}} +
+  3*{{GEP|Rune pickaxe|1}} +
+  3*{{GEP|Battlestaff|6}} +
+  3*{{GEP|Rune full helm|1}} +
+  2*{{GEP|Lava battlestaff|1}} +
+  2*{{GEP|Rune halberd|1}} +
+  3*{{GEP|Fire rune|300}} +
+  5*{{GEP|Pure essence|300}} +
+  5*{{GEP|Soul rune|100}} +
+  4*{{GEP|Blood rune|60}} +
+  4*{{GEP|Runite bolts (unf)|40}} +
+  4*{{GEP|Steel cannonball|50}} +
+  3*{{GEP|Death rune|100}} +
+  6*{{GEP|Super restore(4)|2}} +
+  4*{{GEP|Grimy torstol|6}} +
+  2*{{GEP|Torstol seed|3}} +
+  2*{{GEP|Ranarr seed|2}} +
+  6*{{GEP|Coal|120}} +
+  3*{{GEP|Runite ore|5}} +
+  6*{{GEP|Summer pie|3}} +
+  5*15000 +<!--coins-->
+  5*{{GEP|Unholy symbol|1}} +
+  5*{{GEP|Dragon bones|20}} +
+  5*{{GEP|Wine of zamorak|15}} +
+  4*{{GEP|Ashes|50}} +
+  4*{{GEP|Fire orb|20}} +
+  3*{{GEP|Uncut diamond|5}} +
+  7*{{GEP|Key master teleport|2}} +
+  3*1*{{RDTValue}}
+) +
+(1/2000)*{{GEP|Jar of souls}} +
+(1/15)*{{GEP|Ensouled hellhound head}} +
+{{GEP|Infernal ashes}}
+}}}}
+}}}}<!--
+
+-->{{#vardefine:costs|{{#expr:
+{{GEP|Divine super combat potion(4)|4}} +
+{{GEP|Prayer potion(4)|36}} +
+{{GEP|Shark|56}}
+}}}}
+===Strategies===
+See the [[Cerberus]] article and the [[Cerberus/Strategies|strategy guide]] for additional information.
+
+[[Cerberus]] is the only monster to drop [[Primordial crystal]]s, [[Pegasian crystal]]s, and [[Eternal crystal]]s. These are required to make the three former [[Armour/Highest bonuses|best-in-slot]] [[Melee]], [[Ranged]], and [[Magic]] items: [[Primordial boots]], [[Pegasian boots]], and [[Eternal boots]]. These rare (1/520 chance) yet valuable crystals (Primordial crystals are worth {{Coins|floor({{GEP|Primordial crystal}})}}) make the average Cerberus kill worth {{Coins|floor({{#var:onecerbLoot}})}}. However, while average profit per hour may be high, actual profit per hour at Cerberus depends greatly on whether unique drops are received. Players may experience dry streaks of 10-20 hours without receiving a valuable crystal. If the player does not receive unique crystals, the average kill is worth only {{Coins|floor({{#var:cerbReg}})}} and the baseline profit is much lower at about {{Coins|floor(35*{{#var:cerbReg}}-{{#var:costs}})}} per hour. For this reason, players seeking consistent profit often prefer to kill other bosses such as [[Money making guide/Killing Zulrah|Zulrah]].
+
+The main supply expenses at the boss primarily come from prayer potions. Apart from a relatively high drain rate, Cerberus has a special mechanic where she calls for three [[Summoned Soul]]s. These souls represent the [[combat triangle]] and will attack once, dealing up to 30 damage if their attack is not protected against. If their attack is protected against, this will instead drain 30 prayer points, totaling for a drain of 90 prayer points. This is reduced to 15 if the attack is protected against while wearing a [[spectral spirit shield]]. If the hit drains more than the player's current prayer, it will not cause any additional effects. This means to properly fend off a ghost attack, the player must have at least 65 prayer without a shield and 35 with. Players without an [[emberlight]] or [[scythe of vitur]] will likely have to face this attack twice per kill (even with best-in-slot armour), whereas those who do will either face it once per kill or none at all, if dealing sufficient damage.
+
+Cerberus can only be killed while on a [[Slayer]] task. The best [[Slayer master]] to get Cerberus tasks from is [[Duradel]] who assigns tasks of 130-200 [[Hellhound]]s. Players wishing to extend the task may use [[Bracelet of slaughter|bracelets of slaughter]], preferably by switching to it at the end of each kill to get the benefit from other gloves for most of the kill.
+}}
+{{Money making}}

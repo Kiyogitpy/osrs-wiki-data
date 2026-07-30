@@ -1,0 +1,604 @@
+{{Safe activity|noitems=yes|pvp=yes}}
+{{Infobox Activity
+|name = Last Man Standing
+|image = [[File:Last Man Standing.png|300px]]
+|release = [[4 August]] [[2016]]
+|update = Last Man Standing
+|aka = LMS
+|type = Minigame
+|members = No
+|location = [[Ferox Enclave]]
+|players = 4-24
+|skills = [[Combat]]
+|requirements = None
+|currency = Points
+|tutorial = No
+|music = [[Last Man Standing (music track)|Last Man Standing]]
+|map = {{Map|name=Last Man Standing|x=3142|y=3636|zoom=2}}
+|leagueRegion = No
+}}
+[[File:Last Man Standing logo.png|left|100px]]
+[[File:Last Man Standing logo (Minigame Teleport).png|left]]
+'''Last Man Standing''', commonly referred to as '''LMS''', is a [[player-versus-player]] battle royale style [[minigame]] in which the player, along with 3-23 others, are transported onto an island where they must fight for survival, killing each other and looting any items they can to become the titular last man standing.
+
+Players can begin the minigame by speaking to [[Lisa]], located in [[Ferox Enclave]]. Items '''cannot''' be brought into the minigame; any items in the player's possession are temporarily taken away for the duration of the game, and are returned upon leaving the game.
+[[File:Last Man Standing lobby.png|thumb|left|The Last Man Standing lobby in Ferox Enclave.]]
+
+Upon speaking to Lisa, players will be given the choice to participate in one of three game modes:
+*'''Casual''' - Players can participate without reward and can begin a game with four players, though their rank on the highscores are not affected.
+*'''Competitive''' - Only playable on [[members|members' worlds]], players are rewarded points for playing and their rank on the highscores are affected. There must be 24 participants to begin a competitive game. After a game of competitive, the player's rating will get updated and displayed in the chat window.
+*'''High Stakes''' - Like competitive mode, but players must pay 500,000 coins to enter. This game mode is not always active; it is enabled by the Old School Team at their discretion. High Stakes cannot be played by [[Ironman]] accounts.
+
+Participating in Competitive and High Stakes requires players to have a minimum [[total level]] of 750 and 30 [[Quest points]], or a minimum total level of 1,500 if they have less than 30 Quest points.
+
+==Official worlds==
+Unlike most minigames, Last Man Standing can only be played on certain [[worlds]]. It should be noted that there are no differences in gameplay between free-to-play and members, as the items used within the minigame, which includes various equipment usually exclusive to members, cannot be brought outside. This makes the minigame the only place where free-to-play players can perform [[special attack]]s with the weapons provided and use [[Ancient Magicks]].
+{{#vardefine:weekly|{{#expr:floor(floor(({{#time:U}}-{{#time:U|24 September 2025 10:30:00 UTC}})/(60*60*24))/7) mod 2}}}}
+As with [[PvP worlds]], Last Man Standing worlds are often [[PvP_world#Rotation|rotated]] to provide fairer [[lag]] associated with ping/server latency to players across the world. The current active PvP world rotation is {{#switch:{{#var:weekly}}|0=[[Server#Rotation_A|Rotation A]]|1=[[Server#Rotation_B|Rotation B]]}}.{{purge|tag=sup}}<!-- #switch strings are used for automatically updating weekly rotations. 0 = rotation A; 1 = rotation B. The date listed in the string is when the rotation switches to A. -->
+
+{| class="wikitable sortable" style="text-align: left;"
+!World
+!Location
+!Members
+!Activity
+{{WorldLine|326|United Kingdom|mems=no|LMS Casual}}
+|-{{#switch:{{#var:weekly}}|0=-->{{WorldLine|390|Australia|mems=yes|LMS Competitive}}|1=}}<!-- World only LMS oriented during rotation A -->
+{{WorldLine|469|United States (east)|mems=no|LMS Casual}}
+|-{{#switch:{{#var:weekly}}|0={{WorldLine|559|United Kingdom|mems=yes|LMS Competitive}}|1=}}<!-- World only available during rotation A -->
+|-{{#switch:{{#var:weekly}}|0=|1={{WorldLine|580|United States (east)|mems=yes|LMS Competitive}}}}<!-- World only available during rotation B -->
+|}
+
+==Transportation==
+There are four safe methods of reaching Ferox Enclave that do not require players to traverse the Wilderness:
+* A [[ring of dueling]] will teleport directly here.
+* Teleport using [[Minigame Teleport]], either through any spellbook or the [[Grouping]] interface, by selecting Last Man Standing.
+* Using a [[waka canoe]] to row here (requires level 57 [[Woodcutting]]).
+* Via the [[Soul Wars]] portal to enter the [[Ferox Enclave Dungeon|Ferox Enclave dungeon]].
+
+==Gameplay==
+{| class="floatright"
+|[[File:Last Man Standing Desert Island map.png|200px|center|thumb|A map of Desert Island with marked locations]]
+|[[File:Last Man Standing Wild Varrock map.png|200px|center|thumb|A map of Wild Varrock with marked locations]]
+|}
+At the start of the game, a map is chosen from the map pool at random. Currently there are two island maps available (Desert Island and Wild Varrock), with a 50% chance of either being chosen.
+
+Players can indicate their preferred account build via a Settings button on the screen when in the lobby. There are three different account builds: Max/Med, Zerker, and 1 Def Pure. Upon arrival to the island, the same account build is randomly chosen for all players, with a higher chance given to builds preferred by more players in the waiting area.
+
+{| class="wikitable" style="text-align:center;"
+!Build
+!Attack
+!Strength
+!Defence
+!Magic
+!Ranged
+!Hitpoints
+|-
+|'''Max/Med'''
+|99
+|99
+|85
+|99
+|99
+|99
+|-
+|'''Zerker'''
+|80
+|99
+|50
+|99
+|99
+|99
+|-
+|'''1 Def Pure'''
+|75
+|99
+|1
+|99
+|99
+|99
+|}
+
+All prayers (excluding [[Rapid Restore]], [[Rapid Heal]], [[Protect Item]], [[Retribution]], [[Redemption]], [[Smite]] and [[Preserve]], and excluding [[Rigour]], [[Augury]], [[Piety]] and [[Chivalry]] for the Zerker and 1 Def Pure builds) can be used. In addition, players are given infinite [[run energy]] as well as infinite [[prayer]]. The player does not need to complete [[Desert Treasure I]] to cast [[Ancient Magicks]] or [[Lunar Diplomacy]] to use the [[Lunar spellbook]]. Once the player arrives, the game will begin in 12 seconds.
+
+Upon killing an opponent, the player's health, run energy, [[special attack]] and supplies are all replenished. If an opponent logs out before they are killed, the game will consider the attacker to have killed their opponent. Players will also receive a [[bloody key]] (or a [[bloodier key]] if there are fewer than six players remaining), which they should use on a [[Chest (Last Man Standing)|chest]] to receive more powerful equipment. During this time, players are also unattackable for 20 seconds, giving them time to find a chest to loot as well as preparing for the next fight against another player.
+
+Items found within the island have different [[item IDs]] than their normal counterparts. If players somehow were able to smuggle these items outside the minigame and attempt to use them, they would disappear instantly.
+
+Players can logout or use the [[rowboat (Last Man Standing)|rowboats in Desert Island]] to forfeit a game. Players forfeiting will not receive any rewards. Forfeiting three times a day will ban that player from playing Competitive or High Stakes for the rest of the day.
+
+===Equipment===
+{| class="wikitable"
+|+ Account build loadouts
+! Max/Med
+! Zerker
+! 1 Def Pure
+|-
+|
+{{Equipment <!-- Some items don't link to the LMS version if said version reuses the inventory file from the maingame item e.g. Shark.png instead of Shark (Last Man Standing).png -->
+|head = Helm of neitiznot (Last Man Standing)
+|cape = Imbued guthix cape (Last Man Standing)
+|neck = Amulet of glory (Last Man Standing)
+|ammo = Opal dragon bolts (e) (Last Man Standing)
+|ammoquantity = 5000
+|weapon = Abyssal whip (Last Man Standing)
+|torso = Karil's leathertop (Last Man Standing)
+|legs = Torag's platelegs (Last Man Standing)
+|shield = Dragon defender (Last Man Standing)
+|gloves = Barrows gloves (Last Man Standing)
+|boots = Avernic treads (max)
+|ring = Berserker ring (i) (Last Man Standing)
+}}
+{{Inventory
+ |Dragon claws (Last Man Standing)|Dragon crossbow (Last Man Standing)|Staff of the dead (Last Man Standing)|Spirit shield (Last Man Standing)
+ |Ahrim's robetop (Last Man Standing)|Ahrim's robeskirt (Last Man Standing)||Sanfew serum
+ |Saradomin brew|Saradomin brew|Saradomin brew|Sanfew serum
+ |Ranging potion|Super combat potion|Cooked karambwan (Last Man Standing)|Cooked karambwan (Last Man Standing)
+ |Super restore|Shark (Last Man Standing)|Shark (Last Man Standing)|Shark (Last Man Standing)
+ |Shark (Last Man Standing)|Shark (Last Man Standing)|Shark (Last Man Standing)|Shark (Last Man Standing)
+ |Shark (Last Man Standing)|Shark (Last Man Standing)|Shark (Last Man Standing)|Rune pouch (Last Man Standing)
+}}
+|
+{{Equipment
+|head = Berserker helm (Last Man Standing)
+|cape = Imbued guthix cape (Last Man Standing)
+|neck = Amulet of glory (Last Man Standing)
+|ammo = Diamond bolts (e) (Last Man Standing)
+|ammoquantity = 5000
+|weapon = Abyssal whip (Last Man Standing)
+|torso = Black d'hide body (Last Man Standing)
+|legs = Rune platelegs (Last Man Standing)
+|shield = Rune defender
+|gloves = Barrows gloves (Last Man Standing)
+|boots = Climbing boots (Last Man Standing)
+|ring = Berserker ring (i) (Last Man Standing)
+}}
+{{Inventory
+ |Dragon dagger (Last Man Standing)|Rune crossbow (Last Man Standing)|Ahrim's staff (Last Man Standing)|Spirit shield (Last Man Standing)
+ |Mystic robe top (Last Man Standing)|Mystic robe bottom (Last Man Standing)||
+ |Saradomin brew|Saradomin brew|Saradomin brew|Super restore
+ |Ranging potion|Super combat potion|Cooked karambwan (Last Man Standing)|Cooked karambwan (Last Man Standing)
+ ||Shark (Last Man Standing)|Shark (Last Man Standing)|Shark (Last Man Standing)
+ |Shark (Last Man Standing)|Shark (Last Man Standing)|Shark (Last Man Standing)|Shark (Last Man Standing)
+ |Shark (Last Man Standing)|Shark (Last Man Standing)|Shark (Last Man Standing)|Rune pouch (Last Man Standing)
+}}
+|
+{{Equipment
+|head = Ghostly hood (Last Man Standing)
+|cape = Imbued guthix cape (Last Man Standing)
+|neck = Occult necklace (Last Man Standing)
+|ammo = Diamond bolts (e) (Last Man Standing)
+|ammoquantity = 5000
+|weapon = Ancient staff (Last Man Standing)
+|torso = Ghostly robe (top) (Last Man Standing)
+|legs = Ghostly robe (bottom) (Last Man Standing)
+|shield = Unholy book
+|gloves = Mithril gloves (Last Man Standing)
+|boots = Climbing boots (Last Man Standing)
+|ring = Berserker ring (i) (Last Man Standing)
+}}
+{{Inventory
+ |Dragon dagger (Last Man Standing)|Rune crossbow (Last Man Standing)|Dragon scimitar (Last Man Standing)|
+ ||Black d'hide chaps (Last Man Standing)|Amulet of glory (Last Man Standing)|
+ |Saradomin brew|Saradomin brew|Saradomin brew|Super restore
+ |Ranging potion|Super combat potion|Cooked karambwan (Last Man Standing)|Cooked karambwan (Last Man Standing)
+ ||Shark (Last Man Standing)|Shark (Last Man Standing)|Shark (Last Man Standing)
+ |Shark (Last Man Standing)|Shark (Last Man Standing)|Shark (Last Man Standing)|Shark (Last Man Standing)
+ |Shark (Last Man Standing)|Shark (Last Man Standing)|Shark (Last Man Standing)|Rune pouch (Last Man Standing)
+}}
+|}
+[[File:Last Man Standing supply chest setup.png|thumb|250px|Players can arrange their inventory and equipment loadout at the [[supply chest]] near Lisa.]]
+The [[supply chest]] just west of Lisa allows players to arrange their inventory, equipment loadout, and [[spellbook]] to their personal preference.
+Players can choose between the [[Standard Spellbook]], [[Ancient Magicks]] and [[Lunar Spellbook]] in the supply chest, giving access to the [[Surge spell]]s and [[Entangle]], Ice and Blood [[Blitz spells|Blitz]] and [[Barrage spells]], and [[Vengeance]] and [[Cure Me]] respectively. The Lunar Spellbook cannot be activated for 1 Def Pure builds.
+Players are given a default set of items for the account type they selected. This includes [[Super restore (Last Man Standing)|super restore]], [[Super combat potion (Last Man Standing)|super combat potion]], [[Saradomin brew]], [[ranging potion]], and a unique [[Rune pouch (Last Man Standing)|rune pouch]] that gives access to the spells mentioned previously.
+A player's supplies are limited to 10 sharks, 3 Saradomin brews, 2 Sanfew serums, and 1 each of every other potion for their loadout, and slain opponents do not drop their supplies for the player to pick up. 
+
+To improve their chance of survival, players must loot [[Chest (Last Man Standing)|chests]] throughout the island with [[bloody key]]s and [[bloodier key]]s. Chests opened with bloody keys will roll for an item from two loot tables, one of which contains offensive gear, and the other defensive, while bloodier keys access an upgraded offensive loot table.
+
+[[File:Last Man Standing loot crate.png|thumb|280px|A loot crate that occasionally spawns in a broadcasted location.]]
+There will also be [[crate (Last Man Standing)|loot crates]] that may spawn throughout the map; the chat box will broadcast its location to all remaining players. On the Desert Island map, loot crates spawn in random locations. On Wild Varrock, loot crates will always spawn close to the safe zone. These loot crates can roll on the upgraded loot table.{{CiteTwitter|author=Mod Ash|url=https://twitter.com/JagexAsh/status/1356691744826548232|date=2 February 2021|archiveurl=https://reldo.runescape.wiki/i/97684|archivedate=30 March 2023}}
+
+==== Loot Tables ====
+Below are lists of equipment that can be obtained during the minigame for each account build.
+{{clear|left}}
+{{:Chest (Last Man Standing)/Loot table}}
+
+===Fog===
+[[File:Last Man Standing fog.png|thumb|The fog begins to settle in, damaging any player in its vicinity.]]
+After a minute, the game will broadcast that lethal fog will soon fill the island, and the safe zone that players must travel to, in order to avoid damage from the fog, which will be indicated by [[fog marker]]s (appearing as glowing orbs) and a yellow arrow.
+
+After 2 minutes and 30 seconds, greater fog will activate. Players less than 16 tiles into the fog will take 1-3 damage every other tick, ramping up over 6 ticks. Players 16 or more tiles into the fog will be subject to greater fog, which can deal up to 10 damage every other tick.
+
+Players who aren't in the safe zone after 10 minutes will take rapid damage, beginning at approximately 1 damage per tick, but steadily increasing to 10 damage per tick.
+
+==Money making==
+{{Mmgsection|Last Man Standing}}
+
+==Rewards==
+
+===Casual rewards===
+Playing a casual game yields no rewards. 
+
+===Competitive rewards===
+
+In competitive games, players are given a certain amount of points based on their performance in a game, provided they have killed at least one player:{{CiteNews|url=https://secure.runescape.com/m=news/remaining-getting-around-changes?oldschool=1|title=Remaining Getting Around Changes|newsdate=1 April 2026}}<!--{{CiteTwitter|author=Mod Ash|url=https://twitter.com/JagexAsh/status/1292926674762440707|date=10 August 2020|archiveurl=https://reldo.runescape.wiki/i/102028|archivedate=27 October 2020}}-->
+* 1st place - 6 points
+* 2nd place - 5 points
+* 3rd/4th place - 4 points
+* 5th-9th place - 3 points
+* 10th-19th place - 1 point
+
+* Bonus Points (do not stack with each other):
+** 3 kills - 2 point
+** 5 kills - 3 points
+
+'''Note:''' 
+
+These points can be exchanged for reward items at [[Justine]]'s reward shop, [[Justine's stuff for the Last Shopper Standing]]. Each point is worth up to {{coins|{{Max|{{GEP|Swift blade|1/350}}|{{GEP|Trouver parchment|1/30}}|{{GEP|Wilderness crabs teleport}}|{{GEP|Blighted entangle sack|70}}|{{GEP|Blighted teleport spell sack|50}}|{{GEP|Blighted vengeance sack|50}}|{{GEP|Blighted ancient ice sack|30}}|{{GEP|Adamant arrow|350}}|{{GEP|Bolt rack|200}}|{{GEP|Rune arrow|300/3}}|{{GEP|Dragonstone bolts (e)|20/3}}|{{GEP|Blighted karambwan|12}}|{{GEP|Blighted manta ray|15}}|{{GEP|Blighted anglerfish|15}}|{{GEP|Blighted super restore(4)|4}}|{{GEP|Climbing boots|20}}|{{GEP|Ring of wealth scroll|1/5}}|{{GEP|Magic shortbow scroll|1/5}}|{{GEP|Clue box|1/5}}|{{GEP|Crystal weapon seed|1/12}}|{{GEP|Granite clamp|1/25}}|{{GEP|Ornate maul handle|1/15}}|{{GEP|Steam staff upgrade kit|1/13}}|{{GEP|Lava staff upgrade kit|1/13}}|{{GEP|Dragon pickaxe upgrade kit|1/14}}|{{GEP|Ward upgrade kit|1/20}}|{{GEP|Green dark bow paint|1/25}}|{{GEP|Yellow dark bow paint|1/25}}|{{GEP|White dark bow paint|1/25}}|{{GEP|Blue dark bow paint|1/25}}|{{GEP|Volcanic whip mix|1/25}}|{{GEP|Frozen whip mix|1/25}}|{{GEP|Rune pouch note|1/75}}|{{GEP|Saradomin's tear|1/150}}|{{GEP|Target teleport scroll|1/250}}|{{GEP|Paddewwa teleport (tablet)|2}}|{{GEP|Senntisten teleport (tablet)|2}}|{{GEP|Annakarl teleport (tablet)|2}}|{{GEP|Carrallanger teleport (tablet)|2}}|{{GEP|Dareeyak teleport (tablet)|2}}|{{GEP|Ghorrock teleport (tablet)|2}}|{{GEP|Kharyrll teleport (tablet)|2}}|{{GEP|Lassar teleport (tablet)|2}}}} round 0}}. Tradeable rewards can only be purchased if the player has won at least 1 game.
+
+===High stakes rewards===
+For high stakes games, the sole survivor of the match will win 7,500,000 coins and the runner-up is awarded 2,500,000 coins, which is put into a [[reward chest (Last Man Standing)|chest]] near [[Justine]] where it may be claimed anytime by the player. For players in third to fifth place, they will have their next high stakes game free of charge.
+
+Since a minimum of 24 players are needed to enter the game, 12,000,000 coins are put into the match. 10,000,000 of that are redistributed to the first two players and three players get free access to their next game, removing 1,500,000 coins that are put into a single match, meaning that Last Man Standing acts as a money sink with a minimum of 500,000 coins leaving the game per high stakes match.
+
+==Ranking==
+Players have a rank that starts at 500, and can decrease, increase, or stay the same solely depending on their placement in each Competitive game.
+{| class="wikitable"
+|+Change in rank based on performance
+!Placement
+!Change in rank
+|-
+|1st to 9th place
+|Increase by ''10-placement''
+|-
+|10th to 16th place
+|No change
+|-
+|17th to 24th place
+|Decrease by ''placement-16''
+|}
+
+{| class="wikitable"
+|+Ranks
+!Title
+!Range
+|-
+|Novice
+|0–599
+|-
+|Veteran
+|600–749
+|-
+|Master
+|750–999
+|-
+|Legend
+|1000+
+|}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 17 June 2026
+|update = Bank Tags, Trouver System Rework & More!
+|change =
+* Replaced the rune crossbow and diamond bolts (e) in the Max/Med loadout with the dragon crossbow and opal dragon bolts (e).
+* If you have the "Automatically smash empty vials" setting disabled, you will now keep the vials in your inventory once a potion is fully consumed in Last Man Standing.
+* Adjusted the default preset for players who have never played Last Man Standing before to have 3 Saradomin brews, 2 Sanfew serums and 10 sharks.
+* Replaced the Berserker ring with the Berserker ring (i) in the starter kit for all builds.
+* Set the default spellbook to Ancient Magicks if the player is brand new to the Last Man Standing gear setup.
+* Zuriel's staff in Last Man Standing is now able to autocast Ancient Magicks spells as well.
+* Added the Oathplate helm into the "Max/Med defensive" loot pool.
+* Replaced the dragon dagger with dragon claws in the "Max/Med" starter kit.
+* If sharks are dropped on the floor because the player's inventory was full, the sharks received when refilling your inventory after a kill will stay on the floor only for 1 minute, as opposed to 10.
+}}
+{{Subject changes
+|date = 27 May 2026
+|update = Changes to Sailing & LMS Rewards Eligibility
+|change = Players must now win at least 1 game of Last Man Standing before they can purchase any tradeable items from Justine's Stuff for the Last Shopper Standing.
+}}
+{{Subject changes
+|date = 1 April 2026
+|update = Remaining Getting Around Changes
+|change = 
+* The timer before a game is forcefully ended has been increased from 16 minutes 15 seconds to 20 minutes.
+* [[Venom]] effect from the [[noxious halberd]] and [[burn]] effect from the [[eclipse moon armour]] are now cleared from your player character when you win a fight in Last Man Standing.
+* You can now hold up to 2 [[sanfew serum]]s in your Last Man Standing setup.
+* The points awarded have been rebalanced:
+** Placement points have been increased by 1 for the last 9 players standing.
+** Kill points have been increased by 1 for 3 kills and 5 kills.
+** The new max points a player can receive is now 9 points.
+}}
+{{Subject changes
+|date = 25 March 2026
+|update = Easter 2026 & PvP QoL Improvements
+|change =
+* LMS has had some gear adjustments to bring the gear more in line with the current meta.
+* The starter gear for the Max/Med build has been changed:
+** Ahrim's robetop and robeskirt replaced mystic robe top and robe bottoms
+** Karil's leathertop and Torag's platelegs replaced black d'hide body and rune platelegs
+** Staff of the dead replaced Ahrim's staff
+** Avernic treads (max) replaced climbing boots
+* The maximum number of Saradomin brews in a setup has been increased to three, up from one
+* The maximum number of sharks in a setup has been decreased to 10, down from 11
+* Max/Med build now has 85 Defence, up from 75
+* Zerker build now has 80 Attack, up from 75
+* You can no longer lose your skull by entering a Last Man Standing game lobby, logging out and hopping worlds while inside the lobby.
+}}
+{{Subject changes
+|date = 11 September 2024
+|update = Araxxor CAs, Poll 82 Updates & More!
+|change = 
+* The Defence level for Zerker builds has been increased from 45 to 50.
+* Equipment from the [[Moons of Peril]] have been added as possible loot.
+}}
+{{Subject changes
+|date = 21 August 2024
+|update = Miscellaneous Fixes
+|change = Fixed a previously introduced bug so [[Special attack]]s can now be used again in Last Man Standing on [[free-to-play]] [[world]]s.
+}}
+{{Subject changes
+|date = 7 August 2024
+|update = Poll 82 Changes
+|poll = Poll 82 - Minigame Changes
+|change = 
+* The fog mechanic will now begin ~4 minutes earlier in Last Man Standing.
+* The [[blood moon armour]], [[blue moon armour]], and [[eclipse moon armour]] sets have been added as potential drops within the 75 [[Defence]] Last Man Standing bracket.
+}}
+{{Subject changes
+|date = 5 June 2024
+|update = Pride 2024
+|change = The [[tome of fire]] now calculates damage correctly during games of Last Man Standing.
+}}
+{{Subject changes
+|date = 6 March 2024
+|update = Miscellaneous Quality of Life Changes
+|change = 
+* A new fog mechanic, greater fog, has been added to Last Man Standing:
+** Players less than 16 tiles into the fog will take 1-3 damage per [[tick]].
+** Players 16 tiles or more into the fog will take 10 damage every other tick.
+}}
+{{Subject changes
+|date = 15 November 2023
+|update = Leagues IV - Trailblazer Reloaded
+|change = The combat option on other players is now always left-click, regardless of the player's settings or combat level outside the minigame.
+}}
+{{Subject changes
+|date = 25 October 2023
+|update = Forestry: Part Two
+|change = An active [[Spellbook Swap]] is now cancelled at the beginning of Last Man Standing.
+}}
+{{Subject changes
+|date = 5 April 2023
+|update = Easter 2023
+|change = A bug was fixed where the [[Occult Necklace]] was not being dropped upon death for the Max/Med and Zerker modes in Last Man Standing.
+}}
+{{Subject changes
+|date = 29 March 2023
+|update = Bounty Hunter Rewards Beta & More
+|change = The [[Volatile nightmare staff]] was moved to the basic tier of reward chest and the [[Lightbearer]] and [[Voidwaker]] were added to the superior tier.
+}}
+{{Subject changes
+|date = 22 February 2023
+|update = 10th Birthday Event
+|change = [[Bind|Binding spell]] effects are now wiped more reliably at the end of a Last Man Standing session.
+}}
+{{Subject changes
+|date = 24 August 2022
+|update = Tombs of Amascut
+|change = * [[Protection prayers]] will once again reduce damage to 60% rather than 30% of the original value.
+* The [[tome of fire]] is now accessible so that players can access the buff for the Standard Spellbook.
+* The stats of the [[Black d'hide body (Last Man Standing)|black dragonhide body]] in Last Man Standing now match its stats in the main game.
+* The [[bow of Faerdhinen]] has been removed from loot crates and chests.
+* Pures are now unable to use Lunar Spells, as players with level 1 Defence cannot normally access them.
+* Restricted the use of Prayers that require a Defence level higher than the account build should permit.
+* Rune gloves have been changed to mithril ones for Pure builds.
+* Visible Special Attack bars have been added to the zaryte crossbow, dragon knives, and light ballista.
+}}
+{{Subject changes
+|date = 10 August 2022
+|update = LMS Game Modes: Pures & Zerks
+|change = * 2 new account build have been added to the minigame: Zerker and 1 Def pure.
+* The warmup countdown duration at the beginning of the game has been increased from 7 to 12 seconds.
+* Yellow notifications on the heads-up display should no longer overlap with the [[buff bar]] on official clients.
+* The buff bar will also no longer show the minigame's ammo after players have left the battle arena.
+* Drop item warnings and valuable loot notifications are now suppressed inside the minigame.
+* As an experiment, protection prayers are now more effective. Damage is now reduced to 30%, up from 60%.
+* The starting positions for players in the Wild Varrock map has been updated. The map now uses pairs of spawn points rather than clumps of six, making it more like the spawns on the Desert Island map.
+* Loot crates are now more likely to spawn closer to the final safe zone in the Wild Varrock map.
+* Loot chests and crates will now check what items you already have when deciding what to give you.
+* [[Imbued zamorak cape (Last Man Standing)|Imbued Zamorak]] and [[Imbued saradomin cape (Last Man Standing)|Imbued Saradomin capes]] were added to [[supply chest]] loadout options.
+}}
+{{Subject changes
+|date = 22 June 2022
+|update = Pride 2022, Pet Reclaim Changes & New Mobile Client!
+|change = The Minimap's HP orb now shows players' health as a proportion of 99, as that is the base HP level used in the minigame.
+}}
+{{Subject changes
+|date = 26 January 2022
+|update = Leagues III Changes
+|change = Players with a [[total level]] of at least 1,500 may now participate in Competitive and High Stakes modes, even if they lack 30 [[Quest points]].
+}}
+{{Subject changes
+|date = 19 January 2022
+|update = Leagues III - Shattered Relics Launch
+|change = To combat botting, participating in Competitive and High Stakes modes now requires players to have at least a [[total level]] of 750 and 30 [[Quest points]].
+}}
+{{Subject changes
+|date = 17 November 2021
+|update = Duel Arena Changes
+|change = A bug where poison effects were cleared upon passing the barrier for entering the minigame have been fixed.
+}}
+{{Subject changes
+|date = 13 October 2021
+|update = Group Ironman Changes & Feedback
+|change = The fake XP drops in Last Man Standing now show normal XP quantities for Group Iron players, even though Group Iron players usually get reduced XP for PvP.
+}}
+{{Subject changes
+|date = 22 September 2021
+|update = Wilderness & Equipment Rebalance Changes
+|change = Last Man Standing now grants kill credit more reliably for players standing on the outskirts of the Wild Varrock map.
+}}
+{{Subject changes
+|date = 3 June 2021
+|update = Theatre of Blood: New Modes
+|change = Purchasing rewards from the Last Man Standing store now requires 48 hours of playtime as a member.
+}}
+{{Subject changes
+|date = 5 May 2021
+|update = Games Room Tables and Fishing Skill Boss Improvements
+|change = *In Last Man Standing, ancient spells are no longer greyed out for players who have not completed [[Desert Treasure I]].
+*The spawn locations for the Wild Varrock Last Man Standing map have been spread out.
+}}
+{{Subject changes
+|date = 17 February 2021
+|update = 8th Birthday Event and LMS Changes
+|change = *Added a second map to the map pool, Wild Varrock.
+*Free-to-play worlds will no longer have the option to play Competitive LMS.
+*The default Last Man Standing map has been renamed "Deserted Island".
+*The High Stakes Reward Chest was inadvertently left out when the minigame moved to Ferox Enclave. The chest has now been added for you to claim your GP winnings. 
+*Numerous textual fixes for Deserted Island.
+*Added a new loot crate model and animation.
+*Loot chests will no longer visually open unless you have a key, but their functionality remains the same.
+*Added a three-strikes system to reduce abusive behaviour.
+}}
+{{Subject changes
+|date = 13 January 2021
+|update = God Wars Instancing and Soul Wars Improvements
+|change = Players with no display name are now barred from Last Man Standing until they set one.
+}}
+{{Subject changes
+|date = 14 October 2020
+|update = Volcanic Mine and Ava's Devices Changes
+|change = The win counter now goes up to 32,767.
+}}
+{{Subject changes
+|date = 12 August 2020
+|update = Darker Graceful and Other Changes
+|change = The 'damaged by fog' hitsplats in Last Man Standing now show the correct healthbar.
+}}
+{{Subject changes
+|date = 6 August 2020
+|update = PVP Changes
+|change = *If a player logs out mid-combat, their opponent will be awarded the kill and all related benefits
+*Players must now kill at least one player before being awarded any points.
+*Each point will now be worth an average of 15,000 to 20,000 GP when exchanged for items in Justine's shop.
+*A typo has been fixed in Last Man Standing.
+}}
+{{Subject changes
+|date = 16 July 2020
+|update = Ferox Enclave
+|change = The minigame has been moved from the [[Giants' Plateau]] to [[Ferox Enclave]].
+}}
+{{Subject changes
+|date = 2 April 2020
+|update = Easter Event (2 April 2020)
+|change = You will no longer be stuck with the wrong [[spellbook]] if you leave the Last Man Standing waiting enclosure before the battle starts.
+}}
+{{Subject changes
+|date = 19 March 2020
+|update = Last Man Standing Changes
+|change = *Competitive Mode entry fee has been removed.
+*Players who show no signs of valid progression during a game will become attackable by other players while in combat with another player.
+*Bloody and bloodier keys now have a chance to give [[mithril seeds]].
+}}
+{{Subject changes
+|date = 13 February 2020
+|update = Nightmare Feedback and the Zalcano Loot Table
+|change = *Competitive Mode entry fee has been changed back to 10,000 coins.
+*High Stakes entry fee has been increased from 100,000 coins to 500,000 coins.
+*Ironman accounts can no longer participate in High Stakes.
+}}
+{{Subject changes
+|date = 27 January 2020
+|update = Poll 69, BH Rewards, and Welcome Screen
+|change = High Stakes entry fee has been increased from 50,000 to 100,000 coins.
+}}
+{{Subject changes
+|date = 26 September 2019
+|update = The Fremennik Exiles
+|change = [[Wild dog (Last Man Standing)|Wild dog]]s no longer spawn in the minigame.
+}}
+{{Subject changes
+|date = 19 September 2019
+|update = Small Changes and Bugfixes
+|poll = Last Man Standing: More Rewards
+|change = The [[Wilderness crabs teleport]] has been added to the rewards shop.
+}}
+{{Subject changes
+|date = 12 September 2019
+|update = POH Board and PvP Balancing
+|change = *Crates of loot now spawn in LMS on F2P worlds as they do on members' worlds.
+*The US Last Man Standing world has been moved from world 492 to 469 so that non-members can use it.
+}}
+{{Subject changes
+|date = 5 September 2019
+|update = PvP Balancing, LMS, and Elf Graphics
+|change = *The smoke puff animation now has a matching sound when loot crates are opened.
+*The messages at the end of a game have been reordered.
+*The LMS reward shop menu's click-zones have been expanded to include the pictures as well as the text.
+*The description on the LMS coffer has been corrected.
+*NPCs in LMS can now be targeted by members-only Ancient spells on F2P.
+*Players may no longer go up vertical ladders in LMS if they have recently been in combat; this restriction previously applied at some points during a game, but now applies throughout it. The restriction does not stop players climbing down the LMS ladders and does not apply to the diagonal ladders of watchtowers either, since the upper level of those is visible from the ground.
+*XP drops no longer overlap with the HUD.
+*The number of LMS-enabled worlds has been adjusted.
+}}
+{{Subject changes
+|date = 2 September 2019
+|type = Hotfix
+|change = Free-to-play competitive games now require a total level of 150 to participate, unless the player is a member.{{CiteTwitter|author=Old School RuneScape|url=https://twitter.com/OldSchoolRS/status/1168462646280167424|date=2 September 2019|archiveurl=https://reldo.runescape.wiki/i/109569|archivedate=30 May 2020|quote=Hotfix: Following feedback we have put in a 150 total level requirement for LMS competitive games on F2P worlds to combat bots. If a player is a member and using the F2P LMS worlds to play competitive games, they do not need the 150 total requirement}}
+}}
+{{Subject changes
+|date = 29 August 2019
+|type = Hotfix
+|change = Boosted stats can no longer be taken outside of the minigame.{{CiteTwitter|author=Old School RuneScape|url=https://twitter.com/OldSchoolRS/status/1167037455578673152|date=29 August 2019|archiveurl=https://reldo.runescape.wiki/i/27963839|archivedate=11 April 2026|quote=Hotfix: We have released a hotfix to prevent players from taking boosted LMS stats outside of the minigame.}}
+}}
+{{Subject changes
+|date = 29 August 2019
+|update = Last Man Standing (2019)
+|poll = Last Man Standing Rewards Poll Blog
+|change = *Players are now given a default preset of items that are provided upon arriving rather than just a [[Spear (Last Man Standing)|spear]].
+*[[Defence]] levels for the duration of the game have been increased from 70 to 75.
+*[[Prayer points]] are now unlimited instead of being drained to 10 at the start.
+*[[Run energy]] is now unlimited.
+*A map of the island has been added to the [[world map]].
+*Players' stats, run energy, special attack energy and supplies are now all replenished upon killing an opponent.
+*[[Vending shrine]]s and the items obtained from it have been removed.
+*The loot table has been split into offensive and defensive tables, with bloodier keys giving an upgraded loot table containing [[Ancient Warriors' equipment|Ancient Warriors' weapons]].
+*Points are now awarded for competitive games, used as the currency for the reward shop.
+}}
+{{Subject changes
+|date = 13 June 2019
+|update = PvP Improvements and W45 Changes
+|change = Lisa now waits 60 seconds instead of 30 before a game begins in order for other players to join in more easily.
+}}
+{{Subject changes
+|date = 6 June 2019
+|update = PvP Changes and Deadman Beta
+|poll = State of PvP Poll
+|change = * Casual games of Last Man Standing now begin after 30 seconds of a minimum number of 4 players being in the lobby, making games between friends easier to start. If the lobby reaches 24 players, the game begins immediately.
+* Competitive and high stakes games of Last Man Standing now begin with 24 players, reduced from 48.
+}}
+{{Subject changes
+|date = 8 September 2016
+|update = The Wintertodt
+|change = * Players will now receive a [[bloody key]] if their opponent logs out.
+* [[Lisa]] will now call out the number of players needed to start a competitive game.
+* The spawn locations for loot crates have now been randomised.
+* The number of players required to start a game has been reduced from 60 to 48.
+* Prayer potions have been increased in price and rune packs have been lowered in price.
+* The stepping stones to the island have been replaced by a path.
+}}
+{{Subject changes footer}}
+
+==Trivia==
+[[File:Last_Man_Standing_artwork.png|thumb|300px|A piece of artwork of the minigame.]]
+*The rework of the minigame on 29 August 2019 was initially developed on Mod Roq's personal time, and was preceded by two [[Beta|betas]] to test the new changes.
+
+==References==
+{{Reflist}}
+
+{{Last Man Standing}}
+{{Ferox Enclave}}
+{{Activities}}
+{{Free-to-play PvP}}
+[[Category:Free-to-play minigames]]

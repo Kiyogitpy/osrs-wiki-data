@@ -1,0 +1,59 @@
+{{Otheruses|the item|the item used to create nature offerings|ritual mulch|the village|Molch}}
+{{Infobox Item
+|version1 = One ingredient
+|version2 = Two ingredients
+|version3 = Three ingredients
+|name1 = Mulch
+|name2 = Mulch
+|name3 = Packed mulch
+|image1 = [[File:Mulch (one ingredient).png]]
+|image2 = [[File:Mulch (two ingredients).png]]
+|image3 = [[File:Packed mulch.png]]
+|release1 = [[28 June]] [[2023]]
+|release2 = [[25 October]] [[2023]]
+|release3 = [[25 October]] [[2023]]
+|update1 = Forestry: The Way of the Forester - Part One
+|update2 = Forestry: Part Two
+|update3 = Forestry: Part Two
+|members = No
+|quest = No
+|tradeable = No
+|bankable = No
+|equipable = No
+|stackable = No
+|noteable = No
+|options = Check, History, Destroy
+|destroy = '''Active event:''' - This mulch contains: [ingredient 1], [ingredient 2], [ingredient 3].<br/>'''Inactive event:''' - ''You discard your left over mulch.''
+|examine = A nutritional mulch made of different natural ingredients.
+|value = 0
+|alchable = No
+|weight = 0.350
+|id1 = 28183, 28648
+|id2 = 28649
+|id3 = 28650
+}}
+{{Synced switch
+|version1 = [[File:Mulch (one ingredient) detail.png|left|130px]]
+|version2 = [[File:Mulch (two ingredients) detail.png|left|130px]]
+|version3 = [[File:Packed mulch detail.png|left|130px]]
+}}
+'''Mulch''' is an item used during the [[Struggling sapling (Forestry event)|Struggling sapling]] [[Forestry#Forestry events|Forestry event]], where players must create the right combination of resource piles to feed the [[struggling sapling]]. These resource piles include [[droppings]], [[green leaves]], [[rotting leaves]], [[splintered bark]], and [[wild mushrooms]].
+
+Players can use the mulch's "check" option to see which ingredients are currently used in it. In addition, the "History" option shows players an interface of the [[struggling sapling]]'s health, as well as the best and most recent combination of mulch discovered during the event. Note that this interface is identical to the "Inspect" option on the struggling sapling.
+
+==Transcript==
+{{Hastranscript|item}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 25 October 2023
+|update = Forestry: Part Two
+|change = New variants of mulch have been added to allow players to distinguish how many ingredients they have at a glance.
+}}
+{{Subject changes footer}}
+
+==Trivia==
+* There are 35 possible combinations that players can assemble by using the formula,  <math>\left({n + k - 1 \atop k}\right)</math>. With n being the number of resource piles and k being the number of repeatable slots, <math>\left({5 + 3 - 1 \atop 3}\right) = 35</math>. 
+
+{{Forestry}}

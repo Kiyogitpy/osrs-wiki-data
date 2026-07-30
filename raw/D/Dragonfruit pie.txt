@@ -1,0 +1,70 @@
+{{Infobox Item
+|version1 = Full
+|version2 = Half
+|name1 = Dragonfruit pie
+|name2 = Half a dragonfruit pie
+|image1 = [[File:Dragonfruit pie.png]]
+|image2 = [[File:Half a dragonfruit pie.png]]
+|release = [[10 January]] [[2019]]
+|update = The Kebos Lowlands
+|members = Yes
+|quest = No
+|tradeable = Yes
+|equipable = No
+|stackable = No
+|noteable = Yes
+|edible = Yes
+|options = Eat, Drop
+|examine1 = Mmm dragonfruit pie.
+|examine2 = Mmm half a dragonfruit pie.
+|value1 = 70
+|value2 = 35
+|weight1 = 0.450
+|weight2 = 0.225
+|exchange1 = Yes
+|exchange2 = No
+|id1 = 22795
+|id2 = 22792
+}}
+{{Synced switch
+|version1 = [[File:Dragonfruit pie detail.png|left|130px]]
+|version2 = [[File:Half a dragonfruit pie detail.png|left|130px]]
+}}
+'''Dragonfruit pie''' is a type of [[pie]] that restores 20 [[Hitpoints]] in total, 2 bites each healing for 10. It also [[Temporary skill boost|temporarily boosts]] [[Fletching]] by 4, the second highest boost available, and the highest reliable boost. A pie dish will remain after both bites are consumed. 
+
+It can be created by baking a [[uncooked dragonfruit pie]] on a [[cooking range]], requiring level 73 [[Cooking]] and granting 220 experience when successful. When cooking there is a chance to fail, resulting in [[burnt pie]]. The [[burn rate]] decreases as the player's [[Cooking]] level increases. Dragonfruit pies never stop burning altogether even at level 99, unless the player is wearing a [[Cooking cape]] or using the [[Hosidius Kitchen|Hosidius kitchen]]. Alternatively, casting the [[Bake Pie]] spell from the [[lunar spellbook]] will always create a pie without burning it.
+
+==Creation==
+{{Recipe
+|skill1 = Cooking
+|skill1lvl = 73
+|skill1boostable = Yes
+|skill1exp = 220
+|members = Yes
+|ticks = 1
+|ticksnote = The ticks increase to 4 when using the Make-X functionality.
+|facilities = Cooking range
+|mat1 = Uncooked dragonfruit pie
+|output1 = Dragonfruit pie
+}}
+
+{{Instructions
+|step1 = Use [[pastry dough]] on a [[pie dish]] to make a [[pie shell]]
+|step2 = Use a [[dragonfruit]] on the pie shell to make an [[uncooked dragonfruit pie]]
+|step3 = Cook the uncooked dragonfruit pie on a [[range]] to finish a dragonfruit pie
+}}
+
+===Cooking chance===
+{{Skilling success chart|label=Dragonfruit pie cooking chance|showbefore=no
+|label1=Range|low1=8|high1=250|req1=73|color1=saddlebrown|image1=Dragonfruit pie.png
+|label2=Hosidius +5%|low2=20|high2=262|req2=73|color2=red|image2=Dragonfruit pie.png
+|label3=Hosidius +10%|low3=33|high3=275|req3=79|color3=blue|image3=Dragonfruit pie.png
+}}
+
+==Trivia==
+* It is the only consumable item that [[Temporary skill boost|boosts]] [[Fletching]] consistently.
+
+
+{{Pies}}
+[[Category:Temporary skill boost]]
+[[Category:Fletching boosting items]]

@@ -1,0 +1,84 @@
+{{Infobox Item
+|version1 = Unwatered
+|version2 = Watered
+|name1 = Ironwood seedling
+|name2 = Ironwood seedling (w)
+|image1 = [[File:Ironwood seedling.png]]
+|image2 = [[File:Ironwood seedling (w).png]]
+|release = [[19 November]] [[2025]]
+|update = Sailing is OUT TODAY!
+|members = Yes
+|quest = No
+|tradeable = No
+|equipable = No
+|stackable = No
+|noteable = No
+|options = Drop
+|examine1 = An ironwood tree seed has been sown in this plant pot.
+|examine2 = An ironwood tree seed has been sown and watered in this plant pot.
+|value = 1
+|weight = 0.907
+|id1 = 31492
+|id2 = 31498
+}}
+{{Synced switch
+|version1 = [[File:Ironwood seedling detail.png|130px|left]]
+|version2 = [[File:Ironwood seedling (w) detail.png|130px|left]]
+}}
+An '''ironwood seedling''' is created by sowing an [[ironwood seed]] in a [[filled plant pot]] with a [[gardening trowel]]. Once watered, it will grow into an [[ironwood sapling]]. An ironwood sapling requires level 80 Farming to plant in a [[hardwood tree patch]].
+
+==Farming info==
+{{Farming page|Ironwood tree (Farming)}}
+
+==Creation==
+===Planting===
+{{Recipe
+|skill1 = Farming
+|skill1lvl = 80
+|skill1boostable = Yes
+|skill1exp = 0
+|members = Yes
+|ticks = 0
+|tools = Gardening trowel
+|mat1 = Filled plant pot
+|mat2 = Ironwood seed
+|output1 = Ironwood seedling
+|output1cost = No
+|output1subtxt = Planting
+}}
+
+===Watering===
+{{Recipe
+|skill1 = Farming
+|skill1lvl = 80
+|skill1boostable = Yes
+|skill1exp = 0
+|members = Yes
+|ticks = 0
+|tools = Watering can
+|mat1 = Ironwood seedling
+|mat1cost = No
+|output1 = Ironwood seedling
+|output1pic = Ironwood seedling (w)
+|output1cost = No
+|output1subtxt = Watering
+}}
+
+==Products==
+===Planted===
+{{Uses material list|Ironwood seedling}}
+
+===Watered===
+{{Uses material list|Ironwood seedling (w)}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 21 January 2026
+|update = Holy Moleys and the Hooded Slayer Helm are Here!
+|change = Casting the [[Humidify]] spell now waters this seedling.
+}}
+{{Subject changes footer}}
+
+{{Seedling}}
+{{Sailing resources}}

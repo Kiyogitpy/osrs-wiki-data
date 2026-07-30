@@ -1,0 +1,49 @@
+{{External|rs}}
+{{Redirect3|Fishcake|For the raw version, see [[Raw fishcake]]}}
+{{Infobox Item
+|name = Cooked fishcake
+|image = [[File:Cooked fishcake.png]]
+|release = [[15 March]] [[2006]]
+|update = Hundredth Quest - Recipe for Disaster!
+|members = Yes
+|quest = [[Recipe for Disaster]]
+|tradeable = No
+|equipable = No
+|stackable = No
+|noteable = No
+|edible = Yes
+|options = Eat, Drop
+|examine = Mmmm, reminds me of the seaside.
+|value = 100
+|weight = 0.907
+|id = 7530
+}}
+[[File:Cooked fishcake detail.png|100px|left]]
+'''Cooked fishcakes''' are a type of [[food]] that can be obtained by cooking a [[raw fishcake]] on a [[fire]] or [[cooking range]], requiring level 31 [[Cooking]] and granting 100 experience when successful. Players may burn the fishcake while cooking one, resulting in [[burnt fishcake]]; the [[burn rate]] while cooking these will decrease as players reach higher Cooking levels. It will stop burning entirely at [[Cooking]] level 62 on both ranges and fires.
+
+The cooked fishcake heals 11 [[hitpoints]] when eaten, and is needed to complete the [[Pirate Pete]] subquest of [[Recipe for Disaster]]. It is made with [[breadcrumbs]], [[ground cod]], [[ground kelp]], and [[ground crab meat]], creating a [[raw fishcake]] that is then cooked.
+
+==Creation==
+{{Recipe
+|skill1 = Cooking
+|skill1lvl = 31
+|skill1boostable = Yes
+|skill1exp = 100
+|members = Yes
+|ticks = 4
+|ticksnote = Make-X is 0t, 3t, then 4t
+|facilities = Cooking range
+|mat1 = Raw fishcake
+|mat1cost = No
+|output1 = Cooked fishcake
+|output1cost = No
+}}
+
+===Cooking chance===
+{{Skilling success chart|label=Cooked fishcake cooking chance
+|label1=Fire or Range|low1=57|high1=377|req1=31|color1=gray|image1=Cooked fishcake.png
+|label2=Hosidius +5%|low2=69|high2=389|req2=31|color2=red|image2=Cooked fishcake.png
+|label3=Hosidius +10%|low3=82|high3=402|req3=79|color3=blue|image3=Cooked fishcake.png
+}}
+
+{{Freeing Pirate Pete}}

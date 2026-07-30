@@ -1,0 +1,106 @@
+{{External|rs=Wizard Blizzard|rsc=Wizard blizzard}}
+{{Infobox Item
+|name = Wizard blizzard
+|image = [[File:Wizard blizzard.png]]
+|release = [[12 December]] [[2002]]
+|update = Agility skill online
+|members = Yes
+|quest = No
+|tradeable = Yes
+|equipable = No
+|stackable = No
+|noteable = Yes
+|options = Drink, Drop
+|examine = This looks like a strange mix.
+|value = 30
+|weight = 0.500
+|exchange = Yes
+|id = 2054
+}}
+[[File:Wizard blizzard detail.png|left|120px]]
+'''Wizard blizzard''' is a drink that can be made at level 18 [[Cooking]], granting 110 Cooking [[experience]]. When consumed, the wizard blizzard heals 5 [[hitpoints]] and boosts [[Strength]] by 6% + 1 levels, but reduces [[Attack]] by 2% - 3 levels.
+
+The ingredients for wizard blizzard are: two bottles of [[vodka]], one bottle of [[gin]], one [[orange]], one [[lime]], and one [[lemon]]. To make the wizard blizzard, put all of the ingredients into a [[cocktail shaker]], next pour the contents of the cocktail shaker into a [[cocktail glass]]. Finally, add [[pineapple chunks]] and [[lime slices]].
+
+==Effects==
+===Strength boost===
+Temporarily increases [[Strength]] by <math>\lfloor StrengthLevel \times \frac{6}{100} \rfloor + 1</math>
+{| class="wikitable" style="text-align:center"
+!{{SCP|Strength}} Level!!Boost!!{{SCP|Strength}} Level!!Boost
+|-
+|'''1-16'''||1||'''50-66'''||4
+|-
+|'''17-33'''||2||'''67-83'''||5
+|-
+|'''34-49'''||3||'''84-99'''||6
+|}
+
+===Attack drain===
+Temporarily reduces [[Attack]] by <math>\lfloor AttackLevel \times \frac{2}{100} \rfloor + 3</math>
+{| class="wikitable" style="text-align:center"
+!{{SCP|Attack}} Level!!Boost
+|-
+|'''1-49'''||-3
+|-
+|'''50-99'''||-4
+|}
+
+==Creation==
+{{Recipe
+|skill1 = Cooking
+|skill1lvl = 18
+|skill1boostable = Yes
+|skill1exp = 80
+|members = Yes
+|ticks = 1
+|mat1 = Mixed blizzard
+|mat1cost = No
+|mat2 = Pineapple chunks
+|mat3 = Lime slices
+|mat4 = Cocktail glass
+|output1 = Wizard blizzard
+}}
+
+==Item sources==
+{{Drop sources|Wizard blizzard}}
+
+===Spawns===
+{{ItemSpawnTableHead}}
+{{ItemSpawnLine|name=Wizard blizzard|location=[[Sangvesti]] - central house|members=Yes|mapID=-1|y=7830
+|2601,7829|leagueRegion=Morytania}}
+{{ItemSpawnTableBottom}}
+
+===Shop locations===
+{{Store locations list|Wizard blizzard}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 7 August 2006
+|update = Gnome Cuisine
+|change = The item was graphically updated with the rework of the [[Gnome Restaurant]].
+}}
+{{Subject changes footer}}
+
+===Gallery (historical)===
+{|style="text-align: center" cellpadding="15"
+|[[File:Wizard blizzard detail (beta).png|center|300x150px]]
+|[[File:Wizard blizzard detail (historical).png|center|300x150px]]
+|[[File:Wizard blizzard detail.png|center|300x150px]]
+|-
+|[[File:Wizard blizzard (beta).png|center]]
+|[[File:Wizard blizzard (historical).png|center]]
+|[[File:Wizard blizzard.png|center]]
+|-
+|RuneScape 2<br/>Beta
+|29 March 2004 –<br/>7 August 2006
+|7 August 2006 –<br/>present
+|}
+
+==Trivia==
+*Even though the final garnish is a lime slice, the item appears to be garnished with a lemon slice.
+
+{{Gnome cooking}}
+{{Alcoholic beverages}}
+[[Category:Temporary skill boost]]
+[[Category:Strength boosting items]]

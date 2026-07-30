@@ -1,0 +1,129 @@
+{{otheruses|the sailing island locations|the other buildable bank|Fossil Island bank}}
+{{Infobox Scenery
+|defver = 2
+|version1 = Regular, unbuilt
+|version2 = Regular, built
+|version3 = Sangvesti, unbuilt
+|version4 = Sangvesti, built
+|name1 = Bank chest space
+|name2 = Bank chest
+|name3 = Bank chest space
+|name4 = Bank chest
+|image1 = [[File:Bank chest space.png|280px]]
+|image2 = [[File:Bank chest (amenity).png|280px]]
+|image3 = [[File:Bank chest space (Sangvesti).png|280px]]
+|image4 = [[File:Bank chest (amenity, Sangvesti).png|280px]]
+|release1 = [[19 November]] [[2025]]
+|release2 = [[19 November]] [[2025]]
+|release3 = [[30 June]] [[2026]]
+|release4 = [[30 June]] [[2026]]
+|update1 = Sailing is OUT TODAY!
+|update2 = Sailing is OUT TODAY!
+|update3 = The Blood Moon Rises - Out Today!
+|update4 = The Blood Moon Rises - Out Today!
+|members = Yes
+|quest = No
+|location1 = Various
+|location2 = Various
+|location3 = [[Sangvesti]]
+|location4 = [[Sangvesti]]
+|options1 = Build, Inspect
+|options2 = Bank, Collect
+|options3 = Build, Inspect
+|options4 = Bank, Collect
+|examine1 = I could build something here!
+|examine2 = Use for quick access to your bank.
+|examine3 = I could build something here!
+|examine4 = Use for quick access to your bank.
+|map = No
+|id1 = 58662
+|id2 = 58663
+|id3 = 62186
+|id4 = 62187
+}}
+A '''bank chest''' is an [[island amenity]] that allows quick access to a player's [[bank]] account. They can be built with {{SCP|Construction|70 Construction}} by interacting with the [[bank chest space]]s on [[The Onyx Crest]], [[Charred Island]], [[Sunbleak Island]], [[Buccaneers' Haven]], [[Deepfin Mine]] beneath [[Deepfin Point]], and in [[Sangvesti]] on [[Vampyrium]]. As this amenity requires a saw, a [[Crystal saw]] may be used as early as {{SCP|Construction|67 Construction}}. Less reliably, a crystal saw may be combined with [[Spicy stew]] to build this amenity at {{SCP|Construction|62 Construction}}.
+
+==Locations==
+{| class="wikitable lighttable"
+|+
+!Location
+!Additional Requirements
+!Map
+|-
+|[[The Onyx Crest]]
+|{{SCP|Sailing|47 Sailing}}
+|{{Map|mtype=pin|type=maplink|x=2984|y=2268}}
+|-
+|[[Charred Island]]
+|{{SCP|Sailing|60 Sailing}}
+|{{Map|mtype=pin|type=maplink|x=2655|y=2387}}
+|-
+|[[Deepfin Mine]] (x2)
+|{{SCP|Sailing|67 Sailing}}
+|{{Map|mtype=pin|type=maplink|mapID=-1
+|2011:9186
+|2092:9197
+}}
+|-
+|[[Sunbleak Island]]
+|{{SCP|Sailing|72 Sailing}}
+|{{Map|mtype=pin|type=maplink|x=2194|y=2314}}
+|-
+|[[Buccaneers' Haven]]
+|{{SCP|Sailing|76 Sailing}}
+|{{Map|mtype=pin|type=maplink|x=2096|y=3687}}
+|-
+|[[Vampyrium]]
+|{{SCP|Quest}} [[The Blood Moon Rises]]
+|{{Map|mtype=pin|type=maplink|x=2576|y=7833|mapID=-1}}
+|}
+
+==Creation==
+Obtaining all materials without trading (i.e., as an [[ironman]]) requires the following skills to obtain [[cupronickel bar]]s:
+* {{SCP|Sailing|67 Sailing}} to access [[Deepfin Point]] for [[nickel rocks]]
+* {{SCP|Mining|74 Mining}} to mine [[nickel rocks]]
+* {{SCP|Smithing|74 Smithing}} to smelt [[cupronickel bar]]s
+
+There are several ways to obtain the [[ironwood logs]] to turn into [[ironwood plank]]s, each with different skill requirements:
+* Chop an [[ironwood tree]], requiring {{SCP|Woodcutting|80 Woodcutting}}.  Access an ironwood tree by one of the following:
+** Travel to [[Sunbleak Island]], requiring {{SCP|Sailing|72 Sailing}} and {{SCP|Construction|59 Construction}} for an [[adamant helm]].
+** Obtain an [[ironwood seed]] and plant it in a [[hardwood patch]] with {{SCP|Farming|80 Farming}}.
+* Collect and sort [[martial salvage]], requiring {{SCP|Sailing|73 Sailing}} and {{SCP|Construction|59 Construction}} for an [[adamant helm]].
+
+{{Recipe
+|skill1 = Construction
+|skill1lvl = 70
+|skill1boostable = Yes
+|skill1exp = 1787
+|members = Yes
+|tools = Saw, Hammer
+|facilities = Bank chest space
+|mat1 = Magic stone
+|mat1quantity = 1
+|mat2 = Cupronickel bar
+|mat2quantity = 2
+|mat3 = Adamantite bar
+|mat3quantity = 2
+|mat4 = Ironwood plank
+|mat4quantity = 4
+|output1 = Bank chest (amenity)
+|output1txt = Bank chest
+|output1pic = Bank icon
+}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 19 November 2025
+|update = Sailing is OUT TODAY!
+|change = The content was released.
+}}
+{{Subject changes
+|date = 5 November 2025
+|update = Sailing Technical Pre-Release
+|prerelease = yes
+|change = The object was added to the game, but was inaccessible.
+}}
+{{Subject changes footer}}
+
+{{Island amenities}}

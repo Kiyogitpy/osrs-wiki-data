@@ -1,0 +1,72 @@
+{{External|rs}}
+{{Redirect|Wooden doors|the entrance to the Shade Catacombs|Wooden doors (Shade Catacombs)}}
+{{Infobox Construction
+|name = Oak door
+|image = [[File:Oak door built.png|250px]]
+|icon = [[File:Oak door icon.png]]
+|furniturename = Door
+|release = [[31 May]] [[2006]]
+|update = PLAYER-OWNED HOUSES!
+|level = 74
+|experience = 600
+|room = [[Dungeon (Construction)|Dungeon]], [[Treasure Room]]
+|hotspot = [[Door space]]
+|flatpack = No
+|examine = A sturdy oak door.
+|id = 13344, 13345
+|itemid = 8122
+}}
+The '''oak door''' can be built in the [[Door space]] of the [[Dungeon (Construction)|Dungeon]] and [[Treasure room]] in a [[player-owned house]]. It requires 74 [[Construction]] to build and gives 600 [[experience]] when built. The player must have a [[hammer]] and a [[saw]] in their inventory to build it.
+
+They are the weakest of the three tiers of dungeon doors. As with all dungeon doors, they can be either forced open or have the lock picked to be opened. The success rate of these actions are determined by the player's [[Strength]] and [[Thieving]] levels.
+
+Oak doors are often used as an alternative method of training Construction since you can have a [[Butler]] deliver 20 oak planks around the time the player finishes building both of them. This method is around 350,000–360,000 experience per hour. With the [[demon butler]] delivering 25 oak planks and being able to build two doors in the time the demon butler returns experience rates of 550,000 experience per hour can be reached.
+
+==Creation==
+{{Recipe
+|skill1 = Construction
+|skill1lvl = 74
+|skill1boostable = Yes
+|skill1exp = 600
+|members = Yes
+|ticks = 5
+|tools = Saw, Hammer
+|mat1 = Oak plank
+|mat1quantity = 10
+|output1 = Oak door
+|output1pic = Oak door icon
+|output1cost = 0
+}}
+
+==Skill info==
+{{Thieving info
+|version1 = Pick-lock
+|version2 = Force
+|level = 1
+|skill1name2 = Strength
+|xp = 10
+|tool1 = Lockpick
+|tool2 = None
+}}
+
+===Success chance - pick-lock===
+{{DropLogProject|jagex=yes|success=yes}}
+
+The chance of successfully picking the door's lock depends on your Thieving level, and if you are carrying a [[lockpick]].
+{{Skilling success chart
+|label1=Picking the lock|req1=1|low1=10|high1=250|image1=Marble door icon.png
+|label2=With lockpick|req2=1|low2=60|high2=250|image2=Lockpick.png
+}}
+
+===Success chance - forcing===
+{{DropLogProject|jagex=yes|success=yes}}
+
+The chance of successfully forcing open the door depends on your Strength level.
+{{Skilling success chart|xlabel=Strength level|ylabel=Success chance
+|label1=Forcing the door|low1=10|high1=250|image1=Strength.png
+}}
+
+{{See also|Calculator:Thieving/Dungeon door success}}
+
+{{Dungeon (Construction)}}
+{{Treasure room}}

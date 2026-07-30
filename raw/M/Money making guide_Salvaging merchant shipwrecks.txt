@@ -1,0 +1,122 @@
+{{Mmgtable
+|Define variables = 
+{{#vardefine:repairkit|(10/424)}}
+{{#vardefine:runespear|(10/424)*(1/65)*(8/15)}}
+{{#vardefine:shieldhalf|(10/424)*(1/65)*(4/15)}}
+{{#vardefine:dragonspear|(10/424)*(1/65)*(3/15)}}
+{{#vardefine:facilitybottle|(1/300)}}
+{{#vardefine:alch|{{#expr:{{#var:facilitybottle}}+{{#var:repairkit}}+{{#var:runespear}}+{{#var:shieldhalf}}+{{#var:dragonspear}}}}}}
+|Activity = Salvaging [[Merchant shipwreck]]s
+|Image = [[File:Merchant shipwreck.png|300px]]
+|Skill = 
+* {{SCP|Sailing|87}}
+* {{SCP|Construction|66}}
+* {{SCP|Magic|55}}
+|Item =
+* [[Sloop]] with 2 [[Rune salvaging hook]]s
+* [[Salvaging station (facility)]]
+|Quest =
+* {{SCP|Quest}} [[Pandemonium]]
+|Intensity = Low
+|Other =
+* {{SCP|Sailing|86}} and {{SCP|Construction|78}} for the [[dragon salvaging hook]]
+* [[Eternal brazier]] or [[Adamant helm]] to access the shipwrecks in [[Winter's Edge]] or the [[Southern Expanse]], respectively
+* {{SCP|Crafting|81}} for the [[Gem sack]]
+* [[Seed box]] and [[Herb sack]] for saving inventory space on valuable seeds and herbs
+|Experience1 = Sailing
+|Experience1num = (200*(1/3)+200*0.4*(2/3))+95 <!--Find + Sort xp, If 2/3 of salvages are done by crew on salvaging hooks for 40% experience-->
+|Experience2 = Magic
+|Experience2num = {{#var:alch}}*65
+|isperkill = y
+|kph = 280
+|kph name = Salvage per hour
+|Input1 = High Level Alchemy
+|Input1value = {{GEP|Fire rune|5}}+{{GEP|Nature rune}}
+|Input1num = {{#var:alch}}
+|Output1 = Dragon cannon barrel
+|Output1num = {{#expr:1*(1/20000)}}
+|Output2 = Dragon nails
+|Output2num = {{#expr:2*(1/2000)}}
+|Output3 = Fish offcuts
+|Output3num = {{#expr:5.5*(30/424)}}
+|Output4 = Ironwood repair kit
+|Output4num = {{#var:repairkit}}
+|Output4value = {{HA|Ironwood repair kit}}
+|Output5 = Rune cannonball
+|Output5num = {{#expr:3.5*(3/424)}}
+|Output6 = Dragon cannonball
+|Output6num = {{#expr:3.5*(1/424)}}
+|Output7= Toadflax seed
+|Output7num = {{#expr:(10/424)*(216/1090)}}
+|Output8 = Kwuarm seed
+|Output8num = {{#expr:(10/424)*(69/1090)}}
+|Output9 = Snapdragon seed
+|Output9num = {{#expr:(10/424)*(46/1090)}}
+|Output10 = Cadantine seed
+|Output10num = {{#expr:(10/424)*(32/1090)}}
+|Output11= Snape grass seed
+|Output11num = {{#expr:(10/424)*3*(20/1090)}}
+|Output12= Torstol seed
+|Output12num = {{#expr:(10/424)*(9/1090)}}
+|Output13= Grimy avantoe
+|Output13num = {{#expr:(10/424)*(5/16)}}
+|Output14= Grimy ranarr weed
+|Output14num = {{#expr:(10/424)*(4/16)}}
+|Output15= Grimy snapdragon
+|Output15num = {{#expr:(10/424)*(4/16)}}
+|Output16= Grimy torstol
+|Output16num = {{#expr:(10/424)*(3/16)}}
+|Output17= Grimy kwuarm
+|Output17num = {{#expr:(10/424)*(5/16)}}
+|Output18= Grimy dwarf weed
+|Output18num = {{#expr:(10/424)*(4/16)}}
+|Output19= Grimy cadantine
+|Output19num = {{#expr:(10/424)*(4/16)}}
+|Output20= Grimy lantadyme
+|Output20num = {{#expr:(10/424)*(3/16)}}
+|Output21 = Coins
+|Output21num = {{#expr:3000*(20/424)}}
+|Output21value = 1
+|Output22 = Platinum token
+|Output22num = {{#expr:3*(20/424)}}
+|Output22value = 1000
+|Output23= Uncut opal
+|Output23num = {{#expr:1*(30/424)}}
+|Output24= Uncut jade
+|Output24num = {{#expr:1*(30/424)}}
+|Output25= Uncut red topaz
+|Output25num = {{#expr:1*(30/424)}}
+|Output26= Uncut sapphire
+|Output26num = {{#expr:(10/424)*(32/65)}}
+|Output27= Uncut emerald
+|Output27num = {{#expr:(10/424)*(16/65)}}
+|Output28= Uncut ruby
+|Output28num = {{#expr:(10/424)*(8/65)}}
+|Output29= Uncut diamond
+|Output29num = {{#expr:(10/424)*(2/65)}}
+|Output30= Rune spear
+|Output30num = {{#var:runespear}}
+|Output30value = {{HA|Rune spear}}
+|Output31= Shield left half
+|Output31num = {{#var:shieldhalf}}
+|Output31value = {{HA|Shield left half}}
+|Output32= Dragon spear
+|Output32num = {{#var:dragonspear}}
+|Output32value = {{HA|Dragon spear}}
+|Output33 = Facility bottle (empty)
+|Output33num = {{#var:facilitybottle}}
+|Output33value = {{HA|Facility bottle (empty)}}
+|Location = [[The ocean]]
+|Category = Skilling
+|SkillCategory = Sailing
+|Members = Yes
+|Details = 
+[[Merchant shipwreck]]s are located in [[Dusk's Maw]], [[Winter's Edge]], and the [[Southern Expanse]]. Salvage and profit assume minimal banking; wearing a [[ring of wealth]]; casting [[High Level Alchemy]] on [[Ironwood repair kit]]s, [[rune spear]]s, [[shield left half|shield left halves]], [[dragon spear]]s, and [[facility bottle]]s; storing all herbs in a [[herb sack]], uncut gems  in a [[gem sack]], and the 6 most valuable seeds in a [[seed box]]; and sorting salvage on your boat with the [[Salvaging station (facility)|salvaging station boat facility]].
+
+Experience rates assume you hook 1/3 of the salvage yourself. Salvage and experience per hour can be increased by using tick-manipulation, using higher tier salvaging hooks, and using the [[crystal extractor]] when available.
+
+<!--Alchables per salvage {{#var:alch}}-->
+
+}}
+{{Money making}}
+[[Category:MMG/Skilling]]

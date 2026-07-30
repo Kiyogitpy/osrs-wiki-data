@@ -1,0 +1,112 @@
+{{External|rs}}
+{{HasTask|Dwarves}}
+{{Infobox Monster
+|version1 = 1
+|version2 = 2
+|name = Guard
+|image1 = [[File:Guard (dwarf).png|180px]]
+|image2 = [[File:Guard (dwarf, 2).png|180px]]
+|release = [[31 May]] [[2005]]
+|update = Keldagrim - The Dwarven City
+|members = No
+|combat = 10
+|size = 1
+|examine = A dwarven guard.
+|xpbonus = 0
+|max hit = 2
+|aggressive = No
+|poisonous = No
+|attack style = [[Stab]]
+|attack speed = 4
+|respawn = 100
+|slayxp = 16
+|cat = Dwarves
+|assignedby = turael,spria
+|hitpoints = 16
+|att = 8
+|str = 6
+|def = 9
+|mage = 1
+|range = 1
+|attbns = 5
+|strbns = 7
+|amagic = 0
+|mbns = 0
+|arange = 0
+|rngbns = 0
+|dstab = 3
+|dslash = 4
+|dcrush = 4
+|dmagic = 2
+|dlight = 3
+|dstandard = 3
+|dheavy = 3
+|poisonresistance = 0
+|venomresistance = 0
+|immunecannon = Yes
+|immunethrall = Yes
+|id1 = 5185,5186,5188,5189
+|id2 = 5187
+}}
+{{Synced switch
+|version1 = [[File:Guard (dwarf) chathead.png|left]]
+|version2 = [[File:Guard (dwarf, 2) chathead.png|left]]
+}}
+[[Dwarf|Dwarven]] '''guards''' are found at the main entrance of the [[Dwarven Mine]], south of the [[Ice Mountain]], along with dwarves and [[Black Guard]]s. They are also found guarding and engaging in combat with nearby [[goblin]]s if they get too close to the [[Coal Trucks]] area.
+==Locations==
+{{LocTableHead}}
+{{LocLine
+|name = Guard (dwarf)
+|location = [[Dwarven Mine]] Entrance (Ice Mountain)
+|levels = 10
+|members = No
+|mapID = 0
+|plane = 0
+|x:3015,y:3459|x:3018,y:3456|x:3027,y:3457
+|mtype = pin
+|leagueRegion = asgarnia
+}}
+{{LocLine
+|name = Guard (dwarf)
+|location = South of [[Coal Trucks]]
+|levels = 10
+|members = Yes
+|mapID = 0
+|plane = 0
+|x:2560,y:3456|x:2572,y:3456|x:2554,y:3472|x:2554,y:3476
+|mtype = pin
+|leagueRegion = kandarin
+}}
+{{LocTableBottom}}
+
+==Drops==
+===100%===
+{{DropsTableHead}}
+{{DropsLine|name=Bones|quantity=1|rarity=Always}}
+{{DropsTableBottom}}
+
+==Dialogue==
+{{hastranscript|NPC}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 20 February 2006
+|update = Updates, updates and more updates...
+|change = *The NPC was graphically updated with the rework of the Dwarven Mine.
+*The NPC was renamed from "Dwarf" to "Guard".
+*The NPC's examine was changed from "''A Dwarf guard.''" to "''A dwarven guard.''"
+}}
+{{Subject changes footer}}
+
+===Gallery (historical)===
+{|style="text-align: center" cellpadding="15"
+|[[File:Guard (dwarf) (historical).png|center|300x150px]]
+|[[File:Guard (dwarf).png|center|300x150px]]
+|-
+|29 March 2004 –<br/>20 February 2006
+|20 February 2006 –<br/>present
+|}
+
+{{Dwarven Mine}}
+[[Category:Dwarves]]

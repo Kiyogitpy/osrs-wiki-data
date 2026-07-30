@@ -1,0 +1,111 @@
+{{Mmgtable
+|Activity = Killing [[mithril dragon]]s
+|Image = [[File:Fighting mithril dragons.png|300px]]
+|Skill =
+* {{SCP|Hitpoints|80+}} recommended
+* {{SCP|Attack|80+}}, {{SCP|Strength}}, {{SCP|Defence}} recommended for [[Melee]]
+* {{SCP|Ranged|80+}} recommended for [[Ranged]]
+* {{SCP|Magic|75+}} recommended for [[Magic]]
+* {{SCP|Prayer|43+}} (70+ recommended, especially for Melee)
+|Item =
+* High-level [[weaponry]] and decent [[armour]]
+* [[Anti-dragon shield]] or [[Dragonfire shield]]
+* [[Games necklace]]
+* [[Divine ranging potion|Divine ranging]]/[[Divine magic potion|Magic]]/[[Divine super combat potion]]
+* 1-2 ([[Extended antifire|Extended]]) [[Antifire]]s
+* 4-5 [[Prayer potion]]s
+* A [[Saradomin brew]] and [[Super restore]] (optional)
+* An emergency [[teleport]] (optional)
+* Rest [[monkfish]] or better
+|Quest = None
+|Other =
+* Started [[Barbarian Training#Barbarian Firemaking|Barbarian Firemaking]]
+* {{SCP|Slayer|55}} for [[Broad bolts]] recommended if using [[Ranged]] (optional)
+* {{SCP|Construction|45}} (optional for [[Player-owned house|player-made]] [[chapel]] to restore [[Prayer]])
+* Completed [[Barbarian Training#Barbarian Smithing|Barbarian Smithing]] and [[Tai Bwo Wannai Trio]] to use [[Zamorakian hasta]] in [[Melee]] (optional)
+|Experience1 = Combat
+|Experience1num = {{#expr:250*1.075*4}}
+|Experience2 = Hitpoints
+|Experience2num = {{#expr:250*1.075*4/3}}
+|isperkill = y
+|kph = 45
+|Input1 = Prayer potion(4)
+|Input1num = 15
+|Input1isph = y
+|Input2 = Extended antifire(4)
+|Input2num = 1.25
+|Input2isph = y
+|Input3 = Shark
+|Input3num = 100
+|Input3isph = y
+|Input4 = Games necklace(8)
+|Input4num = 1
+|Input4isph = y
+|Output1 = Mithril bar
+|Output1num = 3
+|Output2 = Dragon bones
+|Output2num = 1
+|Output3 = Draconic visage
+|Output3num = {{#expr:1*(1/10000)}}
+|Output4 = Dragon full helm
+|Output4num = {{#expr:(1*(1/8192))}}
+|Output5 = Runite bolts
+|Output5num = {{#expr:15.5*(6/128)}}
+|Output6 = Rune battleaxe
+|Output6num = {{#expr:1*(1/16)+1*(1/32)}}
+|Output7 = Rune mace
+|Output7num = {{#expr:1*(3/128)}}
+|Output8 = Blood rune
+|Output8num = {{#expr:27*(19/128)}}
+|Output9 = Rune dart(p)
+|Output9num = {{#expr:14*(7/128)}}
+|Output10 = Rune knife
+|Output10num = {{#expr:8*(3/128)}}
+|Output11 = Rune spear
+|Output11num = {{#expr:1*(1/64)}}
+|Output12 = Soul rune
+|Output12num = {{#expr:10*(5/128)}}
+|Output13 = Rune arrow
+|Output13num = {{#expr:8*(3/128)}}
+|Output14 = Rune javelin
+|Output14num = {{#expr:8*(14/128)}}
+|Output15 = Runite bar
+|Output15num = {{#expr:2*(3/128)}}
+|Output16 = Dragon javelin tips
+|Output16num = {{#expr:15*(7/128)}}
+|Output17 = Shark
+|Output17num = {{#expr:(6*(1/64))+(1*(6/128))+(1*(1/32))}}
+|Output18 = Rune full helm
+|Output18num = {{#expr:1*(1/128)}}
+|Output19 = Coins
+|Output19num = {{#expr:600*(17/128)}}
+|Output19value = 1
+|Output20 = Rare drop table
+|Output20num = {{#expr:1*(1/128)}}
+|Output20value = {{RDTValue}}
+|Output21 = Gem drop table
+|Output21num = {{#expr:1*(4/128)}}
+|Output21value = {{GDTValue}}
+|Output22 = Prayer mix(2)
+|Output22num = {{#expr:1*(1/64)}}
+|Output23 = Superattack mix(2)
+|Output23num = {{#expr:1*(1/64)}}
+|Output24 = Super def. mix(2)
+|Output24num = {{#expr:1*(1/64)}}
+|Output25 = Super str. mix(2)
+|Output25num = {{#expr:1*(1/64)}}
+|Location = [[Ancient Cavern]]
+|Category = Combat/High
+|Members = Yes
+|Intensity = Moderate
+|Details =
+'''The profit rate assumes 45 kills per hour, which is obtainable with an osmumten's fang and piety. Your actual profit may be higher or lower depending on your speed.'''
+
+As with [[brutal green dragon]]s, [[mithril dragon]]s may also be found in the [[Ancient Cavern]] accessible after players have started [[Barbarian Training#Barbarian Firemaking|Barbarian Firemaking]] training. They have 100% drops of [[dragon bones]] and 3 [[mithril bar]]s, thus making them worth over {{NoCoins|{{GEP|Dragon bones}}+{{GEP|Mithril bar|3}}}} coins per kill. Players should use the correct [[protection Prayer]] corresponding to their weakness. For example, a player wearing [[Verac's armour]], which is [[Melee armour]], should use [[Protect from Magic]]. Additionally, players using [[Ranged]] or [[Magic]] from afar should have [[Protect from Missiles]] on.
+
+Depending on setup, skills and inventory space, players can expect around four dragons' worth of loot a trip before using an [[Amulet of glory]] to teleport to [[Edgeville]] for banking, going to [[Edgeville Monastery]] to restore [[Prayer points]], and heading back to Ancient Cavern via the [[games necklace]]. Alternatively, if players have at least 45 [[Construction]], they can construct an [[oak altar]] in their [[chapel]] and use [[Teleport to House]] tablets instead to restore Prayer before going back.
+
+With [[Karil the Tainted's equipment|Karil's armour]], [[Protect from Melee]] and an [[Osmumten's fang]], assuming you don't pickup mithril bars, you can stay for around fifteen kills per trip, or eighteen when having [[Mithril dragons]] as your slayer assignment.
+}}
+{{Money making}}
+[[Category:MMG/Combat]]

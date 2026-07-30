@@ -1,0 +1,63 @@
+{{External|rs}}
+{{Infobox Item
+|defver = 2
+|version1 = 1 dose
+|version2 = 2 dose
+|bucketname1 = (1)
+|bucketname2 = (2)
+|name1 = Relicym's mix(1)
+|name2 = Relicym's mix(2)
+|image1 = [[File:Relicym's mix(1).png]]
+|image2 = [[File:Relicym's mix(2).png]]
+|release = [[3 July]] [[2007]]
+|update = Barbarian Training
+|members = Yes
+|quest = No
+|tradeable = Yes
+|equipable = No
+|stackable = No
+|noteable = Yes
+|options = Drink, Empty, Drop
+|examine1 = One dose of fishy Relicym's balm.
+|examine2 = Two doses of fishy Relicym's balm.
+|value1 = 75
+|value2 = 150
+|weight1 = 0.045
+|weight2 = 0.075
+|exchange = Yes
+|id1 = 11439
+|id2 = 11437
+}}
+{{Synced switch
+|version1 = [[File:Relicym's mix(1) detail.png|left|130px]]
+|version2 = [[File:Relicym's mix(2) detail.png|left|130px|class=pageimage]]
+}}
+'''Relicym's mix''' is a [[barbarian potion]] that cures [[disease]] and heals 3 [[Hitpoints]]. It is made by adding [[roe]] or [[caviar]] to a [[Relicym's balm(2)]], requiring level 9 [[Herblore]] and giving 14 [[experience]]. Adding caviar '''will not''' increase the amount of health restored. This mix can only be created after completing the [[Herblore]] part of the [[Barbarian Training]] [[miniquest]] with [[Otto Godblessed]].
+
+Drinking a sip of the potion gives the message ''"You drink the lumpy potion"''. If the player drinks all doses or empties the potion, it will become a regular empty [[vial]]. 
+
+==Creation==
+{{Recipe
+|skill1 = Herblore
+|skill1lvl = 9
+|skill1boostable = Yes
+|skill1exp = 14
+|notes = {{SCP|Quest}} Learn [[Barbarian_Training#Barbarian_Herblore| Barbarian Herblore]]
+|members = Yes
+|ticks = 1
+|mat1 = Relicym's balm(2)
+|mat2 = Roe
+|output1 = Relicym's mix(2)
+}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 15 April 2016
+|update = Bank Placeholder Feedback Changes
+|change = Half full potions could now be turned into bank placeholders.
+}}
+{{Subject changes footer}}
+
+{{potions}}
+[[Category:Items storable in the potion storage]]

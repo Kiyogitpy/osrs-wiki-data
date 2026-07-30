@@ -1,0 +1,57 @@
+{{External|rs}}
+{{Infobox NPC
+|version1 = Miscellania
+|version2 = Etceteria
+|name = Greengrocer
+|image1 = [[File:Greengrocer.png|120px]]
+|image2 = [[File:Etceteria Greengrocer.png|120px]]
+|release = [[29 November]] [[2004]]
+|update = Throne Of Miscellania
+|members = Yes
+|race = [[Human]]
+|location1 = [[Miscellania]] Market
+|location2 = [[Etceteria]] Market
+|shop1 = [[Greengrocer of Miscellania]]
+|shop2 = [[Island Greengrocer]]
+|gender = Male
+|options1 = Talk-to, Trade
+|options2 = Talk-to, Trade, Check-Approval
+|examine = At least he eats his greens.
+|map1 = {{Map|name=Greengrocer|x=2516|y=3865|r=4|mtype=square}}
+|map2 = {{Map|name=Greengrocer|x=2600|y=3875|r=3|mtype=square}}
+|id1 = 3689
+|id2 = 776
+|leagueRegion = Fremennik
+}}
+{{Synced switch
+|version1 = [[File:Greengrocer (Miscellania) chathead.png|left]]
+|version2 = [[File:Greengrocer (Etceteria) chathead.png|left]]
+}}
+'''Greengrocers''' are men that run [[vegetable shops]] and own [[vegetable stalls]] on [[Miscellania]] and [[Etceteria]]. One can be found in each of the island's markets.
+
+Greengrocers sell items such as [[garlic]], [[potato]]es, [[tomato]]es, and [[cabbage]]s. Their market stalls can also be stolen from at level 2 [[Thieving]]. As with all stall owners, if stolen from, they will not trade with the players for approximately 15 minutes. If spoken to, they will call for the nearby level 1 guards to attack. Stealing from this stall will also decrease your popularity with the citizens of the islands, which in turn makes the [[Managing Miscellania|kingdom management options]] less effective.
+
+==Stock==
+Both greengrocers have the same stock.
+{{StoreTableHead|sellmultiplier=1200|buymultiplier=950|delta=20|bucket=No}}
+{{StoreLine|name=Cabbage|stock=10|restock=100}}
+{{StoreLine|name=Potato|stock=10|restock=100}}
+{{StoreLine|name=Onion|stock=10|restock=100}}
+{{StoreLine|name=Tomato|stock=10|restock=100}}
+{{StoreLine|name=Garlic|stock=2|restock=400}}
+{{StoreTableBottom}}
+
+==Dialogue==
+{{Hastranscript|npc}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 27 October 2016
+|update = Deadman Changes & QOL
+|change = The "Check-Approval" option was added to the Etceteria Greengrocer, allowing players to view their approval rating amongst subjects.
+}}
+{{Subject changes footer}}
+
+{{Miscellania}}
+{{Etceteria}}

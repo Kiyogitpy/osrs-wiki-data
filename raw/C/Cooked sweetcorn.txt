@@ -1,0 +1,65 @@
+{{External|rs}}
+{{Infobox Item
+|name = Cooked sweetcorn
+|image = [[File:Cooked sweetcorn.png]]
+|release = [[11 July]] [[2005]]
+|update = Farming
+|members = Yes
+|quest = No
+|tradeable = Yes
+|equipable = No
+|stackable = No
+|noteable = Yes
+|edible = Yes
+|options = Eat, Drop
+|examine = Delicious cooked sweetcorn.
+|value = 9
+|weight = 0.028
+|respawn = 100
+|exchange = Yes
+|id = 5988
+}}[[File:Cooked sweetcorn detail.png|left|120px]]
+'''Cooked sweetcorn''' is a type of [[food]] that can be obtained by cooking [[sweetcorn]] on a [[fire]] or [[cooking range]], requiring level 28 [[Cooking]] and granting 104 experience when successful. Players may burn the sweetcorn while cooking one, resulting in [[burnt sweetcorn]]; the [[burn rate]] while cooking these will decrease as players reach higher Cooking levels. It will stop burning entirely at [[Cooking]] level 53 on both ranges and fires. When eaten it heals 1+10% of total hitpoints, rounded down.
+
+Cooked sweetcorn may also be put in a [[bowl]] (giving a [[Sweetcorn (bowl)|bowl of sweetcorn]]), and then mixed with a cooked [[tuna]], with a [[knife]] in your inventory at level 67 [[Cooking]], to make [[tuna and corn]]. This mixture heals 13 hitpoints when eaten, but may also be added to a baked [[potato with butter]] at level 68 Cooking. This makes a [[tuna potato]], which heals 22 hitpoints.
+==Creation==
+{{Recipe
+|skill1 = Cooking
+|skill1lvl = 28
+|skill1boostable = Yes
+|skill1exp = 104
+|members = Yes
+|ticks = 1
+|ticksnote = Make-X is 1, then 3, then 4 ticks
+|facilities = Cooking range
+|mat1 = Sweetcorn
+|output1 = Cooked sweetcorn
+}}
+
+===Cooking chance===
+{{Skilling success chart|label=Sweetcorn cooking chance
+|label1=Fire or Range|low1=78|high1=412|req1=28|color1=gray|image1=Cooked sweetcorn.png
+|label2=Hosidius +5%|low2=90|high2=424|req2=28|color2=red|image2=Cooked sweetcorn.png
+|label3=Hosidius +10%|low3=103|high3=437|req3=79|color3=blue|image3=Cooked sweetcorn.png
+}}
+
+==Products==
+{{Uses material list|Cooked sweetcorn}}
+
+==Item sources==
+===Spawns===
+{{ItemSpawnTableHead}}
+{{ItemSpawnLine|name=Cooked sweetcorn|location=[[Kastori]] ({{FloorNumber|uk=1}}){{Refn|name=telegrab|This spawn requires [[telekinetic grab]] to obtain.}}|members=Yes|1356,3040|plane=1|leagueRegion = Varlamore}}
+{{ItemSpawnTableBottom}}
+{{reflist|name=telegrab}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 16 May 2006
+|update = Game engine upgraded!
+|change = The item was renamed from "Sweetcorn" to "Cooked sweetcorn".
+}}
+{{Subject changes footer}}
+
+[[Category:Food]]

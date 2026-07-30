@@ -1,0 +1,102 @@
+{{External|rs}}
+{{Infobox Construction
+|name = Tool store 2
+|image = [[File:Tool store 2 built.png|200px]]
+|icon = [[File:Tool store 2 icon.png]]
+|furniturename = Tools
+|release = [[31 May]] [[2006]]
+|update = PLAYER-OWNED HOUSES!
+|level = 25
+|experience = 120
+|room = [[Workshop]]
+|hotspot = [[Tool space]]
+|flatpack = No
+|examine = Bucket, spade, tinderbox and knife.
+|id = 6787
+|itemid = 8385
+|leagueRegion = General
+}}
+The '''tool store 2''' can be built in the [[tool space]] of the [[workshop]] in a [[player-owned house]]. It requires 25 [[Construction]] to upgrade the [[tool store 1]] and gives 120 [[experience]] when built. The player must have a [[hammer]] and a [[saw]] in their inventory to build it.
+
+Players can withdraw unlimited amounts of [[bucket]]s, [[knife|knives]], [[spade]]s, and [[tinderbox]]es from the tool store. While the store requires its previous tier to be upgraded, it does not replace the preexisting tier as there are five separate slots for tool stores in the workshop, one for each tier.
+
+==Creation==
+===Upgrade===
+{{Recipe
+|skill1 = Construction
+|skill1lvl = 25
+|skill1boostable = Yes
+|skill1exp = 120
+|members = Yes
+|ticks = 5
+|tools = Saw, Hammer
+|mat1 = Tool store 1
+|mat1pic = Tool store 1 icon
+|mat1cost = 0
+|mat2 = Oak plank
+|mat2quantity = 2
+|output1 = Tool store 2
+|output1pic = Tool store 2 icon
+|output1cost = 0
+|output1subtxt = Upgrade
+}}
+
+===Total===
+''The experience shown is the total amount accumulated from the base furniture to this built furniture.''
+{{Recipe
+|skill1 = Construction
+|skill1lvl = 25
+|skill1boostable = Yes
+|skill1exp = 240
+|members = Yes
+|ticks = 5
+|tools = Saw, Hammer
+|mat1 = Oak plank
+|mat1quantity = 4
+|output1 = Tool store 2
+|output1pic = Tool store 2 icon
+|output1cost = 0
+|output1subtxt = Total
+}}
+
+==Products==
+{{Uses material list|Tool store 2}}
+
+==Tools==
+{{DropsTableHead|leagueRegion=General}}
+{{DropsLineSkill|name=Bucket|quantity=1|rarity=Always|skill=Construction|level=25}}
+{{DropsLineSkill|name=Knife|quantity=1|rarity=Always|skill=Construction|level=25}}
+{{DropsLineSkill|name=Spade|quantity=1|rarity=Always|skill=Construction|level=25}}
+{{DropsLineSkill|name=Tinderbox|quantity=1|rarity=Always|skill=Construction|level=25}}
+{{DropsTableBottom}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes 
+|date = 11 October 2018
+|update = Spellbook Rework, Wise Old Man and, Increased Zoom
+|change = The skill guide icon was graphically updated.
+}}
+{{Subject changes
+|date = 10 March 2016
+|update = Custom Nightmare Zone Rumbles
+|change = It is no longer possible to take a tool from a PoH workshop tool store if there is already one in your inventory.
+}}
+{{Subject changes footer}}
+
+===Gallery (historical)===
+{|style="text-align: center" cellpadding="15"
+|[[File:Tool store 2 icon (v1) detail.png|center|300x150px]]
+|[[File:Tool store 2 icon detail.png|center|300x150px]]
+|-
+|[[File:Tool store 2 icon v1.png|center]]
+|[[File:Tool store 2 icon.png|center]]
+|-
+|31 May 2006 –<br/>12 October 2018
+|12 October 2018 –<br/>present
+|}
+
+==Trivia==
+*The appearance of the [[bucket]] on the model for this furniture is more akin to the [[Bucket#Gallery_(historical)|appearance]] buckets had prior to the release of [[Update:In Aid of the Myreque|In Aid of the Myreque]].
+[[File:Bucket detail (historical, v1).png|thumb|left|100px|The previous appearance of the bucket]]
+{{Workshop}}

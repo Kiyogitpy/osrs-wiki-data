@@ -1,0 +1,70 @@
+{{otheruses|the blacksmith in [[Civitas illa Fortis]]|the blacksmith in [[Cam Torum]]|Blacksmith (Cam Torum)|the blacksmith in [[Tal Teklan]]|Blacksmith (Tal Teklan)}}
+{{Infobox NPC
+|name = Blacksmith
+|image = [[File:Blacksmith.png|120px]]
+|release = [[20 March]] [[2024]]
+|update = Varlamore: Part One
+|members = Yes
+|location = [[Civitas illa Fortis]]
+|shop = [[Fortis Blacksmith]]
+|options = Talk-to, Trade, Repair
+|examine = Provides weapons and armour to the forces of Varlamore.
+|map = {{Map|name=Blacksmith|1658,3140|mtype=pin}}
+|id = 13332
+|leagueRegion = Varlamore
+}}
+[[File:Blacksmith chathead.png|left]]
+The '''blacksmith''' of [[Civitas illa Fortis]] is the official blacksmith for the Royal Family of Varlamore, and smiths the suits of armour worn by the [[Knight of Varlamore|knights]] of the kingdom.
+
+She also runs the [[Fortis Blacksmith]] shop, and can [[Degradation|repair]] damaged equipment.
+
+==Stock==
+{{StoreTableHead|sellmultiplier=1000|buymultiplier=600|delta=20|bucket=No}}
+{{StoreLine|name=Bronze platebody|stock=5|restock=100}}
+{{StoreLine|name=Iron platebody|stock=4|restock=200}}
+{{StoreLine|name=Steel platebody|stock=4|restock=400}}
+{{StoreLine|name=Mithril platebody|stock=3|restock=3000}}
+{{StoreLine|name=Adamant platebody|stock=2|restock=12000}}
+{{StoreLine|name=Bronze platelegs|stock=5|restock=100}}
+{{StoreLine|name=Iron platelegs|stock=4|restock=200}}
+{{StoreLine|name=Steel platelegs|stock=4|restock=400}}
+{{StoreLine|name=Mithril platelegs|stock=3|restock=3000}}
+{{StoreLine|name=Adamant platelegs|stock=2|restock=12000}}
+{{StoreLine|name=Bronze plateskirt|stock=5|restock=100}}
+{{StoreLine|name=Iron plateskirt|stock=4|restock=200}}
+{{StoreLine|name=Steel plateskirt|stock=4|restock=400}}
+{{StoreLine|name=Mithril plateskirt|stock=3|restock=3000}}
+{{StoreLine|name=Adamant plateskirt|stock=2|restock=12000}}
+{{StoreLine|name=Bronze longsword|stock=5|restock=100}}
+{{StoreLine|name=Iron longsword|stock=4|restock=200}}
+{{StoreLine|name=Steel longsword|stock=4|restock=400}}
+{{StoreLine|name=Mithril longsword|stock=3|restock=3000}}
+{{StoreLine|name=Adamant longsword|stock=2|restock=12000}}
+{{StoreLine|name=Bronze scimitar|stock=5|restock=100}}
+{{StoreLine|name=Iron scimitar|stock=4|restock=200}}
+{{StoreLine|name=Steel scimitar|stock=4|restock=400}}
+{{StoreLine|name=Mithril scimitar|stock=3|restock=3000}}
+{{StoreLine|name=Adamant scimitar|stock=2|restock=12000}}
+{{StoreLine|name=Bronze spear|stock=5|restock=100}}
+{{StoreLine|name=Iron spear|stock=4|restock=200}}
+{{StoreLine|name=Steel spear|stock=4|restock=400}}
+{{StoreLine|name=Mithril spear|stock=3|restock=3000}}
+{{StoreLine|name=Adamant spear|stock=2|restock=12000}}
+{{StoreTableBottom}}
+
+===Demonic Pacts League===
+The following items are only available from this store on a [[Demonic Pacts League]] world.
+{{StoreTableHead|sellmultiplier=1000|buymultiplier=600|delta=20|namenotes=Demonic Pacts League|hidecaption=y|hiderestock=y|bucket=no}}
+{{StoreLine|name=Bronze dagger|stock=5|restock=0}}
+{{StoreLine|name=Iron dagger|stock=3|restock=0}}
+{{StoreLine|name=Steel dagger|stock=2|restock=0}}
+{{StoreLine|name=Bronze halberd|stock=5|restock=0}}
+{{StoreLine|name=Iron halberd|stock=3|restock=0}}
+{{StoreLine|name=Steel halberd|stock=2|restock=0}}
+{{StoreTableBottom}}
+
+==Dialogue==
+{{hastranscript|npc}}
+
+{{Civitas illa Fortis}}
+{{Repair}}

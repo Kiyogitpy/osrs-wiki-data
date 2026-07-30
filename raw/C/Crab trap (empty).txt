@@ -1,0 +1,81 @@
+{{Infobox Scenery
+|name = Crab trap (empty)
+|image = [[File:Crab trap (empty).png|250px]]
+|release = [[19 November]] [[2025]]
+|update = Sailing is OUT TODAY!
+|members = Yes
+|location = Varies
+|options = Bait
+|examine = It needs some bait adding to it.
+|map = No
+|id = 58905
+|leagueRegion = No
+}}
+A '''crab trap (empty)''' is built over a [[Hole (Crab trapping)|hole]] with level 10 [[Construction]] and is used for [[Crab trapping]]. It can be filled with [[fish offcuts]] or [[fine fish offcuts]] to create a [[crab trap (baited)]].
+
+==Creation==
+{{Recipe
+|skill1 = Construction
+|skill1lvl = 10
+|skill1boostable = Yes
+|skill1exp = 30
+|members = Yes
+|ticks = 4
+|tools = Saw, Hammer
+|facilities = Hole (Crab trapping)
+|mat1 = Bucket
+|mat1quantity = 1
+|mat2 = Plank
+|mat2quantity = 1
+|mat3 = Bronze nails
+|mat3quantity = 2
+|output1 = Crab trap (empty)
+|output1pic = Burnt crab meat <!-- replace with more fitting icon if it is available -->
+|output1cost = 0
+}}
+
+==Locations==
+{{ObjectTableHead}}
+{{ObjectLocLine
+|name = Hole
+|location = [[The Pandemonium]]
+|members = Yes
+|mapID = 0
+|plane = 0
+|3033,2978|3035,2975|3037,2974|3036,2972|3037,2970
+|mtype = pin
+|leagueRegion = N/A
+}}
+{{ObjectLocLine
+|name = Hole
+|location = [[The Great Conch]] (north)
+|members = Yes
+|mapID = 0
+|plane = 0
+|3213,2516|3210,2514|3212,2512|3214,2512|3216,2514
+|mtype = pin
+|leagueRegion = N/A
+}}
+{{ObjectLocLine
+|name = Hole
+|location = [[The Great Conch]] (east)
+|members = Yes
+|mapID = 0
+|plane = 0
+|3251,2435|3253,2433|3253,2431|3250,2432|3250,2430
+|mtype = pin
+|leagueRegion = N/A
+}}
+{{ObjectLocLine
+|name = Hole
+|location = [[The Crown Jewel]]
+|members = Yes
+|mapID = 0
+|plane = 0
+|1759,2666|1757,2665|1756,2663|1757,2661|1759,2660
+|mtype = pin
+|leagueRegion = N/A
+}}
+{{ObjectTableBottom}}
+
+{{Crab trapping}}

@@ -1,0 +1,120 @@
+{{External|rs|rsc|dw=Mithril Bar}}
+{{Infobox Item
+|name = Mithril bar
+|image = [[File:Mithril bar.png]]
+|release = [[4 January]] [[2001]]
+|update = Runescape beta is now online!
+|members = No
+|quest = No
+|tradeable = Yes
+|equipable = No
+|stackable = No
+|noteable = Yes
+|options = Drop
+|examine = It's a bar of mithril.
+|value = 300
+|weight = 1.587
+|exchange = Yes
+|id = 2359
+}}
+[[File:Mithril bar detail.png|left|120px|A detailed image of a mithril bar.]]
+A '''Mithril bar''' is a bar of refined [[mithril ore]]. It can be created through the [[Smithing]] skill by using a [[mithril ore]] and 4 pieces of [[coal]] on a [[furnace]], granting 30 [[experience]]. The [[Superheat Item]] spell can also be used to make mithril bars. Both ways of creating mithril bars require level 50 Smithing. It can also be created in the [[Blast Furnace]], which can be considerably cheaper as it halves the amount of coal needed.
+
+A mithril bar can be smithed on an [[anvil]] by using the Smithing skill to create [[mithril weapons]] and [[mithril armour|armour]], granting 50 Smithing experience per bar used. A list of mithril items that can be smithed from mithril bars and the Smithing levels required can be found at Smithing tables.
+
+Currently, smelting a mithril bar yields a profit of {{Coins|{{GEP|Mithril bar}}-({{GEP|Mithril ore}} + {{GEP|Coal|4}}) }} in a standard furnace and {{Coins|{{GEP|Mithril bar}}-({{GEP|Mithril ore}} + {{GEP|Coal|2}}) }} in the blast furnace.
+
+==Creation==
+<tabber>
+Standard=
+{{Recipe
+|skill1 = Smithing
+|skill1lvl = 50
+|skill1boostable = Yes
+|skill1exp = 30
+|members = No
+|ticks = 4
+|facilities = Furnace
+|mat1 = Mithril ore
+|mat2 = Coal
+|mat2quantity = 4
+|output1 = Mithril bar
+|output1subtxt = Normal furnace
+}}
+|-|
+Blast Furnace=
+{{Recipe
+|skill1 = Smithing
+|skill1lvl = 50
+|skill1boostable = Yes
+|skill1exp = 30
+|members = Yes
+|ticks = 11
+|ticksnote = Multiple bars are completed at once. Smelting process does not begin until sufficient mithril ore and coal is deposited at once.
+|facilities = Blast Furnace
+|mat1 = Mithril ore
+|mat2 = Coal
+|mat2quantity = 2
+|output1 = Mithril bar
+|output1subtxt = Blast Furnace
+}}
+|-|
+Catalysed=
+{{Recipe
+|skill1 = Smithing
+|skill1lvl = 50
+|skill1boostable = Yes
+|skill1exp = 60
+|members = Yes
+|ticks = 4
+|facilities = Furnace
+|mat1 = Mithril ore
+|mat2 = Coal
+|mat2quantity = 2
+|mat3 = Smithing catalyst
+|mat3cost = {{GEP|Kovac's grog}} * (15 / 300)
+|mat3costnote = Value based on the potential profit of using [[Foundry Reputation]] to instead purchase [[Kovac's grog]] from the [[Giants' Foundry Reward Shop]]
+|output1 = Mithril bar
+|output1subtxt = Catalysed
+}}
+|-|
+Superheat=
+{{Recipe
+|skill1 = Smithing
+|skill1lvl = 50
+|skill1boostable = Yes
+|skill1exp = 30
+|skill2 = Magic
+|skill2lvl = 43
+|skill2boostable = Yes
+|skill2exp = 53
+|members = No
+|ticks = 3
+|mat1 = Mithril ore
+|mat2 = Coal
+|mat2quantity = 4
+|mat3 = Nature rune
+|mat4 = Fire rune
+|mat4quantity = 4
+|output1 = Mithril bar
+|output1subtxt = Superheat
+}}
+</tabber>
+
+==Money making==
+{{Mmgsection|Mining coal and superheating Mithril bars|Smelting mithril bars at Blast Furnace}}
+
+==Smithing table==
+{{Smithing/Mithril bar}}
+
+==Products==
+{{Uses material list|Mithril bar}}
+
+==Item sources==
+{{Drop sources|Mithril bar}}
+
+==Trivia==
+* Mithril was used as one of the tiers of post count badges on the [[RuneScape Forums|official Runescape Forums]]. Players needed to have made 1,000 posts to be given the mithril badge.
+
+{{Bar}}
+{{Mithril equipment}}

@@ -1,0 +1,145 @@
+{{confuse|Refinery}}
+{{Infobox Scenery
+|name = Refiner
+|image = [[File:Refiner.png|250x250px]]
+|release = [[25 September]] [[2024]]
+|update = Varlamore: The Rising Darkness is OUT NOW
+|members = Yes
+|quest = No
+|location = [[Alchemical society]]
+|options = Operate
+|examine = Can be used to refine herbs and unfinished potions into useful reagents!
+|map = {{Map|name=Refiner|1399,9312|plane=0|mapID=-1|mtype=pin}}
+|id = 54904
+}}
+A '''refiner''' is used to create [[reagents]] in [[Mastering Mixology]]. Upon depositing a clean [[herb]] or an [[Unfinished potion (disambiguation)|unfinished potion]] into the refiner, players will receive 6 [[Herblore]] experience per herb or potion regardless of the type of herb or potion. Players do not need the required Herblore cleaning level for a herb to deposit it into the refiner.
+
+Clicking the refiner constantly can speed up the refining process by processing a herb every tick.
+
+==Products==
+<!-- Variables used to define base values for paste amounts-->
+{{#vardefine: GuamMox|10}}{{#vardefine: MarrentillMox|13}}{{#vardefine: TarrominMox|15}}{{#vardefine: HarralanderMox|20}}
+{{#vardefine: HuascaAga|20}}{{#vardefine: IritAga|30}}{{#vardefine: CadantineAga|34}}{{#vardefine: LantadymeAga|40}}{{#vardefine: DwarfWeedAga|42}}{{#vardefine: TorstolAga|44}}
+{{#vardefine: ToadflaxLye|32}}{{#vardefine: AvantoeLye|30}}{{#vardefine: SnapdragonLye|40}}{{#vardefine: KwuarmLye|33}}{{#vardefine: RanarrWeedLye|26}}
+{| class="wikitable sortable align-center-2 align-center-3 align-center-4 align-center-5 align-center-6 align-center-7 align-center-8 align-center-9"
+|+
+!Herb
+!{{plink|Mox paste}}
+!{{plink|Aga paste}}
+!{{plink|Lye paste}}
+!GP/Paste (Clean Herb)
+!GP/Paste (Unfinished Potion)
+|-
+|{{plink|Guam leaf}}
+|10
+|{{NA|colspan="2"|-}}
+|{{Coins|-{{GEP|Guam leaf}}/{{#var: GuamMox}}}}
+|{{Coins|-{{GEP|Guam potion (unf)}}/{{#var: GuamMox}}}}
+|-
+|{{plink|Marrentill}}
+|13
+|{{NA|colspan="2"|-}}
+|{{Coins|-{{GEP|Marrentill}}/{{#var: MarrentillMox}}}}
+|{{Coins|-{{GEP|Marrentill potion (unf)}}/{{#var: MarrentillMox}}}}
+|-
+|{{plink|Tarromin}}
+|15
+|{{NA|colspan="2"|-}}
+|{{Coins|-{{GEP|Tarromin}}/{{#var: TarrominMox}}}}
+|{{Coins|-{{GEP|Tarromin potion (unf)}}/{{#var: TarrominMox}}}}
+|-
+|{{plink|Harralander}}
+|20
+|{{NA|colspan="2"|-}}
+|{{Coins|-{{GEP|Harralander}}/{{#var: HarralanderMox}}}}
+|{{Coins|-{{GEP|Harralander potion (unf)}}/{{#var: HarralanderMox}}}}
+|-
+|{{plink|Huasca}}
+|{{NA|-}}
+|20
+|{{NA|-}}
+|{{Coins|-{{GEP|Huasca}}/{{#var: HuascaAga}}}}
+|{{Coins|-{{GEP|Huasca potion (unf)}}/{{#var: HuascaAga}}}}
+|-
+|{{plink|Irit leaf}}
+|{{NA|-}}
+|30
+|{{NA|-}}
+|{{Coins|-{{GEP|Irit leaf}}/{{#var: IritAga}}}}
+|{{Coins|-{{GEP|Irit potion (unf)}}/{{#var: IritAga}}}}
+|-
+|{{plink|Cadantine}}
+|{{NA|-}}
+|34
+|{{NA|-}}
+|{{Coins|-{{GEP|Cadantine}}/{{#var: CadantineAga}}}}
+|{{Coins|-{{GEP|Cadantine potion (unf)}}/{{#var: CadantineAga}}}}
+|-
+|{{plink|Lantadyme}}
+|{{NA|-}}
+|40
+|{{NA|-}}
+|{{Coins|-{{GEP|Lantadyme}}/{{#var: LantadymeAga}}}}
+|{{Coins|-{{GEP|Lantadyme potion (unf)}}/{{#var: LantadymeAga}}}}
+|-
+|{{plink|Dwarf weed}}
+|{{NA|-}}
+|42
+|{{NA|-}}
+|{{Coins|-{{GEP|Dwarf weed}}/{{#var: DwarfWeedAga}}}}
+|{{Coins|-{{GEP|Dwarf weed potion (unf)}}/{{#var: DwarfWeedAga}}}}
+|-
+|{{plink|Torstol}}
+|{{NA|-}}
+|44
+|{{NA|-}}
+|{{Coins|-{{GEP|Torstol}}/{{#var: TorstolAga}}}}
+|{{Coins|-{{GEP|Torstol potion (unf)}}/{{#var: TorstolAga}}}}
+|-
+|{{plink|Toadflax}}
+|{{NA|colspan="2"|-}}
+|32
+|{{Coins|-{{GEP|Toadflax}}/{{#var: ToadflaxLye}}}}
+|{{Coins|-{{GEP|Toadflax potion (unf)}}/{{#var: ToadflaxLye}}}}
+|-
+|{{plink|Avantoe}}
+|{{NA|colspan="2"|-}}
+|30
+|{{Coins|-{{GEP|Avantoe}}/{{#var: AvantoeLye}}}}
+|{{Coins|-{{GEP|Avantoe potion (unf)}}/{{#var: AvantoeLye}}}}
+|-
+|{{plink|Snapdragon}}
+|{{NA|colspan="2"|-}}
+|40
+|{{Coins|-{{GEP|Snapdragon}}/{{#var: SnapdragonLye}}}}
+|{{Coins|-{{GEP|Snapdragon potion (unf)}}/{{#var: SnapdragonLye}}}}
+|-
+|{{plink|Kwuarm}}
+|{{NA|colspan="2"|-}}
+|33
+|{{Coins|-{{GEP|Kwuarm}}/{{#var: KwuarmLye}}}}
+|{{Coins|-{{GEP|Kwuarm potion (unf)}}/{{#var: KwuarmLye}}}}
+|-
+|{{plink|Ranarr weed}}
+|{{NA|colspan="2"|-}}
+|26
+|{{Coins|-{{GEP|Ranarr weed}}/{{#var: RanarrWeedLye}}}}
+|{{Coins|-{{GEP|Ranarr potion (unf)}}/{{#var: RanarrWeedLye}}}}
+|-
+|}
+[[File:Refiner - Depositing animation.gif|thumb|A player depositing herbs into the refiner.]]
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 23 October 2024
+|update = Halloween Fixes & Miscellaneous Changes
+|change = Using the refiner whilst wearing [[ferocious gloves]] will no longer cause the player's hands to stretch.
+}}
+{{Subject changes footer}}
+
+==Trivia==
+* The depositing animation will show the player holding a [[herb]] even when pouring in an [[Unfinished potion (disambiguation)|unfinished potion]].
+* Attempting to refine non-Herblore herbs such as [[goutweed]] or [[sito foil]] simply yields the message {{mes|Nothing interesting happens.}}.
+
+{{Mastering Mixology}}

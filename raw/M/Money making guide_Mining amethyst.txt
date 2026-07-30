@@ -1,0 +1,78 @@
+{{Mmgtable
+|isperkill = y
+|kph = 90
+|kph name = Amethyst mined per hour
+|Activity = Mining [[amethyst]]
+|Image = [[File:Amethyst detail.png|200px]]
+|Skill = {{SCP|Mining|92+}}
+|Item = [[Rune pickaxe|Rune]], [[Dragon pickaxe|Dragon]] or [[Crystal pickaxe]]
+|Quest = None
+|Other = [[Varrock armour 4]], [[Expert mining gloves]], [[Celestial signet]] or [[Elven signet]] (if using crystal pickaxe; optional)
+|Experience1 = Mining
+|Experience1num = 240
+|Output1 = Amethyst
+|Output1num = 1
+|Output2 = Unidentified minerals
+|Output2num = 0.05
+|Output2value = {{#vardefineecho:clayorgems|<!--
+-->{{#vardefine:clayprofit|{{GEP|Soft clay|10}}}}<!--
+-->{{#vardefine:gemprofit|{{#expr:{{Average drop value|Bag full of gems|raw=y}} / 20}}}}}}<!--
+-->{{max|{{#var:clayprofit}}|{{#var:gemprofit}}}}
+|Location = [[Mining Guild]]
+|Category = Skilling
+|SkillCategory = Mining
+|Members = Yes
+|Intensity = Low
+|Details = [[Amethyst]] is currently the highest level [[ore]] players can mine. It is used in the creation of high-level [[ranging]] [[ammunition]]: [[amethyst bolts]], [[amethyst arrows]], [[amethyst javelins]] and [[amethyst darts]]. [[Amethyst darts]] are commonly used with the [[Toxic blowpipe]], especially among [[Ironmen]].
+
+Players can expect to mine anywhere from 80 to 100 amethyst per hour, depending on efficiency, for profits of {{NoCoins|{{GEP|Amethyst|80}}}}-{{NoCoins|{{GEP|Amethyst|100}}}} coins. Players may wish to bring a chisel with them to craft [[amethyst bolt tips]], [[amethyst arrowtips|arrowtips]], [[amethyst javelin tips|javelin tips]] or [[amethyst dart tip| dart tips]]. These stack in your inventory allowing you to avoid banking indefinitely.  However, crafting Amethyst this way is a longer process than simply banking the ore.
+
+[[Unidentified Minerals]] obtained while mining may be exchanged for mining gloves, superior mining gloves, soft clay packs, or bags full of gems at Belona's [[Mining Guild Mineral Exchange]]. The [[Celestial Ring]] +4 invisible mining boost does stack with the +7 invisible boost from the Mining Guild when mining amethyst past 99 mining and should be worn at all times.
+
+Due to the nature of the Grand Exchange, crafting Amethyst into other products can cut into overall profit.
+}}
+{|class="wikitable align-left-3" style="text-align:center;" {{#vardefine:varies|class="mmg-varieswithkph" data-mmg-cost-pk}}<!--Applied per cell-->
+!{{SCP|Crafting}} Level
+! colspan="2" |Item
+!{{SCP|Crafting}} XP
+!Profit
+!Rel. Profit
+|-
+|83
+|{{plinkt|Amethyst bolt tips}} <sup>x15</sup>
+|{{#var:varies}}="60"|{{formatnum:{{#expr:60*{{#var:default_kph}}}}}}
+|{{#var:varies}}="{{GEP|Amethyst bolt tips|15}}"|{{Coins|{{GEP|Amethyst bolt tips|15}}*{{#var:default_kph}}}}
+|{{#var:varies}}="{{#expr:{{GEP|Amethyst bolt tips|15}}-{{GEP|Amethyst}}}}"|{{Coins|({{GEP|Amethyst bolt tips|15}}-{{GEP|Amethyst}})*{{#var:default_kph}}}}
+|-
+|85
+|{{plinkt|Amethyst arrowtips}} <sup>x15</sup>
+|{{#var:varies}}="60"|{{formatnum:{{#expr:60*{{#var:default_kph}}}}}}
+|{{#var:varies}}="{{GEP|Amethyst arrowtips|15}}"|{{Coins|{{GEP|Amethyst arrowtips|15}}*{{#var:default_kph}}}}
+|{{#var:varies}}="{{#expr:{{GEP|Amethyst arrowtips|15}}-{{GEP|Amethyst}}}}"|{{Coins|({{GEP|Amethyst arrowtips|15}}-{{GEP|Amethyst}})*{{#var:default_kph}}}}
+|-
+|87
+|{{plinkt|Amethyst javelin tips}} <sup>x5</sup>
+|{{#var:varies}}="60"|{{formatnum:{{#expr:60*{{#var:default_kph}}}}}}
+|{{#var:varies}}="{{GEP|Amethyst javelin tips|5}}"|{{Coins|{{GEP|Amethyst javelin tips|5}}*{{#var:default_kph}}}}
+|{{#var:varies}}="{{#expr:{{GEP|Amethyst javelin tips|5}}-{{GEP|Amethyst}}}}"|{{Coins|({{GEP|Amethyst javelin tips|5}}-{{GEP|Amethyst}})*{{#var:default_kph}}}}
+|-
+|89
+|{{plinkt|Amethyst dart tip}} <sup>x8</sup>
+|{{#var:varies}}="60"|{{formatnum:{{#expr:60*{{#var:default_kph}}}}}}
+|{{#var:varies}}="{{GEP|Amethyst dart tip|8}}"|{{Coins|{{GEP|Amethyst dart tip|8}}*{{#var:default_kph}}}}
+|{{#var:varies}}="{{#expr:{{GEP|Amethyst dart tip|8}}-{{GEP|Amethyst}}}}"|{{Coins|({{GEP|Amethyst dart tip|8}}-{{GEP|Amethyst}})*{{#var:default_kph}}}}
+|}
+{{reflist}}
+
+{| class="wikitable"
+!Name
+!GP/Mineral
+|-
+|[[Soft clay pack]]
+|{{Coins|{{GEP|Soft clay|10}}}}
+|-
+|[[Bag full of gems]]
+|{{Coins|{{Average drop value|Bag full of gems|raw=y}}/20}}
+|}
+
+{{Money making}}

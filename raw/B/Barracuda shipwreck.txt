@@ -1,0 +1,117 @@
+{{Infobox Scenery
+|version1 = Shipwreck
+|version2 = Sunken
+|name = Barracuda shipwreck
+|image1 = [[File:Barracuda shipwreck.png|x300px]]
+|image2 = [[File:Barracuda shipwreck (sunken).png|x300px]]
+|release = [[19 November]] [[2025]]
+|update = Sailing is OUT TODAY!
+|members = Yes
+|quest = No
+|location = Varies
+|options1 = Inspect
+|options2 = None
+|examine1 = The trials of the sea were clearly too much for this ship.
+|examine2 = A reminder of how even the most skilled sailors are at the mercy of the sea.
+|map = No
+|id1 = 60468
+|id2 = 60469
+|leagueRegion = No
+}}
+'''Barracuda shipwrecks''' are a type of [[Shipwreck salvaging|salvageable shipwreck]] typically found near sites hosting [[Barracuda Trials]], requiring level 35 [[Sailing]] to salvage from with a [[salvaging hook]]. Barracuda shipwrecks will yield [[Barracuda salvage]], granting 31 Sailing experience; these can then be sorted at a [[salvaging station]] (or the [[Salvaging station (facility)|boat facility]]), granting loot and an additional 15.5 Sailing experience.
+
+Most barracuda shipwrecks require you to have at least an [[iron helm]] and [[Oak mast and linen sails|oak mast]] to salvage, though a [[camphor mast and canvas sails|camphor mast]] is required to fully avoid damage from [[The Storm Tempor]]. Shipwrecks in other areas may require an [[inoculation station]] or an [[adamant helm]] to navigate the nearby waters.
+
+There is at least one shipwreck that is just outside of The Storm Tempor that can be salvaged without upgrading your helm and mast.
+
+==Locations==
+{{ObjectTableHead}}
+{{ObjectLocLine
+|name = Barracuda shipwreck
+|location = [[The Storm Tempor]]
+|members = Yes
+|2977,2890|2977,2899|2982,2918|2990,2924|3002,2934|3007,2925|3024,2878
+|mtype = pin
+|leagueRegion = N/A
+}}
+{{ObjectLocLine
+|name = Barracuda shipwreck
+|location = [[Sea Spirit Dock]]
+|members = Yes
+|3097,2759|3104,2753|3106,2776|3110,2768|3123,2814|3103,2841|3127,2823
+|mtype = pin
+|leagueRegion = N/A
+}}
+{{ObjectLocLine
+|name = Barracuda shipwreck
+|location = [[Backwater]]
+|members = Yes
+|2477,2964|2478,2993|2481,2953|2481,3001|2456,3017|2461,3008
+|mtype = pin
+|leagueRegion = N/A
+}}
+{{ObjectLocLine
+|name = Barracuda shipwreck
+|location = [[Myths' Guild]]
+|members = Yes
+|2487,2813|2473,2836|2481,2839|2492,2822|2509,2833|2519,2832
+|mtype = pin
+|leagueRegion = N/A
+}}
+{{ObjectLocLine
+|name = Barracuda shipwreck
+|location = [[Tirannwn Bight]]
+|members = Yes
+|2133,3291|2155,3280|2127,3386|2153,3375|2160,3346
+|mtype = pin
+|leagueRegion = N/A
+}}
+{{ObjectLocLine
+|name = Barracuda shipwreck
+|location = [[Ynysdail]]
+|members = Yes
+|2195,3450|2204,3445|2235,3474|2269,3460|2282,3467
+|mtype = pin
+|leagueRegion = N/A
+}}
+{{ObjectLocLine
+|name = Barracuda shipwreck
+|location = [[Angler's Retreat]]
+|members = Yes
+|2489,2694
+|mtype = pin
+|leagueRegion = N/A
+}}
+{{ObjectTableBottom}}
+
+==Sailing info==
+{{Sailing info
+|level = 35
+|xp =31 
+|tool = [[Salvaging hook]]
+|Duration=3 minutes (180 seconds)}}
+
+The chance to successfully salvage is affected by the salvaging hook used and Sailing level: better salvaging hooks and a higher Sailing level increases the likelihood of successfully receiving salvage. You need an [[Oak mast and linen sails|oak mast]] or better to sail the barracuda waters to salvage the shipwrecks.
+
+{{DropLogProject|jagex=yes|success=yes}}
+
+{{Skilling success chart|label=Salvaging chance|showbefore=no
+|low1=45|high1=90|req1=35|label1=Bronze|image1=Bronze salvaging hook icon.png|color1=saddlebrown
+|low2=47|high2=94|req2=35|label2=Iron|image2=Iron salvaging hook icon.png|color2=dimgray
+|low3=49|high3=99|req3=35|label3=Steel|image3=Steel salvaging hook icon.png|color3=lightgray
+|low4=51|high4=103|req4=44|label4=Mithril|image4=Mithril salvaging hook icon.png|color4=slateblue
+|low5=54|high5=108|req5=59|label5=Adamant|image5=Adamant salvaging hook icon.png|color5=seagreen
+|low6=56|high6=112|req6=74|label6=Rune|image6=Rune salvaging hook icon.png|color6=steelblue
+|low7=60|high7=121|req7=86|label7=Dragon|image7=Dragon salvaging hook icon.png|color7=firebrick
+}}
+== Money making ==
+{{Mmgsection|Salvaging Barracuda shipwrecks}}
+
+===Drops===
+{{DropsTableHead}}
+{{DropsLineSkill|name=Barracuda salvage|quantity=1|rarity=Always|skill=Sailing|gemw=no}}
+{{DropsLineSkill|name=Soup|quantity=1|rarity=1/300,000|raritynotes={{refn|Only rolled for the player, not crewmates.}}|gemw=no}}
+{{DropsTableBottom}}
+{{Reflist}}
+
+{{Shipwreck salvaging}}

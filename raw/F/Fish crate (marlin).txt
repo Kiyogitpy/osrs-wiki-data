@@ -1,0 +1,41 @@
+{{Infobox Item
+|version1 = Full
+|version2 = Partially emptied
+|name = Fish crate (marlin)
+|image = [[File:Fish crate (marlin).png]]
+|release = [[19 November]] [[2025]]
+|update = Sailing is OUT TODAY!
+|members = Yes
+|quest = No
+|tradeable1 = Yes
+|tradeable2 = No
+|equipable = No
+|stackable = No
+|noteable = Yes
+|options = Empty, Drop
+|examine = A sturdy container packed with ice and full to the brim with marlin.
+|value = 5
+|weight = 1.000
+|exchange1 = Yes
+|exchange2 = No
+|id1 = 32383
+|id2 = 32385
+}}
+[[File:Fish crate (marlin) detail.png|130px|left]]
+'''Fish crate (marlin)''' is a [[Fish crate (empty)|fish crate]] containing 10 [[raw marlin]]. It can be obtained by emptying a [[trawling net]] filled with at least 10 raw marlin whilst an empty fish crate is stored in the [[cargo hold]], which effectively allows players to store 10 deep sea fish per cargo space. It may also be made by using them on the crate.
+
+Filled fish crates can only be emptied while standing inside a bank, returning a [[camphor crate]] without the [[ice cooler]]. This must be done by  right-clicking the "Empty" option whilst having a banking interface open; if emptying the fish crate otherwise, the crate will be '''lost'''.
+
+{{Bug|Emptying partially filled fish crates will retain the camphor crate even when emptied without a banking interface open, which may be unintended.}}
+
+==Creation==
+{{Recipe
+|members = Yes
+|ticks = 1
+|mat1 = Fish crate (empty)
+|mat2 = Raw marlin
+|mat2quantity = 10
+|output1 = Fish crate (marlin)
+}}
+
+{{Deep sea fishing}}

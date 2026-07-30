@@ -1,0 +1,116 @@
+{{external|rs}}
+{{Infobox NPC
+|name = Crow
+|image = [[File:Crow.png|250px]]
+|release = [[22 February]] [[2005]]
+|update = Wilderness Capes, and Changes
+|members = No
+|race = [[Bird]]
+|location = [[Lumbridge]]
+|examine = A farmer's enemy.
+|map = No
+|id = 2069,2070,2071,2072,2073,2074,12008,12009,12010,12011,12012,12013
+|leagueRegion = Misthalin, Kourend,Varlamore,Tirannwn
+}}
+<!--full id list, need to investigate which are actually used: 2069,2070,2071,2072,2073,2074,12008,12009,12010,12011,12012,12013,14110 -->
+<!--14110 config name is "hw24_crow	" so is presumably from 2024 Halloween-->
+<!--2073, 12008, 12009, 12010, 12011, 12012, and 12013 are all not spawned at server start or are possibly newer than latest NPC spawn location dump, possibly conditionally spawned from something-->
+<!--{{Permadiff|14935410}} summary indicates 12011, 12012, and 12013 are in Farmer Fred's cow pen, presumably the other 12k IDs are also there, but they're not in the spawn locations dump-->
+'''Crows''' are a type of bird found in a farming patch in the north-east of [[Lumbridge]] and around the [[Hosidius Kitchen]].
+
+They cannot be interacted with and do not show on the [[minimap]].
+
+==Locations==
+<!--Sorting coords based on lowest id first, then lowest x first, ids are in comments-->
+{{LocTableHead}}
+{{LocLine
+|location = [[Lumbridge]]
+|levels = N/A
+|members = No
+|mapID = -1
+|plane = 0
+|x:3258,y:3317<!--2069-->|x:3260,y:3317<!--2070-->|x:3258,y:3315<!--2071-->
+|mtype = pin
+|leagueRegion = Misthalin
+}}
+{{LocLine
+|location = [[Auburnvale]]
+|levels = N/A
+|members = Yes
+|mapID = -1
+|plane = 0
+|x:1374,y:3386<!--2069-->|x:1380,y:3397<!--2069-->
+|mtype = pin
+|leagueRegion = Varlamore
+}}
+{{LocLine
+|location = [[Gwenith]]
+|levels = N/A
+|members = Yes
+|mapID = -1
+|plane = 0
+|x:2195,y:3405<!--2069-->|x:2197,y:3401<!--2071-->|x:2193,y:3403<!--2074-->
+|mtype = pin
+|leagueRegion = Tirannwn
+}}
+{{LocLine
+|location = [[Hosidius]]
+|levels = N/A
+|members = Yes
+|mapID = -1
+|plane = 0
+|leagueRegion = Kourend
+|x:1691,y:3639<!--2069-->|x:1646,y:3524<!--2070-->|x:1666,y:3631<!--2070-->|x:1688,y:3625<!--2071-->|x:1701,y:3631<!--2071-->|x:1690,y:3615<!--2072-->|x:1700,y:3611<!--2072-->|x:1635,y:3523<!--2074-->|x:1697,y:3607<!--2074-->
+|mtype = pin
+}}
+{{LocLine
+|location = [[Keith's farm]]
+|levels = N/A
+|members = Yes
+|mapID = -1
+|plane = 0
+|x:1307,y:3705<!--2069-->|x:1292,y:3709<!--2072-->
+|mtype = pin
+|leagueRegion = Kourend
+}}
+{{LocLine
+|location = [[Tear of the Soul]]
+|levels = N/A
+|members = Yes
+|mapID = -1
+|plane = 0
+|2343,2762|2340,2761<!--both 2069-->
+|mtype = pin
+|leagueRegion = N/A
+}}
+{{LocLine
+|location = [[Gloomthorn Trail]]
+|levels = N/A
+|members = Yes
+|mapID = -1
+|plane = 0
+|1396,3265<!--2069-->|1381,3187<!--2069-->|1397,3254<!--2071-->|1395,3249<!--2071-->|1386,3254<!--2071-->|1398,3211<!--2072-->|1385,3205<!--2072-->|1370,3205<!--2072-->|1369,3216<!--2072-->|1375,3218<!--2072-->|1369,3221<!--2072-->|1400,3204<!--2073-->|1369,3249<!--2074-->
+|mtype = pin
+|leagueRegion = Varlamore
+}}
+{{LocTableBottom}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 9 July 2007
+|update = A bird in the hand...
+|change = The NPCs were graphically updated.
+}}
+{{Subject changes footer}}
+===Gallery (historical)===
+{|style="text-align: center" cellpadding="15"
+|[[File:Crow (historical).png|center|300x150px]]
+|[[File:Crow.png|center|300x150px]]
+|-
+|22 February 2005 –<br/>9 July 2007
+|9 July 2007 –<br/>present
+|}
+
+{{Non-interactive NPCs}}
+[[Category:Birds]]

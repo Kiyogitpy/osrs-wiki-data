@@ -1,0 +1,72 @@
+{{Infobox Item
+|version1 = Full
+|version2 = Half
+|name1 = Mushroom pie
+|name2 = Half a mushroom pie
+|image1 = [[File:Mushroom pie.png]]
+|image2 = [[File:Half a mushroom pie.png]]
+|release = [[7 September]] [[2017]]
+|update = Fossil Island
+|members = Yes
+|quest = No
+|tradeable = Yes
+|equipable = No
+|stackable = No
+|noteable = Yes
+|edible = Yes
+|options = Eat, Drop
+|examine1 = Mmm mushroom pie.
+|examine2 = Mmm half a mushroom pie.
+|value1 = 30
+|value2 = 15
+|weight1 = 0.450
+|weight2 = 0.225
+|exchange1 = Yes
+|exchange2 = No
+|id1 = 21690
+|id2 = 21687
+|leagueRegion = Misthalin
+}}
+{{Synced switch
+|version1 = [[File:Mushroom pie detail.png|left|180px]]
+|version2 = [[File:Half a mushroom pie detail.png|left|180px]]
+}}
+'''Mushroom pie''' is  a type of [[pie]] that restores 16 [[Hitpoints]] in total, 2 bites each healing for 8. It also [[Temporary skill boost|temporarily boosts]] [[Crafting]] by 4, the second highest boost available, and the highest reliable boost. A pie dish will remain after both bites are consumed. 
+
+It can be created by baking an [[uncooked mushroom pie]] on a [[cooking range]], requiring level 60 [[Cooking]] and granting 200 experience when successful. When cooking there is a chance to fail, resulting in [[burnt pie]]. The [[burn rate]] decreases as the player's [[Cooking]] level increases. Mushroom pie is one of a number of foods with a reduced burn rate while using the [[Cooking range (Lumbridge Castle)|Lumbridge Castle range]] with [[Cook's Assistant]] completed. It will stop burning entirely at Cooking level 89, or 60 when using the Lumbridge range. Alternatively, casting the [[Bake Pie]] spell from the [[lunar spellbook]] will always create a pie without burning it.
+
+==Creation==
+{{Recipe
+|skill1 = Cooking
+|skill1lvl = 60
+|skill1boostable = Yes
+|skill1exp = 200
+|members = Yes
+|ticks = 1
+|ticksnote = The ticks increase to 4 when using the Make-X functionality.
+|facilities = Cooking range
+|mat1 = Uncooked mushroom pie
+|output1 = Mushroom pie
+}}
+
+{{Instructions
+|step1 = Use a [[pastry dough]] on a [[pie dish]] to make a [[pie shell]]
+|step2 = Use a [[sulliuscep cap]] on the pie shell to make a [[uncooked mushroom pie]]
+|step5 = Cook the uncooked mushroom pie on a [[range]] to finish a mushroom pie
+}}
+
+===Cooking chance===
+{{Skilling success chart|label=Mushroom pie cooking chance|showbefore=yes
+|label1=Range|low1=17|high1=285|req1=60|color1=gray|image1=Mushroom pie.png
+|label2=Lumbridge range|low2=140|high2=450|req2=60|color2=green|image2=Lumbridge Teleport.png
+|label3=Hosidius +5%|low3=29|high3=297|req3=60|color3=red|image3=Mushroom pie.png
+|label4=Hosidius +10%|low4=42|high4=310|req4=79|color4=blue|image4=Mushroom pie.png
+}}
+
+==Trivia==
+* It is the only consumable item that [[Temporary skill boost|boosts]] [[Crafting]] consistently.
+
+{{Pies}}
+{{Fossil Island}}
+[[Category:Temporary skill boost]]
+[[Category:Crafting boosting items]]

@@ -1,0 +1,48 @@
+{{External|rs|rsc}}
+{{Infobox Item
+|name = Dry sticks
+|image = [[File:Dry sticks.png]]
+|release = [[9 September]] [[2002]]
+|update = Sea Slug Quest
+|members = Yes
+|quest = [[Sea Slug]]
+|tradeable = No
+|equipable = No
+|stackable = No
+|noteable = No
+|options = Rub-together, Drop
+|examine = Some dry wooden sticks.
+|value = 1
+|weight = 0.056
+|id = 1468
+}}
+[[File:Dry sticks detail.png|left|150px]]
+'''Dry sticks''' are the result of using [[broken glass]] on [[damp sticks]]. They are used in the [[Sea Slug]] quest to light a [[torch]] on the [[Fishing Platform]]. They can be kept after the quest, and with 30 [[Firemaking]] can be used at any time to light a torch by selecting the "rub-together" option. Unlike a [[tinderbox]], clicking to use the sticks on an unlit torch has no effect.
+
+==Creation==
+{{Recipe
+|notes = {{SCP|Quest}} Partial completion of [[Sea Slug]]
+|members = Yes
+|ticks = 18
+|mat1 = Broken glass
+|mat1cost = No
+|mat2 = Damp sticks
+|mat2cost = No
+|output1 = Dry sticks
+|output1cost = No
+}}
+[[File:Dry sticks animation.gif|thumb|right|247x247px|A player turning Damp sticks into Dry sticks with the Broken glass.]]
+
+==Success chance==
+{{DropLogProject|jagex=yes|success=yes}}
+
+The success chance of rubbing the dry sticks together to light a torch depends on your [[Firemaking]] level.
+
+{{Skilling success chart|xlabel=Firemaking level|showbefore=no|highLevel=50
+|label1=Lighting a torch|low1=64|high1=512|req1=30
+}}
+
+==Transcript==
+{{Hastranscript|transclude=yes}}
+
+{{Sea Slug}}

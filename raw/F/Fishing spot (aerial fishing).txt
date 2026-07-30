@@ -1,0 +1,77 @@
+{{otheruses|def=no|the activity where these spots are fished from|aerial fishing}}{{Infobox NPC
+|name = Fishing spot
+|image = [[File:Fishing spot (aerial fishing).png|300px]]
+|release = [[10 January]] [[2019]]
+|update = The Kebos Lowlands
+|members = Yes
+|location = [[Lake Molch]]
+|options = Catch
+|examine = I can see fish swimming in the water.
+|map = No
+|id = 8523
+|leagueRegion = Kourend
+}}
+'''Fishing spots''' can be found on the island in [[Lake Molch]]. These spots are used to catch [[Bluegill]], [[Common tench]], [[Mottled eel]], [[Greater siren]] and a [[Golden tench]].
+
+==Location==
+{{ObjectTableHead}}
+{{ObjectLocLine
+|name = Fishing spot (aerial fishing)
+|location = [[Lake Molch]]
+|members = Yes
+|mapID = 0
+|plane = 0
+|x:1382,y:3627|x:1354,y:3640|x:1380,y:3631|x:1353,y:3630|x:1380,y:3627|x:1354,y:3634|x:1353,y:3628|x:1353,y:3631|x:1355,y:3638|x:1371,y:3624|x:1380,y:3632|x:1382,y:3626|x:1382,y:3633|x:1379,y:3628|x:1379,y:3634|x:1381,y:3631|x:1379,y:3622|x:1358,y:3639|x:1357,y:3629|x:1379,y:3627
+|mtype = pin
+|leagueRegion = kourend
+}}
+{{ObjectTableBottom}}
+
+==Fishing info==
+{{Fishing info
+|name = Fishing spot
+|level = 43
+|skill2name = Hunter
+|skill2lvl = 35
+|skill1exp = Varies
+|skill2exp = Varies
+|tool = {{plink|Cormorant's glove}}
+|bait = {{plink|King worm}} or {{plink|Fish offcuts}}
+|bucket = No
+}}
+
+===Fish===
+{{DropsTableHead}}
+{{DropsLineSkill|name=Bluegill|quantity=1|rarity=varies|skill=Fishing|level=43}}
+{{DropsLineSkill|name=Common tench|quantity=1|rarity=varies|skill=Fishing|level=56}}
+{{DropsLineSkill|name=Mottled eel|quantity=1|rarity=varies|skill=Fishing|level=73}}
+{{DropsLineSkill|name=Greater siren|quantity=1|rarity=varies|skill=Fishing|level=91}}
+{{DropsLineSkill|name=Golden tench|quantity=1|rarity=very rare (1/20,000)|skill=Fishing|level=43}}
+{{DropsTableBottom}}
+
+===Secondary===
+{{DropsTableHead}}
+{{DropsLineSkill|name=Clue bottle (beginner)|quantity=1|rarity=Rare|skill=Fishing}}
+{{DropsLineSkill|name=Clue bottle (easy)|quantity=1|rarity=Rare|skill=Fishing}}
+{{DropsLineSkill|name=Clue bottle (medium)|quantity=1|rarity=Rare|skill=Fishing}}
+{{DropsLineSkill|name=Clue bottle (hard)|quantity=1|rarity=Rare|skill=Fishing}}
+{{DropsLineSkill|name=Clue bottle (elite)|quantity=1|rarity=Rare|skill=Fishing}}
+{{DropsLineSkill|name=Molch pearl|quantity=1|rarity=1/100|altrarity=1/75|altraritydash=-|raritynotes=<ref group="d">[[Aerial fishing#Molch pearls|Between 1/100 and 1/75 chance]] depending on [[Fishing]] and [[Hunter]] levels.</ref>|skill=Fishing}}
+{{DropsTableBottom}}
+
+===Catch formula===
+The formula for what type of fish is caught is as follows.
+
+Pick a random number 0 to (X-1) inclusive, where <math>X= \frac {Fishing \ level \times 2 + Hunter \ level}{3}</math>
+*If the number is 82+, the player will receive a [[greater siren]] if the player meets the level requirements.
+*If it's 67+, the player will receive a [[mottled eel]] if the player meets the level requirements.
+*If it's 52+, the player will receive a [[common tench]] if the player meets the level requirements.
+*Any other number and the player will receive a [[bluegill]].{{CiteTwitter|author=Mod Ash|url=https://twitter.com/JagexAsh/status/1139091986865111041|date=13 June 2019|archiveurl=https://reldo.runescape.wiki/i/100795|archivedate=13 June 2019|quote=Define X = (((Fishing level x 2) + Hunter level) / 3). Pick a random number 0 to (X-1) inclusive. If it's 82+ it'll give a siren if you have the stats. If it's 67+ it'll give an eel if you have the stats. If it's 52+ it'll give a tench if you have the stats. Else bluegill.}}
+*However it should be remembered that just because you have a required level, it does not mean you will only catch that kind of fish. Just meeting the requirements to catch a fish may not give you a high enough roll to actually catch the given fish, and small values above the requirements give a very small chance. You can use the [[Calculator:Fishing/Aerial fishing|Aerial fishing calculator]] to estimate the catch rate at a given Hunter and Fishing level.
+
+==References==
+{{Reflist}}
+
+{{Lake Molch}}
+{{Fishing spots}}
+{{Hunter}}

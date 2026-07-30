@@ -1,0 +1,63 @@
+{{External|rs}}
+{{Infobox Scenery
+|name = Bookcase
+|image = [[File:Bookcase (Fenkenstrain's Castle).png|250x250px]]
+|release = [[31 January]] [[2005]]
+|update = Creature of Fenkenstrain
+|members = Yes
+|quest = [[Creature of Fenkenstrain]]
+|location = [[Fenkenstrain's Castle]]
+|options = Search
+|examine = Bookish.
+|map = No
+|id = 5166
+}}
+Four '''bookcases''' can be found in the halls of [[Fenkenstrain's Castle]] as elements of interactive scenery. The two bookcases on the {{FloorNumber|uk=0}} are of relatively little note, as searching them will only result in a short descriptive game message stating {{mes|It is a bookcase full of books}}. 
+
+However, the two that can be found upstairs on the {{FloorNumber|uk=1}} play an important role during the [[Creature of Fenkenstrain]] quest, as searching them for specific volumes will reveal a secret compartment containing pieces of the [[star amulet]]. The bookcase in the western chamber hides the [[marble amulet]], found by searching ''The Joy of Grave Digging''; the eastern bookcase contains the [[obsidian amulet]], found by searching for ''Handy Maggot Avoidance Techniques''.
+
+Apart from these two volumes, the player can also select a number of other entries, which will each result in a short descriptive statement.
+
+==Locations==
+{{ObjectTableHead}}
+{{ObjectLocLine
+|name = Bookcase
+|location = [[Fenkenstrain's Castle]], {{FloorNumber|uk=0}}
+|members = Yes
+|mapID = -1
+|plane = 0
+|x=3549|y=3550|3556,3551|3541,3551
+|mtype=pin
+|ptype=object
+|leagueRegion = morytania
+}}
+{{ObjectLocLine
+|name = Bookcase
+|location = [[Fenkenstrain's Castle]], {{FloorNumber|uk=1}}
+|members = Yes
+|mapID = -1
+|plane = 1
+|x=3549|y=3550|3542,3558|3555,3558
+|mtype=pin
+|ptype=object
+|leagueRegion = morytania
+}}
+{{ObjectTableBottom}}
+
+==Transcript==
+{{hastranscript|scenery}}
+
+==Gallery==
+<gallery mode="packed" heights="150" style="text-align:left">
+File:Chimney Sweeping on a Budget (interface).png|Pages 1-2
+</gallery>
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|daterange = 20 February 2024 — 30 November 2024
+|change = The eastern bookcase upstairs used to have a book, titled ''Men are from Morytania, Women are from Lumbridge'' which, when read, would state "You discover some fascinating insights into the mind of the [male/female] kind." However, this was removed from the game as a hidden update, possibly as part of the [[Diversity & Inclusion updates#14 August 2024|body type rework]].
+}}
+{{Subject changes footer}}
+
+{{Creature of Fenkenstrain}}

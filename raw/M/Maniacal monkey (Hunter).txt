@@ -1,0 +1,112 @@
+{{otheruses|the Hunter creature|the monster|Maniacal monkey}}
+{{Infobox NPC
+|version1 = Normal
+|version2 = Shed tail
+|version3 = Partially-grown tail
+|version4 = Near-grown tail
+|name = Maniacal monkey
+|image1 = [[File:Maniacal monkey (Hunter).png|200px]]
+|image2 = [[File:Maniacal monkey (shed tail).png|200px]]
+|image3 = [[File:Maniacal monkey (partially grown tail).png|200px]]
+|image4 = [[File:Maniacal monkey (near-grown tail).png|200px]]
+|release = [[26 May]] [[2016]]
+|update = Maniacal Monkey Hunting
+|level = 60
+|members = Yes
+|location = [[Kruk's Dungeon]]
+|examine1 = It doesn't look like tin foil hats are all they're cracked up to be.
+|examine2 = Apparently these monkeys can shed their tails to escape danger.
+|examine3 = This monkey's tail has begun to grow back.
+|examine4 = This monkey's tail has almost completely regrown.
+|map = No
+|id1 = 7212,7213
+|id2 = 7214
+|id3 = 7215
+|id4 = 7216
+|leagueRegion = Kandarin
+}}
+[[File:Monkey (Monkey Madness II).png|left]]
+The '''maniacal monkey''' is a creature that players can capture starting at level 60 [[Hunter]], granting 1,000 Hunter [[experience]]. Completion of the [[Monkey Madness II]] quest is also required to be able to access Glough's Laboratory.
+
+Unlike most hunter creatures, maniacal monkeys are not killed; rather, when successfully captured, they will shed their tails to escape, beginning the process of regenerating their tail. The tail will grow bit by bit, with the examine text reflecting when they are able to fall for the deadfall traps once more.
+
+They drop a [[damaged monkey tail]] when caught, which can be used to make [[sinew]]. They also have a rare chance of dropping an intact [[Monkey tail]], which can be used to string [[ballista|ballistae]].
+
+==Locations==
+*In Glough's Laboratory, which is located within [[Kruk's Dungeon]].
+<gallery widths="150" heights="100">
+Kruk's Dungeon map.png||Location of Glough's Laboratory, which contains the maniacal monkeys.
+</gallery>
+The easiest way to reach this location is by taking the [[gnome glider]] to [[Ape Atoll]]. The dungeon is accessible by investigating the jungle grass just south of the glider destination. Upon entering the dungeon, go north and cross the [[monkeybars (Kruk's Dungeon)|monkeybars]] with the [[Kruk monkey greegree]] equipped. Then continue north through the passage.
+
+{{LocTableHead}}
+{{LocLine
+|Name = Maniacal monkey (Hunter)
+|location=[[Kruk's Dungeon]]
+|levels = N/A
+|members=Yes
+|mapID = 10105
+|plane = 0
+|x:2902,y:9122|x:2903,y:9127|x:2903,y:9135|x:2904,y:9131|x:2905,y:9117|x:2905,y:9123|x:2905,y:9137|x:2907,y:9120|x:2907,y:9125|x:2907,y:9129|x:2908,y:9114|x:2909,y:9117|x:2909,y:9132|x:2910,y:9124|x:2911,y:9112|x:2912,y:9121|x:2912,y:9127|x:2912,y:9137|x:2913,y:9123|x:2914,y:9112|x:2914,y:9117|x:2914,y:9130|x:2915,y:9133|x:2916,y:9123|x:2916,y:9128|x:2917,y:9115|x:2919,y:9118|x:2919,y:9125|x:2920,y:9134
+|mtype = pin
+|leagueRegion = kandarin
+}}
+{{LocTableBottom}}
+
+==Hunter info==
+{{Hunter info
+|name = Maniacal monkey
+|level = 60
+|xp = 1000
+|trap = [[Deadfall]]
+|bait = [[Banana]]
+|retaliation = No
+}}
+
+==Drops==
+{{DropsTableHead}}
+{{DropsLineSkill|name=Damaged monkey tail|quantity=1|rarity=4999/5000|skill=Hunter}}
+{{DropsLineSkill|name=Monkey tail|quantity=1|rarity=1/5000|skill=Hunter}}
+{{DropsTableBottom}}
+
+The chance of a successful catch is approximately 41% beginning at level 60, and 89% at level 99.{{CiteTwitter|author=Mod Ash|url=https://twitter.com/JagexAsh/status/1468120714293260295|date=7 December 2021|archiveurl=https://reldo.runescape.wiki/i/103218|archivedate=21 May 2022|quote=Negative 31% at level 1 (if that were allowed), positive 89% at level 99. Interpolate linearly between those.}}
+
+{{Skilling success chart|label=Maniacal monkey catch chance|showbefore=no
+|label1=Maniacal monkey|low1=-79|high1=227|req1=60|color1=darkolivegreen|image1=Damaged monkey tail.png
+}}<!-- Ash's tweet wasn't specific enough, so the low could be anywhere within [-80, -78] and the high [226, 228] -->
+
+==Hunting technique==
+[[File:Hunting maniacal monkeys.gif|thumb|300px|right|A maniacal monkey taking the bait.]]
+Players capture maniacal monkeys by setting a [[deadfall trap]], using a [[banana]] as bait. To set a trap, mount a [[stunted demonic gorilla]] while holding the [[Kruk monkey greegree]], and then click a large boulder with a banana in the inventory.
+
+===Strategies===
+The only items required to hunt maniacal monkeys are [[banana]]s and a [[Kruk monkey greegree]]. The most straightforward method is to bring [[bananas|baskets of bananas]] to use as bait for the traps. The optimal inventory for the AFK method is 1 greegree, 5 bananas, and 22 baskets of bananas, with a teleport equipped. 
+
+Players can also use the [[Bones to Bananas]] spell on the [[bones]] scattered around the room to replenish their stock of bananas. Magic cannot be used while a [[greegree]] is active, so it is recommended to use [[Bones to bananas (tablet)|Bones to bananas tablets]] if choosing this method.
+
+Maniacal monkeys provide an attractive option for training [[Hunter]] because they do not require much attention. Players can expect around 60,000 Hunter experience per hour at level 60, 70,000 Hunter experience at level 70, 100,000 Hunter experience at level 90, and up to 120,000 Hunter experience at level 99.
+
+A [[knife]] can be brought to make [[sinew]] from [[damaged monkey tail]]s for a small amount of [[Crafting]] [[experience]].
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 14 January 2026
+|update = New Player Improvements Round 2
+|change = Reverted an efficiency improvement from the previous week's update that caused maniacal monkeys to behave incorrectly in certain scenarios. 
+}}
+{{Subject changes
+|date = 24 April 2024
+|update = Varlamore Tweaks, GameJam V Commences & More!
+|change = [[Deadfall]] NPCs have had their pathfinding improved so they don't get stuck as often.
+}}
+{{Subject changes footer}}
+
+==Trivia==
+* When an intact Monkey tail is received, it gives the message {{mes|You've caught a monkey's tail. Other than the missing monkey, it's in perfect condition!}}
+
+==References==
+{{reflist}}
+
+{{Hunter creatures}}
+{{Monkey Madness II}}

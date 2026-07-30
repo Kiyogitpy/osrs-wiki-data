@@ -1,0 +1,118 @@
+{{External|rs=Amulet of bountiful harvest}}
+{{Infobox Item
+|name = Amulet of bounty
+|image = [[File:Amulet of bounty.png]]
+|release = [[2 February]] [[2017]]
+|update = Silver Jewellery, Tournament World & QoL!
+|members = Yes
+|quest = No
+|tradeable = Yes
+|equipable = Yes
+|stackable = No
+|noteable = Yes
+|options = Wear, Check, Break, Drop
+|wornoptions = Check
+|examine = Saves seeds when planting in allotments.
+|value = 900
+|weight = 0.007
+|exchange = Yes
+|id = 21160
+}}
+[[File:Amulet of bounty detail.png|left|140px]]
+An '''amulet of bounty''' is an [[opal amulet]] enchanted via the [[Lvl-1 Enchant]] spell.
+
+The amulet begins with 10 charges. When equipped, there is a 25% chance to use one [[seed]] instead of three when planting them in [[allotment]] patches, consuming 1 charge. After all charges are used, the amulet will crumble to dust.
+
+Similar to a [[ring of recoil]], amulet of bounty charges are accounted per player, not per amulet. Thus if the player sells or casts High Level Alchemy on an amulet with 1 charge remaining, the next amulet the player equips will still have only 1 charge. The player can right-click to "break" an amulet of bounty, destroying it and restoring the next amulet of bounty the player equips to 10 charges.
+
+It's not possible to exploit the effect by holding only 1 seed in the inventory.
+
+==Combat stats==
+{{Infobox Bonuses
+|astab = 0
+|aslash = 0
+|acrush = 0
+|amagic = 0
+|arange = 0
+|dstab = 0
+|dslash = 0
+|dcrush = 0
+|dmagic = 0
+|drange = 0
+|str = 0
+|rstr = 0
+|mdmg = 0
+|prayer = 0
+|slot = neck
+|image = [[File:Amulet of bounty equipped male.png|120px]]
+|altimage = [[File:Amulet of bounty equipped female.png|120px]]
+}}
+==Creation==
+{{Recipe
+|skill1 = Magic
+|skill1lvl = 7
+|skill1boostable = Yes
+|skill1exp = 17.5
+|members = Yes
+|ticks = 1
+|ticksnote = Manual casting is 3 ticks, auto-casting is 7 ticks
+|mat1 = Opal amulet
+|mat2 = Cosmic rune
+|mat3 = Water rune
+|output1 = Amulet of bounty
+}}
+==Profit==
+When using the amulet for solely profit, it should only be used when the two saved seeds are valued at more than 1/10th of the amulet's price, which is currently {{NoCoins|{{#vardefineecho:amulet|{{GEP|Amulet of bounty|.1}}}}}} coins.
+{| class="wikitable sortable align-center-1"
+|-
+! colspan="2" |Seed
+![[Grand Exchange|GE]] Price 
+!Profit/Charge
+|-
+|{{plinkt|Potato seed}}||{{Coins|{{GEP|Potato seed}}}}||{{Coins|{{GEP|Potato seed|2}}-{{#var:amulet}}}}
+|-
+|{{plinkt|Onion seed}}||{{Coins|{{GEP|Onion seed}}}}||{{Coins|{{GEP|Onion seed|2}}-{{#var:amulet}}}}
+|-
+|{{plinkt|Cabbage seed}}||{{Coins|{{GEP|Cabbage seed}}}}||{{Coins|{{GEP|Cabbage seed|2}}-{{#var:amulet}}}}
+|-
+|{{plinkt|Tomato seed}}||{{Coins|{{GEP|Tomato seed}}}}||{{Coins|{{GEP|Tomato seed|2}}-{{#var:amulet}}}}
+|-
+|{{plinkt|Sweetcorn seed}}||{{Coins|{{GEP|Sweetcorn seed}}}}||{{Coins|{{GEP|Sweetcorn seed|2}}-{{#var:amulet}}}}
+|-
+|{{plinkt|Strawberry seed}}||{{Coins|{{GEP|Strawberry seed}}}}||{{Coins|{{GEP|Strawberry seed|2}}-{{#var:amulet}}}}
+|-
+|{{plinkt|Watermelon seed}}||{{Coins|{{GEP|Watermelon seed}}}}||{{Coins|{{GEP|Watermelon seed|2}}-{{#var:amulet}}}}
+|-
+|{{plinkt|Snape grass seed}}||{{Coins|{{GEP|Snape grass seed}}}}||{{Coins|{{GEP|Snape grass seed|2}}-{{#var:amulet}}}}
+|}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes 
+|date = 16 February 2017
+|update = Party Pete's Birthday Bash
+|change = The item's inventory sprite was rotated, so that unenchanted silver jewellery now has non-standard angles instead.
+}}
+{{Subject changes
+|date = 9 February 2017
+|update = Colourful Golems & Graphical Improvements
+|change = The "Break" option was added.
+}}
+{{Subject changes footer}}
+
+===Gallery (historical)===
+{|style="text-align: center" cellpadding="15"
+|[[File:Amulet of bounty (v1) detail.png|center|300x150px]]
+|[[File:Amulet of bounty detail.png|center|300x150px]]
+|-
+|[[File:Amulet of bounty v1.png|center]]
+|[[File:Amulet of bounty.png|center]]
+|-
+|2 February 2017 –<br/>16 February 2017
+|16 February 2017 –<br/>present
+|}
+
+{{Amulets}}
+{{Opal}}
+
+[[Category:Items with charges]]

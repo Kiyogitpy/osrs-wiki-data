@@ -1,0 +1,157 @@
+{{Mmgtable
+|Activity = Killing The [[Doom of Mokhaiotl]] (Delve 1-8)
+|Image = [[File:Fighting the Doom of Mokhaiotl.png|600px]]
+|Skill =
+* {{SCP|Ranged|90+}}, {{SCP|Defence|70+}}, {{SCP|Hitpoints|90+}}, recommended
+* {{SCP|Magic|80+}}
+* {{SCP|Prayer|77+}} recommended
+|Item = 
+* A [[Twisted bow]] or [[Scorching bow]]
+* [[Elite Void Knight equipment]]
+* [[Zaryte crossbow]], [[Dragon knives]], or [[Toxic blowpipe]]
+* [[Crystal halberd]] or [[Scythe of vitur]]
+See the [[Doom of Mokhaiotl/Strategies|Strategy Guide]]
+|Quest =
+* Completion of [[The Final Dawn]]
+|Intensity = High
+|Other = [[Rigour]] unlocked <br/>Completion of [[Dragon Slayer II]] for the [[Ava's assembler]]<br>[[A Kingdom Divided]] to use the [[Arceuus spellbook]]<br/>
+|Other Benefits = Varies {{SCP|Combat}}
+|isperkill = y
+|kph = 6
+|Input1 = Divine ranging potion(4)
+|Input1num = 1
+|Input2 = {{Cheap food}}
+|Input2num = 4
+|Input3 = Super restore(4)
+|Input3num = 4
+|Input4 = Saradomin brew(4)
+|Input4num = 4
+|Input5 = Extended anti-venom+(4)
+|Input5num = 1/4
+|Input6 = Death Charge
+|Input6value = {{GEP|Blood rune}}+{{GEP|Aether rune}}+{{GEP|Death rune}}
+|Input6num = 8
+|Input7 = Resurrect Greater Ghost
+|Input7value = {{GEP|Fire rune|10}}+{{GEP|Blood rune|5}}+{{GEP|Aether rune}}
+|Input7num = 5
+|Input8 = Superior Demonbane
+|Input8value = {{GEP|Fire rune|5}}+{{GEP|Aether rune}}
+|Input8num = 17 <!--ex. !6 larvae per shield phase (once per level), and ~3 random larve per level. spells only required for level 4+. 1/3 of larve will be magic. -->
+|Input9=Dragon arrow
+|Input9num= 20
+|Input10 = Ruby dragon bolts (e)
+|Input10um = 8/5
+|Input11 = Mokhaiotl waystone
+{{#vardefine:unique2|1/2500}}
+{{#vardefine:unique3|1/1000}}
+{{#vardefine:unique4|1/450}}
+{{#vardefine:unique5|1/270}}
+{{#vardefine:unique6|1/255}}
+{{#vardefine:unique7|1/240}}
+{{#vardefine:unique8|1/210}}
+{{#vardefine:unique9|1/180}}
+{{#vardefine:common2|{{#expr:1-{{#var:unique2}}}}}}
+{{#vardefine:common3|{{#expr:1-{{#var:unique3}}}}}}
+{{#vardefine:common4|{{#expr:1-{{#var:unique4}}}}}}
+{{#vardefine:common5|{{#expr:1-{{#var:unique5}}}}}}
+{{#vardefine:common6|{{#expr:1-{{#var:unique6}}}}}}
+{{#vardefine:common7|{{#expr:1-{{#var:unique7}}}}}}
+{{#vardefine:common8|{{#expr:1-{{#var:unique8}}}}}}
+{{#vardefine:common9|{{#expr:1-{{#var:unique9}}}}}}
+|Output1 = Avernic treads
+|Output1num = {{#expr:({{#var:unique4}} + {{#var:unique5}} + {{#var:unique6}}+ {{#var:unique7}} + {{#var:unique8}})/3}}
+|Output2 = Eye of ayak (uncharged)
+|Output2num = {{#expr:{{#var:unique3}}/2}} + {{#expr:({{#var:unique4}} + {{#var:unique5}} + {{#var:unique6}}+ {{#var:unique7}} + {{#var:unique8}})/3}}
+|Output3 = Mokhaiotl cloth
+|Output3num = {{#var:unique2}} + {{#expr:{{#var:unique3}}/2}} + {{#expr:({{#var:unique4}}+{{#var:unique5}}+{{#var:unique6}}+{{#var:unique7}}+{{#var:unique8}})/3}}
+|Output3value = {{GEP|Confliction gauntlets}} - {{GEP|Tormented bracelet}} - {{GEP|Demon tear|10000}}
+|Output4 = Demon tear
+|Output4num = (1/15)*((100.25) + {{#var:common2}}*(130.47) + {{#var:common3}}*(200) + {{#var:common4}}*(209.53) + {{#var:common5}}*(219.55) + {{#var:common6}}*(223.52) + {{#var:common7}}*(227.51) + {{#var:common8}}*(233.51)) + 450 <!-- Cumulative  guaranteed demon tears -->
+|Output5 = Mokhaiotl waystone
+|Output5num = (1/15)*((1) + {{#var:common2}}*(1.5) + {{#var:common3}}*(1.5) + {{#var:common4}}*(1.5) + {{#var:common5}}*(1.5) + {{#var:common6}}*(1.5) + {{#var:common7}}*(1.5) + {{#var:common8}}*(1.5))
+<!--|Output6 = Sunfire splinters
+|Output6num = (1/105)*((500.25) + {{#var:common2}}*(650.47) + {{#var:common3}}*(1000) + {{#var:common4}}*(1049.53) + {{#var:common5}}*(1099.55) + {{#var:common6}}*(1119.52) + {{#var:common7}}*(1139.51) + {{#var:common8}}*(1169.51))-->
+|Output6 = Aether catalyst
+|Output6num = (5 / 104)*((137.75) + {{#var:common2}}*(179.23) + {{#var:common3}}*(275) + {{#var:common4}}*(288.27) + {{#var:common5}}*(302.05) + {{#var:common6}}*(307.52) + {{#var:common7}}*(313.01) + {{#var:common8}}*(321.25))
+|Output7 = Dragon med helm
+|Output7num = (5 / 104)*((1) + {{#var:common2}}*(1) + {{#var:common3}}*(1) + {{#var:common4}}*(1) + {{#var:common5}}*(1) + {{#var:common6}}*(1) + {{#var:common7}}*(1) + {{#var:common8}}*(1))
+|Output8 = Mystic earth staff
+|Output8num = (5 / 104)*((1) + {{#var:common2}}*(1) + {{#var:common3}}*(1) + {{#var:common4}}*(1) + {{#var:common5}}*(1) + {{#var:common6}}*(1) + {{#var:common7}}*(1) + {{#var:common8}}*(1))
+|Output9 = Rune pickaxe
+|Output9num = (5 / 104)*((1.33) + {{#var:common2}}*(1.67) + {{#var:common3}}*(2) + {{#var:common4}}*(2) + {{#var:common5}}*(2) + {{#var:common6}}*(2) + {{#var:common7}}*(2) + {{#var:common8}}*(2))
+|Output10 = Dragon platelegs
+|Output10num = (1 / 104)*((1.66) + {{#var:common2}}*(2.33) + {{#var:common3}}*(3) + {{#var:common4}}*(3) + {{#var:common5}}*(3) + {{#var:common6}}*(3) + {{#var:common7}}*(3) + {{#var:common8}}*(3))
+|Output11 = Death rune
+|Output11num = (5 / 104)*((30.24) + {{#var:common2}}*(39.48) + {{#var:common3}}*(60) + {{#var:common4}}*(62.52) + {{#var:common5}}*(65.57) + {{#var:common6}}*(66.75) + {{#var:common7}}*(67.9) + {{#var:common8}}*(69.71))
+|Output12 = Chaos rune
+|Output12num = (5 / 104)*((30.24) + {{#var:common2}}*(39.48) + {{#var:common3}}*(60) + {{#var:common4}}*(62.52) + {{#var:common5}}*(65.57) + {{#var:common6}}*(66.75) + {{#var:common7}}*(67.9) + {{#var:common8}}*(69.71))
+|Output13 = Earth rune
+|Output13num = (5 / 104)*((375.25) + {{#var:common2}}*(487.97) + {{#var:common3}}*(750) + {{#var:common4}}*(787.03) + {{#var:common5}}*(824.55) + {{#var:common6}}*(839.52) + {{#var:common7}}*(854.51) + {{#var:common8}}*(877.01))
+|Output14 = Fire rune
+|Output14num = (5 / 104)*((375.25) + {{#var:common2}}*(487.97) + {{#var:common3}}*(750) + {{#var:common4}}*(787.03) + {{#var:common5}}*(824.55) + {{#var:common6}}*(839.52) + {{#var:common7}}*(854.51) + {{#var:common8}}*(877.01))
+|Output15 = Steel cannonball
+|Output15num = (5 / 104)*((200.25) + {{#var:common2}}*(260.47) + {{#var:common3}}*(400) + {{#var:common4}}*(419.53) + {{#var:common5}}*(439.55) + {{#var:common6}}*(447.52) + {{#var:common7}}*(455.51) + {{#var:common8}}*(467.51))
+|Output16 = Onyx bolts
+|Output16num = (5 / 104)*((5.27) + {{#var:common2}}*(7) + {{#var:common3}}*(10) + {{#var:common4}}*(10) + {{#var:common5}}*(10.55) + {{#var:common6}}*(10.64) + {{#var:common7}}*(10.82) + {{#var:common8}}*(11.27))
+|Output17 = Coal
+|Output17num = (5 / 104)*((16.5) + {{#var:common2}}*(21.58) + {{#var:common3}}*(32.5) + {{#var:common4}}*(33.67) + {{#var:common5}}*(35.28) + {{#var:common6}}*(35.92) + {{#var:common7}}*(36.58) + {{#var:common8}}*(37.5))
+|Output18 = Gold ore
+|Output18num = (5 / 104)*((20.24) + {{#var:common2}}*(26.46) + {{#var:common3}}*(40) + {{#var:common4}}*(41.54) + {{#var:common5}}*(43.56) + {{#var:common6}}*(44.32) + {{#var:common7}}*(45.12) + {{#var:common8}}*(46.29))
+|Output19 = Runite ore
+|Output19num = (5 / 104)*((2.5) + {{#var:common2}}*(3.25) + {{#var:common3}}*(4.5) + {{#var:common4}}*(4.5) + {{#var:common5}}*(4.5) + {{#var:common6}}*(4.5) + {{#var:common7}}*(4.5) + {{#var:common8}}*(4.75))
+|Output20 = Celastrus seed
+|Output20num = (3 / 104)*((1) + {{#var:common2}}*(1) + {{#var:common3}}*(1) + {{#var:common4}}*(1) + {{#var:common5}}*(1) + {{#var:common6}}*(1) + {{#var:common7}}*(1) + {{#var:common8}}*(1))
+|Output21 = Spirit seed
+|Output21num = (3 / 104)*((1) + {{#var:common2}}*(1) + {{#var:common3}}*(1) + {{#var:common4}}*(1) + {{#var:common5}}*(1) + {{#var:common6}}*(1) + {{#var:common7}}*(1) + {{#var:common8}}*(1))
+|Output21value = {{SeedPackValue|5|spiritseed=Yes|hespori=No}}
+|Output22 = Ranarr seed
+|Output22num = (2 / 104)*((1.33) + {{#var:common2}}*(1.67) + {{#var:common3}}*(2) + {{#var:common4}}*(2) + {{#var:common5}}*(2) + {{#var:common6}}*(2) + {{#var:common7}}*(2) + {{#var:common8}}*(2))
+|Output23 = Dragon dart tip
+|Output23num = (5 / 104)*((30.25) + {{#var:common2}}*(39.48) + {{#var:common3}}*(60) + {{#var:common4}}*(62.52) + {{#var:common5}}*(65.56) + {{#var:common6}}*(66.7) + {{#var:common7}}*(67.92) + {{#var:common8}}*(69.7))
+|Output24 = Raw shark
+|Output24num = (3 / 104)*((25.25) + {{#var:common2}}*(18.31) + {{#var:common3}}*(27.5) + {{#var:common4}}*(28.5) + {{#var:common5}}*(29.88) + {{#var:common6}}*(30.31) + {{#var:common7}}*(30.81) + {{#var:common8}}*(31.63))
+|Output25 = Shark lure
+|Output25num = (2 / 104)*((27.74) + {{#var:common2}}*(36.19) + {{#var:common3}}*(55) + {{#var:common4}}*(57.35) + {{#var:common5}}*(60.06) + {{#var:common6}}*(61.13) + {{#var:common7}}*(62.19) + {{#var:common8}}*(63.84))
+|Location = [[Ruins of Mokhaiotl]] in [[Tlati Rainforest]]
+|Category = Combat/High
+|Members = Yes
+|Details =
+'''The profit rate assumes {{#var:kph}} Delve 1-8 completions per hour, looting at the end of each run. Your completion speed may vary based on your performance, stats and equipment used. An effective player could reasonably expect approximately 6 kills per hour using a [[Twisted bow]], which has roughly a 12.5% damage output advantage over a [[Scorching bow]]. Supply cost assumes the use of a Twisted bow or Scorching bow, the player is on the [[Arceuus spellbook]] using thralls until wave 6, using [[death charge]] every wave, and using a [[zaryte crossbow]] special attack every wave. '''<br>
+
+To calculate the variable profit based on what wave you are capable of reaching, see the loot calculator [https://oldschool.runescape.wiki/w/Doom_of_Mokhaiotl#Loot_calculator]. To see your overall loot based on the total waves you've completed, see the overall loot calculator [https://oldschool.runescape.wiki/w/Calculator:Doom_of_Mokhaiotl_Completions_Calculator].
+
+See the [[Doom of Mokhaiotl/Strategies|strategy guide]] for more details.
+}}<!--
+-->{{#vardefine:wave9unique|({{GEP|Confliction gauntlets}}-{{GEP|Tormented bracelet}})/540+{{GEP|Avernic treads|1/540}}+{{GEP|Eye of ayak (uncharged)|1/540}}}}<!--
+-->{{#vardefine:wave9common|({{GEP|Aether catalyst|15.71}}+{{GEP|Steel cannonball|22.86}}+{{GEP|Celastrus seed|0.03}}+{{GEP|Chaos rune|3.43}}+{{GEP|Coal|1.86}}+{{GEP|Death rune|3.43}}+{{GEP|Demon tear|116}}+{{GEP|Dragon dart tip|3.43}}+{{GEP|Dragon med helm|0.05}}+{{GEP|Dragon platelegs|0.03}}+{{GEP|Earth rune|42.86}}+{{GEP|Fire rune|42.86}}+{{GEP|Gold ore|2.29}}+{{GEP|Mokhaiotl waystone|0.07}}+{{GEP|Mystic earth staff|0.05}}+{{GEP|Onyx bolts|0.57}}+{{GEP|Ranarr seed|0.04}}+{{GEP|Raw shark|0.94}}+{{GEP|Shark lure|1.26}}+{{GEP|Rune pickaxe|0.1}}+{{GEP|Runite ore|0.24}}+{{GEP|Sunfire splinters|11.43}})}}<!--
+-->{{#vardefine:wave9gp|({{#var:wave9unique}}+{{#var:wave9common}})}}
+
+==Deep Delves (8+)==
+The Doom of Mokhaiotl is an endless encounter, limited only by your ability to avoid damage and execute the mechanics of the fight. Each delve level has better unique chances than the level before, with the best rate reached at Delve level 9. Although each deep delve requires completing waves 1-8, the more time spent in the highest value waves will increase your overall GP and unique rate per hour.
+
+{| class="wikitable"
+|+
+!GP / Deep Delve (8+)
+!Deep Delve Time{{efn|The slam attack following Volatile earth is at approximately 1:30 into the fight}}
+!Effective GP / Hour{{efn|Only in isolation. Will be lower depending on how often you reset and how long you remain in deep delve levels}}
+|-
+| rowspan="4" |'''<big>Total: {{Coins|{{#var:wave9gp}}}}</big>'''
+
+Uniques: {{Coins|{{#var:wave9unique}}}}
+
+Common loot: {{Coins|{{#var:wave9common}}}}
+|1:00
+|{{Coins|{{#var:wave9gp}}*3600/60}}
+|-
+|1:30
+|{{Coins|{{#var:wave9gp}}*3600/90}}
+|-
+|2:00
+|{{Coins|{{#var:wave9gp}}*3600/120}}
+|-
+|2:30
+|{{Coins|{{#var:wave9gp}}*3600/180}}
+|}
+{{notelist}}
+{{Money making}}
+[[Category:MMG/Combat]]

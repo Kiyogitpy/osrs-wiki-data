@@ -1,0 +1,80 @@
+{{Beta|Wildy & Dynamite Beta}}
+{{otheruses|the beta version|the released version|Accursed sceptre (a)}}
+{{Infobox Item
+|version1 = Uncharged
+|version2 = Charged
+|name1 = Accursed sceptre (u)
+|name2 = Accursed sceptre
+|image1 = [[File:Accursed sceptre (au) (beta).png]]
+|image2 = [[File:Accursed sceptre (a) (beta).png]]
+|release = [[21 September]] [[2022]]
+|update = Tombs of Amascut Changes & Beta Tweaks
+|members = Yes
+|quest = No
+|tradeable = No
+|equipable = Yes
+|stackable = No
+|noteable = No
+|options1 = Wield, Dismantle, Swap, Drop
+|options2 = Wield, Check, Swap, Uncharge
+|wornoptions1 = None
+|wornoptions2 = Check, Swap
+|examine = A mighty sceptre from long forgotten battles, corrupted by the power of Vet'ion.
+|value = 120000
+|weight = 0.198
+|id1 = beta27676
+|id2 = beta27679
+}}
+{{Synced switch
+|version1 = [[File:Accursed sceptre (au) (beta) detail.png|left|180px]]
+|version2 = [[File:Accursed sceptre (a) (beta) detail.png|left|180px]]
+}}
+The '''accursed sceptre (a)''' is the autocasting variant of the [[accursed sceptre (beta)]], requiring level 70 in [[Magic]] to wield. One of the proposed rewards from [[Vet'ion]], it is only available from the [[Supplies (unrestricted world)|supplies]] table in an [[unrestricted world]] as a test weapon for players.
+
+The accursed sceptre also has a "Swap" option that allows players to switch it to an [[accursed sceptre (beta)]], which is a variant that can autocast offensive [[combat spells]] from the [[standard spellbook]] and [[Ancient Magicks]].
+{{clear|left}}
+
+==Combat stats==
+{{Infobox Bonuses
+|version1 = Uncharged
+|version2 = Charged
+|astab = 0
+|aslash = 0
+|acrush = 0
+|amagic = +22
+|arange = 0
+|dstab = 0
+|dslash = 0
+|dcrush = 0
+|dmagic = +20
+|drange = 0
+|str = 0
+|rstr = 0
+|mdmg = 0
+|prayer = 0
+|slot = weapon
+|speed = 4
+|attackrange = staff
+|combatstyle = Powered Staff
+|image1 = [[File:Accursed sceptre (au) (beta) equipped male.png|220px]]
+|image2 = [[File:Accursed sceptre (a) (beta) equipped male.png|220px]]
+|altimage1 = [[File:Accursed sceptre (au) (beta) equipped female.png|220px]]
+|altimage2 = [[File:Accursed sceptre (a) (beta) equipped female.png|220px]]
+}}
+
+{{CombatStyles|Powered Staff|speed=4|attackrange=staff}}
+
+==Special attack==
+[[File:Condemn.gif|thumb|250px|A player performing the Accursed sceptre's special attack, ''Condemn''.]]
+The accursed sceptre has a [[special attack]], ''Condemn'', which consumes 50% of the player's special attack energy. The special attack hits an enemy with 50% increased accuracy, and upon a [[successful hit]], also drains the target's Defence and Magic by up to 15%.
+
+For example, a target with level 80 Defence and Magic cannot have their stats drained lower than 68 if using Condemn.
+
+==Maximum hit==
+The [[Maximum Magic hit|maximum hit]] dealt by the sceptre is dependent on the player's current [[Magic]] level; the formula is as follows.
+
+<math>\begin{align}
+\text{Max Hit} &= \frac{\text{Magic}}{3} - 6\\
+\end{align}</math>
+
+{{Beta gear}}

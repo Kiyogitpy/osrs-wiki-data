@@ -1,0 +1,141 @@
+{{External|rs=Black dragonhide chaps}}
+{{Infobox Item
+|name = Black d'hide chaps
+|image = [[File:Black d'hide chaps.png]]
+|release = [[29 March]] [[2004]]
+|update = RS2 Launched!
+|aka = Black dragonhide chaps
+|members = Yes
+|quest = No
+|tradeable = Yes
+|equipable = Yes
+|stackable = No
+|noteable = Yes
+|options = Wear, Drop
+|examine = Made from 100% real dragonhide.
+|value = 6220
+|weight = 5.443
+|exchange = Yes
+|id = 2497
+}}
+
+[[File:Black d'hide chaps detail.png|left|80px]]
+'''Black d'hide chaps''' are a piece of the [[black dragonhide armour]] set, and require level 70 [[Ranged]] to wear. Similarly to other dragonhide chaps, they have no [[Defence]] level requirement. 
+
+A player with 82 [[Crafting]] can make them using 2 [[black dragon leather]] and 1 [[thread]] with a [[needle]], granting 172 experience.
+
+==Combat stats==
+{{Infobox Bonuses
+|astab = +0
+|aslash = +0
+|acrush = +0
+|amagic = -10
+|arange = +17
+|dstab = +18
+|dslash = +20
+|dcrush = +26
+|dmagic = +23
+|drange = +26
+|str = +0
+|rstr = 0
+|mdmg = 0
+|prayer = +0
+|slot = legs
+|image = [[File:Black d'hide chaps equipped male.png|110px]]
+|altimage = [[File:Black d'hide chaps equipped female.png|110px]]
+}}
+
+==Creation==
+{{Tabber
+|tab1 = Needle
+|tab2 = Costume needle
+|tab1content = {{Recipe
+|skill1 = Crafting
+|skill1lvl = 82
+|skill1boostable = Yes
+|skill1exp = 172
+|members = Yes
+|ticks = 3
+|tools = Needle
+|mat1 = Black dragon leather
+|mat1quantity = 2
+|mat2 = Thread
+|output1 = Black d'hide chaps
+|output1subtxt = Needle
+}}
+|tab2content = {{Recipe
+|skill1 = Crafting
+|skill1lvl = 82
+|skill1boostable = Yes
+|skill1exp = 172
+|members = Yes
+|ticks = 3
+|tools = Costume needle
+|mat1 = Black dragon leather
+|mat1quantity = 2
+|output1 = Black d'hide chaps
+|output1subtxt = Costume needle
+}}
+}}
+
+==Treasure Trails==
+{{EmoteClueHeader}}
+{{EmoteClue|tier=elite|emote=Blow Kiss|location=By the eastern entrance to the [[Lava Maze Dungeon]]<ref group=clue>Bring a knife if you don't have access to the shortcut, which requires {{SCP|Agility|82|link=yes}}{{Boostable|yes}}.</ref>|item1=Black d'hide chaps|item2=spotted cape|item3=rolling pin}}
+{{EmoteClue|tier=master|emote=Cheer|location=North side of the [[Entrana]] church<ref group=clue>These items must be crafted on the island from raw materials, requiring {{SCP|Crafting|84|link=yes}}.{{Boostable|yes}} The cost shown is the cost of six [[Black dragon leather]] and 3/5ths of a spool of [[thread]].</ref>
+|item1=Black d'hide body      |cost= {{#expr:{{GEP|Black dragon leather|3}} + ceil({{GEP|Thread|0.2}})}}
+|item2=black d'hide chaps     |cost2={{#expr:{{GEP|Black dragon leather|2}} + ceil({{GEP|Thread|0.2}})}}
+|item3=black d'hide vambraces |cost3={{#expr:{{GEP|Black dragon leather|1}} + ceil({{GEP|Thread|0.2}})}}
+}}
+{{EmoteClueBottom}}
+{{Reflist|group=clue}}
+
+==Item sources==
+{{Drop sources|Black d'hide chaps}}
+
+==Used in recommended equipment==
+{{Used in recommended equipment|Black d'hide chaps}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 22 September 2021
+|update = Wilderness & Equipment Rebalance Changes
+|poll =
+|change = Black d'hide chaps have received the following changes:
+* Stab Defence bonus decreased from +31 to +18.
+* Slash Defence bonus decreased from +25 to +20.
+* Crush Defence bonus decreased from +33 to +26.
+* Magic Defence bonus decreased from +28 to +23.
+* Ranged Defence bonus decreased from +31 to +26.
+}}
+{{Subject changes
+|date = 18 June 2015
+|update = Multiple Clues & Midsummer
+|change = Fixed a stretching issue with void robes and dragonhide chaps whilst using Zul-andra teleport.
+}}
+{{Subject changes
+|date = 23 January 2006
+|update = Enakhra's Lament
+|change = The item was renamed from "Dragonhide chaps" to "Black d'hide chaps".
+}}
+{{Subject changes
+|daterange = 29 November 2004 –<br/>17 January 2005
+|change = The item's examine was changed from "''Made from 100% real dragon hide.''" to "''Made from 100% real dragonhide.''"
+}}
+{{Subject changes
+|daterange = 1 – 28 June 2004
+|change = The item's value was increased from 3,900 to 6,220.
+}}
+{{Subject changes
+|date = 29 March 2004
+|update = RS2 Launched!
+|change = The item became permanently available with the launch of ''RuneScape 2''.
+}}
+{{Subject changes
+|date = 22 March 2004
+|update = RS2 Tweaks and Fixes
+|change = The item was added to the ''RuneScape 2'' Beta.
+}}
+{{Subject changes footer}}
+
+{{Ranged armour}}

@@ -1,0 +1,52 @@
+{{#switch:{{Max|{{GEP|Ring of wealth}} - {{GEP|Dragonstone ring}} - {{GEP|Cosmic rune}}|{{GEP|Skills necklace}} - {{GEP|Dragon necklace}} - {{GEP|Cosmic rune}}|{{GEP|Combat bracelet}} - {{GEP|Dragonstone bracelet}} - {{GEP|Cosmic rune}}|{{GEP|Amulet of glory}} - {{GEP|Dragonstone amulet}} - {{GEP|Cosmic rune}}}}<!--
+-->|{{#expr:{{GEP|Ring of wealth}} - {{GEP|Dragonstone ring}} - {{GEP|Cosmic rune}}}} = {{#vardefine:input|Dragonstone ring}}{{#vardefine:output|Ring of wealth}}<!--
+-->|{{#expr:{{GEP|Skills necklace}} - {{GEP|Dragon necklace}} - {{GEP|Cosmic rune}}}} = {{#vardefine:input|Dragon necklace}}{{#vardefine:output|Skills necklace}}<!--
+-->|{{#expr:{{GEP|Combat bracelet}} - {{GEP|Dragonstone bracelet}} - {{GEP|Cosmic rune}}}} = {{#vardefine:input|Dragonstone bracelet}}{{#vardefine:output|Combat bracelet}}<!--
+-->|{{#expr:{{GEP|Amulet of glory}} - {{GEP|Dragonstone amulet}} - {{GEP|Cosmic rune}}}} = {{#vardefine:input|Dragonstone amulet}}{{#vardefine:output|Amulet of glory}}<!--
+-->}}<!--
+-->{{Mmgtable
+|Activity =  Enchanting dragonstone jewellery
+|Category = Skilling
+|Quest = None
+|Image = [[File:Lvl-5 Enchant.png]] + [[File:{{#var:input}}.png]] = [[File:{{#var:output}} (uncharged).png]]
+|Skill = {{SCP|Magic|68}}
+|Item =
+* [[Mud battlestaff]]
+* [[{{#var:input}}]]s
+* [[Cosmic runes]]
+|isperkill = Yes
+|kph = 1600
+|kph name = Casts per hour
+|Experience1 = Magic
+|Experience1num = 78
+|Input1 = {{#var:input}}
+|Input1num = 1
+|Input2 = Cosmic rune
+|Input2num = 1
+|Output1 = {{#var:output}}
+|Output1num = 1
+|Location = [[Grand Exchange]] or [[bank]]
+|Members = Yes
+|SkillCategory = Magic
+|Intensity = Moderate
+|Details = '''Note:''' This method assumes you are manually casting the enchant spell, for a maximum of about 1900 casts per hour. Auto-casting will be approximately 800 casts per hour.
+
+If not using a [[mud battlestaff]], [[water rune]]s and [[earth rune]]s or alternative [[elemental staves]] are required to cast [[Lvl-5 Enchant]].
+
+[[Money making guide/Crafting dragonstone jewellery|Crafting dragonstone jewellery]] can also yield additional profit.
+
+These are all of the items considered for this money making guide, their potential profit per item and the profit if you were to [[High Level Alchemy|high alch]] them for additional profit:
+}}
+{| class="wikitable"
+!colspan=2|Item!!Profit!![[File:High Level Alchemy.png]][[High Level Alchemy|HA]] Profit
+|-
+|{{plinkt|Ring of wealth (uncharged)}}||{{Coins|{{GEP|Ring of wealth}} - {{GEP|Dragonstone ring}} - {{GEP|Cosmic rune}}}}||{{Coins|{{HA|Ring of wealth}}-{{GEP|Dragonstone ring}}-{{GEP|Cosmic rune}}-{{GEP|Nature rune}}}}
+|-
+|{{plinkt|Skills necklace (uncharged)}}||{{Coins|{{GEP|Skills necklace}} - {{GEP|Dragon necklace}} - {{GEP|Cosmic rune}}}}||{{Coins|{{HA|Skills necklace}}-{{GEP|Dragon necklace}}-{{GEP|Cosmic rune}}-{{GEP|Nature rune}}}}
+|-
+|{{plinkt|Combat bracelet (uncharged)}}||{{Coins|{{GEP|Combat bracelet}} - {{GEP|Dragonstone bracelet}} - {{GEP|Cosmic rune}}}}||{{Coins|{{HA|Combat bracelet}}-{{GEP|Dragonstone bracelet}}-{{GEP|Cosmic rune}}-{{GEP|Nature rune}}}}
+|-
+|{{plinkt|Amulet of glory (uncharged)}}||{{Coins|{{GEP|Amulet of glory}} - {{GEP|Dragonstone amulet}} - {{GEP|Cosmic rune}}}}||{{Coins|{{HA|Amulet of glory}}-{{GEP|Dragonstone amulet}}-{{GEP|Cosmic rune}}-{{GEP|Nature rune}}}}
+|}
+
+{{Money making}}

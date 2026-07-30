@@ -1,0 +1,154 @@
+{{Infobox Ship Part
+|defver = 2
+|version1 = Raft
+|version2 = Skiff
+|version3 = Sloop
+|name = Sails
+|image1 = [[File:Mahogany mast and canvas sails (raft).png|x300px]]
+|image2 = [[File:Mahogany mast and canvas sails (skiff).png|x300px]]
+|image3 = [[File:Mahogany mast and canvas sails (sloop).png|x300px]]
+|icon = [[File:Mahogany mast and canvas sails icon.png]]
+|type = [[Mast and sails]]
+|release = [[19 November]] [[2025]]
+|update = Sailing is OUT TODAY!
+|members = Yes
+|examine = Canvas sails with a mahogany mast.
+|id1 = 59533
+|id2 = 59540
+|id3 = 59547
+|itemid1 = 32169
+|itemid2 = 32170
+|itemid3 = 32171
+}}
+A '''mahogany mast and canvas sails''' are a [[core boat part]] used to control [[boat]] speed. It is built via the [[boat schematics]] board at the [[Shipyard]], requiring level 52 [[Sailing]] and 45 [[Construction]], granting a variable amount of Construction experience depending on the type of boat.
+
+==Sailing info==
+{{Sailing info
+|type = Trimming
+|typename = Action
+|level = 52
+|xp = 48
+}}
+
+==Comparison==
+===Required materials===
+{| class="wikitable"
+!colspan=2| Raft
+!
+!colspan=2| Skiff
+!
+!colspan=2| Sloop
+|-
+|{{plinkt|Mahogany logs}} x 5
+!
+|{{plinkt|Mahogany logs}} x 10
+!
+|{{plinkt|Mahogany logs}} x 15
+|-
+|{{plinkt|Mithril nails}} x 20
+!
+|{{plinkt|Mithril nails}} x 40
+!
+|{{plinkt|Mithril nails}} x 60
+|-
+|{{plinkt|Bolt of canvas}} x 5
+!
+|{{plinkt|Bolt of canvas}} x 5
+!
+|{{plinkt|Bolt of canvas}} x 10
+|}
+
+===Mast and sails===
+{{Boat Mast and sails Stats}}
+
+==Creation==
+'''Ingredients and requirements are different for each of the three types of boats. Select the type below for accurate information.'''
+{{Switch infobox
+|text1 = Raft
+|item1 = 
+{{Recipe
+|skill1 = Sailing
+|skill1lvl = 52
+|skill1boostable = Yes
+|skill1exp = 0
+|skill2 = Construction
+|skill2lvl = 45
+|skill2boostable = Yes
+|skill2exp = 55
+|members = Yes
+|ticks = 5
+|facilities = Boat schematics
+|mat1 = Mahogany logs
+|mat1quantity = 5
+|mat2 = Mithril nails
+|mat2quantity = 20
+|mat3 = Bolt of canvas
+|mat3quantity = 5
+|output1= Mahogany mast and canvas sails
+|output1pic = Mahogany mast and canvas sails icon
+|output1subtxt = Raft
+}}
+|text2 = Skiff
+|item2 = 
+{{Recipe
+|skill1 = Sailing
+|skill1lvl = 52
+|skill1boostable = Yes
+|skill1exp = 0
+|skill2 = Construction
+|skill2lvl = 45
+|skill2boostable = Yes
+|skill2exp = 70
+|members = Yes
+|ticks = 5
+|facilities = Boat schematics
+|mat1 = Mahogany logs
+|mat1quantity = 10
+|mat2 = Mithril nails
+|mat2quantity = 40
+|mat3 = Bolt of canvas
+|mat3quantity = 5
+|output1= Mahogany mast and canvas sails
+|output1pic = Mahogany mast and canvas sails icon
+|output1subtxt = Skiff
+}}
+|text3 = Sloop
+|item3 = 
+{{Recipe
+|skill1 = Sailing
+|skill1lvl = 52
+|skill1boostable = Yes
+|skill1exp = 0
+|skill2 = Construction
+|skill2lvl = 45
+|skill2boostable = Yes
+|skill2exp = 90
+|members = Yes
+|ticks = 5
+|facilities = Boat schematics
+|mat1 = Mahogany logs
+|mat1quantity = 15
+|mat2 = Mithril nails
+|mat2quantity = 60
+|mat3 = Bolt of canvas
+|mat3quantity = 10
+|output1= Mahogany mast and canvas sails
+|output1pic = Mahogany mast and canvas sails icon
+|output1subtxt = Sloop
+}}}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 3 December 2025
+|update = Sailing XP Review & Further Fixes
+|change = The skill guide name and examine text for the skiff and sloop variants now correctly state "canvas" instead of "linen" sails.
+}}
+{{Subject changes
+|date = 5 November 2025
+|update = Sailing Technical Pre-Release
+|change = The object was added to the game but unobtainable.
+}}
+{{Subject changes footer}}
+
+{{Shipbuilding}}

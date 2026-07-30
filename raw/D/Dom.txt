@@ -1,0 +1,73 @@
+{{Multi Infobox
+|text1 = Follower
+|item1 =
+{{Infobox NPC
+|name = Dom
+|image = [[File:Dom (follower).png|250px]]
+|release = [[23 July]] [[2025]]
+|update = Varlamore: The Final Dawn Out Now
+|members = Yes
+|location = [[Doom of Mokhaiotl]]
+|options = Talk-to, Pick-up
+|examine = Doom on a small scale.
+|map = No
+|id = 14785,14519
+|leagueRegion = Varlamore
+}}
+|text2 = Item
+|item2 =
+{{Infobox Item
+|name = Dom
+|image = [[File:Dom.png]]
+|release = [[23 July]] [[2025]]
+|update = Varlamore: The Final Dawn Out Now
+|members = Yes
+|quest = No
+|tradeable = No
+|equipable = No
+|stackable = No
+|noteable = No
+|options = Drop
+|examine = Doom on a small scale.
+|value = 1
+|alchable = No
+|weight = .015
+|id = 31130
+|leagueRegion = Varlamore
+}}
+}}
+{{Synced switch
+|version1 = [[File:Dom chathead.png|left]]
+|version2 = [[File:Dom detail.png|left|120px]]
+}}
+'''Dom''' is a [[pet]] dropped by the [[Doom of Mokhaiotl]], and is a much smaller version of it. Dom can only be dropped upon completion of delve level of 6 or higher.
+
+The first Dom players receive will cause the [[burrow hole]] to glow; subsequent Doms will not do so, even if the player loses it.
+
+When a player receives the pet, it will automatically try to appear as their follower. At the same time, a message in the [[Chat Interface|chatbox]] will state {{mes|You have a funny feeling like you're being followed.|color=red}} However, if a player receives a pet while having a follower out (for example, a [[cat]]), it will be placed into their [[inventory]]. When this occurs, the message in the chatbox will instead state {{mes|You feel something weird sneaking into your backpack.|color=red}} If the player is in a clan, the clan broadcast states {{mes|[Player name] has a funny feeling like [he's/she's/they're] being followed: Dom at (number) levels.|color=grey}} The total number of levels completed is tracked rather than kill count like most other boss pets.
+
+If a player's inventory is full '''and''' they have a follower already, they '''will not''' receive the pet; it must instead be claimed from [[Probita]] in [[East Ardougne]].
+
+On [[death]], if a player loses their pet (as a follower or in your inventory) it will wander around the area for 30 seconds before despawning. Even if the player returns in time, the pet cannot be picked up, and can be reclaimed from [[Probita]].
+
+==Item sources==
+{{Drop sources|Dom}}
+
+==Dialogue==
+{{Hastranscript|npc}}
+
+==Gallery==
+<gallery mode="packed" heights="150" style="text-align:left">
+Dom concept art.png|Concept art for Dom, by [[Mod Jerv]].
+</gallery>
+
+==Trivia==
+* "Dom" is the acronym for Doom of Mokhaiotl and not short for Dominic.{{CiteNPC|npc=Dom|quote=[Dom? Is that short for Dominic?] Doom of Mokhaiotl.}} Indeed, all NPCs encountered during the Doom fight use the prefix <code>dom</code> in their config name within the game's code; for example, the Doom's config name is <code>dom_boss</code> and the volatile earth's are <code>dom_shockwave_path_node</code>.
+* Unlike most pets and NPCs, Dom uses routefinding when following the player; as such, it will path around obstacles to reach the player rather than getting stuck like most other pets.
+
+==References==
+{{Reflist}}
+
+{{Doom of Mokhaiotl}}
+{{Pets}}
+[[Category:Collection log items]]

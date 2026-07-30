@@ -1,0 +1,67 @@
+{{External|rs|rsc}}
+{{Otheruses|cooked pike|the raw version|Raw pike}}
+{{Infobox Item
+|name = Pike
+|image = [[File:Pike.png]]
+|release = [[11 June]] [[2001]]
+|update = New fishing skill and more cooking
+|members = No
+|quest = No
+|tradeable = Yes
+|equipable = No
+|stackable = No
+|noteable = Yes
+|edible = Yes
+|options = Eat, Drop
+|examine = Some nicely cooked pike.
+|value = 20
+|weight = 0.500
+|exchange = Yes
+|id = 351
+}}
+[[File:Pike detail.png|left|100px]]
+'''Pike''' is a type of fish that restores 8 [[Hitpoints]] when eaten. It can be obtained by cooking [[raw pike]] on a [[fire]] or [[cooking range]], requiring level 20 [[Cooking]] and granting 80 [[experience]] when successful. When cooking there is a chance to fail, resulting in a [[Burnt fish (trout)|burnt pike]]. The [[burn rate]] decreases as the player's Cooking level increases. Pike is one of a number of foods with a reduced burn rate while using the [[Cooking range (Lumbridge Castle)|Lumbridge Castle range]] with [[Cook's Assistant]] completed. It will stop burning entirely at Cooking level 54, or 49 when using the Lumbridge range.
+
+==Creation==
+===Facility===
+{{Recipe
+|skill1 = Cooking
+|skill1lvl = 20
+|skill1boostable = Yes
+|skill1exp = 80
+|members = No
+|ticks = 1
+|ticksnote = Increases to 4 when using the Make-X functionality.
+|facilities = Cooking range
+|mat1 = Raw pike
+|output1 = Pike
+}}
+
+===Cooking chance===
+{{Skilling success chart|label=Pike cooking chance
+|label1=Fire or Range|low1=78|high1=412|req1=20|color1=gray|image1=Pike.png
+|label2=Lumbridge range|low2=88|high2=432|req2=20|color2=green|image2=Lumbridge Teleport.png
+|label3=Hosidius +5%|low3=90|high3=424|req3=20|color3=red|image3=Pike.png
+|label4=Hosidius +10%|low4=103|high4=437|req4=79|color4=blue|image4=Pike.png
+}}
+
+==Treasure Trails==
+*{{CharlieItem|a pike}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 29 May 2025
+|update = Yama CAs & More!
+|change = Pikes have been exempted from the [[Grand Exchange#Convenience fee and item sink|Grand Exchange convenience fee]].
+}}
+{{Subject changes
+|date = 20 September 2018
+|update = Deadman Experience Cap Increase and Quality of Life Changes
+|change = The [[value]] was changed from 25 to 20.
+}}
+{{Subject changes footer}}
+
+{{Fish}}
+[[Category:Food]]
+[[Category:Items exempt from Grand Exchange tax]]

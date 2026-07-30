@@ -1,0 +1,104 @@
+{{Gone|update=Bounty Hunter Returns}}
+{{Infobox Item
+|name = Bounty crate
+|image = [[File:Bounty crate (discontinued).png]]
+|release = [[31 October]] [[2019]]
+|update = Mobile Anniversary and BH Hotspots
+|removal = [[23 April]] [[2020]]
+|removalupdate = Bounty Hunter Returns
+|members = Yes
+|quest = No
+|tradeable = No
+|equipable = No
+|stackable = No
+|noteable = No
+|options = Open, Drop
+|examine = Are you feeling lucky?
+|value = 40000
+|weight = 1.285
+|id = 24329
+}}
+[[File:Bounty crate (discontinued) detail.png|left|150px]]
+A '''bounty crate''' was an item that contained an assortment of supplies that are commonly used in [[player killing]] activities. In order to purchase it from the [[Bounty Hunter Shop]] for 7 [[Bounty Hunter]] points, players required a [[combat level]] of 50. In addition, [[Ironman Mode|ironmen]] must have had the requirements to obtain the item for themselves. If the crate rolled an item the player did not meet the requirements for, a lower-level item was rolled instead. Ironmen were also unable to obtain [[Mysterious Emblem]]s from the crate. It is unknown how this affected the probabilities of rolling the other items.
+
+Players could buy up to a maximum of five crates, and could purchase an additional five for every target killed in [[Bounty Hunter]].
+
+With Bounty Hunter's rework in 2023, the crates have since been superseded by their tiered [[bounty crate|counterparts]].
+
+==Loot==
+''Estimated drop rates are based off 5,000 crates.''<!--
+
+-->{{#vardefine:BHcrate|{{#expr:
+(1/11) * (
+  1 * {{GEP|Death rune|256}} +
+  1 * {{GEP|Blood rune|169}} +
+  1 * {{GEP|Guthix rest(4)|18}} +
+  1 * {{GEP|Cooked karambwan|88}} +
+  1 * {{GEP|Shark|55}} +
+  1 * {{GEP|Anglerfish|33.5}} +
+  1 * {{GEP|Ranging potion(4)|85}} +
+  1 * {{GEP|Super combat potion(4)|5}} +
+  1 * {{GEP|Saradomin brew(4)|13}} +
+  1 * {{GEP|Super restore(4)|4}} +
+  1 * {{GEP|Sanfew serum(4)|2}}
+) +
+(1/30) * (
+  3 * 75000 * 1 + <!-- emblem -->
+  3 * 150000 * 1 + <!-- emblem -->
+  2 * 300000 * 1 + <!-- emblem -->
+  1 * 600000 * 1 + <!-- emblem -->
+  1 * 1200000 * 1 + <!-- emblem -->
+  1 * {{GEP|Ornate maul handle|1}}
+)
+}}}}
+
+The average bounty crate was worth {{Coins|floor({{#var:BHcrate}})}}.
+{{DropsTableHead}}
+{{DropsLineReward|name=Death rune|quantity=250-262|rarity=1/11|bucket=No}}
+{{DropsLineReward|name=Blood rune|quantity=166-172|rarity=1/11|bucket=No}}
+{{DropsLineReward|name=Guthix rest(4)|quantity=18 (noted)|rarity=1/11|bucket=No}}
+{{DropsLineReward|name=Cooked karambwan|quantity=86-90 (noted)|rarity=1/11|bucket=No}}
+{{DropsLineReward|name=Shark|quantity=54-56 (noted)|rarity=1/11|bucket=No}}
+{{DropsLineReward|name=Anglerfish|quantity=33-34 (noted)|rarity=1/11|bucket=No}}
+{{DropsLineReward|name=Ranging potion(4)|quantity=83-87 (noted)|rarity=1/11|bucket=No}}
+{{DropsLineReward|name=Super combat potion(4)|quantity=5 (noted)|rarity=1/11|bucket=No}}
+{{DropsLineReward|name=Saradomin brew(4)|quantity=13 (noted)|rarity=1/11|bucket=No}}
+{{DropsLineReward|name=Super restore(4)|quantity=4 (noted)|rarity=1/11|bucket=No}}
+{{DropsLineReward|name=Sanfew serum(4)|quantity=2 (noted)|rarity=1/11|bucket=No}}
+{{DropsTableBottom}}
+
+===Tertiary===
+{{DropsTableHead}}
+{{DropsLineReward|name=Mysterious emblem (tier 1)|quantity=1|rarity=3/30|bucket=No}}
+{{DropsLineReward|name=Mysterious emblem (tier 2)|quantity=1|rarity=3/30|bucket=No}}
+{{DropsLineReward|name=Mysterious emblem (tier 3)|quantity=1|rarity=2/30|bucket=No}}
+{{DropsLineReward|name=Mysterious emblem (tier 4)|quantity=1|rarity=1/30|bucket=No}}
+{{DropsLineReward|name=Mysterious emblem (tier 5)|quantity=1|rarity=1/30|bucket=No}}
+{{DropsLineReward|name=Ornate maul handle|quantity=1|rarity=1/30|bucket=No}}
+{{DropsTableBottom}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 21 November 2019
+|update = Twisted League Stats and Changes
+|change = Ironmen can now buy Bounty Hunter crates, limiting supplies to items players can obtain for themselves. The crates will still contain Death and Blood runes, but Mysterious Emblems are entirely unavailable.
+}}
+{{Subject changes
+|date = 14 November 2019
+|update = The Twisted League
+|change = 
+*The price of Bounty Hunter crates has increased from 5 to 7 points, and players now must have a [[combat level]] of 50 to purchase them.
+*A buy limit of five crates has been added; every target kill will allow five more to be purchased.
+}}
+{{Subject changes
+|date = 10 November 2019
+|type = hotfix
+|change = Bounty Hunter crates are temporarily unavailable for purchase from the shop due to excessive farming in the minigame.{{CiteTwitter|author=Old School RuneScape|url=https://twitter.com/OldSchoolRS/status/1193567944497909765|date=11 November 2019|archiveurl=https://reldo.runescape.wiki/i/101671|archivedate=27 May 2020|quote=Update: Bounty Hunter crates are temporarily unavailable for purchase from the shop. In the next update or two we hope to offer a more suitable version that'll be less vulnerable to farming. We apologise for any inconvenience this may cause.}}
+}}
+{{Subject changes footer}}
+
+==References==
+{{reflist}}
+
+{{Bounty Hunter}}

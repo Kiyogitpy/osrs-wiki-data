@@ -1,0 +1,31 @@
+{{External|rs}}
+[[File:Wander range.gif|thumb|An example of a [[Guard|guard's]] wander range.]]
+The '''wander radius''' of a [[non-player character]] refers to the maximum number of [[Game square|game tiles]] it can walk from its [[Spawning|spawn point]]. In general conversation, the term is typically used to describe an NPC's overall wander area, alongside the terms '''wander range''', '''wander distance''', and '''roam range'''. 
+
+With some exceptions, monsters have an invisible square drawn around their spawn point, in which they will randomly wander. Due to the nature of RuneScape's tiles, drawing an odd-numbered square of tiles around a monster results in an equal number of tiles from the centre of the square to any of the tiles along its perimeter; as such, the wander radius refers to this distance from the spawn to the edge, and the range refers to the area of the square itself. 
+
+== Wandering ==
+
+=== Mechanics ===
+As mentioned above, NPC can [[Pathfinding|pathfind]] freely inside all of the drawn square. The NPC will move in a two-step process of first selecting one [[Game square|tile]] at a time inside the wander area, and then pathfinding to the tile selected. This process will also occur outside the wander range, and will only halt if the NPC is in combat, in ''interaction mode'' (see [[Wander radius#Other ranges and radii|other ranges]] below) or when [[retreating]]. The wander range is almost always smaller than the [[Retreat#Max range|maximum range]] of an NPC, but they are independent.{{CiteTwitter|author=Mod Ash|url=https://twitter.com/JagexAsh/status/1444818004882120708|date=3 October 2021|archiveurl=https://web.archive.org/web/20211004001358/https://twitter.com/JagexAsh/status/1444818004882120708|archivedate=4 October 2021|quote=[This might be inside the engine and out of your reach, but do you know if the square area that an NPC is constrained to when it is retreating/fleeing (also, are either of those a term you use?) away from you happens to be the wanderrange + 2?]<br>No, that radius can be modified in the NPC's definition files. Devs may often set it to be slightly larger than the wander range, as you describe, but that's not a rule.}}
+
+=== Examples ===
+[[Bob the Jagex Cat]] has the largest wander range. Bob respawns outside his human [[Unferth|Unferth's]] house in [[Burthorpe]] after each [[system update]], after which he can roam up to 30,000 tiles in any direction.{{CiteTwitter|author=Mod Ash|url=https://twitter.com/JagexAsh/status/640917755697463296|date=7 September 2015|archiveurl=https://reldo.runescape.wiki/i/98213|archivedate=13 March 2023|quote=Outside Turael's house. He can go 30k steps in any direction.}} This is virtually unlimited. [[Cob]] also has a seemingly unlimited wander range, but spawns on [[Zeah]]. Neither Bob nor Cob can cross obstacles or water, thus limiting them to just the walkable tiles on the continents they spawn on. [[Implings]] have the highest wandering radiuses of any other NPCs in the game (100 tiles from their spawn point), and they are able to go almost anywhere as they can also move over invalid tiles and water. They cannot pass through objects, however. 
+
+[[Monkey archer]]s, the [[Black Knight Titan]], and other stationary NPCs have the lowest wander radiuses (zero) due to not being able to move at all. The [[Evil Chicken]] used to also have a wander radius of zero before being retired as a [[random event]].
+
+[[Quest]] NPCs usually have a low wander range, ensuring that players can find them during or to start their quest. An exception is [[Romeo]], who, although always in [[Varrock]], wanders all around the fountain and sometimes enters the [[Varrock General Store|Varrock general store]].
+
+== Other ranges and radiuses ==
+{{See also|Attack range#Monster attack range|Retreat#Retreat interaction range}}
+There are many types of ranges that are calculated for NPCs. Among them is the interaction range. The origin of the interaction range is the south-west tile of the NPC, which will dynamically change as the NPC is moving around.
+
+=== Interaction range ===
+[[File:Interaction range.gif|thumb|The interaction range of a [[Banker (Al Kharid)|banker]] in [[Al Kharid]]. Note the way the banker follows the player at all points inside the green square.]]
+The interaction range, also known as talking range, is the area in which the NPC will remain focused on the player, putting it in a state known as ''interaction mode''. When in interaction mode, the NPC will constantly face the player. ''Interaction mode'' is triggered by initiating dialogue between the player and the NPC, usually through the "talk-to" action. The interaction range is usually only 1, but NPCs in unreachable areas (such as [[Banker|bankers]] or NPCs in prison) will have a bigger interaction range.
+
+==References==
+{{Reflist}}
+
+[[Category:Mechanics]]
+{{Combat Mechanics}}

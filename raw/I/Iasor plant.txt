@@ -1,0 +1,96 @@
+{{Infobox Scenery
+|defver = 5
+|version1 = Stage 1
+|version2 = Stage 2
+|version3 = Stage 3
+|version4 = Stage 4
+|version5 = Grown
+|version6 = Withering
+|version7 = Dead
+|name1 = Iasor plant
+|name2 = Iasor plant
+|name3 = Iasor plant
+|name4 = Iasor plant
+|name5 = Iasor plant
+|name6 = Withering Iasor plant
+|name7 = Dead Iasor plant
+|image1 = [[File:Iasor plant (stage 1).png|x300px]]
+|image2 = [[File:Iasor plant (stage 2).png|x300px]]
+|image3 = [[File:Iasor plant (stage 3).png|x300px]]
+|image4 = [[File:Iasor plant (stage 4).png|x300px]]
+|image5 = [[File:Iasor plant (grown).png|x300px]]
+|image6 = [[File:Withering Iasor plant.png|x300px]]
+|image7 = [[File:Dead Iasor plant.png|x300px]]
+|release = [[10 January]] [[2019]]
+|update = The Kebos Lowlands
+|members = Yes
+|quest = No
+|location = [[Anima patch]]
+|options1 = Inspect, Guide
+|options2 = Inspect, Guide
+|options3 = Inspect, Guide
+|options4 = Inspect, Guide
+|options5 = Inspect, Guide
+|options6 = Inspect, Guide
+|options7 = Clear, Inspect, Guide
+|examine1 = An Iasor plant sapling has been planted in this anima patch.
+|examine2 = An Iasor plant is growing in this anima patch.
+|examine3 = An Iasor plant is growing in this anima patch.
+|examine4 = An Iasor plant is growing in this anima patch.
+|examine5 = A fully grown Iasor plant
+|examine6 = This Iasor plant looks like it is almost out of energy.
+|examine7 = This Iasor plant has died.
+|map = No
+|id1 = 33984
+|id2 = 33985
+|id3 = 33986
+|id4 = 33987
+|id5 = 33988
+|id6 = 33989
+|id7 = 33990
+|leagueRegion = Kourend
+}}
+'''Iasor plant''' is a [[Farming]] plant grown at level 76 Farming. Iasor is a type of [[anima seed|anima plant]], which don't provide any crops but activate special effects while the plant is alive. It is grown by planting an [[iasor seed]] in the [[anima patch]] located in the intermediate tier of the [[Farming Guild]]. The seeds are obtained exclusively from the [[Hespori]]. Planting an Iasor seed gives 100 [[Farming]] [[experience]].
+
+From the moment the seed is planted, the Iasor plant will decrease the chance of farming patches becoming [[Disease (Farming)|diseased]] during growth by 80%{{CiteTwitter|author=Mod Ash|url=https://twitter.com/JagexAsh/status/1116719428006236162|date=12 April 2019|archiveurl=https://reldo.runescape.wiki/i/106798|archivedate=28 May 2020|quote=Attas affects everything except itself and compost bins. Iasor reduces the chance to 20% of what it would otherwise have been, from what I can see in the code. For Kronos info, I'd suggest trying Kieren.}} worldwide. This effect stacks with the effect provided by [[ultracompost]].<ref>{{PlainCiteTwitter|author=Mod Ash|url=https://x.com/JagexAsh/status/1841765407968903625|date=3 October 2024|archiveurl=https://reldo.runescape.wiki/i/27963414|archivedate=7 April 2026|quote=They stack, so if you've got both in effect, you're a LOT less likely to get disease.}}</ref>  The plant will provide this effect for approximately 3.5 days (8 x 640 mins) before dying. To maximise the duration of the plant's effects, it is recommended to plant it ~10 minutes after the [[farming tick]] occurs in the following times (UTC):
+*Day 1: 12:00 AM, 10:40 AM, 9:20 PM
+*Day 2: 8:00 AM, 6:40 PM
+*Day 3: 5:20 AM, 4:00 PM
+*Day 4: 2:40 AM, 1:20 PM
+The next growth stage will occur in approximately {{#expr:floor((640-floor(({{#time:U}} mod 38400) / 60)) / 60)}} hours and {{#expr:(640-floor(({{#time:U}} mod 38400) / 60)) mod 60}} minutes {{Purge|(refresh)|hover=The timer uses the clock from the site cache. Click to refresh it for a more accurate time.}}.
+
+Once the Iasor plant reaches its eighth growth stage (~74 hours after planting), it will begin to take on a withered appearance, indicating the plant will die in the next growth stage, though the benefits will remain until death. In order to reap the Iasor plant's benefits again, players must clear the anima patch and plant another Iasor seed. The plant cannot be resurrected with the [[Resurrect Crops]] spell.
+
+==Farming info==
+{{Farming info
+|name = Iasor plant
+|level = 76
+|patch = [[Anima patch]]
+|seed = {{plink|Iasor seed}}
+|seedsper = 1
+|payment = No
+|time = 5120 minutes (8x640 minutes)
+|plant = [[Iasor plant]]
+|regrow = No
+|plantxp = 100
+|checkxp = No
+|harvestxp = No
+}}
+
+==Growth stages==
+{{Growth stages
+|stage1 = [[File:Iasor plant (stage 1).png|14px]]
+|stage2 = [[File:Iasor plant (stage 2).png|28px]]
+|stage3 = [[File:Iasor plant (stage 3).png|51px]]
+|stage4 = [[File:Iasor plant (stage 4).png|94px]]
+|stage5 = [[File:Iasor plant (grown).png|120px]]
+|stage6 = [[File:Iasor plant (grown).png|120px]]
+|stage7 = [[File:Iasor plant (grown).png|120px]]
+|stage8 = [[File:Withering Iasor plant.png|120px]]
+|stage9 = [[File:Dead Iasor plant.png|120px]]
+}}
+
+==References==
+{{reflist}}
+
+{{Farming plants}}

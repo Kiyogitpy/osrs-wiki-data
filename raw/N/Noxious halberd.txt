@@ -1,0 +1,103 @@
+{{External|rs=Noxious scythe}}
+{{Infobox Item
+|name = Noxious halberd
+|image = [[File:Noxious halberd.png]]
+|release = [[28 August]] [[2024]]
+|update = Araxxor
+|aka = Nally, Nox
+|members = Yes
+|quest = No
+|tradeable = Yes
+|equipable = Yes
+|stackable = No
+|noteable = Yes
+|options = Wield, Drop
+|examine = A venomous halberd created from the parts of an araxyte.
+|value = 500000
+|weight = 2.721
+|exchange = Yes
+|id = 29796
+|leagueRegion = Morytania
+}}
+[[File:Noxious halberd detail.png|left|140px]]
+The '''noxious halberd''' is a two-handed [[polearm]] requiring level 80 [[Attack]] to wield. It is created by combining three untradeable components — the [[noxious point]], [[noxious blade]], and [[noxious pommel]], all of which are rare drops from [[Araxxor]].
+
+As with all other polearms, the noxious halberd has a range of two tiles. Its most notable traits are that it attacks on a 5-tick cycle rather than 7, has more slash and strength bonus compared to the [[crystal halberd]] and has a 33% chance (50% with a [[Serpentine helm]] equipped) to [[venom|envenom]] the target (if not venom immune).
+
+The noxious halberd will always deal the player's [[max hit]] when hitting the [[Acidic Araxyte|acidic]], [[Mirrorback Araxyte|mirrorback]], and [[Ruptura Araxyte|ruptura araxytes]] that hatch during the fight with Araxxor. It can also deal full damage to the [[Corporeal Beast]] when on the stab attack style.
+
+==Combat stats==
+{{Infobox Bonuses
+|astab = +80
+|aslash = +132
+|acrush = 0
+|amagic = 0
+|arange = 0
+|dstab = 0
+|dslash = 0
+|dcrush = 0
+|dmagic = 0
+|drange = 0
+|str = +142
+|rstr = 0
+|mdmg = 0
+|prayer = 0
+|slot = 2h
+|speed = 5
+|attackrange = 2
+|combatstyle = Polearm
+|image = [[File:Noxious halberd equipped male.png|250px]]
+|altimage = [[File:Noxious halberd equipped female.png|250px]]
+}}
+
+{{CombatStyles|Polearm|speed=5|attackrange=2}}
+
+==Creation==
+{{Recipe
+|skill1 = Smithing
+|skill1lvl = 72
+|skill1exp = 100
+|skill1boostable = Yes
+|skill2 = Crafting
+|skill2lvl = 72
+|skill2exp = 100
+|skill2boostable = Yes
+|members = Yes
+|ticks = 
+|mat1 = Noxious point
+|mat2 = Noxious blade
+|mat3 = Noxious pommel
+|output1 = Noxious halberd
+}}
+
+==Special attack==
+[[File:Virulence.gif|thumb|200px|A player performs the noxious halberd's special attack, ''Virulence''.]]
+The noxious halberd has a [[special attack]], ''Virulence'', which consumes 50% of the wielder's special attack energy. ''Virulence'' can only be used if the player is afflicted with [[poison]] or [[venom]], and instantly cures the condition; attempting to use the special attack while not poisoned/venomed will give the message {{mes|You can only use this special attack whilst you are poisoned.}}. The player's next accurate attack with the halberd will have its minimum hit increased by the damage the player would have taken from their cured affliction. This effect is lost if the player changes weapon or logs out.
+
+For example, a poisoned player who is poised to take 16 poison damage can use ''Virulence'' to cure themselves, and their next accurate attack will do a damage roll between 16 and their max hit.
+
+Note that ''Virulence'' does not give any period of immunity towards poison and venom.
+
+==Sound effects==
+{{SFXTableHead}}
+{{SFXLine|file=Equip staff.wav|desc=Wielding}}
+{{SFXLine|file=Staff attack (stab).wav|desc=Attacking, with stab}}
+{{SFXLine|file=Scythe attack (slash).wav|desc=Attacking, with slash}}
+{{SFXLine|file=Virulence buildup.wav|desc=Special attack buildup}}
+{{SFXLine|file=Virulence impact.wav|desc=Special attack}}
+{{SFXTableBottom}}
+
+==Used in recommended equipment==
+{{Used in recommended equipment}}
+
+==Gallery==
+<gallery mode="packed" heights="180" style="text-align:left">
+Noxious halberd design exploration.png|Early design explorations of the noxious halberd, by [[Mod Skylark]].
+</gallery>
+
+==Trivia==
+* The process to create the weapon is similar to that of the [[abyssal bludgeon]]; both items require the player to obtain three untradeable pieces in order to create said item.
+
+{{Araxxor}}
+{{Slash weapons}}
+[[Category:Weapons with Special attacks]]

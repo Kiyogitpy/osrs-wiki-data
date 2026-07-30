@@ -1,0 +1,95 @@
+{{Mmgtable
+|Activity = Catching [[Raw sardine|sardines]] & [[Raw herring|herring]]
+|Image = [[File:Draynor Village.png|400px]]
+|Skill = {{SCP|Fishing|10}} (30+ recommended)<br/>{{SCP|Combat|15+}} Recommended
+|Item = [[Fishing rod]]
+|Quest = None
+|Intensity = Low
+|Other = None
+|Experience1 = Fishing
+|Experience1num = .5273*20 + .4727*30
+|isperkill = y
+|kph = 494
+|kph name = Catches per hour
+|Input1 = Fishing bait
+|Input1num = 1
+|Output1 = Raw sardine
+|Output1num = .53
+|Output2 = Raw herring
+|Output2num = .47
+|Location = [[Draynor Village]]
+|Category = Skilling
+|SkillCategory = Fishing
+|Members = No
+|Details = 
+''The profitability of this method varies by fishing level.  The chart above is based on fishing level 30.  For other levels, please consult the profitability chart below.
+
+Currently [[raw sardines]] are worth {{Coins|{{GEP|Raw sardine}}}} and [[raw herring]] are worth {{Coins|{{GEP|Raw herring}}}} at the [[grand exchange]].  This guide assumes you bank and sell both types.  If there is an extremely large discrepancy in these prices, you may find it more profitable to simply drop the cheaper one rather than banking them.
+
+Just south-west of the [[Draynor Village]] bank, there are some spots to bait fish.  If you need to get a [[fishing rod]] or replenish your supply of [[fishing bait]], you can visit the [[Gerrant's Fishy Business.|fishing shop]] in [[Port Sarim]].  If you are below {{SCP|Combat|15}}, you may get attacked by the aggressive [[dark wizard]]s that patrol the area.
+
+The profit listed in the table above is based on fishing level {{SCP|Fishing|30}}.  As your fishing level increases, you catch fish faster and a higher proportion of the fish caught are the more profitable herring. Starting at level {{SCP|Fishing|57}}, you will catch more herring than sardines.  Because the quality of your catch improves as level increases, the profit is not simply proportional to the catch speed your fishing level provides.  The following chart demonstrates how profitability scales with fishing level.
+
+Note that you can bait fish with just level {{SCP|Fishing|5}}, but you cannot catch herring until level {{SCP|Fishing|10}}, which severely limits profitability.
+}}
+
+{| class="wikitable sortable"
+|+ Profitability of bait fishing, by level (per hour)
+|-
+! {{SCP|Fishing}} Level
+! % Herring
+! Trips
+! Total Fish
+! Fish Caught
+! {{plink|Coins}} Profit
+! Profit/Fish
+! {{SCP|Fishing}} Experience
+! {{SCP|Fishing}} Exp/Fish
+|-
+| 5 || 0% || 7 || 182 || {{plink|Raw sardine}} x182<br/>{{plink|Raw herring}} x0 || {{Coins|{{GEP|Raw sardine|182}}+{{GEP|Raw herring|0}}-{{GEP|Fishing bait|182}}}} || {{Coins|{{GEP|Raw sardine|1.0000}}+{{GEP|Raw herring|0.0000}}-{{GEP|Fishing bait}}}} || 3,640 || 20
+|-
+| 10 || 45% || 13 || 338 || {{plink|Raw sardine}} x183<br/>{{plink|Raw herring}} x155 || {{Coins|{{GEP|Raw sardine|183}}+{{GEP|Raw herring|155}}-{{GEP|Fishing bait|338}}}} || {{Coins|{{GEP|Raw sardine|0.5422}}+{{GEP|Raw herring|0.4578}}-{{GEP|Fishing bait}}}} || 8,310 || 24.57
+|-
+| 20 || 46% || 16 || 416 || {{plink|Raw sardine}} x225<br/>{{plink|Raw herring}} x191 || {{Coins|{{GEP|Raw sardine|225}}+{{GEP|Raw herring|191}}-{{GEP|Fishing bait|416}}}} || {{Coins|{{GEP|Raw sardine|0.5394}}+{{GEP|Raw herring|0.4603}}-{{GEP|Fishing bait}}}} || 10,230 || 24.60
+|-
+| 30 || 47% || 19 || 494 || {{plink|Raw sardine}} x260<br/>{{plink|Raw herring}} x234 || {{Coins|{{GEP|Raw sardine|260}}+{{GEP|Raw herring|234}}-{{GEP|Fishing bait|494}}}} || {{Coins|{{GEP|Raw sardine|0.5273}}+{{GEP|Raw herring|0.4727}}-{{GEP|Fishing bait}}}} || 12,220 || 24.73
+|-
+| 40 || 48% || 22 || 572 || {{plink|Raw sardine}} x298<br/>{{plink|Raw herring}} x274 || {{Coins|{{GEP|Raw sardine|298}}+{{GEP|Raw herring|274}}-{{GEP|Fishing bait|572}}}} || {{Coins|{{GEP|Raw sardine|0.5217}}+{{GEP|Raw herring|0.4783}}-{{GEP|Fishing bait}}}} || 14,180 || 24.78
+|-
+| 50 || 49% || 25 || 650 || {{plink|Raw sardine}} x329<br/>{{plink|Raw herring}} x321 || {{Coins|{{GEP|Raw sardine|329}}+{{GEP|Raw herring|321}}-{{GEP|Fishing bait|650}}}} || {{Coins|{{GEP|Raw sardine|0.5064}}+{{GEP|Raw herring|0.4936}}-{{GEP|Fishing bait}}}} || 16,210 || 24.94
+|-
+| 60 || 51% || 27 || 702 || {{plink|Raw sardine}} x344<br/>{{plink|Raw herring}} x358 || {{Coins|{{GEP|Raw sardine|344}}+{{GEP|Raw herring|358}}-{{GEP|Fishing bait|702}}}} || {{Coins|{{GEP|Raw sardine|0.4903}}+{{GEP|Raw herring|0.5097}}-{{GEP|Fishing bait}}}} || 17,620 || 25.10
+|-
+| 70 || 52% || 29|| 754 || {{plink|Raw sardine}} x361<br/>{{plink|Raw herring}} x393 || {{Coins|{{GEP|Raw sardine|361}}+{{GEP|Raw herring|393}}-{{GEP|Fishing bait|754}}}} || {{Coins|{{GEP|Raw sardine|0.4790}}+{{GEP|Raw herring|0.5210}}-{{GEP|Fishing bait}}}} || 19,010 || 25.21
+|-
+| 80 || 54% || 31 || 806 || {{plink|Raw sardine}} x371<br/>{{plink|Raw herring}} x435 || {{Coins|{{GEP|Raw sardine|371}}+{{GEP|Raw herring|435}}-{{GEP|Fishing bait|806}}}} || {{Coins|{{GEP|Raw sardine|0.4605}}+{{GEP|Raw herring|0.5395}}-{{GEP|Fishing bait}}}} || 20,470 || 25.40
+|-
+| 90 || 56% || 33 || 858 || {{plink|Raw sardine}} x381<br/>{{plink|Raw herring}} x447 || {{Coins|{{GEP|Raw sardine|381}}+{{GEP|Raw herring|447}}-{{GEP|Fishing bait|858}}}} || {{Coins|{{GEP|Raw sardine|0.4446}}+{{GEP|Raw herring|0.5554}}-{{GEP|Fishing bait}}}} || 21,930 || 25.55
+|-
+| 99 || 57% || 34 || 884 || {{plink|Raw sardine}} x377<br/>{{plink|Raw herring}} x507 || {{Coins|{{GEP|Raw sardine|377}}+{{GEP|Raw herring|507}}-{{GEP|Fishing bait|884}}}} || {{Coins|{{GEP|Raw sardine|0.4260}}+{{GEP|Raw herring|0.5740}}-{{GEP|Fishing bait}}}} || 22,750 || 25.74
+|}
+
+This table assumes fishing until an inventory of 26 fish is filled and it takes ~15 seconds per banking cycle of travel.
+
+===Cooking===
+The [[raw sardines]] and [[raw herring]] can be cooked; however, this cuts deeply into your profits and is not recommended if your aim is simply to accumulate {{plink|coins}}.  [[Grand exchange]] prices between the cooked and uncooked versions are often unfavourable.  Also, there is a chance to burn the fish and make it worthless if your cooking level is not sufficiently high.
+
+{| class="wikitable sortable"
+|+ Cooking Profitability
+|-
+! Fish
+! Minimum {{SCP|Cooking}} Level
+! {{SCP|Cooking}} Level to never burn
+! {{SCP|Cooking}} Experience
+! Uncooked Price
+! Cooked Price
+! Profit/Loss
+! GP/EXP
+|-
+| {{plink|Sardine}} || 1 || 38 || 40 || {{Coins|{{GEP|raw_sardine}}}} || {{Coins|{{GEP|sardine}}}} || {{Coins|{{GEP|sardine}}-{{GEP|raw_sardine}}}} || {{Coins|({{GEP|sardine}}-{{GEP|raw_sardine}})/40}}
+|-
+| {{plink|Herring}} || 5 || 41 || 50 || {{Coins|{{GEP|raw_herring}}}} || {{Coins|{{GEP|herring}}}} || {{Coins|{{GEP|herring}}-{{GEP|raw_herring}}}} || {{Coins|({{GEP|herring}}-{{GEP|raw_herring}})/50}}
+|}
+
+{{Money making}}
+[[Category:MMG/F2P]]

@@ -1,0 +1,371 @@
+'''Configure-Charges''' is a setting that can be enabled in the bank. When enabled, you can configure items that require charges so that when they are withdrawn from the bank, they automatically fill to a set amount of charges if you have the required items to charge your item in your bank.
+
+==Bank item options==
+This option is enabled in the [[Bank#Settings|Bank settings menu]].
+===Configure-Charges===
+{| class="wikitable sortable"
+! colspan="2" |Item
+! Max charge
+! Materials to fully charge
+|-
+|{{plinkt|Accursed sceptre}}
+|rowspan="4" |16,000 
+|rowspan="4" |16,000 [[revenant ether]]
+|-
+|{{plinkt|Accursed sceptre (a)}}
+|-
+|{{plinkt|Thammaron's sceptre}}
+|-
+|{{plinkt|Thammaron's sceptre (a)}}
+|-
+|{{plinkt|Alchemist's amulet}}
+|5,000 
+|500 [[amulets of chemistry]]
+|-
+|{{plinkt|Amulet of blood fury}}
+|30,000
+|3 [[Blood shard]]s
+|-
+|{{plinkt|Arclight}}
+|10,000 
+|30 [[Ancient shard]]s
+|-
+|{{plinkt|Ash sanctifier}}
+|2,147,483,647 
+|214,748,364.7 [[Death rune]]s
+|-
+|{{plinkt|Blade of saeldor}}
+|20,000 
+|200 [[Crystal shard]]s
+|-
+|{{plinkt|Bonecrusher}}
+|rowspan="2" |2,147,483,647 
+|rowspan="2" |85,899,345.88 [[Ecto-token]]s
+|-
+|{{plinkt|Bonecrusher necklace}}
+|-
+|{{plinkt|Bow of faerdhinen}}
+|20,000 
+|200 [[Crystal shard]]s
+|-
+|{{plinkt|Bracelet of ethereum}}
+|16,000 
+|16,000 [[Revenant ether]]
+|-
+|{{plinkt|Bryophyta's staff}}
+|1,000 
+|1,000 [[Nature rune]]s
+|-
+|{{plinkt|Celestial ring}}
+|rowspan="2" |10,000 
+|rowspan="2" |10,000 [[Stardust]]
+|-
+|{{plinkt|Celestial signet}}
+|-
+|{{plinkt|Circlet of water}}
+|500,000 
+|2,500,000 [[Water rune]]s
+|-
+|{{plinkt|Cowbell amulet}}
+|1,000 
+|1000 [[Air rune]]s
+|-
+|{{plinkt|Crystal helm}}
+|20,000 
+|200 [[Crystal shard]]s
+|-
+|{{plinkt|Crystal body}}
+|20,000 
+|200 [[Crystal shard]]s
+|-
+|{{plinkt|Crystal legs}}
+|20,000 
+|200 [[Crystal shard]]s
+|-
+|{{plinkt|Crystal bow}}
+|20,000 
+|200 [[Crystal shard]]s
+|-
+|{{plinkt|Crystal halberd}}
+|20,000 
+|200 [[Crystal shard]]s
+|-
+|{{plinkt|Crystal shield}}
+|20,000 
+|200 [[Crystal shard]]s
+|-
+|{{plinkt|Crystal axe}}
+|20,000 
+|200 [[Crystal shard]]s
+|-
+|{{plinkt|Crystal felling axe}}
+|20,000 
+|200 [[Crystal shard]]s
+|-
+|{{plinkt|Crystal pickaxe}}
+|20,000 
+|200 [[Crystal shard]]s
+|-
+|{{plinkt|Crystal harpoon}}
+|20,000 
+|200 [[Crystal shard]]s
+|-
+|{{plinkt|Dizana's quiver}}
+|rowspan="2" |20,000 
+|rowspan="2" |20,000 [[Sunfire splinters]]
+|-
+|{{plinkt|Dizana's quiver (l)}}
+|-
+|{{plinkt|Echo boots}}
+|60,000 
+|10 [[Echo crystal]]s
+|-
+|{{plinkt|Eye of ayak}}
+|50,000 
+|50,000 [[Demon tears]] ''or'' 100,000 [[Death rune|Deaths]] and 50,000 [[Chaos rune|Chaos runes]]
+|-
+|{{plinkt|Giantsoul amulet}}
+|16,000 
+|16,000 [[Big bones]] and 16,000 [[Law rune]]s
+|-
+|{{plinkt|Horn of plenty}}
+|20,000 
+|20,000 [[Gryphon feather]]s
+|-
+|{{plinkt|Pendant of ates}}
+|1,000 
+|1,000 [[Frozen tear]]s
+|-
+|{{plinkt|Ring of shadows}}
+|1,000 
+|1,000 [[Blood rune|Bloods]], 1,000 [[Soul rune|Souls]], 1,000 [[Death rune|Deaths]], and 1,000 [[Law rune]]s
+|-
+|{{plinkt|Ring of suffering (r)}}
+|rowspan="2" |100,000 
+|rowspan="2" |2,500 [[Ring of recoil|Rings of recoil]]s
+|-
+|{{plinkt|Ring of suffering (ri)}}
+|-
+|{{plinkt|Sailors' amulet}}
+|10,000 
+|1,000 [[Law rune|Laws]] and 10,000 [[Water rune]]s
+|-
+|{{plinkt|Sanguinesti staff}}
+|rowspan="2" |20,000 
+|rowspan="2" |60,000 [[Blood rune]]s
+|-
+|{{plinkt|Holy sanguinesti staff}}
+|-
+|{{plinkt|Serpentine helm}}
+|rowspan="3" |11,000 
+|rowspan="3" |11,000 [[Zulrah's scales]]
+|-
+|{{plinkt|Magma helm}}
+|-
+|{{plinkt|Tanzanite helm}}
+|-
+|{{plinkt|Soul bearer}}
+|1,000 
+|1,000 [[Blood rune|Bloods]] and 1,000 [[Soul rune]]s
+|-
+|{{plinkt|Tome of earth}}
+|20,000 
+|1,000 [[Soiled page]]s
+|-
+|{{plinkt|Tome of fire}}
+|20,000 
+|1,000 [[Burnt page]]s ''or'' 1,000 [[Searing page]]s
+|-
+|{{plinkt|Tome of water}}
+|20,000 
+|1,000 [[Soaked page]]s
+|-
+|{{plinkt|Tonalztics of ralos}}
+|20,000 
+|20,000 [[Sunfire splinters]]
+|-
+|{{plinkt|Toxic blowpipe}}
+|rowspan="2" |16,383 
+|rowspan="2" |16,383 [[Zulrah's scales]]
+|-
+|{{plinkt|Blazing blowpipe}}
+|-
+|{{plinkt|Toxic staff of the dead}}
+|11,000 
+|11,000 [[Zulrah's scales]]
+|-
+|{{plinkt|Trident of the seas (e)}}
+|rowspan="2" |20,000 
+|rowspan="2" |20,000 [[Death rune|Deaths]], 20,000 [[Chaos rune|Chaos]], 100,000 [[Fire rune]]s, and 200,000 [[Coins]]
+|-
+|{{plinkt|Trident of the seas (e) (o)}}
+|-
+|{{plinkt|Trident of the seas}}
+|rowspan="2" |2,500 
+|rowspan="2" |2,500 [[Death rune|Deaths]], 2,500 [[Chaos rune|Chaos]], 12,500 [[Fire rune]]s, and 25,000 [[Coins]]
+|-
+|{{plinkt|Trident of the seas (o)}}
+|-
+|{{plinkt|Trident of the swamp (e)}}
+|rowspan="2" |20,000 
+|rowspan="2" |20,000 [[Zulrah's scales]], 20,000 [[Death rune|Deaths]], 20,000 [[Chaos rune|Chaos]] and 100,000 [[Fire rune]]s
+|-
+|{{plinkt|Trident of the swamp (e) (o)}}
+|-
+|{{plinkt|Trident of the swamp}}
+|rowspan="2" |2,500 
+|rowspan="2" |2,500 [[Zulrah's scales]], 2,500 [[Death rune|Deaths]] 2,500 [[Chaos rune|Chaos]], and 12,500 [[Fire rune]]s
+|-
+|{{plinkt|Trident of the swamp (o)}}
+|-
+|{{plinkt|Tumeken's shadow}}
+|rowspan="2" |20,000 
+|rowspan="2" |40,000 [[Soul rune|Souls]] and 100,000 [[Chaos rune]]s
+|-
+|{{plinkt|Corrupted tumeken's shadow}}
+|-
+|{{plinkt|Ursine chainmace}}
+|rowspan="2" |16,000 
+|rowspan="2" |16,000 [[revenant ether]]
+|-
+|{{plinkt|Viggora's chainmace}}
+|-
+|{{plinkt|Venator bow}}
+|rowspan="2" |50,000 
+|rowspan="2" |50,000 [[Ancient essence]]
+|-
+|{{plinkt|Echo venator bow}}
+|-
+|{{plinkt|Warped sceptre}}
+|20,000 
+|40,000 [[Chaos rune|Chaos]] and 100,000 [[Earth rune]]s
+|-
+|{{plinkt|Webweaver bow}}
+|rowspan="2" |16,000 
+|rowspan="2" |16,000 [[revenant ether]]
+|-
+|{{plinkt|Craw's bow}}
+|-
+|{{plinkt|Xeric's talisman}}
+|1,000 
+|1,000 [[Lizardman fang]]s
+|}
+
+==Charging==
+To fully charge each unique item on this list, you’ll need the following resources, '''excluding''' the Ash Sanctifier, as it significantly increases the total cost.
+
+{| class="wikitable sortable align-left-2" style="margin:0"
+|+ Charging Requirements{{efn|name=distinct|Items that are closely related variants with the same charging mechanics are combined into a single entry for simplicity. '''For example, Accursed sceptre, Accursed sceptre (a), Thammaron's sceptre, and Thammaron's sceptre (a)''' all share identical charging requirements. While it is possible to own multiple variants, most players typically use only one, so they are listed as a single entry here. The '''Ash Sanctifier is excluded''', as including it would significantly increase the total cost.}}{{efn|name=morethanneeded|Two items on this list can use more than one type of charge. The '''Eye of Ayak''' can be charged with 100,000 death runes, 50,000 chaos runes, or 50,000 demon tears, and the '''Tome of Fire''' can be charged with 1,000 searing pages or 1,000 burnt pages. '''Both charging requirements are included in the table''' for completeness.}}{{efn|name=upgradedversion|When an item has multiple variants that differ only in maximum charges, '''Both charging requirements are included in the table''' for completeness. For example, the Trident of the Seas (e) holds up to 20,000 charges, while the standard Trident of the Seas holds only 2,500 charges.}}
+! colspan="2" |'''Resource''' 
+! style="width:108px;" |'''Cost'''
+|-
+|{{plinkt|Air rune}} x 1,000
+|{{Coins|{{GEP|Air rune|1000}}}}
+|-
+|{{plinkt|Blood rune}} x 62,000
+|{{Coins|{{GEP|Blood rune|62000}}}}
+|-
+|{{plinkt|Chaos rune}} x 287,500
+|{{Coins|{{GEP|Chaos rune|287500}}}}
+|-
+|{{plinkt|Death rune}} x 102,500
+|{{Coins|{{GEP|Death rune|102500}}}}
+|-
+|{{plinkt|Fire rune}} x 225,000
+|{{Coins|{{GEP|Fire rune|225000}}}}
+|-
+|{{plinkt|Law rune}} x 18,000
+|{{Coins|{{GEP|Law rune|18000}}}}
+|-
+|{{plinkt|Nature rune}} x 1,000
+|{{Coins|{{GEP|Nature rune|1000}}}}
+|-
+|{{plinkt|Soul rune}} x 2,000
+|{{Coins|{{GEP|Soul rune|2000}}}}
+|-
+|{{plinkt|Water rune}} x 2,520,000
+|{{Coins|{{GEP|Water rune|2520000}}}}
+|-
+|{{plinkt|Soiled page}} x 1,000
+|{{Coins|{{GEP|Soiled page|1000}}}}
+|-
+|{{plinkt|Soaked page}} x 1,000
+|{{Coins|{{GEP|Soaked page|1000}}}}
+|-
+|{{plinkt|Burnt page}} x 1,000
+|{{Coins|{{GEP|Burnt page|1000}}}}
+|-
+|{{plinkt|Searing page}} x 1,000
+|{{Coins|{{GEP|Searing page|1000}}}}
+|-
+|{{plinkt|Revenant ether}} x 64,000
+|{{Coins|{{GEP|Revenant ether|64000}}}}
+|-
+|{{plinkt|Zulrah's scales}} x 60,883
+|{{Coins|{{GEP|Zulrah's scales|60883}}}}
+|-
+|{{plinkt|Sunfire splinters}} x 40,000
+|{{Coins|{{GEP|Sunfire splinters|40000}}}}
+|-
+|{{plinkt|Ancient essence}} x 50,000
+|{{Coins|{{GEP|Ancient essence|50000}}}}
+|-
+|{{plinkt|Frozen tear}} x 1,000
+|{{Coins|{{GEP|Frozen tear|1000}}}}
+|-
+|{{plinkt|Demon tear}} x 50,000
+|{{Coins|{{GEP|Demon tear|50000}}}}
+|-
+|{{plinkt|Lizardman fang}} x 1,000
+|{{Coins|{{GEP|Lizardman fang|1000}}}}
+|-
+|{{plinkt|Blood shard}} x 3
+|{{Coins|{{GEP|Blood shard|3}}}}
+|-
+|{{plinkt|Echo crystal}} x 10
+|{{Coins|{{GEP|Echo crystal|10}}}}
+|-
+|{{plinkt|Big bones}} x 16,000
+|{{Coins|{{GEP|Big bones|16000}}}}
+|-
+|{{plinkt|Gryphon feather}} x 20,000
+|{{Coins|{{GEP|Gryphon feather|20000}}}}
+|-
+|{{plinkt|Amulet of chemistry}} x 500
+|{{Coins|{{GEP|Amulet of chemistry|500}}}}
+|-
+|{{plinkt|Ring of recoil}} x 2,500
+|{{Coins|{{GEP|Ring of recoil|2500}}}}
+|-
+|{{plinkt|Coins}} x 225,000
+|{{Coins|225000}}
+|-
+|{{plinkt|Crystal shard}} x 2,400
+|{{Coins|({{GEP|Enhanced crystal teleport seed}}/150)*2400}}
+|-
+|{{plinkt|Ecto-token}} x 85,899,345.88
+|{{NA|Untradeable}}
+|-
+|{{plinkt|Ancient shard}} x 30
+|{{NA|Untradeable}}
+|-
+|{{plinkt|Stardust}} x 10,000
+|{{NA|Untradeable}}
+|}
+{| class="wikitable align-left-2" style="margin:0"
+! style="width:221px;" |'''Total cost'''
+| style="text-align:right;" | {{Coins|{{GEP|Revenant ether|64000}}+{{GEP|Zulrah's scales|60883}}+{{GEP|Air rune|1000}}+{{GEP|Blood rune|62000}}+{{GEP|Blood shard|3}}+{{GEP|Death rune|102500}}+{{GEP|Chaos rune|287500}}+{{GEP|Fire rune|225000}}+{{GEP|Water rune|2520000}}+{{GEP|Law rune|18000}}+{{GEP|Echo crystal|10}}+{{GEP|Soul rune|2000}}+{{GEP|Soiled page|1000}}+{{GEP|Soaked page|1000}}+{{GEP|Burnt page|1000}}+{{GEP|Searing page|1000}}+{{GEP|Amulet of chemistry|500}}+{{GEP|Ring of recoil|2500}}+{{GEP|Sunfire splinters|40000}}+{{GEP|Ancient essence|50000}}+{{GEP|Big bones|16000}}+{{GEP|Gryphon feather|20000}}+{{GEP|Frozen tear|1000}}+{{GEP|Demon tear|50000}}+{{GEP|Lizardman fang|1000}}+{{GEP|Nature rune|1000}}+225000+(({{GEP|Enhanced crystal teleport seed}}/150)*2400)}}
+
+|}
+{| class="wikitable"
+|+ Fully charging the [[Ash sanctifier]] requires:
+|-
+! colspan="2" |Resource 
+!Cost
+|-
+|{{plinkt|Death rune}} x 214,748,364.7
+|{{Coins|{{GEP|Death rune|214748364.7}}}}
+|}
+{{notelist}}
+
+[[Category:Mechanics]]

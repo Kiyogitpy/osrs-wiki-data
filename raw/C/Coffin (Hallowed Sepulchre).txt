@@ -1,0 +1,315 @@
+{{Infobox Scenery
+|version1 = Closed
+|version2 = Opened
+|name = Coffin
+|image1 = [[File:Coffin (Hallowed Sepulchre).png|293px]]
+|image2 = [[File:Coffin (Hallowed Sepulchre, looted).png|300px]]
+|release = [[4 June]] [[2020]]
+|update = Darkmeyer
+|members = Yes
+|quest = No
+|location = [[Hallowed Sepulchre]]
+|options1 = Search-for-traps
+|options2 = None
+|examine1 = Could either contain treasure or perhaps something unpleasant. Only one way to figure out.
+|examine2 = A coffin which has been looted. There probably isn't any treasure left.
+|map = No
+|id1 = 38830<!-- floor 1-4 -->,38832,38834,38836 <!-- floor 5 -->
+|id2 = 38831<!-- floor 1-4 -->,38833,38835,38837 <!-- floor 5 -->
+}}
+'''Coffins''' can be found on all floors of the [[Hallowed Sepulchre]]. They require 66 [[Thieving]]{{Boostable|yes}} to loot, granting 200 experience when successfully looted. The player will need to pass a [[Hallowed Sepulchre#Requirements|skilling challenge]] and there must be time left before they can attempt to loot it. When failing to loot the coffin, the player will be [[poison]]ed.
+
+The [[strange old lockpick]] has an increased success chance at opening a coffin, and increases the looting speed, when compared to the standard [[lockpick]]. It will not use any charges to do this.{{CiteReddit|author=Mod Husky|url=https://www.reddit.com/r/2007scape/comments/gzrpvi/problems_with_the_hallowed_sepulchre/fthzut1|title=Darkmeyer Improvements|quote=did you know that the strange old lockpick already has a higher success rate than a normal one, you can still fail but it's a bit lower|date=9 June 2020|archiveurl=https://reldo.runescape.wiki/i/97787|archivedate=13 June 2020}}
+
+Coffins will always give the player [[hallowed mark]]s. The number received depends on which floor the coffin is looted on.{{CiteTwitter|author=Mod Husky|url=https://twitter.com/JagexHusky/status/1273653084334493696|date=18 June 2020|archiveurl=https://reldo.runescape.wiki/i/100859|archivedate=18 June 2020|quote=Well, it's my birthday tomorrow and scuffed flames appear to be fixed so I'm in a good mood. As a result here's the ever so requested droprates from the sepulchre put together nicely on these images by @JagexRy}}
+
+{| class="wikitable" style="text-align:center;"
+!Floor
+!Hallowed marks{{anchor|Marks}}
+|-
+|1||1
+|-
+|2||2-3
+|-
+|3||3-5
+|-
+|4||3-6
+|-
+|5||4-6
+|}
+
+Upon opening any coffin excluding the [[Grand Hallowed Coffin]], there is a 1% chance of a ghostly knight who once served their [[Justiciar]]s to appear. These are the Knights of the [[Knight of the Unicorn|Unicorn]], [[Knight of the Wolf|Wolf]], [[Knight of the Lion|Lion]], and [[Knight of the Owl|Owl]]. The Grand Hallowed Coffin has a chance for the [[Archpriest of the Unicorn]] to appear instead. After encountering them (with or without an [[amulet of ghostspeak]]), they will appear in the Hallowed Sepulchre's lobby if players wear a [[ring of visibility]] or [[ring of shadows]].
+
+{{ToC|limit=1}}
+
+==Locations==
+{{ObjectTableHead}}
+{{ObjectLocLine
+|name = Coffin (Hallowed Sepulchre)
+|location = [[Hallowed Sepulchre]], Floor 1, Lower level
+|members = Yes
+|mapID = -1
+|plane = 0
+|x:2272,y:5972
+|mtype = pin
+|dropversion = Low,Mid,High
+|leagueRegion = morytania
+}}
+{{ObjectLocLine
+|name = Coffin (Hallowed Sepulchre)
+|location = [[Hallowed Sepulchre]], Floor 2, Upper level
+|members = Yes
+|mapID = -1
+|plane = 1
+|x:2528,y:6004
+|x:2524,y:5960
+|mtype = pin
+|dropversion = Low,Mid,High
+|leagueRegion = morytania
+}}
+{{ObjectLocLine
+|name = Coffin (Hallowed Sepulchre)
+|location = [[Hallowed Sepulchre]], Floor 3, Upper level
+|members = Yes
+|mapID = -1
+|plane = 1
+|x:2400,y:5868
+|x:2386,y:5846
+|x:2418,y:5828
+|dropversion = Low,Mid,High
+|leagueRegion = morytania
+}}
+{{ObjectLocLine
+|name = Coffin (Hallowed Sepulchre)
+|location = [[Hallowed Sepulchre]], Floor 4, Upper level
+|members = Yes
+|mapID = -1
+|plane = 1
+|x:2553,y:5852
+|mtype = pin
+|dropversion = Mid,High
+|leagueRegion = morytania
+}}
+{{ObjectLocLine
+|name = Coffin (Hallowed Sepulchre)
+|location = [[Hallowed Sepulchre]], Floor 4, Lower level
+|members = Yes
+|mapID = -1
+|plane = 0
+|x:2542,y:5842
+|mtype = pin
+|dropversion = Mid,High
+|leagueRegion = morytania
+}}
+{{ObjectLocLine
+|name = Coffin (Hallowed Sepulchre)
+|location = [[Hallowed Sepulchre]], Floor 5, Middle level
+|members = Yes
+|mapID = -1
+|plane = 1
+|x:2280,y:5835
+|x:2263,y:5835
+|mtype = pin
+|dropversion = Mid,High
+|leagueRegion = morytania
+}}
+{{ObjectLocLine
+|name = Coffin (Hallowed Sepulchre)
+|location = [[Hallowed Sepulchre]], Floor 5, Lower level
+|members = Yes
+|mapID = -1
+|plane = 0
+|x:2247,y:5845
+|mtype = pin
+|dropversion = Mid,High
+|leagueRegion = morytania
+}}
+{{ObjectTableBottom}}
+
+==Thieving info==
+{{Thieving info
+|name = Coffin
+|level = 66
+|xp = 200
+|tool = [[Lockpick]] or [[Strange Old Lockpick]]
+|type = Chest
+|dropversion = Low,Mid,High
+}}
+{{DropLogProject|kills=604405|success=yes}}
+
+All coffins, including the [[Grand Hallowed Coffin]], share the same success rates.
+{{Skilling success chart
+|label=Coffin opening success chance|showbefore=no
+|label1=No lockpick|low1=-60|high1=190|color1=indianred|image1=Bank filler.png|req1=66
+|label2=Lockpick|low2=-40|high2=210|color2=MediumSlateBlue|image2=Lockpick.png|req2=66
+|label3=Strange old lockpick|low3=-20|high3=230|color3=#b0a94f|image3=Strange old lockpick.png|req3=66
+}}
+
+==Loot table==
+Coffins have three distinct drop tables: a low, mid and high-tier table. The chance of rolling these tables depend on the floor in which the coffin is looted:
+
+{| class="wikitable" style="text-align:center;"
+!Loot table
+!Floor 1
+!Floor 2
+!Floor 3
+!Floor 4
+!Floor 5
+|-
+|Low-tier
+|60%
+|30%
+|15%
+|0%
+|0%
+|-
+|Mid-tier
+|35%
+|60%
+|65%
+|60%
+|20%
+|-
+|High-tier
+|5%
+|10%
+|20%
+|40%
+|80%
+|- {{#vardefine:HCLow|{{Average drop value|mob=Coffin (Hallowed Sepulchre)#Low|killname=loot|raw=y}}}}
+|- {{#vardefine:HCMid|{{Average drop value|mob=Coffin (Hallowed Sepulchre)#Mid|killname=loot|raw=y}}}}
+|- {{#vardefine:HCHigh|{{Average drop value|mob=Coffin (Hallowed Sepulchre)#High|killname=loot|raw=y}}}}
+|Average value
+|{{Coins|{{GEP|Strange old lockpick (full)|1/200}}+199/200*(0.6 *{{#var:HCLow}}+0.35*{{#var:HCMid}}+0.05*{{#var:HCHigh}}) round 0}}
+|{{Coins|{{GEP|Strange old lockpick (full)|1/120}}+119/120*(0.3 *{{#var:HCLow}}+0.6 *{{#var:HCMid}}+0.1 *{{#var:HCHigh}}) round 0}}
+|{{Coins|{{GEP|Strange old lockpick (full)|1/90}} +  89/90*(0.15*{{#var:HCLow}}+0.65*{{#var:HCMid}}+0.2 *{{#var:HCHigh}}) round 0}}
+|{{Coins|{{GEP|Strange old lockpick (full)|1/60}} +  59/60*(0.6 *{{#var:HCMid}}+0.4 *{{#var:HCHigh}}) round 0}}
+|{{Coins|{{GEP|Strange old lockpick (full)|1/40}} +  39/40*(0.2 *{{#var:HCMid}}+0.8 *{{#var:HCHigh}}) round 0}}
+|}
+
+===Uniques===
+{{DropsTableHead}}
+{{DropsLineSkill|name=Hallowed mark|image=Hallowed mark 5.png|quantity=1-6|rarity=Always|gemw=no|raritynotes=<ref group="d" name="Mark">The number of marks that can be looted per floor can be viewed in the table [[#Marks|above]].</ref>|skill=thieving}}
+{{DropsLineSkill|name=Mysterious page|quantity=1|rarity=1/10|gemw=no|raritynotes=<ref group="d" name="Page">Can only be found once per floor. It can be added to the [[strange hallowed tome]].</ref>|skill=thieving}}
+{{DropsLineSkill|name=Strange old lockpick (full)|quantity=1|rarity=1/200|altrarity=1/40|altraritydash=Yes|raritynotes=<ref group="d" name="Lockpick">The strange old lockpick's drop rate is 1/200 for the 1st floor, 1/120 for the 2nd floor, 1/90 for the 3rd floor, 1/60 for the 4th floor and 1/40 for the 5th floor.</ref>|skill=thieving}}
+{{DropsTableBottom}}
+{{Reflist|group="d"}}
+
+===Clue scrolls===
+{{DropsTableHead}}
+{{DropsLineClue|type=easy|rarity=1/50|raritynotes={{Refn|group=d|Easy clue scrolls are only received from coffins in the 1st floor.}}|skill=Thieving}}
+{{DropsLineClue|type=medium|rarity=1/50|altrarity=1/25|raritynotes={{Refn|group=d|Medium clue scrolls are 1/50 from coffins in the 2nd floor, and 1/25 in the 3rd floor.}}|skill=Thieving}}
+{{DropsLineClue|type=hard|rarity=1/50|raritynotes={{Refn|group=d|Hard clue scrolls are only received from coffins in the 4th floor.}}|skill=Thieving}}
+{{DropsLineClue|type=elite|rarity=1/60|raritynotes={{Refn|group=d|Elite clue scrolls are only received from coffins in the 5th floor. Elite clues can also be received from the [[Grand Hallowed Coffin]].}}|skill=Thieving}}
+{{DropsTableBottom}}
+{{reflist|group=d}}
+
+==Low-tier loot table==
+{{DropLogProject|kills=88000|type=loots}}
+{{Average drop value|mob=Coffin (Hallowed Sepulchre)#Low|killname=loot}}
+
+===Weapons and armour===
+{{DropsTableHead|dropversion=Low}}
+{{DropsLineSkill|name=Monk's robe top|quantity=1|rarity=1/10|skill=thieving}}
+{{DropsLineSkill|name=Monk's robe|quantity=1|rarity=1/10|skill=thieving}}
+{{DropsLineSkill|name=Holy symbol|quantity=1|rarity=1/10|skill=thieving}}
+{{DropsTableBottom}}
+
+===Runes and ammunition===
+{{DropsTableHead|dropversion=Low}}
+{{DropsLineSkill|name=Air rune|quantity=500-750|rarity=1/10|skill=thieving}}
+{{DropsLineSkill|name=Fire rune|quantity=500-750|rarity=1/10|skill=thieving}}
+{{DropsLineSkill|name=Chaos rune|quantity=25-50|rarity=1/10|skill=thieving}}
+{{DropsLineSkill|name=Mithril bolts|quantity=50-150|rarity=1/10|skill=thieving}}
+{{DropsTableBottom}}
+
+===Resources===
+{{DropsTableHead|dropversion=Low}}
+{{DropsLineSkill|name=Prayer potion(2)|quantity=1|rarity=1/10|skill=thieving}}
+{{DropsTableBottom}}
+
+===Other===
+{{DropsTableHead|dropversion=Low}}
+{{DropsLineSkill|name=White lily|quantity=1|rarity=1/10|skill=thieving}}
+{{DropsLineSkill|name=Coins|quantity=1500-3000|rarity=1/10|skill=thieving}}
+{{DropsTableBottom}}
+
+==Mid-tier loot table==
+{{DropLogProject|kills=340000|type=loots}}
+{{Average drop value|mob=Coffin (Hallowed Sepulchre)#Mid|killname=loot}}
+
+===Weapons and armour===
+{{DropsTableHead|dropversion=Mid}}
+{{DropsLineSkill|name=Adamant 2h sword|quantity=1|rarity=1/10|skill=thieving}}
+{{DropsLineSkill|name=Adamant platebody|quantity=1|rarity=1/10|skill=thieving}}
+{{DropsTableBottom}}
+
+===Runes and ammunition===
+{{DropsTableHead|dropversion=Mid}}
+{{DropsLineSkill|name=Cosmic rune|quantity=60-100|rarity=1/10|skill=thieving}}
+{{DropsLineSkill|name=Death rune|quantity=60-100|rarity=1/10|skill=thieving}}
+{{DropsLineSkill|name=Nature rune|quantity=60-100|rarity=1/10|skill=thieving}}
+{{DropsLineSkill|name=Adamant bolts|quantity=50-200|rarity=1/10|skill=thieving}}
+{{DropsTableBottom}}
+
+===Resources===
+{{DropsTableHead|dropversion=Mid}}
+{{DropsLineSkill|name=Monkfish|quantity=1-3|rarity=1/10|skill=thieving}}
+{{DropsLineSkill|name=Prayer potion(4)|quantity=1|rarity=1/10|skill=thieving}}
+{{DropsTableBottom}}
+
+===Other===
+{{DropsTableHead|dropversion=Mid}}
+{{DropsLineSkill|name=Grimy ranarr weed|quantity=1-2|rarity=1/10|skill=thieving}}
+{{DropsLineSkill|name=Coins|quantity=7500-12500|rarity=1/10|skill=thieving}}
+{{DropsTableBottom}}
+
+==High-tier loot table==
+{{DropLogProject|kills=440000|type=loots}}
+{{Average drop value|mob=Coffin (Hallowed Sepulchre)#High|killname=loot}}
+
+===Weapons and armour===
+{{DropsTableHead|dropversion=High}}
+{{DropsLineSkill|name=Rune 2h sword|quantity=1|rarity=1/10|skill=thieving}}
+{{DropsLineSkill|name=Rune platebody|quantity=1|rarity=1/10|skill=thieving}}
+{{DropsTableBottom}}
+
+===Runes and ammunition===
+{{DropsTableHead|dropversion=High}}
+{{DropsLineSkill|name=Law rune|quantity=150-250|rarity=1/10|skill=thieving}}
+{{DropsLineSkill|name=Blood rune|quantity=150-250|rarity=1/10|skill=thieving}}
+{{DropsLineSkill|name=Soul rune|quantity=150-250|rarity=1/10|skill=thieving}}
+{{DropsLineSkill|name=Runite bolts|quantity=100-300|rarity=1/10|skill=thieving}}
+{{DropsTableBottom}}
+
+===Resources===
+{{DropsTableHead|dropversion=High}}
+{{DropsLineSkill|name=Monkfish|quantity=2-6|rarity=1/10|skill=thieving}}
+{{DropsLineSkill|name=Sanfew serum(4)|quantity=1-2|rarity=1/10|skill=thieving}}
+{{DropsTableBottom}}
+
+===Other===
+{{DropsTableHead|dropversion=High}}
+{{DropsLineSkill|name=Ranarr seed|quantity=1-2|rarity=1/10|skill=thieving}}
+{{DropsLineSkill|name=Coins|quantity=17500-25000|rarity=1/10|skill=thieving}}
+{{DropsTableBottom}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 17 September 2025
+|update = Poll 85 - Bridges, Boots, Ropes & Roots
+|change = Hallowed Sepulchre coffins now correctly drop scroll boxes if you haven’t reached your clue cap.
+}}
+{{Subject changes
+|date = 23 September 2020
+|update = More Poll 72 Updates
+|poll = 
+|change = One of the loot rolls from the [[Grand Hallowed Coffin]] has been moved onto another coffin on the fifth level.
+}}
+{{Subject changes footer}}
+
+==References==
+{{Reflist}}
+
+{{Hallowed Sepulchre}}

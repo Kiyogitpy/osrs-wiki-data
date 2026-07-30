@@ -1,0 +1,121 @@
+{{Mmgtable
+|Activity = Killing the [[Kraken]] boss.
+|Image = [[File:Fighting Kraken.png|300px]]
+|Skill =
+* {{SCP|Slayer|87+}}
+* {{SCP|Magic|85+}}, {{SCP|Defence}}, {{SCP|Hitpoints}} recommended
+|Item =
+* '''For recommended equipment and recommended inventory, see this page:'''
+* [[Kraken/Strategies#Equipment|Kraken Strategies (Equipment)]]
+|Quest = None
+|Intensity = Low
+|Experience1 = Combat
+|Experience1num = 1020
+|Experience2 = Hitpoints
+|Experience2num = 340
+|Experience3 = Slayer
+|Experience3num = 255
+|isperkill = y
+|kph = 60
+|Input1 = Shark
+|Input1num = 34
+|Input1isph = y
+|Input2 = Demon tear
+|Input2num = 1200
+|Input2isph = y
+|Input3 = Fishing explosive
+|Input3num = 1
+|Input3value = 60
+|Input3isph = n
+|Output1 = Kraken tentacle
+|Output1num = {{#expr:1*(1/400)}}
+|Output2 = Trident of the seas (full)
+|Output2num = {{#expr:1*(1/512)}}
+|Output3 = Pirate boots
+|Output3num = {{#expr:1*(1/32)}}
+|Output4 = Mystic water staff
+|Output4num = {{#expr:1*(3/128)}}
+|Output5 = Rune warhammer
+|Output5num = {{#expr:1*(1/64)}}
+|Output6 = Rune longsword
+|Output6num = {{#expr:1*(1/64)}}
+|Output7 = Mystic robe top
+|Output7num = {{#expr:1*(1/128)}}
+|Output8 = Mystic robe bottom
+|Output8num = {{#expr:1*(1/128)}}
+|Output9 = Water rune
+|Output9num = {{#expr:400*(10/128)}}
+|Output10 = Chaos rune
+|Output10num = {{#expr:200*(10/128)}}
+|Output11 = Death rune
+|Output11num = {{#expr:150*(10/128)}}
+|Output12 = Blood rune
+|Output12num = {{#expr:60*(10/128)}}
+|Output13 = Soul rune
+|Output13num = {{#expr:50*(7/128)}}
+|Output14 = Mist rune
+|Output14num = {{#expr:100*(1/32)}}
+|Output15 = Watermelon seed
+|Output15num = {{#expr:24*(3/128)}}
+|Output16 = Torstol seed
+|Output16num = {{#expr:2*(1/128)}}
+|Output17 = Magic seed
+|Output17num = {{#expr:1*(1/128)}}
+|Output18 = Battlestaff
+|Output18num = {{#expr:10*(1/32)}}
+|Output19 = Seaweed
+|Output19num = {{#expr:125*(3/128)}}
+|Output20 = Oak plank
+|Output20num = {{#expr:60*(3/128)}}
+|Output21 = Unpowered orb
+|Output21num = {{#expr:50*(1/64)}}
+|Output22 = Raw shark
+|Output22num = {{#expr:50*(1/64)}}
+|Output23 = Raw monkfish
+|Output23num = {{#expr:100*(1/64)}}
+|Output24 = Grimy snapdragon
+|Output24num = {{#expr:6*(1/64)}}
+|Output25 = Diamond
+|Output25num = {{#expr:8*(1/128)}}
+|Output26 = Runite bar
+|Output26num = {{#expr:2*(1/128)}}
+|Output27 = Coins
+|Output27num = {{#expr:14999.5*(15/128)}}
+|Output27value = 1
+|Output28 = Shark
+|Output28num = {{#expr:5*(7/128)}}
+|Output29 = Sanfew serum(4)
+|Output29num = {{#expr:2*(1/32)}}
+|Output30 = Edible seaweed
+|Output30num = {{#expr:5*(3/128)}}
+|Output31 = Antidote++(4)
+|Output31num = {{#expr:2*(1/64)}}
+|Output32 = Crystal key
+|Output32num = {{#expr:1*(1/128)}}
+|Output33 = Dragonstone ring
+|Output33num = {{#expr:1*(1/128)}}
+|Output34 = Harpoon
+|Output34num = {{#expr:1*(1/128)}}
+|Output35 = Bucket
+|Output35num = {{#expr:1*(1/128)}}
+|Output36 = Jar of dirt
+|Output36num = {{#expr:1*(1/1000)}}
+|Output37 = Gem drop table
+|Output37num = {{#expr:1*(2/128)}}
+|Output37value = {{GDTValue}}
+|Location = [[Kraken Cove]]
+|Category = Combat/High
+|Members = Yes
+|Details = '''The profit rate assumes {{#var:kph}} kills per hour. Your actual profits may be higher or lower depending on your speed and luck. You can get up to 90 kills per hour with maximum efficiency.'''
+
+'''The [[Kraken]] can only be killed on a [[Slayer task]].'''
+
+===Strategies===
+See the [[Kraken]] article and the [[Kraken/Strategies|strategy guide]] for additional information. Bring [[fishing explosive]] to instantly awaken the Kraken without needing to attack the tentacles.
+
+The [[Kraken]] is a very relaxed boss to kill, dropping [[Kraken tentacle]]s and [[Trident of the seas]].
+
+The best [[Slayer master]] to get Kraken tasks from is [[Duradel]] who assigns tasks of 100-120 [[Cave kraken]]s and is extendable. Players wishing to extend the task may use [[Bracelet of slaughter|bracelets of slaughter]], preferably by switching to it at the end of each kill to get the benefit from a [[Tormented bracelet]] or [[Confliction gauntlets]] for most of the kill.
+}}
+{{Money making}}
+[[Category:MMG/Combat]]

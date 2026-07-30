@@ -1,0 +1,79 @@
+{{Mmgtable
+{{#vardefine:best|{{#invoke:TipBoltProfit|main}}}}
+{{#vardefine:bestProfit|{{#explode:{{#var:best}}|{{!}}|0}}}}
+{{#vardefine:bestBolt|{{#explode:{{#var:best}}|{{!}}|1}}}}
+{{#vardefine:bestTip|{{#explode:{{#var:best}}|{{!}}|2}}}}
+{{#vardefine:bestOutput|{{#explode:{{#var:best}}|{{!}}|3}}}}
+{{#vardefine:bestVolume|{{#explode:{{#var:best}}|{{!}}|4}}}}
+{{#vardefine:bestExp|{{#explode:{{#var:best}}|{{!}}|5}}}}|Activity = Fletching gem-tipped dragon bolts
+|Image = [[File:{{#var:bestTip}}.png]] + [[File:{{#var:bestBolt}}.png]] = [[File:{{#var:bestOutput}}.png]]
+|Item =
+* {{Coins|{{GEP|{{#var:bestBolt}}|27000}}+{{GEP|{{#var:bestTip}}|27000}}}} starting capital (recommended)
+* [[{{#var:bestBolt}}]]
+* [[{{#var:bestTip}}]]
+|Intensity = Moderate
+|Skill = {{SCP|Fletching|84}}
+|Experience1 = Fletching
+|Experience1num = {{#var:bestExp}}
+|isperkill = y
+|kph = 27000
+|kph name = Bolts fletched per hour
+|Input1 = {{#var:bestTip}}
+|Input1num = 1
+|Input2 = {{#var:bestBolt}}
+|Input2num = 1
+|Output1 = {{#var:bestOutput}}
+|Output1num = 1
+|Location = [[Grand exchange]]
+|Category = Skilling
+|SkillCategory = Fletching
+|Members = Yes
+|Details = [[Enchant Crossbow Bolt|Enchanted]] [[Bolts|dragon bolts]] are used in a variety of PVM and PVP scenarios, so adding [[gem bolt tips]] to bolts can be profitable. This guide will automatically show the highest profiting gem-tipped dragon bolts that are '''above 27,000''' in daily volume, but it can still be advisable to diversify which gem-tipped dragon bolts you fletch to be able to sell all of it. Before purchasing materials, please consult the table below and check prices in game by buying and selling small amounts first.
+
+Once you have your materials, use the bolt tips on the bolts. A menu will open up to make the bolts; click to make 10. Each set of ten bolts takes 1.2 seconds, so 100 bolts takes 12 seconds. After every set of 100, use the tips on the bolts again and repeat. You can make up to 27,000 bolts an hour with this method.
+
+Note that because this method only uses three inventory spaces, it can be used in conjunction with other money making or training methods where inventory space is not essential, such as collecting tasks where it takes time to respawn.
+
+Currently, it is optimal to make [[{{#var:bestOutput}}]], for a per-item profit of {{NoCoins|{{#var:bestProfit}}|c}}, and it is currently trading at a volume of {{nocoins|{{#var:bestVolume}}}} per day.<small>{{Purge}}</small>
+<hr/>}}
+===Gem-Tipped Bolts Price and Volume Guide===
+
+The below table details a selection of all gem-tipped dragon bolts that can be fletched. It can be useful to move on to other bolts to tip if the currently highlighted option is no longer selling. Sorting the below table by "Profit" or "Volume" can help in deciding an alternative method.
+
+All prices are calculated using current [[Grand Exchange]] market prices, meaning the actual profit per hour may vary from what is stated here, especially for lower volume items. If you notice a discrepancy between profits listed here and profits listed on guide pages, it is possibly a caching issue. You can force this page to update by clicking {{Purge|here|tag=span|noinplace=true}}.
+
+{| class="wikitable sortable"
+|+ Fletching Gem-Tipped Dragon Bolts Profitability
+|-
+! Input Bolt
+! Gem Tip
+! Output
+! Input Cost 
+! Output Value
+! Profit Per Set (-tax)
+! Output Daily Volume
+! XP/h
+! GP/h
+|-
+| {{plink|Dragon bolts}} x 10 || {{plink|Opal bolt tips}} x 10 || {{plink|Opal dragon bolts}} x 10 || {{Coins|{{GEP|Dragon bolts|10}}+{{GEP|Opal bolt tips|10}}}} || {{Coins|{{GEP|Opal dragon bolts|10}}}} || {{Coins|{{GEPT|Opal dragon bolts|10}}-({{GEP|Dragon bolts|10}}+{{GEP|Opal bolt tips|10}})}} || {{formatnum:{{GEVolume|Opal dragon bolts}}}} || {{formatnum:{{#expr:27000 * 1.6}}}} || {{Coins|{{GEPT|Opal dragon bolts|27000}}-({{GEP|Dragon bolts|27000}}+{{GEP|Opal bolt tips|27000}})}}
+|-
+| {{plink|Dragon bolts}} x 10 || {{plink|Jade bolt tips}} x 10 || {{plink|Jade dragon bolts}} x 10 || {{Coins|{{GEP|Dragon bolts|10}}+{{GEP|Jade bolt tips|10}}}} || {{Coins|{{GEP|Jade dragon bolts|10}}}} || {{Coins|{{GEPT|Jade dragon bolts|10}}-({{GEP|Dragon bolts|10}}+{{GEP|Jade bolt tips|10}})}} || {{formatnum:{{GEVolume|Jade dragon bolts}}}} || {{formatnum:{{#expr:27000 * 2.4}}}} || {{Coins|{{GEPT|Jade dragon bolts|27000}}-({{GEP|Dragon bolts|27000}}+{{GEP|Jade bolt tips|27000}})}}
+|-
+| {{plink|Dragon bolts}} x 10 || {{plink|Pearl bolt tips}} x 10 || {{plink|Pearl dragon bolts}} x 10 || {{Coins|{{GEP|Dragon bolts|10}}+{{GEP|Pearl bolt tips|10}}}} || {{Coins|{{GEP|Pearl dragon bolts|10}}}} || {{Coins|{{GEPT|Pearl dragon bolts|10}}-({{GEP|Dragon bolts|10}}+{{GEP|Pearl bolt tips|10}})}} || {{formatnum:{{GEVolume|Pearl dragon bolts}}}} || {{formatnum:{{#expr:27000 * 3.2}}}} || {{Coins|{{GEPT|Pearl dragon bolts|27000}}-({{GEP|Dragon bolts|27000}}+{{GEP|Pearl bolt tips|27000}})}}
+|-
+| {{plink|Dragon bolts}} x 10 || {{plink|Topaz bolt tips}} x 10 || {{plink|Topaz dragon bolts}} x 10 || {{Coins|{{GEP|Dragon bolts|10}}+{{GEP|Topaz bolt tips|10}}}} || {{Coins|{{GEP|Topaz dragon bolts|10}}}} || {{Coins|{{GEPT|Topaz dragon bolts|10}}-({{GEP|Dragon bolts|10}}+{{GEP|Topaz bolt tips|10}})}} || {{formatnum:{{GEVolume|Topaz dragon bolts}}}} || {{formatnum:{{#expr:27000 * 3.9}}}} || {{Coins|{{GEPT|Topaz dragon bolts|27000}}-({{GEP|Dragon bolts|27000}}+{{GEP|Topaz bolt tips|27000}})}}
+|-
+| {{plink|Dragon bolts}} x 10 || {{plink|Sapphire bolt tips}} x 10 || {{plink|Sapphire dragon bolts}} x 10 || {{Coins|{{GEP|Dragon bolts|10}}+{{GEP|Sapphire bolt tips|10}}}} || {{Coins|{{GEP|Sapphire dragon bolts|10}}}} || {{Coins|{{GEPT|Sapphire dragon bolts|10}}-({{GEP|Dragon bolts|10}}+{{GEP|Sapphire bolt tips|10}})}} || {{formatnum:{{GEVolume|Sapphire dragon bolts}}}} || {{formatnum:{{#expr:27000 * 4.7}}}} || {{Coins|{{GEPT|Sapphire dragon bolts|27000}}-({{GEP|Dragon bolts|27000}}+{{GEP|Sapphire bolt tips|27000}})}}
+|-
+| {{plink|Dragon bolts}} x 10 || {{plink|Emerald bolt tips}} x 10 || {{plink|Emerald dragon bolts}} x 10 || {{Coins|{{GEP|Dragon bolts|10}}+{{GEP|Emerald bolt tips|10}}}} || {{Coins|{{GEP|Emerald dragon bolts|10}}}} || {{Coins|{{GEPT|Emerald dragon bolts|10}}-({{GEP|Dragon bolts|10}}+{{GEP|Emerald bolt tips|10}})}} || {{formatnum:{{GEVolume|Emerald dragon bolts}}}} || {{formatnum:{{#expr:27000 * 5.5}}}} || {{Coins|{{GEPT|Emerald dragon bolts|27000}}-({{GEP|Dragon bolts|27000}}+{{GEP|Emerald bolt tips|27000}})}}
+|-
+| {{plink|Dragon bolts}} x 10 || {{plink|Ruby bolt tips}} x 10 || {{plink|Ruby dragon bolts}} x 10 || {{Coins|{{GEP|Dragon bolts|10}}+{{GEP|Ruby bolt tips|10}}}} || {{Coins|{{GEP|Ruby dragon bolts|10}}}} || {{Coins|{{GEPT|Ruby dragon bolts|10}}-({{GEP|Dragon bolts|10}}+{{GEP|Ruby bolt tips|10}})}} || {{formatnum:{{GEVolume|Ruby dragon bolts}}}} || {{formatnum:{{#expr:27000 * 6.3}}}} || {{Coins|{{GEPT|Ruby dragon bolts|27000}}-({{GEP|Dragon bolts|27000}}+{{GEP|Ruby bolt tips|27000}})}}
+|-
+| {{plink|Dragon bolts}} x 10 || {{plink|Diamond bolt tips}} x 10 || {{plink|Diamond dragon bolts}} x 10 || {{Coins|{{GEP|Dragon bolts|10}}+{{GEP|Diamond bolt tips|10}}}} || {{Coins|{{GEP|Diamond dragon bolts|10}}}} || {{Coins|{{GEPT|Diamond dragon bolts|10}}-({{GEP|Dragon bolts|10}}+{{GEP|Diamond bolt tips|10}})}} || {{formatnum:{{GEVolume|Diamond dragon bolts}}}} || {{formatnum:{{#expr:27000 * 7}}}} || {{Coins|{{GEPT|Diamond dragon bolts|27000}}-({{GEP|Dragon bolts|27000}}+{{GEP|Diamond bolt tips|27000}})}}
+|-
+| {{plink|Dragon bolts}} x 10 || {{plink|Dragonstone bolt tips}} x 10 || {{plink|Dragonstone dragon bolts}} x 10 || {{Coins|{{GEP|Dragon bolts|10}}+{{GEP|Dragonstone bolt tips|10}}}} || {{Coins|{{GEP|Dragonstone dragon bolts|10}}}} || {{Coins|{{GEPT|Dragonstone dragon bolts|10}}-({{GEP|Dragon bolts|10}}+{{GEP|Dragonstone bolt tips|10}})}} || {{formatnum:{{GEVolume|Dragonstone dragon bolts}}}} || {{formatnum:{{#expr:27000 * 8.2}}}} || {{Coins|{{GEPT|Dragonstone dragon bolts|27000}}-({{GEP|Dragon bolts|27000}}+{{GEP|Dragonstone bolt tips|27000}})}}
+|-
+| {{plink|Dragon bolts}} x 10 || {{plink|Onyx bolt tips}} x 10 || {{plink|Onyx dragon bolts}} x 10 || {{Coins|{{GEP|Dragon bolts|10}}+{{GEP|Onyx bolt tips|10}}}} || {{Coins|{{GEP|Onyx dragon bolts|10}}}} || {{Coins|{{GEPT|Onyx dragon bolts|10}}-({{GEP|Dragon bolts|10}}+{{GEP|Onyx bolt tips|10}})}} || {{formatnum:{{GEVolume|Onyx dragon bolts}}}} || {{formatnum:{{#expr:27000 * 9.4}}}} || {{Coins|{{GEPT|Onyx dragon bolts|27000}}-({{GEP|Dragon bolts|27000}}+{{GEP|Onyx bolt tips|27000}})}}
+|}
+
+{{Money making}}

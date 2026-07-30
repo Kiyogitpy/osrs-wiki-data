@@ -1,0 +1,81 @@
+{{Infobox Scenery
+|defver = 2
+|version1 = Functional
+|version2 = Broken
+|name1 = Strut
+|name2 = Broken strut
+|image1 = [[File:Strut.png|x150px]]
+|image2 = [[File:Broken strut.png|x150px]]
+|release = [[24 April]] [[2014]]
+|update = The Motherlode Mine!
+|members = Yes
+|location = [[Motherlode Mine]]
+|options1 = None
+|options2 = Hammer
+|examine1 = It supports the water wheel.
+|examine2 = It's fallen slightly out of alignment.
+|map = {{Map|mapID=6|3102,9701|x:3102,y:9695|zoom=3|mtype=pin}}
+|id1 = 26669
+|id2 = 26670
+}}
+'''Struts''' are a part of the system that processes [[pay-dirt]] in the [[Motherlode Mine]]. There are two struts, one for each water wheel; if both struts are broken the water flow will stop, and no more pay-dirt will be delivered to the sack until at least one strut is repaired. Players can repair struts by clicking on them with a [[hammer]] in their inventory. Wielding a [[imcando hammer|main-hand]] or [[Imcando hammer (off-hand)|off-hand imcando hammer]] also works. Repairing a broken strut is a task in the [[easy Falador Diary]]. 
+
+====Mechanics====
+Struts work on "rounds" of 58 seconds. After the first two rounds have passed, the struts will roll to see whether or not they break. Struts will either break on round two, three, or four. More simply, the strut will either break 1:56, 2:54, or 3:52 after being repaired. 
+
+Repairing a strut gives 1.5 times the player's current [[Smithing]] level in Smithing [[experience]]. Because of the aforementioned mechanics, a strut will break between 15 and 31 times an hour, giving an absolute maximum of 4,600 experience an hour at 99 and with the wheels breaking after two rounds every time.  
+
+By hopping worlds, however, it is possible to reach much higher rates, with up to 60,000 Smithing experience per hour at 99. These experience rates can be achieved by hopping a rotation of between 18 to 22 worlds repeatedly, creating a loop of broken struts to repair. Regular hopping will result in about half to two-thirds of the experience, depending on the number of active players in the Motherlode Mine. Extensive training is limited by reaching the hop limiter within 90 to 120 minutes of continous world hopping.  
+{| class="wikitable"
+|+
+!Level
+!'''XP/hour'''
+|-
+|30
+|14,000 - 21,000
+|-
+|40
+|18,000 - 26,000
+|-
+|50
+|22,000 - 31,000
+|-
+|60
+|27,000 - 37,000
+|-
+|70
+|32,000 - 43,000
+|-
+|80
+|37,000 - 49,000
+|-
+|90
+|42,000 - 54,000
+|-
+|99
+|48,000 - 60,000
+|}
+Using [[Temporary skill boost]] items, such as [[Dwarven stout|Dwarven Stout]], increases the experience gained by repairing struts. By frequently world hopping it is possible to maintain the boost for a long time, effectively improving the experience rates by a few %, varying based on current Smithing level, at a negligible cost.
+
+==Smithing info==
+{{Skill info
+|name = Broken strut
+|bucketname = Broken
+|skill1name = Smithing
+|skill1lvl = 1
+|skill1exp = 1.5{{X}}Smithing level
+|loc = [[Motherlode Mine]]
+|tool = {{plink|Hammer}}
+}}
+
+===Repair chance===
+The chance of successfully repairing a strut on each successive roll is 12.11% at level 1 [[Smithing]] and 27.73% at level 99.{{CiteTwitter|author=Mod Ash|url=https://twitter.com/JagexAsh/status/1510918071019610115|date=5 April 2022|archiveurl=https://reldo.runescape.wiki/i/97492|archivedate=5 April 2022|quote=Yes, it's based on Smithing. 12% at level 1, 27% at level 99 for each roll.}}
+
+{{Skilling success chart|label=Strut repair chance
+|label1=Repair|low1=30|high1=70|color1=gray|image1=Hammer.png
+}}
+
+==References==
+{{Reflist}}
+
+{{Motherlode Mine}}

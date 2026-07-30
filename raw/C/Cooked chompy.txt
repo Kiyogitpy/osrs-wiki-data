@@ -1,0 +1,99 @@
+{{External|rs}}
+{{Otheruses|cooked chompy|the raw version|Raw chompy|the unobtainable variant|cooked chompy (roasted)}}
+{{Infobox Item
+|name = Cooked chompy
+|image = [[File:Cooked chompy.png]]
+|release = [[18 May]] [[2004]]
+|update = Big Chompy Bird Hunting
+|members = Yes
+|quest = No
+|tradeable = Yes
+|equipable = No
+|stackable = No
+|noteable = Yes
+|edible = Yes
+|options = Eat, Drop
+|examine = It might look delicious to an ogre.
+|value = 130
+|weight = 10.000
+|exchange = Yes
+|id = 2878
+}}
+[[File:Cooked chompy detail.png|left|150px]]
+'''Cooked chompy''' is an ogre delicacy obtained by skewering a [[raw chompy]] with an [[iron spit]], then cooking the [[skewered chompy]] on a fire, requiring level 30 [[Cooking]] and granting 100 experience when successful. Players may burn the chompy while cooking one, resulting in a [[ruined chompy]]; the [[burn rate]] while cooking these will decrease as players reach higher Cooking levels. It will stop burning entirely at [[Cooking]] level 99.
+
+Cooked chompy heals 10 [[Hitpoints]]. If hunting [[chompy bird]]s, due to the meat's weight of 10&nbsp;kg, it is recommended to do so south-west of [[Castle Wars]]. [[Big Chompy Bird Hunting]] is required to hunt them.
+
+==Creation==
+{{Tabber
+|tab1 = Fire
+|tab1content = 
+{{Recipe
+|skill1 = Cooking
+|skill1lvl = 30
+|skill1boostable = Yes
+|skill1exp = 100
+|skill2 = Firemaking
+|skill2lvl = 20
+|skill2boostable = Yes
+|skill2exp = 0
+|members = Yes
+|ticks = 3
+|facilities = Fire
+|mat1 = Skewered chompy
+|mat1cost = {{GEP|Raw chompy}}
+|mat1costnote = Value of raw chompy
+|output1 = Cooked chompy
+|output1subtxt = Fire
+|output2 = Iron spit
+|output2cost = No
+}}
+
+{{Instructions
+|step1 = Use [[raw chompy]] on an [[iron spit]] to make a [[Skewered chompy]]
+|step2 = Cook the [[Skewered chompy]] on a [[fire]] to finish a cooked chompy
+}}
+|tab2 = Ogre spit-roast
+|tab2content = {{Recipe
+|skill1 = Cooking
+|skill1lvl = 30
+|skill1boostable = Yes
+|skill1exp = 140
+|members = Yes
+|ticks = 5
+|facilities = Ogre spit-roast
+|mat1 = Raw chompy
+|output1subtxt = Ogre spit-roast
+|output1 = Cooked chompy
+}}
+
+{{Instructions
+|step1 = Use [[raw chompy]] on an [[ogre spit-roast]] to finish a cooked chompy
+}}
+}}
+
+===Cooking chance===
+{{Skilling success chart|label=Chompy cooking chance
+|label1=Fire|low1=200|high1=255|req1=30|color1=orange|image1=Firemaking icon.png
+}}
+
+==Item sources==
+{{Drop sources|Cooked chompy}}
+
+===Shop locations===
+{{Store locations list|Cooked chompy}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|daterange = 26 April –<br/>6 June 2005
+|change = The item's value was increased from 10 to 130.
+}}
+{{Subject changes footer}}
+
+==Trivia==
+*The cooked chompy is tied for the heaviest [[food]] at 10kg, alongside the [[cooked jubbly]].
+
+{{Meat}}
+{{Big Chompy Bird Hunting}}
+[[Category:Meat]]

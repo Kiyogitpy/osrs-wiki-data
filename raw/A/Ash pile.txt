@@ -1,0 +1,104 @@
+{{Infobox Scenery
+|version1 = Pile
+|version2 = Empty
+|name1 = Ash pile
+|name2 = Empty ash pile
+|image1 = [[File:Ash pile.png|200px]]
+|image2 = [[File:Empty ash pile.png|200px]]
+|release = [[7 September]] [[2017]]
+|update = Fossil Island
+|members = Yes
+|quest = No
+|location = [[Fossil Island Volcano]]
+|options = Mine
+|examine1 = A pile of ash.
+|examine2 = No more ash here.
+|map = No
+|id1 = 30985
+|id2 = 30986
+}}
+'''Ash piles''' can be found throughout the [[Fossil Island Volcano]], and can be mined with level 22 [[Mining]], granting 10 experience. When mined, they can produce [[soda ash]] and [[volcanic ash]].
+
+Unlike other ore rocks, ash piles can be mined several times before being depleted. Ash piles have a 1/4 chance of being depleted when they are mined. After being mined, ash piles take around 30 seconds to [[respawn]].<ref>{{PlainCiteTwitter|author=Mod Ash|url=https://twitter.com/JagexAsh/status/1578098882004688896|date=6 October 2022|archiveurl=https://reldo.runescape.wiki/i/99382|archivedate=6 October 2022}}</ref>
+
+Players cannot receive [[unidentified fossil]]s from mining ash piles. However, they can still receive [[gems]], [[clue geode]]s, and the [[rock golem]].
+
+==Locations==
+{{ObjectTableHead}}
+{{ObjectLocLine
+|name = Rocks
+|location = [[Fossil Island Volcano]]
+|members = Yes
+|x:3804,y:3826|x:3785,y:3823|x:3794,y:3818|x:3812,y:3818|x:3802,y:3813|x:3786,y:3810|x:3820,y:3804|x:3818,y:3791|x:3800,y:3785|x:3821,y:3779|x:3781,y:3774|x:3794,y:3773|x:3810,y:3772|x:3789,y:3769|x:3800,y:3767|x:3789,y:3757
+|mtype = pin
+|leagueRegion = Misthalin
+}}
+{{ObjectTableBottom}}
+
+==Mining info==
+{{Mining info
+|name = Ash pile
+|level = 22
+|xp = 10
+|tool = [[Pickaxe]]
+|time = 30 seconds
+}}
+
+Rocks produce either [[volcanic ash]] or [[soda ash]] on every successful mining attempt, and have a 1/4 chance to deplete each time they are mined.
+
+{{DropsTableHead}}
+{{DropsLineSkill|name=Volcanic ash|quantity=1-6|rarity=19/20|skill=Mining}}
+{{DropsLineSkill|name=Soda ash|quantity=1|rarity=1/20|raritynotes={{CiteTwitter|author=Mod Ash|url=https://twitter.com/JagexAsh/status/1591391851415748611|date=12 November 2022|quote=1/20 flat.|archiveurl=https://reldo.runescape.wiki/i/97436|archivedate=14 November 2022}}|skill=Mining}}
+{{DropsTableBottom}}
+
+The quantity of volcanic ash received depends on Mining level, starting with one ash at level 22 and increasing by one for every 15 levels above 22, to a maximum of six ash at 97 (boosts can be used). [[Mining enhancers]] do not affect the yield when mining volcanic ash.{{CiteTwitter|author=Mod Ash|url=https://twitter.com/JagexAsh/status/906484443271061504|date=9 September 2017|archiveurl=https://reldo.runescape.wiki/i/107714|archivedate=25 May 2020|quote=[Do Varrock armor, mining cape and mining gloves affect mining volcanic ash?] No.}}
+{| class="wikitable" style="text-align:center;"
+|-
+! {{SCP|Mining}} Level !! Ash
+|-
+| 22-36 || 1
+|-
+| 37-51 || 2
+|-
+| 52-66 || 3
+|-
+| 67-81 || 4
+|-
+| 82-96 || 5
+|-
+| 97+ || 6
+|}
+
+===Pre-roll===
+{{MiningPreGemDropTable}}
+
+===Tertiary===
+The following items can drop together with the main resource. The rates shown are for a successful mining attempt.
+
+{{DropsTableHead}}
+{{SkillingTertiaryDropLines|skill=mining|baserate=741600|minlevel=20|maxlevel=99|varlamore=no}}
+{{DropsTableBottom}}
+
+==Equipment==
+*{{plink|Celestial ring}}s and [[Celestial signet|signets]] provide an invisible +4 boost to Mining level, regardless of charges.
+*{{plink|Prospector kit|pic=Prospector helmet}} boosts Mining experience by 2.5%.
+*{{plink|Amulet of glory|pic=Amulet of glory(4)}} increases the chance of obtaining gems when charged.
+*[[Mining gloves (disambiguation)|Mining gloves]], [[Mining cape]]s, [[Varrock armour]], and charged celestial rings do not provide any chance to receive extra resources.
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 7 December 2022
+|update = Quest Speedrunning: Batch 3 & More
+|change = * Mining a large Ash Pile will now play the correct animations.
+* The random tick delay after mining volcanic ash was removed.
+}}
+{{Subject changes footer}}
+
+==References==
+{{Reflist}}
+
+{{Mining}}
+{{Fossil Island}}
+
+[[Category:Needs skilling success chart]]

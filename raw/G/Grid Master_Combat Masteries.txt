@@ -1,0 +1,106 @@
+[[File:Grid Master tile (R3 Reward).png|left]]
+'''Combat masteries''' are a returning system to [[Grid Master]] that offer boosts to combat. Completing certain grid tasks will increase all three combat masteries by one tier. This is different from the original implementation in [[Raging Echoes League]], where players chose only a single mastery to rank up each time.
+
+==Unlocking==
+Completing each of the following tasks unlocks the next tier of combat masteries.
+{|class="wikitable lighttable"
+! Task !! Requirements
+|-
+| Open [[Chest (Bryophyta's lair)|Bryophyta's chest]]
+| Defeat [[Bryophyta]] with a [[mossy key]]
+|-
+| Defeat [[Scurrius]]
+| None
+|-
+| Complete all tasks in row 3
+| {{SCP|Thieving|50|link=yes}}, {{SCP|Woodcutting|45|link=yes}}, {{SCP|Quest}} [[Song of the Elves]]
+|-
+| Complete all tasks in row 5
+| {{SCP|Quest}} [[Dragon Slayer II]], {{SCP|Hunter|75|link=yes}}, {{SCP|Fishing|35|link=yes}}, {{SCP|Mining|40|link=yes}}, {{SCP|Herblore|78|link=yes}}
+|-
+| Complete all tasks in column 3
+| {{SCP|Quest}} [[Dragon Slayer II]], {{SCP|Fletching|80|link=yes}}, {{SCP|Fishing|35|link=yes}}, {{SCP|quest}} [[Troll Stronghold]] (and one of {{SCP|Ranged|70|link=yes}}, {{SCP|Strength|70|link=yes}}, {{SCP|Agility|70|link=yes}}, {{SCP|Hitpoints|70|link=yes}}), {{SCP|Herblore|78|link=yes}}, {{SCP|Construction|63|link=yes}} and any [[skillcape]]
+|-
+| Complete all tasks in column 5
+| [[Fight Caves]] completion, {{SCP|Cooking|80|link=yes}}, 1,500 [[total level]]
+|-
+|}
+
+==Masteries==
+<onlyinclude>
+
+===Tier 1===
+Passive: 95% chance to save weapon charges, [[ammunition]], and [[runes]] used for [[spells]].
+[[File:Combat Masteries - melee echo.gif|thumb|300px|A player with Melee VI generating two echoes at once.]]
+{|class="wikitable"
+! colspan=2 | Mastery !! Description
+|-
+| {{plinkt|Melee I}} || [[Melee]] hits have a 25% chance to roll damage twice and take the highest result.
+|-
+| {{plinkt|Ranged I}} || Damage rolls beneath 30% of max hit with [[Ranged]] are increased to 30%.
+|-
+| {{plinkt|Magic I}} || When you roll above 90% of your max hit with [[Magic]], damage is increased by 50%.
+|}
+
+===Tier 2===
+Passive: Healing from all sources is increased by 20%.
+{|class="wikitable"
+! colspan=2 | Mastery !! Description
+|-
+| {{plinkt|Melee II}} || [[Melee]] hits have a 10% chance to generate an echo hit<br>(Additional melee hit, 50% max-hit, respects Accuracy, PvM only).
+|-
+| {{plinkt|Ranged II}} || Each subsequent [[Ranged]] attack has its max hit increased by an additional 5%. Resets after +20%.
+|-
+| {{plinkt|Magic II}} || [[Magic]] max hit is increased by 5% per [[tick]] in-between your attacks (Up to +40%).
+|}
+
+===Tier 3===
+Passive: Accuracy with all styles is increased by 100%.
+{|class="wikitable"
+! colspan=2 | Mastery !! Description
+|-
+| {{plinkt|Melee III}} || [[Melee]] attack rate set to 80%, rounding down.
+|-
+| {{plinkt|Ranged III}} || [[Ranged]] attack rate set to 80%, rounding down.
+|-
+| {{plinkt|Magic III}} || [[Magic]] attack rate set to 80%, rounding down.
+|}
+
+===Tier 4===
+Passive: Damage taken is reduced by 15%.
+{|class="wikitable"
+! colspan=2 | Mastery !! Description
+|-
+| {{plinkt|Melee IV}} || [[Melee]] hits have a 5% chance to heal 40% of damage dealt.
+|-
+| {{plinkt|Ranged IV}} || Every 5th [[Ranged]] hit, heal 5 [[hitpoints]].
+|-
+| {{plinkt|Magic IV}} || When you roll above 90% of your max hit with [[Magic]], heal 10% of damage dealt.
+|}
+
+===Tier 5===
+Passive: [[Prayer points|Prayer Point]] gain from all sources is increased by 25%.
+{|class="wikitable"
+! colspan=2 | Mastery !! Description
+|-
+| {{plinkt|Melee V}} || [[Melee]] attack rate set to 50%, rounded down for 5t and above, rounded up below 4t.
+|-
+| {{plinkt|Ranged V}} || [[Ranged]] attack rate set to 50%, rounded down for 5t and above, rounded up below 4t.
+|-
+| {{plinkt|Magic V}} || [[Magic]] attack rate set to 50%, rounded down for 5t and above, rounded up below 4t.
+|}
+
+===Tier 6===
+Passive: Attacks with all styles now have 60% [[Prayer]] penetration.
+{|class="wikitable"
+! colspan=2 | Mastery !! Description
+|-
+| {{plinkt|Melee VI}} || Your chance to generate a [[Melee]] echo increases to 20%, and your echoes can generate additional echoes (Up to 8 times in a row).
+|-
+| {{plinkt|Ranged VI}} || Never miss with [[Ranged]] (PvM only).
+|-
+| {{plinkt|Magic VI}} || Max hit with [[Magic]] is increased by 1% for every 100 [[Hitpoints]] remaining on target (Up to 10%).<br>On a successful Magic hit, if your target has less Hitpoints than your max hit,{{efn|This execution effect does not interact with the 50% damage increase provided by Magic I; the target will only be executed if the player's base max hit (before Magic I) is higher than the target's current Hitpoints.}} you max hit.
+|}
+{{Notelist}}
+
+{{Grid Master}}

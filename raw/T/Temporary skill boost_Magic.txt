@@ -1,0 +1,173 @@
+{{#ifeq:{{PAGENAME}}|Temporary skill boost|===Magic===|}}
+{| class="wikitable align-center-1"
+! colspan="2" |Boost
+!Level<br/>increase
+!Visibility
+!Other info
+|-
+|{{plinkt|Magic cape}}
+|1
+|Visible
+|Players may use the cape to change to any [[spellbook]] that they already have unlocked up to five times per day. 
+|-
+|{{plinkt|Steamforge brew}}
+|1
+|Visible
+|{{SCP|Hitpoints|link=yes}} 1<br/>{{SCP|Mining|link=yes}} 1<br/>{{SCP|Magic|link=yes}} 1<br/>{{SCP|Attack|link=yes}} - floor(CurrentLevel * 0.05) - 2 <br/>{{SCP|Defence|link=yes}} - floor(CurrentLevel * 0.05) - 2<br/>
+|-
+|[[File:Oldak chathead.png|25px|link=Oldak]]
+|[[Oldak]]
+|±2
+|Visible
+|Requires completion of [[Death to the Dorgeshuun]].
+|-
+|{{plinkt|Kraken ink stout}}
+|2
+|Visible
+|{{SCP|Sailing|link=yes}} 1<br/>{{SCP|Attack|link=yes}} -2
+When onboard in a [[keg (facility)|keg]], it increases the likelihood of [[ocean encounters]] by 4%. 
+|-
+|{{plinkt|Wizard's mind bomb}}
+|2 or 3
+|Visible
+|{{SCP|Hitpoints|link=yes}} 1<br/>{{SCP|Magic|link=yes}} 2 + floor(StaticLevel * 0.02)<br/>{{SCP|Attack|link=yes}} - floor(CurrentLevel * 0.05) - 1<br/>{{SCP|Defence|link=yes}} - floor(CurrentLevel * 0.05) - 1<br/>{{SCP|Strength|link=yes}} - floor(CurrentLevel * 0.05) - 1<br/>Available to [[free players]].
+|-
+|{{plinkt|Magic essence}}
+|3
+|Visible
+|Used during the [[Fairytale II - Cure a Queen]] quest.
+|-
+|{{plinkt|Magic essence mix}}
+|3
+|Visible
+|{{SCP|Hitpoints|link=yes}} 6 per dose.
+Requires [[Barbarian training]].
+|-
+|{{plinkp|Mature wmb}}
+|[[Wizard's mind bomb (m)|Mature Wizard's mind bomb]]
+|3 or 4
+|Visible
+|{{SCP|Hitpoints|link=yes}} 2<br/>{{SCP|Magic|link=yes}} 3 + floor(StaticLevel * 0.02)<br/>{{SCP|Attack|link=yes}} - floor(CurrentLevel * 0.05) - 2<br/>{{SCP|Defence|link=yes}} - floor(CurrentLevel * 0.05) - 2<br/>{{SCP|Strength|link=yes}} - floor(CurrentLevel * 0.05) - 2
+|-
+|{{plinkt|Magic potion}}
+|4
+|Visible
+|Allows for the use of higher level [[magical]] [[spells]].
+|-
+|{{plinkt|Magic mix}}
+|4
+|Visible
+|{{SCP|Hitpoints|link=yes}} 6 per dose.
+Requires [[Barbarian training]].
+|-
+|{{plinkt|Divine magic potion}}
+|4
+|Visible
+|{{SCP|Hitpoints|link=yes}} - 10 <br/>Acts as a magic potion.<br/>Passive stat draining for Magic is disabled for 5 minutes, meaning the player's Magic will stay fully boosted.<br/>After the 5 minutes are over, Magic level will be restored to its base level.
+|-
+|{{plinkt|Battlemage potion}}
+|4
+|Visible
+|{{SCP|Defence|link=yes}} 5 + floor(StaticLevel * 0.15)<br/>Acts as a [[Magic potion|magic]] and [[super defence]] potion in one dose.
+|-
+|{{plinkt|Divine battlemage potion}}
+|4
+|Visible
+|{{SCP|Hitpoints|link=yes}} - 10 <br/>{{SCP|Defence|link=yes}} 5 + floor(StaticLevel * 0.15)<br/>Acts as a battlemage potion.<br/>Passive stat draining for Magic is disabled for 5 minutes, meaning the player's Magic will stay fully boosted.<br/>After the 5 minutes are over, Magic level will be restored to its base level.
+|-
+|{{plinkt|Bandages (Theatre of Blood)}}
+|4
+|Visible
+|{{SCP|Hitpoints|link=yes}} 20<br/>{{SCP|Attack|link=yes}} 4 + floor(StaticLevel * 0.15)<br/>{{SCP|Defence|link=yes}} 4 + floor(StaticLevel * 0.15)<br/>{{SCP|Strength|link=yes}} 4 + floor(StaticLevel * 0.15)<br/>{{SCP|Ranged|link=yes}} 4 + floor(StaticLevel * 0.1)
+|-
+|{{plinkt|Spicy stew}}<br/>([[red spice]])
+|±0-5
+|Visible
+|{{SCP|Hitpoints|link=yes}} 11<br/>Depending on type of stew, any skill except [[Hitpoints]] can be boosted or reduced by 0 to 5 levels randomly.
+|-
+|{{plinkt|Ancient brew}}
+|2-6
+|Visible
+|{{SCP|Magic|link=yes}} 2 + floor(StaticLevel * 0.05)<br/>{{SCP|Prayer|link=yes}} 2 + floor(StaticLevel * 0.1) with the ability to restore up to 5% over the player's base Prayer level.<br/>{{SCP|Attack|link=yes}} - floor(CurrentLevel * 0.1) - 2<br/>{{SCP|Defence|link=yes}} - floor(CurrentLevel * 0.1) - 2<br/>{{SCP|Strength|link=yes}} - floor(CurrentLevel * 0.1) - 2
+|-
+|{{plinkt|Forgotten brew}}
+|3-10
+|Visible
+|{{SCP|Magic|link=yes}} 3 + floor(StaticLevel * 0.08)<br/>{{SCP|Prayer|link=yes}} 2 + floor(StaticLevel * 0.1) with the ability to restore up to 5% over the player's base Prayer level.<br/>{{SCP|Attack|link=yes}} - floor(CurrentLevel * 0.1) - 2<br/>{{SCP|Defence|link=yes}} - floor(CurrentLevel * 0.1) - 2<br/>{{SCP|Strength|link=yes}} - floor(CurrentLevel * 0.1) - 2
+|-
+|[[File:Castlewars brew(4).png]]
+|[[Castlewars brew]]
+|1-10
+|Visible
+|{{SCP|Magic|link=yes}} 1 + floor(StaticLevel * 0.1)<br />{{SCP|Prayer|link=yes}} 8 + floor(StaticLevel * 0.25) <br />{{SCP|Attack|link=yes}} 5 + floor(CurrentLevel * 0.15)<br />{{SCP|Defence|link=yes}} 5 + floor(CurrentLevel * 0.15)<br />{{SCP|Strength|link=yes}} 5 + floor(CurrentLevel * 0.15)
+{{SCP|Ranged|link=yes}} 4 + floor(StaticLevel * 0.1)
+
+''Only usable within the [[Castle Wars|Castle Wars Minigame]].''
+|-
+|{{plinkt|Imbued heart}}
+|1-10
+|Visible
+|{{SCP|Magic|link=yes}} 1 + floor(StaticLevel * 0.1)<br/>''Only usable once every 7 minutes.''
+|-
+|{{plinkt|Smouldering heart}}
+|?-11
+|Visible
+|{{SCP|Attack|link=yes}} ?-20<br/>{{SCP|Strength|link=yes}} ?-20<br/>{{SCP|Defence|link=yes}} ?-20<br/>{{SCP|Ranged|link=yes}} ?-14<br/>The boost is reapplied continuously for 2 minutes, after which it starts decaying naturally. This stat boost scales at an unknown rate with level and the listed one is the boost received at level 99.
+|-
+|{{plinkt|Saturated heart}}
+|4-13
+|Visible
+|{{SCP|Magic|link=yes}} 4 + floor(StaticLevel * 0.1)<br/>Passive stat draining for magic is disabled for 5 minutes, meaning the player's Magic will stay fully boosted.<br/>After the 5 minutes are over, Magic level will be restored to its base level.<br/>''Only usable once every 5 minutes. ''
+|-
+|{{plinkt|Kodai (-)}}
+|4-13
+|Visible
+|{{SCP|Magic|link=yes}} 4 + floor(StaticLevel * 0.1)<br/>''Only usable within the [[Chambers of Xeric]].''
+|-
+|{{plinkt|Overload (-)}}
+|4-13
+|Visible
+|Acts as an [[Elder (-)|elder (-)]], [[Twisted (-)|twisted (-)]], and [[Kodai (-)|kodai (-)]] potion in one dose.<br/>{{SCP|Hitpoints|link=yes}} - 50<br/>{{SCP|Attack|link=yes}} 4 + floor(StaticLevel * 0.1)<br/>{{SCP|Defence|link=yes}} 4 + floor(StaticLevel * 0.1)<br/>{{SCP|Strength|link=yes}} 4 + floor(StaticLevel * 0.1)<br/>{{SCP|Ranged|link=yes}} 4 + floor(StaticLevel * 0.1)<br/>{{SCP|Magic|link=yes}} 4 + floor(StaticLevel * 0.1)<br/>The boost is reapplied every 15 seconds for 5 minutes.<br/>(This lost health is refunded after the overload ends).<br/>''Only usable within the [[Chambers of Xeric]].''
+|-
+|{{plinkt|Kodai potion}}
+|5-17
+|Visible
+|{{SCP|Magic|link=yes}} 5 + floor(StaticLevel * 0.13)<br/>''Only usable within the [[Chambers of Xeric]]''
+|-
+|{{plinkt|Overload (Chambers of Xeric)}}
+|5-17
+|Visible
+|Acts as an [[Elder potion|elder]], [[Twisted potion|twisted]], and [[Kodai potion|kodai]] potion in one dose.<br/>{{SCP|Hitpoints|link=yes}} - 50<br/>{{SCP|Attack|link=yes}} 5 + floor(StaticLevel * 0.13)<br/>{{SCP|Defence|link=yes}} 5 + floor(StaticLevel * 0.13)<br/>{{SCP|Strength|link=yes}} 5 + floor(StaticLevel * 0.13)<br/>{{SCP|Ranged|link=yes}} 5 + floor(StaticLevel * 0.13)<br/>{{SCP|Magic|link=yes}} 5 + floor(StaticLevel * 0.13)<br/>The boost is reapplied every 15 seconds for 5 minutes.<br/>(This lost health is refunded after the overload ends).<br/>''Only usable within the [[Chambers of Xeric]].''
+|-
+|{{plinkt|Potion of power}}
+|5-19
+|Visible
+|{{SCP|Magic|link=yes}} 5 + floor(StaticLevel * 0.15)<br/>''Only usable within the [[Soul Wars]] minigame.''
+|-
+|{{plinkt|Super magic potion}}
+|5-19
+|Visible
+|{{SCP|Magic|link=yes}} 5 + floor(StaticLevel * 0.15)<br/>''Only usable within the [[Nightmare Zone]].''
+|-
+|{{plinkt|Overload (Nightmare Zone)}}
+|5-19
+|Visible
+|Acts as a [[super combat]], [[super ranging]], and [[super magic]] potion in one dose.<br/>{{SCP|Hitpoints|link=yes}} - 50<br/>{{SCP|Attack|link=yes}} 5 + floor(StaticLevel * 0.15)<br/>{{SCP|Defence|link=yes}} 5 + floor(StaticLevel * 0.15)<br/>{{SCP|Strength|link=yes}} 5 + floor(StaticLevel * 0.15)<br/>{{SCP|Ranged|link=yes}} 5 + floor(StaticLevel * 0.15)<br/>{{SCP|Magic|link=yes}} 5 + floor(StaticLevel * 0.15)<br/>The boost is reapplied every 15 seconds for 5 minutes.<br/>(This lost health is refunded after the overload ends).<br/>''Only usable within the [[Nightmare Zone]].''
+|-
+|{{plinkt|Kodai (+)}}
+|6-21
+|Visible
+|{{SCP|Magic|link=yes}} 6 + floor(StaticLevel * 0.16)<br/>''Only usable within the [[Chambers of Xeric]].''
+|-
+|{{plinkt|Overload (+)}}
+|6-21
+|Visible
+|Acts as an [[Elder (+)|elder (+)]], [[Twisted (+)|twisted (+)]], and [[Kodai (+)|kodai (+)]] potion in one dose.<br/>{{SCP|Hitpoints|link=yes}} - 50<br/>{{SCP|Attack|link=yes}} 6 + floor(StaticLevel * 0.16)<br/>{{SCP|Defence|link=yes}} 6 + floor(StaticLevel * 0.16)<br/>{{SCP|Strength|link=yes}} 6 + floor(StaticLevel * 0.16)<br/>{{SCP|Ranged|link=yes}} 6 + floor(StaticLevel * 0.16)<br/>{{SCP|Magic|link=yes}} 6 + floor(StaticLevel * 0.16)<br/>The boost is reapplied every 15 seconds for 5 minutes.<br/>(This lost health is refunded after the overload ends).<br/>''Only usable within the [[Chambers of Xeric]].''
+|-
+|{{plinkt|Smelling salts|pic=Smelling salts (2)}}
+|11-26
+|Visible
+|{{SCP|Attack|link=yes}} 11 + floor(StaticLevel * 0.16)<br/>{{SCP|Defence|link=yes}} 11 + floor(StaticLevel * 0.16)<br/>{{SCP|Strength|link=yes}} 11 + floor(StaticLevel * 0.16)<br/>{{SCP|Ranged|link=yes}} 11 + floor(StaticLevel * 0.16)<br/>{{SCP|Magic|link=yes}} 11 + floor(StaticLevel * 0.16)<br/>Restores [[run energy]] by 25%.<br/>The boost is reapplied every 15 seconds for 8 minutes.<br/>''Only usable within the [[Tombs of Amascut]].''
+|}{{#ifeq:{{PAGENAME}}|Magic||[[Category:Magic]]
+[[Category:Temporary skill boost]]
+}}<!-- categorisation is done by [[Template:Infobox Skill]] -->

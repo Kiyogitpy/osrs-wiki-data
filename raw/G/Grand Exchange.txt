@@ -1,0 +1,458 @@
+{{External|rs}}
+{{Otheruses|def=no|the wiki's database|RuneScape:Grand Exchange Market Watch}}
+{{Infobox Location
+|name = Grand Exchange
+|image = [[File:Grand Exchange.png|300px]]
+|release = [[26 February]] [[2015]]
+|update = The Grand Exchange
+|members = No
+|location = [[Varrock]]
+|tellers = 4 [[Banker#5|bankers]]; 4 [[Grand Exchange Clerk|clerks]]
+|pollbooth = Yes
+|depositbox = Yes
+|teleport = [[Varrock Teleport]], [[ring of wealth]], [[spirit tree]]
+|music = [[The Trade Parade]]
+|map = {{Map|name=Grand Exchange|x=3165|y=3490|height=350|width=300}}
+|type = building
+|leagueRegion = Misthalin
+}}
+
+[[File:Grand Exchange logo.png|left|150px]]
+The '''Grand Exchange''', commonly referred to as the '''GE''', is a trading system for players to purchase and sell tradeable items in ''[[Old School RuneScape]]''. It was released on [[26 February]] [[2015]] following [[Poll:Old School Content Poll 29: Grand Exchange|a content poll]] where it passed by 76.3%, narrowly passing the 75% threshold. [[Members]] get eight Grand Exchange slots, each of which may be used to either buy or sell items; however, [[Free-to-play|free players]] are limited to three. Additionally, free players may only purchase free-to-play items, and not members' items.
+
+In the event that a member lists a sell offer and then their membership expires prior to fulfillment, the trade remains active and the item will sell when the price rises. No restriction exists on selling items, regardless of memberships status. However, if a player has been logged out for several days, any unfulfilled offers will pause until they log back in.
+
+Traders do not need to advertise, meet each other, or even wait at the Grand Exchange for trades to finish, because [[coins]] and items from fully and partially finished trades can be collected at any [[bank]]. Additionally, players will receive a message in their chatbox when the status of a trade offer is updated. This trading system resembles a real-life electronic asset exchange and has since replaced the [[trading post]] and the older marketplaces in [[Varrock]] and [[Falador]].
+
+[[Ironman mode|Ironmen]] that use the Grand Exchange are redirected to a unique interface that allows them to purchase [[Old School bond|bonds]] while disallowing them from buying or selling any other item. There is also a [[loot chest]], which non-ironman [[player-killer]]s may use to cash in [[loot keys]] from players they killed. 
+[[File:Grand Exchange interface.png|thumb|right|{{Colour|#383127|██████}} : Transaction outstanding<br />{{Colour|#005f00|██████}} : Transaction completed<br />{{Colour|#8f0000|██████}} : Transaction cancelled<br />{{Colour|#d88020|██████}} : Transaction partially completed
+]]
+{{Listen|filename=Grand Transaction.ogg|title=[[Grand Transaction]]|desc=Grand Exchange transaction completed}}
+Due to its location and economic importance, the Grand Exchange is one of the most popular locations in the game world. It is usually the most populated area on the map outside of bosses and minigames on themed worlds, which sometimes causes issues with loading player avatars due to the large number of people in one place. As such, it is often considered the game's {{WP|public square}} on any given server, and both standard accounts and ironmen regularly use the Grand Exchange for social interaction with other players.
+==Transportation==
+[[File:Grand Exchange pillar.png|thumb|upright=0.55|One of the towering pillars at the entrance of the Grand Exchange.]]
+{{Relative location
+|location = Grand Exchange
+|north = Wilderness
+|south = Cooks' Guild
+|east = Varrock Palace
+|west = Edgeville
+}}
+The Grand Exchange is located north-west of [[Varrock]] and east of [[Edgeville]], both of which are located just south of the [[Wilderness]]. There are many ways to get there, including the following:
+
+*Using the [[Varrock Teleport]] spell from the [[Standard spellbook]], or a [[Varrock teleport]] tablet. 
+**If you have completed the [[Varrock medium diary]], a '''Grand Exchange teleport''' option will be automatically added to any [[Varrock Teleport]] method. 
+**Using a [[POH]] Varrock teleport with either a portal in a [[Portal Chamber]] (requires 50 [[Construction]] and, 25 [[Magic]]), or a [[Portal nexus|Portal Nexus]] (requires 72 [[Construction]]  and, 25 [[Magic]].)
+*Using a charge on a [[ring of wealth]].
+*Using a charge on an [[amulet of glory]], or [[fairy ring]] code {{fairycode|DKR}} (requires access to the fairy rings from partial completion of [[Fairytale II - Cure a Queen]]), to get to Edgeville and then using the tunnel.
+*Using a [[skills necklace]] to teleport to the [[Cooks' Guild]] then running slightly north. 
+*Walking (with or without use of the [[Varrock Teleport]] spell).
+*Using the tunnel north-west of the Grand Exchange (requires 21 [[Agility]]).
+*Using a [[canoe]] station (requires 12–57 [[Woodcutting]]) to travel to the [[Champions' Guild]] station, [[Barbarian Village]] station, or [[Edgeville]] station and walking north, walking east, or using the tunnel, respectively.
+*[[Teleportation|Teleporting]] to the [[Champions' Guild]] using the [[Chronicle]], and then heading north into Varrock.
+*Using the [[spirit tree]] north-east of the Grand Exchange (requires completion of [[Tree Gnome Village]]). Using the [[Ardougne cloak]]'s teleport takes you somewhat close to the [[Battlefield|Khazard battlefield]] spirit tree which can take you directly to the GE.
+*Taking the [[Keldagrim mine cart system|cart]] from [[Keldagrim]]; you can use the [[Blast Furnace]] minigame teleport, which is near the carts.
+
+==Operation ==
+Exact details on the internals of the Grand Exchange are not publicly known. However, some parts of its operation are understood through experience.
+
+Players interact with the Grand Exchange by making buy and sell offers for items, at prices of their choosing. Trades succeed when one player's buy offer is greater than or equal to another player's sell offer. The actual price a successful trade occurs at depends on which side made the offer first:
+
+*If a buy offer is made and lower sell offers already exist, then the trade succeeds between the lowest sell offer, and the buyer gets gold back.
+*If a sell offer is made and higher buy offers already exist, then the trade succeeds between the highest buy offer, and the seller gets more gold than their offer.<ref name="ge-secrets">[https://web.archive.org/web/20210430192551/https://secure.runescape.com/m%3Dforum/sl%3D0/forums?98,99,806,63785618 Secrets of the Grand Exchange]. ''RuneScape'' Forums. Archived from [https://secure.runescape.com/m=forum/sl=0/forums?98,99,806,63785618 the original] on 30 April 2021.</ref>
+
+If multiple buy or sell offers exist at same price, older offers are loosely prioritised over newer ones when matching.<ref name="ge-secrets" />
+
+===Guide prices===
+When creating a trade offer, the initial price is set to a guide value. This guide is automatically updated based on the trade history of the item and is intended to represent its approximate market value.
+
+While [[Jagex]] has never published the Grand Exchange's exact pricing algorithms, guide prices are generally governed by the laws of {{Wp|supply and demand}}:
+
+*If an item's demand is higher than supply, then its price will increase.
+*If an item's supply is higher than demand, then its price will decrease.
+*If an item's demand matches its supply, then its price will not change.
+
+The prices of items are updated based on their recently traded prices and volume. For items with low trade volume such as [[partyhat]]s, their prices update every few days or even once a week, and can be inaccurate. Jagex can also intervene and set the prices themselves, and they reserve the right to intervene when they believe price manipulation is occurring on an inexcusable scale, or when items that appear more expensive than their actual value are used for scamming. The [[Grand Exchange Market Watch]] contains up-to-date information on the prices for various items.
+
+The guide prices are also a basis for [[Death's Coffer]] sacrifices and [[Items Kept on Death#Guide risk value|Items Kept on Death]] mechanics.
+
+== Item sets==
+{{main|Item set}}
+[[File:Grand Exchange item set exchange.png|thumb|right|The options available for any set within the Item sets interface.]]
+
+Most [[armour]] sets and the [[dwarf multicannon]] can be assembled into sets to save space. They behave like ordinary items except that they cannot be worn or used until disassembled. Only the Grand Exchange clerks and bankers can assemble or disassemble sets, and they will do so an unlimited number of times for free.
+
+[[Ultimate ironmen]] may not assemble items into sets.
+
+==Pricing experts==
+Around the Grand Exchange are six pricing experts who show the current prices of various items.
+
+*[[Brugsen Bursen]] can be right-clicked to search for an item's guide price.
+*[[Farid Morrisane]] shows the prices of [[ores]], [[bars]] and [[gems]].
+*[[Relobo Blinyo]] shows the prices of [[logs]].
+*[[Bob Barter]] shows the prices of [[herbs]] and [[potions]]. He also [[decant]]s potions into full and empty vials. He can decant potions even if they are noted.
+*[[Murky Matt]] shows the prices of [[runes]]. He also "decants" charged items into full and empty charges.
+*[[Hofuthand]] shows the prices of certain [[weapons]] and [[armour]].
+
+Additionally, [[James]] can be found outside the Grand Exchange main entrance, and gives information about [[membership bond]]s.
+
+==Buy limits==
+{{main|Grand Exchange/Buying limits}}
+[[File:Grand Exchange offer.png|thumb|right|Making a 'Buy' offer]]
+
+The buying rate is restricted to a certain quantity every 4 hours. Some items have a connected limit, meaning that you can only buy a certain amount of either item, or a mix of the two up to a particular point. For example, if the player has reached the limit on 4-dose [[Prayer potion]]s, they cannot buy Prayer potions of fewer doses. However, there are no restrictions on selling items.
+
+==Volume==
+Volume is a measure of the quantity of items that have been traded on the Grand Exchange. This number is not directly available in-game, but can be viewed on the official ''Old School RuneScape'' Grand Exchange website database. Items that commonly have high daily volume are supplies like [[runes]] and [[ores]], as well as ranged weapons like [[arrows]], [[dart]]s and [[cannonball]]s.
+
+== Non-tradeable items==
+{{main|Grand Exchange/Non-tradeable items}}
+
+Some items cannot be traded using the Grand Exchange, but can still be traded using traditional player-to-player trade. For example, [[burnt food]]s cannot be traded with the GE service, and have no in-game value.
+
+Other items with a similar property include partially charged jewellery ([[games necklace]]) or equipment ([[black mask]]), half-eaten food items ([[slice of cake]]), recipe items ([[uncooked cake]]), [[currency]] ([[platinum tokens]]) and Castle Wars [[bandages]].
+
+==New account trade restrictions==
+{{Main|Account#New account trade restrictions}}
+{{:Account}}
+
+A quick way to reach the quest point requirement is to complete the following quests:
+*[[Romeo & Juliet]] (recommended) (5 points)
+*[[Goblin Diplomacy]] (recommended) (5 points)
+*[[Sheep Shearer]] (1 point)
+*[[Cook's Assistant]] (1 point)
+*[[Rune Mysteries]] (1 point)
+
+==Convenience fee and item sink==
+[[File:Grand Exchange Tax & Item Sink (2).png|thumb
+|Grand Exchange tax examples from top to bottom:
+<ul><li>Status of an existing offer where tax is charged, below the 5m cap. </li>
+<li>Setting up a new offer where tax is charged, below the 5m cap.</li>
+<li>Setting up a new offer, where tax is charged, above the 5m cap.</li></ul>]]
+
+Most transactions on the Grand Exchange are subject to a 2% tax, or '''convenience fee''', capped at a maximum of 5 million coins per item. The money from this tax is then collected by [[Jagex]]; most is removed from the game, while a small amount is used to purchase select items from other players and delete them from the game to regulate their price. The tax was implemented on [[9 December]] [[2021]] in the ([[Game Integrity updates|unpolled]]) {{UD|Grand Exchange Tax & Item Sink}} update. The tax was initially set at 1%, and increased to 2% on [[29 May]] [[2025]] in the ([[Game Integrity updates|unpolled]]) {{UD|Yama CAs & More!}} update.
+
+The 2% tax rounds down to the nearest whole number, so items sold for below 50 coins have a tax of less than one coin, and so have no tax obligation. Note that this means the seller receives 49 coins if they set the price per item to {{NoCoins|49}} ''or'' to {{NoCoins|50}}, but in the latter case, the buyer pays a single additional coin to the tax. This generalises to all transactions with a price that is an exact multiple of 50: the seller receives 98 coins if they set the price per item to {{NoCoins|99}} ''or'' to {{NoCoins|100}}, and so on. This is rarely significant, as single coin difference is irrelevant for all but the cheapest items, but it does mean that undercutting a sell offer which has been placed at any exact multiple of 50 coins is effectively free.
+
+===Items regulated via item sink===
+The following items are periodically purchased by Jagex (from players) using funds from the convenience fee; they are then deleted from the game to better control market supply, keep old content relevant, and prevent item devaluation. This system works by deleting a static, Jagex-specified number of that item from the market every week and will only spend fees collected from the G.E. tax to accomplish this goal.{{CiteDiscord|author=Mod Ash|url=https://discord.com/channels/324132423636090880/431834766325841920/1377599633051881543|date=29 May 2025|quote=The item sink is blocked from spending more coins than the tax has sunk, for obvious reasons.
+But not all the sunk coins are put towards sinking items. The item sinks are told how many of each item to try sinking per day/week, and they'll spend however much that takes, up to the spending limit I described. In practice, I think that leaves a LOT of the taxed coins unspent, so those coins just vanish from the economy. Probably well over half the taxed coins are drained in that way rather than being re-injected by sinking items.|archiveurl=https://reldo.runescape.wiki/i/27962739#chat-messages-431834766325841920-1377599633051881543|archivedate=2026-03-07}}
+
+This is the most prominent example of an in-game [[item sink]].
+{| class="mw-collapsible"
+! Item Sink List&nbsp;
+|-
+|
+
+*[[Chambers of Xeric]] uniques
+**[[Ancestral hat]]
+**[[Ancestral robe top]]
+**[[Ancestral robe bottom]]
+**[[Dinh's bulwark]]
+**[[Elder maul]]
+**[[Kodai wand]]
+**[[Prayer scroll]]s ([[Arcane prayer scroll|Arcane]], [[Dexterous prayer scroll|Dexterous]])
+**[[Twisted buckler]]
+**[[Twisted bow]]
+
+*[[Theatre of Blood]] uniques
+**[[Avernic defender hilt]]
+**[[Sanguinesti staff]]
+**[[Scythe of vitur]]
+
+*[[Tombs of Amascut]] uniques
+**[[Elidinis' ward]]
+**[[Lightbearer]]
+**[[Masori mask (f)]]
+**[[Masori body (f)]]
+**[[Masori chaps (f)]]
+**[[Osmumten's fang]]
+**[[Tumeken's shadow]]
+
+*[[Dagannoth Kings]] uniques
+**[[Archers ring]]
+**[[Berserker ring]]
+
+*[[God Wars Dungeon]] uniques
+**[[Armadyl armour]]
+**[[Bandos armour]] (except [[Bandos boots]])
+**[[Godsword]]s ([[Ancient godsword|Ancient]], [[Armadyl godsword|Armadyl]], [[Bandos godsword|Bandos]], [[Saradomin godsword|Saradomin]], [[Zamorak godsword|Zamorak]])
+**[[Torva full helm]]
+**[[Torva platebody]]
+**[[Torva platelegs]]
+**[[Zamorakian spear]]
+**[[Zaryte crossbow]]
+**[[Zaryte vambraces]]
+
+*[[Nightmare]] uniques
+**[[Inquisitor's armour]]
+**[[Inquisitor's mace]]
+**[[Nightmare staff]] and [[eldritch orb|eldritch]], [[harmonised orb|harmonised]], and [[volatile orb]]s
+
+*[[Slayer]] uniques
+**[[Abyssal bludgeon]]
+**[[Dark bow]]
+**[[Dragon hunter lance]]
+**[[Smoke battlestaff]]
+**[[Trident of the seas]] (uncharged only)
+
+*[[Zenyte shard]]
+**[[Uncut zenyte]] and cut [[Zenyte]]
+**[[Amulet of torture]]
+**[[Necklace of anguish]]
+**[[Ring of suffering]]
+**[[Tormented bracelet]]
+
+*[[Arcane spirit shield|Arcane]] and [[spectral spirit shield]]s
+*[[Burning claws]]
+*[[Dragon pickaxe]]
+*[[Dragon warhammer]]
+*[[Toxic blowpipe]]
+|}
+
+==== Since the Item Sink Launched ====
+''This is a small sample of the impact of the Item Sink since launch provided by Mod Ash on 29 May 2025.''{{CiteDiscord|author=Mod Ash|url=https://discord.com/channels/324132423636090880/431834766325841920/1377607316744044576|date=29 May 2025|archiveurl=https://reldo.runescape.wiki/i/27962806#chat-messages-431834766325841920-1377607316744044576|archivedate=7 March 2026|quote=Since the sink launched... [See Discord]}} 
+
+''This list is not exhaustive and the values are current estimates, not historical.''
+
+* 5.4k spectral shields {{Coins|{{GEP|Spectral spirit shield|5400}}}}
+* 5.4k arcane shields {{Coins|{{GEP|Arcane spirit shield|5400}}}}
+* 2.9k volatile orbs {{Coins|{{GEP|Volatile orb|2900}}}}
+* 1.8k harmonised orbs {{Coins|{{GEP|Harmonised orb|1800}}}}
+* 1.8k eldritch orbs {{Coins|{{GEP|Eldritch orb|1800}}}}
+* 399 twisted bows {{Coins|{{GEP|Twisted bow|399}}}}
+* 3.6k ancestral hats {{Coins|{{GEP|Ancestral hat|3600}}}}, 2.5k tops {{Coins|{{GEP|Ancestral robe top|2500}}}} & 2.5k robes {{Coins|{{GEP|Ancestral robe bottom|2500}}}}
+* 2.1k kodai wands {{Coins|{{GEP|Kodai wand|2100}}}}
+* 5.4k bulwarks {{Coins|{{GEP|Dinh's bulwark|5400}}}}
+* 38k bandos godswords {{Coins|{{GEP|Bandos godsword|38000}}}}
+* 13k armadyl godswords {{Coins|{{GEP|Armadyl godsword|13000}}}}
+* 13k saradomin godswords {{Coins|{{GEP|Saradomin godsword|13000}}}}
+* 18k zamorak godswords {{Coins|{{GEP|Zamorak godsword|18000}}}}
+* 3.7k ancient godswords {{Coins|{{GEP|Ancient godsword|3700}}}}
+* 10k zamorak spears {{Coins|{{GEP|Zamorakian spear|10000}}}}
+* 204k tentacles {{Coins|{{GEP|Kraken tentacle|204000}}}}
+* 253k occult necklaces {{Coins|{{GEP|Occult necklace|253000}}}}
+* 54k blowpipes {{Coins|{{GEP|Toxic blowpipe (empty)|54000}}}}
+* 17k lightbearers {{Coins|{{GEP|Lightbearer|17000}}}}
+
+Total: {{Coins|{{#expr:
+{{GEP|Spectral spirit shield|5400}} +
+{{GEP|Arcane spirit shield|5400}} +
+{{GEP|Volatile orb|2900}} +
+{{GEP|Harmonised orb|1800}} +
+{{GEP|Eldritch orb|1800}} +
+{{GEP|Twisted bow|399}} +
+{{GEP|Ancestral hat|3600}} +
+{{GEP|Ancestral robe top|2500}} +
+{{GEP|Ancestral robe bottom|2500}} +
+{{GEP|Kodai wand|2100}} +
+{{GEP|Dinh's bulwark|5400}} +
+{{GEP|Bandos godsword|38000}} +
+{{GEP|Armadyl godsword|13000}} +
+{{GEP|Saradomin godsword|13000}} +
+{{GEP|Zamorak godsword|18000}} +
+{{GEP|Ancient godsword|3700}} +
+{{GEP|Zamorakian spear|10000}} +
+{{GEP|Kraken tentacle|204000}} +
+{{GEP|Occult necklace|253000}} +
+{{GEP|Toxic blowpipe (empty)|54000}} +
+{{GEP|Lightbearer|17000}}
+}}}}
+
+===Exempt from tax===
+The following items are exempt from the convenience fee:
+{| class="mw-collapsible"
+! Exempted list&nbsp;
+|-
+|
+* [[Old school bond]]s
+* [[Energy potion]]
+* Low level combat consumables:
+** [[Bronze arrow]]
+** [[Bronze dart]]
+** [[Iron arrow]]
+** [[Iron dart]]
+** [[Mind rune]]
+** [[Steel arrow]]
+** [[Steel dart]]
+* Low level food:
+** [[Bass]]
+** [[Bread]]
+** [[Cake]]
+** [[Cooked chicken]]
+** [[Cooked meat]]
+** [[Herring]]
+** [[Lobster]]
+** [[Mackerel]]
+** [[Meat pie]]
+** [[Pike]]
+** [[Salmon]]
+** [[Shrimps]]
+** [[Tuna]]
+* Teleport items:
+** [[Ardougne teleport (tablet)|Ardougne teleport]]
+** [[Camelot teleport (tablet)|Camelot teleport]]
+** [[Civitas illa fortis teleport (tablet)|Civitas illa fortis teleport]]
+** [[Falador teleport (tablet)|Falador teleport]]
+** [[Games necklace|Games necklace(8)]]
+** [[Kourend castle teleport (tablet)|Kourend castle teleport]]
+** [[Lumbridge teleport (tablet)|Lumbridge teleport]]
+** [[Ring of dueling|Ring of dueling(8)]]
+** [[Teleport to house (tablet)|Teleport to house]]
+** [[Varrock teleport (tablet)|Varrock teleport]]
+* Tools:
+** [[Chisel]]
+** [[Gardening trowel]]
+** [[Glassblowing pipe]]
+** [[Hammer]]
+** [[Needle]]
+** [[Pestle and mortar]]
+** [[Rake]]
+** [[Saw]]
+** [[Secateurs]]
+** [[Seed dibber]]
+** [[Shears]]
+** [[Spade]]
+** [[Watering can|Watering can]]
+|}
+
+== Ironman mode==
+[[File:Ironman Grand Exchange interface.png|thumb|The Grand Exchange interface for Ironman accounts.]]
+The Grand Exchange is accessible in a limited form to Ironman accounts. Ironmen are allowed to use the Grand Exchange to purchase [[Old School bond|bonds]] via a special interface that does not permit them to buy or sell any non-bond item in the game. Ironmen are however not allowed to sell bonds.
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 29 May 2025
+|update = Yama CAs & More!
+|change =
+* The tax rate for new Grand Exchange offers has increased to 2.0% (up from 1.0%).
+* [[Burning claws]] are added to the item sink list.
+* The following items are removed from the item sink list:
+** [[Saradomin sword]]
+** [[Warrior ring]]
+** [[Seers ring]]
+** [[Bandos boots]]
+** [[Sarachnis cudgel]]
+** [[Hydra's claw]]
+** [[Kraken tentacle]]
+** [[Trident of the seas]] (charged)	
+** [[Occult necklace]]
+** [[Torn prayer scroll]]
+** [[Kodai insignia]]
+* Additional low-value and early-game items have been exempted from the tax.
+}}
+{{Subject changes
+|date = 23 May 2024
+|update = Minigame Tweaks, Skilling Adjustments & more!
+|change = Players may now set their own +x% and -x% values in the Grand Exchange by right clicking the button to alter the value.
+}}
+{{Subject changes
+|date = 14 June 2023
+|update = Ruinous Powers Beta v2
+|change = 
+* Buy offers can now use the coins from the player's bank as payment; coins in the player's inventory take precedence if present, and any more coins required if the player has insufficient funds in their inventory are taken from the bank.
+* Players can now list members' items on the Grand Exchange regardless of membership status or world.
+}}
+{{Subject changes
+|date = 13 December 2022
+|update = Christmas Event 2022
+|poll = Old School Content Poll 77: Quality of Life
+|change = 
+* A 'Buy all that you can afford' button has been added to the Grand Exchange.
+* A warning message has been added when placing a sell offer that is lower than 10% of the guide price.
+}}
+{{Subject changes
+|date = 9 December 2021
+|update = Grand Exchange Tax & Item Sink
+|poll = 
+|change = All transactions on the Grand Exchange are now subject to a 1% tax. Additionally, certain items are now purchased from the GE by Jagex using said tax money and deleted from the game to regulate their price.
+}}
+{{Subject changes
+|date = 6 October 2021
+|update = Group Ironman
+|poll = Group Ironman
+|change = Ironmen can now use the Grand Exchange to purchase (but not sell) bonds.
+}}
+{{Subject changes
+|date = 8 April 2020
+|update = Poll 70 Improvements
+|poll = Old School Content Poll 70: Game Improvements
+|change = The last item searched will now be remembered until players search for a new item, or log out.
+}}
+{{Subject changes
+|date = 10 March 2016
+|update = Custom Nightmare Zone Rumbles
+|change = A missing tile of mud in the Grand Exchange has been added.
+}}
+{{Subject changes
+|date = 26 November 2015
+|update = Zulrah Scale Fishing
+|poll = Old School Content Poll 37: Skillcape Perks
+|change = A button has been added to the top-left of the Grand Exchange interface which allows you to quickly access your Grand Exchange history.
+}}
+{{Subject changes
+|date = 5 November 2015
+|update = Skilling Pets & Deadman Tweaks
+|poll = 
+|change = The Grand Exchange interface now truncates text more appropriately so that item names do not extend outside of their box.
+}}
+{{Subject changes
+|date = 6 July 2015
+|update = Additional Grand Exchange Slots
+|poll = Old School Content Poll 33
+|change = Members now have access to 8 Grand Exchange slots and free-to-play players have access to 3 Grand Exchange slots.
+}}
+{{Subject changes
+|date = 21 May 2015
+|update = World Switcher & RotG (i)
+|change = Some blue patches on the parts of the Grand Exchange have been removed.
+}}
+{{Subject changes
+|date = 19 March 2015
+|update = Boss Pets, Sets, Chat & More
+|change = Additional item sets have been added to the Grand Exchange. You can now create sets of the following items by talking to the Grand Exchange clerks: God book page sets, Blessed Dragonhide sets, Partyhat set, and Halloween mask set
+}}
+{{Subject changes
+|date = 12 March 2015
+|update = Diary Skillcape Emote
+|change = Increased buy rate limits for a number of items on the Grand Exchange.
+}}
+{{Subject changes
+|date = 5 March 2015
+|update = Achievement Diaries
+|change = Loading times should no longer be increased after searching on the Grand Exchange.
+}}
+{{Subject changes
+|date = 27 February 2015
+|update = Grand Exchange Tweaks
+|change = The following tweaks and additions were made based on feedback after release:<br/>
+
+*Resolved the issue of an offer not disappearing after completing.
+*[[Pie shell]]s are now tradeable through the Grand Exchange.
+*You will now be returned to the index panel, the screen where you can see all 6 of your offer slots, after setting up a new offer.
+*Offers now have a right-click 'Abort' option.
+*There is now only one 'offer' option when selecting an item to sell; this option will automatically select all of a stackable item.
+*A collect-all button has been added to the collection interface on [[Bank booth]]s.
+*When on the search-item-by-name screen, pressing Enter now chooses the first item in the list.
+*[[Random event]]s no longer appear at the GE.
+*Many items' [[buy limit]]s have been increased; they will be increased further in future updates as the system stabilises.
+}}
+{{Subject changes footer}}
+
+==Trivia==
+[[File:Grand Exchange concept art.png|Concept art for the Grand Exchange's original 2007 release, showing it with an accessible roof and a spire.|thumb]]
+* A short jingle plays when a buy or sell transaction is completed on the Grand Exchange, which contains the beginning melody from The Trade Parade accompanied by flutes and other whimsical elements.
+* On the buy/sell interface, if an [[Old School RuneScape Mobile|''Old School RuneScape'' Mobile]] user on Android tries to input a custom value, the numeric keyboard will display. This keyboard curiously contains a negative "-" sign as an option, but it does nothing when pressed.
+* A player can "Buy all that you can afford" by right-clicking the [...] button and selecting the "All" option.
+* Part of the Grand Exchange tax is used towards a subsidy for the [[pet]] insurance bureau ran by [[Probita]].{{CiteNPC|npc=Probita|quote=If you lose a pet somehow, you can come here and reclaim them. It used to cost reclaim tokens, although we're now subsidised by the Grand Exchange and the service is free.}}
+* Concept art shows that the roof of the Grand Exchange was originally intended to be accessible and have a spire in the center.
+
+==References==
+{{Reflist}}
+
+{{Varrock}}{{Banks}}
+[[Category:Grand Exchange| ]]
+[[Category:Economy]]
+[[Category:Bank]]
+[[Category:Bank PIN protection]]

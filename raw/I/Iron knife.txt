@@ -1,0 +1,174 @@
+{{External|rs|rsc=Iron_throwing_knife}}
+{{Infobox Item
+|version1 = Unpoisoned
+|version2 = Poison
+|version3 = Poison+
+|version4 = Poison++
+|bucketname1 = (unp)
+|bucketname2 = (p)
+|bucketname3 = (p+)
+|bucketname4 = (p++)
+|name1 = Iron knife
+|name2 = Iron knife(p)
+|name3 = Iron knife(p+)
+|name4 = Iron knife(p++)
+|image1 = [[File:Iron knife.png]]
+|image2 = [[File:Iron knife(p).png]]
+|image3 = [[File:Iron knife(p+).png]]
+|image4 = [[File:Iron knife(p++).png]]
+|release1 = [[14 April]] [[2003]]
+|release2 = [[14 April]] [[2003]]
+|release3 = [[11 July]] [[2005]]
+|release4 = [[11 July]] [[2005]]
+|update1 = New Throwing Weapons!
+|update2 = New Throwing Weapons!
+|update3 = Farming
+|update4 = Farming
+|members = Yes
+|quest = No
+|tradeable = Yes
+|equipable = Yes
+|stackable = Yes
+|noteable = No
+|options = Wield, Drop
+|examine = A finely balanced throwing knife.
+|value = 3
+|weight = 0.000
+|respawn = 100
+|exchange = Yes
+|id1 = 863
+|id2 = 871
+|id3 = 5655
+|id4 = 5662
+}}
+{{Synced switch
+|version1 = [[File:Iron knife detail.png|left|100px]]
+|version2 = [[File:Iron knife(p) detail.png|left|100px]]
+|version3 = [[File:Iron knife(p+) detail.png|left|100px]]
+|version4 = [[File:Iron knife(p++) detail.png|left|100px]]
+}}
+The '''iron knife''' is a [[throwing knife]] that does not require a [[Ranged]] level to wield. It is stronger than a [[bronze knife]] but weaker than a [[steel knife]]. To create iron knives, the player must have at least 22 [[Smithing]]. Each [[iron bar]] will create 5 iron knives and give the player 25 Smithing experience. They can be [[Poison#Weapon poisoning|poisoned]] and can be wielded with a [[shield]] or [[god book]] for protection.
+
+Throwing knives are among the fastest weapons in the game (along with [[dart]]s), and are commonly used for [[PKing]] or training Ranged. Iron knives can be purchased from [[Martin Thwait's Lost and Found]] shop in the [[Rogues' Den]] with 50 [[Thieving]] and 50 [[Agility]].
+
+==Combat stats==
+{{Infobox Bonuses
+|version1 = Unpoisoned
+|version2 = Poison
+|version3 = Poison+
+|version4 = Poison++
+|bucketname1 = (unp)
+|bucketname2 = (p)
+|bucketname3 = (p+)
+|bucketname4 = (p++)
+|astab = 0
+|aslash = 0
+|acrush = 0
+|amagic = 0
+|arange = +5
+|dstab = 0
+|dslash = 0
+|dcrush = 0
+|dmagic = 0
+|drange = 0
+|str = 0
+|rstr = +4
+|mdmg = 0
+|prayer = 0
+|slot = weapon
+|speed = 3
+|attackrange = 4
+|combatstyle = Thrown
+|image1 = [[File:Iron knife equipped.png|100px]]
+|image2 = [[File:Iron knife(p) equipped.png|100px]]
+|image3 = [[File:Iron knife(p) equipped.png|100px]]
+|image4 = [[File:Iron knife(p) equipped.png|100px]]
+|altimage = [[File:Iron knife equipped female.png|100px]]
+}}
+
+{{CombatStyles|Thrown|speed=3|attackrange=4}}
+
+==Creation==
+{{Switch infobox
+|text1 = Unpoisoned
+|item1 = {{Recipe
+|skill1 = Smithing
+|skill1lvl = 22
+|skill1boostable = Yes
+|skill1exp = 25
+|members = Yes
+|ticks = 5
+|tools = Hammer
+|facilities = Anvil
+|mat1 = Iron bar
+|output1 = Iron knife
+|output1quantity = 5
+}}
+|text2 = Poison
+|item2 = {{Recipe
+|members = Yes
+|ticks = 0
+|mat1 = Iron knife
+|mat1quantity = 5
+|mat2 = Weapon poison
+|mat2quantity = 1
+|output1 = Iron knife(p)
+|output1quantity = 5
+}}
+|text3 = Poison+
+|item3 = {{Recipe
+|members = Yes
+|ticks = 0
+|mat1 = Iron knife
+|mat1quantity = 5
+|mat2 = Weapon poison(+)
+|mat2quantity = 1
+|output1 = Iron knife(p+)
+|output1quantity = 5
+}}
+|text4 = Poison++
+|item4 = {{Recipe
+|members = Yes
+|ticks = 0
+|mat1 = Iron knife
+|mat1quantity = 5
+|mat2 = Weapon poison(++)
+|mat2quantity = 1
+|output1 = Iron knife(p++)
+|output1quantity = 5
+}}
+}}
+
+==Item sources==
+{{Drop sources|Iron knife}}
+
+===Shop locations===
+{{Store locations list|Iron knife}}
+
+===Item spawns===
+{{ItemSpawnTableHead}}
+{{ItemSpawnLine|name=Iron knife|location=[[Mynydd]] summit|members=Yes|2170,3432|2170,3430|2169,3427|leagueRegion = Tirannwn}}
+{{ItemSpawnLine|name=Iron knife|location=[[Hunter Guild]]|members=Yes|1545,3035,qty:2|leagueRegion = Varlamore}}
+{{ItemSpawnTableBottom}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 7 July 2021
+|update = Small Changes & Tweaks
+|poll =
+|change = The position of the weapon and its variants on female players has been adjusted so that they appear to be equipped properly.
+}}
+{{Subject changes
+|date = 20 September 2006
+|update = Slug Menace
+|change =
+*The extra strong poisoned variant was renamed from "Iron knife(+)" to "Iron knife(p+)".
+*The super strong poisoned variant was renamed from "Iron knife(s)" to "Iron knife(p++)".
+}}
+{{Subject changes footer}}
+
+{{Ranged weapons}}
+{{Iron equipment}}
+[[Category:Throwing knives]]
+[[Category:Weapons that inflict poison]]

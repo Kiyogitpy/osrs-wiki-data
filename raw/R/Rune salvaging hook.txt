@@ -1,0 +1,71 @@
+{{Infobox Ship Part
+|defver = 2
+|version1 = Raft
+|version2 = Skiff
+|version3 = Sloop
+|name = Rune salvaging hook
+|image1 = [[File:Rune salvaging hook (raft).png|280px]]
+|image2 = [[File:Rune salvaging hook (skiff).png|219px]]
+|image3 = [[File:Rune salvaging hook (sloop).png|219px]]
+|icon = [[File:Rune salvaging hook icon.png]]
+|type = [[Salvaging hook]]
+|release = [[19 November]] [[2025]]
+|update = Sailing is OUT TODAY!
+|members = Yes
+|hotspot = [[Facility hotspot|Facility]]
+|options = Deploy
+|examine = Used for pulling resources out of shipwrecks.
+|id1 = 60488
+|id2 = 60495
+|id3 = 60507,60508
+|itemid = 32211
+}}
+'''Rune salvaging hooks''' are a type of [[salvaging hook]] that can be built on a [[boat]] to [[salvage shipwreck]]s. It can be built at specific [[facility hotspot]]s on the boat, requiring level 74 [[Sailing]]''{{Boostable|yes}}'' and 66 [[Construction]] to build, granting 1,233 Construction experience. You won't be able to operate the hook if you've boosted to acquire it.
+
+[[Crewmates]] with at least level 3 [[Deckhandiness]] can be assigned to operate the salvaging hook, as long as the player has the required Sailing level. As such, players who used [[Temporary skill boost|temporary boosts]] to build it must maintain the Sailing boost when a crewmate or themselves are using it.
+
+Only one salvaging hook can be built on a raft and skiff, while a sloop allows two.
+
+==Creation==
+{{Recipe
+|skill1 = Sailing
+|skill1lvl = 74
+|skill1boostable = Yes
+|skill1exp = 0
+|skill2 = Construction
+|skill2lvl = 66
+|skill2boostable = Yes
+|skill2exp = 1233
+|members = Yes
+|ticks = 5
+|tools = Saw, Hammer
+|mat1 = Ironwood plank
+|mat1quantity = 4
+|mat2 = Rune nails
+|mat2quantity = 16
+|mat3 = Runite bar
+|mat3quantity = 6
+|mat4 = Rope
+|mat4quantity = 1
+|mat5 = Lead bar
+|mat5quantity = 4
+|mat6 = Cupronickel bar
+|mat6quantity = 4
+|output1 = Rune salvaging hook
+|output1pic = Rune salvaging hook icon
+}}
+
+==Comparison==
+{{Salvaging Hook Stats}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 5 November 2025
+|update = Sailing Technical Pre-Release
+|change = The item was added to the game, though it was unobtainable until the release of the sailing skill on the 19th of November.
+}}
+{{Subject changes footer}}
+
+{{Shipwreck salvaging}}
+{{Shipbuilding}}

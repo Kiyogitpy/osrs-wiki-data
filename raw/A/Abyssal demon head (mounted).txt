@@ -1,0 +1,98 @@
+{{External|rs=Abyssal head (furniture)}}
+{{Infobox Scenery
+|version1 = Mahogany display
+|version2 = Gilded display
+|name = Abyssal demon head
+|image1 = [[File:Abyssal demon head (mounted) built.png|180px]]
+|image2 = [[File:Abyssal demon head (gilded display) built.png|180px]]
+|release1 = [[31 May]] [[2006]]
+|release2 = [[27 February]] [[2025]]
+|update1 = PLAYER-OWNED HOUSES!
+|update2 = Game Jam: POH Improvements
+|members = Yes
+|quest = No
+|location = [[Player-owned house]] [[skill hall]]
+|options1 = Talk-to, Trophies, Upgrade, Remove
+|options2 = Talk-to, Trophies, Remove
+|examine = A trophy of a mighty slayer!
+|map = No
+|id1 = 56124
+|id2 = 56125
+}}
+{{Synced switch
+|version1 = [[File:Abyssal demon head (mounted) chathead.png|left]]
+|version2 = [[File:Abyssal demon head (gilded display) chathead.png|left]]
+}}
+A mounted '''abyssal demon head''' is a superior trophy made by adding a [[stuffed abyssal head]] to either a [[Mahogany display (head trophy)|mahogany]] or [[gilded display]] within the [[skill hall]] in a [[player-owned house]]. When added to a display (which requires being in building mode), the player is given 109 [[Construction]] and 889 [[Slayer]] [[experience]].
+
+Mounted trophies are saved per [[account]], and are shared between all other trophy displays in a house. Duplicate heads can be added for additional experience, provided that the player has stuffed them and are in building mode; however they '''cannot''' be removed to retrieve the stuffed head.
+
+As stuffing services are exclusive to the [[Taxidermist]] in [[Canifis]], mounting trophies require completion of [[Priest in Peril]].
+
+==Creation==
+{{Switch infobox
+|text1 = Mahogany display
+|item1 = {{Recipe
+|skill1 = Construction
+|skill1lvl = 58
+|skill1boostable = Yes
+|skill1exp = 109
+|skill2 = Slayer
+|skill2lvl = 85
+|skill2boostable = Yes
+|skill2exp = 889
+|notes = Slayer level requirement only needed to obtain the head.
+|members = Yes
+|ticks = 5
+|mat1 = Mahogany display (head trophy)
+|mat1pic = Mahogany display (head trophy) icon
+|mat1cost = No
+|mat2 = Stuffed abyssal head
+|mat2cost = No
+|output1 = Abyssal demon head (mounted)
+|output1pic = Abyssal demon head (mounted) icon
+}}
+|text2 = Gilded display
+|item2 = {{Recipe
+|skill1 = Construction
+|skill1lvl = 78
+|skill1boostable = Yes
+|skill1exp = 109
+|skill2 = Slayer
+|skill2lvl = 85
+|skill2boostable = Yes
+|skill2exp = 889
+|notes = Level requirements only needed to obtain prerequisites.
+|members = Yes
+|ticks = 5
+|mat1 = Gilded display
+|mat1pic = Gilded display icon
+|mat1cost = No
+|mat2 = Stuffed abyssal head
+|mat2cost = No
+|output1 = Abyssal demon head (mounted)
+|output1pic = Abyssal demon head (mounted) icon
+}}
+}}
+
+==Dialogue==
+{{Hastranscript|npc}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 26 February 2025
+|update = Game Jam: POH Improvements
+|poll = Summer Summit 2024 - Summary
+|change = Trophy displays has been reworked:
+* Tiered displays can be built to attach stuffed trophies to, rather than needing the corresponding stuffed item before building one.
+* The trophies added are now saved per account and are also shared between additional trophy displays built, meaning they are not lost when the display is removed.
+* Trophies built before this update have been converted to the corresponding displays.
+}}
+{{Subject changes footer}}
+
+==Trivia==
+* Although the actual abyssal demon head is a scenery object, an NPC version exists that is used to generate the chathead in the dialogue box. Prior to 26 February 2025, this NPC took on the appearance of a cat.
+
+{{Skill Hall trophies}}
+{{Hall (skill trophies)}}

@@ -1,0 +1,171 @@
+{{External|rs=Ogre coffin}}
+{{Infobox Scenery
+|version1 = Standalone (closed)
+|version2 = Standalone (open)
+|version3 = Recessed (closed)
+|version4 = Recessed (open)
+|version5 = Broken
+|name = Ogre Coffin
+|image1 = [[File:Ogre Coffin.png|250px]]
+|image2 = [[File:Ogre Coffin (open).png|250px]]
+|image3 = [[File:Ogre Coffin (recessed).png|250px]]
+|image4 = [[File:Ogre Coffin (recessed, open).png|250px]]
+|image5 = [[File:Ogre Coffin (broken).png|250px]]
+|release = [[17 May]] [[2005]]
+|update = Zogre Flesh Eaters
+|members = Yes
+|quest = [[Zogre Flesh Eaters]]
+|location = [[Jiggig]]
+|options1 = Open, Pick-lock
+|options2 = None
+|options3 = Open, Pick-lock
+|options4 = None
+|options5 = None
+|examine1 = An old crude tomb.
+|examine2 = An old crude tomb.
+|examine3 = An old crude tomb.
+|examine4 = An old crude tomb.
+|examine5 = This coffin is spilt over the floor.<br/>This coffin is open.
+|map = no
+|id1 = 6848,6883
+|id2 = 6890,6891
+|id3 = 6850,6853
+|id4 = 6892
+|id5 = 6854,6855
+}}
+
+'''Ogre coffins''' are coffins located in the [[Jiggig Dungeon]] and just outside [[Jiggig]] directly south. 
+
+Accessing Ogre coffins requires partial completion of the quest [[Zogre Flesh Eaters]]. Attempting to pick-lock the chests before starting the quest will result in an Ogre guard telling you to speak with [[Grish]].
+
+The coffins can be opened by either of two means:
+
+*Picking the lock requires level 20 [[Thieving]], yielding 27 experience. Failing to pick the lock yields 0.5 thieving experience and lowers your Thieving stat temporarily.
+*Opening the coffin using an [[Ogre coffin key]]. Keys are obtained from drops by [[Zogre]]s and [[Skogre]]s in Jiggig.
+
+==Locations==
+{{ObjectTableHead}}
+{{ObjectLocLine
+|name = Ogre Coffin
+|location = Outside [[Jiggig]]
+|members = Yes
+|mapID = 0
+|plane = 0
+|x:2447,y:3039|x:2449,y:3036|x:2450,y:3034|x:2484,y:3050|x:2489,y:3044|x:2479,y:3042
+|mtype = pin
+|leagueRegion = Kandarin
+}}
+{{ObjectLocLine
+|name = Ogre Coffin
+|location = [[Jiggig Dungeon]]
+|members = Yes
+|mapID = 10084
+|plane = 2
+|x:2478,y:9467|x:2468,y:9467|x:2452,y:9467|x:2446,y:9467|x:2440,y:9467|x:2464,y:9465|x:2473,y:9464|x:2434,y:9463|x:2443,y:9463|x:2449,y:9463|x:2476,y:9460|x:2483,y:9460|x:2488,y:9460|x:2438,y:9458|x:2434,y:9457|x:2456,y:9456|x:2478,y:9455|x:2438,y:9452|x:2434,y:9451|x:2489,y:9450|x:2484,y:9450|x:2476,y:9450|x:2474,y:9442|x:2464,y:9442|x:2464,y:9442|x:2474,y:9442|x:2483,y:9441|x:2461,y:9438|x:2468,y:9438|x:2446,y:9437|x:2464,y:9435|x:2474,y:9434|x:2477,y:9425|x:2463,y:9424|x:2455,y:9420|x:2461,y:9420|x:2488,y:9419|x:2467,y:9417|x:2487,y:9415|x:2469,y:9414|x:2455,y:9412|x:2461,y:9412|x:2478,y:9412|x:2486,y:9411|x:2464,y:9408|x:2491,y:9405|x:2464,y:9401|x:2482,y:9399|x:2491,y:9399|x:2446,y:9397|x:2454,y:9396|x:2464,y:9395|x:2466,y:9393|x:2480,y:9389|x:2454,y:9382|x:2472,y:9382|x:2459,y:9379|x:2464,y:9376|x:2469,y:9375|x:2459,y:9371|x:2464,y:9371
+|mtype = pin
+|leagueRegion = Kandarin
+}}
+{{ObjectTableBottom}}
+
+==Picking the coffin lock==
+{{Thieving info
+|version1 = Standalone (closed)
+|version2 = Recessed (closed)
+|level = 20
+|xp = 27
+|skill2label = XP on failure
+|skill2exp = 0.5
+|tool = [[Lockpick]]
+|type = Chest
+}}
+
+===Mechanics===
+[[File:Picklocking ogre coffins.png|thumb|right|200px|A player safely picking open ogre coffins by trapping a guard]]
+{{Map|align=right|width=200|height=250|plane=2|mapID=-1|zoom=1|mtype=pin
+|caption=Potential destinations when being caught by guards.
+|2438,9441|2484,9411|2451,9461|2468,9463|2470,9386|2486,9459
+}}
+[[File:Ogre coffin disease.mp4|thumb|right|200px|loop|autoplay|A player becoming diseased upon opening a coffin.]]
+Failing to unlock the coffins outside of Jiggig can cause the [[Ogre guard (Jiggig)|Ogre guards]] to knock you out and throw you in the [[Jiggig Dungeon]] if they manage to reach you. They can be [[safespotted]] by standing between the northern coffin and the centre coffin allowing you to continuously pick the coffins without being caught.
+
+Coffins can be looted safely inside or just outside the dungeon, provided the player's combat level is 89 or greater to avoid [[aggression]] from the [[skogre]]s and [[zogre]]s.
+
+The locks cannot be picked whilst in combat; attempting to do so will display the message, {{mes|You're in mortal danger, thieving is the last thing on your mind.}}
+
+Each time you fail and your fingers get numb, your [[Thieving]] level will be temporarily drained by 1-4 levels. Note that this drain '''will''' stack with itself, and if your Thieving drops below 20, you will not be able to pick the lock. Failure is frequent even for players with Thieving levels in the 80s. Lowered Thieving levels can be restored by drinking [[Super restore|super restore potions]] or [[Sunlight moth mix|sunlight moth mixes]].
+
+Failure also carries a chance to break a [[lockpick]], if used. Every attempt, successful or not, can inflict [[disease]] starting at 10 severity. The chance to become diseased is lower at higher Agility levels. Disease, lockpicks breaking, and Thieving level draining can all happen simultaneously.
+
+===Success chance===
+The chance of successfully picking the lock of an ogre coffin is determined by one's Thieving level, and whether or not a lockpick is used. Without a lockpick, the success rate ranges from around 10% at level 20, up to a 50% chance at level 99. Using a lockpick, the odds scale from around 15% at level 20, up to a maximum of 75% at level 99.{{CiteTwitter|author=Mod Ash|url=https://nitter.net/JagexAsh/status/1807725729582301427|date=1 July 2024|archiveurl=https://archive.ph/pqbDf|archivedate=10 January 2026|quote=0% at level 1, 50% or 75% at level 99 depending on whether you have a lockpick or equivalent.}}
+
+Successfully picking an ogre coffin will allow you to open an adjacent ogre coffin instantly, if your loot message isn't "You find something." This action is tick perfect - you must click the adjacent coffin the tick you get an interface.
+
+{{Skilling success chart|label=Ogre coffin pick-lock chance|xlabel=Thieving level|showbefore=no
+|label1=Toolless|low1=0|high1=127|req1=20|color1=#766443|image1=Stuffed crawling hand.png
+|label2=Lockpick|low2=0|high2=191|req2=20|color2=black|image2=Lockpick.png
+}}
+
+==Money making==
+{{Mmgsection|Looting ogre coffins}}
+
+==Loot==
+{{DropLogProject|kills=21111|type=loots}}
+
+The bones table and the other drops are rolled independently; it is possible to receive loot from either table or both.
+
+{{Average drop value|killname=opening|mobname=ogre coffin}}
+
+When the cost of an [[ogre coffin key]] is subtracted, a coffin is worth {{Coins|{{#expr: {{Average drop value|raw=y}} - {{GEP|Ogre coffin key}} }}}} on average.
+
+===Bones===
+Certain bones lifted from an ogre coffin can award a large amount of [[Prayer]] experience. These can be especially useful when offered on a [[gilded altar]], ground into bonemeal and used to worship the [[Ectofuntus]], or being broken down into [[blessed bone shards]].
+
+{{DropsTableHead}}
+{{DropsLineSkill|name=Zogre bones|quantity=1|rarity=64/128|skill=Thieving}}
+{{DropsLineSkill|name=Nothing|rarity=35/128|skill=Thieving}}
+{{DropsLineSkill|name=Fayrg bones|quantity=1|rarity=14/128|skill=Thieving}}
+{{DropsLineSkill|name=Raurg bones|quantity=1|rarity=10/128|skill=Thieving}}
+{{DropsLineSkill|name=Ourg bones|quantity=1|rarity=5/128|skill=Thieving}}
+{{DropsTableBottom}}
+
+===Other===
+{{DropsTableHead}}
+{{DropsLineSkill|name=Nothing|quantity=|rarity=24/100|skill=Thieving}}
+{{DropsLineSkill|name=Coins|quantity=6-20|rarity=15/100|gemw=No|skill=Thieving}}
+{{DropsLineSkill|name=Bronze axe|quantity=1|rarity=3/100|skill=Thieving}}
+{{DropsLineSkill|name=Iron axe|quantity=1|rarity=3/100|skill=Thieving}}
+{{DropsLineSkill|name=Steel axe|quantity=1|rarity=3/100|skill=Thieving}}
+{{DropsLineSkill|name=Bronze pickaxe|quantity=1|rarity=3/100|skill=Thieving}}
+{{DropsLineSkill|name=Iron pickaxe|quantity=1|rarity=3/100|skill=Thieving}}
+{{DropsLineSkill|name=Steel pickaxe|quantity=1|rarity=3/100|skill=Thieving}}
+{{DropsLineSkill|name=Bronze dagger|quantity=1|rarity=3/100|skill=Thieving}}
+{{DropsLineSkill|name=Iron dagger|quantity=1|rarity=3/100|skill=Thieving}}
+{{DropsLineSkill|name=Steel dagger|quantity=1|rarity=3/100|skill=Thieving}}
+{{DropsLineSkill|name=Bronze nails|quantity=1-11|rarity=2/100|skill=Thieving}}
+{{DropsLineSkill|name=Iron nails|quantity=1-11|rarity=2/100|skill=Thieving}}
+{{DropsLineSkill|name=Steel nails|quantity=1-11|rarity=2/100|skill=Thieving}}
+{{DropsLineSkill|name=Black nails|quantity=1-11|rarity=2/100|skill=Thieving}}
+{{DropsLineSkill|name=Knife|quantity=1|rarity=3/100|skill=Thieving}}
+{{DropsLineSkill|name=Rusty sword|quantity=1|rarity=4/100|gemw=No|skill=Thieving}}
+{{DropsLineSkill|name=Damaged armour|quantity=1|rarity=4/100|gemw=No|skill=Thieving}}
+{{DropsLineSkill|name=Leather body|quantity=1|rarity=3/100|skill=Thieving}}
+{{DropsLineSkill|name=Tinderbox|quantity=1|rarity=2/100|skill=Thieving}}
+{{DropsLineSkill|name=Buttons|quantity=1|rarity=2/100|gemw=No|skill=Thieving}}
+{{DropsLineSkill|name=Uncut opal|quantity=1|rarity=3/100|skill=Thieving}}
+{{DropsLineSkill|name=Uncut jade|quantity=1|rarity=3/100|skill=Thieving}}
+{{DropsLineSkill|name=Grimy lantadyme|quantity=1|rarity=125/12800|skill=Thieving}}
+{{DropsLineSkill|name=Grimy dwarf weed|quantity=1|rarity=3/12800|skill=Thieving}}
+{{DropsLineSkill|name=Clue scroll (easy)|quantity=1|rarity=1/100|skill=Thieving}}
+{{DropsTableBottom}}
+
+==Transcript==
+{{Hastranscript|scenery}}
+
+==Trivia==
+*Ogre coffins were meant to award more types of herb than just lantadyme and dwarf weed, but due to a fault in the way the drop table was written, all spots on the corresponding subtable occupied by lower-tier herbs instead hand out a grimy lantadyme when rolled.{{CiteTwitter|author=Mod Ash|url=https://twitter.com/JagexAsh/status/1200018543527510016|date=28 November 2019|archiveurl=https://web.archive.org/web/20191128122626/https://twitter.com/JagexAsh/status/1200018543527510016|archivedate=28 November 2019|quote=The dev meant to write a whole list of herbs, but got the logic wrong so all the lower-tier herbs are replaced with lantadyme. While it's a bug, I don't feel the coffins need such a nerf, so I'm inclined to leave it.}}
+
+==References==
+{{Reflist}}
+
+{{Chests}}

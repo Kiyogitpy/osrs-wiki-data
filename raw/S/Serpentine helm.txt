@@ -1,0 +1,188 @@
+{{Infobox Item
+|defver = 2
+|version1 = Uncharged
+|version2 = Charged
+|name1 = Serpentine helm (uncharged)
+|name2 = Serpentine helm
+|image1 = [[File:Serpentine helm (uncharged).png]]
+|image2 = [[File:Serpentine helm.png]]
+|release = [[8 January]] [[2015]]
+|update = Zulrah - The Solo Snake Boss
+|aka = Serp, Serp helm
+|members = Yes
+|quest = No
+|tradeable1 = Yes
+|tradeable2 = No
+|equipable = Yes
+|stackable = No
+|noteable1 = Yes
+|noteable2 = No
+|options1 = Dismantle, Drop
+|options2 = Wear, Check, Uncharge
+|wornoptions1 = No
+|wornoptions2 = Check
+|destroy1 = N/A
+|destroy2 = ''If you uncharge the helm, all the scales will fall off.''
+|examine1 = Needs to be charged with Zulrah's scales.
+|examine2 = Protects the wearer from poison and venom, and helps envenom monsters.
+|value = 110000
+|weight = 0.900
+|exchange1 = Yes
+|exchange2 = No
+|id1 = 12929
+|id2 = 12931
+}}
+{{Synced switch
+|version1 = [[File:Serpentine helm (uncharged) detail.png|left|120px]]
+[[File:Serpentine helm (uncharged) chathead.png|left]]
+|version2 = [[File:Serpentine helm detail.png|left|120px|class=pageimage]]
+[[File:Serpentine helm chathead.png|left]]
+}}
+The '''serpentine helm''' is a degradable helmet made at level 52 [[Crafting]] by using a chisel on a [[serpentine visage]], giving the player 120 Crafting experience. The helmet requires 75 [[Defence]] to wear. Its defensive bonuses are comparable to those of the [[Barrows equipment|Barrows helmets]], without the [[prayer bonus]] that [[Verac's helm]] offers. It has the fourth highest [[strength bonus]] of all helmets, although its high cost of use makes other helmets more feasible for general training.
+
+If a player dies with the helmet in [[PvP]] and it is not protected, any scales that were used to charge it will appear on the floor along with the uncharged helmet.
+
+The serpentine helm is only tradeable when uncharged. In addition, players can dismantle an uncharged helm to receive 20,000 [[Zulrah's scales]], resulting in a profit of {{NoCoins|{{GEP|Zulrah's scales|20000}} - {{GEP|Serpentine helm (uncharged)}}|c}}.
+
+==Combat stats==
+{{Infobox Bonuses
+|version1 = Uncharged
+|version2 = Charged
+|astab = 0
+|aslash = 0
+|acrush = 0
+|amagic = -5
+|arange = -5
+|dstab1 = 0
+|dstab2 = +52
+|dslash1 = 0
+|dslash2 = +55
+|dcrush1 = 0
+|dcrush2 = +58
+|dmagic = 0
+|drange1 = 0
+|drange2 = +50
+|str1 = 0
+|str2 = +5
+|rstr = 0
+|mdmg = 0
+|prayer = 0
+|slot = head
+|image1 = [[File:Serpentine helm (uncharged) equipped.png|110px]]
+|image2 = [[File:Serpentine helm equipped.png|110px]]
+|altimage1 = [[File:Serpentine helm (uncharged) equipped female.png|110px]]
+|altimage2 = [[File:Serpentine helm equipped female.png|110px]]
+}}
+
+==Passive effects==
+The serpentine helm provides two [[passive effect]]s:
+*When charged and equipped, the helmet grants immunity to [[venom]] and [[poison]]. Equipping it '''does not''' cure existing venom or poison effects.
+*The opponent has a chance to be inflicted with [[venom]] for every [[successful hit]] the player does, provided that they are not immune to it. This effect only applies to monsters and does not work on other players.
+
+The chances of inflicting venom when the player lands a successful hit on a monster with the helmet equipped are as follows:
+*1 in 6 chance (16.7%) if using a non-poisoned melee weapon
+*1 in 2 chance (50%) if using [[poison]]ed weapons, or the [[noxious halberd]].
+*100% chance if using the [[toxic blowpipe]], [[trident of the swamp]], or [[toxic staff of the dead]].
+
+==Creation==
+{{Recipe
+|skill1 = Crafting
+|skill1lvl = 52
+|skill1boostable = Yes
+|skill1exp = 120
+|members = Yes
+|ticks = 1
+|tools = Chisel
+|mat1 = Serpentine visage
+|output1 = Serpentine helm (uncharged)
+}}
+
+==Charging and costs==
+The helmet is charged with [[Zulrah's scales]], requiring 11,000 scales to fully charge it at a cost of {{NoCoins|{{GEP|Zulrah's scales|11000}}|c}}. Players can configure the charges while the helm is in their bank by right-clicking on Configure-Charges, as long as players have the required materials. 
+
+It cannot be equipped if it is uncharged, except when it's fully degraded while equipped. In its uncharged form it retains the negative bonuses, but loses all positive bonuses and passive effects. 
+===Cost of use===
+When fully charged, the helmet will last for 16 hours and 30 minutes of combat before returning to its uncharged state. The helmet will immediately use 10 scales ({{NoCoins|{{GEP|Zulrah's scales|10}}|c}}) when the player enters combat and will use another 10 if the player is still in combat after 90 ticks (54 seconds) have passed.{{CiteTwitter|author=Mod Ash|url=https://twitter.com/JagexAsh/status/1371514967179071489|date=15 March 2021|archiveurl=https://reldo.runescape.wiki/i/97570|archivedate=1 February 2023|quote=It's 90 ticks, which is about 54 secs.}} The helmet uses {{#expr:11000 / (16 + 30/60)round2}} scales per hour of continuous combat, making the usage cost {{NoCoins|{{GEP|Zulrah's scales|11000}}/(16 + 30/60)|c}} per hour or {{NoCoins|{{GEP|Zulrah's scales|(11 + 1/9)}}|c}} per minute.
+
+In comparison, [[anti-venom+]] costs {{NoCoins|{{GEP|Anti-venom+(4)}} / 4 / 3.6 |c}} per minute to use for venom immunity, while an [[extended anti-venom+]] costs {{NoCoins|{{GEP|Extended anti-venom+(4)}} / 4 / 6.3 |c}}.
+
+When uncharging, players will retrieve all the unused scales that were stored in the helm back to their inventory.
+
+==Recolouring==
+The player can use mutagens dropped by [[Zulrah]] to recolour the serpentine helm into one of its two colour variants: using a [[magma mutagen]] creates a [[magma helm]], and using a [[tanzanite mutagen]] creates a [[tanzanite helm]]. These variants do not apply any stat changes and are purely cosmetic. The only way to obtain the recoloured helmets is by killing Zulrah itself, as the mutagens or recoloured helmets cannot be traded.
+
+==Products==
+{{Uses material list|Serpentine helm (uncharged)}}
+
+==Used in recommended equipment==
+{{Used in recommended equipment|Serpentine helm}}
+
+==Gallery==
+<gallery>
+Serpentine helm work-in-progress.png|Early work-in-progress serpentine helm.
+Serpentine helm work-in-progress 2.png|Updated work-in-progress serpentine helm.
+Magma helm detail.png|A [[magma helm]], recoloured with a [[magma mutagen]].
+Tanzanite helm detail.png|A [[tanzanite helm]], recoloured with a [[tanzanite mutagen]].
+</gallery>
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 5 March 2025
+|update = Game Jam: Charges QoL
+|change = The Serpentine helm supports a bank item option for changing charges.
+}}
+{{Subject changes
+|date = 28 April 2021
+|update = Arceuus Spellbook Beta and A Kingdom Divided Preparation
+|change = The Serpentine helm will no longer ask the player how many Scales you want to add to it, as long as no other Scale-using items are in the Inventory. This is in-line with similar items.
+}}
+{{Subject changes
+|date = 7 February 2019
+|update = X Marks The Spot
+|poll = Quality of Life - Combat Suggestions 2019
+|change = The helmet's strength bonus was restored back to +5 from +3.
+}}
+{{Subject changes
+|date = 16 November 2017
+|update = Buy 50, Item Changes and QoL
+|poll = Old School Content Poll 57: Quests, Buffs & QoL
+|change = The helmet's envenoming capabilities was improved, giving poisoned weapons a 50% chance to envenom and venom-inflicting weapons a 100% chance when the helmet is worn.
+}}
+{{Subject changes
+|date = 26 May 2017
+|update = Further Balancing Tweaks
+|change = Due to player complaints about the serpentine helm being left with no offensive benefits in comparison to the much cheaper [[helm of Neitiznot]], the envenoming effect was brought back, but will only work against opponents that the player damages with melee
+}}
+{{Subject changes
+|date = 25 May 2017
+|update = World Map & Balancing Changes
+|change = The envenoming effect, which gave opponents a 1 in 6 chance (16.7%) of being [[venom|envenomed]] if they attacked the player wearing the helmet, was removed. The strength bonus of the helmet was also reduced from +5 to +3.
+}}
+{{Subject changes
+|date = 18 February 2016
+|update = Dragon Claws & 3rd Birthday
+|poll = Quality of Life - Top 10 PvM Suggestions
+|change = A serpentine helm can now be dismantled for 20,000 Zulrah scales.
+}}
+{{Subject changes
+|date = 30 April 2015
+|update = Mutagens, Mo & Much More
+|poll = Old School Content Poll 32: Resizable Mode
+|change = Zulrah now has a chance of dropping Tanzanite and Magma mutagens.
+}}
+{{Subject changes
+|date = 29 January 2015
+|update = Ignore lists, 1v1s & More
+|change = The serpentine helm can now envenom NPCs that use only firebreath attacks.
+}}
+{{Subject changes footer}}
+
+==References==
+{{Reflist}}
+
+{{Visage}}
+{{Zulrah}}
+{{Melee headgear}}
+
+[[Category:Items with charges]]

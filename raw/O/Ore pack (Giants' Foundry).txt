@@ -1,0 +1,58 @@
+{{otheruses|the item purchased from the [[Giants' Foundry Reward Shop]]|the item purchased from [[Petrified Pete's Ore Shop]]|Ore pack (Volcanic Mine)}}
+{{Infobox Item
+|name = Ore pack
+|image = [[File:Ore pack (Giants' Foundry).png]]
+|release = [[8 June]] [[2022]]
+|update = Giants' Foundry
+|members = Yes
+|quest = No
+|tradeable = No
+|equipable = No
+|stackable = No
+|noteable = 
+|options = Open, Destroy
+|destroy = You can purchase another from Kovac.
+|examine = Filled to the brim with ore.
+|value = 40
+|weight = 1.000
+|id = 27019
+|leagueRegion = Desert
+}}
+[[File:Ore pack (Giants' Foundry) detail.png|left|150px]]
+'''Ore packs''' are an item purchased from the [[Giants' Foundry]] [[Giants' Foundry Reward Shop|reward shop]] for 200 [[Foundry Reputation]]. A pack contains 30 noted ores which could be any combination of the following (mainly coal): [[coal]], [[iron ore]], [[mithril ore]], [[adamantite ore]], and [[runite ore]].
+
+The distribution of ore types found in a pack is not influenced by [[Mining]] level in any way.{{CiteTwitter|author=Mod Ash|url=https://twitter.com/JagexAsh/status/1673295034282819586|date=26 June 2023|archiveurl=https://reldo.runescape.wiki/i/96543|archivedate=26 June 2023|quote=[Hi Ash! Can you confirm it is possible to get Rune ore from Giants' Foundry ore packs before 85 mining and/or smithing? (...)] Yup, it's not checking the levels at all.}}
+
+==Ore type distribution==
+''The probabilities in this section are an estimation based on the data of opening {{#vardefineecho:packs| 
+{{#expr:
+{{#vardefineecho:totalore| {{#expr:
+{{#vardefineecho:coal|46854}}+
+{{#vardefineecho:iron|5803}}+
+{{#vardefineecho:mith|3701}}+
+{{#vardefineecho:addy|870}}+
+{{#vardefineecho:rune|162}}
+}}}} / 30}}}} ore packs, totaling {{#var:totalore}} ores being obtained.''
+
+{{DropsTableHead|leagueRegion=Desert}}
+{{DropsLineReward|name=Coal|quantity=1 (noted)|rolls=30|rarity={{#expr:(100*{{#var:coal}})/{{#var:totalore}} round 2}}/100 |approx = yes}}
+{{DropsLineReward|name=Iron ore|quantity=1 (noted)|rolls=30|rarity={{#expr:(100*{{#var:iron}})/{{#var:totalore}} round 2}}/100 |approx = yes}}
+{{DropsLineReward|name=Mithril ore|quantity=1 (noted)|rolls=30|rarity={{#expr:(100*{{#var:mith}})/{{#var:totalore}} round 2}}/100 |approx = yes}}
+{{DropsLineReward|name=Adamantite ore|quantity=1 (noted)|rolls=30|rarity={{#expr:(100*{{#var:addy}})/{{#var:totalore}} round 2}}/100 |approx = yes}}
+{{DropsLineReward|name=Runite ore|quantity=1 (noted)|rolls=30|rarity={{#expr:(100*{{#var:rune}})/{{#var:totalore}} round 2}}/100 |approx = yes}}
+{{DropsTableBottom}}
+
+On average, each ore pack is worth {{NoCoins|{{#vardefineecho:packvalue|
+{{#expr:({{#var:coal}}*{{GEP|Coal}}+{{#var:iron}}*{{GEP|Iron ore}}+{{#var:mith}}*{{GEP|Mithril ore}}+{{#var:addy}}*{{GEP|Adamantite ore}}+{{#var:rune}}*{{GEP|Runite ore}})/{{#var:packs}} round 2}}}}|c}}, or {{NoCoins|{{#var:packvalue}} / 200|c}} per Reputation point. 
+The average pack contains an expected 24.5 coal ores, 3 iron ores, 1.9 mithril ores, 0.5 adamant ores, and only 0.085 rune ores.
+
+Because the [[Kovac's grog]] has greater value per Reputation point, choosing ore packs is generally more beneficial for ironmen only.
+
+==Shop locations==
+{{Store locations list|Ore pack (Giants' Foundry)}}
+
+==References==
+{{Reflist}}
+
+{{Giants' Foundry}}
+[[Category:Collection log items]]

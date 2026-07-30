@@ -1,0 +1,35 @@
+{{Mmgtable
+|Activity = Casting [[Superglass Make]] with {{#if:{{#var:UseGiantSeaweed}}|[[giant seaweed]]|[[seaweed]]}}
+|Version = {{#if:{{#vardefineecho:UseGiantSeaweed|{{#ifexpr:{{GEP|Molten glass|26.1}}-{{GEP|Giant seaweed|3}}-{{GEP|Bucket of sand|18}}>{{GEP|Molten glass|16.9}}-{{GEP|Seaweed|13}}-{{GEP|Bucket of sand|13}}|Yes|}}}}|Giant seaweed|Seaweed}}
+|Members = Yes
+|Image = [[File:Superglass Make.gif]]
+|Skill = {{SCP|Magic|77}}
+|Item = <poem>
+[[Smoke battlestaff]] or [[Tome of fire]] + [[Staff of air]]
+[[Astral runes]]
+{{#if:{{#var:UseGiantSeaweed}}|18|13}} [[Bucket of sand|buckets of sand]] and {{#if:{{#var:UseGiantSeaweed}}|3 [[giant seaweed]]|13 [[seaweed]]}} each inventory
+</poem>
+|Quest = [[Lunar Diplomacy]]
+|Other = [[Lunar Spellbook]]
+|Intensity = High
+|Experience1 = Magic
+|Experience1num = 78
+|Experience2 = Crafting
+|Experience2num = {{#if:{{#var:UseGiantSeaweed}}|180|130}}
+|isperkill = y
+|kph = 600
+|kph name = Spell casts per hour
+|Input1 = Bucket of sand
+|Input1num = {{#if:{{#vardefineecho:UseGiantSeaweed|{{#ifexpr:{{GEP|Molten glass|26.1}}-{{GEP|Giant seaweed|3}}-{{GEP|Bucket of sand|18}}>{{GEP|Molten glass|16.9}}-{{GEP|Seaweed|13}}-{{GEP|Bucket of sand|13}}|Yes|}}}}|18|13}}
+|Input2 = {{#if:{{#var:UseGiantSeaweed}}|Giant seaweed|Seaweed}}
+|Input2num = {{#if:{{#var:UseGiantSeaweed}}|3|13}}
+|Input3 = Astral rune
+|Input3num = 2
+|Output1 = Molten glass
+|Output1num = {{#if:{{#vardefineecho:UseGiantSeaweed|{{#ifexpr:{{GEP|Molten glass|26.1}}-{{GEP|Giant seaweed|3}}-{{GEP|Bucket of sand|18}}>{{GEP|Molten glass|16.9}}-{{GEP|Seaweed|13}}-{{GEP|Bucket of sand|13}}|Yes|}}}}|26.1|16.9}}
+|Location = [[Grand Exchange]] or [[bank chest]] recommended
+|Category = Skilling
+|SkillCategory = Magic
+|Details = The [[Superglass Make]] [[lunar spell]] can instantly turn an inventory full of [[bucket of sand|sand]] and [[seaweed]] (or [[giant seaweed]]) into [[molten glass]]. On average, it will make 1.3 glass for every sand-seaweed pair, or up to 1.6 glass per sand with giant seaweed. 600 casts per hour is achievable with relatively attentive casting and banking, with up to 1000 being attainable at peak efficiency. This works out to around {{#if:{{#var:UseGiantSeaweed}}|108,000-153,000|78,000-110,500}} Crafting and 46,800-66,300 Magic experience per hour. Withdraw {{#if:{{#var:UseGiantSeaweed}}|18 sand and 3 giant seaweed|13 sand and 13 seaweed}}, close the bank, activate the spell, and then bank using deposit all a few ticks before the end of the animation. {{#if:{{#var:UseGiantSeaweed}}|For the best rates, ignore any dropped glass, as this will still yield 0.15 extra molten glass per bucket of sand compared to regular seaweed.|}} You can open the bank one tick faster if you click the bank before the spell, but both clicks have to be done before the next game tick happens.
+}}
+{{Money making}}

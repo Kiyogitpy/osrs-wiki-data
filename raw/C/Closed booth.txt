@@ -1,0 +1,60 @@
+{{Infobox Scenery
+|version1 = Normal
+|version2 = Light
+|name = Closed booth
+|image1 = [[File:Closed booth.png|250x250px]]
+|image2 = [[File:Closed booth (light).png|250x250px]]
+|release1 = [[27 September]] [[2006]]
+|release2 = [[24 July]] [[2007]]
+|update1 = Skill Tutors
+|update2 = King's Ransom
+|members1 = No
+|members2 = Yes
+|quest = No
+|location1 = [[Lumbridge Castle]]
+|location2 = [[Seers' Village]],<br/>[[Hosidius]]
+|options = None
+|examine = Closed for business.
+|map = No
+|id1 = 18492
+|id2 = 25809
+}}
+
+'''Closed booths''' are [[bank booth]]s that are closed and can therefore not be used to access the player's bank. They are found in the bank at the top of [[Lumbridge Castle]], in the [[Seers' Village]] bank, and in the [[Hosidius]] bank.
+
+==Locations==
+{{ObjectTableHead}}
+{{ObjectLocLine
+|name = Closed booth
+|location = [[Lumbridge Castle]], {{FloorNumber|uk=2}}
+|members = No
+|mapID = 0
+|plane = 2
+|x:3207,y:3221|x:3210,y:3221
+|mtype = pin
+|version = Normal
+|leagueRegion = misthalin
+}}
+{{ObjectLocLine
+|name = Closed booth
+|location = [[Hosidius]]
+|members = Yes
+|mapID = 0
+|plane = 0
+|x:1747,y:3597
+|mtype = pin
+|version = Light
+|leagueRegion = kourend
+}}
+{{ObjectLocLine
+|name = Closed booth
+|location = [[Seers' Village]]
+|members = Yes
+|mapID = 0
+|plane = 0
+|x:2723,y:3494|x:2725,y:3494|x:2726,y:3494
+|mtype = pin
+|version = Light
+|leagueRegion = kandarin
+}}
+{{ObjectTableBottom}}

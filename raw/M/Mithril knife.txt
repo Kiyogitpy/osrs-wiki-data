@@ -1,0 +1,167 @@
+{{External|rs|rsc=Mithril_throwing_knife}}
+{{Infobox Item
+|version1 = Unpoisoned
+|version2 = Poison
+|version3 = Poison+
+|version4 = Poison++
+|bucketname1 = (unp)
+|bucketname2 = (p)
+|bucketname3 = (p+)
+|bucketname4 = (p++)
+|name1 = Mithril knife
+|name2 = Mithril knife(p)
+|name3 = Mithril knife(p+)
+|name4 = Mithril knife(p++)
+|image1 = [[File:Mithril knife.png]]
+|image2 = [[File:Mithril knife(p).png]]
+|image3 = [[File:Mithril knife(p+).png]]
+|image4 = [[File:Mithril knife(p++).png]]
+|release1 = [[14 April]] [[2003]]
+|release2 = [[14 April]] [[2003]]
+|release3 = [[11 July]] [[2005]]
+|release4 = [[11 July]] [[2005]]
+|update1 = New Throwing Weapons!
+|update2 = New Throwing Weapons!
+|update3 = Farming
+|update4 = Farming
+|members = Yes
+|quest = No
+|tradeable = Yes
+|equipable = Yes
+|stackable = Yes
+|noteable = No
+|options = Wield, Drop
+|examine = A finely balanced throwing knife.
+|value = 27
+|weight = 0.000
+|exchange = Yes
+|id1 = 866
+|id2 = 873
+|id3 = 5657
+|id4 = 5664
+}}
+{{Synced switch
+|version1 = [[File:Mithril knife detail.png|left|100px]]
+|version2 = [[File:Mithril knife(p) detail.png|left|100px]]
+|version3 = [[File:Mithril knife(p+) detail.png|left|100px]]
+|version4 = [[File:Mithril knife(p++) detail.png|left|100px]]
+}}
+The '''mithril knife''' is a [[throwing knife]] that requires a [[Ranged]] level of 20 to wield. It is stronger than a [[black knife]] but weaker than an [[adamant knife]]. To create mithril knives, the player must have at least 57 [[Smithing]]. Each [[mithril bar]] will create 5 mithril knives and give the player 50 Smithing experience. They can be [[Poison#Weapon poisoning|poisoned]] and can be wielded with a [[shield]] or [[god book]] for protection.
+
+Throwing knives are among the fastest weapons in the game (along with [[dart]]s), and are commonly used for [[PKing]] or training Ranged.
+
+==Combat stats==
+{{Infobox Bonuses
+|version1 = Unpoisoned
+|version2 = Poison
+|version3 = Poison+
+|version4 = Poison++
+|bucketname1 = (unp)
+|bucketname2 = (p)
+|bucketname3 = (p+)
+|bucketname4 = (p++)
+|astab = 0
+|aslash = 0
+|acrush = 0
+|amagic = 0
+|arange = +11
+|dstab = 0
+|dslash = 0
+|dcrush = 0
+|dmagic = 0
+|drange = 0
+|str = 0
+|rstr = +10
+|mdmg = 0
+|prayer = 0
+|slot = weapon
+|speed = 3
+|attackrange = 4
+|combatstyle = Thrown
+|image1 = [[File:Mithril knife equipped.png|100px]]
+|image2 = [[File:Mithril knife(p) equipped.png|100px]]
+|image3 = [[File:Mithril knife(p) equipped.png|100px]]
+|image4 = [[File:Mithril knife(p) equipped.png|100px]]
+|altimage1 = [[File:Mithril knife equipped female.png|100px]]
+|altimage2 = 
+|altimage3 = 
+|altimage4 = 
+}}
+
+{{CombatStyles|Thrown|speed=3|attackrange=4}}
+
+==Creation==
+{{Switch infobox
+|text1 = Unpoisoned
+|item1 = {{Recipe
+|skill1 = Smithing
+|skill1lvl = 57
+|skill1boostable = Yes
+|skill1exp = 50
+|members = Yes
+|ticks = 5
+|tools = Hammer
+|facilities = Anvil
+|mat1 = Mithril bar
+|output1 = Mithril knife
+|output1quantity = 5
+}}
+|text2 = Poison
+|item2 = {{Recipe
+|members = Yes
+|ticks = 0
+|mat1 = Mithril knife
+|mat1quantity = 5
+|mat2 = Weapon poison
+|mat2quantity = 1
+|output1 = Mithril knife(p)
+|output1quantity = 5
+}}
+|text3 = Poison+
+|item3 = {{Recipe
+|members = Yes
+|ticks = 0
+|mat1 = Mithril knife
+|mat1quantity = 5
+|mat2 = Weapon poison(+)
+|mat2quantity = 1
+|output1 = Mithril knife(p+)
+|output1quantity = 5
+}}
+|text4 = Poison++
+|item4 = {{Recipe
+|members = Yes
+|ticks = 0
+|mat1 = Mithril knife
+|mat1quantity = 5
+|mat2 = Weapon poison(++)
+|mat2quantity = 1
+|output1 = Mithril knife(p++)
+|output1quantity = 5
+}}
+}}
+
+==Item sources==
+{{Drop sources|Mithril knife}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 7 July 2021
+|update = Small Changes & Tweaks
+|poll =
+|change = The position of the weapon and its variants on female players has been adjusted so that they appear to be equipped properly.
+}}
+{{Subject changes
+|date = 20 September 2006
+|update = Slug Menace
+|change =
+*The extra strong poisoned variant was renamed from "Mithril knife(+)" to "Mithril knife(p+)".
+*The super strong poisoned variant was renamed from "Mithril knife(s)" to "Mithril knife(p++)".
+}}
+{{Subject changes footer}}
+
+{{Ranged weapons}}
+{{Mithril equipment}}
+
+[[Category:Weapons that inflict poison]]

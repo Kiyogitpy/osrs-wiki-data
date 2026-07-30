@@ -1,0 +1,30 @@
+{{Mmgtable
+|Activity = Selling [[silk]] to [[silk merchant]]
+|Category = Processing
+|Members = Yes
+|Intensity = Moderate
+|Location = [[Ardougne]]
+|Skill = {{SCP|Magic|51}}
+|Image = [[File:Silk merchant.png|120px]]
+|Item =
+* [[Staff of water]]
+* [[Ring of dueling]]
+|Quest = [[Plague City]]
+|isperkill = y
+|kph = 190
+|kph name = Inventories of silk sold per hour
+|Experience1 = Magic
+|Experience1num = 61
+|Input1 = Silk
+|Input1num = 27
+|Input2 = Law rune
+|Input2num = 2
+|Input3 = Ring of dueling(8)
+|Input3num = 0.125
+|Output1 = Coins
+|Output1num = 60*27
+|Output1value = 1
+|Details = The [[silk merchant]] will buy every silk in the inventory at once for the agreed upon price. Sell the silk for 60 coins each by first offering them for 120 and then countering his offer of 50 with 60.{{Chat option|3120 coins.|2I'll give it to you for 60.}}
+
+Use a [[ring of dueling]] to teleport to [[Castle Wars]], deposit the [[coins]], and withdraw 27 [[silk]]. [[Teleport to Ardougne]], which requires 51 [[Magic]] and [[Plague City]] completed, or use [[Ardougne teleport (tablet)|Ardougne teleport tablets]] and repeat. Tablets cost {{Coins|{{#expr:{{GEP|Ardougne teleport (tablet)|raw=yes}} -{{GEP|Law rune|2|raw=yes}}}}}} more compared to just 2 [[law runes]].
+}}

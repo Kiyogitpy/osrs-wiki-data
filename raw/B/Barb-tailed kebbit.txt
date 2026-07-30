@@ -1,0 +1,75 @@
+{{External|rs}}
+{{Infobox NPC
+|name = Barb-tailed kebbit
+|image = [[File:Barb-tailed kebbit.png|280px]]
+|release = [[21 November]] [[2006]]
+|update = HUNTER SKILL!
+|level = 33
+|members = Yes
+|location = [[Feldip Hunter area]]
+|examine = It uses its tail to hunt and skewer fish.
+|map = No
+|id = 1348
+|leagueRegion = Kandarin
+}}
+[[File:Barb-tailed kebbit icon.png|left]]
+The '''barb-tailed kebbit''' is a [[kebbit]] that players can capture via a [[deadfall trap]] with the [[Hunter]] skill at level 33 or above, granting 168 Hunter [[experience]]. Barb-tailed kebbits may be assigned as a [[Hunters' Rumours|hunters' rumour task]] by [[Huntmaster Gilman (Novice)|Huntmaster Gilman]].
+
+The hunting technique used for catching these kebbits is the [[deadfall trap]]. To set up a deadfall trap, the player will need a [[knife]] and some [[logs]]. After setting up a trap, just wait for a kebbit to get stuck underneath it.
+
+These kebbits drop [[Barb-tail harpoon]]s, a wieldable harpoon for [[Fishing]]. The [[Raw barb-tailed kebbit|raw meat]] given after a successful capture can be stored in a [[meat pouch]].
+
+==Location==
+{{LocTableHead}}
+{{LocLine
+|Name = Barb-tailed Kebbit
+|location=[[Feldip Hunter area]] ({{fairycode|AKS}})
+|levels = N/A
+|members=Yes
+|mapID = 0
+|plane = 0
+|x:2572,y:2931|x:2572,y:2929|x:2575,y:2926|x:2577,y:2926|x:2575,y:2916|x:2584,y:2914|x:2584,y:2912|x:2574,y:2911|x:2574,y:2909|x:2565,y:2903|x:2567,y:2903|x:2573,y:2898|x:2573,y:2896|x:2581,y:2886|x:2581,y:2884
+|mtype = pin
+|leagueRegion = Kandarin
+}}
+
+{{LocTableBottom}}
+
+==Hunter info==
+{{Hunter info
+|name = Barb-tailed kebbit
+|level = 33
+|xp = 168
+|trap = [[Deadfall]]
+|bait = [[Raw rainbow fish]]
+|retaliation = No
+}}
+
+==Drops==
+{{DropsTableHead}}
+{{DropsLineSkill|name=Bones|quantity=1|rarity=Always|skill=Hunter}}
+{{DropsLineSkill|name=Barb-tail harpoon|quantity=1|rarity=Always|skill=Hunter}}
+{{DropsLineSkill|name=Raw barb-tailed kebbit|quantity=1|rarity=Always|skill=Hunter}}
+{{DropsLineSkill|name=Kebbity tuft|quantity=1|rarity=1/15|raritynotes=<ref group=d>Only dropped if investigating a [[Hunters' Rumours|Hunter's Rumour]]</ref><ref group=d>Guaranteed after 30 catches, or 28 while wearing the [[guild hunter outfit]]</ref>|skill=Hunter}}
+{{DropsTableBottom}}
+{{Reflist}}
+
+===Hunting chance===
+{{Skilling success chart|label=Barb-tailed kebbit catch chance|showbefore=no
+|label1=Barb-tailed kebbit|low1=-220|high1=1037|req1=33|color1=Brown|image1=Barb-tailed kebbit icon.png
+|label2=With bait|low2=-217|high2=1040|req2=33|color2=Green|image2=Raw rainbow fish.png
+|label3=With smoke|low3=-218|high3=1039|req3=33|color3=Orange|image3=Lit torch.png
+|label4=Bait and smoke|low4=-215|high4=1042|req4=33|color4=Blue|image4=Cake of guidance.png
+}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 24 April 2024
+|update = Varlamore Tweaks, GameJam V Commences & More!
+|change = [[Deadfall]] NPCs have had their pathfinding improved so they don't get stuck as often.
+}}
+{{Subject changes footer}}
+
+{{Hunter creatures}}
+[[Category:Hunter]]

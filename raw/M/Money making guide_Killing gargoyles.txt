@@ -1,0 +1,90 @@
+{{Mmgtable
+|Activity = Killing [[gargoyle]]s
+|Image = [[File:Gargoyle.png|250px]]
+|Skill =
+* {{SCP|Slayer|75}}
+* {{SCP|Attack|70/80+}}{{SCP|Strength}}{{SCP|Defence}} (85+ strongly recommended)
+* {{SCP|Magic|55}} ([[High Level Alchemy]])
+|Item =
+* [[Granite hammer]] strongly recommended, in combination with good strength boosting or defensive armour
+* [[Food]]
+* [[Rock hammer]]
+* [[Slayer helmet]] or [[Nose peg]] to get past [[Aberrant spectre]]s if below {{SCP|Agility|81}}
+* [[Runes]] to cast [[High Level Alchemy]]
+* [[Ancient mace]] or [[Saradomin godsword]] for [[Prayer]] restoration to allow for [[Piety]] to boost speed of kills (optional)
+|Quest = [[Priest in Peril]]
+|Other =
+* {{SCP|Prayer|43+}} ([[Protect from Melee]]) (optional)
+* {{SCP|Agility|81+}} to access the [[ivy]] [[shortcut]] to the top floor, or {{SCP|Agility|61+}} to access the spike chain shortcut (optional)
+* [[Slayer ring]], [[Ectophial]], [[Kharyrll Teleport|Kharyrll]], or [[Salve Graveyard Teleport]]
+* [[Player-owned house]] with [[Armour stand]] for [[Blood moon armour]] [[degradation]] if using or {{SCP|Construction|55}} to build
+* [[Portal Chamber]] with [[Kharyrll]] portal (or {{SCP|Construction|50}} {{SCP|Magic|66}} to build) or [[superior garden]] with a [[Fairy ring (Construction)|fairy ring]] ( {{SCP|Construction|85}} to build)—optional
+|Experience1 = Combat
+|Experience1num = 420
+|Experience2 = Hitpoints
+|Experience2num = 140
+|Experience3 = Slayer
+|Experience3num = 105
+|isperkill = y
+|kph = 230
+|Input1 = Shark
+|Input1num = 20
+|Input1isph = y
+|Input2 = Super combat potion(4)
+|Input2num = 2
+|Input2isph = y
+|Output1 = Granite maul
+|Output1num = {{#expr:1*(1/256)}}
+|Output2 = Mystic robe top (dark)
+|Output2num = {{#expr:1*(1/512)}}
+|Output3 = Adamant platelegs
+|Output3num = {{#expr:1*(4/128)}}
+|Output4 = Rune full helm
+|Output4num = {{#expr:1*(3/128)}}
+|Output5 = Rune 2h sword
+|Output5num = {{#expr:1*(2/128)}}
+|Output6 = Adamant boots
+|Output6num = {{#expr:1*(1/128)}}
+|Output7 = Rune battleaxe
+|Output7num = {{#expr:1*(1/128)}}
+|Output8 = Rune platelegs
+|Output8num = {{#expr:1*(1/128)}}
+|Output9 = Fire rune
+|Output9num = {{#expr:((75*(10/128))+150*(6/128))}}
+|Output10 = Chaos rune
+|Output10num = {{#expr:30*(8/128)}}
+|Output11 = Death rune
+|Output11num = {{#expr:15*(5/128)}}
+|Output12 = Gold ore
+|Output12num = {{#expr:15*(10/128)}}
+|Output13 = Pure essence
+|Output13num = {{#expr:150*(6/128)}}
+|Output14 = Steel bar
+|Output14num = {{#expr:15*(6/128)}}
+|Output15 = Gold bar
+|Output15num = {{#expr:12.5*(3/128)}}
+|Output16 = Mithril bar
+|Output16num = {{#expr:15*(2/128)}}
+|Output17 = Runite ore
+|Output17num = {{#expr:1*(2/128)}}
+|Output18 = Coins
+|Output18num = {{#expr:(((600*(28/128))+750*(20/128))+10000*(5/128))}}
+|Output18value = 1
+|Output19 = Gem drop table
+|Output19num = {{#expr:1*(5/128)}}
+|Output19value = {{GDTValue}}
+|Location = [[Slayer Tower]]
+|Category = Combat/Low
+|Members = Yes
+|Intensity = Low
+|Details = '''The profit rate assumes {{#var:kph}} kills per hour. Your actual profits may be higher or lower depending on your speed and luck.'''
+
+Killing [[gargoyle]]s with a [[Granite hammer]] is an effective method of obtaining a steady rate of alchable items and coins. Gargoyles have a chance to drop [[granite maul]]s and [[Mystic robe top (dark)|dark mystic tops]].
+
+If not on a Slayer task, the full [[blood moon armour]] set with [[dual macuahuitl]] will provide better dps, but cost up to {{nocoins|100000}} per hour to use, and costs {{nocoins|{{GEP|Blood moon armour set}} - {{GEP|Granite hammer}}}} more to purchase than just the granite hammer.
+
+If using the [[shortcut]] by the [[crawling hands]], which requires 61 [[Agility]], make sure you wear a [[Slayer helm]] or [[nose peg]] so that the [[Aggressiveness|aggressive]] [[aberrant spectre]]s don't drain your stats as you pass by. A good method if not on task is to wear the nosepeg, as it is cheap and you can drop it once you get to the gargoyles to make room for more drops. You can switch to your regular gear once you reach the gargoyles. The level 81 [[ivy]] shortcut skips past the aberrant spectres, and is much faster for reaching the gargoyles, allowing for less KPH loss when banking.
+
+Without access to a granite hammer or blood moon armour, kills per hour will be considerably lower. It is recommended to have the [[gargoyle smasher]] Slayer reward purchased to reduce the amount of manual effort needed when fighting.
+}}
+{{Money making}}

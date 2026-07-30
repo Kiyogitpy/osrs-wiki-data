@@ -1,0 +1,127 @@
+{{External|rs}}
+{{Infobox Item
+|name = Crystal weapon seed
+|image = [[File:Crystal weapon seed.png]]
+|release = [[7 February]] [[2005]]
+|update = Roving Elves
+|members = Yes
+|quest = No
+|tradeable = Yes
+|equipable = No
+|stackable = No
+|noteable = Yes
+|options = Drop
+|examine = A seed to be sung into the finest crystal weapons.
+|value = 1
+|weight = 0.014
+|exchange = Yes
+|id = 4207
+|leagueRegion = Tirannwn
+}}
+[[File:Crystal weapon seed detail.png|left|130px]]
+A '''crystal weapon seed''' is an [[elves|elven]] [[crystal]] that can be turned into [[crystal weapons]]. Completing the [[Gauntlet]] will yield a chance of gaining these seeds. The crystal weapon seed can be bought from [[Justine's stuff for the Last Shopper Standing]] for 12 [[Last Man Standing]] points.
+
+This seed can be restored into a [[crystal bow]], a [[crystal shield]], or a [[crystal halberd]], the latter only with completion of the [[Hard Western Provinces Diary]]. Before completion of [[Song of the Elves]], [[Ilfeen]] is the only one to offer this service to the player. She can be found at either of two clearings in [[Isafdar]], teleporting between them periodically. If the player is mid-quest, and she is occupied with the fight against [[Lord Iorwerth]], an [[Elven Scout]] will fulfil her role. After completion of the quest, [[Ilfeen]] is found in [[Prifddinas]], slightly south of the house portal.
+
+After completion of [[Song of the Elves]], players may enchant the seeds themselves at a [[Singing bowl]], requiring 78 [[Crafting]] and [[Smithing]].
+
+Players can also exchange the weapon seed for 10 [[crystal shard]]s by speaking to [[Amrod]] in [[Prifddinas]]' [[Hefin Inn]]. The seed can additionally be traded to [[Pennant]] in [[Prifddinas]] for one [[crystal acorn]], which can be grown into a crystal tree that yields up to 28-32 crystal shards when harvested.
+
+When converting a crystal seed to a [[crystal bow]] and [[crystal shield]], they '''cannot''' be traded or be used for [[High Level Alchemy|high alchemy]].
+
+==Enchantment costs==
+===Ilfeen===
+{{#vardefine:crystalshardvalue|{{#ifexpr:{{#vardefineecho:seedvalue|{{GEP|Enhanced crystal teleport seed}} / 150}} > {{#vardefineecho:divinesupercombatvalue|({{GEP|Divine super combat potion(4)}} - {{GEP|Super combat potion(4)}}) / 0.4}} | {{#var:seedvalue}} | {{#var:divinesupercombatvalue}}}}}}
+If the player has a crystal weapon seed, [[Ilfeen]] can enchant it into a [[crystal bow]], [[crystal shield|shield]], or [[crystal halberd|halberd]] for coins. Having her sing halberds requires completion of the [[Hard Western Provinces Diary]]. Ilfeen '''cannot''' "recharge" the crystal items themselves, players must manually revert their item to a crystal weapon seed and choose the item that they want to pay her for. While singing yourself with [[Crystal shard|shards]] always costs {{NoCoins|({{#var:crystalshardvalue}} * 40) round 0|c}}, the price she charges depends on how many times she has previously been paid to enchant weapon seeds, down to a minimum price.
+
+The price of enchantment is contingent on the number of crystal seeds Ilfeen has recharged, and '''not''' on the number of individual equipment pieces she has recharged. For example, a player who pays Ilfeen {{NoCoins|900,000|c}} to enchant a crystal seed into a crystal bow would then only have to pay her {{NoCoins|600,000|c}} to recharge a seed into a crystal shield. Therefore, players who wish to stock up on many pieces of equipment are advised to pay for the shields or halberds first.
+
+{|class="wikitable align-center-1 align-left-2" style="text-align:right"
+! rowspan="2" colspan="2" | Item
+! colspan="5" | Enchantment cost
+|-
+! First
+! Second
+! Third
+! Fourth
+! Fifth and thereafter
+|-
+| {{plinkt|Crystal bow}}
+| {{Coins|900,000}}
+| {{Coins|720,000}}
+| {{Coins|540,000}}
+| {{Coins|360,000}}
+| {{Coins|180,000}}
+|-
+| {{plinkt|Crystal halberd}}
+| rowspan="2" | {{Coins|750,000}}
+| rowspan="2" | {{Coins|600,000}}
+| rowspan="2" | {{Coins|450,000}}
+| rowspan="2" | {{Coins|300,000}}
+| rowspan="2" | {{Coins|150,000}}
+|-
+| {{plinkt|Crystal shield}}
+|}
+
+===Singing bowl===
+After completion of the [[Song of the Elves]] quest players will be able to use crystal shards to sing weapons themselves, requiring 78 [[Crafting]] as well as 78 [[Smithing]]. This can be done at the [[singing bowl]] located just south of the player-owned house portal in the city of [[Prifddinas]]. Another singing bowl can be found in the south-east corner of Prifddinas just east of the mining shop. Players who do not meet the skill requirements can pay a nearby elf to create the weapon for an additional 20 shards.
+
+The amount of crystal shards needed to sing a piece of legacy crystal equipment are as follows:
+
+*[[Crystal shield]] - 40 [[crystal shard]]s and 1 crystal weapon seed
+*[[Crystal bow]] - 40 [[crystal shard]]s and 1 crystal weapon seed
+*[[Crystal halberd]] - 40 [[crystal shard]]s and 1 crystal weapon seed
+
+==Products==
+{{Uses material list|Crystal weapon seed}}
+
+==Item sources==
+{{Drop sources|Crystal weapon seed}}
+
+===Shop locations===
+{{Store locations list|Crystal weapon seed}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 25 July 2019
+|update = Song of the Elves
+|change = *The item was graphically updated.
+*The item was renamed from "Crystal seed" to "Crystal weapon seed".
+}}
+{{Subject changes
+|date = 5 March 2015
+|update = Achievement Diaries
+|poll = Old School Achievement Diary Rewards Poll
+|change = Crystal seeds can now be enchanted into [[crystal halberd]]s by [[Ilfeen]] if you have completed the [[Hard Western Provinces Diary]].
+}}
+{{Subject changes
+|date = 22 June 2005
+|update = Rogues Den + Tweaks
+|change = The item was graphically updated.
+}}
+{{Subject changes footer}}
+
+===Gallery (historical)===
+{|style="text-align: center" cellpadding="15"
+|[[File:Crystal weapon seed detail (historical).png|center|200x150px]]
+|[[File:Crystal weapon seed (v1) detail.png|center|200x150px]]
+|[[File:Crystal weapon seed detail.png|center|300x150px]]
+|-
+|[[File:Crystal weapon seed (historical).png|center]]
+|[[File:Crystal weapon seed v1.png|center]]
+|[[File:Crystal weapon seed.png|center]]
+|-
+|7 February 2005 –<br/>22 June 2005
+|22 June 2005 –<br/>25 July 2019
+|25 July 2019 –<br/>present
+|}
+
+==Trivia==
+*When [[Song of the Elves]] was released, crystal weapons and crystal seeds were turned into crystal weapon seeds.
+*The book, '[[Crystal singing for beginners]]', states that there is no known way to destroy a crystal seed. However, players are able to do so through the [[bank]]'s incinerator feature.
+*Once the equipment runs out of charges, the crystal seed remains "equipped" by the player, but it offers no stats and results in [[unarmed]] combat.
+*Although crystal seeds are rarely found by players, their exchange price had steadily declined until the release of Song of the Elves, when it could be exchanged for [[crystal acorn]]s via [[Pennant]], as it is very rare for a player to lose a seed without discarding it on purpose. Moreover, it is available from [[Justine's stuff for the Last Shopper Standing]] and, due to being a very popular boss, [[Zulrah]]'s rare crystal seed drop had been encountered many times before its removal from the drop table.
+
+{{Crystal items}}
+[[Category:Collection log items]]

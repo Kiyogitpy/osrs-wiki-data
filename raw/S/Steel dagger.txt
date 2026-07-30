@@ -1,0 +1,182 @@
+{{External|rs|rsc|dw=Steel Dagger}}
+{{Infobox Item
+|version1 = Unpoisoned
+|version2 = Poison
+|version3 = Poison+
+|version4 = Poison++
+|bucketname1 = (unp)
+|bucketname2 = (p)
+|bucketname3 = (p+)
+|bucketname4 = (p++)
+|name1 = Steel dagger
+|name2 = Steel dagger(p)
+|name3 = Steel dagger(p+)
+|name4 = Steel dagger(p++)
+|image1 = [[File:Steel dagger.png]]
+|image2 = [[File:Steel dagger(p).png]]
+|image3 = [[File:Steel dagger(p+).png]]
+|image4 = [[File:Steel dagger(p++).png]]
+|release1 = [[4 January]] [[2001]]
+|release2 = [[27 February]] [[2002]]
+|release3 = [[11 July]] [[2005]]
+|release4 = [[11 July]] [[2005]]
+|update1 = Runescape beta is now online!
+|update2 = Latest RuneScape News (27 February 2002)
+|update3 = Farming
+|update4 = Farming
+|members1 = No
+|members2 = Yes
+|members3 = Yes
+|members4 = Yes
+|quest = No
+|tradeable = Yes
+|equipable = Yes
+|stackable = No
+|noteable = Yes
+|options = Wield, Drop
+|examine1 = Short but pointy.
+|examine2 = The blade has been poisoned.
+|examine3 = The blade has been poisoned.
+|examine4 = The blade has been poisoned.
+|value = 125
+|weight = 0.453
+|respawn = 1000
+|exchange = Yes
+|id1 = 1207
+|id2 = 1223
+|id3 = 5672
+|id4 = 5690
+}}
+{{Synced switch
+|version1 = [[File:Steel dagger detail.png|left|120px]]
+|version2 = [[File:Steel dagger(p) detail.png|left|120px]]
+|version3 = [[File:Steel dagger(p+) detail.png|left|120px]]
+|version4 = [[File:Steel dagger(p++) detail.png|left|120px]]
+}}
+The '''steel dagger''' is the third-weakest [[dagger]], requiring level 5 [[Attack]] to wield. They can be bought from [[shops]] and obtained [[drops]] from monsters, and can also be smithed from a [[steel bar]] at level 30 [[Smithing]]. As with most daggers, steel daggers can be [[Poison#Weapon poisoning|poisoned]].
+
+Players must bring [[Veliaf]] a steel dagger during [[In Search of the Myreque]].
+
+==Combat stats==
+{{Infobox Bonuses
+|version1 = Unpoisoned
+|version2 = Poison
+|version3 = Poison+
+|version4 = Poison++
+|bucketname1 = (unp)
+|bucketname2 = (p)
+|bucketname3 = (p+)
+|bucketname4 = (p++)
+|astab = +8
+|aslash = +4
+|acrush = -4
+|amagic = +1
+|arange = 0
+|dstab = 0
+|dslash = 0
+|dcrush = 0
+|dmagic = +1
+|drange = 0
+|str = +7
+|rstr = 0
+|mdmg = 0
+|prayer = 0
+|slot = weapon
+|speed = 4
+|attackrange = 1
+|combatstyle = Stab Sword
+|image1 = [[File:Steel dagger equipped male.png|100px]]
+|image2 = [[File:Steel dagger(p) equipped male.png|100px]]
+|image3 = [[File:Steel dagger(p+) equipped male.png|100px]]
+|image4 = [[File:Steel dagger(p++) equipped male.png|100px]]
+|altimage1 = [[File:Steel dagger equipped female.png|100px]]
+|altimage2 = [[File:Steel dagger(p) equipped female.png|100px]]
+|altimage3 = [[File:Steel dagger(p+) equipped female.png|100px]]
+|altimage4 = [[File:Steel dagger(p++) equipped female.png|100px]]
+}}
+
+{{CombatStyles|Stab Sword|speed=4|attackrange=1}}
+
+==Creation==
+{{Switch infobox
+|text1 = Unpoisoned
+|item1 = {{Recipe
+|skill1 = Smithing
+|skill1lvl = 30
+|skill1boostable = Yes
+|skill1exp = 37.5
+|members = No
+|ticks = 5
+|tools = Hammer
+|facilities = Anvil
+|mat1 = Steel bar
+|output1 = Steel dagger
+}}
+|text2 = Poison
+|item2 = {{Recipe
+|members = Yes
+|ticks = 0
+|mat1 = Steel dagger
+|mat1quantity = 1
+|mat2 = Weapon poison
+|mat2quantity = 1
+|output1 = Steel dagger(p)
+|output1quantity = 1
+}}
+|text3 = Poison+
+|item3 = {{Recipe
+|members = Yes
+|ticks = 0
+|mat1 = Steel dagger
+|mat1quantity = 1
+|mat2 = Weapon poison(+)
+|mat2quantity = 1
+|output1 = Steel dagger(p+)
+|output1quantity = 1
+}}
+|text4 = Poison++
+|item4 = {{Recipe
+|members = Yes
+|ticks = 0
+|mat1 = Steel dagger
+|mat1quantity = 1
+|mat2 = Weapon poison(++)
+|mat2quantity = 1
+|output1 = Steel dagger(p++)
+|output1quantity = 1
+}}
+}}
+
+==Item sources==
+{{Drop sources|Steel dagger}}
+
+===Spawns===
+{{ItemSpawnTableHead}}
+{{ItemSpawnLine|name=Steel dagger|location=[[Wilderness]] - [[Graveyard of Shadows]]|members=No|3158,3672|leagueRegion=wilderness}}
+{{ItemSpawnLine|name=Steel dagger|location=[[Wilderness]] - north-east of the [[Bone Yard]]|members=No|3312,3769|3292,3762|leagueRegion=wilderness}}
+{{ItemSpawnTableBottom}}
+
+===Shop locations===
+{{Store locations list|Steel dagger}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 7 July 2021
+|update = Small Changes & Tweaks
+|poll =
+|change = The position of the weapon and its variants on female players has been adjusted so that they appear to be equipped properly.
+}}
+{{Subject changes
+|date = 22 August 2006
+|update = Naming conventions
+|change =
+*The extra strong poisoned variant was renamed from "Steel dagger(+)" to "Steel dagger(p+)".
+*The super strong poisoned variant was renamed from "Steel dagger(s)" to "Steel dagger(p++)".
+}}
+{{Subject changes footer}}
+
+{{Stab weapons}}
+{{Steel equipment}}
+
+[[Category:Weapons that inflict poison]]

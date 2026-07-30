@@ -1,0 +1,181 @@
+{{external|rs=Grasping rune pouch}}
+{{Infobox Item
+|version1 = Normal
+|version2 = Locked
+|name1 = Divine rune pouch
+|name2 = Divine rune pouch (l)
+|image = [[File:Divine rune pouch.png]]
+|release1 = [[24 August]] [[2022]]
+|release2 = [[26 October]] [[2022]]
+|update1 = Tombs of Amascut
+|update2 = Halloween 2022
+|members = Yes
+|quest = No
+|tradeable = No
+|equipable = No
+|stackable = No
+|noteable = No
+|options1 = Open, Revert, Empty, Configure, Destroy
+|options2 = Open, Empty, Configure, Destroy
+|destroy = You will have to buy another rune pouch and augment it with a Thread of Elidinis.
+|examine = A vessel used to store runes that's been imbued with the powers of Elidinis.
+|value = 20000
+|alchable = No
+|weight = 0.878
+|id1 = 27281
+|id2 = 27509
+}}
+[[File:Divine rune pouch detail.png|left|130px]]
+The '''divine rune pouch''' is an upgraded variant of the [[rune pouch]], which holds four types of [[runes]] instead of three. Each rune can be stacked up to 16,000, the same as a normal rune pouch. The pouch is made by using a [[needle]] or [[costume needle]] to stitch together a [[thread of Elidinis]] and the rune pouch, which requires level 75 [[Crafting]] to do; boosts will work.
+
+The pouch can be reverted to its base components, returning the thread and pouch. When reverting the pouch, if the player has a rune in the 4th slot they will be warned '''all''' of the runes in that slot will be lost, even if there are only 3 unique runes in the pouch. If players die to other players while carrying a divine rune pouch in the Wilderness or in a [[PvP world]], they '''will lose''' it, unless it has been locked via use of a [[trouver parchment]]. It should be noted that the Trouver parchment does not protect runes stored within a Divine rune pouch upon death.
+
+==Interface==
+[[File:Divine rune pouch interface.png|thumb|left|The divine rune pouch storage interface.]]
+As with the normal rune pouch, players can toggle the pouch's ability to put runes directly into the pouch when picked up as a drop or from runecrafting. This can be toggled on and off via Settings or the [[Magic combat tutor]] at [[Lumbridge]].
+
+[[File:Divine rune pouch loadout view.png|thumb|right|text-top|The divine rune pouch load-out interface.]]
+Players can also make and load presets into the pouch by configuring it while in a bank interface. In this mode, players have 10 load-outs available to customise by both the types and quantities of runes for each preset. Runes withdrawn from the bank while the interface is open will be put into the pouch, if space is available.
+
+===Example load-outs <span class="anchor" id="Loadouts"></span>===
+The suggested loadouts listed below are suitable for that activity.
+
+{| class="wikitable"
+|-
+|
+'''Teleports + Alchs'''
+<br>Standard spellbook
+<br>Teleports/Alchs
+
+{{Rune pouch|Dust rune|Steam rune|Law rune|Nature rune}}
+|
+'''Royal Titans (Twinflame staff)'''
+<br>Standard spellbook 
+<br>Fire & Water Wave/Alchs
+
+{{Rune pouch|Blood rune|Air rune|Nature rune|Fire rune}}
+|
+'''Ancients spells'''
+<br>Ancient spellbook
+<br>Ice & Blood Barrage
+
+{{Rune pouch|Death rune|Blood rune|Soul rune|Water rune}}
+|-
+|
+'''The Leviathan + Abyssal Sire'''
+<br>Ancient spellbook 
+<br>Shadow & Blood Barrage
+
+{{Rune pouch|Death rune|Blood rune|Soul rune|Air rune}}
+|
+'''Thralls spells'''
+<br>Arceuus spellbook
+<br>Thralls/Death Charge/Mark of Dark
+
+{{Rune pouch|Death rune|Blood rune|Aether rune|Fire rune}}
+|
+'''Chambers of Xeric'''
+<br>Lunar spellbook 
+<br>Veng/Humidify/Pot share
+
+{{Rune pouch|Astral rune|Earth rune|Death rune|Steam rune}}
+|}
+
+==Creation==
+{{Tabber
+|tab1 = Needle
+|tab2 = Costume needle
+|tab1content = {{Recipe
+|skill1 = Crafting
+|skill1lvl = 75
+|skill1boostable = Yes
+|skill1exp = 0
+|members = yes
+|ticks = 3
+|tools = Needle
+|mat1 = Rune pouch
+|mat1cost = {{GEP|Rune pouch note}}
+|mat1itemnote = Value based on the cost for a [[rune pouch note]]
+|mat2 = Thread of elidinis
+|output1 = Divine rune pouch
+|output1cost = {{GEP|Rune pouch note}}
+|output1costnote = Value based on the cost for a [[rune pouch note]]
+|output1subtxt = Needle
+}}
+|tab2content = {{Recipe
+|skill1 = Crafting
+|skill1lvl = 75
+|skill1boostable = Yes
+|skill1exp = 0
+|members = yes
+|ticks = 3
+|tools = Costume needle
+|mat1 = Rune pouch
+|mat1cost = {{GEP|Rune pouch note}}
+|mat1itemnote = Value based on the cost for a [[rune pouch note]]
+|mat2 = Thread of elidinis
+|output1 = Divine rune pouch
+|output1cost = {{GEP|Rune pouch note}}
+|output1costnote = Value based on the cost for a [[rune pouch note]]
+|output1subtxt = Costume needle
+}}
+}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 9 April 2025
+|update = Farming & Autocast QoL Improvements
+|change = The "X" quantity can now be used as a left-click option for depositing and withdrawing runes.
+}}
+{{Subject changes
+|date = 2 April 2025
+|update = Poll 83: Castle Wars Update
+|poll = Poll 83 - Castle Wars, New Player Changes & More
+|change = The rune pouch user interface was updated to include options for withdrawing and depositing 1, 5, X, and All number of runes.
+}}
+{{Subject changes
+|date = 21 February 2024
+|update = Defender of Varrock
+|poll = Varlamore Reward Changes
+|change = 
+* The rune pouch can now be configured whilst in a bank interface.
+* Players can now configure four separate loadouts for the rune pouch, allowing for instantly filling the pouch within a bank.
+* Runes in a rune pouch can be deposited into a bank on free-to-play worlds.
+}}
+{{Subject changes
+|date = 21 June 2023
+|update = More Poll 79 Changes
+|change = The runes inside a rune pouch will now stay inside upon reclaiming it in a non-[[PvP]] [[death]].
+}}
+{{Subject changes
+|date = 15 February 2023
+|update = More Poll 78 Changes!
+|poll = New Skill: Community Consultation and Poll 78
+|change = Crafted runes can now be added directly to the divine rune pouch.
+}}
+{{Subject changes
+|date = 26 October 2022
+|update = Halloween 2022
+|change = [[Trouver parchment]]s may now be used to protect the divine rune pouch.
+}}
+{{Subject changes
+|date = 1 September 2022
+|update = Tombs of Amascut: Balancing & Bugfixes
+|change = Players can now boost to hit the Crafting level requirement for creating the divine rune pouch.
+}}
+{{Subject changes
+|date = 25 August 2022
+|update = Tombs of Amascut
+|type = hotfix
+|change = 
+* The divine rune pouch can now be picked up from the ground.
+* The divine rune pouch can now be stored inside [[Chambers of Xeric]]'s [[Tiny storage unit|storage units]] as intended.
+}}
+{{Subject changes footer}}
+
+==Trivia==
+* The symbol on the divine rune pouch is that of the goddess [[Elidinis]].
+
+{{Tombs of Amascut}}
+{{Storage Items}}

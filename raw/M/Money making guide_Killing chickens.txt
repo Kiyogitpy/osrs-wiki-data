@@ -1,0 +1,35 @@
+{{Mmgtable
+|Activity = Killing [[chickens]]
+|Image = [[File:Killing chickens.png|300px]]
+|Skill = None
+|Item = [[Steel weapon|Steel]] or better [[weapon]] for [[Melee]]<br/>
+[[Bronze equipment|Bronze]] [[ammunition]] or better for [[Ranged]]
+|Quest = None
+|Other = None
+|Experience1 = Combat
+|Experience1num = 12
+|Experience2 = Hitpoints
+|Experience2num = 4
+|Experience3 = Slayer
+|Experience3num = 3
+|isperkill = y
+|kph = 150
+|Output1 = Bones
+|Output1num = {{#vardefineecho:kph|1}}
+|Output2 = Raw chicken
+|Output2num = {{#var:kph}}
+|Output3 = Feather
+|Output3num = {{#expr:((5*(1/2) <!-- The 1/2 drop rate -->) + (15*(1/4) <!-- 1/4 drop rate -->))}}
+|Location = [[Lumbridge]], across from the [[Lumbridge cow field]]
+|Category = Combat/Low
+|Members = No
+|Intensity = Low
+|Details = {{Map|3231,3294|mtype=square|r=6|align=right|caption=The recommended place to kill chickens.}}
+[[Chicken]]s can be killed at the farm north-east of [[Lumbridge]]. [[Raw chicken]] can be sold at the [[Grand Exchange]] for {{NoCoins|{{GEP|Raw chicken}}}} coins, and [[bones]] can be sold at the [[Grand Exchange]] for {{NoCoins|{{GEP|Bones}}}} coins. Chickens also commonly drop 5 or 15 [[feathers]] that sell for {{NoCoins|{{GEP|Feather}}}} coins each.
+
+[[Cooked chicken]] sometimes sells for more than raw chicken, so players may wish to check the prices and then cook them before selling them. The total per chicken killed is {{NoCoins|{{GEP|Raw chicken}}+{{GEP|Bones}}}} to {{NoCoins|{{GEP|Raw chicken}}+{{GEP|Bones}}+{{GEP|Feather|15}}}} coins. Also, an unlimited supply of raw chickens may be taken from the crates in the [[Wydin's Food Store|food shop]] in [[Port Sarim]] and banked in [[Draynor Village]] (or the [[bank deposit box]] on docks by the monks) provided the player has begun the [[Pirate's Treasure]] quest and is wearing a [[white apron]].
+
+As chickens have very few [[Hitpoints]], a fast hitting weapon such as a [[scimitar]] is recommended over a slower one such as a [[two-handed sword]]. Once a full inventory of feathers, 13 raw chicken and 13 bones is obtained, it is recommended to use [[Home Teleport]] to [[Lumbridge Castle]], and then run back to the farm, taking approximately 90 seconds. Killing chickens is a decent way for lower levels to make money in [[free-to-play]], but it is not recommended for players with higher [[Combat]] or other useful [[skills]].
+}}
+{{Money making}}
+[[Category:MMG/Combat]]

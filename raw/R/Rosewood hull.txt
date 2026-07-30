@@ -1,0 +1,161 @@
+{{Infobox Ship Part
+|defver = 3
+|version1 = Raft
+|version2 = Skiff
+|version3 = Sloop
+|name1 = Rosewood base
+|name2 = Rosewood hull
+|name3 = Rosewood hull
+|image1 = [[File:Rosewood base (raft).png|280px]]
+|image2 = [[File:Rosewood hull (skiff).png|280px]]
+|image3 = [[File:Rosewood hull (sloop).png|280px]]
+|icon = [[File:Rosewood hull and hull parts icon.png]]
+|type = [[Hull]]
+|release = [[19 November]] [[2025]]
+|update = Sailing is OUT TODAY!
+|members = Yes
+|examine1 = A base for a raft made from rosewood logs.
+|examine2 = A sturdy hull made from rosewood hull parts.
+|examine3 = A sturdy hull made from rosewood hull parts.
+|id1 = 59500
+|id2 = 59507
+|id3 = 59514
+|itemid1 = 32136
+|itemid2 = 32137
+|itemid3 = 32138
+}}
+A '''rosewood hull''' is a [[core boat part]] that affects the hitpoints, defences, and speed of a [[boat]]. It is built via the [[boat schematics]] board at the [[Shipyard]] after reading the [[rosewood hull schematic]], requiring level 93 [[Sailing]] and 84 [[Construction]], granting a variable amount of Construction experience depending on the type of boat.
+
+==Comparison==
+===Required materials===
+{| class="wikitable"
+!colspan=2| Raft
+!
+!colspan=2| Skiff
+!
+!colspan=2| Sloop
+|-
+|{{plinkt|Rosewood logs}} x 10
+!
+|{{plinkt|Rosewood hull parts}} x 10
+!
+|{{plinkt|Large rosewood hull parts}} x 16
+|-
+|{{plinkt|Rope}} x 6
+!
+|{{plinkt|Dragon nails}} x 300
+!
+|{{plinkt|Dragon nails}} x 600
+|-
+|{{plinkt|Swamp tar}} x 10
+!
+|{{plinkt|Swamp tar}} x 20
+!
+|{{plinkt|Swamp tar}} x 25
+|-
+|{{plinkt|Cupronickel bar}} x 5
+!
+|{{plinkt|Cupronickel bar}} x 5
+!
+|{{plinkt|Cupronickel bar}} x 5
+|-
+|}
+
+===Hull stats===
+{{Boat Hull Stats}}
+
+==Creation==
+'''Ingredients and requirements are different for each of the three types of boats. Select the type below for accurate information.'''
+{{Switch infobox
+|text1 = Raft
+|item1 =
+{{Recipe
+|skill1 = Sailing
+|skill1lvl = 93
+|skill1boostable = Yes
+|skill1exp = 0
+|skill2 = Construction
+|skill2lvl = 84
+|skill2boostable = Yes
+|skill2exp = 93
+|notes = Have read {{plink|Rosewood hull schematic}}
+|members = Yes
+|ticks = 5
+|facilities = Boat schematics
+|mat1 = Rosewood logs
+|mat1quantity = 10
+|mat2 = Rope
+|mat2quantity = 6
+|mat3 = Swamp tar
+|mat3quantity = 10
+|mat4 = Cupronickel bar
+|mat4quantity = 5
+|output1 = Rosewood hull
+|output1pic = Rosewood hull and hull parts icon
+|output1subtxt = Raft
+}}
+|text2 = Skiff
+|item2 =
+{{Recipe
+|skill1 = Sailing
+|skill1lvl = 93
+|skill1boostable = Yes
+|skill1exp = 0
+|skill2 = Construction
+|skill2lvl = 84
+|skill2boostable = Yes
+|skill2exp = 2839
+|notes = Have read {{plink|Rosewood hull schematic}}
+|members = Yes
+|ticks = 5
+|facilities = Boat schematics
+|mat1 = Rosewood hull parts
+|mat1quantity = 10
+|mat2 = Dragon nails
+|mat2quantity = 300
+|mat3 = Swamp tar
+|mat3quantity = 20
+|mat4 = Cupronickel bar
+|mat4quantity = 5
+|output1 = Rosewood hull
+|output1pic = Rosewood hull and hull parts icon
+|output1subtxt = Skiff
+}}
+|text3 = Sloop
+|item3 =
+{{Recipe
+|skill1 = Sailing
+|skill1lvl = 93
+|skill1boostable = Yes
+|skill1exp = 0
+|skill2 = Construction
+|skill2lvl = 84
+|skill2boostable = Yes
+|skill2exp = 4474
+|notes = Have read {{plink|Rosewood hull schematic}}
+|members = Yes
+|ticks = 5
+|facilities = Boat schematics
+|mat1 = Large rosewood hull parts
+|mat1quantity = 16
+|mat2 = Dragon nails
+|mat2quantity = 600
+|mat3 =  Swamp tar
+|mat3quantity = 25
+|mat4 =  Cupronickel bar
+|mat4quantity = 5
+|output1 = Rosewood hull
+|output1pic = Rosewood hull and hull parts icon
+|output1subtxt = Sloop
+}}}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 5 November 2025
+|update = Sailing Technical Pre-Release
+|change = The object was added to the game but unobtainable.
+}}
+{{Subject changes footer}}
+
+{{Shipbuilding}}

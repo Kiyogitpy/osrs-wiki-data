@@ -1,0 +1,34 @@
+{{#ifeq:{{PAGENAME}}|Temporary skill boost|===Smithing===|}}
+{| class="wikitable align-center-1"
+! colspan="2" |Boost
+!Level<br/>increase
+!Visibility
+!Other info
+|-
+|{{plinkt|Smithing cape}}
+|1
+|Visible
+|When the Smithing cape is equipped, it allows the [[coal bag]] to hold 36 [[coal]] instead of 27 and provides the experience-boosting effect of the [[goldsmith gauntlets]].
+|-
+|{{plinkt|Dwarven stout}}
+|1
+|Visible
+|{{SCP|Hitpoints|link=yes}} 1<br/>{{SCP|Mining|link=yes}} 1<br/>{{SCP|Attack|link=yes}} - floor(CurrentLevel * 0.04) - 2<br/>{{SCP|Defence|link=yes}} - floor(CurrentLevel * 0.04) - 2<br/>{{SCP|Strength|link=yes}} - floor(CurrentLevel * 0.04) - 2<br/> Available to [[free-to-play]] players.
+|-
+|{{plinkt|Dwarven stout(m)}}
+|2
+|Visible
+|{{SCP|Hitpoints|link=yes}} 2<br/>{{SCP|Mining|link=yes}} 2<br/>{{SCP|Attack|link=yes}} - floor(CurrentLevel * 0.04) - 3<br/>{{SCP|Defence|link=yes}} - floor(CurrentLevel * 0.04) - 3<br/>{{SCP|Strength|link=yes}} - floor(CurrentLevel * 0.04) - 3
+|-
+|{{plinkt|Kovac's grog}}
+|4
+|Visible
+|{{SCP|Attack|link=yes}} - 2<br/>{{SCP|Ranged|link=yes}} - 2<br/>{{SCP|Magic|link=yes}} - 2
+|-
+|{{plinkt|Spicy stew}}<br/>([[orange spice]])
+|±0-5
+|Visible
+|{{SCP|Hitpoints|link=yes}} 11<br/>Depending on type of stew, any skill except [[Hitpoints]] can be boosted or reduced by 0 to 5 levels randomly.
+|}{{#ifeq:{{PAGENAME}}|Smithing||[[Category:Smithing]]
+[[Category:Temporary skill boost]]
+}}<!-- categorisation is done by [[Template:Infobox Skill]] -->

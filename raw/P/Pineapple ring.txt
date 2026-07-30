@@ -1,0 +1,55 @@
+{{External|rs|rsc}}
+{{Infobox Item
+|name = Pineapple ring
+|image = [[File:Pineapple ring.png]]
+|release = [[15 August]] [[2002]]
+|update = Sheep and cults
+|members = Yes
+|quest = No
+|tradeable = Yes
+|equipable = No
+|stackable = No
+|noteable = Yes
+|edible = Yes
+|options = Eat, Drop
+|examine = Exotic fruit.
+|value = 1
+|weight = 0.030
+|exchange = Yes
+|id = 2118
+}}
+[[File:Pineapple ring detail.png|left|120px]]
+'''Pineapple rings''' are a [[members]]-only [[Cooking]] ingredient that are used on [[plain pizza]]s to create [[pineapple pizza]]s.
+
+Pineapple rings are obtained by using a [[knife]] on a [[pineapple]] or a [[tenti pineapple]] and choosing the "slice" option. 4 pineapple rings are obtained for each pineapple that is sliced. If the "dice" option is chosen, the player will receive [[Pineapple chunks]] instead.
+
+If eaten, it heals 2 hit points.
+
+==Creation==
+<tabber>
+Pineapple=
+{{Recipe
+|members = Yes
+|ticks = 2
+|tools = Knife
+|mat1 = Pineapple
+|output1 = Pineapple ring
+|output1quantity = 4
+}}
+|-|
+Tenti pineapple=
+{{Recipe
+|members = Yes
+|ticks = 2
+|tools = Knife
+|mat1 = Tenti pineapple
+|mat1cost = No
+|output1 = Pineapple ring
+|output1quantity = 4
+}}
+</tabber>
+
+==Products==
+{{Uses material list|Pineapple ring}}
+
+{{Gnome cooking}}

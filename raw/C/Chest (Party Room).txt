@@ -1,0 +1,67 @@
+{{Infobox Scenery
+|version1 = Closed
+|version2 = Opened
+|name = Chest
+|image1 = [[File:Chest (Party Room, closed).png|250x250px]]
+|image2 = [[File:Chest (Party Room).png|250x250px]]
+|release = [[24 July]] [[2007]]
+|update = King's Ransom
+|members = No
+|quest = No
+|location = [[Party Room]]
+|options1 = Open
+|options2 = Deposit, Shut
+|examine = Place party drop items in here.
+|map = {{Map|x:3054,y:3376|plane=0|mapID=-1|mtype=pin}}
+|id1 = 26193
+|id2 = 2418
+}}
+
+Players can donate items to the '''party room chest''', but cannot withdraw them again. 216 individual items can be put in, before the chest is full. Pulling the [[lever (Falador Party Room)|lever]] next to the chest for 1,000 [[coins]] will cause 200 [[Party Balloon|balloons]] to float down around the hall. Popping these balloons may yield an item from the chest. This, and the bar upstairs, makes the [[Falador Party Room|Party Hall]] a popular place for drop parties.
+
+If stackable items (such as [[bank note]]s) are present in the chest when the lever is pulled, a random quantity may be taken from the stack and dropped to the ground when a balloon is popped. The specific amount can range from 1 up to the whole stack, with each integer being equally likely.{{CiteTwitter|author=Mod Ash|url=https://twitter.com/JagexAsh/status/1318856493068857344|date=21 October 2021|archiveurl=https://archive.ph/JeyBI|archivedate=28 December 2022|quote=(...) As for the stacks, if items in the chest are stackable, the game will give a random quantity from that stack - any quantity between 1 and the whole stack, with equal chance of each integer.}} There is no fixed chance for any given balloon to contain an item, as these odds depend on the amount of items contained in the party chest at the moment the balloon is popped.{{CiteTwitter|author=Mod Ash|url=https://twitter.com/JagexAsh/status/856902292615946241|date=25 April 2017|archiveurl=https://archive.ph/DeiEv|archivedate=29 December 2022}} The specific model of the balloon that is popped has no impact on the chance to yield an item.{{CiteTwitter|author=Mod Ash|url=https://twitter.com/JagexAsh/status/1554041785541951488|date=1 August 2022|archiveurl=https://archive.ph/cUUMR|archivedate=29 December 2022|quote=[Hello! Was wondering if the amount of balloons that you pop in Falador's party room affects the drops? Like if you pop a tile that shows 3 balloons, is it more likely to have a drop than one with 1 balloon?] Nope, it calls the same code regardless of what the graphic looked like.}} If multiple players attempt to pop a single balloon on the same game tick, [[Player identification number|PID prioritisation]] will determine who will be awarded the item.{{CiteTwitter|author=Mod Ash|url=https://twitter.com/JagexAsh/status/1247601747188690944|date=7 April 2020|archiveurl=https://archive.ph/2j3pc|archivedate=29 December 2022|quote=[I wonder how much "luck" at Falador Party Room depends on PID.] If two of you are competing for one balloon, yes.}}
+
+While players with an [[Ironman Mode]] account type are allowed to pop balloons during a drop party, no items will be taken from the party chest when they do so. As such, they can cause no items to disappear from the party chest, nor to leave them on the ground for unrestricted accounts to pick up.{{CiteTwitter|author=Mod Ash|url=https://twitter.com/JagexAsh/status/1544954177754992640|date=7 July 2022|archiveurl=https://archive.ph/pR3Na|archivedate=29 December 2022|quote=It just doesn't bother taking anything from the chest if the person popping the balloon was Iron. So the item stays in the chest, waiting for a non-Iron to get lucky when popping a balloon.}} Interference can result from spawned scenery items however, as balloons can only land on unobstructed tiles.{{CiteTwitter|author=Mod Ash|url=https://twitter.com/JagexAsh/status/1188761450631880705|date=28 October 2019|archiveurl=https://archive.ph/dsurw|archivedate=29 December 2022}}
+
+Brand-new [[free-to-play]] accounts cannot donate items to the party chest until their [[Account#New account trade restrictions|trade restrictions]] are lifted. [[Party Pete]] will also remove items from the chest that fall below a certain threshold of value.
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 24 July 2007
+|update = King's Ransom
+|change = The scenery was graphically updated with the Seers' Village Party Room being moved to Falador.
+}}
+{{Subject changes footer}}
+
+===Gallery (historical)===
+<tabber>
+Closed=
+{|style="text-align: center" cellpadding="15"
+|[[File:Chest (Party Room, closed) (historical).png|center|300x150px]]
+|[[File:Chest (Party Room, closed).png|center|300x150px]]
+|-
+|29 March 2004 –<br>24 July 2007
+|24 July 2007 –<br>present
+|}
+|-|
+Opened=
+{|style="text-align: center" cellpadding="15"
+|[[File:Chest (Party Room) (historical).png|center|300x150px]]
+|[[File:Chest (Party Room).png|center|300x150px]]
+|-
+|29 March 2004 –<br>24 July 2007
+|24 July 2007 –<br>present
+|}
+</tabber>
+
+==Trivia==
+*The [[player character]] will still refer to the party chest as the "gold chest" in dialogue with Party Pete, even though the chest lost its golden trim during the move from [[Seers' Village]] to [[Falador]].{{CiteNPC|npc=Party Pete|quote=[Player: What's the gold chest for?] Any items that are in the chest will be dropped inside the balloons when you pull the lever!}}
+*[[Jagex Moderator]] may use a [[rotten potato]] on the party chest in order to fill it with one [[partyhat]] of each colour.
+
+==References==
+{{Reflist}}
+
+{{Falador}}
+
+[[Category:Bank PIN protection]]

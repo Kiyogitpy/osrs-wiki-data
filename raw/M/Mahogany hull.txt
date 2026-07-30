@@ -1,0 +1,158 @@
+{{Infobox Ship Part
+|defver = 2
+|version1 = Raft
+|version2 = Skiff
+|version3 = Sloop
+|name1 = Mahogany base
+|name2 = Mahogany hull
+|name3 = Mahogany hull
+|image1 = [[File:Mahogany base (raft).png|280px]]
+|image2 = [[File:Mahogany hull (skiff).png|280px]]
+|image3 = [[File:Mahogany hull (sloop).png|280px]]
+|icon = [[File:Mahogany hull and hull parts icon.png]]
+|type = [[Hull]]
+|release = [[19 November]] [[2025]]
+|update = Sailing is OUT TODAY!
+|members = Yes
+|examine1 = A base for a raft made from mahogany logs.
+|examine2 = A sturdy hull made from mahogany hull parts.
+|examine3 = A sturdy hull made from mahogany hull parts.
+|id1 = 59497
+|id2 = 59504
+|id3 = 59511
+|itemid1 = 32127
+|itemid2 = 32128
+|itemid3 = 32129
+}}
+A '''mahogany hull''' is a [[core boat part]] that affects the hitpoints, defences, and speed of a [[boat]]. It is built via the [[boat schematics]] board at the [[Shipyard]], requiring level 48 [[Sailing]] and 41 [[Construction]], granting a variable amount of Construction experience depending on the type of boat.
+
+==Comparison==
+===Required materials===
+{| class="wikitable"
+!colspan=2| Raft
+!
+!colspan=2| Skiff
+!
+!colspan=2| Sloop
+|-
+|{{plinkt|Mahogany logs}} x 10
+!
+|{{plinkt|Mahogany hull parts}} x 10
+!
+|{{plinkt|Large mahogany hull parts}} x 16
+|-
+|{{plinkt|Rope}} x 6
+!
+|{{plinkt|Mithril nails}} x 300
+!
+|{{plinkt|Mithril nails}} x 600
+|-
+|{{plinkt|Swamp tar}} x 10
+!
+|{{plinkt|Swamp tar}} x 20
+!
+|{{plinkt|Swamp tar}} x 25
+|-
+|{{plinkt|Lead bar}} x 5
+!
+|{{plinkt|Lead bar}} x 5
+!
+|{{plinkt|Lead bar}} x 5
+|-
+|}
+
+===Hull stats===
+{{Boat Hull Stats}}
+
+==Creation==
+'''Ingredients and requirements are different for each of the three types of boats. Select the type below for accurate information.'''
+{{Switch infobox
+|text1 = Raft
+|item1 =
+{{Recipe
+|skill1 = Sailing
+|skill1lvl = 48
+|skill1boostable = Yes
+|skill1exp = 0
+|skill2 = Construction
+|skill2lvl = 41
+|skill2boostable = Yes
+|skill2exp = 46
+|members = Yes
+|ticks = 5
+|facilities = Boat schematics
+|mat1 = Mahogany logs
+|mat1quantity = 10
+|mat2 = Rope
+|mat2quantity = 6
+|mat3 =  Swamp tar
+|mat3quantity = 10
+|mat4 =  Lead bar
+|mat4quantity = 5
+|output1 = Mahogany hull
+|output1pic = Mahogany hull and hull parts icon
+|output1subtxt = Raft
+}}
+|text2 = Skiff
+|item2 =
+{{Recipe
+|skill1 = Sailing
+|skill1lvl = 48
+|skill1boostable = Yes
+|skill1exp = 0
+|skill2 = Construction
+|skill2lvl = 41
+|skill2boostable = Yes
+|skill2exp = 588
+|members = Yes
+|ticks = 5
+|facilities = Boat schematics
+|mat1 = Mahogany hull parts
+|mat1quantity = 10
+|mat2 = Mithril nails
+|mat2quantity = 300
+|mat3 =  Swamp tar
+|mat3quantity = 20
+|mat4 =  Lead bar
+|mat4quantity = 5
+|output1 = Mahogany hull
+|output1pic = Mahogany hull and hull parts icon
+|output1subtxt = Skiff
+}}
+|text3 = Sloop
+|item3 =
+{{Recipe
+|skill1 = Sailing
+|skill1lvl = 50
+|skill1boostable = No
+|skill1exp = 0
+|skill2 = Construction
+|skill2lvl = 41
+|skill2boostable = Yes
+|skill2exp = 919
+|members = Yes
+|ticks = 5
+|facilities = Boat schematics
+|mat1 = Large mahogany hull parts
+|mat1quantity = 16
+|mat2 = Mithril nails
+|mat2quantity = 600
+|mat3 =  Swamp tar
+|mat3quantity = 25
+|mat4 =  Lead bar
+|mat4quantity = 5
+|output1 = Mahogany hull
+|output1pic = Mahogany hull and hull parts icon
+|output1subtxt = Sloop
+}}}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 5 November 2025
+|update = Sailing Technical Pre-Release
+|change = The object was added to the game but unobtainable.
+}}
+{{Subject changes footer}}
+
+{{Shipbuilding}}

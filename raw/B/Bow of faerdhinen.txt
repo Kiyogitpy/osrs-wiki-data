@@ -1,0 +1,185 @@
+{{Otheruses|def=no|other variants of the bow|Bow of faerdhinen (disambiguation)}}
+{{Infobox Item
+|defver = 2
+|version1 = Inactive
+|version2 = Charged
+|name1 = Bow of faerdhinen (inactive)
+|name2 = Bow of faerdhinen
+|image1 = [[File:Bow of faerdhinen (inactive).png]]
+|image2 = [[File:Bow of faerdhinen.png]]
+|release = [[30 June]] [[2021]]
+|update = Phosani's Nightmare
+|aka = Bowfa
+|members = Yes
+|quest = No
+|tradeable1 = Yes
+|tradeable2 = No
+|equipable = Yes
+|stackable = No
+|noteable1 = Yes
+|noteable2 = No
+|options1 = Wield, Drop
+|options2 = Wield, Check, Uncharge, Drop
+|wornoptions = Check
+|examine = A magical elven bow.
+|value = 5000000
+|alchable = No
+|weight = 1.500
+|exchange1 = Yes
+|exchange2 = No
+|id1 = 25862
+|id2 = 25865
+|leagueRegion = Tirannwn
+}}
+{{Synced switch
+|version1 = [[File:Bow of faerdhinen (inactive) detail.png|left|140px]]
+|version2 = [[File:Bow of faerdhinen detail.png|left|140px]]
+}}
+The '''bow of Faerdhinen''' is a magical bow that once belonged to [[Faerdhinen]], an elite elven warrior. It is created from an [[enhanced crystal weapon seed]]. Requiring level 80 [[Ranged]] and 70 [[Agility]] to wield, it provides the highest Ranged Attack and Ranged Strength bonus out of any weapon for its [[attack speed]].
+
+Like the [[crystal bow]], the bow of Faerdhinen does not require any [[arrows]] to use, as it generates its own when fired. The bow also benefits from improved damage and accuracy when [[crystal armour]] is equipped, with each piece granting additional bonuses - up to a total of 15% damage and 30% accuracy when the full set is equipped. 
+
+On unprotected death in [[Player killing|PvP]], the inactive bow is dropped, and all shards used to charge it will be lost. In a [[PvM]] or protected on PvP death, all current charges are kept.
+
+==Combat stats==
+{{Infobox Bonuses
+|version1 = Inactive
+|version2 = Charged
+|astab = 0
+|aslash = 0
+|acrush = 0
+|amagic = 0
+|arange1 = 0
+|arange2 = +128
+|dstab = 0
+|dslash = 0
+|dcrush = 0
+|dmagic = 0
+|drange = 0
+|str = 0
+|rstr1 = 0
+|rstr2 = +106
+|mdmg = 0
+|prayer = 0
+|slot = 2h
+|speed = 5
+|attackrange = 10
+|combatstyle = Bow
+|image1 = [[File:Bow of faerdhinen (inactive) equipped male.png|160px]]
+|image2 = [[File:Bow of faerdhinen equipped male.png|160px]]
+|altimage1 = [[File:Bow of faerdhinen (inactive) equipped female.png|160px]]
+|altimage2 = [[File:Bow of faerdhinen equipped female.png|160px]]
+}}
+
+{{CombatStyles|Bow|speed=5|attackrange=10}}
+
+==Creation==
+The bow of Faerdhinen can be created with the [[singing bowl]] by combining 100 [[crystal shard]]s and an [[enhanced crystal weapon seed]]. Doing so requires completion of [[Song of the Elves]], level 82 [[Smithing]] and [[Crafting]] to [[crystal singing|sing]] the crystal (the levels can be [[Temporary skill boost|boosted]]), and grants 5,000 experience in both skills. If the player does not meet the Smithing and Crafting requirements, they can have [[Conwenna]] or [[Reese]] sing the crystal for them for an extra 50 crystal shards, for a total of 150. To prevent the bow from degrading, it can be made into a [[Bow of faerdhinen (c)]] at a [[singing bowl]] with 2,000 [[Crystal shard]]s.
+{{#vardefine:crystalshardvalue|{{#ifexpr:{{#vardefineecho:seedvalue|ceil({{GEP|Enhanced crystal teleport seed}} / 150)}} > {{#vardefineecho:divinesupercombatvalue|ceil(({{GEP|Divine super combat potion(4)}} - {{GEP|Super combat potion(4)}}) / 0.4)}} | {{#var:seedvalue}} | {{#var:divinesupercombatvalue}}}}}}
+{{Recipe
+|skill1 = Smithing
+|skill1lvl = 82
+|skill1boostable = Yes
+|skill1exp = 5,000
+|skill2 = Crafting
+|skill2lvl = 82
+|skill2boostable = Yes
+|skill2exp = 5,000
+|members = Yes
+|ticks = 5
+|ticksnote = Takes 5 ticks to create an entire inventory
+|facilities = Singing bowl
+|mat1 = Enhanced crystal weapon seed
+|mat2 = Crystal shard
+|mat2quantity = 100
+|mat2cost = {{#var:crystalshardvalue}}
+|mat2itemnote = Value based on {{#ifexpr:{{#var:seedvalue}} > {{#var:divinesupercombatvalue}} | the cost of obtaining by exchanging [[enhanced crystal teleport seed]]s with [[Amrod]] | the potential profit of using the crystal shards to create [[divine super combat potion]]s}}
+|output1 = Bow of faerdhinen
+|output1cost = {{GEP|Bow of faerdhinen (inactive)}} + {{#var:crystalshardvalue}} * (10000 / 100)
+|output1itemnote = Starts with 10,000 charges. Value is that of an inactive bow plus the cost of charging it. The tradeable inactive bow is worth {{Coins|{{GEP|Bow of faerdhinen (inactive)}}}}.
+}}
+{{Recipe
+|members = Yes
+|ticks = 0
+|mat1 = Bow of faerdhinen (c)
+|mat1cost = {{GEP|Bow of faerdhinen (inactive)}} + {{#var:crystalshardvalue}} * (200000 / 100)
+|output1 = Bow of faerdhinen#Inactive
+|output1txt = Bow of faerdhinen (inactive)
+|output1pic = Bow of faerdhinen (inactive)
+|output1cost = {{GEP|Bow of faerdhinen (inactive)}}
+}}
+
+==Degradation==
+When created, the bow starts off at 10,000 charges and degrades like all [[crystal equipment]], with one charge being depleted for each hit, whether it is a successful one or not; once the bow's charges have been fully depleted, it will become inactive and lose its stat bonuses until more charges are added to it. Wearing an [[elven signet]] '''will not''' provide the chance to not consume charges. 
+
+In order to add charges to the bow, [[crystal shard]]s must be used on it (this can be done before it is inactive as well), with each shard granting 100 charges, up to a maximum of 20,000. Players can configure the charges while the weapon is in their bank by right-clicking on Configure-Charges, as long as players have the required materials. Unlike other crystal equipment, players cannot directly revert the bow to an [[enhanced crystal weapon seed]]. In order to receive the seed back, players must bring an inactive bow to a [[singing bowl]] to revert it, costing 250 crystal shards. This is not recommended, as players can just sell the inactive bow on the [[Grand Exchange]].
+
+Using the shard value of making [[divine super combat potion]]s, the cost per charge is {{Coins|({{GEP|Divine super combat potion(4)}}-{{GEP|Super combat potion(4)}})*0.025}}. Using the shard cost of trading in [[enhanced crystal teleport seed]]s to [[Amrod]], the most efficient option for buying crystal shards directly, the cost per charge is {{Coins|{{GEP|Enhanced crystal teleport seed}}*0.00006666666}}. As a comparison, the [[abyssal tentacle]] costs {{Coins|{{GEP|Abyssal whip|0.0001}}}} per charge. Assuming continuous use on the rapid setting, the bow will fire 1500 shots per hour, costing {{Coins|({{GEP|Divine super combat potion(4)}}-{{GEP|Super combat potion(4)}})*37.5}} per hour using the value of making divine super combat potions, or {{Coins|{{GEP|Enhanced crystal teleport seed}}*0.09999999}} per hour using the value from trading in enhanced crystal teleport seeds.
+
+==Upgrading==
+The bow can be upgraded by [[Bow of faerdhinen (c)|corrupting]] it, which requires bringing the bow and 2,000 [[crystal shard]]s to a [[singing bowl]]. Doing so requires level 82 [[Smithing]]{{boostable|y}} and [[Crafting]]{{boostable|y}}, and grants no experience. If the player does not meet the Smithing and Crafting requirements, they can have [[Conwenna]] or [[Reese]] sing the crystal for them for an extra 1,000 crystal shards.
+
+The corrupted bow stays charged permanently, and does not consume any [[Crystal shard|crystal shards]]. While the infinite version is untradeable, it can be reverted to an uncharged state at any time, but the shards used will be permanently lost in doing so.
+
+Progress can also be made towards corruption through consuming charges with the bow, indicated through the "Check" option. Each 1% progress is equivalent to 2,000 charges used, which costs 20 crystal shards. Any combination of progress towards corruption, charges in the bow, and crystal shards can be used to meet the 2,000 crystal shard requirement to corrupt the bow. For example, a newly created bow will have 10,000 charges and only costs 1,900 crystal shards to corrupt.
+
+If the bow reaches 100% progress towards corruption, it will still continue to consume charges until it is corrupted at the singing bowl, and the level 82 Smithing and Crafting requirements are still needed to avoid paying Conwenna or Reese an extra 1,000 crystal shards to corrupt it on the player's behalf.
+
+Using the shard value of making [[divine super combat potion]]s, the cost of corrupting the bow is {{Coins|({{GEP|Divine super combat potion(4)}}-{{GEP|Super combat potion(4)}})*5000}}. If purchasing crystal seeds to [[Crystal shard#Exchanging_seeds|exchange into shards]], the cost for corrupting the bow is {{Coins|{{Min|{{GEP|Crystal weapon seed}}/10|{{GEP|Crystal tool seed}}/100|{{GEP|Enhanced crystal teleport seed}}/150|{{GEP|Crystal armour seed}}/250|{{GEP|Enhanced crystal weapon seed}}/1500}}*2000}}.
+
+==Products==
+{{Uses material list|Bow of faerdhinen|Bow of faerdhinen (inactive)}}
+
+==Comparison between other ranged weapons==
+When using the [[crystal armour]], the bow provides lower damage per second than a [[twisted bow]] or a [[toxic blowpipe]] depending on the target; these weapons excel against targets with high Magic level and low Defence respectively. However, unlike the twisted bow or toxic blowpipe, the bow of Faerdhinen suffers no significant drawback and provides consistent performance due to its high accuracy and damage per shot, along with moderate attack speed and long range.
+
+{{Ranged weapons comparison}}
+
+==Treasure Trails==
+{{EmoteClueHeader}}
+{{EmoteClue|tier=master|emote=Bow|location=North-west tent in the [[Iorwerth Camp]]|item1=Bow of faerdhinen|cost={{GEP|Enhanced crystal weapon seed}}|variation=crystal bow}}}}
+{{EmoteClueBottom}}
+
+==Used in recommended equipment==
+{{Used in recommended equipment|Bow of faerdhinen}}
+
+==Sound effects==
+{{SFXTableHead}}
+{{SFXLine|file=Equip fun.wav|desc=Wielding}}
+{{SFXLine|file=Crystal bow attack.wav|desc=Attacking}}
+{{SFXTableBottom}}
+
+==Gallery==
+<gallery mode="packed" heights="180" style="text-align:left">
+Bow of Faerdhinen concept art.jpg|Concept art of the Bow of Faerdhinen by [[Mod Jerv]]. These designs were polled in the [[Poll:Equipment Rebalance: Ranged Meta|Equipment Rebalance: Ranged Meta]] poll, with Option 2 winning with 48.4% of the votes.
+</gallery>
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 5 March 2025
+|update = Game Jam: Charges QoL
+|change = 
+* Charging the bow now contributes to the amount of [[crystal shard]]s required to upgrade it to a [[Bow of faerdhinen (c)|corrupted bow of Faerdhinen]].
+* The Bow of faerdhinen supports a bank item option for changing charges.
+}}
+{{Subject changes
+|date = 26 October 2022
+|update = Halloween 2022
+|change = The Agility Skill Guide now shows the correct Ranged level required for a Bow of Faerdhinen.
+}}
+{{Subject changes
+|date = 11 May 2022
+|update = Equipment Rebalance Tier Changes & Poll 76
+|change = The Bow of Faerdhinen now requires level 80 Ranged and 70 Agility to wield instead of level 75 Ranged and 70 Agility.
+}}
+{{Subject changes footer}}
+
+==Trivia==
+*In {{WP|J.R.R. Tolkien}}'s constructed elvish language, {{WP|Sindarin}}, ''Faerdhinen '' means "silent spirit".
+
+{{Ranged weapons}}
+{{Crystal items}}
+{{The Gauntlet}}
+
+[[Category:Items with charges]]

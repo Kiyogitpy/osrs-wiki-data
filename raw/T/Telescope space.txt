@@ -1,0 +1,68 @@
+{{External|rs}}
+{{Infobox Scenery
+|name = Telescope space
+|image = [[File:Telescope space.png|130px]]
+|release = [[31 May]] [[2006]]
+|update = PLAYER-OWNED HOUSES!
+|members = Yes
+|quest = No
+|location = [[Player-owned house]] ([[study]])
+|options = Build
+|examine = You can build a telescope here.
+|map = No
+|id = 15424
+}}
+'''Telescope space''' is a [[hotspot]] in the [[study]] of a [[player-owned house]] that is only visible to the player when in [[building mode]].
+
+Telescopes built in this spot will help the player to find the landing spot and time window of [[Shooting Stars]] within 24, 9 and 2 minute accuracies based on the tier telescope built.
+
+==Creation Menu==
+{| class="wikitable align-left-4" style="text-align:center;"
+|-
+!Key<ref>Press this key on your keyboard while in the Creation Menu to build this item.</ref>
+!{{SCP|Construction}} Level
+!colspan=2|Telescope
+!Materials
+!Experience
+!Cost
+!Accuracy
+|-
+|1
+|44
+|{{plinkt|Oak telescope|pic=Oak telescope icon}}
+|{{plink|Oak plank}} x2<br/>{{plink|Molten glass}}
+|121
+|{{Coins|{{GEP|Oak plank|2}} + {{GEP|Molten glass}}}}
+|24 minutes
+|-
+|2
+|64
+|{{plinkt|Teak telescope|pic=Teak telescope icon}}
+|{{plink|Teak plank}} x2<br/>{{plink|Molten glass}}
+|181
+|{{Coins|{{GEP|Teak plank|2}} + {{GEP|Molten glass}}}}
+|9 minutes
+|-
+|3
+|84
+|{{plinkt|Mahogany telescope|pic=Mahogany telescope icon}}
+|{{plink|Mahogany plank}} x2<br/>{{plink|Molten glass}}
+|281
+|{{Coins|{{GEP|Mahogany plank|2}} + {{GEP|Molten glass}}}}
+|2 minutes
+|}
+{{Reflist}}
+
+==Transcript==
+{{Hastranscript|scenery|Transcript:Telescope}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 12 March 2025
+|update = Permanent Deadman: World 345 Improvements
+|change = Fixed an issue where POH telescopes using the Civitas or Canifis wallkits would incorrectly display a message about the wall instead of showing incoming Shooting Stars. They will now function as intended, allowing stargazers to track Shooting Star landings properly.
+}}
+{{Subject changes footer}}
+
+{{Study}}

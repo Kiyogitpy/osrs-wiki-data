@@ -1,0 +1,108 @@
+{{Mmgtable
+|Activity = Killing [[Kree'arra]]
+|Image = [[File:Fighting Kree'arra.png|300px]]
+|Skill =
+* {{SCP|Ranged|80+}} or {{SCP|Magic|80+}} and {{SCP|Defence}} recommended.
+* {{SCP|Prayer|74+}} for [[Rigour]] if Ranging.
+* {{SCP|Prayer|77+}} for [[Augury]] if using Tumeken's Shadow.
+|Item =
+* '''For recommended equipment and recommended inventory, see this page:'''
+* [[Kree'arra/Strategies#Equipment]]
+|Quest = Partial completion of [[Troll Stronghold]] - must have defeated [[Dad]]
+|Other = [[Eadgar's Ruse]] and {{SCP|Magic|61}} for [[Trollheim Teleport]]
+|Experience1 = Ranged
+|Experience1num = 4*255
+|Experience2 = Hitpoints
+|Experience2num = 1.33*255
+|Experience3 = Slayer
+|Experience3num = 357
+|isperkill = y
+|kph = 27
+|Input1 = Tumeken's shadow
+|Input1num = 30
+|Input1value = {{GEP|Chaos rune|5}}+{{GEP|Soul rune|2}}
+|Input1note = (Charges)
+|Input2 = {{Cheap food}}
+|Input2num = 2
+<!-- Assumes an inv of 3 Bastion potions 7 Saradomin brews 8 Super restores at a rate of 15 kills per trip and 20 kills per hour ... -->
+|Input3 = Saradomin brew(4)
+|Input3num = 7/15
+|Input4 = Super restore(4) 
+|Input4num = 8/15
+<!-- Assumes you will use 5 casts of blood barrage heal to full on each kill ... -->
+|Input5 = Blood Barrage
+|Input5num = 5
+|Input5value = {{GEP|Blood rune|4}} + {{GEP|Death rune|4}} + {{GEP|Soul rune|1}}
+|Output1 = Armadyl helmet
+|Output1num = 1 * (1/381) + 3 * (1/16129)
+|Output2 = Armadyl chestplate
+|Output2num = 1 * (1/381) + 3 * (1/16129)
+|Output3 = Armadyl chainskirt
+|Output3num = 1 * (1/381) + 3 * (1/16129)
+|Output4 = Armadyl hilt
+|Output4num = 1 * (1/508)
+|Output5 = Godsword shard 1
+|Output5num = 1 * (1/762) + 3 * (1/1524)
+|Output6 = Godsword shard 2
+|Output6num = 1 * (1/762) + 3 * (1/1524)
+|Output7 = Godsword shard 3
+|Output7num = 1 * (1/762) + 3 * (1/1524)
+|Output8 = Black d'hide body
+|Output8num = 1 * (8/127)
+|Output9 = Rune crossbow
+|Output9num = 1 * (8/127)
+|Output10 = Mind rune
+|Output10num = ((601+586) / 2) * (8/127)
+|Output11 = Rune arrow
+|Output11num = ((105+100) / 2) * (8/127)
+|Output12 = Runite bolts
+|Output12num = ((25+20) / 2) * (8/127)
+|Output13 = Dragonstone bolts (e)
+|Output13num = ((10+5) / 2) * (8/127)
+|Output14 = Ranging potion(3)
+|Output14num = 3 * (8/127)
+|Output15 = Super defence(3)
+|Output15num = 3 * (8/127)
+|Output16 = Grimy dwarf weed
+|Output16num = ((13+8) / 2) * (8/127)
+|Output17 = Dwarf weed seed
+|Output17num = 2 * (8/127)
+|Output18 = Crystal key
+|Output18num = 1 * (1/127)
+|Output19 = Yew seed
+|Output19num = 1 * (1/127)
+|Output20 = Steel dart
+|Output20num = 3 * ((91+101)/2) * (8/127)
+|Output21 = Steel arrow
+|Output21num = 3 * ((91+101)/2) * (7/127)
+|Output22 = Smoke rune
+|Output22num = 3 * ((10+15)/2) * (8/127)
+|Output23 = Mushroom potato
+|Output23num = 3 * 3 * (8/127)
+|Output24 = Grimy kwuarm
+|Output24num = 3 * (8/127)
+|Output25 = Crushed nest
+|Output25num = 3 * 2 * (8/127)
+|Output26 = Manta ray
+|Output26num = 3 * 2 * (8/127)
+|Output27 = GWD rare drop table
+|Output27num = 10/127
+|Output27value = {{GWDRDTValue}}
+|Output28 = Coins
+|Output28num = (((20000+19500)/2) * (43.7/127)) + (((21000+20500)/2) * (1.25/127)) + 3*(((1000+1100)/2) * (70/127) + ((1000+1100)/2) * (124/16129) + ((1000+1100)/2) * (9/1524))
+|Output28value = 1
+|Location = [[Armadyl's Eyrie]] in [[God Wars Dungeon]]
+|Category = Combat/High
+|Members = Yes
+|Intensity = High
+|Details = [[File:God Wars Dungeon Route Map.png|thumb|right|Getting to the God Wars Dungeon.]]
+'''Note: The listed profit rate of {{#var:kph}} kills per hour assumes the player is using a max magic setup with [[Tumeken's Shadow]]. Players using any other gear combination will experience significantly lower profit due to increased cost of supplies and/or time spent getting Armadyl killcount or Ecumenical keys.'''
+
+[[Kree'arra]] can drop the [[Armadyl hilt]], [[Armadyl helmet]], [[Armadyl chestplate]], and [[Armadyl chainskirt]], and he and his minions can drop [[Godsword shard|parts]] of the [[Godsword]]. Apart from his unique drops, Kree'arra also drops [[Ammunition]], [[Potions]], and ranging equipment. Most of the profit from killing Kree'arra is in his rare drops so you can go a long time before you make profit.
+
+Like the other generals in [[God Wars Dungeon]], he can be reached either by using an [[ecumenical key]] or by killing 40 of [[Armadylean|his followers]]. When starting a trip at Kree'arra, many players prefer using an ecumenical key to skip kill count, as Armadylean kill count is relatively slow. 
+
+After slaying Kree'arra, you can [[Blood Barrage]] his bodyguards to get health back.
+}}
+{{Money making}}
+[[Category:MMG/Combat]]

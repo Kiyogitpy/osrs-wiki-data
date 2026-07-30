@@ -1,0 +1,359 @@
+{{Infobox Custom
+|name = Raft
+|image1 = [[File:Raft.png|250px]]
+|key2 = Released
+|value2 = [[20 March]] [[2025]] ([[Update:Sailing Alpha Live Now!|Update]])
+|key3 = [[Sailing]] level
+|value3 = 1
+|key4 = [[Game square|Size]]
+|value4 = Tiny (1x3)
+|key5 = Core boat parts
+|value5 = {{List|c=1
+|*[[Hull]]
+*[[Helm]]
+*[[Mast and sails]]}}
+|key6 = [[Facility hotspot]]s
+|value6 = 1
+|key7 = Player capacity
+|value7 = 2
+|key8 = [[Crew Management|Crew slots]]
+|value8 = 0
+|key9 = Cost
+|value9 = {{Coins|1000}}
+}}
+A '''raft''' is a tiny [[boat]] that can be purchased from a [[shipwright]] for {{NoCoins|1000|c}}. One is provided to the player as part of the [[Pandemonium]] quest.
+
+Rafts consist of a [[hull|wood base]], [[helm]], and [[mast and sails]], which provide hitpoints, speed, defence, and resistance [[Shipbuilding#Stats|stats]], which can be [[Shipbuilding|upgraded]] with better materials. [[Flags]] and an [[eternal brazier]] can also be built on a raft. Additionally, rafts have one [[facility hotspot]] which can be used to build certain [[facilities]]; however, the selection of buildable facilities is limited, and as such is generally reserved for a [[cargo hold]].
+
+Aside from very early [[Sailing]] training for [[courier tasks]] and [[sea charting]], rafts do not garner much use once players reach level 15 Sailing, at which point a [[skiff]] can be purchased. Additionally, because [[keel]]s and [[crewmates]] are not available on rafts, alongside the limit of a single facility slot, rafts are a poor choice for any other activity at sea.
+
+However, a raft's base is built with unprocessed logs rather than hull parts made from planks, and does not require the use of nails. This makes rafts easier to upgrade, although this is mostly done to speed up travel time for certain sea charting tasks, as some are found in narrower bodies of water that are difficult or impossible to reach with larger boats.
+
+==Core boat parts==
+Core boat parts are built by using the [[boat schematics]] board, which affect the boat's stats and speed. Players with the required materials, but without the required levels, may pay a fee to have them built instead; however, this can only be done for parts using mithril and mahogany.
+
+===Hulls===
+{{main|Hull}}
+[[Hull]]s (referred to as bases for the raft) provide hitpoints, and defence [[Shipbuilding#Stats|stats]] for [[boat combat]]. They also provide the base speed that determines how fast the boat will travel per [[tick]] without trimmed sails.
+
+{|class="wikitable align-left-2" style="text-align:center;"
+|-
+!colspan="2"|Type
+!{{SCP|Sailing|Level}}
+!{{SCP|Construction|Level}}
+!Base speed
+!Materials
+!{{SCP|Construction|XP}}
+!Cost
+!Shipwright fee
+|-
+|{{plinkt|Wooden hull#Raft|txt=Wooden base|pic=Wooden hull and hull parts icon}}
+|1
+|1
+|1.5
+|{{plink|Logs}} x10<br/>{{plink|Rope}} x6<br/>{{plink|Swamp tar}} x10
+|19
+|{{Coins|{{GEP|Logs|10}} + {{GEP|Rope|6}} + {{GEP|Swamp tar|10}}}}
+|{{NA}}
+|-
+|{{plinkt|Oak hull#Raft|txt=Oak base|pic=Oak hull and hull parts icon}}
+|20
+|8
+|1.5
+|{{plink|Oak logs}} x10<br/>{{plink|Rope}} x6<br/>{{plink|Swamp tar}} x10
+|27
+|{{Coins|{{GEP|Oak logs|10}} + {{GEP|Rope|6}} + {{GEP|Swamp tar|10}}}}
+|{{Coins|560}}
+|-
+|{{plinkt|Teak hull#Raft|txt=Teak base|pic=Teak hull and hull parts icon}}
+|31
+|23
+|2
+|{{plink|Teak logs}} x10<br/>{{plink|Rope}} x6<br />{{plink|Swamp tar}} x10<br />{{plink|Lead bar}} x5
+|41
+|{{Coins|{{GEP|Teak logs|10}} + {{GEP|Rope|6}} + {{GEP|Swamp tar|10}} + {{GEP|Lead bar|5}}}}
+|{{Coins|4200}}
+|-
+|{{plinkt|Mahogany hull#Raft|txt=Mahogany base|pic=Mahogany hull and hull parts icon}}
+|48
+|41
+|2
+|{{plink|Mahogany logs}} x10<br/>{{plink|Rope}} x6<br />{{plink|Swamp tar}} x10<br />{{plink|Lead bar}} x5
+|46
+|{{Coins|{{GEP|Mahogany logs|10}} + {{GEP|Rope|6}} + {{GEP|Swamp tar|10}} + {{GEP|Lead bar|5}}}}
+|{{Coins|27000}}
+|-
+|{{plinkt|Camphor hull#Raft|txt=Camphor base|pic=Camphor hull and hull parts icon}}
+|67
+|59
+|2.5
+|{{plink|Camphor logs}} x10<br/>{{plink|Rope}} x6<br />{{plink|Swamp tar}} x10<br />{{plink|Lead bar}} x5
+|70
+|{{Coins|{{GEP|Camphor logs|10}} + {{GEP|Rope|6}} + {{GEP|Swamp tar|10}} + {{GEP|Lead bar|5}}}}
+|{{NA}}
+|-
+|{{plinkt|Ironwood hull#Raft|txt=Ironwood base|pic=Ironwood hull and hull parts icon}}
+|81
+|75
+|2.5
+|{{plink|Ironwood logs}} x10<br/>{{plink|Rope}} x6<br />{{plink|Swamp tar}} x10<br />{{plink|Cupronickel bar}} x5
+|84
+|{{Coins|{{GEP|Ironwood logs|10}} + {{GEP|Rope|6}} + {{GEP|Swamp tar|10}} + {{GEP|Cupronickel bar|5}}}}
+|{{NA}}
+|-
+|{{plinkt|Rosewood hull#Raft|txt=Rosewood base|pic=Rosewood hull and hull parts icon}}
+|93
+|84
+|3
+|{{plink|Rosewood logs}} x10<br/>{{plink|Rope}} x6<br />{{plink|Swamp tar}} x10<br />{{plink|Cupronickel bar}} x5
+|84
+|{{Coins|{{GEP|Rosewood logs|10}} + {{GEP|Rope|6}} + {{GEP|Swamp tar|10}} + {{GEP|Cupronickel bar|5}}}}
+|{{NA}}
+|}
+
+===Helms===
+{{main|Helm}}
+[[Helm]]s provide resistance to [[rapids]] and allows players to use them as speed boosts rather than take boat damage. 
+
+{|class="wikitable align-left-2" style="text-align:center;"
+|-
+!colspan="2"|Type
+!{{SCP|Sailing|Level}}
+!{{SCP|Construction|Level}}
+![[Rapids]] resisted
+!Materials
+!{{SCP|Construction|XP}}
+!Cost
+!Shipwright fee
+|-
+|{{plinkt|Bronze helm#Raft|txt=Bronze|pic=Bronze helm icon}}
+|1
+|1
+|None
+|{{plink|Plank}} x2<br/>{{plink|Bronze bar}} x4
+|76
+|{{Coins|{{GEP|Plank|2}} + {{GEP|Bronze bar|4}}}}
+|{{NA}}
+|-
+|{{plinkt|Iron helm#Raft|txt=Iron|pic=Iron helm icon}}
+|17
+|14
+|[[Gentle rapids|Gentle]]
+|{{plink|Oak plank}} x2<br/>{{plink|Iron bar}} x4
+|160
+|{{Coins|{{GEP|Oak plank|2}} + {{GEP|Iron bar|4}}}}
+|{{Coins|1400}}
+|-
+|{{plinkt|Steel helm#Raft|txt=Steel|pic=Steel helm icon}}
+|38
+|30
+|[[Gentle rapids|Gentle]]
+|{{plink|Teak plank}} x2<br/>{{plink|Steel bar}} x4
+|260
+|{{Coins|{{GEP|Teak plank|2}} + {{GEP|Steel bar|4}}}}
+|{{Coins|8900}}
+|-
+|{{plinkt|Mithril helm#Raft|txt=Mithril|pic=Mithril helm icon}}
+|55
+|47
+|[[Strong rapids|Strong]]
+|{{plink|Mahogany plank}} x2<br/>{{plink|Mithril bar}} x4
+|400
+|{{Coins|{{GEP|Mahogany plank|2}} + {{GEP|Mithril bar|4}}}}
+|{{Coins|50000}}
+|-
+|{{plinkt|Adamant helm#Raft|txt=Adamant|pic=Adamant helm icon}}
+|72
+|59
+|[[Strong rapids|Strong]]
+|{{plink|Camphor plank}} x2<br/>{{plink|Adamantite bar}} x4
+|480
+|{{Coins|{{GEP|Camphor plank|2}} + {{GEP|Adamantite bar|4}}}}
+|{{NA}}
+|-
+|{{plinkt|Rune helm#Raft|txt=Rune|pic=Rune helm icon}}
+|87
+|81
+|[[Powerful rapids|Powerful]]
+|{{plink|Ironwood plank}} x2<br/>{{plink|Runite bar}} x4
+|650
+|{{Coins|{{GEP|Ironwood plank|2}} + {{GEP|Runite bar|4}}}}
+|{{NA}}
+|-
+|{{plinkt|Dragon helm#Raft|txt=Dragon|pic=Dragon helm icon}}
+|96
+|86
+|[[Deadly rapids|Deadly]]
+|{{plink|Rosewood plank}} x2<br/>{{plink|Dragon metal sheet}} x4
+|780
+|{{Coins|{{GEP|Rosewood plank|2}} + {{GEP|Dragon metal sheet|4}}}}
+|{{NA}}
+|}
+
+===Masts and sails===
+{{main|Mast and sails}}
+[[Mast and sails|Masts and sails]] will increase the duration of a speed boost when trimming sails.
+
+{|class="wikitable align-left-2" style="text-align:center;"
+|-
+!colspan="2"|Type
+!{{SCP|Sailing|Level}}
+!{{SCP|Construction|Level}}
+!Boost duration ([[ticks]])
+!Materials
+!{{SCP|Construction|XP}}
+!Cost
+!Shipwright fee
+|-
+|{{plinkt|Wooden mast and linen sails#Raft|txt=Wooden mast and linen sails|pic=Wooden mast and linen sails icon}}
+|1
+|1
+|20
+|{{plink|Logs}} x5<br />{{plink|Bronze nails}} x20<br />{{plink|Bolt of linen}} x5
+|20
+|{{Coins|{{GEP|Logs|5}} + {{GEP|Bronze nails|20}} + {{GEP|Bolt of linen|5}}}}
+|{{NA}}
+|-
+|{{plinkt|Oak mast and linen sails#Raft|txt=Oak mast and linen sails|pic=Oak mast and linen sails icon}}
+|24
+|11
+|22
+|{{plink|Oak logs}} x5<br />{{plink|Iron nails}} x20<br />{{plink|Bolt of linen}} x5
+|28
+|{{Coins|{{GEP|Oak logs|5}} + {{GEP|Iron nails|20}} + {{GEP|Bolt of linen|5}}}}
+|{{Coins|920}}
+|-
+|{{plinkt|Teak mast and canvas sails#Raft|txt=Teak mast and canvas sails|pic=Teak mast and canvas sails icon}}
+|36
+|26
+|24
+|{{plink|Teak logs}} x5<br />{{plink|Steel nails}} x20<br />{{plink|Bolt of canvas}} x5
+|41
+|{{Coins|{{GEP|Teak logs|5}} + {{GEP|Steel nails|20}} + {{GEP|Bolt of canvas|5}}}}
+|{{Coins|5800}}
+|-
+|{{plinkt|Mahogany mast and canvas sails#Raft|txt=Mahogany mast and canvas sails|pic=Mahogany mast and canvas sails icon}}
+|52
+|45
+|26
+|{{plink|Mahogany logs}} x5<br />{{plink|Mithril nails}} x20<br />{{plink|Bolt of canvas}} x5
+|55
+|{{Coins|{{GEP|Mahogany logs|5}} + {{GEP|Mithril nails|20}} + {{GEP|Bolt of canvas|5}}}}
+|{{Coins|41000}}
+|-
+|{{plinkt|Camphor mast and canvas sails#Raft|txt=Camphor mast and canvas sails|pic=Camphor mast and canvas sails icon}}
+|68
+|60
+|30
+|{{plink|Camphor logs}} x5<br />{{plink|Adamantite nails}} x20<br />{{plink|Bolt of canvas}} x5
+|85
+|{{Coins|{{GEP|Camphor logs|5}} + {{GEP|Adamantite nails|20}} + {{GEP|Bolt of canvas|5}}}}
+|{{NA}}
+|-
+|{{plinkt|Ironwood mast and cotton sails#Raft|txt=Ironwood mast and cotton sails|pic=Ironwood mast and cotton sails icon}}
+|83
+|77
+|33
+|{{plink|Ironwood logs}} x5<br />{{plink|Rune nails}} x20<br />{{plink|Bolt of cotton}} x5
+|152
+|{{Coins|{{GEP|Ironwood logs|5}} + {{GEP|Rune nails|20}} + {{GEP|Bolt of cotton|5}}}}
+|{{NA}}
+|-
+|{{plinkt|Rosewood mast and cotton sails#Raft|txt=Rosewood mast and cotton sails|pic=Rosewood mast and cotton sails icon}}
+|94
+|85
+|36
+|{{plink|Rosewood logs}} x5<br />{{plink|Dragon nails}} x20<br />{{plink|Bolt of cotton}} x5
+|175
+|{{Coins|{{GEP|Rosewood logs|5}} + {{GEP|Dragon nails|20}} + {{GEP|Bolt of cotton|5}}}}
+|{{NA}}
+|}
+
+===Flags===
+{{main|Flags}}
+[[Flags]] are cosmetics that shows the player has cleared the Marlin rank of a [[Barracuda Trial]]. They can be added with the required materials, and Sailing and [[Construction]] levels, at the [[boat schematics]] board in the [[Shipyard]].
+
+{|class="wikitable align-left-2" style="text-align:center;"
+!colspan=2|Flag
+!{{SCP|Sailing}} Level
+!{{SCP|Construction}} Level
+!Materials
+!{{SCP|Construction}} Experience
+!Cost
+|-
+|{{plinkt|Storm chaser's flag|pic=Storm chaser's flag icon}}
+|25
+|20
+|{{plink|Oak logs}} x4<br/>{{plink|Rope}}<br/>{{plink|Ralph's fabric roll}}
+|{{SCP|Construction}}34
+|{{Coins|{{GEP|Oak logs|4}} + {{GEP|Rope|1}}}}
+|-
+|{{plinkt|Swamp cruiser's flag|pic=Swamp cruiser's flag icon}}
+|25
+|20
+|{{plink|Oak logs}} x4<br/>{{plink|Rope}}<br/>{{plink|Gurtob's fabric roll}}
+|{{SCP|Construction}}34
+|{{Coins|{{GEP|Oak logs|4}} + {{GEP|Rope|1}}}}
+|-
+|{{plinkt|Crystal glider's flag|pic=Crystal glider's flag icon}}
+|25
+|20
+|{{plink|Oak logs}} x4<br/>{{plink|Rope}}<br/>{{plink|Gwyna's fabric roll}}
+|{{SCP|Construction}}34
+|{{Coins|{{GEP|Oak logs|4}} + {{GEP|Rope|1}}}}
+|}
+
+===Brazier===
+{{main|Eternal brazier}}
+An [[eternal brazier]] enables a boat to safely traverse the [[icy seas]] in the [[Northern Ocean]]. It can be added with the required materials, and Sailing and [[Construction]] levels, at the [[boat schematics]] board in the [[Shipyard]].
+
+{|class="wikitable align-left-2" style="text-align:center;"
+!colspan=2|Brazier
+!{{SCP|Sailing}} Level
+!{{SCP|Construction}} Level
+!Materials
+!{{SCP|Construction}} Experience
+!Cost
+|-
+|{{plinkt|Eternal brazier|pic=Eternal brazier icon}}
+|78
+|72
+|{{plink|Ironwood plank}} x4<br/>{{plink|Rune nails}} x16<br/>{{plink|Runite bar}} x6<br/>{{plink|Cupronickel bar}} x6<br/>{{plink|Te salt}} x250<br/>{{plink|Efh salt}} x250<br/>{{plink|Urt salt}} x250
+|1,373
+|{{Coins|{{GEP|Ironwood plank|4}} + {{GEP|Rune nails|16}} + {{GEP|Runite bar|6}} + {{GEP|Cupronickel bar|6}} + {{GEP|Te salt|250}} + {{GEP|Efh salt|250}} + {{GEP|Urt salt|250}}}}
+|}
+
+== Facilities ==
+{{main|Facilities}}
+Rafts have one [[facility hotspot]] available to build any of the following [[facilities]]:
+
+*[[Cargo hold]]
+*[[Cannon (facility)|Cannon]]
+*[[Salvaging hook]]
+*[[Wind catcher]] or [[gale catcher]]
+*[[Range (facility)|Range]]
+*[[Keg (facility)|Keg]]
+*[[Teleport focus (facility)|Teleport focus]] or [[Greater teleport focus (facility)|greater teleport focus]]
+
+==Sea charting==
+A raft is required for certain sea charting tasks as only they can fit into narrow bodies of water that are otherwise difficult or impossible to reach with larger boats.
+
+{| class="wikitable lighttable align-center-1 align-center-2 align-center-7"
+! style="width: 0px;" | Level
+! style="width: 110px;" | Type
+! Task
+! style="width: 150px;" | Sea
+! style="width: 130px;" | Ocean
+!class="unsortable"|Location
+{{SeaChartRow|Find a [[Sealed crate]] in the [[Lum Lagoon]] and sample the contents.|id=39|level=12|type=Crate|hazard=|sea=Lumbridge Basin|ocean=Bonus charts|location=3277,3135}}
+{{SeaChartRow|Test the currents at the mouth of the [[River Varla]].|id=346|level=22|type=Current|hazard=|sea=Sunset Bay|ocean=Sunset Ocean|location=1422,3046|location2=1387,3148}}
+{{SeaChartRow|Find a [[Sealed crate]] near the [[Lunar Isle]] docks and sample [[Bottle of exile's welcome|the contents]].|id=258|level=12|type=Crate|hazard=|sea=Lunar Bay|ocean=Northern Ocean|location=2142,3874}}
+{{SeaChartRow|Test the currents in the [[River Crannmor]].|id=210|level=22|type=Current|hazard=|sea=Grandroot Bay|ocean=Northern Ocean|location=2369,3507|location2=2404,3591}}
+{{SeaChartRow|Find a [[Sealed crate]] in the waters of the [[Fremennik Isles]] and sample the contents.|id=261|level=12|type=Crate|hazard=|sea=Kannski Tides|ocean=Northern Ocean|location=2359,3878}}
+|}
+
+==Trivia==
+* During the [[March 2025 Sailing Alpha]], rafts were called 'Kandarin rafts'.
+
+{{Shipbuilding}}
+[[Category:Ships]]

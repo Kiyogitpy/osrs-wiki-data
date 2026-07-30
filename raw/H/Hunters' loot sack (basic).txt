@@ -1,0 +1,62 @@
+{{Otheruses|def=no|other sacks|Hunters' loot sack}}
+{{Infobox Item
+|name = Hunters' loot sack (basic)
+|image = [[File:Hunters' loot sack (basic).png]]
+|release = [[20 March]] [[2024]]
+|update = Varlamore: Part One
+|members = Yes
+|quest = No
+|tradeable = No
+|equipable = No
+|stackable = Yes
+|noteable = No
+|options = Open, Destroy
+|destroy = You can receive more by completing Hunters' Rumours.
+|examine = I wonder what might be caught in this.
+|value = 1
+|alchable = No
+|weight = 0.000
+|id = 29242
+}}
+[[File:Hunters' loot sack (basic) detail.png|130px|left]]
+'''Basic hunters' loot sacks''' are a reward for successfully completing novice [[Hunters' Rumours]] assigned by [[Huntmaster Gilman (Novice)|Huntmaster Gilman]]. 
+
+Opening them rolls 5 times on the loot table; however, unlike other [[hunters' loot sacks]], the basic sack does not drop [[enhanced quetzal whistle blueprint]]s, [[huntsman's kit]]s, or pieces of the [[guild hunter outfit]].
+
+==Loot==
+{{DropLogProject|kills=3033806}}
+
+Excluding logs, the average basic hunters' loot sack is worth {{Coins|{{Average drop value|raw=yes|exclude=Logs}}}}
+
+{{DropsTableHead|leagueRegion=Varlamore}}
+{{DropsLineReward|name=Quetzal feed|quantity=1|rolls=5|rarity=1/7}}
+{{DropsLineReward|name=Coins|quantity=750-1250|rolls=5|rarity=1/7}}
+{{DropsLineReward|name=Hunter spear tips|quantity=15-30|rolls=5|rarity=1/7}}
+{{DropsLineReward|name=Blessed bone shards|quantity=100-200|rolls=5|rarity=1/7|gemw=no}}
+{{DropsLineReward|name=Raw kyatt|quantity=2 (noted)|rolls=5|rarity=1/7}}
+{{DropsLineReward|name=Raw pyre fox|quantity=3 (noted)|rolls=5|rarity=1/7}}
+
+{{DropsTableBottom}}
+
+===Logs===
+For each of the 5 loot rolls, there is a 1/7 (14.3%) chance to receive four noted logs.
+
+{{DropsTableHead|leagueRegion=Varlamore}}
+{{DropsLineReward|name=Magic logs|quantity=4 (noted)|rarity=Varies|rolls=5}}
+{{DropsLineReward|name=Yew logs|quantity=4 (noted)|rarity=Varies|rolls=5}}
+{{DropsLineReward|name=Mahogany logs|quantity=4 (noted)|rarity=Varies|rolls=5}}
+{{DropsLineReward|name=Maple logs|quantity=4 (noted)|rarity=Varies|rolls=5}}
+{{DropsLineReward|name=Teak logs|quantity=4 (noted)|rarity=Varies|rolls=5}}
+{{DropsTableBottom}}
+
+A higher [[Woodcutting]] level makes it more likely to receive higher tier logs:
+
+{{Skilling success chart|label=Log chance|cascade=yes|showbefore=no|ylabel=Probability
+|label1=Magic|low1=-60|high1=60|color1=DarkCyan|image1=Magic logs.png|req1=50
+|label2=Yew|low2=-50|high2=90|color2=OliveDrab|image2=Yew logs.png|req2=36
+|label3=Mahogany|low3=-40|high3=130|color3=FireBrick|image3=Mahogany logs.png|req3=24
+|label4=Maple|low4=0|high4=160|color4=DarkGoldenrod|image4=Maple logs.png
+|label5=Teak|low5=999|high5=999|color5=DarkKhaki|image5=Teak logs.png|lives5=999<!--lives5 is necessary due to a bug-->
+}}
+
+{{Hunter Guild}}

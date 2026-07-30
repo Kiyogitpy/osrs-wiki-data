@@ -1,0 +1,166 @@
+{{External|rs}}
+{{otheruses|the Hunter creature|the explosive Ranged weapon|Chinchompa}}
+{{Infobox Monster
+|name = Chinchompa
+|image = [[File:Chinchompa (Hunter).png|280px]]
+|release = [[21 November]] [[2006]]
+|update = HUNTER SKILL!
+|aka = Grey chinchompas{{note|Referred to as such by Guild hunters assigning them as a Rumour.}}, greys, chins, grey chins
+|members = Yes
+|combat = 1
+|size = 
+|examine = It looks fluffy and cute; it's probably deadly.
+|xpbonus = 
+|max hit = 1
+|aggressive = No
+|poisonous = No
+|attack style = [[Crush]]
+|attack speed = 4
+|respawn = 7
+|hitpoints = 1
+|att = 1
+|str = 1
+|def = 1
+|mage = 1
+|range = 1
+|attbns = 0
+|strbns = 0
+|amagic = 0
+|mbns = 0
+|arange = 0
+|rngbns = 0
+|dstab = 0
+|dslash = 0
+|dcrush = 0
+|dmagic = 0
+|dlight = 0
+|dstandard = 0
+|dheavy = 0
+|poisonresistance = 0
+|venomresistance = 0
+|immunecannon = No
+|immunethrall = No
+|id = 2910
+|leagueRegion = Kandarin,Kourend,Misthalin
+}}
+The '''chinchompa''' is a [[Chinchompa (race)|rodent]] that players can capture with the [[Hunter]] skill at level 53 or above and the completion of [[Eagles' Peak]], granting 198.4 Hunter [[experience]]. Chinchompas may be assigned as a [[Hunters' Rumours|hunters' rumour task]] by Guild Hunters [[Huntmaster Gilman (Novice)|Gilman]], [[Guild Hunter Cervus (Adept)|Cervus]], [[Guild Hunter Aco (Expert)|Aco]], or [[Guild Hunter Teco (Expert)|Teco]].
+
+Catching a chinchompa in the [[Kourend Woodland]] is a medium [[Kourend & Kebos Diary]] task.
+
+When caught, [[chinchompa]]s can be used as multi-target stackable [[Ranged weapons]] requiring level 45 [[Ranged]] to wield, which can hit up to 11 targets in a 3x3 area.
+
+==Location==
+{{LocTableHead}}
+{{LocLine
+|Name = Chinchompa
+|location = [[Piscatoris Hunter area]] ({{fairycode|AKQ}})
+|levels = 1
+|members = Yes
+|mapID = 0
+|plane = 0
+|x:2332,y:3626|x:2330,y:3622|x:2341,y:3618|x:2339,y:3615|x:2321,y:3611|x:2316,y:3606|x:2321,y:3599|x:2314,y:3596|x:2339,y:3593|x:2334,y:3591|x:2342,y:3590|x:2360,y:3569|x:2364,y:3565|x:2361,y:3561|x:2315,y:3549|x:2315,y:3545|x:2322,y:3545|x:2350,y:3540|x:2356,y:3540|x:2317,y:3539|x:2354,y:3536|x:2351,y:3534
+|mtype = pin
+|leagueRegion = Kandarin
+}}
+{{LocLine
+|Name = Chinchompa
+|location = [[Kourend Woodland]]
+|levels = 1
+|members = Yes
+|mapID = 0
+|plane = 0
+|x:1483,y:3508|x:1487,y:3506|x:1480,y:3503|x:1487,y:3501
+|mtype = pin
+|leagueRegion = Kourend
+}}
+{{LocLine
+|Name = Chinchompa
+|location = [[Isle of Souls]] ({{fairycode|BJP}})
+|levels = 1
+|members = Yes
+|mapID = 0
+|plane = 0
+|x:2126,y:2952|x:2129,y:2953|x:2128,y:2951|x:2126,y:2949|x:2130,y:2950
+|mtype = pin
+|leagueRegion = Misthalin
+}}
+{{LocTableBottom}}
+
+==Hunter info==
+{{Hunter info
+|name = Chinchompa
+|level = 53
+|xp = 198.4
+|trap = {{plink|Box trap}}
+|retaliation = Yes
+}}
+
+{{DropsTableHead}}
+{{DropsLineSkill|name=Chinchompa|quantity=1|rarity=Always|skill=Hunter}}
+{{DropsLineSkill|name=Chinchompa tuft|quantity=1|rarity=1/50|raritynotes=<ref group=d>Only dropped if on a [[Hunters' Rumours]]</ref><ref group=d>Guaranteed after 100 catches, or 94 while wearing the [[guild hunter outfit]]</ref>|skill=Hunter}}
+{{DropsTableBottom}}
+
+==Hunting technique==
+The hunting technique is the same as for other chinchompas. Players must bring a [[box trap]] for each trap they plan to set up. Players can use the same box trap over and over to catch multiple creatures.
+
+Chinchompas can be attacked, but they will explode upon being killed, harming the player if they are standing right next to it for 2 damage. Accidental misclicks may be avoided by wielding a [[bow]] with no [[arrows]] or adjusting NPC attack options to right-click attack only.
+
+A fast but more click-intensive method of catching chinchompas is the "stand and shoot" method. The player should equip a bow and about 1000+ arrows and find where one chinchompa respawns by killing one and seeing where it reappears. Once the player knows its exact respawn tile, they should surround the tile with their box traps. Then, as the chinchompa appears, it will either enter a trap, or it will dismantle all traps and hop away. If the chinchompa dismantles the traps, the player should immediately kill it with an arrow and set the traps up again as fast as possible. In about three to four seconds, the chinchompa will respawn again, and the player may repeat the process of "standing and shooting" if necessary. This method has been tested to be more experience per hour than the traditional "set-up traps and wait" method.
+
+===Hunting chance===
+The chance of success is approximately 145/255 beginning at level 53, and 268/255 at level 99.{{CiteTwitter|author=Mod Ash|url=https://twitter.com/JagexAsh/status/646649948738617344|date=23 September 2015|archiveurl=https://reldo.runescape.wiki/i/106333|archivedate=26 May 2020|quote=For greys, it's 6/255 at level 1 and 268/255 at level 99; interpolate between those. Red & blacks use -78-228 /255.}} The approximate formula for the chance of a successful catch (P) given hunter level (L) is:
+
+<math>
+P(L) = (\lfloor\frac{262 \times (L-1)}{98}\rfloor + 6) \div 255
+</math>
+
+[[File:Grey Chin Example Setup.png|thumb|width=255x255|Example setup for the south-eastern quadrant of the Piscatoris hunter area]]
+{{Tile markers box|Module:Tile markers/Chinchompa.json}}
+
+{{Skilling success chart|label=Chinchompa catch chance|lowLevel=53
+|label1=Grey|low1=6|high1=268|req1=53|color1=gray|image1=Chinchompa.png
+|label2=Red|low2=-78|high2=228|req2=63|color2=red|image2=Red chinchompa.png
+|label3=Black|low3=-78|high3=228|req3=73|color3=black|image3=Black chinchompa.png
+}}
+
+== Baby Chinchompa Pet ==
+When catching any chinchompa, you have a chance to obtain the [[Baby chinchompa]] skilling pet.
+
+A player's actual chances of receiving it is , where  is the base chance and  is the player's Hunter level.
+
+To find the pet chance for a method at a given level, refer to the [[Calculator:Skill pet chance|skill pet chance calculator]].
+{| class="wikitable"
+!Chinchompa
+!Base chance
+!Chance at 99
+|-
+|[[Chinchompa (Hunter)|Grey]]
+|131,395
+|128,920
+|-
+|[[Red chinchompa (Hunter)|Red]]
+|98,373
+|95,898
+|-
+|[[Black chinchompa (Hunter)|Black]]
+|82,758
+|80,283
+|}
+
+==Dialogue==
+{{Hastranscript|transclude=yes}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 11 January 2023
+|update = Secrets of the North & More!
+|change = Chinchompas now face towards the trap that they are triggering.
+}}
+{{Subject changes footer}}
+
+==References==
+{{Reflist}}
+
+{{Chinchompas}}
+{{Hunter creatures}}

@@ -1,0 +1,98 @@
+{{External|rs=Super defence mix}}
+{{Infobox Item
+|defver = 2
+|version1 = 1 dose
+|version2 = 2 dose
+|bucketname1 = (1)
+|bucketname2 = (2)
+|name1 = Super def. mix(1)
+|name2 = Super def. mix(2)
+|image1 = [[File:Super def. mix(1).png]]
+|image2 = [[File:Super def. mix(2).png]]
+|release = [[3 July]] [[2007]]
+|update = Barbarian Training
+|members = Yes
+|quest = No
+|tradeable = Yes
+|equipable = No
+|stackable = No
+|noteable = Yes
+|options = Drink, Empty, Drop
+|examine1 = One dose of fishy super Defence potion.
+|examine2 = Two doses of fishy super Defence potion.
+|value1 = 132
+|value2 = 198
+|weight1 = 0.045
+|weight2 = 0.075
+|exchange = Yes
+|id1 = 11499
+|id2 = 11497
+}}
+{{Synced switch
+|version1 = [[File:Super def. mix(1) detail.png|left|130px]]
+|version2 = [[File:Super def. mix(2) detail.png|left|130px|class=pageimage]]
+}}
+'''Super def. mix''' is a [[barbarian potion]] that [[boosts]] a player's [[Defence]] level by 5-19 and heals 6 [[Hitpoint]]s. It is made by adding [[caviar]] to a [[super defence(2)]], requiring level 71 [[Herblore]] and giving 50 [[experience]]. This mix can only be created after completing the [[Herblore]] part of [[Barbarian training]] with [[Otto Godblessed]]. 
+
+Drinking a sip of the potion gives the message ''"You drink the lumpy potion"''. If the player drinks all doses or empties the potion, it will become a regular empty [[vial]].
+
+==Effects==
+Defence boost is calculated with: <math>\lfloor DefenceLevel \times \frac{15}{100} \rfloor + 5</math>
+{| class="wikitable" style="text-align:center;"
+!{{SCP|Defence}} Level
+!Boost
+!{{SCP|Defence}} Level
+!Boost
+!{{SCP|Defence}} Level
+!Boost
+|-
+|'''1-6'''||+5||'''34-39'''||+10||'''67-73'''||+15
+|-
+|'''7-13'''||+6||'''40-46'''||+11||'''74-79'''||+16
+|-
+|'''14-19'''||+7||'''47-53'''||+12||'''80-86'''||+17
+|-
+|'''20-26'''||+8||'''54-59'''||+13||'''87-93'''||+18
+|-
+|'''27-33'''||+9||'''60-66'''||+14||'''94-99'''||+19
+|}
+
+==Creation==
+{{Recipe
+|skill1 = Herblore
+|skill1lvl = 71
+|skill1boostable = Yes
+|skill1exp = 50
+|notes = {{SCP|Quest}} Learn [[Barbarian_Training#Barbarian_Herblore| Barbarian Herblore]]
+|members = Yes
+|ticks = 1
+|mat1 = Super defence(2)
+|mat2 = Caviar
+|output1 = Super def. mix(2)
+}}
+
+==Item sources==
+===Super def. mix(1)===
+{{Drop sources|Super def. mix(1)}}
+
+===Super def. mix(2)===
+{{Drop sources|Super def. mix(2)}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 15 April 2016
+|update = Bank Placeholder Feedback Changes
+|change = Half full potions could now be turned into bank placeholders.
+}}
+{{Subject changes
+|date = 26 February 2015
+|update = The Grand Exchange
+|change = The item was renamed from "Sup. def. mix" to "Super def. mix".
+}}
+{{Subject changes footer}}
+
+{{Potions}}
+[[Category:Items storable in the potion storage]]
+[[Category:Temporary skill boost]]
+[[Category:Defence boosting items]]

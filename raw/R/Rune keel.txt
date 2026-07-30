@@ -1,0 +1,96 @@
+{{Infobox Ship Part
+|defver = 2
+|version1 = Skiff
+|version2 = Sloop
+|name = Rune keel
+|image1 = [[File:Rune keel (skiff).png|280px]]
+|image2 = [[File:Rune keel (sloop).png|280px]]
+|icon = [[File:Rune keel icon.png]]
+|type = [[Keel]]
+|release = [[19 November]] [[2025]]
+|update = Sailing is OUT TODAY!
+|members = Yes
+|examine = A durable keel made from rune keel parts.
+|id1 = 59521
+|id2 = 59528
+|itemid1 = 32191
+|itemid2 = 32192
+}}
+A '''rune keel''' is a [[core boat part]] that increases the hitpoints and armour of a [[boat]]. It is built via the [[boat schematics]] board at the [[Shipyard]], requiring level 85 [[Sailing]] and 78 [[Construction]], granting a variable amount of Construction experience depending on the type of boat.
+
+While sharing the same health value as the [[dragon keel]], the rune keel has an armour rating of 800, which is 200 lower than the dragon keel's 1,000. Because every 100 points of armour provide an increase of [[flat armour]] rating of 1, any boat equipped with it has a flat armour rating of 8, subtracting 8 damage from every single incoming hit, and negating any damage hit of 8 or less.
+
+As such, a boat with a rune keel built is fully protected from the following Sailing monsters:
+* All [[Ray#Sailing monsters|rays]]
+* All birds except for [[albatross]]es
+* All [[mammal]]s except for [[orca]]s
+* [[Bull shark]]s and [[hammerhead shark]]s
+
+==Comparison==
+===Required materials===
+{| class="wikitable"
+!colspan=2| Skiff
+!
+!colspan=2| Sloop
+|-
+|{{plinkt|Rune keel parts}} x 10
+!
+|{{plinkt|Large rune keel parts}} x 16
+|-
+|{{plinkt|Cupronickel bar}} x 5
+!
+|{{plinkt|Cupronickel bar}} x 5
+|}
+
+===Keel stats===
+{{Boat Keel Stats}}
+
+==Creation==
+'''Ingredients and requirements are different for each of the three types of boats. Select the type below for accurate information.'''
+{{Switch infobox
+|text1 = Skiff
+|item1 = 
+{{Recipe
+|skill1 = Sailing
+|skill1lvl = 85
+|skill1boostable = Yes
+|skill1exp = 0
+|skill2 = Construction
+|skill2lvl = 78
+|skill2boostable = Yes
+|skill2exp = 1511
+|members = Yes
+|ticks = 5
+|facilities = Boat schematics
+|mat1 = Rune keel parts
+|mat1quantity = 10
+|mat2 = Cupronickel bar
+|mat2quantity = 5
+|output1= Rune keel
+|output1pic = Rune keel icon
+|output1subtxt = Skiff
+}}
+|text2 = Sloop
+|item2 = 
+{{Recipe
+|skill1 = Sailing
+|skill1lvl = 85
+|skill1boostable = Yes
+|skill1exp = 0
+|skill2 = Construction
+|skill2lvl = 78
+|skill2boostable = Yes
+|skill2exp = 2411
+|members = Yes
+|ticks = 5
+|facilities = Boat schematics
+|mat1 = Large rune keel parts
+|mat1quantity = 16
+|mat2 = Cupronickel bar
+|mat2quantity = 5
+|output1= Rune keel
+|output1pic = Rune keel icon
+|output1subtxt = Sloop
+}}}}
+
+{{Shipbuilding}}

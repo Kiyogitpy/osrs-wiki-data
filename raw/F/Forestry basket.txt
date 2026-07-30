@@ -1,0 +1,108 @@
+{{Infobox Item
+|version1 = Closed
+|version2 = Open
+|name1 = Forestry basket
+|name2 = Open forestry basket
+|image1 = [[File:Forestry basket.png]]
+|image2 = [[File:Open forestry basket.png]]
+|release = [[28 June]] [[2023]]
+|update = Forestry: The Way of the Forester - Part One
+|members = Yes
+|quest = No
+|tradeable = No
+|equipable = Yes
+|stackable = No
+|noteable = No
+|options = * Fill -> Forestry kit, Log basket<br />
+* Wear<br />
+* View  -> Forestry kit, Empty basket<br />
+* Configure -> Open/Close, Dismantle<br />
+* Destroy
+|destroy1 = '''Empty:''' You may purchase more gear from the Friendly Forester but the sturdy harness will be lost.<br/>'''Filled:''' The Forestry basket and its contents will be lost. You may obtain another from the Friendly Forester.
+|destroy2 = '''Empty:''' You may purchase more gear from the Friendly Forester but the sturdy harness will be lost.<br/>'''Filled:''' The Open forestry basket and its contents will be lost. You may obtain another from the Friendly Forester.
+|examine = The most efficient woodcutting utility out there.
+|value = 1000
+|weight = 2.267
+|id1 = 28143
+|id2 = 28145
+}}
+{{Synced switch
+|version1 = [[File:Forestry basket detail.png|left|120px]]
+|version2 = [[File:Open forestry basket detail.png|left|120px]]
+}}
+The '''Forestry basket''' is an upgraded variant of the [[Forestry kit]] with the functionality of the [[log basket]] added to it. Creating it requires the [[Forestry kit]], [[log basket]], and the [[sturdy harness]] (the harness requires level 75 Smithing and Woodcutting to create; however, these levels are not required to assemble the Forestry basket).
+
+The Forestry basket automatically stores logs that the player chops or picks up, provided that it is open and that there is space available. Like the Forestry kit, the [[clothes pouch]] can be attached to the Forestry basket.
+
+When the basket is filled, it can be emptied without clicking through multiple menus. Players can right-click the Forestry basket and hover over "View", which reveals an "Empty basket" option. Players using the Menu Entry Swapper plugin in [[Runelite]] can configure "Empty" as the top-level option or Shift Right Click Option, allowing for one-click emptying. 
+
+Players wearing the basket can deposit their logs by using the "Empty containers" button in the Bank UI. Players can also empty the contents of the log basket into the player's [[bank]] by right-clicking on the "Use" option. If the log basket contains no logs, then the 'Use' option will deposit all leaves in the forestry kit into the bank. If the forestry basket contains no logs or leaves, then the 'Use' option will withdraw all leaves from the bank back into the forestry kit. Deposits to the [[Woodcutting Leprechaun]] include logs stored in the Forestry basket. 
+
+Players can revert the Forestry Basket into its separate components by hovering over "Configure" and selecting "Dismantle". The sturdy harness and log basket will be returned.
+
+{{Costume storage|magic wardrobe}}
+
+==Combat stats==
+{{Infobox Bonuses
+|version1 = Closed
+|version2 = Open
+|bucketname1 = Closed
+|bucketname2 = Open
+|astab = 0
+|aslash = 0
+|acrush = 0
+|amagic = 0
+|arange = 0
+|dstab = 0
+|dslash = 0
+|dcrush = 0
+|dmagic = 0
+|drange = 0
+|str = 0
+|rstr = 0
+|mdmg = 0
+|prayer = 0
+|slot = cape
+|image = [[File:Forestry basket equipped male.png|150px]]
+|altimage = [[File:Forestry basket equipped female.png|150px]]
+}}
+
+==Creation==
+{{Recipe
+|members = Yes
+|ticks = 0
+|mat1 = Forestry kit
+|mat1cost = No
+|mat2 = Log basket
+|mat2cost = No
+|mat3 = Sturdy harness
+|output1 = Forestry basket
+|output1cost = No
+}}
+
+==Transcript==
+{{Hastranscript|item}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|change = The 'Empty Containers' button now also empties worn containers (e.g. Forestry basket and Log basket), meaning equipped items can be emptied straight into the bank.
+|date = 4 February 2026
+|update = Deadman: Annihilation Tweaks, Shellbane Gryphon CAs & More!
+}}
+{{Subject changes
+|date = 23 July 2025
+|update = Varlamore: The Final Dawn Out Now
+|change = Players can now hover over the "Fill", "View", and "Configure" options to either fill the basket/kit, view the kit/basket, or open/close and dismantle the Forestry basket, respectively.
+}}
+{{Subject changes
+|date = 25 October 2023
+|update = Forestry: Part Two
+|change = All versions of the [[Forestry kit]], [[Log basket]], and Forestry basket can now be stored in the [[Player-Owned House]].
+}}
+{{Subject changes footer}}
+
+{{Forestry}}
+{{Storage Items}}
+
+[[Category:Items storable in the costume room]]

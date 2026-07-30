@@ -1,0 +1,162 @@
+{{Infobox Ship Part
+|defver = 2
+|version1 = Raft
+|version2 = Skiff
+|version3 = Sloop
+|name = Sails
+|image1 = [[File:Camphor mast and canvas sails (raft).png|x300px]]
+|image2 = [[File:Camphor mast and canvas sails (skiff).png|x300px]]
+|image3 = [[File:Camphor mast and canvas sails (sloop).png|x300px]]
+|icon = [[File:Camphor mast and canvas sails icon.png]]
+|type = [[Mast and sails]]
+|release = [[19 November]] [[2025]]
+|update = Sailing is OUT TODAY!
+|members = Yes
+|examine = Canvas sails with a camphor mast.
+|id1 = 59534
+|id2 = 59541
+|id3 = 59548
+|itemid1 = 32172
+|itemid2 = 32173
+|itemid3 = 32174
+}}
+A '''camphor mast and canvas sails''' are a [[core boat part]] used to control [[boat]] speed. It is built via the [[boat schematics]] board at the [[Shipyard]], requiring level 68 [[Sailing]] and 60 [[Construction]], granting a variable amount of Construction experience depending on the type of boat.
+
+A camphor mast and canvas sails, or better, will negate boat damage from [[Lightning cloud]]s. However, boat speed is still reduced when struck.
+
+==Sailing info==
+{{Sailing info
+|type = Trimming
+|typename = Action
+|level = 68
+|xp = 64
+}}
+
+==Comparison==
+===Required materials===
+{| class="wikitable"
+!colspan=2| Raft
+!
+!colspan=2| Skiff
+!
+!colspan=2| Sloop
+|-
+|{{plinkt|Camphor logs}} x 5
+!
+|{{plinkt|Camphor logs}} x 10
+!
+|{{plinkt|Camphor logs}} x 15
+|-
+|{{plinkt|Adamantite nails}} x 20
+!
+|{{plinkt|Adamantite nails}} x 40
+!
+|{{plinkt|Adamantite nails}} x 60
+|-
+|{{plinkt|Bolt of canvas}} x 5
+!
+|{{plinkt|Bolt of canvas}} x 5
+!
+|{{plinkt|Bolt of canvas}} x 10
+|}
+
+===Mast and sails===
+{{Boat Mast and sails Stats}}
+
+==Creation==
+'''Ingredients and requirements are different for each of the three types of boats. Select the type below for accurate information.'''
+{{Switch infobox
+|text1 = Raft
+|item1 = 
+{{Recipe
+|skill1 = Sailing
+|skill1lvl = 68
+|skill1boostable = Yes
+|skill1exp = 0
+|skill2 = Construction
+|skill2lvl = 60
+|skill2boostable = Yes
+|skill2exp = 85
+|members = Yes
+|ticks = 5
+|facilities = Boat schematics
+|mat1 = Camphor logs
+|mat1quantity = 5
+|mat2 = Adamantite nails
+|mat2quantity = 20
+|mat3 = Bolt of canvas
+|mat3quantity = 5
+|output1= Camphor mast and canvas sails
+|output1pic = Camphor mast and canvas sails icon
+|output1subtxt = Raft
+}}
+|text2 = Skiff
+|item2 = 
+{{Recipe
+|skill1 = Sailing
+|skill1lvl = 68
+|skill1boostable = Yes
+|skill1exp = 0
+|skill2 = Construction
+|skill2lvl = 60
+|skill2boostable = Yes
+|skill2exp = 110
+|members = Yes
+|ticks = 5
+|facilities = Boat schematics
+|mat1 = Camphor logs
+|mat1quantity = 10
+|mat2 = Adamantite nails
+|mat2quantity = 40
+|mat3 = Bolt of canvas
+|mat3quantity = 5
+|output1= Camphor mast and canvas sails
+|output1pic = Camphor mast and canvas sails icon
+|output1subtxt = Skiff
+}}
+|text3 = Sloop
+|item3 = 
+{{Recipe
+|skill1 = Sailing
+|skill1lvl = 68
+|skill1boostable = Yes
+|skill1exp = 0
+|skill2 = Construction
+|skill2lvl = 60
+|skill2boostable = Yes
+|skill2exp = 139
+|members = Yes
+|ticks = 5
+|facilities = Boat schematics
+|mat1 = Camphor logs
+|mat1quantity = 15
+|mat2 = Adamantite nails
+|mat2quantity = 60
+|mat3 = Bolt of canvas
+|mat3quantity = 10
+|output1= Camphor mast and canvas sails
+|output1pic = Camphor mast and canvas sails icon
+|output1subtxt = Sloop
+}}}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|change = Players can once again trim their own sails, regardless of their level requirement.
+|date = 7 January 2026
+|update = QoL Tweaks & Fixes
+|type=Hotfix
+}}
+{{Subject changes
+|change = Players now require a Sailing level to trim sails, which is the same level required as to build the sail.
+|date = 7 January 2026
+|update = QoL Tweaks & Fixes
+}}
+{{Subject changes
+|date = 5 November 2025
+|update = Sailing Technical Pre-Release
+|change = The object was added to the game but unobtainable.
+}}
+{{Subject changes footer}}
+
+{{Shipbuilding}}

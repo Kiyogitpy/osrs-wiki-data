@@ -1,0 +1,48 @@
+{{Infobox Item
+|name = Red crab meat
+|image = [[File:Red crab meat.png]]
+|release = [[19 November]] [[2025]]
+|update = Sailing is OUT TODAY!
+|members = Yes
+|quest = No
+|tradeable = Yes
+|equipable = No
+|stackable = No
+|noteable = Yes
+|options = Eat, Drop
+|examine = This looks tricky to eat.
+|value = 100
+|weight = 0.350
+|exchange = Yes
+|id = 31689
+}}
+[[File:Red crab meat detail.png|130px|left]]
+'''Red crab meat''' is a type of [[food]] that restores 8 [[Hitpoints]] when eaten. It can be obtained by cooking [[raw red crab meat]] on a [[fire]] or [[cooking range]], requiring level 21 [[Cooking]] and granting 85 experience when successful.
+
+When cooking there is a chance to fail, resulting in [[burnt crab meat]]. The [[burn rate]] decreases as the player's Cooking level increases, and it will stop burning entirely at level 56, or 51 if using a cooking range.
+
+==Creation==
+{{Recipe
+|skill1 = Cooking
+|skill1lvl = 21
+|skill1boostable = Yes
+|skill1exp = 85
+|members = Yes
+|ticks = 1
+|ticksnote = Increases to 4 with the use of the Make-X functionality.
+|facilities = Cooking range
+|mat1 = Raw red crab meat
+|output1 = Red crab meat
+}}
+
+===Cooking chance===
+{{DropLogProject|jagex=yes|success=yes}}
+
+{{Skilling success chart|label=Red crab meat cooking chance|showbefore=no
+|label1=Fire|low1=36|high1=426|req1=21|color1=orange|image1=Firemaking icon.png
+|label2=Range|low2=36|high2=466|req2=21|color2=saddlebrown|image2=Cooking range icon.png
+|label3=Hosidius +5%|low3=48|high3=478|req3=21|color3=red|image3=Cooking range icon.png
+|label4=Hosidius +10%|low4=61|high4=491|req4=21|color4=blue|image4=Cooking range icon.png
+}}
+
+{{Crab trapping}}

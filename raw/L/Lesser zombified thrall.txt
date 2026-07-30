@@ -1,0 +1,68 @@
+{{Infobox NPC
+|version1 = Zombie
+|version2 = Imp
+|name = {{Null name}}
+|image1 = [[File:Lesser zombified thrall.png|130px]]
+|image2 = [[File:Thrall imp melee lesser.png|130px]]
+|release1 = [[16 June]] [[2021]]
+|release2 = [[11 June]] [[2026]]
+|update = A Kingdom Divided
+|members = Yes
+|race1 = [[Undead]]
+|race2 = Imp
+|location = N/A
+|examine1 = Dead man walking.
+|examine2 =
+|map = No
+|id1 = 10884
+|id2 = 15707
+|leagueRegion = No
+}}
+'''Lesser zombified thralls''' are undead that have been resurrected via the [[Resurrect Lesser Zombie]] spell. Besides the required runes, summoning lesser thralls requires two [[prayer points]] and having the [[book of the dead]] equipped or in the player's inventory.
+
+Lesser zombified thralls have an [[attack speed]] of 4 (attacking every 2.4 seconds) and attack using [[Melee]] (with a max hit of 1), ignoring any accuracy checks in the process. They will attack the same target that the player is attacking, and cannot be damaged. However, they '''cannot''' attack other players.
+
+Thralls will remain for a set amount of time (<math>0.6 * CurrentMagicLevel</math> seconds), but players can cast resurrection spells again after 10 seconds, albeit the existing thrall will disappear if players do so.
+
+Thralls can be cosmetically changed by consuming the [[impish whistle]], obtainable from the [[Leagues Reward Shop]] or purchasing from another player.
+
+==Combat Achievements==
+The following [[Combat Achievement]] tasks involve thralls.
+
+{| class="wikitable sortable" style=width:600px;
+! style="width:25%;" | Name
+! style="width:55%;" | Description
+! style="width:10%;" | Difficulty
+! style="width:10%;" | Category
+|-
+| [[Sit Back and Relax]]
+| Deal 100 damage to creatures using undead thralls.
+| Medium
+| Mechanical
+|}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 31 January 2024
+|update = Scurrius & DT2 Combat Achievements
+|change = Thralls now have a better pathfinding method, allowing them to move towards a target from further away.
+}}
+{{Subject changes
+|date = 9 March 2023
+|update = Even More Poll 78 Changes
+|change = The Thrall duration bar has been adjusted to be in line with the player’s [[Combat Achievement]] rewards.
+}}
+{{Subject changes
+|date = 24 August 2022
+|update = Tombs of Amascut
+|change = Thralls can no longer be directly interacted with.
+}}
+{{Subject changes
+|date = 13 July 2022
+|update = Emir's Arena: Full Launch
+|change = Thralls now pathfind around obstacles.
+}}
+{{Subject changes footer}}
+
+{{Arceuus spellbook}}

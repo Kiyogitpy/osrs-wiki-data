@@ -1,0 +1,49 @@
+{{Infobox NPC
+|name = Blair
+|image = [[File:Blair.png|120px]]
+|release = [[16 June]] [[2021]]
+|update = A Kingdom Divided
+|members = Yes
+|race = [[Human]]
+|location = [[Shayzien]]
+|shop = [[Blair's Armour]]
+|gender = Male
+|options = Talk-to, Trade
+|examine = He's got armour to sell.
+|map = {{Map|name=Blair|1565,3570|mtype=pin}}
+|id = 11040
+|leagueRegion = Kourend
+}}
+[[File:Blair chathead.png|left]]
+'''Blair''' is the owner of [[Blair's Armour]] in [[Shayzien]], which sells an assortment of melee armour.
+
+==Stock==
+{{StoreTableHead|sellmultiplier=1000|buymultiplier=600|delta=10|bucket=No}}
+{{StoreLine|name=Bronze chainbody|stock=5|restock=100}}
+{{StoreLine|name=Iron chainbody|stock=3|restock=200}}
+{{StoreLine|name=Steel chainbody|stock=3|restock=400}}
+{{StoreLine|name=Bronze platelegs|stock=3|restock=100}}
+{{StoreLine|name=Iron platelegs|stock=2|restock=200}}
+{{StoreLine|name=Steel platelegs|stock=2|restock=400}}
+{{StoreLine|name=Bronze plateskirt|stock=3|restock=100}}
+{{StoreLine|name=Iron plateskirt|stock=2|restock=200}}
+{{StoreLine|name=Steel plateskirt|stock=2|restock=400}}
+{{StoreLine|name=Bronze med helm|stock=5|restock=100}}
+{{StoreLine|name=Iron med helm|stock=3|restock=200}}
+{{StoreLine|name=Steel med helm|stock=3|restock=400}}
+{{StoreTableBottom}}
+
+==Dialogue==
+{{Hastranscript|npc}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 10 January 2024
+|update = Children of the Sun
+|poll = Varlamore Activities & Kourend Changes
+|change = With the removal of the Kourend Favour system, his shop no longer requires Shayzien favour to access.
+}}
+{{Subject changes footer}}
+
+{{Shayzien}}

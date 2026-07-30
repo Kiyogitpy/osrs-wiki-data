@@ -1,0 +1,46 @@
+{{Infobox Scenery
+|name = Scoreboard
+|image = [[File:Scoreboard (Barracuda Trials).png|250x250px]]
+|release = [[19 November]] [[2025]]
+|update = Sailing is OUT TODAY!
+|members = Yes
+|location = [[The Storm Tempor]]
+|options = View
+|examine = See your Barracuda Trial scores here.
+|map = {{Map|3032:2930|mtype=pin|mapID=-1}}
+|id = 58926
+}}
+A '''scoreboard''' can be found next to [[Rum-dashed Ralph]] in [[the Storm Tempor]] displaying [[Barracuda Trial]] statistics for [[the Tempor Tantrum]], such as your current rank, best times for each rank, global completion numbers, and global best times.
+
+==Stats==
+As of [[1 July]] [[2026]], the global statistics are as shown in the table below:
+{| class="wikitable"
+|-
+! Rank !! Total completions !! Best Time (m:s)
+|-
+| Swordfish || {{+=|int|1,026,462|echo=2}} || 1:00.00
+|-
+| Shark || {{+=|int|603,701|echo=2}} || 1:52.20
+|-
+| Marlin || {{+=|int|2,409,722|echo=2}} || 3:02.40
+|-
+! Overall 
+| {{Formatexpr|{{#var:int}}}} || {{NA}}
+|-
+|}
+
+[[File:The Tempor Tantrum scoreboard.png|thumb|none|Reading the scoreboard]]
+
+The following icons are displayed in the top right of the scoreboard depending on the player's currently highest cleared trial:
+<gallery mode="packed">
+Unranked detail.png|Unranked
+Swordfish rank detail.png|Swordfish
+Shark rank detail.png|Shark
+Marlin rank detail.png|Marlin
+</gallery>
+
+==Trivia==
+* As of [[26 March]] [[2025]], shortly before the [[March 2025 Sailing Alpha]] closed, the global completions for Swordfish rank were '''2,524''', Shark completions were '''894''', Marlin completions were '''531''', and total completions were '''11,207'''. Global best times were not tracked during the Sailing alpha, and completion count statistics were only tracked per world. Due to some server restarts, these completion counts are likely lower than the actual amount completed, as the statistics were cleared on restarts.
+
+{{Barracuda Trials}}
+{{Global scoreboard}}

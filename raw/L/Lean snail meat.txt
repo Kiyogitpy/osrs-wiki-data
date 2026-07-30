@@ -1,0 +1,62 @@
+{{External|rs}}
+{{Infobox Item
+|name = Lean snail meat
+|image = [[File:Lean snail meat.png]]
+|release = [[14 October]] [[2004]]
+|update = Morytania Expansion
+|members = Yes
+|quest = No
+|tradeable = Yes
+|equipable = No
+|stackable = No
+|noteable = Yes
+|edible = Yes
+|options = Eat, Drop
+|examine = A succulently slimy slice of sumptuous snail.
+|value = 20
+|weight = 4.000
+|exchange = Yes
+|id = 3371
+}}
+[[File:Lean snail meat detail.png|left|150px]]
+'''Lean snail meat''' is a type of [[food]] that restores 5 to 8 [[Hitpoints]] when eaten. It can be obtained by cooking [[lean snail]]s on a [[fire]] or [[cooking range]], requiring level 17 [[Cooking]] and granting 80 experience when successful. When cooking there is a chance to fail, resulting in a [[burnt snail]]. The [[burn rate]] decreases as the player's Cooking level increases. Lean snail has an unusual burn rate, and has a reduced chance of burning on fires compared to ranges. However lean snail meat is one of a number of foods with a reduced burn rate while using the [[Cooking range (Lumbridge Castle)|Lumbridge Castle range]] with [[Cook's Assistant]] completed, and will burn less than on a fire when using this range. It will stop burning entirely on fires at Cooking level 47 and on ranges at level 50, or 43 when using the Lumbridge range.
+
+==Creation==
+{{Recipe
+|skill1 = Cooking
+|skill1lvl = 17
+|skill1boostable = Yes
+|skill1exp = 80
+|members = Yes
+|ticks = 1
+|ticksnote = Increases to 4 with the use of the Make-X functionality.
+|facilities = Cooking range
+|mat1 = Lean snail
+|output1 = Lean snail meat
+}}
+
+===Cooking chance===
+{{Skilling success chart|label=Lean snail meat cooking chance
+|label1=Fire|low1=93|high1=444|req1=17|color1=orange|image1=Firemaking icon.png
+|label2=Range|low2=85|high2=428|req2=17|color2=saddlebrown|image2=Cooking range icon.png
+|label3=Lumbridge range|low3=95|high3=448|req3=17|color3=green|image3=Lumbridge Teleport.png
+|label4=Hosidius +5%|low4=97|high4=440|req4=17|color4=red|image4=Cooking range icon.png
+|label5=Hosidius +10%|low5=110|high5=453|req5=79|color5=blue|image5=Cooking range icon.png
+}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 5 July 2005
+|update = Magic Carpet Ride
+|change = The item's examine was changed from "''A succulently slimey{{sic}} slice of sumptuous snail.''" to "''A succulently slimy slice of sumptuous snail.''"
+}}
+{{Subject changes
+|daterange = 17 – 24 November 2004
+|change = The item's examine was changed from "''A succulently slimey{{sic}} slice of sumptious{{sic}} snail.''" to "''A succulently slimey{{sic}} slice of sumptuous snail.''"
+}}
+{{Subject changes footer}}
+
+{{Meat}}
+{{Snail}}
+[[Category:Meat]]

@@ -1,0 +1,72 @@
+{{External|rs}}
+{{Infobox Item
+|name = Watermelon slice
+|image = [[File:Watermelon slice.png]]
+|release = [[11 July]] [[2005]]
+|update = Farming
+|members = Yes
+|quest = No
+|tradeable = Yes
+|equipable = No
+|stackable = No
+|noteable = Yes
+|edible = Yes
+|options = Eat, Drop
+|examine = A slice of watermelon.
+|value = 16
+|weight = 0.028
+|exchange = Yes
+|id = 5984
+}}
+[[File:Watermelon slice detail.png|left|130px]]
+A '''watermelon slice''' is a [[food]] item that can be obtained by using a [[knife]] on a [[watermelon]]. This will cut the watermelon into three slices (an unsliced watermelon cannot be eaten). Watermelon slices heal 5% + 1 of the player's maximum hitpoints. When eaten, the message {{Mes|You eat the slice of watermelon.}} will be displayed. 
+
+Composting watermelon slices will result in regular [[compost]] and '''NOT''' [[supercompost]].
+
+Eating a watermelon slice will not yield any watermelon seeds.
+
+== Health restoration ==
+The table below shows how much a watermelon slice and a full watermelon heals for a given [[Hitpoints]] level.
+{| class="wikitable" style="text-align:center;"
+! rowspan="2" |{{SCP|Hitpoints}} Level
+! colspan="2" |Heal per
+! rowspan="2" |GP per HP
+|-
+!Slice
+!Watermelon
+|-
+|≤19
+|1
+|3
+|{{Coins|{{GEP|Watermelon}}/3}}
+|-
+|20–39
+|2
+|6
+|{{Coins|{{GEP|Watermelon}}/6}}
+|-
+|40-59
+|3
+|9
+|{{Coins|{{GEP|Watermelon}}/9}}
+|-
+|60-79
+|4
+|12
+|{{Coins|{{GEP|Watermelon}}/12}}
+|-
+|80-99
+|5
+|15
+|{{Coins|{{GEP|Watermelon}}/15}}
+|}
+
+==Creation==
+{{Recipe
+|members = Yes
+|ticks = 4
+|tools = Knife
+|mat1 = Watermelon
+|output1 = Watermelon slice
+|output1quantity = 3
+}}

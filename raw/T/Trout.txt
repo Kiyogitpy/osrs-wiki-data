@@ -1,0 +1,86 @@
+{{External|rs|rsc}}
+{{Otheruses|cooked trout|the raw version|Raw trout}}
+{{Infobox Item
+|name = Trout
+|image = [[File:Trout.png]]
+|release = [[11 June]] [[2001]]
+|update = New fishing skill and more cooking
+|members = No
+|quest = No
+|tradeable = Yes
+|equipable = No
+|stackable = No
+|noteable = Yes
+|edible = Yes
+|options = Eat, Drop
+|examine = Some nicely cooked trout.
+|value = 10
+|weight = 0.400
+|exchange = Yes
+|id = 333
+}}
+[[File:Trout detail.png|left|100px]]
+'''Trout''' is a type of fish that restores 7 [[Hitpoints]] when eaten. It can be obtained by cooking [[raw trout]] on a [[fire]] or [[cooking range]], requiring level 15 [[Cooking]] and granting 70 [[experience]] when successful. When cooking there is a chance to fail, resulting in a [[Burnt fish (trout)|burnt trout]]. The [[burn rate]] decreases as the player's Cooking level increases. Trout is one of a number of foods with a reduced burn rate while using the [[Cooking range (Lumbridge Castle)|Lumbridge Castle range]] with [[Cook's Assistant]] completed. It will stop burning entirely at Cooking level 49, or 45 when using the Lumbridge range.
+
+Trout is used as an ingredient in [[fish pie]] which requires Cooking level 47 to make. 10 Trout are required during the [[Death Plateau]] quest.
+
+When eaten, the message {{Mes|You eat the trout.}} is displayed.
+
+==Creation==
+{{Recipe
+|skill1 = Cooking
+|skill1lvl = 15
+|skill1boostable = Yes
+|skill1exp = 70
+|members = No
+|ticks = 4
+|facilities = Cooking range
+|mat1 = Raw trout
+|output1 = Trout
+}}
+
+===Cooking chance===
+{{Skilling success chart|label=Trout cooking chance
+|label1=Fire or Range|low1=88|high1=432|req1=15|color1=gray|image1=Trout.png
+|label2=Lumbridge range|low2=98|high2=452|req2=15|color2=green|image2=Lumbridge Teleport.png
+|label3=Hosidius +5%|low3=100|high3=444|req3=15|color3=red|image3=Trout.png
+|label4=Hosidius +10%|low4=113|high4=457|req4=79|color4=blue|image4=Trout.png
+}}
+
+==Treasure Trails==
+*{{CharlieItem|a trout}}
+
+==Products==
+{{Uses material list|Trout}}
+
+==Item sources==
+{{Drop sources|Trout}}
+
+===Shop locations===
+{{Store locations list|Trout}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 20 September 2018
+|update = Deadman Experience Cap Increase and Quality of Life Changes
+|poll =
+|change = The [[value]] was changed from 20 to 10 so that it would appear below more valuable items when on the ground.
+}}
+{{Subject changes footer}}
+
+===Gallery (historical)===
+{|style="text-align: center" cellpadding="15"
+|[[File:Trout detail (beta).png|center|300x150px]]
+|[[File:Trout detail.png|center|300x150px]]
+|-
+|[[File:Trout (beta).png|center]]
+|[[File:Trout.png|center]]
+|-
+|RuneScape 2<br/>Beta
+|March/April 2004 –<br/>present
+|}
+
+{{Fish}}
+{{Pies}}
+[[Category:Food]]

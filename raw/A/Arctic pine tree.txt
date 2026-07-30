@@ -1,0 +1,111 @@
+{{External|rs}}
+{{Infobox Scenery
+|name = Arctic pine tree
+|image = [[File:Arctic pine tree.png|200px]]
+|release = [[6 February]] [[2007]]
+|update = Fremennik Isles
+|members = Yes
+|quest = No
+|location = Varies
+|options = Cut down
+|icon = [[File:Map icon - Tree 1.png]]
+|examine = A hardy evergreen pine.
+|map = No
+|id = 3037
+}}
+'''Arctic pine trees''' are lumber trees that can be found growing on the [[Fremennik]] isle of [[Neitiznot]] and south-west of [[Rellekka]]. They can be cut down at level 54 [[Woodcutting]], granting 40 [[experience]] per [[Arctic pine logs|arctic pine log]] received. Arctic pine logs can be burned with 42 [[Firemaking]], granting 125 experience, but cannot be made into bows using the [[Fletching]] skill.
+
+During and after the [[The Fremennik Isles]] [[quest]], arctic pine logs can be crafted on [[woodcutting stump]]s to make [[Neitiznot shield]]s and [[split log]]s, requiring 56 Woodcutting. Neitiznot shields, which take two logs to make, also require a [[bronze nail]] and [[rope]] to complete and give 34 [[Crafting]] experience. Split logs are used to repair bridges on Neitiznot during The Fremennik Isles and give 5 Woodcutting experience.
+
+Arctic pines are unique among trees in that they have a swaying animation. They move as though in a light breeze, reflecting Neitiznot's peaceful nature.
+
+[[File:Arctic pine animated.webp|thumb|120px|An arctic pine tree swaying in the breeze.]] 
+
+==Tree locations==
+Arctic pine trees are predominantly found on Neitiznot, and there is also a small grove of arctic pines surrounding a grave just south-west of [[Rellekka]]. There are 46 arctic pine trees, 39 of which can be accessed to cut. Arctic pine trees are shown on the [[World Map]] and [[Minimap]] as a bushy tree [[File:Map icon - Tree 1.png]]. Arctic pines are the only trees found on the isle of Neitiznot, so any tree seen on the map on Neitiznot is an arctic pine.
+{{ObjectTableHead}}
+{{ObjectLocLine
+|location = [[Neitiznot]]
+|members = Yes
+|2319,3816|2314,3800|2316,3794|2316,3787|2320,3786|2323,3785|2326,3787|2329,3789|2335,3791|2339,3790|2349,3792|2360,3792|2362,3801|2352,3804|2338,3810|2345,3817|2320,3831|2333,3827|2356,3826|2357,3832|2361,3831|2323,3850|2327,3851|2329,3852|2324,3864|2329,3862|2335,3854|2337,3855|2342,3857|2345,3858|2345,3855|2347,3856|2348,3854|2344,3864|2345,3866|2353,3868|2363,3868
+|mtype = pin
+|leagueRegion = Fremennik
+}}
+{{ObjectLocLine
+|location = South-west of [[Rellekka]]
+|members = Yes
+|2609,3641|2606,3640|2603,3637|2602,3633|2603,3631|2606,3630|2610,3631|2612,3634|2610,3638
+|mtype = pin
+|leagueRegion = Fremennik
+}}
+{{ObjectTableBottom}}
+
+==Woodcutting info==
+{{Woodcutting info
+|name = Arctic pine tree
+|level = 54
+|xp = 40
+|tool = [[Axe]]
+|time = 8.4 seconds
+}}
+
+{{DropsTableHead}}
+{{DropsLineSkill|name=Arctic pine logs|quantity=1|rarity=Common|skill=Woodcutting}}
+{{DropsTableBottom}}
+
+==Mechanics==
+An arctic pine tree will fall after 140 [[ticks]] (84 seconds) of chopping; the depletion timer regenerates if players stop cutting the tree before it is fully chopped. Once felled, it will take 14 ticks (8.4 seconds) to respawn.
+
+A roll to receive a log is done every 4 game [[ticks]] when chopping. The chance to successfully chop is affected by the [[axe]] used and Woodcutting level: better axes and a higher woodcutting level increases the likelihood of successfully receiving a log.
+
+===Cut chance===
+{{Skilling success chart|label=Arctic pine tree cut chance|showbefore=no
+|label1=Bronze|low1=8|high1=25|req1=54|color1=saddlebrown|image1=Bronze axe.png
+|label2=Iron|low2=12|high2=37|req2=54|color2=dimgray|image2=Iron axe.png
+|label3=Steel|low3=16|high3=50|req3=54|color3=lightgray|image3=Steel axe.png
+|label4=Black|low4=18|high4=56|req4=54|color4=black|image4=Black axe.png
+|label5=Mithril|low5=20|high5=62|req5=54|color5=slateblue|image5=Mithril axe.png
+|label6=Adamant|low6=24|high6=75|req6=54|color6=seagreen|image6=Adamant axe.png
+|label7=Rune|low7=28|high7=87|req7=54|color7=steelblue|image7=Rune axe.png
+|label8=Dragon|low8=30|high8=93|req8=61|color8=firebrick|image8=Dragon axe.png
+|label9=Crystal|low9=32|high9=100|req9=71|color9=cyan|image9=Crystal axe.png
+}}
+
+==Additional drops==
+*[[Beaver]] – Arctic pine trees have a chance to drop the beaver Woodcutting pet. At level 54 Woodcutting there is a '''1 in 144,408''' chance to receive the beaver and a '''1 in 143,283''' chance at level 99.
+*[[Bird nest]] – There is '''1 in 256''' chance to drop from arctic pine trees. The bird nest will be dropped on the ground and will despawn after two minutes if not picked up. The bird nest will be given in place of logs.
+*[[Clue nest]] – Arctic pine trees have a chance of dropping any tier of clue nest, based on Woodcutting level, the tree's base chance, and access to the reward tiers of [[Combat Achievements]]. See [[Clue nest#Woodcutting rates|Clue nest § Woodcutting rates]] for a detailed breakdown.
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 5 February 2025
+|update = Royal Titans
+|change = Forestry Event spawn chance has been increased by 20% on all trees.
+}}
+{{Subject changes
+|date = 14 February 2024
+|update = Barbarian Training, Forestry Changes & More
+|change = A small grove of [[arctic pine tree]]s have been added to south-west of [[Rellekka]].
+}}
+{{Subject changes
+|date = 12 July 2023
+|update = Forestry: Part One - Further Changes
+|change = The object was renamed from "Arctic Pine" to "Arctic pine tree".
+}}
+{{Subject changes
+|date = 28 June 2023
+|update = Forestry: The Way of the Forester - Part One
+|poll = Forestry: The Way of the Forester - Gameplay & Rewards
+|change = The depletion rate of arctic pine is no longer 1 in 8 for every log chopped. Rather, it has been replaced with a depletion timer of 84 seconds that begins from the first cut.
+}}
+{{Subject changes
+|date = 8 October 2015
+|update = Smoke Battlestaff Buff
+|change = Corrected the punctuation in the examine info.
+}}
+{{Subject changes footer}}
+
+{{Trees}}
+{{Neitiznot}}
+[[Category:Woodcutting]]

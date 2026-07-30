@@ -1,0 +1,136 @@
+{{External|rs}}
+{{Infobox Item
+|name = Teak plank
+|image = [[File:Teak plank.png]]
+|release = [[31 May]] [[2006]]
+|update = PLAYER-OWNED HOUSES!
+|members = Yes
+|quest = No
+|tradeable = Yes
+|equipable = No
+|stackable = No
+|noteable = Yes
+|options = Drop
+|examine = A plank of fine teak.
+|value = 500
+|weight = 0.800
+|respawn = 100
+|exchange = Yes
+|id = 8780
+}}
+[[File:Teak plank detail.png|left|130px]]
+'''Teak planks''' are a type of [[planks|plank]] used in the [[Construction]] [[skill]] to make moderately high level furniture. Each plank gives 90 [[experience]] when used in a player-owned house, 123.3 experience when used to make mounted mythical capes, an average of 280.35 experience when used in adept [[Mahogany Homes]] contracts (including completion bonus), and 67.5 experience when used to make [[teak repair kit]]s. Teak planks are worth 225 experience when used to fix the broken bridges in the [[Hallowed Sepulchre]], also requiring [[adamantite nails]].
+==Creation==
+===Sawmill===
+<tabber>
+Sawmill=
+{{Recipe
+|members = Yes
+|ticks = 1
+|facilities = Sawmill
+|mat1 = Teak logs
+|mat2 = Coins
+|mat2quantity = 500
+|mat2cost = 1
+|output1 = Teak plank
+|output1subtxt = Sawmill
+}}
+|-|
+Sawmill + Sawmill voucher=
+{{Recipe
+|members = Yes
+|ticks = 1
+|facilities = Sawmill
+|mat1 = Teak logs
+|mat2 = Coins
+|mat3 = Sawmill voucher
+|mat2quantity = 500
+|mat2cost = 1
+|output1 = Teak plank
+|output1quantity = 2
+|output1subtxt = Sawmill + Sawmill voucher
+}}
+</tabber>
+
+===Plank Make===
+<tabber>
+Plank Make=
+{{Recipe
+|skill1 = Magic
+|skill1lvl = 86
+|skill1boostable = Yes
+|skill1exp = 90
+|notes = {{SCP|Quest}} Completion of [[Dream Mentor]]
+|members = Yes
+|ticks = 5
+|ticksnote = Manual casting is 3 ticks, auto-casting is 5 ticks
+|mat1 = Teak logs
+|mat2 = Coins
+|mat2quantity = 350
+|mat2cost = 1
+|mat3 = Nature rune
+|mat4 = Astral rune
+|mat4quantity = 2
+|mat5 = Earth rune
+|mat5quantity = 15
+|output1 = Teak plank
+|output1subtxt = Plank Make
+}}
+|-|
+Plank Make + Sawmill voucher=
+{{Recipe
+|skill1 = Magic
+|skill1lvl = 86
+|skill1boostable = Yes
+|skill1exp = 90
+|notes = {{SCP|Quest}} Completion of [[Dream Mentor]]
+|members = Yes
+|ticks = 5
+|ticksnote = Manual casting is 3 ticks, auto-casting is 6 ticks
+|mat1 = Teak logs
+|mat2 = Coins
+|mat2quantity = 350
+|mat2cost = 1
+|mat3 = Nature rune
+|mat4 = Astral rune
+|mat4quantity = 2
+|mat5 = Earth rune
+|mat5quantity = 15
+|mat6 = Sawmill voucher
+|output1 = Teak plank
+|output1quantity = 2
+|output1subtxt = Plank Make + Sawmill voucher
+}}
+</tabber>
+
+==Money making==
+{{Mmgsection|Making teak planks}}
+
+==Obtaining==
+Teak planks are made by taking [[teak logs]] to one of the [[sawmill|sawmills]] and asking the sawmill operator to convert them into planks at a cost of 500 coins each. Players can send their [[servant]] to the sawmill, but it will still cost 500 coins per plank. 
+
+The [[Plank Make]] spell from the [[Lunar spellbook]] may also be used. This only costs 350 coins per plank, but requires two additional [[Astral rune|astral runes]], one [[nature rune]], and fifteen [[Earth rune|earth runes]] per cast, making it around twice as expensive. This method will grant upwards of 166k experience per hour when cast manually, or 90k per hour if you let the spell continue automatically.
+
+Teak planks can also be dropped in noted form from [[Gangster]]s and [[Gang boss]]es during the [[Intelligence Gathering]] activity in [[Great Kourend]].
+
+A teak plank spawn is located two tiles north of the sawmill operator in [[Prifddinas]], though it can only be obtained using the [[Telekinetic Grab]] spell.
+
+With the addition of the Sailing skill, teak planks can also be salvaged from barracuda shipwrecks.
+
+==In Construction==
+Teak planks can be used for Construction training. Pieces of furniture between level 35 and 65 often require teak planks to be built. If teak planks are used, people usually make flat-packs of [[teak chair]]s and then eventually, [[teak dining table]]s. Each teak plank is worth 90 Construction experience, so the maximum experience per inventory available is 2160 for 6 dining tables. [[Teak garden bench]]es are also a better alternative at higher levels.
+
+It should be noted that constructing the [[Mythical cape (mounted)|Mythical Cape (mounted)]] in the [[Quest Hall]] of a [[player-owned house]] grants an additional 33.3 experience per plank over other teak furniture, bringing the experience per plank up to 123.3. This provides a much cheaper, albeit slightly slower, method of training construction using teak planks.
+
+==Products==
+{{Uses material list|Teak plank}}
+
+==Item sources==
+{{Drop sources|Teak plank}}
+
+===Spawns===
+{{ItemSpawnTableHead}}
+{{ItemSpawnLine|name=Teak plank|location=[[Prifddinas]] - sawmill in Crwys district (only with [[Telekinetic grab]])|members=Yes|2289,3357|leagueRegion=Tirannwn}}
+{{ItemSpawnTableBottom}}
+
+{{Construction items}}

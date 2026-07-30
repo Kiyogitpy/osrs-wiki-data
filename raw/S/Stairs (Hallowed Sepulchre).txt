@@ -1,0 +1,148 @@
+{{Infobox Scenery
+|version1 = Stairs (Middle)
+|version2 = Stairs (End)
+|version3 = Stairs (End, closed)
+|name = Stairs
+|image1 = [[File:Stairs (Middle).png|250x250px]]
+|image2 = [[File:Stairs (End).png|250x250px]]
+|image3 = [[File:Stairs (End, closed).png|250x250px]]
+|release = [[4 June]] [[2020]]
+|update = Darkmeyer
+|members = Yes
+|quest = Sins of the Father
+|location = [[Hallowed Sepulchre]]
+|options1 = Climb-down
+|options2 = Climb-down
+|options3 = None
+|examine1 = A wide flight of stairs. Where do they lead?
+|examine2 = A wide flight of stairs leading to the next floor.
+|examine3 = A wide flight of stairs. They appear to be blocked off.
+|map = No
+|id1 = 38463,38464,38466,38467,38468,38474
+|id2 = 38453
+|id3 = 38454
+}}
+
+'''Stairs''' are obstacles found inside of the [[Hallowed Sepulchre]] in the middle and at the end of floors. They cannot be failed.
+
+==Stairs (Middle)==
+The stairs in the middle of each floor will reward 25 [[Agility]] experience when climbed down.
+
+===Agility info===
+{{Agility info
+|name = Stairs
+|level = 52
+|xp = 25
+|course = [[Hallowed Sepulchre]]
+|type = Obstacle
+}}
+
+==Stairs (End)==
+The stairs at the end of each floor reward experience for completing the floor. The experience and level requirement increase progressively on each floor of the sepulchre. Once the timer runs out, the stairs will be sealed and the player cannot progress to the next level. Next to each staircase there is a [[Magical Obelisk]] that can be used to exit the minigame, which awards the same amount of XP for completing the floor but does not progress to the next floor. If the timer runs out before crossing the gap to get in front of the stairs, a large stone slab door will close over the staircase, blocking access to the next floor.
+
+Whilst there is technically a set of stairs at the end of floor 5, it is inaccessible due to being fenced off and is not usable for the purposes of continuing the minigame. Upon completing floor 5, players must exit using a Magical Obelisk, awarding 5,850 Agility experience.
+
+===Agility info===
+{{Agility info
+|version1 = Level 1
+|version2 = Level 2
+|version3 = Level 3
+|version4 = Level 4
+|name = Stairs
+|level1 = 62
+|level2 = 72
+|level3 = 82
+|level4 = 92
+|xp1 = 500
+|xp2 = 850
+|xp3 = 1425
+|xp4 = 2625
+|course = [[Hallowed Sepulchre]]
+|type = Obstacle
+}}
+
+==Locations==
+{{ObjectTableHead}}
+{{ObjectLocLine
+|name = Stairs (Hallowed Sepulchre)
+|location = [[Hallowed Sepulchre]] Floor 1, Lower level
+|members = Yes
+|mapID = -1
+|plane = 0
+|x:2269,y:5983|x:2274,y:5983
+|mtype = pin
+|leagueRegion = Morytania
+}}
+{{ObjectLocLine
+|name = Stairs (Hallowed Sepulchre)
+|location = [[Hallowed Sepulchre]] Floor 1, Upper level
+|members = Yes
+|mapID = -1
+|plane = 1
+|x:2285,y:5983|x:2259,y:5983
+|mtype = pin
+|leagueRegion = Morytania
+}}
+{{ObjectLocLine
+|name = Stairs (Hallowed Sepulchre)
+|location = [[Hallowed Sepulchre]] Floor 2, Lower level
+|members = Yes
+|mapID = -1
+|plane = 0
+|x:2527,y:5986|x:2525,y:5983|x:2530,y:5983|x:2527,y:5981
+|mtype = pin
+|leagueRegion = Morytania
+}}
+{{ObjectLocLine
+|name = Stairs (Hallowed Sepulchre)
+|location = [[Hallowed Sepulchre]] Floor 2, Upper level
+|members = Yes
+|mapID = -1
+|plane = 1
+|x:2549,y:6008|x:2536,y:5957|x:2511,y:5966
+|mtype = pin
+|leagueRegion = Morytania
+}}
+{{ObjectLocLine
+|name = Stairs (Hallowed Sepulchre)
+|location = [[Hallowed Sepulchre]] Floor 3, Lower level
+|members = Yes
+|mapID = -1
+|plane = 0
+|x:2399,y:5858
+|mtype = pin
+|leagueRegion = Morytania
+}}
+{{ObjectLocLine
+|name = Stairs (Hallowed Sepulchre)
+|location = [[Hallowed Sepulchre]] Floor 4, Lower level
+|members = Yes
+|mapID = -1
+|plane = 0
+|x:2527,y:5855
+|mtype = pin
+|leagueRegion = Morytania
+}}
+{{ObjectLocLine
+|name = Stairs (Hallowed Sepulchre)
+|location = [[Hallowed Sepulchre]] Floor 4, Upper level
+|members = Yes
+|mapID = -1
+|plane = 1
+|x:2531,y:5842
+|mtype = pin
+|leagueRegion = Morytania
+}}
+{{ObjectTableBottom}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 24 June 2020
+|update = Death Changes
+|change = The XP rates for each floor of the Hallowed Sepulchre have been adjusted. The previous XP values were 1500 and 2700 on floors 3 and 4 respectively.
+}}
+{{Subject changes footer}}
+
+{{Hallowed Sepulchre}}
+{{Agility course obstacles}}

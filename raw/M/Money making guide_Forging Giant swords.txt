@@ -1,0 +1,121 @@
+{{Mmgtable
+|Activity = Forging Giant swords
+|Category = Skilling
+|Image = 
+|isperkill = y
+|kph = 16
+|kph name = Swords per hour
+|Skill = {{SCP|Smithing|30}}
+|Quest = [[Sleeping Giants]]
+|Experience1 = Smithing
+|Experience1num = 5910
+|Input1 = {{#vardefine:i1|{{#expr:{{GEP|Iron scimitar}}}}}}
+{{#vardefine:i2|{{#expr:{{GEP|Iron longsword}}}}}}
+{{#vardefine:i3|{{#expr:{{GEP|Iron full helm}}}}}}
+{{#vardefine:i4|{{#expr:{{GEP|Iron sq shield}}}}}}
+{{#vardefine:i5|{{#expr:{{GEP|Iron warhammer}}/2}}}}
+{{#vardefine:i6|{{#expr:{{GEP|Iron battleaxe}}/2}}}}
+{{#vardefine:i7|{{#expr:{{GEP|Iron chainbody}}/2}}}}
+{{#vardefine:i8|{{#expr:{{GEP|Iron kiteshield}}/2}}}}
+{{#vardefine:i9|{{#expr:{{GEP|Iron 2h sword}}/2}}}}
+{{#vardefine:i10|{{#expr:{{GEP|Iron platelegs}}/2}}}}
+{{#vardefine:i11|{{#expr:{{GEP|Iron plateskirt}}/2}}}}
+{{#vardefine:i12|{{#expr:{{GEP|Iron platebody}}/4}}}}
+{{#switch:{{min|{{#var:i1}}|{{#var:i2}}|{{#var:i3}}|{{#var:i4}}|{{#var:i5}}|{{#var:i6}}|{{#var:i7}}|{{#var:i8}}|{{#var:i9}}|{{#var:i10}}|{{#var:i11}}|{{#var:i12}}}}
+|{{#var:i1}} = Iron scimitar
+|{{#var:i2}} = Iron longsword
+|{{#var:i3}} = Iron full helm
+|{{#var:i4}} = Iron sq shield
+|{{#var:i5}} = Iron warhammer
+|{{#var:i6}} = Iron battleaxe
+|{{#var:i7}} = Iron chainbody
+|{{#var:i8}} = Iron kiteshield
+|{{#var:i9}} = Iron 2h sword
+|{{#var:i10}} = Iron platelegs
+|{{#var:i11}} = Iron plateskirt
+|{{#var:i12}} = Iron platebody
+|#default = Logs}}
+|Input1num = {{#vardefine:i1|{{#expr:{{GEP|Iron scimitar}}}}}}
+{{#vardefine:i2|{{#expr:{{GEP|Iron longsword}}}}}}
+{{#vardefine:i3|{{#expr:{{GEP|Iron full helm}}}}}}
+{{#vardefine:i4|{{#expr:{{GEP|Iron sq shield}}}}}}
+{{#vardefine:i5|{{#expr:{{GEP|Iron warhammer}}/2}}}}
+{{#vardefine:i6|{{#expr:{{GEP|Iron battleaxe}}/2}}}}
+{{#vardefine:i7|{{#expr:{{GEP|Iron chainbody}}/2}}}}
+{{#vardefine:i8|{{#expr:{{GEP|Iron kiteshield}}/2}}}}
+{{#vardefine:i9|{{#expr:{{GEP|Iron 2h sword}}/2}}}}
+{{#vardefine:i10|{{#expr:{{GEP|Iron platelegs}}/2}}}}
+{{#vardefine:i11|{{#expr:{{GEP|Iron plateskirt}}/2}}}}
+{{#vardefine:i12|{{#expr:{{GEP|Iron platebody}}/4}}}}
+{{#switch:{{min|{{#var:i1}}|{{#var:i2}}|{{#var:i3}}|{{#var:i4}}|{{#var:i5}}|{{#var:i6}}|{{#var:i7}}|{{#var:i8}}|{{#var:i9}}|{{#var:i10}}|{{#var:i11}}|{{#var:i12}}}}
+|{{#var:i1}}
+|{{#var:i2}}
+|{{#var:i3}}
+|{{#var:i4}} = 14
+|{{#var:i12}} = 3.5
+|#default = 7}}
+|Input2 = {{#vardefine:s1|{{#expr:{{GEP|Steel scimitar}}}}}}
+{{#vardefine:s2|{{#expr:{{GEP|Steel longsword}}}}}}
+{{#vardefine:s3|{{#expr:{{GEP|Steel full helm}}}}}}
+{{#vardefine:s4|{{#expr:{{GEP|Steel sq shield}}}}}}
+{{#vardefine:s5|{{#expr:{{GEP|Steel warhammer}}/2}}}}
+{{#vardefine:s6|{{#expr:{{GEP|Steel battleaxe}}/2}}}}
+{{#vardefine:s7|{{#expr:{{GEP|Steel chainbody}}/2}}}}
+{{#vardefine:s8|{{#expr:{{GEP|Steel kiteshield}}/2}}}}
+{{#vardefine:s9|{{#expr:{{GEP|Steel 2h sword}}/2}}}}
+{{#vardefine:s10|{{#expr:{{GEP|Steel platelegs}}/2}}}}
+{{#vardefine:s11|{{#expr:{{GEP|Steel plateskirt}}/2}}}}
+{{#vardefine:s12|{{#expr:{{GEP|Steel platebody}}/4}}}}
+{{#switch:{{min|{{#var:s1}}|{{#var:s2}}|{{#var:s3}}|{{#var:s4}}|{{#var:s5}}|{{#var:s6}}|{{#var:s7}}|{{#var:s8}}|{{#var:s9}}|{{#var:s10}}|{{#var:s11}}|{{#var:s12}}}}
+|{{#var:s1}} = Steel scimitar
+|{{#var:s2}} = Steel longsword
+|{{#var:s3}} = Steel full helm
+|{{#var:s4}} = Steel sq shield
+|{{#var:s5}} = Steel warhammer
+|{{#var:s6}} = Steel battleaxe
+|{{#var:s7}} = Steel chainbody
+|{{#var:s8}} = Steel kiteshield
+|{{#var:s9}} = Steel 2h sword
+|{{#var:s10}} = Steel platelegs
+|{{#var:s11}} = Steel plateskirt
+|{{#var:s12}} = Steel platebody
+|#default = Logs}}
+|Input2num = {{#vardefine:s1|{{#expr:{{GEP|Steel scimitar}}}}}}
+{{#vardefine:s2|{{#expr:{{GEP|Steel longsword}}}}}}
+{{#vardefine:s3|{{#expr:{{GEP|Steel full helm}}}}}}
+{{#vardefine:s4|{{#expr:{{GEP|Steel sq shield}}}}}}
+{{#vardefine:s5|{{#expr:{{GEP|Steel warhammer}}/2}}}}
+{{#vardefine:s6|{{#expr:{{GEP|Steel battleaxe}}/2}}}}
+{{#vardefine:s7|{{#expr:{{GEP|Steel chainbody}}/2}}}}
+{{#vardefine:s8|{{#expr:{{GEP|Steel kiteshield}}/2}}}}
+{{#vardefine:s9|{{#expr:{{GEP|Steel 2h sword}}/2}}}}
+{{#vardefine:s10|{{#expr:{{GEP|Steel platelegs}}/2}}}}
+{{#vardefine:s11|{{#expr:{{GEP|Steel plateskirt}}/2}}}}
+{{#vardefine:s12|{{#expr:{{GEP|Steel platebody}}/4}}}}
+{{#switch:{{min|{{#var:s1}}|{{#var:s2}}|{{#var:s3}}|{{#var:s4}}|{{#var:s5}}|{{#var:s6}}|{{#var:s7}}|{{#var:s8}}|{{#var:s9}}|{{#var:s10}}|{{#var:s11}}|{{#var:s12}}}}
+|{{#var:i1}}
+|{{#var:i2}}
+|{{#var:i3}}
+|{{#var:i4}} = 14
+|{{#var:i12}} = 3.5
+|#default = 7}}
+|Output1 = Coins
+|Output1num = 11820
+|Output1value = 1
+|Location = [[Giants' Foundry]]
+|Members = Yes
+|Other = [[Giants' Foundry Reward Shop#Moulds|Purchasable moulds]] recommended to increase profits past listed rate
+|SkillCategory = Smithing
+|Intensity = Moderate
+|Details = '''{{Colour|red|Warning:}}''' The guide calculates the optimal items to purchase based on price per bar yielded in the [[Giants' Foundry|Foundry]]. As such, based on current prices on the [[Grand Exchange]], the displayed items can change over time. The items in question may have a buy limit as low as 125 and so it is not possible to play Giants' Foundry for more than an hour or so without running out of these items. Detailed information on alternative inputs is provided in the [[Giants' Foundry/Strategies#Hourly_rates|strategy guide]]. The table listed there assumes top performance, but the relations among options translate to this guide.
+
+In the [[Giants' Foundry]], the player forges giant swords for a [[Hill Giant (Giants' Plateau)|Hill Giant]] named [[Kovac]]. The player supplies a full inventory's worth of metal, and is given a lump sum of gold and [[Foundry Reputation]] for each sword. It is a minigame where due care and attention must be paid to the forging process, but the click-rate is very low; much of the gameplay is merely observation and a little timing. Still, the actual earning rates the player will experience are highly dependent on a multitude of factors: Expenses, player performance, and the commissions are assigned at random, so the reward for each sword will vary.
+
+The crucible where the metal is inserted accepts not only bars, but also smithed items, which are worth one less bar than what is required to smith it. ''For items smithed by the player, this is not recommended due to opportunity cost.'' When purchasing items specifically for the Foundry, however, this can be used to significantly cut expenses. If a platebody is currently being recommended, keep in mind 14 bars' worth of each metal is needed, but each platebody provides 4, and so the player will be 2 short. It is recommended to either add bars or have a small stock of another item to chip in the remainder.
+
+Alloys are always recommended as they further cheapen expenses and improve earning rates. The Iron-Steel alloy has been chosen for this guide as it provides the highest profit per hour consistently. Higher-tiered alloys trade profit rates for experience rates. Detailed information about earning rates for different alloys is once again in the [[Giants' Foundry/Strategies#Hourly_rates|strategy guide]].
+
+While the Iron-Steel alloy only requires [[Smithing]] level 30 to use, better moulds have higher level requirements. As these moulds are being unlocked and used, the profit will increase up to 50% past the listed rate, making even higher-tiered alloys economically viable.
+}}
+
+{{Money making}}

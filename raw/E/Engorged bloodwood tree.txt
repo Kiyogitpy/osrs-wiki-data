@@ -1,0 +1,80 @@
+{{Infobox Scenery
+|name = Engorged bloodwood tree
+|image = [[File:Engorged bloodwood tree.png|230px]]
+|release = [[15 July]] [[2026]]
+|update = The Blood Moon Rises & Bank Tags Tweaks
+|members = Yes
+|quest = No
+|location = [[Vampyrium]]
+|options = Chop
+|examine = It looks bloated.
+|map = {{Map|name=Engorged bloodwood tree|2696,7829|mtype=pin|mapID=-1}}
+|id = 10048
+|leagueRegion = morytania
+}}
+The '''engorged bloodwood tree''' is a variant of the [[bloodwood tree]]s native to [[Vampyrium]], requiring completion of [[The Blood Moon Rises]]. Like the standard bloodwood trees, chopping it requires 77 [[Woodcutting]] and an empty [[bucket]], yielding [[bloodwood sap]] which can be used to upgrade [[arrow]]s into [[seeking arrows]]. 
+
+An [[aranei bucket dealer]] standing near the tree will supply buckets free of charge via their "Take" or "Take-many" [[option]]s.
+
+Compared to the standard [[bloodwood tree]]s, the engorged bloodwood tree requires far less input to chop, but has considerably reduced rates of sap and experience. 
+
+This tree does not spawn [[Forestry events]] nor do you receive the invisible [[Temporary_skill_boost#Woodcutting|Woodcutting boost]] when chopping the tree with other players.
+
+==Tree locations==
+{{ObjectTableHead}}
+{{ObjectLocLine
+|name = Engorged bloodwood tree
+|location = South of the [[Ruined Village]]
+|members = Yes
+|x:2696,y:7829
+|mapID = -1
+|mtype = pin
+|leagueRegion = N/A
+}}
+{{ObjectTableBottom}}
+
+==Woodcutting info==
+{{Woodcutting info
+|name = Engorged bloodwood tree
+|level = 77
+|xp = 165
+|tool = [[Axe]]
+|time = 0 seconds
+}}
+
+{{DropsTableHead}}
+{{DropsLineSkill|name=Bucket of bloodwood sap|quantity=1|rarity=Always|skill=Woodcutting}}
+{{DropsTableBottom}}
+
+===Conditional drops===
+The following table shows items that can be received in addition to the main resource.
+
+{{DropsTableHead}}
+{{DropsLineSkill|name=Letvek in a bucket|quantity=1|rarity=Unknown|skill=Woodcutting|}}
+{{DropsLineSkill|name=Beaver|quantity=1|rarity=1/317358|altrarity=1/316808|altraritydash=yes|skill=Woodcutting|raritynotes=<ref group=d>The drop rate increases with Woodcutting level; see the [[pet calculator]] for more details.</ref>}}
+{{DropsTableBottom}}
+
+==Mechanics==
+Chopping the tree only requires one click, much like a standard tree. This begins the bleeding state. 
+
+While in the bleeding state, a tick timer runs in the background. This timer is reduced for each tick that your character is cutting the tree. Additionally, your character continues to roll for successful chops every 4 ticks. Each successful chop yields 165 Woodcutting XP, and does additional damage to the tree (one time instance that reduces ticks to complete the bleeding state). Due to this mechanic, the exact AFK time of the first phase may vary. Higher tier axes give better success chances for these chops, with a [[crystal axe]] fully bleeding the tree in ~110 seconds on average, and a [[dragon axe]] fully bleeding the tree in ~118 seconds on average. Unlike regular Bloodwood trees, felling axes do not make a difference to woodcutting rates.
+
+After the tree is fully bled (i.e. the red bar is full), the player must interact with the tree again, and then wait 45 seconds to obtain a filled [[bucket of bloodwood sap]]. Occasionally, players may receive a [[letvek in a bucket]]; this must be released before the tree can be chopped again.
+
+Approximately 21.8 buckets of bloodwood sap can be obtained per hour, down from the ~95 of the standard bloodwood trees. Experience rates of ~65-70k XP/hour are possible, down from the ~210k XP/hour of the standard bloodwood trees.
+
+It is advisable for players to bring a [[log basket]] filled with logs, as well as a [[knife]] or [[fletching knife]] to create [[seeking arrow shaft]]s as they go, to reduce the amount of banking required while engaging with this method.
+
+[[Forester's ration]]s are consumed with every XP drop, increasing the XP gained by 10%. This effect stacks with the [[lumberjack outfit]]'s 2.5% bonus XP.
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 22 July 2026
+|update = Summer Sweep-Up Gear & PvM Changes
+|change = To prevent fully hands-off gathering, an extra interaction in the form of releasing a [[letvek in a bucket]] was added.<!--The trees were so AFK that it was more than any tree in the game which made this almost the default tree to chop forever. Think how trees eventually turn to stump form and you have to re click them when they respawn or you need to move to the other side of the redwood. This just didn’t have anything. You could click the same spot for a very long time and foot pedal it basically which isn’t healthy for the game or the players.-->
+}}
+{{Subject changes footer}}
+
+{{Trees}}
+{{Vampyrium}}

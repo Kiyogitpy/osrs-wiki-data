@@ -1,0 +1,84 @@
+{{External|rs}}
+{{Infobox Scenery
+|name = Magic Stall
+|image = [[File:Magic Stall.png|250px]]
+|release = [[6 December]] [[2004]]
+|update = Monkey Madness
+|members = Yes
+|quest = [[Monkey Madness I]]
+|location = [[Ape Atoll]]
+|options = Steal from
+|examine = This table has runes on display.
+|map = {{Map|x=2757|y=2769|mtype=pin|group=pinex}}
+|id = 4877
+|leagueRegion = kandarin
+}}
+The '''Magic Stall''' is a unique thievable [[stall]] located on [[Ape Atoll]], owned by [[Tutab]] as part of [[Tutab's Magical Market]], a [[magic shop]]. A minimum level of 65 [[Thieving]] is required to steal from this stall, and the player must be in human form. A successful attempt will reward 90 Thieving [[experience]] and one [[Air rune|air]], [[Fire rune|fire]], [[Earth rune|earth]], [[Nature rune|nature]], or [[Law rune|law]] rune.
+
+If attempting to steal when in [[Greegree|monkey form]], players will get the message {{Mes|You wouldn’t like to blow your cover by getting caught stealing.}}
+
+Unlike most thievable stalls, the player has a chance to fail when stealing from this stall, receiving the [[game message]] {{Mes|You attempt to steal from the stall but you miss your chance...}}, though it can be tried again immediately. It is possible to steal while in line of sight of the shop owner, and after stealing they will still trade with the player instead of calling for guards.
+
+Neither the [[Monkey Archer|monkey archers]] nor the guard [[Padulah]] have line-of-sight to any of the spaces around the stall, though it is possible for Padulah to be lured into range by other players. Standing on the southern side of the stall avoids this possibility, but places the player in range of poisonous level 38 [[Scorpion#Level 38|scorpions]] and level 37 [[Jungle spider (Ape Atoll)|jungle spiders]].
+
+Upon stealing from the stall, it reverts to a [[bamboo desk]] until it restocks.
+
+==Thieving==
+===Thieving chance===
+{{Skilling success chart|label=Magic Stall thieving chance|showbefore=no
+|label1=Magic Stall|low1=20|high1=180|req1=65|color1=brown|image1=Fire rune.png
+}}
+
+===Thieving info===
+[[File:Magic Stall safespot.png|thumb|There is a "Safe Spot" on Ape Atoll, directly behind the table. However, keep an eye out for scorpions and spiders as they will do poison damage.]]
+{{Thieving info
+|name = Magic stall
+|level = 65
+|xp = 90
+|type = Stall
+|time = 7.2 seconds
+}}
+
+{{DropLogProject|kills=5326|type=stalls}}
+{{DropsTableHead}}
+{{DropsLineSkill|name=Air rune|quantity=1|rarity=6/20|skill=Thieving}}
+{{DropsLineSkill|name=Earth rune|quantity=1|rarity=6/20|skill=Thieving}}
+{{DropsLineSkill|name=Fire rune|quantity=1|rarity=6/20|skill=Thieving}}
+{{DropsLineSkill|name=Law rune|quantity=1|rarity=1/20|skill=Thieving}}
+{{DropsLineSkill|name=Nature rune|quantity=1|rarity=1/20|skill=Thieving}}
+{{DropsTableBottom}}
+===Tertiary===
+{{DropsTableHead}}
+{{DropsLineSkill
+|name=Rocky
+|quantity=1
+|skill=thieving
+|rarity=1/34,865
+|altrarity=1/34,015
+|altraritydash=yes
+|raritynotes=
+{{CiteTwitter
+|author=Mod Kieren
+|url=https://twitter.com/JagexKieren/status/780410304731709440
+|date=26 September 2016
+|archiveurl=https://reldo.runescape.wiki/i/104505
+|archivedate=26 May 2020
+|quote=Okay... first one! Thieving pet rates! Others soon :). Retweet! [https://pbs.twimg.com/media/CtSTBe9XEAABH3h.jpg]
+}}{{Refn|group=d| The drop rate increases with Thieving level; see [[Rocky#Drop_rates|Rocky]] page for more details.}}
+}}
+{{DropsTableBottom}}
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 8 May 2024
+|update = Project Rebalance: Skilling & Poll 81 MTA Changes
+|change = 
+* The respawn timer for the stall has been reduced from 40 to 7.2 seconds.
+* The [[Thieving]] [[experience]] awarded for stealing from the stall has been decreased from 100 to 90.
+* [[Nature rune|Nature]] and [[law rune]]s have been added to the stall's drop table.
+}}
+{{Subject changes footer}}
+==References==
+{{Reflist}}
+{{Ape Atoll}}
+{{Stalls}}

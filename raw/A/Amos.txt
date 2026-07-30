@@ -1,0 +1,31 @@
+{{Infobox NPC
+|name = Amos
+|image = [[File:Amos.png|120px]]
+|release = [[19 November]] [[2025]]
+|update = Sailing is OUT TODAY!
+|members = Yes
+|race = [[Human]]
+|location = [[Port Roberts]]
+|shop = [[Port Roberts Silver Stall]]
+|gender = Male
+|options = Talk-to, Trade
+|examine = Knows how to polish a deal.
+|map = {{Map|x=1867|y=3288|r=2|mtype=square}}
+|id = 14910
+|leagueRegion = No
+}}
+[[File:Amos chathead.png|left]]
+'''Amos''' is a silver trader who runs the [[Port Roberts Silver Stall|silver stall]] in [[Port Roberts]].
+
+==Stock==
+{{StoreTableHead|sellmultiplier=1000|buymultiplier=700|delta=20|bucket=No}}
+{{StoreLine|name=Silver ore|stock=10|restock=100|sell=90}}
+{{StoreLine|name=Silver bar|stock=5|restock=1000}}
+{{StoreLine|name=Unstrung symbol|stock=5|restock=100}}
+{{StoreTableBottom}}
+
+
+==Dialogue==
+{{Hastranscript|npc}}
+
+{{Port Roberts}}

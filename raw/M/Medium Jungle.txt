@@ -1,0 +1,133 @@
+{{External|rs=Medium jungle}}
+{{Infobox Scenery
+|version1 = 4
+|version2 = 3
+|version3 = 2
+|version4 = 1
+|version5 = Empty
+|name = Medium Jungle
+|image1 = [[File:Medium Jungle.png|150px]]
+|image2 = [[File:Medium Jungle (3).png|150px]]
+|image3 = [[File:Medium Jungle (2).png|150px]]
+|image4 = [[File:Medium Jungle (1).png|150px]]
+|image5 = [[File:Medium Jungle (stump).png|150px]]
+|release = [[9 August]] [[2005]]
+|update = Tai Bwo Wannai Clean-Up
+|members = Yes
+|quest = No
+|location = [[Tai Bwo Wannai]]
+|options1 = Hack
+|options2 = Hack
+|options3 = Hack
+|options4 = Hack
+|options5 = None
+|examine1 = This has broad leaves.
+|examine2 = This has broad leaves.
+|examine3 = This has broad leaves.
+|examine4 = This has broad leaves.
+|examine5 = This has been chopped away.
+|map = No
+|id1 = 9015
+|id2 = 9016
+|id3 = 9017
+|id4 = 9018
+|id5 = 9019
+|leagueRegion = karamja
+}}
+'''Medium Jungle''' is one of the three types of jungle found in [[Tai Bwo Wannai]], along with [[Light Jungle|Light]] and [[Dense Jungle]]s.
+
+Before the player can hack the jungle, they must speak to [[Murcaily]] outside the [[hardwood grove]], and be wielding a [[machete]].
+
+==Woodcutting info==
+{{Woodcutting info
+|name = Medium Jungle
+|level = 20
+|xp = 55
+|tool = [[Machete]]
+|time =
+}}
+
+{{DropsTableHead}}
+{{DropsLineSkill|name=Thatch spar med|quantity=1|rarity=Always|skill=Woodcutting}}
+{{DropsTableBottom}}
+
+==Woodcutting==
+
+All types of jungle do not provide a chance at receiving a [[Bird nest|bird's nest]], [[clue nest]], or the [[beaver]] pet.
+
+It is advised to bring [[antipoison]], [[food]], [[restore potion]]s and some decent [[armour]] when cutting jungle as many dangerous things can attack you while cutting. While clearing away the jungle, your character will occasionally make a brief pause as if "taking a breather," indicating that the player has failed to cut the jungle.
+
+===Cutting===
+It can be cut with a [[machete]] at level 20 [[Woodcutting]], giving 55 experience, and yields [[thatch spar med]]s, which can be used to make [[skewer sticks]] or used in the [[Tai Bwo Wannai Cleanup]] minigame to reinforce the village fences. Jungle is cut in four sections, and once all four sections are cut the jungle becomes depleted.
+
+The chance to successfully cut a section of jungle is dependent on a player's Woodcutting level, and the type of machete used. The difficulty in cutting jungle also increases from light to medium and to dense.
+
+A player's Woodcutting level also has the added effect of increasing speed that jungle is cut at. This mechanic is unique to jungle cutting. When first chopping, the player will swing at the jungle for a period of time, dependent on woodcutting level. At Woodcutting level 10, players cut jungle in 16 [[tick]] intervals. Every 10 woodcutting levels (20, 30, 40, so on) the time to cut is decreased by 1 tick, until at 90 Woodcutting players cut at a speed of 8 ticks.
+
+After swinging at the jungle the skilling tick occurs, rolling the chance to success/fail at chopping the jungle section. This roll always happens 4 ticks before the end of the cycle. Following the skilling tick, a 3 tick animation of succeed/fail plays and the cycle restarts if there is more jungle section to cut.
+
+===Cut chance===
+{{Skilling success chart|label=Medium Jungle Cut Chance|showbefore=no
+|label1=Plain Machete|low1=34|high1=85|req1=20|color1=dimgray|image1=Machete.png
+|label2=Opal Machete|low2=39|high2=90|req2=20|color2=lightgray|image2=Opal machete.png
+|label3=Jade Machete|low3=54|high3=105|req3=20|color3=lightgreen|image3=Jade machete.png
+|label4=Red Topaz Machete|low4=70|high4=121|req4=20|color4=firebrick|image4=Red topaz machete.png
+}}
+
+==Events==
+Events can occur while cutting jungle. '''The chance for an event to happen is not dependent on successfully cutting jungle, jungle type, or machete used'''.
+
+Possible events include the [[mosquito swarm]]s, [[jungle spider]]s, [[tribesmen]], [[broodoo victim]]s, [[bush snake]]s, [[gem rock]], and [[gout tuber]]s. The monster events will pop out of the jungle being cut and attack the player. The gem rock and gout tuber will take the place of the jungle, and need to be removed before being able to cut again. 
+
+===Event rate===
+The chance for an event to happen is related to a player's Woodcutting level (but overall effect is low). The chance to have an event is controlled by a formula and script semi-tied to the cutting of the jungle. Each chop attempt (even if failed) increases a counter by 1, up to a max of 7. This is your chance 'out of 101' of getting an event. It starts off at 0/101, and increases to 7/101 as you chop.{{CiteTwitter|author=Mod Ash|url=https://twitter.com/JagexAsh/status/1291114986362806279|date=5 Aug 2020|archiveurl=https://reldo.runescape.wiki/i/109157|archivedate=4 Dec 2020|quote=}}
+
+The counter increases on the skilling tick of the cut cycle. This ticker is not directly responsible for an event occurring, but instead increases the chances when rolling for an event to take place. Event rolls take place after the first tick of the cycle and occur each tick until the skilling tick of each cycle. For example, at 90+ Woodcutting jungle has 8 tick cycles. Tick 1 is a start delay, ticks 2 3 4 are event rolls, 5 is the skill tick, and 6 7 8 are the success/fail animation delay. In this example events can only happen on ticks 2 3 and 4. Lower Woodcutting levels have additional event roll ticks and increase the cycle length.
+
+The state of the event chance counter persists when the player stops hacking away jungle, but is reset if an event is spawned or after logging out of the game.{{CiteTwitter|author=Mod Ash|url=https://twitter.com/JagexAsh/status/1381980511782977536|date=13 April 2021|archiveurl=https://web.archive.org/web/20210413144052/https://twitter.com/JagexAsh/status/1381980511782977536|archivedate=13 April 2021|quote=[for the various hackable jungles in Tai Bwo Wannai, does the increasing chance of event counters reset if one stops chopping the jungle?  (...)] Stopping won't affect it, but logging out would reset it. And yeah, I think the chance is zero immediately after an event.}} The overall average time to receive an event is around 64 ticks with constant jungle interaction and with slight variation between Woodcutting levels. In practice the time will be slower due to interruptions from jungle depletion and events.
+
+===Event types===
+When an event is rolled, a roll is first made to spawn a gout tuber, scaling with the player's Woodcutting level. The odds of receiving a gout tuber event scale from a 1/100 chance at level 10, up to a maximum of 1/33 at level 99.{{CiteDiscord|author=Mod Ash|url=https://discord.com/channels/324132423636090880/431834766325841920/1385165525490991174|date=19 June 2025|quote=1/100 at level 10 WCing (which is what it was before) scaling to 1/33 at level 99. Interpolate between those. Loot modifiers in situations like Leagues can be empowered to modify this.|image=Ash gout tuber Woodcutting scaling.png|archiveurl=https://reldo.runescape.wiki/i/27962759#chat-messages-431834766325841920-1385165525490991174|archivedate=2026-03-07}} If this roll fails, the rest of the event table is subsequently rolled.
+
+{| class="wikitable"
+!Event
+!Chance{{CiteDiscord|author=Mod Ash|url=https://discord.com/channels/324132423636090880/431834766325841920/1385166578697502780|date=19 June 2025
+|quote=Yeah. One of the other events will be chosen if you don't get the gout tuber event: 22/99 spider; 21/99 tribesman; 21/99 snake; 8/99 single mosquito; 7/99 mosquito swarm; 6/99 other mosquito swarm; 5/99 - rock; 4/99 combat broodoo; 3/99 poison broodoo; 2/99 disease broodoo|image=Ash Tai Bwo Wannai Cleanup event table.png|archiveurl=https://reldo.runescape.wiki/i/27962711#chat-messages-431834766325841920-1385166578697502780|archivedate=7 March 2026}}
+|-
+|[[Jungle spider]]
+|22/99
+|-
+|[[Tribesman]]
+|21/99
+|-
+|[[Bush snake]]
+|21/99
+|-
+|[[Large mosquito]]
+|8/99
+|-
+|[[Mosquito swarm]] (level 17)
+|7/99
+|-
+|[[Mosquito swarm]] (level 20)
+|6/99
+|-
+|[[Gem rock]]
+|5/99
+|-
+|[[Broodoo victim]] (food)
+|4/99
+|-
+|[[Broodoo victim]] (poison)
+|3/99
+|-
+|[[Broodoo victim]] (disease)
+|2/99
+|}
+
+==References==
+{{Reflist}}
+
+{{Tai Bwo Wannai Cleanup}}
+{{Trees}}
+[[Category:Woodcutting]]

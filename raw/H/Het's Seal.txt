@@ -1,0 +1,160 @@
+{{Switch infobox
+|text1 = Protected
+|item1 =
+{{Infobox NPC
+|name = Het's Seal (protected)
+|image = [[File:Het's Seal (protected).png|150px]]
+|release = [[24 August]] [[2022]]
+|update = Tombs of Amascut
+|members = Yes
+|location = [[Tombs of Amascut]]
+|options = Destroy
+|examine = It looks to be glimmering slightly.
+|map = {{Map|name=Het's Seal (protected)|3681,5281|mapID=-1|r=2|mtype=square}}
+|id = 11706
+|leagueRegion = Desert
+}}
+|text2 = Weakened
+|item2 = 
+{{Infobox NPC
+|name = Het's Seal (weakened)
+|image = [[File:Het's Seal (weakened).png|150px]]
+|release = [[24 August]] [[2022]]
+|update = Tombs of Amascut
+|members = Yes
+|location = [[Tombs of Amascut]]
+|options = Destroy
+|examine = The cracks are starting to show.
+|map = {{Map|name=Het's Seal (weakened)|3681,5281|mapID=-1|r=2|mtype=square}}
+|id = 11707
+|leagueRegion = Desert
+}}
+|text3 = Broken
+|item3 = 
+{{Infobox Scenery
+|name = Broken seal
+|image = [[File:Broken seal.png|150px]]
+|release = [[24 August]] [[2022]]
+|update = Tombs of Amascut
+|members = Yes
+|quest = No
+|location = [[Tombs of Amascut]]
+|options = None
+|examine = The remains of a once powerful seal.
+|map = {{Map|name=Broken seal|3681,5281|mapID=-1|r=2|mtype=square}}
+|id = 45489,45491
+|leagueRegion = Desert
+}}
+}}
+'''Het's Seal''' is found in the centre of the [[Path of Het]] in the [[Tombs of Amascut]]. Initially protected, the seal must be weakened by redirecting the energy beams from the [[caster statue]] to the [[shielded statue]]. Once weakened, players can destroy the seal with a pickaxe. Doing so will damage the seal (scaled by the pickaxe tier used and player's [[Mining]] level) and grant 35 Mining experience every 3 [[ticks]] (1.8 seconds), until it is destroyed or becomes protected again.
+
+[[File:Path of Het - energy beam.png|thumb|left|300px|Het's Seal weakening after the energy beam is redirected to the shielded statue.]]
+
+Once the energy beam shoots the [[shielded statue]], the seal is removed from the obelisk and players can proceed to mine the obelisk for 15 ticks, or 9 seconds, before the seal is protected once more. It is possible to hit the statue 8 times per cycle by standing 1 tile away from the seal and clicking to mine the seal one tick before the statue fires the beam.
+
+==Dealing damage==
+Damage dealt to the seal scales in 3 stages with the player's [[Mining]] level as well as with the pickaxe used, but is not influenced by the mining speed. The [[Dragon pickaxe]] and [[Crystal pickaxe]] are equivalent. Only visible boosts will affect the damage dealt; invisible boosts like the [[Celestial ring]] will not have any effect.
+
+Players with a [[Mining]] level of 84 or lower will always have a max hit of 12 if using a dragon pickaxe or equivalent which will always guarantee a two-cycle in a solo run if using the 8-hit method. However, players with the same [[Mining]] level while using a Rune pickaxe will only have a max hit of 10, which means very rarely even at 84 mining a player may be forced to three-cycle if they receive too many low-rolls.
+
+Having a [[Mining]] level of at least 85 will increase the max hit to 19 if using a dragon pickaxe, and to 17 if using a rune pickaxe. This means in a solo with the 8-hit technique, it's guaranteed to one cycle with a dragon pickaxe or rune pickaxe.
+
+Having a [[Mining]] level of 99+ will increase the max hit to 21 if using a dragon pickaxe, and can one cycle the room without needing the extra hit from the 8-hit technique, which allows for faster completions.
+
+The following table shows the damage dealt to Het's Seal using different pickaxes at different [[Mining]] levels:
+
+{| class=wikitable style=text-align:center
+!Visible mining level !! {{plinkp|Dragon pickaxe}}<br/>Dragon pickaxe !! {{plinkp|Rune pickaxe}}<br/>Rune pickaxe !! {{plinkp|Adamant pickaxe}}<br/>Bronze - Adamant pickaxe
+|-
+| rowspan=3 | '''99+'''
+|-
+| 19-21
+| 17-19
+| 14-16
+|-
+| rowspan=3 | 17-19
+|- 
+| '''85-98'''
+| 15-17
+| 12-15
+|-
+| rowspan=3 | '''1-84'''
+|-
+| 10-12
+| 8-10
+| 5-7
+|-
+|}
+
+==HP scaling in different team sizes==
+
+Note that raid level or selected invocations have no effect on the [[HP]] of Het's Seal. Its HP scales differently to other NPCs found within the raid. Because of this, larger groups will find that it is a lot easier to 1-cycle Het's Seal than a solo player.
+
+The following table shows the HP of Het's Seal at different team sizes:
+
+{| class=wikitable style=text-align:center
+! Team size !! HP
+|-
+| 1
+| 119
+|-
+| 2
+| 225
+|-
+| 3
+| 321
+|-
+| 4
+| 417
+|-
+| 5
+| 512
+|-
+| 6
+| 608
+|-
+| 7
+| 704
+|-
+| 8
+| 800
+|-
+|}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 20 May 2026
+|update = The Red Reef is Out Today!
+|change = Lowered the Obelisk’s base Hitpoints on the Path of Het in Tombs of Amascut from 122 to 119. This means players with 85+ Mining will no longer occasionally fail to defeat it in a single cycle, even with tick-perfect timing.
+}}
+{{Subject changes
+|date = 25 June 2025
+|update = Summer Sweep Up: Combat
+|change = 
+*Slightly reduced Hitpoints on the Obelisk on the Path of Het.
+*The max hit threshold was reduced from level 100 Mining to 99.
+}}
+{{Subject changes
+|date = 21 September 2022
+|update = Tombs of Amascut Changes & Beta Tweaks
+|change = The max hit threshold on Het's Seal has been reduced from level 102 Mining to level 100.
+}}
+{{Subject changes
+|date = 1 September 2022
+|update = Tombs of Amascut: Balancing & Bugfixes
+|type = 
+|change = The health of Het's Seal has been increased for larger groups.
+}}
+{{Subject changes
+|date = 25 August 2022
+|update = 
+|type = hotfix
+|change = Pickaxe damage on Het's Seal now scales properly with tier.
+}}
+{{Subject changes footer}}
+
+==References==
+{{Reflist}}
+
+{{Tombs of Amascut}}

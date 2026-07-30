@@ -1,0 +1,141 @@
+{{external|rs}}
+{{Infobox Mechanic
+|name = Desert heat
+|image = [[File:Desert heat.gif]]
+|release = [[14 April]] [[2003]]
+|update = Tourist Trap Quest Online!
+|type = [[Area effect]]
+|deadly = Yes
+|protection = [[Waterskins]], [[choc-ice]], [[desert clothing]]
+|map = 
+}}
+{{Otheruses|def=no|the music track|Desert Heat (music track)}}
+'''Desert heat''' is a game mechanic occurring in the [[Kharidian Desert]] south of the [[Shantay Pass]]. For every 24-132 seconds (depending on armour worn) that a player spends in the desert, they will take 1-10 damage. The heat of the desert will also evaporate water from [[Bowl of water|bowls of water]], [[Bucket of water|buckets of water]], [[Jug of water|jugs of water]], and [[Vial of water|vials of water]] on the same timer.  Players are not affected by desert heat while they are within the boundaries of towns or while a dialogue box is open.
+
+The default interval between damage is 90 seconds. Wearing [[armour]] will decrease the interval to a minimum 24 seconds when full armour is worn; equipment without a negative heat resistance include [[Magic armour|magic robes]], [[vambraces]] (unlike [[gloves]]), non-metal [[boots]] ([[Fancy boots|fancy]] and [[fighting boots]] are considered metal) and [[cape]]s.
+
+Players with waterskins in their inventory will drink 1 dose of water from a waterskin whenever the heat would otherwise damage them, until the player runs out of doses of water. As such, players with low [[Hitpoints]] or [[hardcore ironman|hardcore ironmen]] should always bring waterskins with them while entering the desert. Alternatively, it is also possible to reset the interval timer by logging out of the game before it ticks down, allowing one to avoid desert heat entirely if care is taken to log out in time.{{CiteTwitter|author=Mod Ash|url=https://twitter.com/JagexAsh/status/1326272265365884928|date=10 November 2020|archiveurl=https://reldo.runescape.wiki/i/102415|archivedate=23 April 2023|quote=Yes, if it's actually worth the hassle of doing so, when there are things that slow it down considerably.}}
+
+==Protective clothes and gear==
+===Items===
+*[[Waterskin]]s - Waterskins allow a player to survive the desert's heat effect, and can hold up to 4 doses of water. Each time a player drinks, one dose of water is used up. They can be filled to their maximum of 4 doses at a [[water source]] or with the [[Humidify]] [[Lunar spell]] or by using a [[knife]] or [[slash]] weapon on a [[Kharidian cactus]].
+*[[Choc-ice]] - Players who go to Nardah can buy choc-ice from [[Rokuh]]. They heal 7 Hitpoints in addition to counting as a drink of water.
+
+===Clothing===
+Certain equipable items protect against the desert heat by extending the time needed between drinks of water. These include:
+*[[Desert amulet 4]] - Provides 100% protection against desert heat when worn. Reward from completing the [[Elite Desert Diary]].
+*[[Circlet of water]] - Each charge of the circlet counts as a dose of water when the circlet is worn.
+*[[Desert clothing]] - This set can be purchased from [[Shantay]] at [[Shantay Pass]], or from Ali Morrisane in Al Kharid.
+*[[Desert outfit]] - These outfit sets can be purchased from [[Ali Morrisane]] in [[Al Kharid]] during, or after, the [[Rogue Trader]] [[miniquest]]. The outfit differs slightly between body types.
+*[[Desert disguise]] - Obtained during [[The Feud]] quest from [[Ali Morrisane]]. Wearing the disguise will delay the onset of desert heat by 12 seconds.
+*[[Menaphite clothing]] - These sets can be purchased from Ali Morrisane in Al Kharid during, or after, the Rogue Trader miniquest. They come in two colour schemes, purple and red, which have identical bonuses.
+*[[Prospector kit]] - This set can be purchased from [[Prospector Percy]] in the [[Motherlode Mine]] using [[golden nugget]]s obtained randomly from cleaning [[pay-dirt]].
+*[[Robes of elidinis]] - Obtained during the [[Spirits of the Elid]] quest and provides the same level of protection as standard desert clothing.
+
+Note that players do not have to wear an entire set for the additional delay effect to happen. Each piece individually contributes to the delay. The [[graceful outfit]] does not protect against desert heat in any way.
+
+{| class="wikitable sortable" style="text-align:center"
+|+Additional time (in seconds) provided per item
+|-
+! Item set
+! Helm
+! Top
+! Legs
+! Boots
+|-
+|[[Circlet of water]]
+| +12
+|{{NA}}
+|{{NA}}
+|{{NA}}
+|-
+| [[Desert clothing]] 
+| +12
+| +12
+| +12
+| +6
+|-
+| [[Desert outfit]]
+| +12
+| +12 (both<br>types)
+| +12 (both<br>types)
+| {{NA}}
+|-
+|[[Slave robes]]
+|{{NA}}
+| +6
+| +6
+| +3
+|-
+| [[Menaphite clothing]]
+| +12
+| +12
+| +12
+| {{NA}}
+|-
+| [[Prospector kit]]
+| +6
+| +12
+| +12
+| +6
+|-
+|[[Robes of elidinis]]
+|{{NA}}
+| +12
+| +12
+|{{NA}}
+|}
+The maximum time between drinks is 132 seconds (costing 28 charges per hour if using [[Circlet of water]]). 
+
+==Heat inducing gear==
+Overly insulating clothing such as metallic armour or thick gloves will trap the heat of the hot Kharidian sun, and as a result hasten the onset of dehydration. Each piece of armour deducts a fixed length of time from the desert heat interval timer, thereby increasing the frequency of its activation. The amount of seconds deducted by a piece of armour is dependent on the slot it is worn in, as detailed in the table below.{{CiteTwitter|author=Mod Ash|url=https://twitter.com/JagexAsh/status/1272834416520331264|date=16 June 2020|archiveurl=https://reldo.runescape.wiki/i/99181|archivedate=23 April 2023|quote=The base time is 150 ticks (1:30). It's reduced by having armour in these slots:-10 for hat -40 for torso -10 for hands -30 for legs -10 for shield -10 for boots (...).}} The shortest onset of desert heat can be attained by equipping a piece of armour in all six of the relevant slots, which will incur a penalty of 66 seconds deducted from the 90 seconds base timer – leading to a sip of water being required every 24 seconds.
+
+{| class="mw wikitable align-center-1 align-right-2 align-left-4"
+|-
+! style="width:50%;" |Slot
+! style="width:50%;" |Timer
+|-
+|{{plinkp|Worn Equipment#Head slot|pic=Head slot}}
+|{{no|- 6}}{{^|10 ticks}}
+|-
+|{{plinkp|Worn Equipment#Body slot|pic=Body slot}}
+|{{no|- 24}}{{^|40 ticks}}
+|-
+|{{plinkp|Worn Equipment#Legs slot|pic=Legs slot}}
+|{{no|- 18}}{{^|30 ticks}}
+|-
+|{{plinkp|Worn Equipment#Boots slot|pic=Boots slot}}
+|{{no|- 6}}{{^|10 ticks}}
+|-
+|{{plinkp|Worn Equipment#Shield slot|pic=Shield slot}}
+|{{no|- 6}}{{^|10 ticks}}
+|-
+|{{plinkp|Worn Equipment#Hands slot|pic=Hands slot}}
+|{{no|- 6}}{{^|10 ticks}}
+|}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 22 March 2023
+|update = Quest Speedrunning's Final Batch
+|change = Several items' heat protection properties were increased in line with other items.
+}}
+{{Subject changes
+|date = 5 March 2015
+|update = Achievement Diaries
+|poll = Old School Achievement Diary Rewards Poll
+|change = Desert heat can now be nullified by wearing the [[Desert amulet 4]].
+}}
+{{Subject changes footer}}
+
+==Trivia==
+* According to the ''Old School RuneScape'' Wiki's crowdsourcing data, the Sophanem carpet arrival spot is the single tile on which the most instances of desert heat damage has been taken by players, due to the timer still decrementing as players fly, and then being triggered only upon arrival. The second spot in terms of damage taken is directly in front of the [[Jaltevas Pyramid]] in the [[Necropolis]].
+
+==References==
+{{Reflist}}
+
+{{Area effects}}
+{{Desert heat gear}}
+[[Category:Kharidian Desert]]
+[[Category:Mechanics]]

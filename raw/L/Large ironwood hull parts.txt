@@ -1,0 +1,56 @@
+{{Infobox Item
+|name = Large ironwood hull parts
+|image = [[File:Large ironwood hull parts.png]]
+|release = [[19 November]] [[2025]]
+|update = Sailing is OUT TODAY!
+|members = Yes
+|quest = No
+|tradeable = Yes
+|equipable = No
+|stackable = No
+|noteable = Yes
+|options = Drop
+|examine = Parts for creating an ironwood hull for a boat.
+|value = 62500
+|weight = 4.000
+|exchange = Yes
+|id = 32077
+}}
+[[File:Large ironwood hull parts detail.png|140px|left]]
+'''Large ironwood hull parts''' are an item used to build an [[ironwood hull]] on a [[sloop]], made with 5 [[ironwood hull parts]] at a [[shipwrights' workbench]].
+
+As sloop hulls require 16 large hull parts, a total of 400 [[ironwood plank]]s are required overall.
+
+==Creation==
+{{Recipe
+|skill1 = Construction
+|skill1lvl = 75
+|skill1boostable = Yes
+|skill1exp = 2.5
+|members = Yes
+|ticks = 5
+|tools = Saw, Hammer
+|facilities = Shipwrights' Workbench
+|mat1 = Ironwood hull parts
+|mat1quantity = 5
+|output1 = Large ironwood hull parts
+}}
+
+==Products==
+{{Uses material list|Large ironwood hull parts}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 22 July 2026
+|update = Summer Sweep-Up Gear & PvM Changes
+|change = The [[Construction]] level required to build large ironwood hull parts has been decreased from 77 to 75, to match the level for building an [[ironwood hull]].
+}}
+{{Subject changes
+|change = Halved the amount of Construction experience gained from shipwrights' workbenches.
+|date = 19 November 2025
+|update = Sailing - Known Issues & Fixes
+|type = Hotfix
+}}
+{{Subject changes footer}}
+{{Shipbuilding}}

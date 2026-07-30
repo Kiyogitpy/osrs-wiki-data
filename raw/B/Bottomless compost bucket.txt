@@ -1,0 +1,93 @@
+{{Redirect|Bottomless|the other bottomless bucket|bottomless milk bucket}}
+{{Infobox Item
+|version1 = Empty
+|version2 = Filled
+|name = Bottomless compost bucket
+|image1 = [[File:Bottomless compost bucket.png]]
+|image2 = [[File:Bottomless compost bucket (full).png]]
+|release = [[10 January]] [[2019]]
+|update = The Kebos Lowlands
+|members = Yes
+|quest = No
+|tradeable1 = Yes
+|tradeable2 = No
+|equipable = No
+|stackable = No
+|noteable1 = Yes
+|noteable2 = No
+|options1 = Fill, Check, Drop
+|options2 = Fill, Check, Empty
+|examine1 = It's a bucket that can hold a lot of compost at once.
+|examine2 = It's a bucket that can hold a lot of compost at once. It has some compost inside!
+|value = 45000
+|weight1 = 1.000
+|weight2 = 3.000
+|exchange1 = Yes
+|exchange2 = No
+|id1 = 22994
+|id2 = 22997
+|leagueRegion = Kourend
+}}
+{{Synced switch
+|version1 = [[File:Bottomless compost bucket detail.png|left|130px]]
+|version2 = [[File:Bottomless compost bucket (full) detail.png|left|130px]]
+}}
+A '''bottomless compost bucket''' is a drop from the [[Hespori]], which can be filled with [[compost]], [[supercompost]], or [[ultracompost]]. [[Tool Leprechaun]]s will store one of them in its own slot.
+
+Despite being called a bottomless compost bucket, it can only hold a maximum of 10,000 uses of a single type of compost. With each bucket of compost added, it gains two charges, effectively doubling the use of a single bucket of compost. It can be filled with up to 5,000 buckets at a time. It can be filled from a [[compost bin]] or from other [[Bank note|noted]] or unnoted buckets of compost. If buckets of compost are used to fill the bottomless compost bucket, [[empty bucket]]s are returned to the player in the same noted/unnoted form. Compost in the bottomless bucket can '''only''' be used to fertilise farming patches and '''cannot''' be put back into empty buckets, only discarded.
+
+The doubling effect means that if used exclusively for ultracompost, the bottomless compost bucket will pay for itself after fertilising '''{{formatnum:{{#expr:ceil({{GEP|Bottomless compost bucket}}/{{GEP|Ultracompost}}*2)}}}}''' farming patches.
+
+The bottomless compost bucket is tradeable only when empty, which can be done via the ''right-click'' option to empty the bucket.
+
+==Recharge cost==
+{| class="wikitable"
+!Input
+!GE Price
+!Cost Per Charge
+!Cost to Fill
+|-
+|{{Plink|Compost}}
+|{{Coins|{{GEP|Compost}}}}
+|{{Coins|{{GEP|Compost}} / 2}}
+|{{Coins|{{GEP|Compost|5000}}}}
+|-
+|{{Plink|Supercompost}}
+|{{Coins|{{GEP|Supercompost}}}}
+|{{Coins|{{GEP|Supercompost}} / 2}}
+|{{Coins|{{GEP|Supercompost|5000}}}}
+|-
+|{{Plink|Ultracompost}}
+|{{Coins|{{GEP|Ultracompost}}}}
+|{{Coins|{{GEP|Ultracompost}} / 2}}
+|{{Coins|{{GEP|Ultracompost|5000}}}}
+|}
+
+==Item sources==
+{{Drop sources|Bottomless compost bucket}}
+
+==Transcript==
+{{Hastranscript|Item}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 27 August 2025
+|update = Summer Sweep Up Slayer & More
+|change = The 'Fill' and 'Check' options on a filled bottomless compost bucket have been separated.
+}}
+{{Subject changes
+|date = 14 January 2019
+|update = Konar Loot Table Balancing
+|type = hotfix
+|change = Filling a Bottomless compost bucket from a Compost bin will now correctly give two charges.{{CiteTwitter|author=Old School RuneScape|url=https://twitter.com/OldSchoolRS/status/1084842496868474880|date=14 January 2019|archiveurl=https://reldo.runescape.wiki/i/96503|archivedate=06 September 2021|quote=12. Filling a Bottomless compost bucket from a Compost bin will now correctly give two charges. 5/5}}
+}}
+{{Subject changes footer}}
+
+==References==
+{{Reflist}}
+
+{{Farming tools}}
+{{Buckets}}
+[[Category:Collection log items]]
+[[Category:Items with charges]]

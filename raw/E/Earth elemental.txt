@@ -1,0 +1,168 @@
+{{External|rs}}
+{{Infobox Monster
+|version1 = Normal
+|version2 = Ore
+|name = Earth elemental
+|image1 = [[File:Earth elemental.png|220px]]
+|image2 = [[File:Earth elemental (ore).png|180px]]
+|release1 = [[2 June]] [[2004]]
+|release2 = [[2 October]] [[2006]]
+|update1 = Elemental Workshop Quest
+|update2 = Elemental Workshop II
+|members = Yes
+|combat = 35
+|size = 1
+|examine = An earth elemental.
+|xpbonus = 0
+|max hit = 4
+|aggressive = No
+|poisonous = No
+|attack style = [[Crush]]
+|attack speed = 6
+|respawn1 = 50
+|respawn2 = 5
+|hitpoints = 35
+|att = 20
+|str = 35
+|def = 35
+|mage = 10
+|range = 30
+|attbns = 0
+|strbns = 0
+|amagic = 0
+|mbns = 0
+|arange = 0
+|rngbns = 0
+|dstab = 0
+|dslash = 0
+|dcrush = 0
+|dmagic = 0
+|dlight = 0
+|dstandard = 0
+|dheavy = 0
+|elementalweaknesstype = Earth
+|elementalweaknesspercent = 50
+|poisonresistance = 0
+|venomresistance = 0
+|immunecannon = No
+|immunethrall = No
+|immuneburn1 = Immune to weak burns
+|immuneburn2 = No
+|dropversion1 = Regular
+|dropversion2 = Ore
+|id1 = 1366
+|id2 = 1367
+}}
+'''Earth elementals''' are found beneath [[Seers' Village]] during the [[Elemental Workshop I]] and [[Elemental Workshop II]] quests. There are several roaming around in the quest area, but the player can also cause one to appear by [[mining]] a rock in the earth room.
+
+There are two types of Earth elementals: the ones roaming around and the ones that can be mined. Only the latter will drop [[elemental ore]]s.
+
+Killing a roaming variant is a requirement for the [[Easy Kandarin Diary]].
+
+==Locations==
+{{LocTableHead}}
+{{LocLine
+|name = Earth elemental
+|location = [[Elemental Workshop]]
+|levels = 35
+|members = Yes
+|mapID = 10053
+|plane = 0
+|x:2693,y:9879|x:2694,y:9872|x:2695,y:9867|x:2699,y:9868|x:2700,y:9875
+|mtype = pin
+|leagueRegion = kandarin
+|dropversion = Regular,Ore
+}}
+
+{{LocLine
+|name = Earth elemental
+|location = [[Elemental Workshop]]
+|levels = 35
+|members = Yes
+|mapID = 10053
+|plane = 0
+|x:2693,y:9904|x:2696,y:9908|x:2699,y:9911|x:2701,y:9901|x:2701,y:9905
+|mtype = pin
+|leagueRegion = kandarin
+|dropversion = Regular,Ore
+}}
+{{LocTableBottom}}
+
+==Normal variant drops==
+{{DropLogProject|kills=134834}}
+===100%===
+{{DropsTableHead|dropversion=Regular}}
+{{DropsLine|name=Rock (elemental)|quantity=1|rarity=Always|gemw=No}}
+{{DropsTableBottom}}
+
+===Runes===
+{{DropsTableHead|dropversion=Regular}}
+{{DropsLine|name=Earth rune|quantity=15|rarity=13/128}}
+{{DropsLine|name=Nature rune|quantity=2|rarity=9/128}}
+{{DropsLine|name=Chaos rune|quantity=2|rarity=7/128}}
+{{DropsLine|name=Law rune|quantity=1|rarity=6/128}}
+{{DropsLine|name=Death rune|quantity=1|rarity=4/128}}
+{{DropsLine|name=Earth rune|quantity=20|rarity=3/128}}
+{{DropsLine|name=Blood rune|quantity=1|rarity=1/128}}
+{{DropsTableBottom}}
+
+===Herbs===
+{{HerbDropTableInfo|14/128}}
+{{DropsTableHead|dropversion=Regular}}
+{{HerbDropLines|14/128}}
+{{DropsTableBottom}}
+
+===Other===
+{{DropsTableHead|dropversion=Regular}}
+{{DropsLine|name=Coins|quantity=12|rarity=36/128|gemw=No}}
+{{DropsLine|name=Coins|quantity=42|rarity=3/128|gemw=No}}
+{{DropsLine|name=Staff of earth|quantity=1|rarity=2/128}}
+{{DropsTableBottom}}
+
+===Gem drop table===
+{{GemDropTable|2/128|chaostalisman=yes|dropversion=Regular}}
+
+==Ore variant drops==
+===100%===
+{{DropsTableHead|dropversion=Ore}}
+{{DropsLine|name=Rock (elemental)|quantity=1|rarity=Always}}
+{{DropsLine|name=Elemental ore|quantity=1|rarity=Always|gemw=No}}
+{{DropsTableBottom}}
+
+==Dialogue==
+{{hastranscript|transclude=yes}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 25 June 2025
+|update = Summer Sweep Up: Combat
+|change = Earth elementals now have a 50% [[elemental weakness]] to [[earth spells]].
+}}
+{{Subject changes
+|date = 2 October 2006
+|update = Elemental Workshop II
+|change = The NPC was graphically updated with the rework of Elemental Workshop II.
+}}
+{{Subject changes footer}}
+===Gallery (historical)===
+{{Switch infobox
+|text1 = Normal
+|item1 =
+|text2 = Ore
+|item2 =
+}}
+{|style="text-align: center" cellpadding="15"
+|[[File:Earth elemental (historical).png|center|300x150px]]
+|
+{{Synced switch
+|version1 = [[File:Earth elemental.png|center|300x150px]]
+|version2 = [[File:Earth elemental (ore).png|center|300x150px]]
+}}
+|-
+|2 June 2004 –<br/>2 October 2006
+|2 October 2006 –<br/>present
+|}
+
+{{Elemental Workshop I}}
+{{Elemental Workshop II}}

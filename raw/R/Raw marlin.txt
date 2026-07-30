@@ -1,0 +1,86 @@
+{{Otheruses|raw marlin|the cooked form|Marlin}}
+{{Infobox Item
+|name = Raw marlin
+|image = [[File:Raw marlin.png]]
+|release = [[19 November]] [[2025]]
+|update = Sailing is OUT TODAY!
+|members = Yes
+|quest = No
+|tradeable = Yes
+|equipable = No
+|stackable = No
+|noteable = Yes
+|options = Drop
+|examine = I should try cooking this.
+|value = 170
+|weight = 0.700
+|exchange = Yes
+|id = 32349
+}}
+[[File:Raw marlin detail.png|130px|left]]
+'''Raw marlin''' is a type of [[fish]] caught from [[marlin shoal]]s whilst [[deep sea trawling]], requiring level 91 [[Fishing]] and granting 265.5 experience per successful catch with a [[trawling net]], or 53.1 if caught with a [[fishing rod]]. They can also be caught occasionally from [[glistening shoal|glistening]] and [[vibrant shoal]]s, which require level 76 and 86 Fishing to catch from respectively.
+
+Cooking marlin requires level 91 in [[Cooking]], resulting in a [[marlin]] and 225 Cooking experience. If unsuccessful, it will result in a [[burnt marlin]] instead.
+
+Raw marlin can also be cut into [[fine fish offcuts]] by using a [[knife]], with a chance (scaling with [[Cooking]] level) of receiving three [[marlin scales]], a [[Herblore secondaries|herblore secondary]] used to make [[extended stamina potion]]s.
+
+==Fishing info==
+{{Fishing info
+|version1 = Deep sea trawling
+|version2 = Fishing rod
+|name = Raw marlin
+|level = 91
+|skill1exp1 = 265.5
+|skill1exp2 = 53.1
+|spot = [[Marlin shoal]], [[Glistening shoal]], [[Vibrant shoal]]
+|tool1 = None
+|tool2 = {{plink|Fishing rod}}
+|bait1 = None, but using {{plink|Fine fish offcuts}} can increase catch yield.
+|bait2 = {{plink|Fine fish offcuts}}
+}}
+
+===Catch chance===
+A roll for a successful catch is performed every 3 ticks (1.8s), indicated by the small amount of [[Sailing]] experience granted whenever this occurs. This can be increased to every 2 ticks (1.2s) by clicking the trawling net every tick. For [[crewmates]], a roll is performed every 5 ticks (3s), giving a flat 4% chance of a successful catch.
+
+If rod fishing, a roll is performed every 5 ticks (3s) - the same as regular fishing.
+
+{{DropLogProject|jagex=yes|success=yes}}
+{{Skilling success chart|label=Marlin catch chance|showbefore=no|xlabel=Fishing Level
+|label1=Trawling net|low1=4|high1=20|req1=91|color1=cyan|image1=Hemp trawling net icon.png
+|label2=Fishing rod|low2=-1|high2=15|req2=91|color2=saddlebrown|image2=Fishing rod.png
+}}
+
+==Money making==
+{{Mmgsection|Deep sea trawling for marlin|Cooking raw marlin|Cutting raw marlin}}
+
+==Products==
+{{Uses material list|Raw marlin}}
+
+==Item sources==
+{{Drop sources|Raw marlin}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 13 May 2026
+|update = Sailing Changes and Gem Bag Expansion
+|change = The item was graphically updated to be more vibrant.
+}}
+{{Subject changes footer}}
+
+===Gallery (historical)===
+{|style="text-align: center" cellpadding="15"
+|[[File:Raw marlin v1 detail.png|center|300x150px]]
+|[[File:Raw marlin detail.png|center|300x150px]]
+|-
+|[[File:Raw marlin v1.png|center]]
+|[[File:Raw marlin.png|center]]
+|-
+|19 November 2025 –<br/>13 May 2026
+|13 May 2026 –<br/>Present
+|}
+
+{{Fish}}
+{{Herblore secondaries}}
+{{Deep sea fishing}}
+[[Category:Food]]

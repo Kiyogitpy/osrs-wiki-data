@@ -1,0 +1,62 @@
+{{Otheruses|kebabs from [[Emelio's Kebab Shop]]|common kebabs|kebab}}
+{{Infobox Item
+|name = Varlamorian kebab
+|image = [[File:Varlamorian kebab.png]]
+|release = [[25 September]] [[2024]]
+|update = Varlamore: The Rising Darkness is OUT NOW
+|members = Yes
+|quest = No
+|tradeable = Yes
+|equipable = No
+|stackable = No
+|noteable = Yes
+|options = Eat, Drop
+|examine = A meaty Varlamorian kebab.
+|value = 3
+|weight = 0.250
+|exchange = Yes
+|id = 29900
+}}
+[[File:Varlamorian kebab detail.png|130px|left]]
+'''Varlamorian kebabs''' can be purchased from [[Emelio]] after completion of the quest [[Meat and Greet]], where the player helps him introduce kebabs to Varlamore. Like other [[Kebab|kebabs]], they heal a variable amount, varying between 3-30 hitpoints. Unlike other kebabs, they cannot drain your stats, and even have a chance to boost [[Attack]], [[Defence]], and [[Strength]] levels by 2.
+
+On average, players will be healed by approximately 4 + 10% of their hitpoints level (based on current estimates) when eating a Varlamorian kebab. This is more than a normal kebab, with no risk of stat drain.
+
+Like the standard kebab, Varlamorian kebabs '''cannot''' be made through the [[Cooking]] skill.
+
+==Effects==
+{| class="wikitable align-center-2"
+|-
+!Outcome
+!Chance
+|-
+|Melee stats are increased by 2 and player is healed by 7 + 24% of Hitpoints level.
+:{{mes|You eat the kebab.}}
+:{{mes|Wow, that was an amazing kebab! You feel really invigorated.}}
+| class="table-bg-green" |~3/32
+|-
+|The player is healed by 6 + 14% of Hitpoints level.
+:{{mes|You eat the kebab.}}
+:{{mes|That was a good kebab. You feel a lot better.}}<ref group=d name=healthmessage>Message is instead "It doesn't seem to do a lot." if you eat at full Hitpoints.</ref>
+| class="table-bg-green" |~8/32
+|-
+|The player is healed by 3 + 7% of Hitpoints level.
+:{{mes|You eat the kebab.}}
+:{{mes|It heals some health.}}<ref group=d name=healthmessage>Message is instead "It doesn't seem to do a lot." if you eat at full Hitpoints.</ref>
+| class="table-bg-green" |~20/32
+|-
+|There is no effect from eating the kebab.
+:{{mes|You eat the kebab.}}
+:{{mes|It doesn't seem to do a lot.}}
+| class="table-bg-yellow" |~1/32
+|}
+{{Reflist|group=d}}
+
+==Item sources==
+===Shop locations===
+{{Store locations list|Varlamorian kebab}}
+
+==Trivia==
+*Unlike other kebabs, where it seems to be implied they are made from camel meat, Varlamorian kebabs are made from buffalo meat.
+
+{{Kebabs}}

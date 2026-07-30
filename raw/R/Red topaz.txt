@@ -1,0 +1,269 @@
+{{External|rs|rsc=Red Topaz|dw=Red Topaz}}
+{{Infobox Item
+|name = Red topaz
+|image = [[File:Red topaz.png]]
+|release = [[27 January]] [[2003]]
+|update = Shilo Village Quest online
+|members = Yes
+|quest = No
+|tradeable = Yes
+|equipable = No
+|stackable = No
+|noteable = Yes
+|options = Drop
+|examine = A semi precious stone.
+|value = 200
+|weight = 0.002
+|exchange = Yes
+|id = 1613
+}}
+[[File:Red topaz detail.png|left|130px]]
+'''Red topaz''' is a semi-precious [[gem]] used mainly in [[Crafting]]. It can be cut from [[uncut red topaz]] with a [[chisel]] at level 16 Crafting, yielding 25 [[experience]]. There is a chance to unsuccessfully cut the red topaz, resulting in a [[crushed gem]] and 6.3 experience.
+
+3 red topaz can be given to [[Safta Doc]] alongside a [[gout tuber]] and 1,200 [[trading stick]]s in exchange for a [[red topaz machete]].
+
+==Creation==
+{{Recipe
+|skill1 = Crafting
+|skill1lvl = 16
+|skill1boostable =yes 
+|skill1exp = 25
+|members = Yes
+|ticks = 2
+|tools = Chisel
+|mat1 = Uncut red topaz
+|output1 = Red topaz
+}}
+
+===Cutting chance===
+The chance to successfully cut a red topaz is: <math>\frac{(\text{level}-1)*150/98+91}{256}</math>{{CiteTwitter|author=Mod Ash|url=https://twitter.com/JagexAsh/status/1084600993038389248|date=13 January 2019|archiveurl=https://reldo.runescape.wiki/i/101000|archivedate=14 June 2019}}
+
+As such, it is impossible to have a 100% success rate as that would require level 109.
+{{Skilling success chart|label=Gem cutting rates
+|label1=Opal|low1=128|high1=250|req1=1|color1=gray|image1=Opal.png
+|label2=Jade|low2=100|high2=245|req2=13|color2=green|image2=Jade.png
+|label3=Red topaz|low3=90|high3=240|req3=16|color3=red|image3=Red topaz.png
+}}
+
+Based on this probability formula, the price of uncut red topaz {{Coins|{{GEP|Uncut red topaz}}}} and the price of red topaz {{Coins|{{GEP|Red topaz}}}}, the minimum Crafting level to breakeven or better when cutting red topaz is {{GemBreakeven
+| uncut = {{GEP|Uncut red topaz}}
+| cut = {{GEP|Red topaz}}
+| r = 1.5306122449
+| beta = 91
+| gamma = 256}}.
+
+==Products==
+{{Uses material list|Red topaz}}
+
+==Training==
+===Crafting===
+Red topaz can be [[Crafting|crafted]] into jewellery at a [[furnace]] by using a [[silver bar]] and the appropriate crafting [[mould]].
+{|class="wikitable sortable" style="text-align: center;"
+|-
+!{{SCP|Crafting}} Level
+!Input
+!Material Cost<ref group="c">Cost calculated assuming all inputs are purchased from the [[Grand Exchange]].</ref>
+!Output
+!Sell Price
+!Profit / loss
+!{{SCP|Crafting}} XP/Craft
+!XP/Hour
+!Coins/XP
+!High Alch
+|-
+|16
+|{{plink|Red topaz}} {{plink|Silver bar}}
+|{{Coins|{{GEP|Red topaz}}+{{GEP|Silver bar}}}}
+|{{plink|Topaz ring}}
+|{{Coins|{{GEP|Topaz ring}}}}
+|{{Coins|{{GEP|Topaz ring}}-{{GEP|Silver bar}}-{{GEP|Red topaz}}}}
+|35
+|<span title="XP rates based on an assumed 650 crafted items per hour" style="cursor:help; border-bottom:1px dotted;">22,750</span>
+|{{Coins|({{GEP|Topaz ring}}-{{GEP|Silver bar}}-{{GEP|Red topaz}})/35}}
+|{{Coins|{{Alch|Topaz ring}}}}
+|-
+|32
+|{{plink|Red topaz}} {{plink|Silver bar}}
+|{{Coins|{{GEP|Red topaz}}+{{GEP|Silver bar}}}}
+|{{plink|Topaz necklace}}
+|{{Coins|{{GEP|Topaz necklace}}}}
+|{{Coins|{{GEP|Topaz necklace}}-{{GEP|Silver bar}}-{{GEP|Red topaz}}}}
+|70
+|<span title="XP rates based on an assumed 650 crafted items per hour" style="cursor:help; border-bottom:1px dotted;">45,500</span>
+|{{Coins|({{GEP|Topaz necklace}}-{{GEP|Silver bar}}-{{GEP|Red topaz}})/70}}
+|{{Coins|{{Alch|Topaz necklace}}}}
+|-
+|38
+|{{plink|Red topaz}} {{plink|Silver bar}}
+|{{Coins|{{GEP|Red topaz}}+{{GEP|Silver bar}}}}
+|{{plink|Topaz bracelet}}
+|{{Coins|{{GEP|Topaz bracelet}}}}
+|{{Coins|{{GEP|Topaz bracelet}}-{{GEP|Silver bar}}-{{GEP|Red topaz}}}}
+|75
+|<span title="XP rates based on an assumed 650 crafted items per hour" style="cursor:help; border-bottom:1px dotted;">48,750</span>
+|{{Coins|({{GEP|Topaz bracelet}}-{{GEP|Silver bar}}-{{GEP|Red topaz}})/75}}
+|{{Coins|{{Alch|Topaz bracelet}}}}
+|-
+|45
+|{{plink|Red topaz}} {{plink|Silver bar}}
+|{{Coins|{{GEP|Red topaz}}+{{GEP|Silver bar}}}}
+|{{plink|Topaz amulet (u)}}
+|{{Coins|{{GEP|Topaz amulet (u)}}}}
+|{{Coins|{{GEP|Topaz amulet (u)}}-{{GEP|Silver bar}}-{{GEP|Red topaz}}}}
+|80
+|<span title="XP rates based on an assumed 650 crafted items per hour" style="cursor:help; border-bottom:1px dotted;">52,000</span>
+|{{Coins|({{GEP|Topaz amulet (u)}} - {{GEP|Silver bar}} -{{GEP|Red topaz}})/80}}
+|{{Coins|{{Alch|Topaz amulet (u)}}}}
+|-
+|45
+|{{plink|Topaz amulet (u)}} {{plink|Ball of wool}}
+|{{Coins|{{GEP|Topaz amulet (u)}}+{{GEP|Ball of wool}}}}
+|{{plink|Topaz amulet}}
+|{{Coins|{{GEP|Topaz amulet}}}}
+|{{Coins|{{GEP|Topaz amulet}}-{{GEP|Ball of wool}}-{{GEP|Topaz amulet (u)}}}}
+|4
+|<span title="XP rates based on an assumed 2000 strung amulets per hour" style="cursor:help; border-bottom:1px dotted;">8,000</span>
+|{{Coins|({{GEP|Topaz amulet}}-{{GEP|Ball of wool}}-{{GEP|Topaz amulet (u)}})/4}}
+|{{Coins|{{Alch|Topaz amulet}}}}
+|-
+|}
+{{Reflist|group="c"}}
+
+===Fletching===
+{|class="wikitable sortable" style="text-align: center;"
+|-
+!{{SCP|Fletching}} Level
+!Input
+!Material Cost<ref group="f">Cost calculated assuming all inputs are purchased from the [[Grand Exchange]].</ref>
+!Output
+!Sell Price
+!Profit/Loss
+!{{SCP|Fletching}} XP/Fletch
+!XP/Hour
+!Coins/XP
+|-
+|48
+|{{plink|Red topaz}}
+|{{Coins|{{GEP|Red topaz}}}}
+|{{plink|Topaz bolt tips}} x12
+|{{Coins|{{GEP|Topaz bolt tips|12}}}}
+|{{Coins|{{GEP|Topaz bolt tips|12}}-{{GEP|Red topaz}}}}
+|4
+|<span title="XP rates based on an assumed 1,600 red topaz fletched per hour" style="cursor:help; border-bottom:1px dotted;">6,400</span>
+|{{Coins|({{GEP|Topaz bolt tips|12}}-{{GEP|Red topaz}})/4}}
+|-
+|}
+{{Reflist|group="f"}}
+
+===Magic===
+Red topaz jewellery can be enchanted using [[Lvl-3 Enchant]], requiring level 49 [[Magic]]. The spell requires 1 [[cosmic rune]], 5 [[fire rune]]s and the piece of red topaz [[jewellery]] that is to be enchanted.
+{|class="wikitable sortable" style="text-align: center;"
+|-
+!Unenchanted
+!Cost of Unenchanted Jewellery
+!Material Cost<ref group="m">Cost calculated using a [[staff of fire]] (provides unlimited [[fire rune]]s) and includes costs of [[cosmic runes]].</ref>
+!Enchanted
+!Sell price
+!Profit/Loss
+!{{SCP|Magic}} XP/Cast
+!XP/Hour
+!Coins/XP
+|-
+|{{plink|Topaz ring}}
+|{{Coins|{{GEP|Topaz ring}}}}
+|{{Coins|{{GEP|Cosmic rune}}+{{GEP|Topaz ring}}}}
+|{{plink|Efaritay's aid}}
+|{{Coins|{{GEP|Efaritay's aid}}}}
+|{{Coins|{{GEP|Efaritay's aid}}-{{GEP|Cosmic rune}}-{{GEP|Topaz ring}}}}
+|59
+|<span title="XP rates based on an assumed 1600 casts per hour" style="cursor:help; border-bottom:1px dotted;">94,400</span>
+|{{Coins|({{GEP|Efaritay's aid}}-{{GEP|Cosmic rune}}-{{GEP|Topaz ring}})/59}}
+|-
+|{{plink|Topaz necklace}}
+|{{Coins|{{GEP|Topaz necklace}}}}
+|{{Coins|{{GEP|Cosmic rune}}+{{GEP|Topaz necklace}}}}
+|{{plink|Necklace of faith}}
+|{{Coins|{{GEP|Necklace of faith}}}}
+|{{Coins|{{GEP|Necklace of faith}}-{{GEP|Cosmic rune}}-{{GEP|Topaz necklace}}}}
+|59
+|<span title="XP rates based on an assumed 1600 casts per hour" style="cursor:help; border-bottom:1px dotted;">94,400</span>
+|{{Coins|({{GEP|Necklace of faith}}-{{GEP|Cosmic rune}}-{{GEP|Topaz necklace}})/59}}
+|-
+|{{plink|Topaz bracelet}}
+|{{Coins|{{GEP|Topaz bracelet}}}}
+|{{Coins|{{GEP|Cosmic rune}}+{{GEP|Topaz bracelet}}}}
+|{{plink|Bracelet of slaughter}}
+|{{Coins|{{GEP|Bracelet of slaughter}}}}
+|{{Coins|{{GEP|Bracelet of slaughter}}-{{GEP|Topaz bracelet}}-{{GEP|Cosmic rune}}}}
+|59
+|<span title="XP rates based on an assumed 1600 casts per hour" style="cursor:help; border-bottom:1px dotted;">94,400</span>
+|{{Coins|({{GEP|Bracelet of slaughter}}-{{GEP|Topaz bracelet}}-{{GEP|Cosmic rune}})/59}}
+|-
+|{{plink|Topaz amulet}}
+|{{Coins|{{GEP|Topaz amulet}}}}
+|{{Coins|{{GEP|Cosmic rune}}+{{GEP|Topaz amulet}}}}
+|{{plink|Burning amulet}}
+|{{Coins|{{GEP|Burning amulet(5)}}}}
+|{{Coins|{{GEP|Burning amulet(5)}}-{{GEP|Topaz amulet}}-{{GEP|Cosmic rune}}}}
+|59
+|<span title="XP rates based on an assumed 1600 casts per hour" style="cursor:help; border-bottom:1px dotted;">94,400</span>
+|{{Coins|({{GEP|Burning amulet(5)}}-{{GEP|Topaz amulet}}-{{GEP|Cosmic rune}})/59}}
+|}
+{{Reflist|group="m"}}
+
+===Combined===
+Requires 49 Magic; for experience rates and Crafting requirements, see above tables. Assumes a [[staff of fire]] is wielded for enchantment and a [[staff of fire]] is wielded for alchemy. [[High Alchemy]] profits account for the price of a [[nature rune]].
+{|class="wikitable sortable" style="text-align: center;"
+! Materials
+! Material cost
+! Product
+! Product value
+! Profit
+! Product value (HA)
+! Profit (HA)
+|-
+|{{plink|Red topaz}} {{plink|Silver bar}} {{plink|Cosmic rune}}
+|{{Coins|{{GEP|Red topaz}}+{{GEP|Silver bar}}+{{GEP|Cosmic rune}}}}
+|{{plink|Efaritay's aid}}
+|{{Coins|{{GEP|Efaritay's aid}}}}
+|{{Coins|{{GEP|Efaritay's aid}}-{{GEP|Red topaz}}-{{GEP|Silver bar}}-{{GEP|Cosmic rune}}}}
+|{{Coins|{{HA|Efaritay's aid}}}}
+|{{Coins|{{HA|Efaritay's aid}}-{{GEP|Red topaz}}-{{GEP|Gold bar}}-{{GEP|Nature rune}}-{{GEP|Cosmic rune}}}}
+|-
+|{{plink|Red topaz}} {{plink|Silver bar}} {{plink|Cosmic rune}}
+|{{Coins|{{GEP|Red topaz}}+{{GEP|Silver bar}}+{{GEP|Cosmic rune}}}}
+|{{plink|Necklace of faith}}
+|{{Coins|{{GEP|Necklace of faith}}}}
+|{{Coins|{{GEP|Necklace of faith}}-{{GEP|Red topaz}}-{{GEP|Silver bar}}-{{GEP|Cosmic rune}}}}
+|{{Coins|{{HA|Necklace of faith}}}}
+|{{Coins|{{HA|Necklace of faith}}-{{GEP|Red topaz}}-{{GEP|Gold bar}}-{{GEP|Nature rune}}-{{GEP|Cosmic rune}}}}
+|-
+|{{plink|Red topaz}} {{plink|Silver bar}} {{plink|Cosmic rune}}
+|{{Coins|{{GEP|Red topaz}}+{{GEP|Silver bar}}+{{GEP|Cosmic rune}}}}
+|{{plink|Bracelet of slaughter}}
+|{{Coins|{{GEP|Bracelet of slaughter}}}}
+|{{Coins|{{GEP|Bracelet of slaughter}}-{{GEP|Red topaz}}-{{GEP|Silver bar}}-{{GEP|Cosmic rune}}}}
+|{{Coins|{{HA|Bracelet of slaughter}}}}
+|{{Coins|{{HA|Bracelet of slaughter}}-{{GEP|Red topaz}}-{{GEP|Gold bar}}-{{GEP|Nature rune}}-{{GEP|Cosmic rune}}}}
+|-
+|{{plink|Red topaz}} {{plink|Silver bar}} {{plink|Cosmic rune}} {{plink|Ball of wool}}
+|{{Coins|{{GEP|Red topaz}}+{{GEP|Silver bar}}+{{GEP|Cosmic rune}}+{{GEP|Ball of wool}}}}
+|{{plink|Burning amulet}}
+|{{Coins|{{GEP|Burning amulet(5)}}}}
+|{{Coins|{{GEP|Burning amulet(5)}}-{{GEP|Red topaz}}-{{GEP|Silver bar}}-{{GEP|Cosmic rune}}-{{GEP|Ball of wool}}}}
+|{{Coins|{{HA|Burning amulet(5)}}}}
+|{{Coins|{{HA|Burning amulet(5)}}-{{GEP|Red topaz}}-{{GEP|Gold bar}}-{{GEP|Ball of wool}}-{{GEP|Nature rune}}-{{GEP|Cosmic rune}}}}
+|}
+
+==Item sources==
+{{Drop sources|Red topaz}}
+
+===Shop locations===
+{{Store locations list|Red topaz}}
+
+==References==
+{{Reflist}}
+
+{{Red topaz}}
+{{Gems}}
+[[Category:Crafting items]]

@@ -1,0 +1,182 @@
+{{External|rs|rsc=Bronze Throwing Dart}}
+{{Infobox Item
+|version1 = Unpoisoned
+|version2 = Poison
+|version3 = Poison+
+|version4 = Poison++
+|bucketname1 = (unp)
+|bucketname2 = (p)
+|bucketname3 = (p+)
+|bucketname4 = (p++)
+|name1 = Bronze dart
+|name2 = Bronze dart(p)
+|name3 = Bronze dart(p+)
+|name4 = Bronze dart(p++)
+|image1 = [[File:Bronze dart.png]]
+|image2 = [[File:Bronze dart(p).png]]
+|image3 = [[File:Bronze dart(p+).png]]
+|image4 = [[File:Bronze dart(p++).png]]
+|release1 = [[14 April]] [[2003]]
+|release2 = [[14 April]] [[2003]]
+|release3 = [[11 July]] [[2005]]
+|release4 = [[11 July]] [[2005]]
+|update1 = New Throwing Weapons!
+|update2 = New Throwing Weapons!
+|update3 = Farming
+|update4 = Farming
+|members = Yes
+|quest = No
+|tradeable = Yes
+|equipable = Yes
+|stackable = Yes
+|noteable = No
+|options = Wield, Drop
+|examine1 = A deadly throwing dart with a bronze tip.
+|examine2 = A deadly poisoned dart with a bronze tip.
+|examine3 = A deadly poisoned dart with a bronze tip.
+|examine4 = A deadly poisoned dart with a bronze tip.
+|value = 1
+|weight = 0.000
+|respawn = 100
+|exchange = Yes
+|id1 = 806
+|id2 = 812
+|id3 = 5628
+|id4 = 5635
+}}
+{{Synced switch
+|version1 = [[File:Bronze dart detail.png|left|100px]]
+|version2 = [[File:Bronze dart(p) detail.png|left|100px]]
+|version3 = [[File:Bronze dart(p+) detail.png|left|100px]]
+|version4 = [[File:Bronze dart(p++) detail.png|left|100px]]
+}}
+'''Bronze darts''' are [[Ranged]] [[throwing weapons]] made from [[bronze equipment|bronze]] that are only available to [[members]]. Bronze darts only require level 1 Ranged to wield. They can be obtained by either using the [[Smithing]] and [[Fletching]] skills or trading with another player. Bronze darts can be [[Poison#Weapon poisoning|poisoned]] and can be wielded with a [[shield]] or [[god book]] for protection.
+
+Players can smith bronze bars into [[bronze dart tip]]s with level 4 [[Smithing]] after completion of [[The Tourist Trap]]. Each bronze bar creates 10 bronze dart tips and gives the player 12.5 Smithing experience. [[Feather]]s then must be added with at least level 10 [[Fletching]] to create the bronze darts. This step does not require the quest to be completed. 1.8 Fletching experience is rewarded per bronze dart.
+
+
+Darts are among the fastest weapons in the game (along with [[Throwing knife|throwing knives]]), and are commonly used for [[Player killing|player-killing]], training Ranged, or tagging enemies for barraging.
+
+==Combat stats==
+{{Infobox Bonuses
+|version1 = Unpoisoned
+|version2 = Poison
+|version3 = Poison+
+|version4 = Poison++
+|bucketname1 = (unp)
+|bucketname2 = (p)
+|bucketname3 = (p+)
+|bucketname4 = (p++)
+|astab = 0
+|aslash = 0
+|acrush = 0
+|amagic = 0
+|arange = 0
+|dstab = 0
+|dslash = 0
+|dcrush = 0
+|dmagic = 0
+|drange = 0
+|str = 0
+|rstr = +1
+|mdmg = 0
+|prayer = 0
+|slot = weapon
+|speed = 3
+|attackrange = 3
+|combatstyle = Thrown
+|image1 = [[File:Bronze dart equipped.png|100px]]
+|image2 = [[File:Bronze dart(p) equipped.png|100px]]
+|image3 = [[File:Bronze dart(p) equipped.png|100px]]
+|image4 = [[File:Bronze dart(p) equipped.png|100px]]
+|altimage = [[File:Bronze dart equipped female.png|70px]]
+}}
+
+{{CombatStyles|Thrown|speed=3|attackrange=3}}
+
+==Creation==
+{{Switch infobox
+|text1 = Unpoisoned
+|item1 = {{Recipe
+|skill1 = Fletching
+|skill1lvl = 10
+|skill1boostable = Yes
+|skill1exp = 18
+|members = Yes
+|ticks = 0
+|mat1 = Bronze dart tip
+|mat1quantity = 10
+|mat2 = Feather
+|mat2quantity = 10
+|output1 = Bronze dart
+|output1quantity = 10
+}}
+|text2 = Poison
+|item2 = {{Recipe
+|members = Yes
+|ticks = 0
+|mat1 = Bronze dart
+|mat1quantity = 5
+|mat2 = Weapon poison
+|mat2quantity = 1
+|output1 = Bronze dart(p)
+|output1quantity = 5
+}}
+|text3 = Poison+
+|item3 = {{Recipe
+|members = Yes
+|ticks = 0
+|mat1 = Bronze dart
+|mat1quantity = 5
+|mat2 = Weapon poison(+)
+|mat2quantity = 1
+|output1 = Bronze dart(p+)
+|output1quantity = 5
+}}
+|text4 = Poison++
+|item4 = {{Recipe
+|members = Yes
+|ticks = 0
+|mat1 = Bronze dart
+|mat1quantity = 5
+|mat2 = Weapon poison(++)
+|mat2quantity = 1
+|output1 = Bronze dart(p++)
+|output1quantity = 5
+}}
+}}
+
+==Item sources==
+{{Drop sources|Bronze dart}}
+
+=== Spawns ===
+{{ItemSpawnTableHead}}
+{{ItemSpawnLine|2986,2284,qty:1|name=Bronze dart|location=[[The Onyx Crest]]|members=Yes|leagueRegion = N/A}}
+{{ItemSpawnTableBottom}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 29 May 2025
+|update = Yama CAs & More!
+|change = Bronze darts have been exempted from the [[Grand Exchange#Convenience fee and item sink|Grand Exchange convenience fee]].
+}}
+{{Subject changes
+|date = 30 June 2021
+|update = Phosani's Nightmare
+|change = The bronze dart's Ranged Attack bonus has been decreased from +3 to 0.
+}}
+{{Subject changes
+|date = 22 August 2006
+|update = Naming conventions
+|change =
+*The extra strong poisoned variant was renamed from "Bronze dart(+)" to "Bronze dart(p+)".
+*The super strong poisoned variant was renamed from "Bronze dart(s)" to "Bronze dart(p++)".
+}}
+{{Subject changes footer}}
+
+{{Ranged weapons}}
+{{Bronze equipment}}
+[[Category:Darts]]
+[[Category:Items exempt from Grand Exchange tax]]
+[[Category:Weapons that inflict poison]]

@@ -1,0 +1,49 @@
+{{Infobox Item
+|name = Cup of tea
+|image = [[File:Cup of tea (milky damiana).png]]
+|release = [[23 July]] [[2025]]
+|update = Varlamore: The Final Dawn Out Now
+|members = Yes
+|quest = No
+|tradeable = No
+|equipable = No
+|stackable = No
+|noteable = No
+|options = Drink, Empty, Drop
+|examine = A milky cup of damiana tea.
+|value = 10
+|weight = 0.150
+|id = 30987
+}}
+[[File:Cup of tea (milky damiana) detail.png|130px|left]]
+A '''cup of milky damiana tea''' is the result of using a [[bucket of milk]] on a [[Cup of tea (damiana)|cup of damiana tea]]. Drinking milky damiana tea restores 4 [[hitpoints]] and 6 run [[energy]].
+
+This particular kind of tea '''cannot''' be added to a [[tea flask]] and '''cannot''' be used in place of a regular [[cup of tea]] for the [[Panning guide]] during [[The Dig Site]] quest.
+
+==Creation==
+<tabber>
+Made in bowl = 
+{{Recipe
+|members = Yes
+|ticks = 0
+|mat1 = Damiana tea (milky)
+|mat1cost = No
+|mat2 = Empty cup
+|output1 = Cup of tea (milky damiana)
+|output1cost = No
+}}
+|-|
+Made in cup = 
+{{Recipe
+|members = Yes
+|ticks = 0
+|mat1 = Cup of tea (damiana)
+|mat1cost = No
+|mat2 = Bucket of milk
+|output1 = Cup of tea (milky damiana)
+|output1cost = No
+}}
+</tabber>
+
+{{Scrambled!}}
+{{Tea}}

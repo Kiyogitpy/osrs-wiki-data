@@ -1,0 +1,194 @@
+{{Switch infobox
+|text1 = In combat
+|item1 =
+{{Infobox Monster
+|name = Veiled kraken
+|image = [[File:Veiled kraken.png|220px]]
+|release = [[18 March]] [[2026]]
+|update = Boat Combat Fixes
+|members = Yes
+|combat = 210
+|size = 5
+|examine = Wait, where is it?
+|xpbonus = 
+|flatarmour = 15
+|max hit = 19
+|aggressive = Yes
+|poisonous = No
+|attack style = [[Crush]]
+|attack speed = 5
+|hitpoints = 225
+|att = 200
+|str = 185
+|def = 115
+|mage = 100
+|range = 1
+|attbns = 0
+|strbns = 0
+|amagic = 0
+|mbns = 0
+|arange = 0
+|rngbns = 0
+|dstab = 0
+|dslash = 0
+|dcrush = 0
+|dmagic = 325
+|dlight = 325
+|dstandard = 325
+|dheavy = 0
+|elementalweaknesstype = <!-- if no weakness, remove this parameter -->
+|elementalweaknesspercent = <!-- if no weakness, remove this parameter -->
+|poisonresistance = 0
+|venomresistance = Poison
+|immuneburn = Immune to strong burns
+|id = 15576
+}}
+|text2 = Defeated
+|item2 =
+{{Infobox NPC
+|name = Veiled kraken
+|image = [[File:Veiled kraken (defeated).png|250px]]
+|release = [[18 March]] [[2026]]
+|update = Boat Combat Fixes
+|level = 210
+|members = Yes
+|location = Varies
+|options = Harvest
+|examine = It couldn't hide well enough.
+|map = No
+|id = 15577
+|leagueRegion = No
+}}
+}}
+'''Veiled krakens''' are powerful [[Kraken (Sailing)|sea krakens]] that are exclusively found throughout the [[Southern Expanse]], requiring an [[adamant helm]] to reach. Starting at level 80 [[Sailing]], they may be assigned as [[bounty task]]s at [[Port Tyras]] and [[Deepfin Point]]. A guaranteed bounty task can be received from Deepfin Point. Veiled krakens can drop [[inky paint]] like other kraken. Their unique drop is the [[dragon cannon barrel]]; although shared with [[opulent salvage]], they have a considerably more common drop rate for it.
+
+Unlike other sailing krakens, veiled krakens attack with melee. They are highly defensive in a manner similar to [[armoured kraken]]s; although the defences are inversed (having more magic defence compared to ranged), veiled krakens also have 15 [[flat armour]], meaning any melee or ranged hits that deal 15 or less damage will simply not hurt it at all. They are weakest to heavy ranged attacks, although the high flat armour means players should man a cannon to deal considerable damage to them. Alternatively, in spite of their high magic defence, magic can also be used with [[confliction gauntlets]], as their high magic defence means that its passive will activate frequently for increased accuracy; magic attacks also ignore flat armour.
+
+A safespot exists for veiled krakens as shown by the picture below. This allows players to kill veiled krakens without ever being attacked, although this will only attract the spawn south-west of the safespot as the others will be too far. Entering the safespot from the south will aggro a nearby [[great white shark]], but it can't attack into the safespot; entering from the north will rarely aggro the krakens, but if they do then they can attack into the safespot. An estimated 83 kills per hour can be achieved unassisted at 99 ranged with a dragon cannon, dragon cannonballs, elite void armour, and divine ranging potions, losing approximately 195 cannonballs if the [[ballistic attractor]] is built. The safespot will allow players to loot the kraken's corpse without having to move out of the spot.
+
+[[File:VeiledKraken Sloop Safespot.png|thumb|Location where Veiled krakens can be safespotted, directly south of the [[Isle of Serpents]]]]
+{{Tile markers box|Module:Tile markers/Veiled kraken safespot.json}}
+==Locations==
+{{LocTableHead}}
+{{LocLine
+|location = South of [[Rainbow's End]]
+|levels = 210
+|members = Yes
+|2308,2164|2324,2162|2312,2148|2331,2138|2348,2145|2361,2140|2377,2138|2361,2157|2344,2156|2309,2137|2401,2164|2389,2119
+|leagueRegion = N/A
+}}
+{{LocLine
+|location = South-west of [[Sunbleak Island]]
+|levels = 210
+|members = Yes
+|2022,2177|2013,2180|2031,2182|2039,2193|2019,2196|2014,2201|2004,2210|1989,2212|1992,2198|1990,2188|1984,2176|2007,2191|2028,2203|2042,2211|2030,2217|2039,2224|2015,2220|2002,2218|1989,2228
+|leagueRegion = N/A
+}}
+{{LocLine
+|location = South of the [[Isle of Serpents]]
+|levels = 210
+|members = Yes
+|1856,2294|1863,2285|1874,2293|1876,2270|1874,2262|1860,2267|1861,2253|1858,2242|1871,2241|1877,2250|1884,2244|1895,2248|1891,2255|1898,2241|1903,2253|1912,2245|1913,2254|1903,2267|1888,2267
+|leagueRegion = N/A
+}}
+{{LocLine
+|location = South-west of the [[Isle of Serpents]]
+|levels = 210
+|members = Yes
+|1700,2298|1712,2287|1719,2298|1722,2279|1701,2275|1685,2275|1669,2275|1668,2262|1670,2289|1685,2286|1691,2292|1676,2298|1680,2243|1669,2243|1666,2253|1673,2254|1680,2257
+|leagueRegion = N/A
+}}
+{{LocTableBottom}}
+
+==Bounty info==
+{{BountyTaskList|monster=Veiled kraken}}
+
+==Drops==
+{{DropLogProject|kills=125423}}
+
+{{Average drop value|mobname=veiled kraken}}
+
+{{Average drop value|alch=yes}}
+
+===Pre-roll===
+{{DropsTableHead}}
+{{DropsLine|name=Dragon cannon barrel|quantity=1|rarity=1/500|altrarity=1/250|approx=yes|raritynotes=<ref name="bounty" group=d>The drop rate is increased while on a Veiled kraken bounty task.</ref>}}
+{{DropsLine|name=Dragon metal sheet|quantity=1-2|rarity=4/500|altrarity=4/350|approx=yes|raritynotes=<ref name="bounty" group=d />}}
+{{DropsLine|name=Dragon keel parts|quantity=1|rarity=2/500|altrarity=2/350|approx=yes|raritynotes=<ref name="bounty" group=d />}}
+{{DropsLine|name=Inky paint|quantity=1|rarity=1/1900|approx=yes}}
+{{DropsLine|name=Large dragon keel parts|quantity=1|rarity=2/500|altrarity=2/350|approx=yes|raritynotes=<ref name="bounty" group=d />}}
+{{DropsTableBottom}}
+
+===Runes and ammunition===
+{{DropsTableHead}}
+{{DropsLine|name=Rune cannonball|quantity=80-100|rarity=10/272}}
+{{DropsLine|name=Earth rune|quantity=500-750|rarity=10/272}}
+{{DropsLine|name=Water rune|quantity=500-750|rarity=10/272}}
+{{DropsLine|name=Death rune|quantity=50-75|rarity=8/272}}
+{{DropsLine|name=Blood rune|quantity=30-40|rarity=5/272}}
+{{DropsLine|name=Dragon cannonball|quantity=25-35|rarity=3/272}}
+{{DropsLine|name=Onyx bolts|quantity=10-20|rarity=2/272}}
+{{DropsTableBottom}}
+
+===Weapons and armour===
+{{DropsTableHead}}
+{{DropsLine|name=Earth battlestaff|quantity=1|rarity=30/272}}
+{{DropsLine|name=Mystic earth staff|quantity=1|rarity=30/272}}
+{{DropsLine|name=Water battlestaff|quantity=1|rarity=30/272}}
+{{DropsLine|name=Mystic water staff|quantity=1|rarity=30/272}}
+{{DropsLine|name=Rune full helm|quantity=1|rarity=20/272}}
+{{DropsLine|name=Rune platelegs|quantity=1|rarity=20/272}}
+{{DropsLine|name=Mystic hat|quantity=1|rarity=3/272}}
+{{DropsLine|name=Mystic gloves|quantity=1|rarity=3/272}}
+{{DropsLine|name=Mystic boots|quantity=1|rarity=3/272}}
+{{DropsTableBottom}}
+
+===Herbs===
+{{HerbDropTableInfo|9/272}}
+{{DropsTableHead}}
+{{HerbDropLines|9/272}}
+{{DropsTableBottom}}
+
+===Seeds===
+''There is a 2/272 chance of rolling the [[Sailing hardwood drop table]].''
+{{DropsTableHead}}
+{{DropsLine|name=Camphor seed|quantity=1|rarity=1/{{#expr:1/(15/20 * 2/272) round 1}}}}
+{{DropsLine|name=Ironwood seed|quantity=1|rarity=1/{{#expr:1/(4/20 * 2/272) round 1}}}}
+{{DropsLine|name=Rosewood seed|quantity=1|rarity=1/{{#expr:1/(1/20 * 2/272) round 1}}}}
+{{DropsTableBottom}}
+
+===Resources===
+{{DropsTableHead}}
+{{DropsLine|name=Oyster pearls|quantity=1|rarity=10/272}}
+{{DropsLine|name=Ironwood repair kit|quantity=1|rarity=5/272}}
+{{DropsLine|name=Opulent salvage|quantity=1|rarity=5/272|gemw=no}}
+{{DropsLine|name=Giant seaweed|quantity=1|rarity=5/272}}
+{{DropsLine|name=Snake hide|quantity=1|rarity=5/272}}
+{{DropsLine|name=Raw bluefin|quantity=1|rarity=5/272}}
+{{DropsLine|name=Raw halibut|quantity=1|rarity=5/272}}
+{{DropsLine|name=Camphor plank|quantity=1|rarity=3/272}}
+{{DropsLine|name=Rosewood repair kit|quantity=1|rarity=1/272}}
+{{DropsTableBottom}}
+
+===Tertiary===
+{{DropsTableHead}}
+{{DropsLine|name=Veiled kraken ink sac|quantity=1|rarity=1/10|raritynotes=<ref name=bounty group=d>Tentacles and ink sacks are only dropped while on an applicable [[bounty task]].</ref>|gemw=no}}
+{{DropsLine|name=Veiled kraken tentacle|quantity=1|rarity=1/3|raritynotes=<ref name=bounty group=d />|gemw=no}}
+{{DropsLineClue|type=elite|rarity=1/140|approx=yes}}
+{{DropsTableBottom}}
+
+== Changes ==
+{{Subject changes header}}
+{{Subject changes
+|date = 17 June 2026
+|update = Bank Tags, Trouver System Rework & More!
+|change = Fixed a bug causing Veiled Kraken to give off-task rates while on a Bounty Task for the Dragon Cannon Barrel.
+}}
+{{Subject changes
+|date = 3 June 2026
+|update = New Regional Worlds Launch TODAY!
+|change = Drop rates for Dragon Cannon Barrel and Dragon Metal Sheet while completing Bounty Tasks have been increased.
+}}
+{{Subject changes footer}}
+{{Ship combat}}
+{{Port tasks}}

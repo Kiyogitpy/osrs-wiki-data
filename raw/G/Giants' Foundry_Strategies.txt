@@ -1,0 +1,2358 @@
+This guide provides detailed information as to recommended equipment and alloys, the acquisition of materials and workings of refinement of a [[preform]] in the [[Giants' Foundry]].
+
+==Brief overview==
+The Giant's Foundry is quite simple in terms of its core mechanics, but quite complex in terms of possible strategies. This overview section is intended to provide a short description of how to approach the minigame efficiently without having to understand all the underlying intricacies. All statements in this section are explained further throughout the full article.
+
+===Equipment===
+
+[[Smiths' Uniform]] is the obvious choice as each piece gives a 20% chance to give increased progress on [[Preform|preforms]] in the [[Giants' Foundry]], with the whole outfit giving a 100% chance. Prioritise this over weight reducing gear, as run energy is rarely an issue. [[Ice gloves]] are also very important if not combined into the [[smiths gloves]] already.
+
+===Alloy choice===
+
+Depending on your level, do not immediately assume that the highest quality alloy is the best option for your level. 
+
+* '''< Level 70 Smithing''' -  For levels below 70, all alloys are profitable to make, so using the best alloy quality is advised unless a lower sword difficulty is desired for the purpose of having a more relaxed experience.
+* '''Between 70 and 85 Smithing''' - The best economy option beyond level 70 is to use 10 [[adamantite bar]]s and 18 [[mithril bar]]s.  This is also the best option for experience and [[Foundry Reputation]] per hour. For both of these options, aside from being more economically viable, the base difficulty level of these alloys is also lower than their maximised counterparts, resulting in easier and more forgiving smithing tasks.
+
+* '''> 85 Smithing''' - Beyond level 85 [[Smithing]], using 19 [[adamantite bar]]s and 9 [[rune bar]]s is arguably the most efficient alloy in terms of maximizing experience and reputation at the best price. For best economy, it is still recommended to use 10 [[adamant bar]]s and 18 [[mithril bar]]s as it is 3x as cheap as the 19:9 adamant-rune method while yielding only about 15% worse experience rates.
+
+For more depth explanation, read the [[Giants'_Foundry/Strategies#Metal_score|metal score section]] and the [[Giants' Foundry/Strategies#Choice of alloy (70 smithing or higher)|alloy choice subsection]].
+
+===Moulds and Smiths' Uniform buying order===
+
+When spending Foundry Reputation in the shop, it is worth buying at least a few of the best moulds you have available first, but after buying roughly 5-6 of the optimal moulds, every next mould will yield diminishing returns in your average sword quality. After obtaining a few moulds it is therefore advisable to save up for the Smiths' Uniform before buying out the rest of the moulds, as it has a perk that speeds up the actions performed during the sword refinement process. The effective gain in experience and reputation per hour by using the uniform reaches 15% when the full set is obtained, whereas buying all moulds after having bought 5-6 only yields 3-5% higher average rates. The optimal buying order depends on your level, and it might be advisable to buy a few more moulds if you reach a level that unlocks a new optimal mould, and it might be slightly more efficient to buy a few more moulds before saving up for the outfit, but unless you are planning to buy out the entire shop before moving on to other activities, getting the outfit before buying out all moulds is more time-efficient.
+
+==Recommended equipment==
+{{Equipment|align=right
+|buttons = no
+|stats = no
+|head = Graceful hood
+|cape = Graceful cape
+|neck = 
+|ammo = 
+|weapon = Preform
+|torso = Smiths tunic
+|legs = Smiths trousers
+|shield = 
+|gloves = Smiths gloves (i)
+|boots = Smiths boots
+|ring = 
+}}
+The [[Smiths' Uniform]], a set obtainable in this minigame, provides a chance of bonus progress upon each machine tick, with the full set guaranteeing the bonus. This effectively results in an experience gain of approximately 15%, depending on the difficulty of the sword. The [[smiths gloves]] can be combined with [[ice gloves]], making retrieving the [[preform]] seamless.
+
+Kovac restores 50% run energy after handing in a blade. Even without the [[graceful outfit]], it is very unlikely that the player will deplete their energy, so it is not required. At 75 agility and without graceful, approximately 15 kg of gear can be worn in addition to the preform. The [[graceful hood|hood]] and [[graceful cape|cape]] (or other [[weight-reducing items]]) can be used to compensate for the minute weight of the [[preform]] and the Smiths' Uniform, if desired.
+{{clear|right}}
+
+==Hourly rates==
+{{#vardefine:b|({{min|{{GEP|Bronze scimitar}}|{{GEP|Bronze longsword}}|{{GEP|Bronze full helm}}|{{GEP|Bronze sq shield}}|{{GEP|Bronze warhammer}} / 2 round 0 |{{GEP|Bronze battleaxe}} / 2 round 0 |{{GEP|Bronze chainbody}} / 2 round 0 |{{GEP|Bronze kiteshield}} / 2 round 0 |{{GEP|Bronze 2h sword}} / 2 round 0 |{{GEP|Bronze platelegs}} / 2 round 0 |{{GEP|Bronze plateskirt}} / 2 round 0 |{{GEP|Bronze platebody}} / 4 round 0 }})}}{{#vardefine:i|({{min|{{GEP|Iron scimitar}}|{{GEP|Iron longsword}}|{{GEP|Iron full helm}}|{{GEP|Iron sq shield}}|{{GEP|Iron warhammer}} / 2 round 0 |{{GEP|Iron battleaxe}} / 2 round 0 |{{GEP|Iron chainbody}} / 2 round 0 |{{GEP|Iron kiteshield}} / 2 round 0 |{{GEP|Iron 2h sword}} / 2 round 0 |{{GEP|Iron platelegs}} / 2 round 0 |{{GEP|Iron plateskirt}} / 2 round 0 |{{GEP|Iron platebody}} / 4 round 0 }})}}{{#vardefine:s|({{min|{{GEP|Steel scimitar}}|{{GEP|Steel longsword}}|{{GEP|Steel full helm}}|{{GEP|Steel sq shield}}|{{GEP|Steel warhammer}} / 2 round 0 |{{GEP|Steel battleaxe}} / 2 round 0 |{{GEP|Steel chainbody}} / 2 round 0 |{{GEP|Steel kiteshield}} / 2 round 0 |{{GEP|Steel 2h sword}} / 2 round 0 |{{GEP|Steel platelegs}} / 2 round 0 |{{GEP|Steel plateskirt}} / 2 round 0 |{{GEP|Steel platebody}} / 4 round 0 }})}}{{#vardefine:m|({{min|{{GEP|Mithril scimitar}}|{{GEP|Mithril longsword}}|{{GEP|Mithril full helm}}|{{GEP|Mithril sq shield}}|{{GEP|Mithril warhammer}} / 2 round 0 |{{GEP|Mithril battleaxe}} / 2 round 0 |{{GEP|Mithril chainbody}} / 2 round 0 |{{GEP|Mithril kiteshield}} / 2 round 0 |{{GEP|Mithril 2h sword}} / 2 round 0 |{{GEP|Mithril platelegs}} / 2 round 0 |{{GEP|Mithril plateskirt}} / 2 round 0 |{{GEP|Mithril platebody}} / 4 round 0 }})}}{{#vardefine:a|({{min|{{GEP|Adamant scimitar}}|{{GEP|Adamant longsword}}|{{GEP|Adamant full helm}}|{{GEP|Adamant sq shield}}|{{GEP|Adamant warhammer}} / 2 round 0 |{{GEP|Adamant battleaxe}} / 2 round 0 |{{GEP|Adamant chainbody}} / 2 round 0 |{{GEP|Adamant kiteshield}} / 2 round 0 |{{GEP|Adamant 2h sword}} / 2 round 0 |{{GEP|Adamant platelegs}} / 2 round 0 |{{GEP|Adamant plateskirt}} / 2 round 0 |{{GEP|Adamant platebody}} / 4 round 0 }})}}{{#vardefine:r|({{min|{{GEP|Rune scimitar}}|{{GEP|Rune longsword}}|{{GEP|Rune full helm}}|{{GEP|Rune sq shield}}|{{GEP|Rune warhammer}} / 2 round 0 |{{GEP|Rune battleaxe}} / 2 round 0 |{{GEP|Rune chainbody}} / 2 round 0 |{{GEP|Rune kiteshield}} / 2 round 0 |{{GEP|Rune 2h sword}} / 2 round 0 |{{GEP|Rune platelegs}} / 2 round 0 |{{GEP|Rune plateskirt}} / 2 round 0 |{{GEP|Rune platebody}} / 4 round 0 }})}}
+
+This table shows the average experience and gold rates for optimal alloys, with the average scoring of commissions, all optimal moulds, optimal player performance, and without the [[Smiths' Uniform]]. It should be noted that both the performance and the commissions issued will vary, and so these rates may also slightly vary hour-to-hour, albeit within 10% of deviation. Similarly, changes in [[Grand Exchange]] market prices will also result in changes in expenses and thus profits.
+
+Unless stated otherwise, the alloys are in a 1:1 ratio, and due to optimal moulds requiring up to 81 [[Smithing]], this Smithing level is assumed for this table. [[Claws]] are not considered as smelting material due to high difficulty in obtaining a sufficient amount. Note that alloys with slightly lower base scores can often be cheaper and easier to smith, sometimes resulting in almost no loss in experience per hour while being significantly faster and economical.
+
+{| class="wikitable sortable align-center-1 align-left-2 align-center-3" style="text-align: right;"
+! rowspan="2" colspan="2" | Alloy
+! rowspan="2" | Level
+! rowspan="2" | Swords/hr
+! colspan="2" | Material cost
+! rowspan="2" | {{Nowrap|{{SCP|Smithing}} XP/hr}}
+! rowspan="2" | [[Foundry Reputation|Rep]]/hr
+! rowspan="2" | Reward GP/hr<ref group="n">Coins received from [[Kovac]] as a reward for each sword completed.</ref>
+! colspan="2" | Using bars
+! colspan="2" | Using items
+! Rep GP/ hr
+|-
+! Bars/hr<ref group="n">Based on price of using unsmithed bars.</ref>
+! Items/hr<ref group="n">Based on best price per bar items of each metal, other than [[claws]].</ref>
+! Profit/hr
+! GP/XP
+! Profit/hr
+! GP/XP
+! Addtl. Profit /hr<ref group="n">When exchanged for [[Kovac's grog]]</ref>
+|-
+| {{Nowrap|{{plinkp|Bronze bar}}{{plinkp|Iron bar}}}}
+| [[Bronze bar|Bronze]]/[[Iron bar|Iron]]<ref group="n">Using a 9/19 alloy. 14/14 is nearly identical in quality.</ref>
+| {{SCP|Smithing|15}}
+| 16
+| {{Coins|{{#vardefineecho:1a|( 16 * (9 * {{GEP|Bronze bar}} + 19 * {{GEP|Iron bar}}))}}}}
+| {{Coins|{{#vardefineecho:1b|( 16 * (9 * {{#var:b}} + 19 * {{#var:i}}))}}}}
+| 97,920
+| 1,264
+| {{Coins|{{#vardefineecho:1c|195840}}}}
+| {{Coins|{{#vardefineecho:1d|({{#var:1c}} - {{#var:1a}})}}}}
+| {{Coins|({{#var:1d}}) / 97920 }}
+| {{Coins|{{#vardefineecho:1e|({{#var:1c}} - {{#var:1b}})}}}}
+| {{Coins|({{#var:1e}}) / 97920 }}
+| {{Coins|{{GEP|Kovac's grog}} / 300*1264|c}}
+|-
+| {{Nowrap|{{plinkp|Iron bar}}{{plinkp|Steel bar}}}}
+| [[Iron bar|Iron]]/[[Steel bar|Steel]]
+| {{SCP|Smithing|30}}
+| 16
+| {{Coins|{{#vardefineecho:2a|( 16 * (14 * {{GEP|Iron bar}} + 14 * {{GEP|Steel bar}}))}}}}
+| {{Coins|{{#vardefineecho:2b|( 16 * (14 * {{#var:i}} + 14 * {{#var:s}}))}}}}
+| 133,920
+| 1,568
+| {{Coins|{{#vardefineecho:2c|267840}}}}
+| {{Coins|{{#vardefineecho:2d|({{#var:2c}} - {{#var:2a}})}}}}
+| {{Coins|({{#var:2d}}) / 133920 }}
+| {{Coins|{{#vardefineecho:2e|({{#var:2c}} - {{#var:2b}})}}}}
+| {{Coins|({{#var:2e}}) / 133920 }}
+| {{Coins|{{GEP|Kovac's grog}} / 300*1568|c}}
+|-
+| {{Nowrap|{{plinkp|Steel bar}}{{plinkp|Mithril bar}}}}
+| [[Steel bar|Steel]]/[[Mithril bar|Mithril]]
+| {{SCP|Smithing|50}}
+| 14
+| {{Coins|{{#vardefineecho:3a|( 14 * (14 * {{GEP|Steel bar}} + 14 * {{GEP|Mithril bar}}))}}}}
+| {{Coins|{{#vardefineecho:3b|( 14 * (14 * {{#var:s}} + 14 * {{#var:m}}))}}}}
+| 164,640
+| 1,722
+| {{Coins|{{#vardefineecho:3c|329280}}}}
+| {{Coins|{{#vardefineecho:3d|({{#var:3c}} - {{#var:3a}})}}}}
+| {{Coins|({{#var:3d}}) / 164640 }}
+| {{Coins|{{#vardefineecho:3e|({{#var:3c}} - {{#var:3b}})}}}}
+| {{Coins|({{#var:3e}}) / 164640 }}
+| {{Coins|{{GEP|Kovac's grog}} / 300*1722|c}}
+|-
+| {{Nowrap|{{plinkp|Mithril bar}}{{plinkp|Adamantite bar}}}}
+| [[Mithril bar|Mithril]]/[[Adamantite bar|Adamantite]]
+| {{SCP|Smithing|70}}
+| 12
+| {{Coins|{{#vardefineecho:4a|( 12 * (14 * {{GEP|Adamantite bar}} + 14 * {{GEP|Mithril bar}}))}}}}
+| {{Coins|{{#vardefineecho:4b|( 12 * (14 * {{#var:a}} + 14 * {{#var:m}}))}}}}
+| 198,000
+| 1,836
+| {{Coins|{{#vardefineecho:4c|396000}}}}
+| {{Coins|{{#vardefineecho:4d|({{#var:4c}} - {{#var:4a}})}}}}
+| {{Coins|({{#var:4d}}) / 198000 }}
+| {{Coins|{{#vardefineecho:4e|({{#var:4c}} - {{#var:4b}})}}}}
+| {{Coins|({{#var:4e}}) / 198000 }}
+| {{Coins|{{GEP|Kovac's grog}} / 300*1836|c}}
+|-
+| {{Nowrap|{{plinkp|Adamantite bar}}{{plinkp|Runite bar}}}}
+| [[Adamantite bar|Adamantite]]/[[Runite bar|Runite]]<ref group="n">Note that using 19 adamant bars and 9 rune bars only lowers the experience rate by 3% while being 26% cheaper and granting more reputation per hour. Read [[Giants' Foundry/Strategies#Choice of alloy (70 smithing or higher)|this section]] for more information.</ref>
+| {{SCP|Smithing|85}}
+| 11
+| {{Coins|{{#vardefineecho:5a|( 11 * (14 * {{GEP|Adamantite bar}} + 14 * {{GEP|Runite bar}}))}}}}
+| {{Coins|{{#vardefineecho:5b|( 11 * (14 * {{#var:a}} + 14 * {{#var:r}}))}}}}
+| 253,110
+| 2,068
+| {{Coins|{{#vardefineecho:5c|506220}}}}
+| {{Coins|{{#vardefineecho:5d|({{#var:5c}} - {{#var:5a}})}}}}
+| {{Coins|({{#var:5d}}) / 253110 }}
+| {{Coins|{{#vardefineecho:5e|({{#var:5c}} - {{#var:5b}})}}}}
+| {{Coins|({{#var:5e}}) / 253110 }}
+| {{Coins|{{GEP|Kovac's grog}} / 300*2068|c}}
+|}
+<references group="n" />
+
+==Refinement mechanics==
+===Tool characteristics===
+
+* '''Waterfall'''/'''Lava''' '''pool''' - The '''[[Waterfall (Giants' Foundry)|waterfall]]''' and '''[[lava pool]]''' both offer two different rates of temperature change, the faster one being accessible via right-click. In addition, the longer the time the character is spending there, the faster the rate becomes, easily jumping 10% of the entire temperature bar in one tick if left unattended.
+* '''Trip hammer''' - The '''[[trip hammer]]''' is significantly slower than the other machines, but progresses in larger chunks. Some attention should be given to the progress bar, and occurrences where the temperature drops out of range in between strikes is also more likely.
+* '''Polishing Wheel''' - The '''[[polishing wheel]]''' cools down the sword the fastest of all machines by a considerable margin and care should be taken to not have one's attention wander while operating it. To complete a polishing section without re-heating the blade and without a sweet spot bonus is impossible, unless wearing the Smiths' uniform.
+* '''Grindstone''' - The '''[[grindstone]]''' is the only tool to heat the sword up instead of cooling it, and it does so relatively quickly, where finishing a grinding section without a sweet spot is only feasible in higher-difficulty swords. Less practiced players may cause damage to the sword by placing the temperature on the high end of range by mistake. The grindstone is the most likely of the 3 stages to be completed in one round.
+
+The '''[[preform storage]]''' allows for the player to store their preform and come back to at a later point. It may be beneficial to point out that if the player leaves the Foundry, for example by the main entrance, the preform will be automatically unequipped and placed in storage.
+
+The '''Refinement HUD''' features a thin white border that appears around the temperature range and progress section where the sword is situated. It is very helpful when edging a temperature range to affirm the player may work the preform, or to resolve edge cases where the progress arrow is stuck between two sections.
+
+===Temperature management===
+Heating/cooling the sword to the very edge is recommended only as long as a sweet spot is able to occur, since this allows for a stage to be completed in one attempt without the need to re-heat or re-cool the preform. Finishing a cycle, without the help of a sweet spot, even whilst maximizing temperature ranges, is inconsistent at best and impossible at worst. This can be improved while having parts of the Smiths' uniform equipped as it has increased chance to provide additional progress per action. Once all sweet spots have been used, it is acceptable to have small margins when adjusting temperatures.
+
+For routine heating and cooling, players may use the standard heat and cool preform options and with it they will achieve moderate performance. For optimal performance, it is best to start heating or cooling with the accelerated '''quench''' and '''dunk''' options (available by right clicking), which changes temperature at a higher intervals. Once you're close to the desired temperature, you can then fine-tune temperatures by re-clicking the normal heat or cool options which will reset the speed.
+
+It can be desirable to heat beyond the threshold and allow for passive cooling to maximise progress. It should be noted the natural cooling of the sword oscillates, and therefore is not reliable. When on the edge of a temperature range while working a machine, particularly the trip hammer, keep a very close eye on the white outline around the temperature range. If it disappears, try to disengage immediately to avoid damage to the blade. Also note, when maximizing efficiency, the point at which the user arrives at the machine and begins working can affect heating and cooling timings.
+
+===Progress management===
+If doing a sword of 5 or less sections, it is extremely difficult to complete a stage of progress within 1 round of heating or cooling unless a sweet spot occurs.<ref group="pm">At 5 sections, it is possible to do the trip hammer in a single heating cycle if the sword cools down into the heat range as the hammer strikes.</ref> The polishing wheel is exceptionally difficult, as the passive cooling of the preform adds to the cooling effect of the polishing wheel, however, both of these effects are unreliable. Without bonuses from the [[Smiths' Uniform]], the polishing wheel cannot be completed in one action, even on a 6-section sword.
+
+Players may want to consider staying off heavily populated worlds while playing in the Foundry. Occasional tick stutters may throw one off and delayed input response may cause the character to interact with a machine longer than intended, potentially resulting in damage.<references group="pm" />
+
+=== Utilising Sweet Spots ===
+Sweet spots are an often overlooked but essential component to finishing a section in one round. Sweet spots will occur a maximum of '''2x for swords with 5 or less sections''' and '''3x for 6 or 7 sections'''. Be careful with sweet spots as it is possible for a sweet spot to occur on the final action and attempting to perform any action outside of its designated temperature will damage the blade. Do note that sweet spots provide some repair to a damaged blade.  
+
+One must be especially careful when utilising sweet spots on either the polishing wheel or grindstone as using it will more than likely push the blade into the next stage and requires quick reaction to not damage the blade. Therefore the player must be ready to disengage immediately. Also be sure not to double-click the machine, as doing so will cause you to overwork the preform and miss the action. Once a sweet spot is missed, it is gone. Once all sweet spots are gone, it is best to prioritise safety of the sword as opposed to min-maxing temperatures.
+
+==Obtaining materials for smithing==
+===Pure metal===
+The simplest (and [[Giants' Foundry/Strategies#Smithing items to be used in the Giants' Foundry|most experience efficient]]) way to produce material to forge with is through metal bars. They are simply inserted in the amounts desired without having to work out how many bars they are worth and are readily available on the [[Grand Exchange]] at high [[buy limit]]s. For ironmen, the quickest and cheapest way to obtain bars up to Mithril is through the [[Ore seller.|Blast Furnace Ore Seller]]. Even when including the time and cost to turn them into bars at the Blast Furnace, it is still half the price and significantly faster than world hopping to buy items in stores.
+
+===Smelting weapons and armour===
+Obtaining smithable weapons and armour from the [[Grand Exchange]] to be used in the Foundry will result in a considerable increase in profit. However, acquiring a decent stock of such items may take some time and the player should note that many of the compatible items have a relatively low buy limit of 125, which may be fully spent in 2–3 hours of playing the Foundry, depending on the item. When used, the item will add an amount of bars that is one less than what is needed to smith it.
+
+The cheapest method for obtaining rune materials is to use rune platebodies. For other materials, players may find that [[Aneirin's Armour]] in Prifddinas has a stock of armour from mithril to rune and the [[Blacksmith]] in [[Civitas illa Fortis]] has stock from bronze to adamant that are useful for making alloys. The claws may seem like a near-universal choice for savings, but are impractical due to extremely low stocks, taking days to purchase in some cases. One alternative for metals up to mithril is to buy the required ores at the [[Ore seller.|Blast Furnace Ore Seller]] and make your own bars there, as it is cheaper and potentially quicker due to the high stock and a nearby bank.
+
+A recommendation for cheaper items to obtain for Bronze to Adamant is [[Cam Torum Blacksmith]] for Warhammers, reduce the cost per bar considerably over the [[Blacksmith]] in [[Civitas illa Fortis]].
+
+Shipwreck [[Shipwreck salvaging|salvaging]] is one method that you can use to obtain mithril and adamant weapons to smelt down. [[Plundered salvage]] commonly contains mithril scimitars; [[martial salvage]] commonly contains mithril longswords, adamant longswords and adamant 2h swords. 
+
+The tables below contain all compatible items of all metal types, their worth in bars when used and their associated costs, whether purchased from the Grand Exchange, or from an NPC vendor.
+''{{Purge|tag=span|Click here to refresh the prices on the table below.}}''
+<tabber>
+Bronze=
+{{plink|Bronze bar}} price: {{Coins|{{#vardefineecho:bb|{{GEP|Bronze bar}}}}}}
+{| class="wikitable sortable align-center-1 align-left-2 align-center-3" style="text-align:right;"
+|+ Bronze Item Prices
+! colspan="2" rowspan="2" |Item
+! rowspan="2" |Recycled<br>bars
+! colspan="4" |Grand Exchange
+! colspan="3" |Specialty store<ref group="n">Lowest price of all shops that sell.</ref>
+|-
+!GE price
+!Price per bar
+!Profit per bar<br>vs GE bars
+!Daily<br/>volume
+!Store price
+!Price per bar
+!Profit per bar<br>vs GE bars
+|-
+|{{plinkt|Bronze scimitar}}
+|1
+|{{Coins|{{GEP|Bronze scimitar}}}}
+|{{Coins|{{GEP|Bronze scimitar}}/1}}
+|{{Coins|{{#var:bb}} - {{GEP|Bronze scimitar}}/1}}
+|{{formatnum:{{GEVolume|Bronze scimitar}}}}
+|{{Coins|32}}
+|{{Coins|32 / 1}}
+|{{Coins|({{#var:bb}} - 32) / 1}}
+|-
+|{{plinkt|Bronze longsword}}
+|1
+|{{Coins|{{GEP|Bronze longsword}}}}
+|{{Coins|{{GEP|Bronze longsword}}/1}}
+|{{Coins|{{#var:bb}} - {{GEP|Bronze longsword}}/1}}
+|{{formatnum:{{GEVolume|Bronze longsword}}}}
+|{{Coins|40}}
+|{{Coins|40 / 1}}
+|{{Coins|({{#var:bb}} - 40) / 1}}
+|-
+|{{plinkt|Bronze full helm}}
+|1
+|{{Coins|{{GEP|Bronze full helm}}}}
+|{{Coins|{{GEP|Bronze full helm}}/1}}
+|{{Coins|{{#var:bb}} - {{GEP|Bronze full helm}}/1}}
+|{{formatnum:{{GEVolume|Bronze full helm}}}}
+|{{Coins|44}}
+|{{Coins|44 / 1}}
+|{{Coins|({{#var:bb}} - 44) / 1}}
+|-
+|{{plinkt|Bronze sq shield}}
+|1
+|{{Coins|{{GEP|Bronze sq shield}}}}
+|{{Coins|{{GEP|Bronze sq shield}}/1}}
+|{{Coins|{{#var:bb}} - {{GEP|Bronze sq shield}}/1}}
+|{{formatnum:{{GEVolume|Bronze sq shield}}}}
+|{{Coins|48}}
+|{{Coins|48 / 1}}
+|{{Coins|({{#var:bb}} - 48) / 1}}
+|-
+|{{plinkt|Bronze claws}}
+|1
+|{{Coins|{{GEP|Bronze claws}}}}
+|{{Coins|{{GEP|Bronze claws}}/1}}
+|{{Coins|{{#var:bb}} - {{GEP|Bronze claws}}/1}}
+|{{formatnum:{{GEVolume|Bronze claws}}}}
+|{{Coins|15}}
+|{{Coins|15 / 1}}
+|{{Coins|({{#var:bb}} - 15) / 1}}
+|-
+|{{plinkt|Bronze warhammer}}
+|2
+|{{Coins|{{GEP|Bronze warhammer}}}}
+|{{Coins|{{GEP|Bronze warhammer}} / 2}}
+|{{Coins|(({{#var:bb}} * 2) - {{GEP|Bronze warhammer}}) / 2}}
+|{{formatnum:{{GEVolume|Bronze warhammer}}}}
+|{{Coins|61}}
+|{{Coins|61 / 2}}
+|{{Coins|(({{#var:bb}} * 2) - 61) / 2}}
+|-
+|{{plinkt|Bronze battleaxe}}
+|2
+|{{Coins|{{GEP|Bronze battleaxe}}}}
+|{{Coins|{{GEP|Bronze battleaxe}} / 2}}
+|{{Coins|(({{#var:bb}} * 2) - {{GEP|Bronze battleaxe}}) / 2}}
+|{{formatnum:{{GEVolume|Bronze battleaxe}}}}
+|{{Coins|52}}
+|{{Coins|52 / 2}}
+|{{Coins|(({{#var:bb}} * 2) - 52) / 2}}
+|-
+|{{plinkt|Bronze chainbody}}
+|2
+|{{Coins|{{GEP|Bronze chainbody}}}}
+|{{Coins|{{GEP|Bronze chainbody}} / 2}}
+|{{Coins|(({{#var:bb}} * 2) - {{GEP|Bronze chainbody}}) / 2}}
+|{{formatnum:{{GEVolume|Bronze chainbody}}}}
+|{{Coins|60}}
+|{{Coins|60 / 2}}
+|{{Coins|(({{#var:bb}} * 2) - 60) / 2}}
+|-
+|{{plinkt|Bronze kiteshield}}
+|2
+|{{Coins|{{GEP|Bronze kiteshield}}}}
+|{{Coins|{{GEP|Bronze kiteshield}} / 2}}
+|{{Coins|(({{#var:bb}} * 2) - {{GEP|Bronze kiteshield}}) / 2}}
+|{{formatnum:{{GEVolume|Bronze kiteshield}}}}
+|{{Coins|68}}
+|{{Coins|68 / 2}}
+|{{Coins|(({{#var:bb}} * 2) - 68) / 2}}
+|-
+|{{plinkt|Bronze 2h sword}}
+|2
+|{{Coins|{{GEP|Bronze 2h sword}}}}
+|{{Coins|{{GEP|Bronze 2h sword}} / 2}}
+|{{Coins|(({{#var:bb}} * 2) - {{GEP|Bronze 2h sword}}) / 2}}
+|{{formatnum:{{GEVolume|Bronze 2h sword}}}}
+|{{Coins|80}}
+|{{Coins|80 / 2}}
+|{{Coins|(({{#var:bb}} * 2) - 80) / 2}}
+|-
+|{{plinkt|Bronze platelegs}}
+|2
+|{{Coins|{{GEP|Bronze platelegs}}}}
+|{{Coins|{{GEP|Bronze platelegs}} / 2}}
+|{{Coins|(({{#var:bb}} * 2) - {{GEP|Bronze platelegs}}) / 2}}
+|{{formatnum:{{GEVolume|Bronze platelegs}}}}
+|{{Coins|80}}
+|{{Coins|80 / 2}}
+|{{Coins|(({{#var:bb}} * 2) - 80) / 2}}
+|-
+|{{plinkt|Bronze plateskirt}}
+|2
+|{{Coins|{{GEP|Bronze plateskirt}}}}
+|{{Coins|{{GEP|Bronze plateskirt}} / 2}}
+|{{Coins|(({{#var:bb}} * 2) - {{GEP|Bronze plateskirt}}) / 2}}
+|{{formatnum:{{GEVolume|Bronze plateskirt}}}}
+|{{Coins|80}}
+|{{Coins|80 / 2}}
+|{{Coins|(({{#var:bb}} * 2) - 80) / 2}}
+|-
+|{{plinkt|Bronze platebody}}
+|4
+|{{Coins|{{GEP|Bronze platebody}}}}
+|{{Coins|{{GEP|Bronze platebody}} / 4}}
+|{{Coins|(({{#var:bb}} * 4) - {{GEP|Bronze platebody}}) / 4}}
+|{{formatnum:{{GEVolume|Bronze platebody}}}}
+|{{Coins|160}}
+|{{Coins|160 / 4}}
+|{{Coins|(({{#var:bb}} * 4) - 160) / 4}}
+|}
+<references group="n" />
+|-|
+Iron=
+{{plink|Iron bar}} price: {{Coins|{{#vardefineecho:ib|{{GEP|Iron bar}}}}}}
+{| class="wikitable sortable align-center-1 align-left-2 align-center-3" style="text-align: right;"
+|+ Iron Item Prices
+! colspan="2" rowspan="2" |Item
+! rowspan="2" |Recycled<br>bars
+! colspan="4" | Grand Exchange
+! colspan="3" |Specialty store<ref group="n">Lowest price of all shops that sell.</ref>
+|-
+!GE price
+!Price per bar
+!Profit per bar<br>vs GE bars
+!Daily<br/>volume
+!Store price
+!Price per bar
+!Profit per bar<br>vs GE bars
+|-
+|{{plinkt|Iron scimitar}}
+|1
+|{{Coins|{{GEP|Iron scimitar}}}}
+|{{Coins|{{GEP|Iron scimitar}}/1}}
+|{{Coins|{{#var:ib}} - {{GEP|Iron scimitar}}/1}}
+|{{formatnum:{{GEVolume|Iron scimitar}}}}
+|{{Coins|112}}
+|{{Coins|112 / 1}}
+|{{Coins|({{#var:ib}} - 112) / 1}}
+|-
+|{{plinkt|Iron longsword}}
+|1
+|{{Coins|{{GEP|Iron longsword}}}}
+|{{Coins|{{GEP|Iron longsword}}/1}}
+|{{Coins|{{#var:ib}} - {{GEP|Iron longsword}}/1}}
+|{{formatnum:{{GEVolume|Iron longsword}}}}
+|{{Coins|140}}
+|{{Coins|140 / 1}}
+|{{Coins|({{#var:ib}} - 140) / 1}}
+|-
+|{{plinkt|Iron full helm}}
+|1
+|{{Coins|{{GEP|Iron full helm}}}}
+|{{Coins|{{GEP|Iron full helm}}/1}}
+|{{Coins|{{#var:ib}} - {{GEP|Iron full helm}}/1}}
+|{{formatnum:{{GEVolume|Iron full helm}}}}
+|{{Coins|154}}
+|{{Coins|154 / 1}}
+|{{Coins|({{#var:ib}} - 154) / 1}}
+|-
+|{{plinkt|Iron sq shield}}
+|1
+|{{Coins|{{GEP|Iron sq shield}}}}
+|{{Coins|{{GEP|Iron sq shield}}/1}}
+|{{Coins|{{#var:ib}} - {{GEP|Iron sq shield}}/1}}
+|{{formatnum:{{GEVolume|Iron sq shield}}}}
+|{{Coins|168}}
+|{{Coins|168 / 1}}
+|{{Coins|({{#var:ib}} - 168) / 1}}
+|-
+|{{plinkt|Iron claws}}
+|1
+|{{Coins|{{GEP|Iron claws}}}}
+|{{Coins|{{GEP|Iron claws}}/1}}
+|{{Coins|{{#var:ib}} - {{GEP|Iron claws}}/1}}
+|{{formatnum:{{GEVolume|Iron claws}}}}
+|{{Coins|50}}
+|{{Coins|50 / 1}}
+|{{Coins|({{#var:ib}} - 50) / 1}}
+|-
+|{{plinkt|Iron warhammer}}
+|2
+|{{Coins|{{GEP|Iron warhammer}}}}
+|{{Coins|{{GEP|Iron warhammer}} / 2}}
+|{{Coins|(({{#var:ib}} * 2) - {{GEP|Iron warhammer}}) / 2}}
+|{{formatnum:{{GEVolume|Iron warhammer}}}}
+|{{Coins|173}}
+|{{Coins|173 / 2}}
+|{{Coins|(({{#var:ib}} * 2) - 173) / 2}}
+|-
+|{{plinkt|Iron battleaxe}}
+|2
+|{{Coins|{{GEP|Iron battleaxe}}}}
+|{{Coins|{{GEP|Iron battleaxe}} / 2}}
+|{{Coins|(({{#var:ib}} * 2) - {{GEP|Iron battleaxe}}) / 2}}
+|{{formatnum:{{GEVolume|Iron battleaxe}}}}
+|{{Coins|182}}
+|{{Coins|182 / 2}}
+|{{Coins|(({{#var:ib}} * 2) - 182) / 2}}
+|-
+|{{plinkt|Iron chainbody}}
+|2
+|{{Coins|{{GEP|Iron chainbody}}}}
+|{{Coins|{{GEP|Iron chainbody}} / 2}}
+|{{Coins|(({{#var:ib}} * 2) - {{GEP|Iron chainbody}}) / 2}}
+|{{formatnum:{{GEVolume|Iron chainbody}}}}
+|{{Coins|210}}
+|{{Coins|210 / 2}}
+|{{Coins|(({{#var:ib}} * 2) - 210) / 2}}
+|-
+|{{plinkt|Iron kiteshield}}
+|2
+|{{Coins|{{GEP|Iron kiteshield}}}}
+|{{Coins|{{GEP|Iron kiteshield}} / 2}}
+|{{Coins|(({{#var:ib}} * 2) - {{GEP|Iron kiteshield}}) / 2}}
+|{{formatnum:{{GEVolume|Iron kiteshield}}}}
+|{{Coins|238}}
+|{{Coins|238 / 2}}
+|{{Coins|(({{#var:ib}} * 2) - 238) / 2}}
+|-
+|{{plinkt|Iron 2h sword}}
+|2
+|{{Coins|{{GEP|Iron 2h sword}}}}
+|{{Coins|{{GEP|Iron 2h sword}} / 2}}
+|{{Coins|(({{#var:ib}} * 2) - {{GEP|Iron 2h sword}}) / 2}}
+|{{formatnum:{{GEVolume|Iron 2h sword}}}}
+|{{Coins|280}}
+|{{Coins|280 / 2}}
+|{{Coins|(({{#var:ib}} * 2) - 280) / 2}}
+|-
+|{{plinkt|Iron platelegs}}
+|2
+|{{Coins|{{GEP|Iron platelegs}}}}
+|{{Coins|{{GEP|Iron platelegs}} / 2}}
+|{{Coins|(({{#var:ib}} * 2) - {{GEP|Iron platelegs}}) / 2}}
+|{{formatnum:{{GEVolume|Iron platelegs}}}}
+|{{Coins|280}}
+|{{Coins|280 / 2}}
+|{{Coins|(({{#var:ib}} * 2) - 280) / 2}}
+|-
+|{{plinkt|Iron plateskirt}}
+|2
+|{{Coins|{{GEP|Iron plateskirt}}}}
+|{{Coins|{{GEP|Iron plateskirt}} / 2}}
+|{{Coins|(({{#var:ib}} * 2) - {{GEP|Iron plateskirt}}) / 2}}
+|{{formatnum:{{GEVolume|Iron plateskirt}}}}
+|{{Coins|280}}
+|{{Coins|280 / 2}}
+|{{Coins|(({{#var:ib}} * 2) - 280) / 2}}
+|-
+|{{plinkt|Iron platebody}}
+|4
+|{{Coins|{{GEP|Iron platebody}}}}
+|{{Coins|{{GEP|Iron platebody}} / 4}}
+|{{Coins|(({{#var:ib}} * 4) - {{GEP|Iron platebody}}) / 4}}
+|{{formatnum:{{GEVolume|Iron platebody}}}}
+|{{Coins|560}}
+|{{Coins|560 / 4}}
+|{{Coins|(({{#var:ib}} * 4) - 560) / 4}}
+|}
+<references group="n" />
+|-|
+Steel=
+{{plink|Steel bar}} price: {{Coins|{{#vardefineecho:sb|{{GEP|Steel bar}}}}}}
+{| class="wikitable sortable align-center-1 align-left-2 align-center-3" style="text-align: right;"
+|+ Steel Item Prices
+! colspan="2" rowspan="2" |Item
+! rowspan="2" |Recycled<br>bars
+! colspan="4" | Grand Exchange
+! colspan="3" |Specialty store<ref group="n">Lowest price of all shops that sell.</ref>
+|-
+!GE price
+!Price per bar
+!Profit per bar<br>vs GE bars
+!Daily<br/>volume
+!Store price
+!Price per bar
+!Profit per bar<br>vs GE bars
+|-
+|{{plinkt|Steel scimitar}}
+|1
+|{{Coins|{{GEP|Steel scimitar}}}}
+|{{Coins|{{GEP|Steel scimitar}}/1}}
+|{{Coins|{{#var:sb}} - {{GEP|Steel scimitar}}/1}}
+|{{formatnum:{{GEVolume|Steel scimitar}}}}
+|{{Coins|400}}
+|{{Coins|400 / 1}}
+|{{Coins|({{#var:sb}} - 400) / 1}}
+|-
+|{{plinkt|Steel longsword}}
+|1
+|{{Coins|{{GEP|Steel longsword}}}}
+|{{Coins|{{GEP|Steel longsword}}/1}}
+|{{Coins|{{#var:sb}} - {{GEP|Steel longsword}}/1}}
+|{{formatnum:{{GEVolume|Steel longsword}}}}
+|{{Coins|500}}
+|{{Coins|500 / 1}}
+|{{Coins|({{#var:sb}} - 500) / 1}}
+|-
+|{{plinkt|Steel full helm}}
+|1
+|{{Coins|{{GEP|Steel full helm}}}}
+|{{Coins|{{GEP|Steel full helm}}/1}}
+|{{Coins|{{#var:sb}} - {{GEP|Steel full helm}}/1}}
+|{{formatnum:{{GEVolume|Steel full helm}}}}
+|{{Coins|550}}
+|{{Coins|550 / 1}}
+|{{Coins|({{#var:sb}} - 550) / 1}}
+|-
+|{{plinkt|Steel sq shield}}
+|1
+|{{Coins|{{GEP|Steel sq shield}}}}
+|{{Coins|{{GEP|Steel sq shield}}/1}}
+|{{Coins|{{#var:sb}} - {{GEP|Steel sq shield}}/1}}
+|{{formatnum:{{GEVolume|Steel sq shield}}}}
+|{{Coins|600}}
+|{{Coins|600/ 1}}
+|{{Coins|({{#var:sb}} - 600) / 1}}
+|-
+|{{plinkt|Steel claws}}
+|1
+|{{Coins|{{GEP|Steel claws}}}}
+|{{Coins|{{GEP|Steel claws}}/1}}
+|{{Coins|{{#var:sb}} - {{GEP|Steel claws}}/1}}
+|{{formatnum:{{GEVolume|Steel claws}}}}
+|{{Coins|175}}
+|{{Coins|175 / 1}}
+|{{Coins|({{#var:sb}} - 175) / 1}}
+|-
+|{{plinkt|Steel warhammer}}
+|2
+|{{Coins|{{GEP|Steel warhammer}}}}
+|{{Coins|{{GEP|Steel warhammer}} / 2}}
+|{{Coins|(({{#var:sb}} * 2) - {{GEP|Steel warhammer}}) / 2}}
+|{{formatnum:{{GEVolume|Steel warhammer}}}}
+|{{Coins|640}}
+|{{Coins|640 / 2}}
+|{{Coins|(({{#var:sb}} * 2) - 640) / 2}}
+|-
+|{{plinkt|Steel battleaxe}}
+|2
+|{{Coins|{{GEP|Steel battleaxe}}}}
+|{{Coins|{{GEP|Steel battleaxe}} / 2}}
+|{{Coins|(({{#var:sb}} * 2) - {{GEP|Steel battleaxe}}) / 2}}
+|{{formatnum:{{GEVolume|Steel battleaxe}}}}
+|{{Coins|650}}
+|{{Coins|650 / 2}}
+|{{Coins|(({{#var:sb}} * 2) - 650) / 2}}
+|-
+|{{plinkt|Steel chainbody}}
+|2
+|{{Coins|{{GEP|Steel chainbody}}}}
+|{{Coins|{{GEP|Steel chainbody}} / 2}}
+|{{Coins|(({{#var:sb}} * 2) - {{GEP|Steel chainbody}}) / 2}}
+|{{formatnum:{{GEVolume|Steel chainbody}}}}
+|{{Coins|750}}
+|{{Coins|750 / 2}}
+|{{Coins|(({{#var:sb}} * 2) - 750) / 2}}
+|-
+|{{plinkt|Steel kiteshield}}
+|2
+|{{Coins|{{GEP|Steel kiteshield}}}}
+|{{Coins|{{GEP|Steel kiteshield}} / 2}}
+|{{Coins|(({{#var:sb}} * 2) - {{GEP|Steel kiteshield}}) / 2}}
+|{{formatnum:{{GEVolume|Steel kiteshield}}}}
+|{{Coins|807}}
+|{{Coins|807 / 2}}
+|{{Coins|(({{#var:sb}} * 2) - 807) / 2}}
+|-
+|{{plinkt|Steel 2h sword}}
+|2
+|{{Coins|{{GEP|Steel 2h sword}}}}
+|{{Coins|{{GEP|Steel 2h sword}} / 2}}
+|{{Coins|(({{#var:sb}} * 2) - {{GEP|Steel 2h sword}}) / 2}}
+|{{formatnum:{{GEVolume|Steel 2h sword}}}}
+|{{Coins|1000}}
+|{{Coins|1000 / 2}}
+|{{Coins|(({{#var:sb}} * 2) - 1000) / 2}}
+|-
+|{{plinkt|Steel platelegs}}
+|2
+|{{Coins|{{GEP|Steel platelegs}}}}
+|{{Coins|{{GEP|Steel platelegs}} / 2}}
+|{{Coins|(({{#var:sb}} * 2) - {{GEP|Steel platelegs}}) / 2}}
+|{{formatnum:{{GEVolume|Steel platelegs}}}}
+|{{Coins|1000}}
+|{{Coins|1000 / 2}}
+|{{Coins|(({{#var:sb}} * 2) - 1000) / 2}}
+|-
+|{{plinkt|Steel plateskirt}}
+|2
+|{{Coins|{{GEP|Steel plateskirt}}}}
+|{{Coins|{{GEP|Steel plateskirt}} / 2}}
+|{{Coins|(({{#var:sb}} * 2) - {{GEP|Steel plateskirt}}) / 2}}
+|{{formatnum:{{GEVolume|Steel plateskirt}}}}
+|{{Coins|1000}}
+|{{Coins|1000 / 2}}
+|{{Coins|(({{#var:sb}} * 2) - 1000) / 2}}
+|-
+|{{plinkt|Steel platebody}}
+|4
+|{{Coins|{{GEP|Steel platebody}}}}
+|{{Coins|{{GEP|Steel platebody}} / 4}}
+|{{Coins|(({{#var:sb}} * 4) - {{GEP|Steel platebody}}) / 4}}
+|{{formatnum:{{GEVolume|Steel platebody}}}}
+|{{Coins|2000}}
+|{{Coins|2000 / 4}}
+|{{Coins|(({{#var:sb}} * 4) - 2000) / 4}}
+|}
+<references group="n" />
+|-|
+Mithril=
+{{plink|Mithril bar}} price: {{Coins|{{#vardefineecho:mb|{{GEP|Mithril bar}}}}}}
+{| class="wikitable sortable align-center-1 align-left-2 align-center-3" style="text-align: right;"
+|+ Mithril Item Prices
+! colspan="2" rowspan="2" |Item
+! rowspan="2" |Recycled<br>bars
+! colspan="4" | Grand Exchange
+! colspan="3" |Specialty store<ref group="n">Lowest price of all shops that sell.</ref>
+|-
+!GE price
+!Price per bar
+!Profit per bar<br>vs GE bars
+!Daily<br/>volume
+!Store price
+!Price per bar
+!Profit per bar<br>vs GE bars
+|-
+|{{plinkt|Mithril scimitar}}
+|1
+|{{Coins|{{GEP|Mithril scimitar}}}}
+|{{Coins|{{GEP|Mithril scimitar}}/1}}
+|{{Coins|{{#var:mb}} - {{GEP|Mithril scimitar}}/1}}
+|{{formatnum:{{GEVolume|Mithril scimitar}}}}
+|{{Coins|1040}}
+|{{Coins|{{#vardefineecho:MithrilItembarIron|1040 / 1}}}}
+|{{Coins|({{#var:mb}} - 1040) / 1}}
+|-
+|{{plinkt|Mithril longsword}}
+|1
+|{{Coins|{{GEP|Mithril longsword}}}}
+|{{Coins|{{GEP|Mithril longsword}}/1}}
+|{{Coins|{{#var:mb}} - {{GEP|Mithril longsword}}/1}}
+|{{formatnum:{{GEVolume|Mithril longsword}}}}
+|{{Coins|1300}}
+|{{Coins|1300 / 1}}
+|{{Coins|({{#var:mb}} - 1300) / 1}}
+|-
+|{{plinkt|Mithril full helm}}
+|1
+|{{Coins|{{GEP|Mithril full helm}}}}
+|{{Coins|{{GEP|Mithril full helm}}/1}}
+|{{Coins|{{#var:mb}} - {{GEP|Mithril full helm}}/1}}
+|{{formatnum:{{GEVolume|Mithril full helm}}}}
+|{{Coins|1430}}
+|{{Coins|1430 / 1}}
+|{{Coins|({{#var:mb}} - 1430) / 1}}
+|-
+|{{plinkt|Mithril sq shield}}
+|1
+|{{Coins|{{GEP|Mithril sq shield}}}}
+|{{Coins|{{GEP|Mithril sq shield}}/1}}
+|{{Coins|{{#var:mb}} - {{GEP|Mithril sq shield}}/1}}
+|{{formatnum:{{GEVolume|Mithril sq shield}}}}
+|{{Coins|1716}}
+|{{Coins|1716 / 1}}
+|{{Coins|({{#var:mb}} - 1716) / 1}}
+|-
+|{{plinkt|Mithril claws}}
+|1
+|{{Coins|{{GEP|Mithril claws}}}}
+|{{Coins|{{GEP|Mithril claws}}/1}}
+|{{Coins|{{#var:mb}} - {{GEP|Mithril claws}}/1}}
+|{{formatnum:{{GEVolume|Mithril claws}}}}
+|{{Coins|522}}
+|{{Coins|522 / 1}}
+|{{Coins|({{#var:mb}} - 522) / 1}}
+|-
+|{{plinkt|Mithril warhammer}}
+|2
+|{{Coins|{{GEP|Mithril warhammer}}}}
+|{{Coins|{{GEP|Mithril warhammer}} / 2}}
+|{{Coins|(({{#var:mb}} * 2) - {{GEP|Mithril warhammer}}) / 2}}
+|{{formatnum:{{GEVolume|Mithril warhammer}}}}
+|{{Coins|1660}}
+|{{Coins|1660 / 2}}
+|{{Coins|(({{#var:mb}} * 2) - 1660) / 2}}
+|-
+|{{plinkt|Mithril battleaxe}}
+|2
+|{{Coins|{{GEP|Mithril battleaxe}}}}
+|{{Coins|{{GEP|Mithril battleaxe}} / 2}}
+|{{Coins|(({{#var:mb}} * 2) - {{GEP|Mithril battleaxe}}) / 2}}
+|{{formatnum:{{GEVolume|Mithril battleaxe}}}}
+|{{Coins|1690}}
+|{{Coins|1690 / 2}}
+|{{Coins|(({{#var:mb}} * 2) - 1690) / 2}}
+|-
+|{{plinkt|Mithril chainbody}}
+|2
+|{{Coins|{{GEP|Mithril chainbody}}}}
+|{{Coins|{{GEP|Mithril chainbody}} / 2}}
+|{{Coins|(({{#var:mb}} * 2) - {{GEP|Mithril chainbody}}) / 2}}
+|{{formatnum:{{GEVolume|Mithril chainbody}}}}
+|{{Coins|1950}}
+|{{Coins|1950 / 2}}
+|{{Coins|(({{#var:mb}} * 2) - 1950) / 2}}
+|-
+|{{plinkt|Mithril kiteshield}}
+|2
+|{{Coins|{{GEP|Mithril kiteshield}}}}
+|{{Coins|{{GEP|Mithril kiteshield}} / 2}}
+|{{Coins|(({{#var:mb}} * 2) - {{GEP|Mithril kiteshield}}) / 2}}
+|{{formatnum:{{GEVolume|Mithril kiteshield}}}}
+|{{Coins|2431}}
+|{{Coins|2431 / 2}}
+|{{Coins|(({{#var:mb}} * 2) - 2431) / 2}}
+|-
+|{{plinkt|Mithril 2h sword}}
+|2
+|{{Coins|{{GEP|Mithril 2h sword}}}}
+|{{Coins|{{GEP|Mithril 2h sword}} / 2}}
+|{{Coins|(({{#var:mb}} * 2) - {{GEP|Mithril 2h sword}}) / 2}}
+|{{formatnum:{{GEVolume|Mithril 2h sword}}}}
+|{{Coins|2600}}
+|{{Coins|2600 / 2}}
+|{{Coins|(({{#var:mb}} * 2) - 2600) / 2}}
+|-
+|{{plinkt|Mithril platelegs}}
+|2
+|{{Coins|{{GEP|Mithril platelegs}}}}
+|{{Coins|{{GEP|Mithril platelegs}} / 2}}
+|{{Coins|(({{#var:mb}} * 2) - {{GEP|Mithril platelegs}}) / 2}}
+|{{formatnum:{{GEVolume|Mithril platelegs}}}}
+|{{Coins|2600}}
+|{{Coins|2600 / 2}}
+|{{Coins|(({{#var:mb}} * 2) - 2600) / 2}}
+|-
+|{{plinkt|Mithril plateskirt}}
+|2
+|{{Coins|{{GEP|Mithril plateskirt}}}}
+|{{Coins|{{GEP|Mithril plateskirt}} / 2}}
+|{{Coins|(({{#var:mb}} * 2) - {{GEP|Mithril plateskirt}}) / 2}}
+|{{formatnum:{{GEVolume|Mithril plateskirt}}}}
+|{{Coins|2600}}
+|{{Coins|2600 / 2}}
+|{{Coins|(({{#var:mb}} * 2) - 2600) / 2}}
+|-
+|{{plinkt|Mithril platebody}}
+|4
+|{{Coins|{{GEP|Mithril platebody}}}}
+|{{Coins|{{GEP|Mithril platebody}} / 4}}
+|{{Coins|(({{#var:mb}} * 4) - {{GEP|Mithril platebody}}) / 4}}
+|{{formatnum:{{GEVolume|Mithril platebody}}}}
+|{{Coins|5200}}
+|{{Coins|5200 / 4}}
+|{{Coins|(({{#var:mb}} * 4) - 5200) / 4}}
+|}
+<references group="n" />
+|-|
+Adamantite=
+{{plink|Adamantite bar}} price: {{Coins|{{#vardefineecho:ab|{{GEP|Adamantite bar}}}}}}
+{| class="wikitable sortable align-center-1 align-left-2 align-center-3" style="text-align: right;"
+|+ Adamant Item Prices
+! colspan="2" rowspan="2" |Item
+! rowspan="2" |Recycled<br>bars
+! colspan="4" | Grand Exchange
+! colspan="3" |Specialty store<ref group="n">Lowest price of all shops that sell.</ref>
+|-
+!GE price
+!Price per bar
+!Profit per bar<br>vs GE bars
+!Daily<br/>volume
+!Store price
+!Price per bar
+!Profit per bar<br>vs GE bars
+|-
+|{{plinkt|Adamant scimitar}}
+|1
+|{{Coins|{{GEP|Adamant scimitar}}}}
+|{{Coins|{{GEP|Adamant scimitar}}/1}}
+|{{Coins|{{#var:ab}} - {{GEP|Adamant scimitar}}/1}}
+|{{formatnum:{{GEVolume|Adamant scimitar}}}}
+|{{Coins|2560}}
+|{{Coins|2560 / 1}}
+|{{Coins|({{#var:ab}} - 2560) / 1}}
+|-
+|{{plinkt|Adamant longsword}}
+|1
+|{{Coins|{{GEP|Adamant longsword}}}}
+|{{Coins|{{GEP|Adamant longsword}}/1}}
+|{{Coins|{{#var:ab}} - {{GEP|Adamant longsword}}/1}}
+|{{formatnum:{{GEVolume|Adamant longsword}}}}
+|{{Coins|3200}}
+|{{Coins|3200 / 1}}
+|{{Coins|({{#var:ab}} - 3200) / 1}}
+|-
+|{{plinkt|Adamant full helm}}
+|1
+|{{Coins|{{GEP|Adamant full helm}}}}
+|{{Coins|{{GEP|Adamant full helm}}/1}}
+|{{Coins|{{#var:ab}} - {{GEP|Adamant full helm}}/1}}
+|{{formatnum:{{GEVolume|Adamant full helm}}}}
+|{{Coins|3520}}
+|{{Coins|3520 / 1}}
+|{{Coins|({{#var:ab}} - 3520) / 1}}
+|-
+|{{plinkt|Adamant sq shield}}
+|1
+|{{Coins|{{GEP|Adamant sq shield}}}}
+|{{Coins|{{GEP|Adamant sq shield}}/1}}
+|{{Coins|{{#var:ab}} - {{GEP|Adamant sq shield}}/1}}
+|{{formatnum:{{GEVolume|Adamant sq shield}}}}
+|{{Coins|3840}}
+|{{Coins|3840/ 1}}
+|{{Coins|({{#var:ab}} - 3840) / 1}}
+|-
+|{{plinkt|Adamant claws}}
+|1
+|{{Coins|{{GEP|Adamant claws}}}}
+|{{Coins|{{GEP|Adamant claws}}/1}}
+|{{Coins|{{#var:ab}} - {{GEP|Adamant claws}}/1}}
+|{{formatnum:{{GEVolume|Adamant claws}}}}
+|{{NA}}
+|{{NA}}
+|{{NA}}
+|-
+|{{plinkt|Adamant warhammer}}
+|2
+|{{Coins|{{GEP|Adamant warhammer}}}}
+|{{Coins|{{GEP|Adamant warhammer}} / 2}}
+|{{Coins|(({{#var:ab}} * 2) - {{GEP|Adamant warhammer}}) / 2}}
+|{{formatnum:{{GEVolume|Adamant warhammer}}}}
+|{{Coins|4120}}
+|{{Coins|{{#vardefineecho:AdamantItembarIron|4120 / 2}}}}
+|{{Coins|(({{#var:ab}} * 2) - 4120) / 2}}
+|-
+|{{plinkt|Adamant battleaxe}}
+|2
+|{{Coins|{{GEP|Adamant battleaxe}}}}
+|{{Coins|{{GEP|Adamant battleaxe}} / 2}}
+|{{Coins|(({{#var:ab}} * 2) - {{GEP|Adamant battleaxe}}) / 2}}
+|{{formatnum:{{GEVolume|Adamant battleaxe}}}}
+|{{Coins|4160}}
+|{{Coins|4160 / 2}}
+|{{Coins|(({{#var:ab}} * 2) - 4160) / 2}}
+|-
+|{{plinkt|Adamant chainbody}}
+|2
+|{{Coins|{{GEP|Adamant chainbody}}}}
+|{{Coins|{{GEP|Adamant chainbody}} / 2}}
+|{{Coins|(({{#var:ab}} * 2) - {{GEP|Adamant chainbody}}) / 2}}
+|{{formatnum:{{GEVolume|Adamant chainbody}}}}
+|{{Coins|4800}}
+|{{Coins|4800 / 2}}
+|{{Coins|(({{#var:ab}} * 2) - 4800) / 2}}
+|-
+|{{plinkt|Adamant kiteshield}}
+|2
+|{{Coins|{{GEP|Adamant kiteshield}}}}
+|{{Coins|{{GEP|Adamant kiteshield}} / 2}}
+|{{Coins|(({{#var:ab}} * 2) - {{GEP|Adamant kiteshield}}) / 2}}
+|{{formatnum:{{GEVolume|Adamant kiteshield}}}}
+|{{Coins|5440}}
+|{{Coins|5440 / 2}}
+|{{Coins|(({{#var:ab}} * 2) - 5440) / 2}}
+|-
+|{{plinkt|Adamant 2h sword}}
+|2
+|{{Coins|{{GEP|Adamant 2h sword}}}}
+|{{Coins|{{GEP|Adamant 2h sword}} / 2}}
+|{{Coins|(({{#var:ab}} * 2) - {{GEP|Adamant 2h sword}}) / 2}}
+|{{formatnum:{{GEVolume|Adamant 2h sword}}}}
+|{{Coins|6400}}
+|{{Coins|6400 / 2}}
+|{{Coins|(({{#var:ab}} * 2) - 6400) / 2}}
+|-
+|{{plinkt|Adamant platelegs}}
+|2
+|{{Coins|{{GEP|Adamant platelegs}}}}
+|{{Coins|{{GEP|Adamant platelegs}} / 2}}
+|{{Coins|(({{#var:ab}} * 2) - {{GEP|Adamant platelegs}}) / 2}}
+|{{formatnum:{{GEVolume|Adamant platelegs}}}}
+|{{Coins|6400}}
+|{{Coins|6400 / 2}}
+|{{Coins|(({{#var:ab}} * 2) - 6400) / 2}}
+|-
+|{{plinkt|Adamant plateskirt}}
+|2
+|{{Coins|{{GEP|Adamant plateskirt}}}}
+|{{Coins|{{GEP|Adamant plateskirt}} / 2}}
+|{{Coins|(({{#var:ab}} * 2) - {{GEP|Adamant plateskirt}}) / 2}}
+|{{formatnum:{{GEVolume|Adamant plateskirt}}}}
+|{{Coins|6400}}
+|{{Coins|6400 / 2}}
+|{{Coins|(({{#var:ab}} * 2) - 6400) / 2}}
+|-
+|{{plinkt|Adamant platebody}}
+|4
+|{{Coins|{{GEP|Adamant platebody}}}}
+|{{Coins|{{GEP|Adamant platebody}} / 4}}
+|{{Coins|(({{#var:ab}} * 4) - {{GEP|Adamant platebody}}) / 4}}
+|{{formatnum:{{GEVolume|Adamant platebody}}}}
+|{{Coins|16640}}
+|{{Coins|16640 / 4}}
+|{{Coins|(({{#var:ab}} * 4) - 16640) / 4}}
+|}
+<references group="n" />
+|-|
+Runite=
+{{plink|Runite bar}} price: {{Coins|{{#vardefineecho:rb|{{GEP|Runite bar}}}}}}
+{| class="wikitable sortable align-center-1 align-left-2 align-center-3" style="text-align: right;"
+|+ Rune Item Prices
+! colspan="2" rowspan="2" |Item
+! rowspan="2" |Recycled<br>bars
+! colspan="4" | Grand Exchange
+! colspan="3" |Specialty store<ref group="n">Lowest price of all shops that sell.</ref>
+|-
+!GE price
+!Price per bar
+!Profit per bar<br>vs GE bars
+!Daily<br/>volume
+!Store price
+!Price per bar
+!Profit per bar<br>vs GE bars
+|-
+|{{plinkt|Rune scimitar}}
+|1
+|{{Coins|{{GEP|Rune scimitar}}}}
+|{{Coins|{{GEP|Rune scimitar}}/1}}
+|{{Coins|{{#var:rb}} - {{GEP|Rune scimitar}}/1}}
+|{{formatnum:{{GEVolume|Rune scimitar}}}}
+|{{Coins|38400}}
+|{{Coins|38400 / 1}}
+|{{Coins|({{#var:rb}} - 38400) / 1}}
+|-
+|{{plinkt|Rune longsword}}
+|1
+|{{Coins|{{GEP|Rune longsword}}}}
+|{{Coins|{{GEP|Rune longsword}}/1}}
+|{{Coins|{{#var:rb}} - {{GEP|Rune longsword}}/1}}
+|{{formatnum:{{GEVolume|Rune longsword}}}}
+|{{Coins|32000}}
+|{{Coins|32000 / 1}}
+|{{Coins|({{#var:rb}} - 32000) / 1}}
+|-
+|{{plinkt|Rune full helm}}
+|1
+|{{Coins|{{GEP|Rune full helm}}}}
+|{{Coins|{{GEP|Rune full helm}}/1}}
+|{{Coins|{{#var:rb}} - {{GEP|Rune full helm}}/1}}
+|{{formatnum:{{GEVolume|Rune full helm}}}}
+|{{Coins|35200}}
+|{{Coins|35200 / 1}}
+|{{Coins|({{#var:rb}} - 35200) / 1}}
+|-
+|{{plinkt|Rune sq shield}}
+|1
+|{{Coins|{{GEP|Rune sq shield}}}}
+|{{Coins|{{GEP|Rune sq shield}}/1}}
+|{{Coins|{{#var:rb}} - {{GEP|Rune sq shield}}/1}}
+|{{formatnum:{{GEVolume|Rune sq shield}}}}
+|{{NA}}
+|{{NA}}
+|{{NA}}
+|-
+|{{plinkt|Rune claws}}
+|1
+|{{Coins|{{GEP|Rune claws}}}}
+|{{Coins|{{GEP|Rune claws}}/1}}
+|{{Coins|{{#var:rb}} - {{GEP|Rune claws}}/1}}
+|{{formatnum:{{GEVolume|Rune claws}}}}
+|{{NA}}
+|{{NA}}
+|{{NA}}
+|-
+|{{plinkt|Rune warhammer}}
+|2
+|{{Coins|{{GEP|Rune warhammer}}}}
+|{{Coins|{{GEP|Rune warhammer}} / 2}}
+|{{Coins|(({{#var:rb}} * 2) - {{GEP|Rune warhammer}}) / 2}}
+|{{formatnum:{{GEVolume|Rune warhammer}}}}
+|{{NA}}
+|{{NA}}
+|{{NA}}
+|-
+|{{plinkt|Rune battleaxe}}
+|2
+|{{Coins|{{GEP|Rune battleaxe}}}}
+|{{Coins|{{GEP|Rune battleaxe}} / 2}}
+|{{Coins|(({{#var:rb}} * 2) - {{GEP|Rune battleaxe}}) / 2}}
+|{{formatnum:{{GEVolume|Rune battleaxe}}}}
+|{{NA}}
+|{{NA}}
+|{{NA}}
+|-
+|{{plinkt|Rune chainbody}}
+|2
+|{{Coins|{{GEP|Rune chainbody}}}}
+|{{Coins|{{GEP|Rune chainbody}} / 2}}
+|{{Coins|(({{#var:rb}} * 2) - {{GEP|Rune chainbody}}) / 2}}
+|{{formatnum:{{GEVolume|Rune chainbody}}}}
+|{{Coins|47500}}
+|{{Coins|47500 / 2}}
+|{{Coins|(({{#var:rb}} * 2) - 47500) / 2}}
+|-
+|{{plinkt|Rune kiteshield}}
+|2
+|{{Coins|{{GEP|Rune kiteshield}}}}
+|{{Coins|{{GEP|Rune kiteshield}} / 2}}
+|{{Coins|(({{#var:rb}} * 2) - {{GEP|Rune kiteshield}}) / 2}}
+|{{formatnum:{{GEVolume|Rune kiteshield}}}}
+|{{NA}}
+|{{NA}}
+|{{NA}}
+|-
+|{{plinkt|Rune 2h sword}}
+|2
+|{{Coins|{{GEP|Rune 2h sword}}}}
+|{{Coins|{{GEP|Rune 2h sword}} / 2}}
+|{{Coins|(({{#var:rb}} * 2) - {{GEP|Rune 2h sword}}) / 2}}
+|{{formatnum:{{GEVolume|Rune 2h sword}}}}
+|{{NA}}
+|{{NA}}
+|{{NA}}
+|-
+|{{plinkt|Rune platelegs}}
+|2
+|{{Coins|{{GEP|Rune platelegs}}}}
+|{{Coins|{{GEP|Rune platelegs}} / 2}}
+|{{Coins|(({{#var:rb}} * 2) - {{GEP|Rune platelegs}}) / 2}}
+|{{formatnum:{{GEVolume|Rune platelegs}}}}
+|{{Coins|60800}}
+|{{Coins|60800 / 2}}
+|{{Coins|(({{#var:rb}} * 2) - 60800) / 2}}
+|-
+|{{plinkt|Rune plateskirt}}
+|2
+|{{Coins|{{GEP|Rune plateskirt}}}}
+|{{Coins|{{GEP|Rune plateskirt}} / 2}}
+|{{Coins|(({{#var:rb}} * 2) - {{GEP|Rune plateskirt}}) / 2}}
+|{{formatnum:{{GEVolume|Rune plateskirt}}}}
+|{{Coins|60800}}
+|{{Coins|60800 / 2}}
+|{{Coins|(({{#var:rb}} * 2) - 60800) / 2}}
+|-
+|{{plinkt|Rune platebody}}
+|4
+|{{Coins|{{GEP|Rune platebody}}}}
+|{{Coins|{{GEP|Rune platebody}} / 4}}
+|{{Coins|(({{#var:rb}} * 4) - {{GEP|Rune platebody}}) / 4}}
+|{{formatnum:{{GEVolume|Rune platebody}}}}
+|{{Coins|84500}}
+|{{Coins|{{#vardefineecho:RuneItembarIron|84500 / 4}}}}
+|{{Coins|(({{#var:rb}} * 4) - 84500) / 4}}
+|}
+<references group="n" />
+|-|
+Overview=
+{| class="wikitable"
+|+
+!colspan="2" |Bar type
+!GE price
+!Item price per bar
+!colspan="2" |Cheapest item
+|-
+|{{plinkt|Bronze bar}}
+|{{Coins|{{GEP|Bronze bar}}}}
+|{{Coins|{{#vardefineecho:BronzeItembar | {{Min|{{GEP| Bronze scimitar}}|{{GEP|Bronze longsword}}|{{GEP|Bronze full helm}}|{{GEP|Bronze sq shield}}|{{GEP|Bronze claws}}|{{GEP|Bronze warhammer}}/2|{{GEP|Bronze battleaxe}}/2|{{GEP|Bronze chainbody}}/2|{{GEP|Bronze kiteshield}}/2|{{GEP|Bronze 2h sword}}/2|{{GEP|Bronze platelegs}}/2|{{GEP|Bronze plateskirt}}/2|{{GEP|Bronze platebody }}/4}}}}}}
+|{{#switch:{{#var:BronzeItembar}}<!--
+-->|{{#expr:{{GEP|Bronze scimitar}}}}={{#vardefine:BronzeItem|Bronze scimitar}}<!--
+-->|{{#expr:{{GEP|Bronze longsword}}}}={{#vardefine:BronzeItem|Bronze longsword}}<!--
+-->|{{#expr:{{GEP|Bronze full helm}}}}={{#vardefine:BronzeItem|Bronze full helm}}<!--
+-->|{{#expr:{{GEP|Bronze sq shield}}}}={{#vardefine:BronzeItem|Bronze sq shield}}<!--
+-->|{{#expr:{{GEP|Bronze claws}}}}={{#vardefine:BronzeItem|Bronze claws}}<!--
+-->|{{#expr:{{GEP|Bronze warhammer}}/2}}={{#vardefine:BronzeItem|Bronze warhammer}}<!--
+-->|{{#expr:{{GEP|Bronze battleaxe}}/2}}={{#vardefine:BronzeItem|Bronze battleaxe}}<!--
+-->|{{#expr:{{GEP|Bronze chainbody}}/2}}={{#vardefine:BronzeItem|Bronze chainbody}}<!--
+-->|{{#expr:{{GEP|Bronze kiteshield}}/2}}={{#vardefine:BronzeItem|Bronze kiteshield}}<!--
+-->|{{#expr:{{GEP|Bronze 2h sword}}/2}}={{#vardefine:BronzeItem|Bronze 2h sword}}<!--
+-->|{{#expr:{{GEP|Bronze platelegs}}/2}}={{#vardefine:BronzeItem|Bronze platelegs}}<!--
+-->|{{#expr:{{GEP|Bronze plateskirt}}/2}}={{#vardefine:BronzeItem|Bronze plateskirt}}<!--
+-->|{{#expr:{{GEP|Bronze platebody }}/4}}={{#vardefine:BronzeItem|Bronze platebody }}<!--
+-->}}<!--
+-->{{plinkt|{{#var:BronzeItem}}}}
+|-
+|{{plinkt|Iron bar}}
+|{{Coins|{{GEP|Iron bar}}}}
+|{{Coins|{{#vardefine:IronItembar | {{Min|{{GEP| Iron scimitar}}|{{GEP|Iron longsword}}|{{GEP|Iron full helm}}|{{GEP|Iron sq shield}}|{{GEP|Iron claws}}|{{GEP|Iron warhammer}}/2|{{GEP|Iron battleaxe}}/2|{{GEP|Iron chainbody}}/2|{{GEP|Iron kiteshield}}/2|{{GEP|Iron 2h sword}}/2|{{GEP|Iron platelegs}}/2|{{GEP|Iron plateskirt}}/2|{{GEP|Iron platebody }}/4}}}}{{#var:IronItembar}}}}
+|{{#switch:{{#var:IronItembar}}<!--
+-->|{{#expr:{{GEP|Iron scimitar}}}}={{#vardefine:IronItem|Iron scimitar}}<!--
+-->|{{#expr:{{GEP|Iron longsword}}}}={{#vardefine:IronItem|Iron longsword}}<!--
+-->|{{#expr:{{GEP|Iron full helm}}}}={{#vardefine:IronItem|Iron full helm}}<!--
+-->|{{#expr:{{GEP|Iron sq shield}}}}={{#vardefine:IronItem|Iron sq shield}}<!--
+-->|{{#expr:{{GEP|Iron claws}}}}={{#vardefine:IronItem|Iron claws}}<!--
+-->|{{#expr:{{GEP|Iron warhammer}}/2}}={{#vardefine:IronItem|Iron warhammer}}<!--
+-->|{{#expr:{{GEP|Iron battleaxe}}/2}}={{#vardefine:IronItem|Iron battleaxe}}<!--
+-->|{{#expr:{{GEP|Iron chainbody}}/2}}={{#vardefine:IronItem|Iron chainbody}}<!--
+-->|{{#expr:{{GEP|Iron kiteshield}}/2}}={{#vardefine:IronItem|Iron kiteshield}}<!--
+-->|{{#expr:{{GEP|Iron 2h sword}}/2}}={{#vardefine:IronItem|Iron 2h sword}}<!--
+-->|{{#expr:{{GEP|Iron platelegs}}/2}}={{#vardefine:IronItem|Iron platelegs}}<!--
+-->|{{#expr:{{GEP|Iron plateskirt}}/2}}={{#vardefine:IronItem|Iron plateskirt}}<!--
+-->|{{#expr:{{GEP|Iron platebody }}/4}}={{#vardefine:IronItem|Iron platebody }}<!--
+-->}}<!--
+-->{{plinkt|{{#var:IronItem}}}}
+|-
+|{{plinkt|Steel bar}}
+|{{Coins|{{GEP|Steel bar}}}}
+|{{Coins|{{#vardefine:SteelItembar | {{Min|{{GEP| Steel scimitar}}|{{GEP|Steel longsword}}|{{GEP|Steel full helm}}|{{GEP|Steel sq shield}}|{{GEP|Steel claws}}|{{GEP|Steel warhammer}}/2|{{GEP|Steel battleaxe}}/2|{{GEP|Steel chainbody}}/2|{{GEP|Steel kiteshield}}/2|{{GEP|Steel 2h sword}}/2|{{GEP|Steel platelegs}}/2|{{GEP|Steel plateskirt}}/2|{{GEP|Steel platebody }}/4}}}}{{#var:SteelItembar}}}}
+|{{#switch:{{#var:SteelItembar}}<!--
+-->|{{#expr:{{GEP|Steel scimitar}}}}={{#vardefine:SteelItem|Steel scimitar}}<!--
+-->|{{#expr:{{GEP|Steel longsword}}}}={{#vardefine:SteelItem|Steel longsword}}<!--
+-->|{{#expr:{{GEP|Steel full helm}}}}={{#vardefine:SteelItem|Steel full helm}}<!--
+-->|{{#expr:{{GEP|Steel sq shield}}}}={{#vardefine:SteelItem|Steel sq shield}}<!--
+-->|{{#expr:{{GEP|Steel claws}}}}={{#vardefine:SteelItem|Steel claws}}<!--
+-->|{{#expr:{{GEP|Steel warhammer}}/2}}={{#vardefine:SteelItem|Steel warhammer}}<!--
+-->|{{#expr:{{GEP|Steel battleaxe}}/2}}={{#vardefine:SteelItem|Steel battleaxe}}<!--
+-->|{{#expr:{{GEP|Steel chainbody}}/2}}={{#vardefine:SteelItem|Steel chainbody}}<!--
+-->|{{#expr:{{GEP|Steel kiteshield}}/2}}={{#vardefine:SteelItem|Steel kiteshield}}<!--
+-->|{{#expr:{{GEP|Steel 2h sword}}/2}}={{#vardefine:SteelItem|Steel 2h sword}}<!--
+-->|{{#expr:{{GEP|Steel platelegs}}/2}}={{#vardefine:SteelItem|Steel platelegs}}<!--
+-->|{{#expr:{{GEP|Steel plateskirt}}/2}}={{#vardefine:SteelItem|Steel plateskirt}}<!--
+-->|{{#expr:{{GEP|Steel platebody }}/4}}={{#vardefine:SteelItem|Steel platebody }}<!--
+-->}}<!--
+-->{{plinkt|{{#var:SteelItem}}}}
+|-
+|{{plinkt|Mithril bar}}
+|{{Coins|{{GEP|Mithril bar}}}}
+|{{Coins|{{#vardefine:MithrilItembar | {{Min|{{GEP| Mithril scimitar}}|{{GEP|Mithril longsword}}|{{GEP|Mithril full helm}}|{{GEP|Mithril sq shield}}|{{GEP|Mithril claws}}|{{GEP|Mithril warhammer}}/2|{{GEP|Mithril battleaxe}}/2|{{GEP|Mithril chainbody}}/2|{{GEP|Mithril kiteshield}}/2|{{GEP|Mithril 2h sword}}/2|{{GEP|Mithril platelegs}}/2|{{GEP|Mithril plateskirt}}/2|{{GEP|Mithril platebody }}/4}}}}{{#var:MithrilItembar}}}}
+|{{#switch:{{#var:MithrilItembar}}<!--
+-->|{{#expr:{{GEP|Mithril scimitar}}}}={{#vardefine:MithrilItem|Mithril scimitar}}<!--
+-->|{{#expr:{{GEP|Mithril longsword}}}}={{#vardefine:MithrilItem|Mithril longsword}}<!--
+-->|{{#expr:{{GEP|Mithril full helm}}}}={{#vardefine:MithrilItem|Mithril full helm}}<!--
+-->|{{#expr:{{GEP|Mithril sq shield}}}}={{#vardefine:MithrilItem|Mithril sq shield}}<!--
+-->|{{#expr:{{GEP|Mithril claws}}}}={{#vardefine:MithrilItem|Mithril claws}}<!--
+-->|{{#expr:{{GEP|Mithril warhammer}}/2}}={{#vardefine:MithrilItem|Mithril warhammer}}<!--
+-->|{{#expr:{{GEP|Mithril battleaxe}}/2}}={{#vardefine:MithrilItem|Mithril battleaxe}}<!--
+-->|{{#expr:{{GEP|Mithril chainbody}}/2}}={{#vardefine:MithrilItem|Mithril chainbody}}<!--
+-->|{{#expr:{{GEP|Mithril kiteshield}}/2}}={{#vardefine:MithrilItem|Mithril kiteshield}}<!--
+-->|{{#expr:{{GEP|Mithril 2h sword}}/2}}={{#vardefine:MithrilItem|Mithril 2h sword}}<!--
+-->|{{#expr:{{GEP|Mithril platelegs}}/2}}={{#vardefine:MithrilItem|Mithril platelegs}}<!--
+-->|{{#expr:{{GEP|Mithril plateskirt}}/2}}={{#vardefine:MithrilItem|Mithril plateskirt}}<!--
+-->|{{#expr:{{GEP|Mithril platebody }}/4}}={{#vardefine:MithrilItem|Mithril platebody }}<!--
+-->}}<!--
+-->{{plinkt|{{#var:MithrilItem}}}}
+|-
+|{{plinkt|Adamantite bar}}
+|{{Coins|{{GEP|Adamantite bar}}}}
+|{{Coins|{{#vardefine:AdamantItembar | {{Min|{{GEP| Adamant scimitar}}|{{GEP|Adamant longsword}}|{{GEP|Adamant full helm}}|{{GEP|Adamant sq shield}}|{{GEP|Adamant claws}}|{{GEP|Adamant warhammer}}/2|{{GEP|Adamant battleaxe}}/2|{{GEP|Adamant chainbody}}/2|{{GEP|Adamant kiteshield}}/2|{{GEP|Adamant 2h sword}}/2|{{GEP|Adamant platelegs}}/2|{{GEP|Adamant plateskirt}}/2|{{GEP|Adamant platebody }}/4}}}}{{#var:AdamantItembar}}}}
+|{{#switch:{{#var:AdamantItembar}}<!--
+-->|{{#expr:{{GEP|Adamant scimitar}}}}={{#vardefine:AdamantItem|Adamant scimitar}}<!--
+-->|{{#expr:{{GEP|Adamant longsword}}}}={{#vardefine:AdamantItem|Adamant longsword}}<!--
+-->|{{#expr:{{GEP|Adamant full helm}}}}={{#vardefine:AdamantItem|Adamant full helm}}<!--
+-->|{{#expr:{{GEP|Adamant sq shield}}}}={{#vardefine:AdamantItem|Adamant sq shield}}<!--
+-->|{{#expr:{{GEP|Adamant claws}}}}={{#vardefine:AdamantItem|Adamant claws}}<!--
+-->|{{#expr:{{GEP|Adamant warhammer}}/2}}={{#vardefine:AdamantItem|Adamant warhammer}}<!--
+-->|{{#expr:{{GEP|Adamant battleaxe}}/2}}={{#vardefine:AdamantItem|Adamant battleaxe}}<!--
+-->|{{#expr:{{GEP|Adamant chainbody}}/2}}={{#vardefine:AdamantItem|Adamant chainbody}}<!--
+-->|{{#expr:{{GEP|Adamant kiteshield}}/2}}={{#vardefine:AdamantItem|Adamant kiteshield}}<!--
+-->|{{#expr:{{GEP|Adamant 2h sword}}/2}}={{#vardefine:AdamantItem|Adamant 2h sword}}<!--
+-->|{{#expr:{{GEP|Adamant platelegs}}/2}}={{#vardefine:AdamantItem|Adamant platelegs}}<!--
+-->|{{#expr:{{GEP|Adamant plateskirt}}/2}}={{#vardefine:AdamantItem|Adamant plateskirt}}<!--
+-->|{{#expr:{{GEP|Adamant platebody }}/4}}={{#vardefine:AdamantItem|Adamant platebody }}<!--
+-->}}<!--
+-->{{plinkt|{{#var:AdamantItem}}}}
+|-
+|{{plinkt|Runite bar}}
+|{{Coins|{{GEP|Runite bar}}}}
+|{{Coins|{{#vardefineecho:RuneItembar | {{Min|{{GEP| Rune scimitar}}|{{GEP|Rune longsword}}|{{GEP|Rune full helm}}|{{GEP|Rune sq shield}}|{{GEP|Rune claws}}|{{GEP|Rune warhammer}}/2|{{GEP|Rune battleaxe}}/2|{{GEP|Rune chainbody}}/2|{{GEP|Rune kiteshield}}/2|{{GEP|Rune 2h sword}}/2|{{GEP|Rune platelegs}}/2|{{GEP|Rune plateskirt}}/2|{{GEP|Rune platebody }}/4}}}}}}
+|{{#switch:{{#var:RuneItembar}}<!--
+-->|{{#expr:{{GEP|Rune scimitar}}}}={{#vardefine:RuneItem|Rune scimitar}}<!--
+-->|{{#expr:{{GEP|Rune longsword}}}}={{#vardefine:RuneItem|Rune longsword}}<!--
+-->|{{#expr:{{GEP|Rune full helm}}}}={{#vardefine:RuneItem|Rune full helm}}<!--
+-->|{{#expr:{{GEP|Rune sq shield}}}}={{#vardefine:RuneItem|Rune sq shield}}<!--
+-->|{{#expr:{{GEP|Rune claws}}}}={{#vardefine:RuneItem|Rune claws}}<!--
+-->|{{#expr:{{GEP|Rune warhammer}}/2}}={{#vardefine:RuneItem|Rune warhammer}}<!--
+-->|{{#expr:{{GEP|Rune battleaxe}}/2}}={{#vardefine:RuneItem|Rune battleaxe}}<!--
+-->|{{#expr:{{GEP|Rune chainbody}}/2}}={{#vardefine:RuneItem|Rune chainbody}}<!--
+-->|{{#expr:{{GEP|Rune kiteshield}}/2}}={{#vardefine:RuneItem|Rune kiteshield}}<!--
+-->|{{#expr:{{GEP|Rune 2h sword}}/2}}={{#vardefine:RuneItem|Rune 2h sword}}<!--
+-->|{{#expr:{{GEP|Rune platelegs}}/2}}={{#vardefine:RuneItem|Rune platelegs}}<!--
+-->|{{#expr:{{GEP|Rune plateskirt}}/2}}={{#vardefine:RuneItem|Rune plateskirt}}<!--
+-->|{{#expr:{{GEP|Rune platebody }}/4}}={{#vardefine:RuneItem|Rune platebody }}<!--
+-->}}<!--
+-->{{plinkt|{{#var:RuneItem}}}}
+|}
+
+
+</tabber>
+
+===Smithing items to be used in the Giants' Foundry===
+Players may think that smithing a stock of bars into equipment for Giant's Foundry would be a way to "double-dip" your bars and be more cost efficient. While this may seem more efficient, it actually is less efficient and more expensive, reducing the amount of XP and GP per bar compared to using the bars at the foundry directly.
+
+For example, using 126 steel bars and 126 mithril bars directly at the foundry would result in approximately ~81k XP across 9 games (~9011 per game). Even if you minimise the loss of bars by converting them into platebodies at a 3:1 ratio, you lose out on two full games of giants foundry and only get {{#vardefineecho:directxp|{{#expr:(37.5 + 50) * 126}}}} XP for the direct smithing. This process results in an XP total of only ~74k XP.
+
+==Metal score==
+===Pure metals===
+{| class="wikitable align-left-1 align-left-2 align-center-3" style="text-align:center;"
+!Bar
+!Level
+!Score
+|-
+|{{plinkp|bronze bar}} Bronze
+|{{SCP|Smithing|15}}
+|10
+|-
+|{{plinkp|Iron bar}} Iron
+|{{SCP|Smithing|15}}
+|20
+|-
+|{{plinkp|Steel bar}} Steel
+|{{SCP|Smithing|30}}
+|30
+|-
+|{{plinkp|Mithril bar}} Mithril
+|{{SCP|Smithing|50}}
+|40
+|-
+|{{plinkp|Adamant bar}} Adamant
+|{{SCP|Smithing|70}}
+|50
+|-
+|{{plinkp|Rune bar}} Rune
+|{{SCP|Smithing|85}}
+|60
+|}
+
+===Alloys===
+The highest metal score for each bar combination is highlighted.
+
+{| class="wikitable sortable align-left-1 align-left-2 align-left-3" style="text-align:center;"
+! rowspan="2" class="unsortable" |Bar 1
+! rowspan="2" class="unsortable" |Bar 2
+! rowspan="2" |Level
+!# of Bar 1
+!27
+!26
+!25
+!24
+!23
+!22
+!21
+!20
+!19
+!18
+!17
+!16
+!15
+!14
+!13
+!12
+!11
+!10
+!9
+!8
+!7
+!6
+!5
+!4
+!3
+!2
+!1
+|-
+!class="unsortable" |# of Bar 2
+!class="unsortable" |1
+!class="unsortable" |2
+!class="unsortable" |3
+!class="unsortable" |4
+!class="unsortable" |5
+!class="unsortable" |6
+!class="unsortable" |7
+!class="unsortable" |8
+!class="unsortable" |9
+!class="unsortable" |10
+!class="unsortable" |11
+!class="unsortable" |12
+!class="unsortable" |13
+!class="unsortable" |14
+!class="unsortable" |15
+!class="unsortable" |16
+!class="unsortable" |17
+!class="unsortable" |18
+!class="unsortable" |19
+!class="unsortable" |20
+!class="unsortable" |21
+!class="unsortable" |22
+!class="unsortable" |23
+!class="unsortable" |24
+!class="unsortable" |25
+!class="unsortable" |26
+!class="unsortable" |27
+|-
+|{{plinkp|bronze bar}} Bronze
+|{{plinkp|iron bar}} Iron
+|{{SCP|Smithing|15}}
+! rowspan="15" |Metal
+Score
+|11
+|12
+|12
+|13
+|14
+|15
+|16
+|16
+|17
+|18
+|18
+|19
+|19
+|20
+|20
+|20
+|20
+|20
+|{{Yes|'''21'''}}
+|{{Yes|'''21'''}}
+|{{Yes|'''21'''}}
+|{{Yes|'''21'''}}
+|{{Yes|'''21'''}}
+|20
+|20
+|20
+|20
+|-
+|{{plinkp|bronze bar}} Bronze
+|{{plinkp|steel bar}} Steel
+|{{SCP|Smithing|30}}
+|11
+|13
+|15
+|16
+|17
+|19
+|20
+|21
+|22
+|24
+|25
+|25
+|26
+|27
+|28
+|28
+|29
+|29
+|{{Yes|'''30'''}}
+|{{Yes|'''30'''}}
+|{{Yes|'''30'''}}
+|{{Yes|'''30'''}}
+|{{Yes|'''30'''}}
+|{{Yes|'''30'''}}
+|{{Yes|'''30'''}}
+|{{Yes|'''30'''}}
+|{{Yes|'''30'''}}
+|-
+|{{plinkp|bronze bar}} Bronze
+|{{plinkp|mithril bar}} Mithril
+|{{SCP|Smithing|50}}
+|12
+|14
+|17
+|19
+|21
+|23
+|25
+|26
+|28
+|29
+|31
+|32
+|33
+|35
+|36
+|36
+|37
+|38
+|39
+|39
+|{{Yes|'''40'''}}
+|{{Yes|'''40'''}}
+|{{Yes|'''40'''}}
+|{{Yes|'''40'''}}
+|{{Yes|'''40'''}}
+|{{Yes|'''40'''}}
+|{{Yes|'''40'''}}
+|-
+|{{plinkp|bronze bar}} Bronze
+|{{plinkp|Adamant bar}} Adamant
+|{{SCP|Smithing|70}}
+|13
+|16
+|19
+|21
+|24
+|26
+|29
+|31
+|33
+|35
+|37
+|39
+|41
+|42
+|43
+|45
+|46
+|47
+|48
+|48
+|49
+|49
+|{{Yes|'''50'''}}
+|{{Yes|'''50'''}}
+|{{Yes|'''50'''}}
+|{{Yes|'''50'''}}
+|{{Yes|'''50'''}}
+|-
+|{{plinkp|bronze bar}} Bronze
+|{{plinkp|rune bar}} Rune
+|{{SCP|Smithing|85}}
+|13
+|17
+|21
+|24
+|27
+|30
+|33
+|36
+|39
+|41
+|43
+|46
+|48
+|50
+|51
+|53
+|54
+|55
+|57
+|57
+|58
+|59
+|59
+|{{Yes|'''60'''}}
+|{{Yes|'''60'''}}
+|{{Yes|'''60'''}}
+|{{Yes|'''60'''}}
+|-
+|{{plinkp|iron bar}} Iron
+|{{plinkp|steel bar}} Steel
+|{{SCP|Smithing|30}}
+|22
+|24
+|26
+|28
+|30
+|32
+|33
+|35
+|36
+|37
+|38
+|38
+|39
+|{{Yes|'''40'''}}
+|{{Yes|'''40'''}}
+|{{Yes|'''40'''}}
+|{{Yes|'''40'''}}
+|{{Yes|'''40'''}}
+|39
+|39
+|38
+|37
+|37
+|35
+|34
+|33
+|31
+|-
+|{{plinkp|iron bar}} Iron
+|{{plinkp|mithril bar}} Mithril
+|{{SCP|Smithing|50}}
+|23
+|26
+|29
+|32
+|35
+|37
+|40
+|42
+|43
+|45
+|46
+|48
+|49
+|50
+|50
+|{{Yes|'''51'''}}
+|{{Yes|'''51'''}}
+|{{Yes|'''51'''}}
+|{{Yes|'''51'''}}
+|50
+|50
+|49
+|48
+|46
+|45
+|43
+|42
+|-
+|{{plinkp|Iron bar}} Iron
+|{{plinkp|Adamant bar}} Adamant
+|{{SCP|Smithing|70}}
+|24
+|28
+|32
+|36
+|40
+|43
+|46
+|48
+|51
+|53
+|55
+|57
+|58
+|60
+|60
+|61
+|{{Yes|'''62'''}}
+|{{Yes|'''62'''}}
+|{{Yes|'''62'''}}
+|61
+|61
+|60
+|59
+|57
+|56
+|54
+|52
+|-
+|{{plinkp|Iron bar}} Iron
+|{{plinkp|Rune bar}} Rune
+|{{SCP|Smithing|85}}
+|25
+|30
+|35
+|40
+|44
+|48
+|52
+|55
+|59
+|61
+|64
+|66
+|68
+|70
+|71
+|72
+|72
+|{{Yes|'''73'''}}
+|{{Yes|'''73'''}}
+|{{Yes|'''73'''}}
+|72
+|71
+|70
+|68
+|67
+|65
+|62
+|-
+|{{plinkp|Steel bar}} Steel
+|{{plinkp|Mithril bar}} Mithril
+|{{SCP|Smithing|50}}
+|34
+|38
+|42
+|46
+|49
+|52
+|55
+|57
+|59
+|61
+|62
+|63
+|64
+|{{Yes|'''65'''}}
+|{{Yes|'''65'''}}
+|{{Yes|'''65'''}}
+|64
+|63
+|62
+|61
+|60
+|58
+|55
+|53
+|50
+|47
+|43
+|-
+|{{plinkp|Steel bar}} Steel
+|{{plinkp|Adamant bar}} Adamant
+|{{SCP|Smithing|70}}
+|35
+|41
+|46
+|51
+|55
+|59
+|63
+|66
+|69
+|71
+|73
+|75
+|76
+|77
+|{{Yes|'''78'''}}
+|{{Yes|'''78'''}}
+|77
+|77
+|76
+|74
+|73
+|70
+|68
+|65
+|62
+|58
+|54
+|-
+|{{plinkp|steel bar}} Steel
+|{{plinkp|rune bar}} Rune
+|{{SCP|Smithing|85}}
+|37
+|44
+|50
+|56
+|61
+|66
+|71
+|75
+|78
+|82
+|84
+|86
+|88
+|90
+|90
+|{{Yes|'''91'''}}
+|{{Yes|'''91'''}}
+|90
+|89
+|88
+|86
+|83
+|81
+|77
+|74
+|69
+|65
+|-
+|{{plinkp|mithril bar}} Mithril
+|{{plinkp|adamant bar}} Adamant
+|{{SCP|Smithing|70}}
+|47
+|53
+|60
+|65
+|71
+|75
+|80
+|83
+|86
+|89
+|91
+|93
+|94
+|{{Yes|'''95'''}}
+|{{Yes|'''95'''}}
+|94
+|93
+|92
+|90
+|87
+|85
+|81
+|77
+|73
+|68
+|62
+|56
+|-
+|{{plinkp|mithril bar}} Mithril
+|{{plinkp|rune bar}} Rune
+|{{SCP|Smithing|85}}
+|48
+|57
+|65
+|72
+|78
+|84
+|90
+|94
+|98
+|102
+|105
+|107
+|108
+|{{Yes|'''110'''}}
+|{{Yes|'''110'''}}
+|{{Yes|'''110'''}}
+|109
+|107
+|105
+|103
+|100
+|96
+|91
+|86
+|80
+|74
+|67
+|-
+|{{plinkp|adamant bar}} Adamant
+|{{plinkp|rune bar}} Rune
+|{{SCP|Smithing|85}}
+|60
+|70
+|79
+|88
+|95
+|102
+|108
+|114
+|118
+|122
+|125
+|127
+|129
+|{{Yes|'''130'''}}
+|129
+|129
+|127
+|125
+|122
+|118
+|113
+|108
+|102
+|95
+|87
+|79
+|69
+|}
+
+{| class="wikitable sortable" style="text-align:center;"
+! Alloy tier
+!Metal score
+!Sections
+|-
+|Lowest
+|10-19
+|3
+|-
+|Low
+|20-59
+|4
+|-
+|Medium
+|60-89
+|5
+|-
+|High
+|90-119
+|6
+|-
+|Highest
+|120-130
+|7
+|}
+
+===Choice of alloy (70 smithing or higher)===
+When choosing which alloy to make, there are four factors to consider: hourly experience rate, cost effectiveness, reputation per hour and click intensity.
+The highest hourly experience rate can be reached by using an alloy of 14 rune and 14 adamant bars, but this is also very expensive and click intensive. Having an alloy with a base score of below 120 will reduce the difficulty one level, meaning that you will have one less section per sword to worry about, and generally bigger margins for error.
+Some options to consider:<ref group="n">Refer to the [[Talk:Giants%27_Foundry/Strategies#Regarding_choice_of_alloy|talk page of this article]] for further details on the reasoning behind this initial table. </ref>
+
+<tabber>
+Main=
+{| class="wikitable"
+|+
+!Bar 1
+!Bar 2
+!Base score
+!Sections<ref group="n">Fewer sections means a lower click intensity.</ref>
+!Swords per hour<ref group="n">Assuming very few mistakes and an active playstyle.</ref>
+!Relative xp/hr<ref group="n">Relative to using 14 rune bars and 14 adamant bars, and no unlocked moulds. With additional mould unlocks, relative xp/hr for lower quality alloys increases slightly (+/- 1%).</ref>
+!Relative rep/hr
+!average xp/sword
+!Item cost
+!Commission (profit)<ref group="n">This does not take in to account the profit achievable from reputation, as this table assumes that no moulds are unlocked.</ref>
+!Cost per hour (profit per hour)
+!Relative cost/xp<ref group="n">Relative to using 14 rune bars and 14 adamant bars, calculated based on bar cost per hour and relative xp/hr.</ref>
+|-
+!{{Nowrap|14 {{plinkp|Rune bar}}}}
+!{{Nowrap|14 {{plinkp|Adamant bar}}}}
+|130
+|7
+|11
+|100%
+|100%
+|{{#vardefineecho:RuneXp|19192}}
+|{{Coins|{{#vardefineecho:RuneCost|14*{{#var:RuneItembar}}+14*{{#var:AdamantItembar}}}}}}
+|{{Coins|{{#var:RuneXp}}*2}}({{Coins|{{#vardefineecho:Runeprofit| -1* ( {{#var:RuneCost}} - 2 * {{#var:RuneXp}} ) }}}})
+|{{Coins|{{#vardefineecho:HourlyCostRune|11*({{#var:RuneCost}})}}}} ({{Coins|{{#vardefineecho:HourlyProfitRune|11*({{#var:Runeprofit}})}}}} )
+|100%
+|-
+!{{Nowrap|10 {{plinkp|Rune bar}}}}
+!{{Nowrap|18 {{plinkp|Adamant bar}}}}
+|122
+|7
+|11
+|93% (−7%)
+|95% (-5%)
+|{{#vardefineecho:RuneReduceXp|17756}}
+|{{Coins|{{#vardefineecho:RuneReduceCost|10*{{#var:RuneItembar}}+18*{{#var:AdamantItembar}}}}}}
+|{{Coins|{{#var:RuneReduceXp}}*2}}({{Coins|{{#vardefineecho:RuneReduceprofit| -1* ( {{#var:RuneReduceCost}} - 2 * {{#var:RuneReduceXp}} ) }}}})
+|{{Coins|{{#vardefineecho:HourlyCostRuneReduce|11*({{#var:RuneReduceCost}})}}}} ({{Coins|{{#vardefineecho:HourlyProfitRuneReduce|11*({{#var:RuneReduceprofit}})}}}} )
+|{{Round2|100*{{#vardefineecho:RelRuneReduceCost|(({{#var:RuneReduceprofit}})/({{#var:RuneReduceXp}}))*(({{#var:RuneXp}})/({{#var:Runeprofit}}))}}}}%
+|-
+!{{Nowrap|9 {{plinkp|Rune bar}}}}
+!{{Nowrap|19 {{plinkp|Adamant bar}}}}
+|118
+|6
+|12
+|97% (-3%)
+|101% (+1%)
+|{{#vardefineecho:AdyRuneXp|17058}}
+|{{Coins|{{#vardefineecho:AdyRuneCost|9*{{#var:RuneItembar}}+19*{{#var:AdamantItembar}}}}}}
+|{{Coins|{{#var:AdyRuneXp}}*2}}({{Coins|{{#vardefineecho:AdyRuneprofit| -1* ( {{#var:AdyRuneCost}} - 2 * {{#var:AdyRuneXp}} ) }}}})
+|{{Coins|{{#vardefineecho:HourlyCostAdyRune|12*({{#var:AdyRuneCost}})}}}} ({{Coins|{{#vardefineecho:HourlyProfitAdyRune|12*({{#var:AdyRuneprofit}})}}}} )
+|{{Round2|100*{{#vardefineecho:RelAdyRuneCost|(({{#var:AdyRuneprofit}})/(12*{{#var:AdyRuneXp}}))*((11*{{#var:RuneXp}})/({{#var:Runeprofit}}))}}}}%
+|-
+!{{Nowrap|14 {{plinkp|Adamant bar}}}}
+!{{Nowrap|14 {{plinkp|Mithril bar}}}}
+|95
+|6
+|12
+|76% (-24%)
+|86% (-14%)
+|{{#vardefineecho:AdyMithXp|13278}}
+|{{Coins|{{#vardefineecho:AdyMithCost|14*{{#var:MithrilItembar}}+14*{{#var:AdamantItembar}}}}}}
+|{{Coins|{{#var:AdyMithXp}}*2}}({{Coins|{{#vardefineecho:AdyMithprofit| -1* ( {{#var:AdyMithCost}} - 2 * {{#var:AdyMithXp}} ) }}}})
+|{{Coins|{{#vardefineecho:HourlyCostAdyMith|12*({{#var:AdyMithCost}})}}}} ({{Coins|{{#vardefineecho:HourlyProfitAdyMith|12*({{#var:AdyMithprofit}})}}}} )
+|{{Round2|100*{{#vardefineecho:RelAdyMithCost|(({{#var:AdyMithprofit}})/(12*{{#var:AdyMithXp}}))*((11*{{#var:RuneXp}})/({{#var:Runeprofit}}))}}}}%
+
+|-
+!{{Nowrap|10 {{plinkp|Adamant bar}}}}
+!{{Nowrap|18 {{plinkp|Mithril bar}}}}
+|89
+|5
+|14
+|82% (-18%)
+|94% (-6%)
+|{{#vardefineecho:AdyMoreMithXp|12363}}
+|{{Coins|{{#vardefineecho:AdyMoreMithCost|18*{{#var:MithrilItembar}}+10*{{#var:AdamantItembar}}}}}}
+|{{Coins|{{#var:AdyMoreMithXp}}*2}}({{Coins|{{#vardefineecho:AdyMoreMithprofit| -1* ( {{#var:AdyMoreMithCost}} - 2 * {{#var:AdyMoreMithXp}} ) }}}})
+|{{Coins|{{#vardefineecho:HourlyCostAdyMoreMith|14*({{#var:AdyMoreMithCost}})}}}} ({{Coins|{{#vardefineecho:HourlyProfitAdyMoreMith|14*({{#var:AdyMoreMithprofit}})}}}} )
+|{{Round2|100*{{#vardefineecho:RelAdyMoreMithCost|(({{#var:AdyMoreMithprofit}})/(12*{{#var:AdyMoreMithXp}}))*((11*{{#var:RuneXp}})/({{#var:Runeprofit}}))}}}}%
+|-
+|}
+
+<references group="n" />
+|-|
+Ironman=
+
+
+{| class="wikitable"
+|+
+!Bar 1
+!Bar 2
+!Base score
+!Sections<ref group="n">Fewer sections means a lower click intensity.</ref>
+!Swords per hour<ref group="n">Assuming very few mistakes and an active playstyle.</ref>
+!Relative xp/hr<ref group="n">Relative to using 14 rune bars and 14 adamant bars, and no unlocked moulds. With additional mould unlocks, relative xp/hr for lower quality alloys increases slightly (+/- 1%).</ref>
+!Relative rep/hr
+!average xp/sword
+!Item cost<ref group="n">Based on [[Mithril scimitar]]s, [[Adamant warhammer]]s and [[Rune platebody|Rune platebodies]]</ref>
+!Commission (profit)
+!Cost per hour (profit per hour)
+!Relative cost/xp<ref group="n">Relative to using 14 rune bars and 14 adamant bars, calculated based on items for bar cost per hour and relative xp/hr.</ref>
+|-
+!{{Nowrap|14 {{plinkp|Rune bar}}}}
+!{{Nowrap|14 {{plinkp|Adamant bar}}}}
+|130
+|7
+|11
+|100%
+|100%
+|{{#vardefineecho:RuneXp|19192}}
+|{{Coins|{{#vardefineecho:RuneCost|14*{{#var:RuneItembarIron}}+14*{{#var:AdamantItembar}}}}}}
+|{{Coins|{{#var:RuneXp}}*2}}({{Coins|{{#vardefineecho:Runeprofit| -1* ( {{#var:RuneCost}} - 2 * {{#var:RuneXp}} ) }}}})
+|{{Coins|{{#vardefineecho:HourlyCostRune|11*({{#var:RuneCost}})}}}} ({{Coins|{{#vardefineecho:HourlyProfitRune|11*({{#var:Runeprofit}})}}}} )
+|100%
+|-
+!{{Nowrap|10 {{plinkp|Rune bar}}}}
+!{{Nowrap|18 {{plinkp|Adamant bar}}}}
+|122
+|7
+|11
+|93% (−7%)
+|95% (-5%)
+|{{#vardefineecho:RuneReduceXp|17756}}
+|{{Coins|{{#vardefineecho:RuneReduceCost|10*{{#var:RuneItembarIron}}+18*{{#var:AdamantItembar}}}}}}
+|{{Coins|{{#var:RuneReduceXp}}*2}}({{Coins|{{#vardefineecho:RuneReduceprofit| -1* ( {{#var:RuneReduceCost}} - 2 * {{#var:RuneReduceXp}} ) }}}})
+|{{Coins|{{#vardefineecho:HourlyCostRuneReduce|11*({{#var:RuneReduceCost}})}}}} ({{Coins|{{#vardefineecho:HourlyProfitRuneReduce|11*({{#var:RuneReduceprofit}})}}}} )
+|{{Round2|100*{{#vardefineecho:RelRuneReduceCost|(({{#var:RuneReduceprofit}})/({{#var:RuneReduceXp}}))*(({{#var:RuneXp}})/({{#var:Runeprofit}}))}}}}%
+|-
+!{{Nowrap|9 {{plinkp|Rune bar}}}}
+!{{Nowrap|19 {{plinkp|Adamant bar}}}}
+|118
+|6
+|12
+|97% (-3%)
+|101% (+1%)
+|{{#vardefineecho:AdyRuneXp|17058}}
+|{{Coins|{{#vardefineecho:AdyRuneCost|9*{{#var:RuneItembarIron}}+19*{{#var:AdamantItembar}}}}}}
+|{{Coins|{{#var:AdyRuneXp}}*2}}({{Coins|{{#vardefineecho:AdyRuneprofit| -1* ( {{#var:AdyRuneCost}} - 2 * {{#var:AdyRuneXp}} ) }}}})
+|{{Coins|{{#vardefineecho:HourlyCostAdyRune|12*({{#var:AdyRuneCost}})}}}} ({{Coins|{{#vardefineecho:HourlyProfitAdyRune|12*({{#var:AdyRuneprofit}})}}}} )
+|{{Round2|100*{{#vardefineecho:RelAdyRuneCost|(({{#var:AdyRuneprofit}})/(12*{{#var:AdyRuneXp}}))*((11*{{#var:RuneXp}})/({{#var:Runeprofit}}))}}}}%
+|-
+!{{Nowrap|14 {{plinkp|Adamant bar}}}}
+!{{Nowrap|14 {{plinkp|Mithril bar}}}}
+|95
+|6
+|12
+|76% (-24%)
+|86% (-14%)
+|{{#vardefineecho:AdyMithXp|13278}}
+|{{Coins|{{#vardefineecho:AdyMithCost|14*{{#var:MithrilItembarIron}}+14*{{#var:AdamantItembar}}}}}}
+|{{Coins|{{#var:AdyMithXp}}*2}}({{Coins|{{#vardefineecho:AdyMithprofit| -1* ( {{#var:AdyMithCost}} - 2 * {{#var:AdyMithXp}} ) }}}})
+|{{Coins|{{#vardefineecho:HourlyCostAdyMith|12*({{#var:AdyMithCost}})}}}} ({{Coins|{{#vardefineecho:HourlyProfitAdyMith|12*({{#var:AdyMithprofit}})}}}} )
+|{{Round2|100*{{#vardefineecho:RelAdyMithCost|(({{#var:AdyMithprofit}})/(12*{{#var:AdyMithXp}}))*((11*{{#var:RuneXp}})/({{#var:Runeprofit}}))}}}}%
+
+|-
+!{{Nowrap|10 {{plinkp|Adamant bar}}}}
+!{{Nowrap|18 {{plinkp|Mithril bar}}}}
+|89
+|5
+|14
+|82% (-18%)
+|94% (-6%)
+|{{#vardefineecho:AdyMoreMithXp|12363}}
+|{{Coins|{{#vardefineecho:AdyMoreMithCost|18*{{#var:MithrilItembarIron}}+10*{{#var:AdamantItembar}}}}}}
+|{{Coins|{{#var:AdyMoreMithXp}}*2}}({{Coins|{{#vardefineecho:AdyMoreMithprofit| -1* ( {{#var:AdyMoreMithCost}} - 2 * {{#var:AdyMoreMithXp}} ) }}}})
+|{{Coins|{{#vardefineecho:HourlyCostAdyMoreMith|14*({{#var:AdyMoreMithCost}})}}}} ({{Coins|{{#vardefineecho:HourlyProfitAdyMoreMith|14*({{#var:AdyMoreMithprofit}})}}}} )
+|{{Round2|100*{{#vardefineecho:RelAdyMoreMithCost|(({{#var:AdyMoreMithprofit}})/(12*{{#var:AdyMoreMithXp}}))*((11*{{#var:RuneXp}})/({{#var:Runeprofit}}))}}}}%
+|-
+|}
+
+<references group="n" />
+</tabber>
+
+
+This table illustrates that sacrificing some experience per hour can greatly increase cost effectiveness. Using 9 rune bars and 19 adamant bars per sword has {{Round2|100*{{#vardefineecho:RelAdyRuneCost|(({{#var:AdyRuneprofit}})/(12*{{#var:AdyRuneXp}}))*((11*{{#var:RuneXp}})/({{#var:Runeprofit}}))}}}}% of the cost, while only losing out on 3% of the hourly experience, as more swords can be made per hour. Creating swords with 10 rune bars and 18 adamant bars will yield a bigger loss of experience per hour for a smaller reduction in cost per sword, which is thus not advisable. Do note however that while more swords per hour can be made when smithing swords with only 6 sections, this does still require a focused playstyle. If you are going for easier swords because you are looking for less focused gameplay, the relative experience rates could be lower for easier swords, assuming that you have some downtime between swords for example. Choosing for the 14:14 mithril/adamant alloy yields roughly 76% of the hourly experience rate relative to the 1:1 rune/adamant alloy, and can be profitable in some cases. However, choosing for a 18:10 ratio of mithril/adamant, the base score will fall below the 'hard' tier, removing a section of smithing per sword and increasing the amount of swords made per hour. This effectively leads to a reduction of only about 18% of experience per hour, while reducing the cost per experience to {{Round2|100*{{#vardefineecho:RelAdyMoreMithCost|(({{#var:AdyMoreMithprofit}})/(12*{{#var:AdyMoreMithXp}}))*((11*{{#var:RuneXp}})/({{#var:Runeprofit}}))}}}}% and only losing out on 6% of the reputation per hour. These options may be very economical, with a higher experience rate at a lower cost, with the choice of adamant-mithril alloy mainly be dictated by (opportunity) cost, the difficulty and required attention.
+
+Also note that the expected reputation per hour decreases when using 10 rune and 18 adamant bars or 14 adamant and mithril bars, but that reputation per hour actually goes up slightly when using 9 rune bars and 19 adamant bars, making this option a very economically viable choice, sacrificing only minimal experience gains.
+
+==Optimal mould unlock order for maximum points==
+===79 Smithing and higher===
+{| class="wikitable sortable lighttable align-center-1 align-left-2 align-left-3" style="text-align:left;"
+|+
+!Order
+!Mould
+!Level
+!Reputation Cost
+!Cumulative Cost
+|-
+|1
+|The Point!
+|{{SCP|Smithing|81}}
+|450
+|450
+|-
+|2
+|Spiker! / Choppa!
+|{{SCP|Smithing|79/80}}
+|450
+|900
+|-
+|3
+|Spiker! / Choppa!
+|{{SCP|Smithing|79/80}}
+|450
+|1,350
+|-
+|4
+|Fleur de Blade
+|{{SCP|Smithing|71}}
+|400
+|1,750
+|-
+|5
+|Serrated Tip
+|{{SCP|Smithing|60}}
+|350
+|2,100
+|-
+|6
+|Chopper Forte +1
+|{{SCP|Smithing|70}}
+|400
+|2,500
+|-
+|7
+|Claymore Blade
+|{{SCP|Smithing|59}}
+|350
+|2,850
+|-
+|8
+|Flamberge Blade
+|{{SCP|Smithing|48}}
+|300
+|3,150
+|-
+|9
+|Defenders Tip
+|{{SCP|Smithing|52}}
+|300
+|3,450
+|-
+|10
+|Stiletto Forte
+|{{SCP|Smithing|50}}
+|300
+|3,750
+|-
+|11
+|Defender Base
+|{{SCP|Smithing|51}}
+|300
+|4,050
+|-
+|12
+|Needle Point
+|{{SCP|Smithing|69}}
+|400
+|4,450
+|-
+|13
+|Serpent Blade
+|{{SCP|Smithing|50}}
+|300
+|4,750
+|}
+
+Note the Corrupted Point and Juggernaut Forte are always worse than other moulds at this level, so are skipped. These cost an extra 300 and 350 reputation respectively for a total cost of 5,400 reputation for all moulds.
+
+===Before 79 Smithing===
+{| class="wikitable sortable lighttable align-center-1 align-left-2 align-left-3" style="text-align:left;"
+|+
+!Order
+!Mould
+!Level
+!Reputation Cost
+!Cumulative Cost
+|-
+|1
+|Flamberge Blade
+|{{SCP|Smithing|48}}
+|300
+|300
+|-
+|2
+|Serrated Tip
+|{{SCP|Smithing|60}}
+|350
+|650
+|-
+|3
+|Juggernaut Forte<ref group="n">Can be replaced with Spiker! (lv.79).</ref>
+|{{SCP|Smithing|61}}
+|350
+|1,000
+|-
+|4
+|Claymore Blade
+|{{SCP|Smithing|59}}
+|350
+|1,350
+|-
+|5
+|Chopper Forte +1
+|{{SCP|Smithing|70}}
+|400
+|1,750
+|-
+|6
+|Fleur de Blade
+|{{SCP|Smithing|71}}
+|400
+|2,150
+|-
+|7
+|Defenders Tip
+|{{SCP|Smithing|52}}
+|300
+|2,450
+|-
+|8
+|Needle Point
+|{{SCP|Smithing|69}}
+|400
+|2,850
+|-
+|9
+|Stiletto Forte
+|{{SCP|Smithing|50}}
+|300
+|3,150
+|-
+|10
+|Serpent Blade
+|{{SCP|Smithing|50}}
+|300
+|3,450
+|-
+|11
+|Defender Base
+|{{SCP|Smithing|51}}
+|300
+|3,750
+|}
+<references group="n" />
+
+The Corrupted Point mould, costing 300 reputation, is skipped as it becomes obsolete at 60 by buying the Serrated Tip. If you are very low level and solely doing Giants' Foundry, you should have enough reputation to buy the moulds as you level, making the optimal order be the level requirement.
+
+==Best mould combinations==
+The following table contains a list of the best mould combinations for various objectives. It assumes you want to maximise the sum of both objectives. If the player already meets the level requirement to use all of the purchasable moulds, then there is no need to purchase the Juggernaut Forte and the Corrupted Point moulds from the shop, as they are never optimal. The Juggernaut Forte mould becomes obsolete at level 79, and the Corrupted Point mould at level 60.
+===Default Moulds===
+{| class="wikitable sortable lighttable align-center-5"
+|+
+!Commission
+!Forte
+!Blade 
+!Tip
+!Score
+|-
+|Broad Heavy
+|Medusa Ricasso
+|Medusa Blade
+|Saw Tip
+|44 (22+22)
+|-
+|Broad Light
+|Medusa Ricasso/Chopper Forte
+|Medusa Blade/Saw Blade
+|Chopper Tip
+|24 (20+4)
+|-
+|Broad Spiked
+|Medusa Ricasso
+|Medusa Blade/Saw Blade/Defender's Edge
+|Saw Tip
+|30 (22+8)
+|-
+|Broad Flat
+|Medusa Ricasso
+|Medusa Blade
+|Saw Tip/Gladius Point
+|36 (22+14)
+|-
+|Narrow Heavy
+|Serrated Forte
+|Gladius Edge
+|Gladius Point
+|46 (22+24)
+|-
+|Narrow Light
+|Serpent Ricasso
+|Stiletto Blade
+|Serpent's Fang
+|42 (22+20)
+|-
+|Narrow Spiked
+|Serrated Forte
+|Stiletto Blade
+|Serpent's Fang
+|38 (24+14)
+|-
+|Narrow Flat
+|Serpent Ricasso
+|Stiletto Blade
+|Gladius Point
+|44 (22+22)
+|-
+|Heavy Spiked
+|Serrated Forte
+|Gladius Edge/Medusa Blade/Defender's Edge
+|Saw Tip
+|38 (24+14)
+|-
+|Heavy Flat
+|Medusa Ricasso
+|Gladius Edge
+|Gladius Point
+|44 (22+22)
+|-
+|Light Spiked
+|Serpent Ricasso/Disarming Forte
+|Saw Blade
+|Serpent's Fang
+|30 (18+12)
+|-
+|Light Flat
+|Serpent Ricasso
+|Stiletto Blade
+|Gladius Point
+|36 (14+22)
+|}
+
+The average mould score using the optimal default moulds is 38.
+
+===All Moulds===
+Default moulds are highlighted in '''bold'''.
+{| class="wikitable sortable lighttable align-center-1 align-center-6"
+!Level<ref group="n">Minimum level to purchase and use all moulds optimal for this commission.</ref>
+!Commission
+!Forte
+!Blade 
+!Tip
+!Score
+|-
+|{{SCP|Smithing|71}}
+|Broad Heavy
+|Defender Base
+|Fleur de Blade
+|Defenders Tip
+|58 (22+36)
+|-
+|{{SCP|Smithing|80}}
+|Broad Light
+|Stiletto Forte
+|Choppa!
+|Serrated Tip
+|49 (1+48)
+|-
+|{{SCP|Smithing|79}}
+|Broad Spiked
+|Spiker!
+|Claymore Blade
+|Defenders Tip
+|56 (26+30)
+|-
+|{{SCP|Smithing|81}}
+|Broad Flat
+|Chopper Forte +1
+|Claymore Blade
+|The Point!
+|65 (21+44)
+|-
+|{{SCP|Smithing|71}}
+|Narrow Heavy
+|'''Serrated Forte'''
+|Fleur de Blade
+|Needle Point
+|52 (26+26)
+|-
+|{{SCP|Smithing|80}}
+|Narrow Light
+|Stiletto Forte
+|Choppa!
+|Needle Point
+|61 (26+35)
+|-
+|{{SCP|Smithing|79}}
+|Narrow Spiked
+|Spiker!
+|Flamberge Blade
+|Needle Point
+|59 (27+32)
+|-
+|{{SCP|Smithing|70}}
+|Narrow Flat
+|Chopper Forte +1
+|Serpent Blade
+|Needle Point / The Point!
+|58 (28+30)
+|-
+|{{SCP|Smithing|79}}
+|Heavy Spiked
+|Spiker!
+|Fleur de Blade
+|'''Saw Tip''' / Defenders Tip
+|59 (28+31)
+|-
+|{{SCP|Smithing|81}}
+|Heavy Flat
+|Defender Base / Chopper Forte +1
+|Fleur de Blade
+|The Point!
+|58 (28+30)
+|-
+|{{SCP|Smithing|80}}
+|Light Spiked
+|Spiker!
+|Choppa!
+|Serrated Tip
+|64 (38+26)
+|-
+|{{SCP|Smithing|81}}
+|Light Flat
+|Chopper Forte +1
+|Choppa!
+|The Point!
+|69 (27+42)
+|}
+<references group="n" />
+
+The average mould score using optimal purchased moulds is 59.
+
+{{Giants' Foundry}}
+[[Category:Strategies]]

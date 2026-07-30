@@ -1,0 +1,257 @@
+{{External|rs}}
+{{HasTask|Skeletons}}
+{{Infobox Monster
+|name = Skeleton
+|image = [[File:Skeleton (Ape Atoll).png|200px]]
+|release = [[6 December]] [[2004]]
+|update = Monkey Madness
+|members = Yes
+|combat = 142
+|size = 1
+|examine = It looks just a bit... underfed.
+|attributes = undead
+|xpbonus = 2.5
+|max hit = 10
+|aggressive = Yes
+|poisonous = No
+|attack style = [[Slash]]
+|attack speed = 4
+|respawn = 100
+|slayxp = 110
+|cat = Skeletons
+|assignedby = turael,spria,mazchna
+|hitpoints = 77
+|att = 180
+|str = 90
+|def = 110
+|mage = 110
+|range = 1
+|attbns = 50
+|strbns = 0
+|amagic = 0
+|mbns = 0
+|arange = 0
+|rngbns = 0
+|dstab = 0
+|dslash = 0
+|dcrush = 0
+|dmagic = 0
+|dlight = 0
+|dstandard = 0
+|dheavy = 0
+|elementalweaknesstype = earth
+|elementalweaknesspercent = 35
+|poisonresistance = 0
+|venomresistance = 0
+|immunecannon = No
+|immunethrall = No
+|id = 5237
+}}
+'''Skeletons''' are [[undead]] gorillas found in the [[multi-combat]] [[Ape Atoll Dungeon]]. Players are required to run past them during the [[Monkey Madness I]] quest in order to reach [[Zooknock]]. Players are advised to use [[Protect from Melee]] against these monsters, as they attack accurately and can easily overwhelm with their sheer numbers. They are aggressive to all players who are not using a [[greegree]] to turn themselves into a monkey.
+
+Their tendency to cluster around a player means that they are often a popular choice for players training [[Ranged]] or [[Magic]]. Players who have access to [[maniacal monkey]]s should kill them instead as these skeletons do not have any drops to mitigate supply costs.
+
+If the bones dropped by a skeletal gorilla are left on the ground for too long, another skeletal gorilla will emerge from them. After 10 ticks (6 seconds) upon killing a skeletal gorilla, all suitable bones within a 5x5 tile square centred on the player will be reanimated, spawning a skeleton lasting for just under two minutes before crumbling down again.{{CiteTwitter|author=Mod Ash|url=https://twitter.com/JagexAsh/status/1383007056542715908|date=16 April 2021|archiveurl=https://reldo.runescape.wiki/i/103586|archivedate=1 June 2023|quote=About 6 secs after you last killed one, the game looks for the right kind of bones in the 3x3 grid where you're standing, and for all the ones it finds, it adds a skeleton for just under 2 mins.}} If there are too many skeletal gorillas already spawned, they instead turn into "burning bones", which cannot be picked up.
+
+When they respawn, they do so with a unique animation of them coming out of the ground. The bones cannot be taken away from [[Ape Atoll]], and when [[teleport]]ing out, a message appears saying {{mes|The skeleton bones you are carrying crumble to dust}}. [[Ashes]] are then left in your inventory.
+
+==Locations==
+{{LocTableHead}}
+{{LocLine
+|name = Skeleton (Ape Atoll)
+|location = [[Ape Atoll Dungeon]]
+|levels = 142
+|members = Yes
+|mapID = 10014
+|plane = 0
+|x:2710,y:9135|x:2711,y:9130|x:2714,y:9135|x:2715,y:9132|x:2735,y:9119|x:2736,y:9121|x:2738,y:9124|x:2740,y:9120|x:2741,y:9103|x:2741,y:9124|x:2743,y:9105|x:2744,y:9100|x:2745,y:9102|x:2704,y:9109|x:2707,y:9112|x:2708,y:9103|x:2711,y:9109
+|mtype = pin
+|leagueRegion = Kandarin
+}}
+{{LocTableBottom}}
+
+==Strategies==
+<tabber>
+Ranged=
+
+As stated previously, skeleton monkeys provide excellent Ranged experience rates when attacked with chinchompas of any kind. High ranged bonus is advisable to reduce the amount of failed attacks. Upon death, chinchompas will not be removed from your inventory.
+
+{{Recommended equipment
+| style = Ranged
+| head1 = {{plink|Masori mask (f)}}
+| head2 = {{plink|Void ranger helm}} {{refn|Only use with the full set of Void knight armour|name=Void|group=s}}
+| head3 = {{plink|Armadyl helmet}}
+| head4 = {{plink|Robin hood hat}}
+| head5 = {{plink|Hueycoatl hide coif}} / {{plink|Blessed coif|pic=Armadyl coif}}
+| neck1 = {{plink|Salve amulet(ei)}}
+| neck2 = {{plink|Necklace of rupture}}
+| neck3 = {{plink|Necklace of anguish}}
+| neck4 = {{plink|Amulet of fury}}
+| neck5 = {{plink|Amulet of glory}}
+| cape1 = {{plink|Dizana's quiver}}
+| cape2 = {{plink|Ava's assembler}}
+| cape3 = {{plink|Ava's accumulator}}
+| cape4 = {{plink|Ava's attractor}}
+| cape5 = {{plink|Mixed hide cape}}
+| body1 = {{plink|Masori body (f)}}
+| body2 = {{plink|Void knight top}} {{NamedRef|Void|group=s}}
+| body3 = {{plink|Armadyl chestplate}}
+| body4 = {{plink|Hueycoatl hide body}} / {{plink|Blessed d'hide body|pic=Armadyl d'hide body}}
+| body5 = {{plink|Black d'hide body}}
+| legs1 = {{plink|Masori chaps (f)}}
+| legs2 = {{plink|Void knight robe}} {{NamedRef|Void|group=s}}
+| legs3 = {{plink|Armadyl chainskirt}}
+| legs4 = {{plink|Hueycoatl hide chaps}} / {{plink|Blessed chaps|pic=Armadyl chaps}}
+| legs5 = {{plink|Black d'hide chaps}}
+| weapon1 = {{plink|Black chinchompa}}
+| weapon2 = {{plink|Red chinchompa}}
+| weapon3 = {{plink|Chinchompa}}
+| shield1 = {{plink|Twisted buckler}}
+| shield2 = {{plink|Book of law}}
+| shield3 = {{plink|Unholy book}}
+| shield4 = {{plink|Dragonfire ward}}
+| shield5 = {{plink|Odium ward}}
+| hands1 = {{plink|Zaryte vambraces}}
+| hands2 = {{plink|Void knight gloves}} {{NamedRef|Void|group=s}}
+| hands3 = {{plink|Barrows gloves}}
+| hands4 = {{plink|Hueycoatl hide vambraces}} / {{plink|Blessed bracers|pic=Armadyl bracers}}
+| feet1 = {{plink|Avernic treads (max)}}
+| feet2 = {{plink|Pegasian boots}}
+| feet3 = {{plink|Ranger boots}} > {{plink|Blessed boots|pic=Armadyl d'hide boots}}
+| feet4 = {{plink|Shayzien boots (5)}}
+| feet5 = {{plink|Snakeskin boots}}
+| ring1 = {{plink|Venator ring}}
+| ring2 = {{plink|Ring of the gods (i)}}
+| ring3 = {{plink|Archers ring (i)}}
+| ring4 = {{plink|Ring of suffering (i)}}
+| ring5 = {{plink|Brimstone ring}}
+}}
+{{reflist|group=s}}
+
+====Inventory====
+*16 [[prayer potion]]s
+*2 [[ranging potion]]s
+*Emergency food (not required if standing under overhanging rock)
+*2 [[antidote++]]
+*[[Monkey greegree]]
+*One-click teleport ([[ring of dueling]] is an alternative)
+*1 [[stamina potion]]
+*[[Holy wrench]]
+
+|-|
+Magic=
+Using [[Ancient Magicks]] to kill skeleton monkeys is considered one of the best [[magic training]] methods. Due to the high cost of [[runes]] it is recommended to bring good equipment to minimize the amount of splashing. Note that in some cases prayer bonus should be prioritised over magic bonus.
+
+The salve amulet (ei) will only work on the primary target when bursting/barraging, so the occult necklace is preferred for better experience per hour.
+
+{{Recommended equipment
+| style = Magic
+| head1 = {{plink|Virtus mask}}
+| head2 = {{plink|Ancestral hat}}
+| head3 = {{plink|Mitre|pic=Armadyl mitre}}
+| head4 = {{plink|Dagon'hai hat}}
+| head5 = {{plink|Bloodbark helm}}
+| neck1 = {{plink|Salve amulet(ei)}} / {{plink|Occult necklace}}
+| neck2 = {{plink|Occult necklace}}
+| neck3 = {{plink|Amulet of fury}}
+| neck4 = {{plink|Amulet of glory}}
+| neck5 = {{plink|Amulet of magic}}
+| cape1 = {{plink|God capes#Imbuing|txt=Imbued god cape|pic=Imbued saradomin cape}} / [[God cape]]
+| cape2 = {{plink|Ardougne cloak 4}}
+| cape3 = {{plink|Ghostly cloak}}
+| cape4 = {{plink|Vestment cloak|pic=Saradomin cloak}}
+| body1 = {{plink|Virtus robe top}}
+| body2 = {{plink|Ancestral robe top}}
+| body3 = {{plink|Ahrim's robetop}}
+| body4 = {{plink|Dagon'hai robe top}}
+| body5 = {{plink|Mystic robe top}}
+| legs1 = {{plink|Virtus robe bottom}}
+| legs2 = {{plink|Ancestral robe bottom}}
+| legs3 = {{plink|Ahrim's robeskirt}}
+| legs4 = {{plink|Dagon'hai robe bottom}}
+| legs5 = {{plink|Mystic robe bottom}}
+| weapon1 = {{plink|Kodai wand}}
+| weapon2 = {{plink|Nightmare staff}}
+| weapon3 = {{plink|Ancient sceptre}}
+| weapon4 = {{plink|Master wand}}
+| weapon5 = {{plink|Ancient staff}}
+| shield1 = {{plink|Elidinis' ward (f)}}
+| shield2 = {{plink|Elidinis' ward}}
+| shield3 = {{plink|Mage's book}}
+| shield4 = {{plink|Book of darkness}}
+| shield5 = {{plink|Malediction ward}}
+| ammo1 = {{plink|Rada's blessing 4}}
+| ammo2 = {{plink|Rada's blessing 2}} / [[God blessing]]
+| hands1 = {{plink|Confliction gauntlets}}
+| hands2 = {{plink|Tormented bracelet}}
+| hands3 = {{plink|Barrows gloves}}
+| hands4 = {{plink|Infinity gloves}}
+| hands5 = {{plink|Regen bracelet}}
+| feet1 = {{plink|Avernic treads (max)}}
+| feet2 = {{plink|Eternal boots}} / {{plink|Devout boots}}
+| feet3 = {{plink|Holy sandals}}
+| feet4 = {{plink|Aranea boots}}
+| feet5 = {{plink|Infinity boots}}
+| ring1 = {{plink|Magus ring}}
+| ring2 = {{plink|Ring of the gods (i)}}
+| ring3 = {{plink|Ring of suffering (i)}}
+| ring4 = {{plink|Ring of shadows}} / {{plink|Ring of shadows (uncharged)|txt=(uncharged)}}
+| ring5 = {{plink|Brimstone ring}}
+}}
+
+====Inventory====
+*16 [[prayer potion]]s
+*Emergency food (not required if standing under overhanging rock, can be substituted with [[blood spells]])
+*2 [[Antidote++]] (4)
+*Saturated heart/[[Imbued heart]],[[Forgotten brew]]
+*[[Monkey greegree]]
+*One-click teleport ([[ring of dueling]] is an alternative)
+*1 [[stamina potion]]
+*[[Holy wrench]]
+</tabber>
+
+==Drops==
+===100%===
+{{DropsTableHead}}
+{{DropsLine|name=Bones (Ape Atoll)|quantity=1|rarity=Always|gemw=No}}
+{{DropsTableBottom}}
+
+===Tertiary===
+{{DropsTableHead}}
+{{DropsLine|name=Skeleton champion scroll|quantity=1|rarity=1/5000|gemw=No}}
+{{DropsTableBottom}}
+
+==Sound effects==
+{{SFXTableHead}}
+{{SFXLine|file=Skeleton (Ape Atoll) attack.wav|desc=Attacking}}
+{{SFXLine|file=Skeleton (Ape Atoll) death.wav|desc=Dying}}
+{{SFXLine|file=Skeleton (Ape Atoll) hit.wav|desc=Being attacked}}
+{{SFXTableBottom}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|change = Skeletons (Ape Atoll) now have a 35% [[elemental weakness]] to [[earth spells]].
+|date = 25 June 2025
+|update = Summer Sweep Up: Combat
+}}
+{{Subject changes
+|date = 22 January 2007
+|update = The Lair of Tarn Razorlor
+|change = The NPC was graphically updated.
+}}
+{{Subject changes footer}}
+===Gallery (historical)===
+{|style="text-align: center" cellpadding="15"
+|[[File:Skeleton (Ape Atoll) (historical).png|center|300x150px]]
+|[[File:Skeleton (Ape Atoll).png|center|300x150px]]
+|-
+|6 December 2004 –<br/>22 January 2007
+|22 January 2007 –<br/>present
+|}
+
+==References==
+{{Reflist}}
+
+{{Ape Atoll}}
+[[Category:Undead]]

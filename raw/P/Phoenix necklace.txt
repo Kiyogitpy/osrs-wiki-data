@@ -1,0 +1,129 @@
+{{External|rs}}
+{{Infobox Item
+|name = Phoenix necklace
+|image = [[File:Phoenix necklace.png]]
+|release = [[30 April]] [[2007]]
+|update = 24 Carat Update
+|members = Yes
+|quest = No
+|tradeable = Yes
+|equipable = Yes
+|stackable = No
+|noteable = Yes
+|options = Wear, Drop
+|examine = In case of emergency, wear necklace.
+|value = 4050
+|weight = 0.010
+|exchange = Yes
+|id = 11090
+}}
+[[File:Phoenix necklace detail.png|left|140px]]
+'''Phoenix necklaces''' are necklaces that automatically restore the wearer's [[Hitpoints]] by 30% of maximum if they drop to 20% of the maximum or below. They only have one use, after which they are destroyed.
+
+In addition to restoring health, the phoenix necklace also clears out any pending attacks on the player from the attack buffer. This negates any pending damage from delayed attacks such as spells and arrows from afar. This also notably works on certain multi-hit [[special attacks]], such as those from [[dragon claws]] and [[Dark bow|dark bows]], where if one of the multi-hits triggers the effect, it will cancel the damage from subsequent multi-hits. The phoenix necklace is often brought in [[Player killing|PvP]] as a gear switch to counter these special attacks finishers.
+
+If the user's hitpoints drop below 10% in one hit after being above 20%, and the player is also wearing a [[ring of life]], then the phoenix necklace is activated first. Self-inflicted damage such as guzzling a [[dwarven rock cake]] will also cause it to activate.
+
+Players can make one by enchanting a [[diamond necklace]] with the [[Lvl-4 Enchant]] spell. This requires level 57 [[Magic]], 10 [[earth rune]]s, and 1 [[cosmic rune]] and grants 67 Magic experience.
+
+In legacy duels within [[Emir's Arena]] and in [[Tombs of Amascut]] the phoenix necklace is considered [[food]]. Therefore, it will produce no effect if the "No Food" option is toggled during a duel or if the “On a Diet” invocation is active. Phoenix necklaces cannot be used in [[Bounty Hunter]].
+
+==Combat stats==
+{{Infobox Bonuses
+|astab = 0
+|aslash = 0
+|acrush = 0
+|amagic = 0
+|arange = 0
+|dstab = 0
+|dslash = 0
+|dcrush = 0
+|dmagic = 0
+|drange = 0
+|str = 0
+|rstr = 0
+|mdmg = 0
+|prayer = 0
+|slot = neck
+|image = [[File:Phoenix necklace equipped male.png|130px]]
+|altimage = [[File:Phoenix necklace equipped female.png|130px]]
+}}
+
+==Health restored==
+{{Has calculator|Calculator:Phoenix necklace}}
+The amount of Hitpoints healed is based on a player's base Hitpoints level. The formula is <math>\left\lfloor \text{Hitpoints} \cdot \frac{3}{10}\right\rfloor</math>.
+{| class="wikitable" style="text-align:center"
+!{{SCP|Hitpoints}} Level
+!Health<br/>restored
+!{{SCP|Hitpoints}} Level
+!Health<br/>restored
+|-
+|'''10&ndash;13'''||3||'''57&ndash;59'''||17
+|-
+|'''14&ndash;16'''||4||'''60&ndash;63'''||18
+|-
+|'''17&ndash;19'''||5||'''64&ndash;66'''||19
+|-
+|'''20&ndash;23'''||6||'''67&ndash;69'''||20
+|-
+|'''24&ndash;26'''||7||'''70&ndash;73'''||21
+|-
+|'''27&ndash;29'''||8||'''74&ndash;76'''||22
+|-
+|'''30&ndash;33'''||9||'''77&ndash;79'''||23
+|-
+|'''34&ndash;36'''||10||'''80&ndash;83'''||24
+|-
+|'''37&ndash;39'''||11||'''84&ndash;86'''||25
+|-
+|'''40&ndash;43'''||12||'''87&ndash;89'''||26
+|-
+|'''44&ndash;46'''||13||'''90&ndash;93'''||27
+|-
+|'''47&ndash;49'''||14||'''94&ndash;96'''||28
+|-
+|'''50&ndash;53'''||15||'''97&ndash;99'''||29
+|-
+|'''54&ndash;56'''||16|| colspan="2" |
+|}
+
+==Creation==
+{{Recipe
+|skill1 = Magic
+|skill1lvl = 57
+|skill1boostable = Yes
+|skill1exp = 67
+|members = Yes
+|ticks = 1
+|ticksnote = Manual casting is 3 ticks, auto-casting is 7 ticks
+|mat1 = Diamond necklace
+|mat2 = Cosmic rune
+|mat3 = Earth rune
+|mat3quantity = 10
+|output1 = Phoenix necklace
+}}
+
+==Used in recommended equipment==
+{{Used in recommended equipment|Phoenix necklace}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 29 May 2025
+|update = Yama CAs & More!
+|change = The phoenix necklace proc will no longer remove a soulflame horn buff.
+}}
+{{Subject changes
+|date = 26 March 2025
+|update = Poll 83 QoL Changes
+|change = Getting saved by a Phoenix necklace no longer restores your sanity in a Whisperer fight.
+}}
+{{Subject changes footer}}
+
+==Trivia==
+*Its examine text is a reference to real-world fire alarm and extinguisher cases, many of which have instructions that read: ''"In case of emergency, break glass."''
+*The necklace is named after the [[wikipedia:phoenix|phoenix]], a mythical creature. 
+*If both the phoenix necklace and [[Redemption]] are worn and turned on simultaneously, the phoenix necklace will be consumed and Redemption will not be activated.
+
+{{Necklace}}
+{{Diamond}}

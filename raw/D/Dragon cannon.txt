@@ -1,0 +1,81 @@
+{{Infobox Ship Part
+|name = Dragon cannon
+|image = [[File:Dragon cannon.png|280px]]
+|icon = [[File:Dragon cannon icon.png]]
+|type = [[Cannon (facility)|Cannon]]
+|release = [[19 November]] [[2025]]
+|update = Sailing is OUT TODAY!
+|members = Yes
+|hotspot = [[Facility hotspot|Facility]]
+|options = Operate, Check-ammunition, Reset-ammunition
+|examine = A solid cannon made of dragon.
+|id = 59452
+|itemid = 32205
+}}
+'''Dragon cannons''' are a type of [[Cannon (facility)|cannon]] that can be built on a [[boat]], requiring level 60 [[Ranged]] to operate. It can be built at specific [[facility hotspot]]s on the boat after reading the [[dragon cannon schematic]], requiring level 92 [[Sailing]] and 84 [[Construction]] to build, granting 1,857 Construction experience.
+
+The dragon cannon attacks every 7 ticks, and can fire up to [[dragon cannonballs]]. [[Crewmates]] with at least level 4 [[Privateering]] can be assigned to operate the cannon, as long as the captain has the required '''unboosted''' Sailing level. Other players on your boat may also use the cannon if they have the unboosted Sailing level as well.
+
+Only one cannon can be built on a raft and skiff, while a sloop allows two.
+
+With non-stop firing, one cannon can shoot up to ~857 cannonballs per hour, and results in around ~343 cannonballs being consumed per hour with the [[ballistic attractor]]'s ability to recover 60% of fired cannonballs.
+
+==Creation==
+{{Recipe
+|skill1 = Sailing
+|skill1lvl = 92
+|skill1boostable = Yes
+|skill1exp = 0
+|skill2 = Construction
+|skill2lvl = 84
+|skill2boostable = Yes
+|skill2exp = 1857
+|notes = Have read {{plink|Dragon cannon schematic}}
+|members = Yes
+|ticks = 5
+|tools = Saw, Hammer
+|mat1 = Rosewood plank
+|mat1quantity = 4
+|mat2 = Dragon nails
+|mat2quantity = 16
+|mat3 = Dragon metal sheet
+|mat3quantity = 8
+|mat4 = Dragon cannon barrel
+|mat4quantity = 1
+|output1 = Dragon cannon
+|output1pic = Dragon cannon icon
+}}
+
+==Comparison==
+{{Boat Cannon Stats}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 18 March 2026
+|update = Boat Combat Fixes
+|change = As part of the [[boat combat]] changes, dragon cannons received the following adjustments:
+* Attack speed was decreased from 5 ticks (3s) to 7 ticks (4.2s).
+* Accuracy was increased from +162 to +194.
+* Strength was increased from +20 to +32.
+}}
+{{Subject changes
+|date = 10 December 2025
+|update = Christmas Event 2025
+|change = Cannons can now be used with a temporary sailing boost.
+}}
+{{Subject changes
+|date = 19 November 2025
+|update = Sailing is OUT TODAY!
+|change = The content was released.
+}}
+{{Subject changes
+|prerelease = yes
+|date = 5 November 2025
+|update = Sailing Technical Pre-Release
+|change = The content was added to the game but unobtainable.
+}}
+{{Subject changes footer}}
+
+{{Shipbuilding}}
+{{Ship combat}}

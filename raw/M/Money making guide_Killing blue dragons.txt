@@ -1,0 +1,111 @@
+{{Mmgtable
+|Activity = Killing [[blue dragon]]s
+|Category = Combat/Mid
+|Experience1 = Combat
+|Experience1num = 420
+|Experience2 = Hitpoints
+|Experience2num = 140
+|Image = [[File:Blue dragon.png|300px]]
+|Input1 = Antifire potion(4)
+|Input1isph = y
+|Input1num = 2.5
+|Input1note = (if not safespotting)
+|Input2 = Falador teleport (tablet)
+|Input2isph = y
+|Input2num = 8
+|Intensity = Moderate
+|Item =
+* Protection against [[dragonfire]] ([[Dragonfire shield]] recommended if using [[Melee]], or an [[Anti-dragon shield]] if the player cannot afford one or is using [[Ranged]] or [[Magic]])
+* Strong [[Melee gear|Melee]], [[Ranged gear|Ranged]], or [[Magic gear|Magic equipment]] (depending on [[combat class]])
+* [[Dusty key]] (for players without level 70 [[Agility]])
+* [[Falador Teleport]] (or [[Falador teleport|tabs]]) for banking
+|Location = [[Taverley Dungeon]], [[Myths' Guild]] basement if players have completed [[Dragon Slayer II]]
+|Members = Yes
+|Other =
+* {{SCP|Slayer|55}} for [[Broad bolts]] recommended if using [[Ranged]] (optional)
+* [[Antifire potion]] ([[Extended antifire|Extended]]) if using [[Melee]]
+* Rest [[food]] ([[lobsters]] or better) if using Melee
+|Output1 = Dragon bones
+|Output1num = {{#expr:1}}
+|Output2 = Blue dragonhide
+|Output2num = {{#expr:1}}
+|Output3 = Water rune
+|Output3num = {{#expr:75*(1/16)}}
+|Output4 = Nature rune
+|Output4num = {{#expr:15*(1/25.6)}}
+|Output5 = Law rune
+|Output5num = {{#expr:3*(1/42.67)}}
+|Output6 = Fire rune
+|Output6num = {{#expr:37*(1/128)}}
+|Output7 = Adamantite ore
+|Output7num = {{#expr:1*(1/42.67)}}
+|Output8 = Bass
+|Output8num = {{#expr:1*(1/42.67)}}
+|Output9 = Coins
+|Output9num = {{#expr:44*(1/4.414) + 132*(1/5.12) + 200*(1/12.8) + 11*(1/25.6) + 400*(1/128)}}
+|Output9value = 1
+|Output10 = Grimy guam leaf
+|Output10num = {{#expr:1*(1/34.1)}}
+|Output11 = Grimy marrentill
+|Output11num = {{#expr:1*(1/45.5)}}
+|Output12 = Grimy tarromin
+|Output12num = {{#expr:1*(1/60.7)}}
+|Output13 = Grimy harralander
+|Output13num = {{#expr:1*(1/78)}}
+|Output14 = Grimy ranarr weed
+|Output14num = {{#expr:1*(1/99.3)}}
+|Output15 = Grimy irit leaf
+|Output15num = {{#expr:1*(1/136.5)}}
+|Output16 = Grimy avantoe
+|Output16num = {{#expr:1*(1/182)}}
+|Output17 = Grimy kwuarm
+|Output17num = {{#expr:1*(1/218.5)}}
+|Output18 = Grimy cadantine
+|Output18num = {{#expr:1*(1/273.1)}}
+|Output19 = Grimy lantadyme
+|Output19num = {{#expr:1*(1/364.1)}}
+|Output20 = Grimy dwarf weed
+|Output20num = {{#expr:1*(1/364.1)}}
+|Output21 = Steel platelegs
+|Output21num = {{#expr:1*(1/32)}}
+|Output22 = Steel battleaxe
+|Output22num = {{#expr:1*(1/42.67)}}
+|Output23 = Mithril axe
+|Output23num = {{#expr:1*(1/42.67)}}
+|Output24 = Mithril spear
+|Output24num = {{#expr:1*(1/64)}}
+|Output25 = Adamant full helm
+|Output25num = {{#expr:1*(1/128)}}
+|Output26 = Mithril kiteshield
+|Output26num = {{#expr:1*(1/128)}}
+|Output27 = Rune dagger
+|Output27num = {{#expr:1*(1/128)}}
+|Output28 = Ensouled dragon head
+|Output28num = {{#expr:1*(1/50)}}
+|Output29 = Gem drop table
+|Output29num = {{#expr:1*(5/128)}}
+|Output29value = {{GDTValue}}
+|Output30 = Scaly blue dragonhide
+|Output30num = {{#expr:1*(1/50)}}
+|Quest = None
+|Skill =
+* {{SCP|Combat|90+}} recommended for [[Melee]]
+* {{SCP|Ranged|70+}} recommended for [[Ranged]]
+* {{SCP|Magic|47}} recommended (can also be attacked with [[Magic]])
+* {{SCP|Agility|70}} recommended (can be boosted)
+|isperkill = y
+|kph = 100
+|Details = [[File:Killing blue dragons map.png|right|thumb|Getting there and returning.]][[File:Taverley Dungeon map.png|right|thumb|Blue dragons are to the right of the entrance. Navigate the obstacle pipe with 70 Agility to reach them.]]
+'''This guide assumes {{#var:kph}} kills per hour. Your profit per hour may vary depending on your speed.'''
+
+[[Blue dragon]]s always drop [[dragon bones]] and [[blue dragonhide]] (along with other chance drops), which sell for {{NoCoins|{{GEP|Dragon bones}}}} and {{NoCoins|{{GEP|Blue dragonhide}}}} coins respectively. This makes each kill worth {{NoCoins|{{GEP|Dragon bones}}+{{GEP|Blue dragonhide}}}} coins.
+
+Players who have completed [[Dragon Slayer II]] may prefer killing blue dragons in the [[Myths' Guild]] basement, as they are much closer to a bank alongside ease of access with the [[mythical cape]] teleport.
+
+The dragons can be attacked safely and effectively with [[Ranged]] (level 70+ recommended) or [[Magic]] ([[Water Bolt]] or [[Water Blast]] recommended). For engaging the dragons with [[Melee]], 90 [[Combat]] or higher is recommended. If using Melee it is highly recommended for you to bring gear that offers protection against dragonfire, [[anti-dragon shield]] and an [[extended antifire]] potion are enough. 
+
+The single blue dragon in the [[Heroes' Guild]] can be safespotted easily, accessible very quickly with a [[games necklace]], banking in the [[Rogues' Den]], though it may be difficult to find an empty world.
+
+When using [[Taverley Dungeon]], each trip will require a few minutes to bank hides and bones. The best method of banking is to teleport to [[Falador]] using a [[Falador teleport (tablet)|Falador teleport tablet]], bank at [[Falador west bank]], and return to the dungeon; use the [[shortcut]] in the western wall of the city (west of the west bank) and run north-west to the dungeon entrance. With 70 [[Agility]], the Agility shortcut to the blue dragon area may be used, and running from the [[Falador west bank]] to this area of the dungeon only takes a couple of minutes. The shortcut can be used at 65 Agility, but will require the use of [[summer pie]]s to boost to 70 Agility. Having at least 65 Agility is recommended to use the pipe shortcut; it is very time consuming to run around the dungeon and will require the player to bring the [[dusty key]], which will greatly reduce kills per hour. Kills per hour may be maximised by picking up drops in rotation, as it takes a second or two for each dragon's drops to appear after being killed.
+}}
+{{Money making}}

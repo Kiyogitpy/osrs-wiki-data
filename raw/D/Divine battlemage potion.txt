@@ -1,0 +1,208 @@
+{{Infobox Item
+|defver = 4
+|version1 = 1 dose
+|version2 = 2 dose
+|version3 = 3 dose
+|version4 = 4 dose
+|bucketname1 = (1)
+|bucketname2 = (2)
+|bucketname3 = (3)
+|bucketname4 = (4)
+|name1 = Divine battlemage potion(1)
+|name2 = Divine battlemage potion(2)
+|name3 = Divine battlemage potion(3)
+|name4 = Divine battlemage potion(4)
+|image1 = [[File:Divine battlemage potion(1).png]]
+|image2 = [[File:Divine battlemage potion(2).png]]
+|image3 = [[File:Divine battlemage potion(3).png]]
+|image4 = [[File:Divine battlemage potion(4).png]]
+|release = [[30 April]] [[2020]]
+|update = Poll 70 and Bounty Hunter Changes
+|members = Yes
+|quest = No
+|tradeable = Yes
+|equipable = No
+|stackable = No
+|noteable = Yes
+|options = Drink, Empty, Drop
+|examine1 = 1 dose of divine battlemage potion.
+|examine2 = 2 doses of divine battlemage potion.
+|examine3 = 3 doses of divine battlemage potion.
+|examine4 = 4 doses of divine battlemage potion.
+|value1 = 180
+|value2 = 360
+|value3 = 540
+|value4 = 720
+|weight1 = 0.030
+|weight2 = 0.030
+|weight3 = 0.030
+|weight4 = 0.135
+|exchange = Yes
+|id1 = 24632
+|id2 = 24629
+|id3 = 24626
+|id4 = 24623
+}}
+{{Synced switch
+|version1 = [[File:Divine battlemage potion(1) detail.png|left|130px]]
+|version2 = [[File:Divine battlemage potion(2) detail.png|left|130px]]
+|version3 = [[File:Divine battlemage potion(3) detail.png|left|130px]]
+|version4 = [[File:Divine battlemage potion(4) detail.png|left|130px|class=pageimage]]
+}}
+[[File:Drinking divine potion.gif|frame|right|A player drinks a divine potion.]]
+The '''divine battlemage potion''' is a stat-boosting potion that increases the player's [[Magic]] level by 4, and the player's [[Defence]] level by 5 + 15% of the player's Defence level for 5 minutes. During these 5 minutes, the player's Magic and Defence levels will not drain below the maximum boost of the potion. Although natural stat drain is disabled, a player's stats can still be decreased or increased by the use of other spells and potions. 
+
+Once the 5 minutes are over, any stats normally boosted by the potion will be reduced back to their base level; [[Preserve]] does not affect the duration of the potion. Drinking this potion will also damage the player by 10 [[Hitpoints]]. Trying to drink the potion with less than 11 Hitpoints will instead prompt the message: {{mes|You need more than 10 hitpoints to survive the power of a divine potion.}}
+
+Players are unable to cast [[Boost Potion Share]] to share the effect across a group of players.
+
+It is created by using [[crystal dust]] on a [[battlemage potion]], requiring 86 [[Herblore]].
+
+Mixing divine battlemage potions yields 0.5 experience per dose.
+==Defence boost by level==
+Defence boost is calculated with: <math>\lfloor DefenceLevel \times \frac{15}{100} \rfloor + 5</math>
+
+{| class="wikitable" style="text-align:center;"
+!{{SCP|Defence}} Level
+!Boost
+!{{SCP|Defence}} Level
+!Boost
+!{{SCP|Defence}} Level
+!Boost
+|-
+|'''1-6'''||+5||'''34-39'''||+10||'''67-73'''||+15
+|-
+|'''7-13'''||+6||'''40-46'''||+11||'''74-79'''||+16
+|-
+|'''14-19'''||+7||'''47-53'''||+12||'''80-86'''||+17
+|-
+|'''20-26'''||+8||'''54-59'''||+13||'''87-93'''||+18
+|-
+|'''27-33'''||+9||'''60-66'''||+14||'''94-99'''||+19
+|}
+
+==Creation==
+{{Switch infobox
+|text1 = 1 dose
+|item1 = {{Recipe
+|skill1 = Herblore
+|skill1lvl = 86
+|skill1boostable = Yes
+|skill1exp = 0.5
+|members = Yes
+|ticks = 2
+|mat1 = Battlemage potion(1)
+|mat2 = Crystal dust
+|mat2quantity = 1
+|mat2cost = No
+|output1 = Divine battlemage potion(1)
+}}
+|text2 = 2 dose
+|item2 = {{Recipe
+|skill1 = Herblore
+|skill1lvl = 86
+|skill1boostable = Yes
+|skill1exp = 1
+|members = Yes
+|ticks = 2
+|mat1 = Battlemage potion(2)
+|mat2 = Crystal dust
+|mat2quantity = 2
+|mat2cost = No
+|output1 = Divine battlemage potion(2)
+}}
+|text3 = 3 dose
+|item3 = {{Recipe
+|skill1 = Herblore
+|skill1lvl = 86
+|skill1boostable = Yes
+|skill1exp = 1.5
+|members = Yes
+|ticks = 2
+|mat1 = Battlemage potion(3)
+|mat2 = Crystal dust
+|mat2quantity = 3
+|mat2cost = No
+|output1 = Divine battlemage potion(3)
+}}
+|text4 = 4 dose
+|item4 = {{Recipe
+|skill1 = Herblore
+|skill1lvl = 86
+|skill1boostable = Yes
+|skill1exp = 2
+|members = Yes
+|ticks = 2
+|mat1 = Battlemage potion(4)
+|mat2 = Crystal dust
+|mat2quantity = 4
+|mat2cost = No
+|output1 = Divine battlemage potion(4)
+}}
+}}
+
+==Price per dose==
+{{Price per dose|Divine battlemage potion}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 2 July 2020
+|update = Poll 71 and Death Feedback Changes
+|poll =
+|change = The inventory icon of the divine battlemage potion has been [[graphically updated]] to match the look of normal potions.
+}}
+{{Subject changes footer}}
+
+===Gallery (historical)===
+{{Switch infobox
+|text1 = 1 dose
+|item1 =
+|text2 = 2 dose
+|item2 =
+|text3 = 3 dose
+|item3 =
+|text4 = 4 dose
+|item4 =
+}}
+{|style="text-align: center" cellpadding="15"
+|
+{{Synced switch
+|version1 = [[File:Divine battlemage potion(1) (v1) detail.png|center|300x150px]]
+|version2 = [[File:Divine battlemage potion(2) (v1) detail.png|center|300x150px]]
+|version3 = [[File:Divine battlemage potion(3) (v1) detail.png|center|300x150px]]
+|version4 = [[File:Divine battlemage potion(4) (v1) detail.png|center|300x150px]]
+}}
+|
+{{Synced switch
+|version1 = [[File:Divine battlemage potion(1) detail.png|center|300x150px]]
+|version2 = [[File:Divine battlemage potion(2) detail.png|center|300x150px]]
+|version3 = [[File:Divine battlemage potion(3) detail.png|center|300x150px]]
+|version4 = [[File:Divine battlemage potion(4) detail.png|center|300x150px]]
+}}
+|-
+|
+{{Synced switch
+|version1 = [[File:Divine battlemage potion(1) v1.png|center]]
+|version2 = [[File:Divine battlemage potion(2) v1.png|center]]
+|version3 = [[File:Divine battlemage potion(3) v1.png|center]]
+|version4 = [[File:Divine battlemage potion(4) v1.png|center]]
+}}
+|
+{{Synced switch
+|version1 = [[File:Divine battlemage potion(1).png|center]]
+|version2 = [[File:Divine battlemage potion(2).png|center]]
+|version3 = [[File:Divine battlemage potion(3).png|center]]
+|version4 = [[File:Divine battlemage potion(4).png|center]]
+}}
+|-
+|30 April 2020 –<br/>2 July 2020
+|2 July 2020 –<br/>present
+|}
+
+{{Items that can damage oneself}}
+{{Potions}}
+[[Category:Items storable in the potion storage]]
+[[Category:Temporary skill boost]]
+[[Category:Defence boosting items]]
+[[Category:Magic boosting items]]

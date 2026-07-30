@@ -1,0 +1,188 @@
+{{External|rs=Sandstone rock|dw=Sandstone Rock}}
+{{Infobox Scenery
+|name = Sandstone rocks
+|image = [[File:Sandstone rocks.png|220px]]
+|release = [[23 January]] [[2006]]
+|update = Enakhra's Lament
+|members = Yes
+|quest = No
+|location = [[Desert Quarry]], [[Necropolis mine]],[[Cape Conch mine]]
+|options = Mine
+|examine = A rocky outcrop.
+|map = No
+|id = 11386
+}}
+'''Sandstone rocks''' are a mineable rock, which require level 35 [[Mining]] and contain [[sandstone]]. Sandstone rocks can be found in the [[Bandit Camp Quarry]] south of [[Bandit Camp (Kharidian Desert)|Bandit Camp]], at the [[Necropolis mine]] in the [[Necropolis]], and at the [[Cape Conch mine]] on [[The Great Conch]] island. The first two areas are subject to [[desert heat]], so players mining there need [[waterskin]]s, the [[circlet of water]], or the [[Desert amulet 4]] to avoid taking damage.
+
+When sandstone is mined, the player randomly receives one of the four sizes of [[sandstone]] blocks, each rewarding experience depending on the size. Sandstone respawns quickly, so a player can mine continuously at a group of only 3-4 rocks. Thus, it can be quickly mined for fast experience. When sandstone is mined, the player randomly receives one of four possible sizes of sandstone blocks. The sandstone can be used at the [[Sandstorm]] grinder, found just west of the Quarry, to convert un-noted into [[Bucket of sand|buckets of sand]]. The amount of sand produced per sandstone varies, as larger chunks provide more. This comes at the cost of {{coins|50}} per bucket of sand produced, and the player is required to supply their own (noted or un-noted) [[bucket]]s.
+
+Players can use [[3-tick mining]] (3t4s) to dramatically increase sandstone yield and experience gained, though it is significantly more intensive. Buckets of sand per hour tends to range from 3000–4500 when mined normally, or 5000–6500 when using [[tick manipulation]], depending on the player's focus and proficiency. While using the Sandstorm, it is highly recommended that players bring [[stamina potion]]s or other energy restoring items, as the player will likely run out of energy when running to deposit.
+
+To increase sandstone yield, it is recommended to wear the following [[mining enhancers]], as they have the chance to activate while mining sandstone:
+* [[Expert mining gloves]] guarantees one extra sandstone is obtained from the rock before it depletes. 
+* [[Celestial ring]] and [[Varrock armour 2]] or higher gives a 10% chance to mine an extra sandstone of the same size, and can be used together. 
+* [[Mining cape]] gives a 5% chance to mine an extra sandstone of the same size.
+
+Sandstone rocks cannot give gems; however, [[clue scroll]]s can be obtained from them.
+
+==Locations==
+{{ObjectTableHead}}
+{{ObjectLocLine
+|name = Sandstone rocks
+|location = [[Desert Quarry]]
+|members = Yes
+|x:3169,y:2922|x:3170,y:2922|x:3176,y:2922|x:3177,y:2922|x:3169,y:2921|x:3170,y:2921|x:3177,y:2921|x:3175,y:2919|x:3175,y:2918|x:3176,y:2918|x:3179,y:2916|x:3180,y:2916|x:3163,y:2915|x:3164,y:2915|x:3179,y:2915|x:3180,y:2915|x:3164,y:2914|x:3166,y:2913|x:3167,y:2913|x:3167,y:2912|x:3176,y:2907|x:3163,y:2906|x:3164,y:2906|x:3169,y:2906|x:3164,y:2905|x:3169,y:2905|x:3179,y:2903|x:3180,y:2903|x:3178,y:2902|x:3174,y:2901|x:3175,y:2901|x:3176,y:2901|x:3166,y:2905|x:3166,y:2906|x:3168,y:2919|x:3168,y:2920
+|mtype = pin
+|mapID = -1
+|leagueRegion = Desert
+}}
+{{ObjectLocLine
+|name = Sandstone rocks
+|location = [[Necropolis mine]]
+|members = Yes
+|x:3319,y:2709|x:3318,y:2708|x:3321,y:2707|x:3322,y:2706|x:3321,y:2705
+|mtype = pin
+|mapID = -1
+|leagueRegion = Desert
+}}
+{{ObjectLocLine
+|name = Sandstone rocks
+|location = [[Cape Conch mine]]
+|members = Yes
+|x:3244,y:2351|x:3244,y:2353|x:3245,y:2353|x:3246,y:2352|x:3251,y:2352|x:3252,y:2351|x:3252,y:2353|x:3253,y:2351|x:3253,y:2353
+|mtype = pin
+|mapID = -1
+|leagueRegion = N/A
+}}
+{{ObjectTableBottom}}
+
+==Types of sandstone==
+{| class="wikitable align-center-1"
+|-
+! colspan="2" |Size
+!XP
+!Examine text
+|-
+|[[File:Sandstone (1kg).png|link=]]
+|1&nbsp;kg
+|30
+|A tiny chunk of sandstone.
+|-
+|[[File:Sandstone (2kg).png|link=]]
+|2&nbsp;kg
+|40
+|A small chunk of sandstone.
+|-
+|[[File:Sandstone (5kg).png|link=]]
+|5&nbsp;kg
+|50
+|A medium-sized chunk of sandstone.
+|-
+|[[File:Sandstone (10kg).png|link=]]
+|10&nbsp;kg
+|60
+|A large chunk of sandstone.
+|}
+
+==Mining info==
+{{Mining info
+|name = Sandstone rocks
+|level = 35
+|xp = 30-60
+|tool = [[Pickaxe]]
+|time = 5.4 seconds
+}}
+
+Rocks deplete and produce one sandstone on every successful mining attempt, though more be gained using [[#Equipment|special equipment]].
+
+{{DropsTableHead}}
+{{DropsLineSkill|name=Sandstone (1kg)|quantity=1|rarity=Common|skill=Mining}}
+{{DropsLineSkill|name=Sandstone (2kg)|quantity=1|rarity=Common|skill=Mining}}
+{{DropsLineSkill|name=Sandstone (5kg)|quantity=1|rarity=Common|skill=Mining}}
+{{DropsLineSkill|name=Sandstone (10kg)|quantity=1|rarity=Common|skill=Mining}}
+{{DropsTableBottom}}
+
+The probability to receive a particular weight of sandstone on a given mining attempt scales with Mining level according to the figure below. The chance to receive ''any'' sandstone varies from 56.5% at level 35 to 92.7% at level 99.<!--
+P(any) = 1 - (1 - stat_random(low=4, high=50, level=35)) * (1 - stat_random(low=8, high=75, level=35)) * ...
+-->
+
+{{Skilling success chart|label=Sandstone mining chance|cascade=yes|showbefore=no
+|label1=10kg|low1=4|high1=50|req1=35|color1=grey|image1=Sandstone_(10kg).png
+|label2=5kg|low2=8|high2=75|req2=35|color2=green|image2=Sandstone_(5kg).png
+|label3=2kg|low3=16|high3=100|req3=35|color3=blue|image3=Sandstone_(2kg).png
+|label4=1kg|low4=25|high4=200|req4=35|color4=red|image4=Sandstone_(1kg).png
+}}
+
+===Tertiary===
+The following items can drop together with the main resource. The rates shown are for a successful mining attempt.
+
+{{DropsTableHead}}
+{{SkillingTertiaryDropLines|skill=mining|baserate=741600|minlevel=35|maxlevel=99|varlamore=no}}
+{{DropsTableBottom}}
+
+==Recommended equipment==
+*{{plink|Varrock armour 2}}, 3, and 4 give a 10% chance to receive an extra sandstone of the same size.
+*{{plink|Expert mining gloves}} allow one additional sandstone to be mined before the rocks deplete.
+*{{plink|Celestial ring}}s and [[Celestial signet|signets]] provide an invisible +4 boost to Mining level, regardless of charges. When charged with [[stardust]], they also give a 10% chance to receive an extra sandstone of the same size.
+*{{plink|Prospector kit|pic=Prospector helmet}} boosts Mining experience by 2.5%.
+*{{plink|Mining cape}}s give a 5% chance to receive an extra sandstone of the same size.
+*Varrock armour, celestial rings, and Mining capes roll independently; multiple bonus resources can be given.
+
+{{Recommended equipment
+| style = Mining
+| head1 = {{plink|Circlet of water}}
+| head2 = {{plink|Prospector helmet}}
+| cape1 = {{plink|Max cape}} /<br>{{plink|Mining cape}}
+| cape2 = {{plink|Graceful cape}}
+| neck1 = {{plink|Desert amulet 4}}
+| neck2 = {{plink|Camulet}}
+| body1 = {{plink|Varrock armour 2|pic=Varrock armour 2}}<ref group="n"> 10% chance of mining extra sandstone of the same size.</ref>
+| body2 = {{plink|Prospector jacket}}
+| legs1 = {{plink|Prospector legs}}
+| legs2 = {{plink|Desert clothing|pic=Desert robe}}
+| weapon1 = {{plink|Crystal pickaxe}} / <br> {{plink|Dragon pickaxe}}
+| weapon2 = {{plink|Rune pickaxe}}
+| weapon3 = {{plink|Adamant pickaxe}}
+| ammo1 = {{plink|Ghommal's lucky penny}} <ref group ="n" name="Signet"> Only when using [[Celestial ring]] or [[Celestial signet]].</ref>
+| hands1 = {{plink|Expert mining gloves}}
+| hands2 = {{plink|Graceful gloves}}
+| feet1 = {{plink|Prospector boots}}
+| feet2 = {{plink|Desert clothing|pic=Desert boots}}
+| ring1 = {{plink|Celestial signet}} <ref group="n", name="celestial"> When charged, 10% chance of mining extra sandstone of the same size.</ref>
+| ring2 = {{plink|Celestial ring}} <ref group="n", name="celestial" />
+| ring3 = {{plink|Lightbearer}}<ref group="n">Without 99 Mining.</ref>
+}}
+<references  group="n" />
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 23 May 2024
+|update = Minigame Tweaks, Skilling Adjustments & more!
+|change = [[Expert mining gloves]] now allow players to mine one extra chunk of [[sandstone]] before the rock depletes.
+}}
+{{Subject changes
+|date = 15 March 2023
+|update = The Last of Poll 78
+|poll= New Skill: Community Consultation and Poll 78
+|change = * The object has been renamed from "Rocks" to "Sandstone rocks".
+* The "Prospect" option was removed.
+}}
+{{Subject_changes
+|date = 21 January 2016
+|update = The Dragon Warhammer
+|poll = Old School Content Poll 37: Skillcape Perks
+|change = The object was graphically updated
+}}
+{{Subject changes footer}}
+
+===Gallery (historical)===
+{|style="text-align: center" cellpadding="15"
+|[[File:Rocks (sandstone, historical).png|center|300x150px]]
+|[[File:Sandstone rocks.png|center|300x150px]]
+|-
+|23 January 2006 –<br/>21 January 2016
+|21 January 2016 –<br/>present
+|}
+
+{{Mining}}

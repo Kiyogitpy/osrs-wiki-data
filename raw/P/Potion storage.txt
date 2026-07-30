@@ -1,0 +1,91 @@
+[[File:Potion storage detail.png|130px|left]]
+[[File:Potion storage interface.png|frame|The potion storage interface in the bank.]]
+The '''potion storage''' is an unlock purchased from the [[Mixology Rewards]] shop with 7,750 [[mox resin]], 6,300 [[aga resin]], and 8,950 [[lye resin]], which are earned from participating in the [[Mastering Mixology]] minigame. Upon purchase, a message in the chatbox will state {{mes|You have unlocked potion storage within the bank!|colour=#06600c}}
+
+Purchasing the potion storage feature unlocks an interface in the player's bank to store [[potion]]s to avoid taking up bank space. This includes [[unfinished potion (disambiguation)|unfinished potion]]s, [[barbarian mix]]es, [[divine potion]]s, and empty [[vial]]s. When adding a potion, the storage will remember the dosage of the first potion stored, and withdraw potions with the same dosage until every dose is taken out. The potion image in the interface will display the total number of doses currently selected next to the potion's name. Alternatively, right click the potion image to set the desired dosage. Both options will automatically decant the potion to the desired dose. Players can save up to 8 favourites, which are sorted alphabetically.
+
+Vials are tracked separately from potion doses. Storing a potion or empty vial adds one to the amount of stored vials, and withdrawing a potion removes one. Players cannot withdraw potions if no vials are stored; attempting to do so produces the message {{mes|You don't have any vials.}}.
+
+If the bank setting "Always deposit to potion store" is enabled, any storable potions the player deposits will go to the potion storage instead of the currently opened bank tab.
+
+On [[free-to-play]] worlds, players may withdraw potions from the storage (including member-only potions) but cannot deposit potions into the storage; attempting to do so produces the message {{mes|You may only deposit into your potion store on a members world.}}.
+
+Players may only purchase potion storage once; attempting a second purchase produces the message {{mes|You have already unlocked potion storage.|colour=#e00a19}}. In addition, potion storage does not appear as an option for [[Ultimate Ironman|Ultimate Ironmen]] in the [[Mixology Rewards]] interface.
+
+==Storable items==
+{{PotionStorageList}}
+
+==Unstorable items==
+The following potions and herblore-related items cannot be stored in the potion storage:
+{|class="wikitable align-center-1 align-center-3"
+!colspan=6|Potion bases
+|-
+|{{plinkt|Vial of water}}||{{plinkt|Vial of blood}}||{{plinkt|Coconut milk}}
+|-
+!colspan=6|Unfinished potions and half-products
+|-
+|{{plinkt|Snakeweed mixture}}||{{plinkt|Unfinished potion (Rogue's Purse)}}||{{plinkt|Ardrigal mixture}}
+|-
+|{{plinkt|Weapon poison+ (unf)}}||{{plinkt|Weapon poison++ (unf)}}||{{plinkt|Guthix balance (unf)}}
+|-
+|{{plinkt|Antidote+ (unf)}}||{{plinkt|Antidote++ (unf)}}||{{plinkt|Magic essence (unf)}}
+|-
+|{{plinkt|Mixture - step 1}}||{{plinkt|Mixture - step 2}}||{{plinkt|Unfinished potion|txt=Unfinished potion (ashes)}}
+|-
+!colspan=6|Quest related potions
+|-
+|{{plinkt|Goblin potion}}||{{plinkt|Vial (jangerberries)}}||{{plinkt|Vial (jangerberries and guam leaf)}}
+|-
+|{{plinkt|Bravery potion}}||{{plinkt|Potion (Watchtower)}}||{{NA|colspan=2}}
+|-
+!colspan=6|Activity and minigame related potions
+|-
+|{{plinkt|Overload}}||{{plinkt|Absorption}}||{{plinkt|Super ranging}}
+|-
+|{{plinkt|Super magic potion}}||{{plinkt|Olive oil}}||{{plinkt|Sacred oil}}
+|-
+!colspan=6|Miscellaneous potions
+|-
+|{{plinkt|Potion (Apothecary)}}||{{plinkt|Serum 208}}||{{plinkt|Fishing explosive}}
+|-
+|{{plinkt|Bottled dragonbreath (unpowered)}}||{{plinkt|Bottled dragonbreath}}||{{plinkt|Guthix rest}}
+|-
+|{{plinkt|Blamish oil}}||{{plinkt|Haemostatic dressing}}||{{NA|colspan=4}}
+|}
+
+==Transcript==
+{{hastranscript}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 5 November 2025
+|update = Sailing Technical Pre-Release
+|change = The doses and vials counters show thousands separators and are now white.
+}}
+{{Subject changes
+|date = 27 August 2025
+|update = Summer Sweep Up Slayer & More
+|change = You can now add potions to existing stacks in the potion Storage even if your [[bank]] is full.
+}}
+{{Subject changes
+|date = 9 October 2024
+|update = Wintertodt Updates & Varlamore Drop Rates
+|change = * Players can now set their potions to be deposited into the potion storage by default if desired.
+* The loadout interface has been updated to display the amount of doses available.
+* An issue in which players were unable to deposit items elsewhere, after having closed the bank whilst in the potion storage interface, has been fixed.
+* The interface now correctly expands in height when tabs are hidden.
+}}
+{{Subject changes
+|date = 2 October 2024
+|update = Rewards and XP Improvements - Varlamore: The Rising Darkness
+|change = * The resin costs for the potion storage has been decreased:
+** Mox resin: 10,350 -> 7,750
+** Aga resin: 6,700 -> 6,300
+** Lye resin: 14,250 -> 8,950
+* [[Blighted super restore]]s, [[extended anti-venom+]], and [[cadantine blood potion (unf)]] are now compatible with potion storage.
+* [[Ultimate Ironmen]] can no longer purchase potion storage.
+}}
+{{Subject changes footer}}
+
+{{Mastering Mixology}}

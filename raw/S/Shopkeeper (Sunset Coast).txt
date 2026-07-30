@@ -1,0 +1,40 @@
+{{Infobox NPC
+|name = Shopkeeper
+|image = [[File:Shopkeeper (Sunset Coast).png|120px]]
+|release = [[20 March]] [[2024]]
+|update = Varlamore: Part One
+|members = Yes
+|location = [[Sunset Coast]]
+|shop = [[Sunset Coast General Store]]
+|options = Talk-to, Trade
+|examine = Fancy some stuff? He'll sell it to you.
+|map = {{Map|name=Shopkeeper (Sunset Coast)|1517,2986|mtype=pin}}
+|id = 13159
+|leagueRegion = Varlamore
+}}
+[[File:Shopkeeper (Sunset Coast) chathead.png|left]]
+The '''shopkeeper''' is in charge of the [[Sunset Coast General Store]].
+
+==Stock==
+{{StoreTableHead|sellmultiplier=1300|buymultiplier=400|delta=30|bucket=No}}
+{{StoreLine|name=Bronze pickaxe|stock=5|restock=20}}
+{{StoreLine|name=Bronze axe|stock=5|gemw=No|restock=20}}
+{{StoreLine|name=Chisel|stock=5|restock=20}}
+{{StoreLine|name=Spade|stock=5|restock=20|gemw=No}}
+{{StoreLine|name=Hammer|stock=5|restock=20}}
+{{StoreLine|name=Knife|stock=5|restock=20}}
+{{StoreLine|name=Tinderbox|stock=5|restock=20}}
+{{StoreLine|name=Pestle and mortar|stock=5|restock=20}}
+{{StoreLine|name=Unlit torch|stock=5|restock=20}}
+{{StoreLine|name=Rope|stock=10|restock=30}}
+{{StoreLine|name=Charcoal|stock=10|restock=30}}
+{{StoreLine|name=Papyrus|stock=10|restock=30|gemw=no}}
+{{StoreLine|name=Pot|stock=15|restock=20}}
+{{StoreLine|name=Bucket|stock=15|restock=20}}
+{{StoreTableBottom}}
+
+==Dialogue==
+{{Hastranscript|npc}}
+
+{{Sunset Coast}}
+{{Shops}}

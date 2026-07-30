@@ -1,0 +1,110 @@
+{{Infobox Item
+|defver = 2
+|version1 = Empty
+|version2 = Charged
+|name1 = Blazing blowpipe (empty)
+|name2 = Blazing blowpipe
+|image1 = [[File:Blazing blowpipe (empty).png]]
+|image2 = [[File:Blazing blowpipe.png]]
+|release = [[29 November]] [[2023]]
+|update = Chambers of Xeric Changes
+|members = Yes
+|quest = No
+|tradeable = No
+|equipable = Yes
+|stackable = No
+|noteable = No
+|options1 = Dismantle, Drop
+|options2 = Wield, Check, Unload, Uncharge
+|wornoptions1 = None
+|wornoptions2 = Check
+|destroy1 = N/A
+|destroy2 = ''If you uncharge the blowpipe, all scales and darts will fall out.''
+|examine1 = An uncharged Toxic Blowpipe that fires darts coated with venom... And fire.
+|examine2 = A Toxic Blowpipe that fires darts coated with venom... And fire.
+|value = 120000
+|weight1 = 0.300
+|weight2 = 0.500
+|id1 = 28687
+|id2 = 28688
+}}
+{{Synced switch
+|version1 = [[File:Blazing blowpipe (empty) detail.png|left|170px]]
+|version2 = [[File:Blazing blowpipe detail.png|left|170px]]
+}}
+The '''blazing blowpipe''' is a [[toxic blowpipe]] with a [[Trailblazer reloaded blowpipe ornament kit]] added onto it. The kit gives no additional bonuses, and is only used to add aesthetics to the blowpipe. To add the kit, players must empty the blowpipe of [[Zulrah's scales]] and [[darts]]. Players can configure the charges while the blowpipe is in their bank by right-clicking on Configure-Charges, as long as players have the required materials.
+
+Whilst in its ornamented state, the item can be reverted anytime, returning the blowpipe and kit.
+[[File:Toxic Siphon (blazing).gif|250px|thumb|The blazing blowpipe's special attack.]]
+
+==Combat stats==
+{{Infobox Bonuses
+|version1 = Empty
+|version2 = Charged
+|astab = 0
+|aslash = 0
+|acrush = 0
+|amagic = 0
+|arange = +30
+|dstab = 0
+|dslash = 0
+|dcrush = 0
+|dmagic = 0
+|drange = 0
+|str = 0
+|rstr1 = 0
+|rstr2 = +20
+|mdmg = 0
+|prayer = 0
+|slot = 2h
+|speed = 3
+|attackrange = 5
+|combatstyle = Thrown
+|image1 = [[File:Blazing blowpipe (empty) equipped male.png|140px]]
+|image2 = [[File:Blazing blowpipe equipped male.png|140px]]
+|altimage1 = [[File:Blazing blowpipe (empty) equipped female.png|140px]]
+|altimage2 = [[File:Blazing blowpipe equipped female.png|140px]]
+}}
+
+{{CombatStyles|Thrown|speed=3|attackrange=5}}
+
+==Creation==
+{{Recipe
+|members = Yes
+|ticks = 0
+|mat1 = Toxic blowpipe (empty)
+|mat2 = Trailblazer reloaded blowpipe ornament kit
+|output1 = Blazing blowpipe (empty)
+|output1cost = No
+}}
+
+==Sound effects==
+{{SFXTableHead}}
+{{SFXLine|file=Equip staff.wav|desc=Equipping}}
+{{SFXLine|file=Dart attack.wav|desc=Attacking}}
+{{SFXLine|file=Snake hit.wav|desc=Special attack}}
+{{SFXLine|file=Destroy object.wav|desc=Uncharging}}
+{{SFXTableBottom}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 5 March 2025
+|update = Game Jam: Charges QoL
+|change = The Blazing blowpipe supports a bank item option for changing charges.
+}}
+{{Subject changes
+|date = 29 November 2023
+|update = Chambers of Xeric Changes
+|poll = Leagues IV Rewards & Scar Essence Mine
+|change = The item is now obtainable.
+}}
+{{Subject changes
+|date = 15 November 2023
+|update = Leagues IV - Trailblazer Reloaded
+|change = The item was added to the game.
+}}
+{{Subject changes footer}}
+
+{{Trailblazer Reloaded League}}
+[[Category:Items with charges]]

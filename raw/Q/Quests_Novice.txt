@@ -1,0 +1,30 @@
+{{QuestClass|align=right}}
+[[File:Novice quests.jpg|left]]
+There is a total of 45 novice quests, 26 [[members]]' and 19 [[free-to-play]] in ''[[Old School RuneScape]]''. Completing all free-to-play novice quests provides a total of 35 quest points. Completion of all the novice quests will reward the player with a total of 73 [[quest points]].
+
+==List of quests==
+<dpl>
+  namespace =
+  uses = Template:Infobox Quest
+  uses = Template:Quest rewards
+  category = Novice quests
+  order = ascending
+  notcategory = Future content
+  notcategory = Quick guides
+  notcategory = Miniquests
+  include = {Infobox Quest}:name:members,{Quest details}:length,{Quest rewards}:qp,{Infobox Quest}:series
+  table = width="100%" class="wikitable qc-active sortable lighttable autosort=1²{comma}²a" | ,-,Name,Members,Length,Quest points,Series
+  tablerow = data-sort-value="²{#dplreplace:²{#dplreplace:%PAGE%|A\s|}²|The\s|}²"|[[%PAGE%]],%%,data-sort-value="²{#switch:%%|Short=1|Short – Medium=2|Short – Long=3|Medium=4|Medium – Long=5|Long=6|Very long=7}²"|%%,%%,²{#ifeq:%%|None|{{NA}}|%%}²
+</dpl>
+
+==See also==
+*[[Quests/Free-to-play|Free-to-play Quests]]
+*[[Quests/Members|Members' Quests]]
+*[[Quests/Experience rewards|Quest experience rewards]]
+*[[Quests/Requirements|Quest requirements]]
+*[[Quests/Skill requirements|Quest skill requirements]]
+*[[Quests/Series|Quest series]]
+*[[Optimal quest guide]]
+
+[[Category:Quests|*1]]
+[[Category:Novice quests| ]]

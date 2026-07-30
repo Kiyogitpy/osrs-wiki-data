@@ -1,0 +1,52 @@
+{{Gone}}
+:''For some useful guides, see [[/Shops]], [[/Calculators]] and [[/Tasks & Skills]].''
+{{Infobox Relic
+|name = Golden God
+|image = [[File:Golden God (Raging Echoes League).png]]
+|release = 27 November 2024
+|update = Leagues V: Raging Echoes OUT NOW!
+|removal = [[22 January]] [[2025]]
+|removalupdate = Bank QoL & Mini Menu Improvements
+|members = Yes
+|league = Raging Echoes League
+|tier = 4
+}}
+[[File:Golden God detail (Raging Echoes League).png|left]]
+'''Golden God''' was a Tier 4 [[Raging Echoes League/Relics|relic]] in the [[Raging Echoes League]], and gave the following benefits:
+* [[High Level Alchemy|High]] and [[Low Level Alchemy]] spells have no rune cost or level requirements
+* Items give 15% more gold and have a 65% chance to not be consumed when the spell is cast.
+* When Alchemy spells are cast on a stack of items, the spells will automatically be recast over time, until the stack is depleted or moved.
+** Actions that would normally cancel Alchemy such as walking or attacking will not do so whilst it is automatically casting.
+* You gain the following benefits to [[Prayer]]:
+** {{coins|20000}} can be offered at Prayer altars in exchange for Prayer XP equivalent to using a [[dragon bone]]. This respects altar XP modifiers.
+** Prayer training using coins will continue non-stop until you log out or run out of coins.
+* All items purchased from some select shops can be noted, provided the items can be noted at all.
+** This effect can be toggled.
+** Shops with note-able items will be the same as [[Fire Sale]], although it is unknown which new shops will have the option.
+
+===Details===
+* The prayer feature works anywhere you directly use bones on an altar ([[Chapel#altar|player-owned house]], [[Chaos Temple (church)|Wilderness chaos temple]], [[Sacred bone burner|Forthos Sacred bone burner]]), as well as any standard [[altar]] you can pray at (though you will get XP equivalent to burying). It will '''''not''''' work at the [[Ectofuntus]] or the [[Libation bowl]].{{CiteGeneral|url=https://docs.google.com/spreadsheets/d/e/2PACX-1vTbJpzuP14-l5KH-yuZdF7hG2lwk_x3gcT7XV1UFtF3DkN3vI67lvJd1u3wXtAC4FXhD10ElthigIt8/pubhtml?gid=0&single=true|title=Leagues V - Extended FAQ : Live|accessdate=2024-11-14}}
+** The following [[Chaos altar (Prayer)|chaos altars]] will act the exact same as the one in level 38 Wilderness when offering gold to them, despite the player not being able to offer bones to them in the regular game:<!--likely b/c they share the same object id of 411-->
+*** [[Chaos Temple (Wilderness)|Level 11-12 Wilderness Chaos Temple]] (with elder chaos druids and zombie pirates)
+*** [[Ourania Cave]] entrance
+*** [[Chaos Temple (Asgarnia)|Asgarnia Chaos Temple]]
+*** [[Black Knights' Fortress (location)|Black Knights' Fortress]]
+*** [[Underground Pass (dungeon)|Underground Pass]]
+* The 65% chance to save items, over time, results in each item being alchemised (100/35)≈2.857 times, which, combined with the alchemy value increase of 15%, results in approximately 3.286x the gold.
+* Most [[shop]]s sell items for 100% [[Value]], so buying an item and then alchemizing it with Golden God will yield approximately 197% of the sale price. 
+** For example, [[Scavvo's Rune Store]] sells [[rune plateskirt]]s for {{Coins|64000}}. Golden God high alchemizing a rune plateskirt will yield ~{{Coins|126182}} with average luck, for a profit of {{Coins|62182}} in 15 [[game tick]]s.
+** Refer to [[Golden God (Raging Echoes League)/Shops|Golden God/Shops]] for a list of shops with Golden God ROI. Additional information and calculations can be found in [[Golden God (Raging Echoes League)/Calculators|Golden God/Calculators]] as well as [[Golden God (Raging Echoes League)/Tasks & Skills|Golden God/Tasks & Skills]].
+
+* Automatic Alching:
+** Automatic alching always restarts after you finish what you're doing, e.g., you could auto alch through an entire raid.
+** Automatic alching still results in Magic XP.
+** Automatic alching will pause during production skilling (smithing, cooking, smelting, etc.) but not during gathering actions and combat.
+** After automatic alching is paused from actions, it will try to continue on the next tick.
+*** If the player is performing an action that would be interrupted by a yellow click it will not automatically alch.
+** Automatic alching will keep going if you switch spellbooks.
+** Automatic alching continues at base high alch speed.
+
+==References==
+{{Reflist}}
+
+{{Raging Echoes League}}

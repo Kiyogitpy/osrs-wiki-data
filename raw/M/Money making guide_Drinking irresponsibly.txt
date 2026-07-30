@@ -1,0 +1,57 @@
+{{Mmgtable
+|Activity = Drinking irresponsibly
+|Image = [[File:Drunken Dwarf.png|200px]]
+|Skill = None
+|Item = {{Coins|10000}}+ recommended
+|Quest = None
+|Other = None
+|Other Benefits = None
+|isperkill = y
+|kph = 1900
+|kph name = Drinks per hour
+|Input1 = {{MinPrice|Wizard's mind bomb|Asgarnian ale|Dwarven stout|Beer|Cider|format=item|link=n|var=drink}}
+|Output1 = Beer glass
+|Category = Processing
+|Members = No
+|Intensity = Low
+|Details =
+Buying and drinking {{lc:{{#var:drink_item}}}} can often turn a profit due to the empty glass holding more value than the drink itself. Before attempting this method, it is advised to buy a small batch and verify the prices are accurate. {{#switch:{{#var:drink_item}}
+|Wizard's mind bomb = A mind bomb costs {{Coins|{{GEP|Wizard's mind bomb}}}}
+|Asgarnian ale = An ale costs {{Coins|{{GEP|Asgarnian ale}}}}
+|Dwarven stout = A stout costs {{Coins|{{GEP|Dwarven stout}}}}
+|Beer = A beer costs {{Coins|{{GEP|Beer}}}}
+|Cider = A cider costs {{Coins|{{GEP|Cider}}}}
+}} coins on the [[Grand Exchange]] and an empty glass costs {{Coins|{{GEP|Beer glass}}}}, so the profit per drink is {{Coins|{{GEP|Beer glass}}-{{GEP|{{#var:drink_item}}}}}}. With consistent effort, roughly 1,900 drinks can be drunk in an hour.
+}}
+{| class="wikitable sortable align-center-1 autosort=4,d"
+! colspan="2" |Drink
+![[Grand Exchange|GE]] Price
+!Profit
+!GP/HR
+|-
+|{{plinkt|Asgarnian ale}}
+|{{Coins|{{GEP|Asgarnian ale}}}}
+|{{Coins|{{GEP|Beer glass}}-{{GEP|Asgarnian ale}}}}
+|{{Coins|1900*({{GEP|Beer glass}}-{{GEP|Asgarnian ale}})}}
+|-
+|{{plinkt|Beer}}
+|{{Coins|{{GEP|Beer}}}}
+|{{Coins|{{GEP|Beer glass}}-{{GEP|Beer}}}}
+|{{Coins|1900*({{GEP|Beer glass}}-{{GEP|Beer}})}}
+|-
+|{{plinkt|Dwarven stout}}
+|{{Coins|{{GEP|Dwarven stout}}}}
+|{{Coins|{{GEP|Beer glass}}-{{GEP|Dwarven stout}}}}
+|{{Coins|1900*({{GEP|Beer glass}}-{{GEP|Dwarven stout}})}}
+|-
+|{{plinkt|Wizard's mind bomb}}
+|{{Coins|{{GEP|Wizard's mind bomb}}}}
+|{{Coins|{{GEP|Beer glass}}-{{GEP|Wizard's mind bomb}}}}
+|{{Coins|1900*({{GEP|Beer glass}}-{{GEP|Wizard's mind bomb}})}}
+|-
+|{{plinkt|Cider}}
+|{{Coins|{{GEP|Cider}}}}
+|{{Coins|{{GEP|Beer glass}}-{{GEP|Cider}}}}
+|{{Coins|1900*({{GEP|Beer glass}}-{{GEP|Cider}})}}
+|}
+{{Money making}}

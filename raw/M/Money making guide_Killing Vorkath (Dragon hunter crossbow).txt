@@ -1,0 +1,192 @@
+{{Mmgtable
+|Activity = Killing [[Vorkath]] using Dragon hunter crossbow
+|Image = [[File:Fighting Vorkath.png|300px]]
+|Skill =
+* {{SCP|Ranged|90+}}, {{SCP|Hitpoints}} recommended
+* {{SCP|Defence|80+}} recommended
+* {{SCP|Prayer|74+}} for [[Rigour]] recommended
+* Various others required for quests
+|Item =
+* [[Dragon hunter crossbow]] with appropriate ammo ([[Ruby dragon bolts (e)]] and [[Diamond dragon bolts (e)]])
+* [[Dragonfire ward]]
+* [[Elite Void Knight equipment|Elite]] [[void knight equipment]] with [[void ranger helm]]
+* [[Ava's assembler]] (or other Ava's device)
+* [[Salve amulet(ei)]]
+* [[Pegasian boots]]
+* [[Archers ring (i)]]
+* Food and potions
+|Quest = [[Dragon Slayer II]]
+|Intensity = High
+|Other = 
+* {{SCP|Construction|82+}} for an [[Ornate rejuvenation pool]]
+* A [[rune pouch]]
+* A [[Moonclan Teleport]] house portal in your [[Player-owned house|house]] (without [[elite Fremennik Diary]] completed)
+* [[Fremennik sea boots 4]] (with [[elite Fremennik Diary]] completed)	
+* [[Enchanted lyre]] (after completion of [[The Fremennik Trials]])
+* [[Enchanted lyre(i)]], for unlimited teleports
+|Experience1 = Ranged
+|Experience1num = {{#expr:750*1.2*4}}
+|Experience2 = Hitpoints
+|Experience2num = {{#expr:750*1.2*4/3}}
+|isperkill = y
+|kph = 30
+|Input1 = Ruby dragon bolts (e)
+|Input1num = 100
+|Input1isph = y
+|Input2 = Diamond dragon bolts (e)
+|Input2num = 60
+|Input2isph = y
+|Input3 = {{Cheap food}}
+|Input3num = 100
+|Input3isph = y
+|Input4 = Super restore(4)
+|Input4num = 15
+|Input4isph = y
+|Input5 = Extended anti-venom+(4)
+|Input5num = 2.5
+|Input5isph = y
+|Input6 = Divine ranging potion(4)
+|Input6num = 3
+|Input6isph = y
+|Input7 = Extended super antifire(4)
+|Input7num = 2.5
+|Input7isph = y
+|Output1 = Superior dragon bones
+|Output1num = {{#expr:2*(1)}}
+|Output2 = Rune longsword
+|Output2num = {{#expr:2*2.5*(1/30)}}
+|Output3 = Rune kiteshield
+|Output3num = {{#expr:2*2.5*(1/30)}}
+|Output4 = Dragon battleaxe
+|Output4num = {{#expr:2*1*(1/75)}}
+|Output5 = Dragon platelegs
+|Output5num = {{#expr:2*1*(1/75)}}
+|Output6 = Dragon plateskirt
+|Output6num = {{#expr:2*1*(1/75)}}
+|Output7 = Battlestaff
+|Output7num = {{#expr:2*10*(4/150)}}
+|Output8 = Dragonbone necklace
+|Output8num = {{#expr:1*(1/1000)}}
+|Output9 = Chaos rune
+|Output9num = {{#expr:2*300*(1/25)}}
+|Output10 = Death rune
+|Output10num = {{#expr:2*250*(1/25)}}
+|Output11 = Wrath rune
+|Output11num = {{#expr:2*45*(1/50)}}
+|Output12 = Green dragonhide
+|Output12num = {{#expr:2*27.5*(7/150)}}
+|Output13 = Blue dragonhide
+|Output13num = {{#expr:2*27.5*(8/150)+2*1}}
+|Output14 = Red dragonhide
+|Output14num = {{#expr:2*22.5*(7/150)}}
+|Output15 = Black dragonhide
+|Output15num = {{#expr:2*20*(7/150)}}
+|Output16 = Onyx bolt tips
+|Output16num = {{#expr:(2*7.5*(4/150)+2*27.5*(1/370))}}
+|Output17 = Rune dart tip
+|Output17num = {{#expr:2*87.5*(1/50)}}
+|Output18 = Dragon dart tip
+|Output18num = {{#expr:2*30*(1/25)}}
+|Output19 = Dragon arrowtips
+|Output19num = {{#expr:2*37.5*(1/50)}}
+|Output20 = Dragonstone bolt tips
+|Output20num = {{#expr:2*18*(1/30)+2*27.5*(1/185)}}
+|Output21 = Diamond bolt tips
+|Output21num = {{#expr:2*27.5*(1/111)}}
+|Output22 = Emerald bolt tips
+|Output22num = {{#expr:2*27.5*(8/1110)}}
+|Output23 = Ruby bolt tips
+|Output23num = {{#expr:2*27.5*(8/1110)}}
+|Output24 = Sapphire bolt tips
+|Output24num = {{#expr:2*27.5*(1/555)}}
+|Output25 = Adamantite ore
+|Output25num = {{#expr:2*20*(7/150)}}
+|Output26 = Diamond
+|Output26num = {{#expr:2*15*(4/150)}}
+|Output27 = Grapes
+|Output27num = {{#expr:2*275*(1/30)}}
+|Output28 = Magic logs
+|Output28num = {{#expr:2*50*(1/30)}}
+|Output29 = Dragonstone
+|Output29num = {{#expr:2*2.5*(1/50)}}
+|Output30 = Dragon bolts (unf)
+|Output30num = {{#expr:2*75*(8/150)}}
+|Output31 = Snapdragon seed
+|Output31num = {{#expr:2*1*(1/150+(3/150)*(28/250))}}
+|Output32 = Ranarr seed
+|Output32num = {{#expr:2*1*((3/150)*(30/250))}}
+|Output33 = Torstol seed
+|Output33num = {{#expr:2*1*(1/150+(3/150)*(22/250))}}
+|Output34 = Watermelon seed
+|Output34num = {{#expr:2*15*((3/150)*(21/250))}}
+|Output35 = Willow seed
+|Output35num = {{#expr:2*1*(1/625)}}
+|Output36 = Mahogany seed
+|Output36num = {{#expr:2*1*((3/150)*(18/250))}}
+|Output37 = Maple seed
+|Output37num = {{#expr:2*1*((3/150)*(18/250))}}
+|Output38 = Teak seed
+|Output38num = {{#expr:2*1*((3/150)*(18/250))}}
+|Output39 = Papaya tree seed
+|Output39num = {{#expr:2*1*((3/150)*(14/250))}}
+|Output40 = Palm tree seed
+|Output40num = {{#expr:2*1*(1/1250)}}
+|Output41 = Yew seed
+|Output41num = {{#expr:2*1*((3/150)*(18/250))}}
+|Output42 = Magic seed
+|Output42num = {{#expr:2*1*(1/1041)}}
+|Output43 = Dragonfruit tree seed
+|Output43num = {{#expr:2*1*(1/2083)}}
+|Output44 = Celastrus seed
+|Output44num ={{#expr:2*1*(1/3124)}}
+|Output45 = Redwood tree seed
+|Output45num = {{#expr:2*1*(1/3124)}}
+|Output46 = Spirit seed
+|Output46num = {{#expr:2*1*(1/1562)}}
+|Output46value = {{SeedPackValue|5|spiritseed=Yes|hespori=No}}
+|Output47 = Manta ray
+|Output47num = {{#expr:2*45*(1/150)}}
+|Output48 = Raw shark
+|Output48num = {{#expr:2*45*(1.5/150)}}
+|Output49 = Shark lure
+|Output49num = {{#expr:2*90*(1.5/150)}}
+|Output50 = Dragon bones
+|Output50num = {{#expr:2*17.5*(4/150)}}
+|Output51 = Scaly blue dragonhide
+|Output51num = {{#expr:1*(1/10)}}
+|Output52 = Jar of decay
+|Output52num = {{#expr:1*(1/3000)}}
+|Output53 = Draconic visage
+|Output53num = {{#expr:1*(1/5000)}}
+|Output54 = Skeletal visage
+|Output54num = {{#expr:1*(1/5000)}}
+|Output55 = Rare drop table
+|Output55num = {{#expr:1*(5/150)}}
+|Output55value = {{RDTValue}}
+|Output56 = Coins
+|Output56num = {{#expr:2*51000*(1/30)}}
+|Output56value = 1
+|Location = [[Ungael]]/[[Rellekka]]
+|Category = Combat/High
+|Members = Yes
+|Details = 
+'''The listed profit rate assumes {{#var:kph}} kills per hour, but up to 33 is possible with maxed stats and gear. Your expected profit will vary depending on your kills per hour.'''
+
+For overall boss strategy, please see [[Vorkath/Strategies|the strategy page]] for Vorkath.
+
+Due to the high accuracy of a Dragon hunter crossbow in combination with a Salve amulet and Void range, it is unnecessary and can even be an overall damage loss to use defence-lowering special attacks on Vorkath. Therefore, the only preparation required when beginning fights with the Dragon hunter crossbow is to ensure that Ruby dragon bolts(e) are equipped. However, an optional strategy worth noting to keep Hitpoints high and fully utilise resources is to use the special attack of a [[Toxic blowpipe]] during Vorkath's poison phases.
+
+You will want to Protect from Range, as the effects of the super antifire potion and anti-dragon shield/dragonfire ward will fully prevent [[dragonfire]] damage. You will still take some damage from magic, but it should be minimal. If the defensive character of the setup is felt to be lacking, it is possible to replace the divine ranging potions with [[divine bastion potion]]s, although this will lower profit. When Vorkath reaches 250-300 Hitpoints (33-40%), you should switch to Diamond dragon bolts(e).
+
+Due to the slow attack speed of the Dragon hunter crossbow, it is imperative that you stop attacking Vorkath immediately when he uses the special freeze attack on you, as the slow attack speed recovery can delay your Crumble Undead cast too much to prevent damage from the undead spawn.
+
+Lastly, after the end of each kill, you should look to restore your health and prayer and ensure that you re-equip your Ruby dragon bolts(e).
+
+You should expect a minimum of '''4-6''' kills per trip with 90+ combat stats, limited by inventory space, with more being possible with good luck. Because of the high number of kills per trip, leaving behind unnoted dragonhides and restarting a trip when full on bones is generally the accepted strategy to maximise profit. If looking to extend kills per trips beyond 6, consider bringing runes for [[High Level Alchemy]].
+
+==See also==
+*[[Money making guide/Killing Vorkath (Toxic blowpipe)|Killing Vorkath (Toxic blowpipe)]]
+*[[Money making guide/Killing Vorkath (Dragon hunter lance)|Killing Vorkath (Dragon hunter lance)]]
+}}
+{{Money making}}
+[[Category:MMG/Combat]]

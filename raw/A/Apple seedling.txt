@@ -1,0 +1,117 @@
+{{External|rs}}
+{{Infobox Item
+|version1 = Unwatered
+|version2 = Watered
+|name1 = Apple seedling
+|name2 = Apple seedling (w)
+|image1 = [[File:Apple seedling.png]]
+|image2 = [[File:Apple seedling (w).png]]
+|release = [[11 July]] [[2005]]
+|update = Farming
+|members = Yes
+|quest = No
+|tradeable = No
+|equipable = No
+|stackable = No
+|noteable = No
+|options = Drop
+|examine1 = An apple tree seed has been sown in this plant pot.
+|examine2 = An apple tree seed has been sown and watered in this plant pot.
+|value = 1
+|weight = 0.907
+|id1 = 5480
+|id2 = 5488
+}}
+{{Synced switch
+|version1 = [[File:Apple seedling detail.png|left|120px]]
+|version2 = [[File:Apple seedling (w) detail.png|left|120px]]
+}}
+An '''apple seedling''' is the result of planting an [[apple tree seed|apple seed]] in a [[plant pot]] filled with soil.
+
+To accomplish this, you need one [[apple tree seed|apple seed]], one [[gardening trowel]], one filled [[plant pot]] and one [[watering can]]. To fill an empty [[plant pot]] with soil, take it, along with a [[rake]] and a [[gardening trowel]] in your inventory to any empty farming patch. Use the [[rake]] to weed the patch first, then use the [[plant pot]] on the patch. You then have a pot ready to plant your [[apple tree seed|apple seed]] in.
+
+Then use the [[apple tree seed|apple seed]] on the [[plant pot]] and water using a [[watering can]].
+
+Once watered, the apple seedling becomes '''apple seedling (w)'''. It will take approximately 210 seconds, or 3 1/2 minutes to grow into an [[Apple sapling]]. You need level 27 [[farming]] to plant the seed in a fruit tree patch.
+==Farming info==
+{{Farming page|Apple tree}}
+
+==Creation==
+===Planting===
+{{Recipe
+|skill1 = Farming
+|skill1lvl = 27
+|skill1boostable = Yes
+|skill1exp = 0
+|members = Yes
+|ticks = 0
+|tools = Gardening trowel
+|mat1 = Filled plant pot
+|mat2 = Apple tree seed
+|output1 = Apple seedling
+|output1cost = No
+|output1subtxt = Planting
+}}
+
+===Watering===
+{{Recipe
+|skill1 = Farming
+|skill1lvl = 27
+|skill1boostable = Yes
+|skill1exp = 0
+|members = Yes
+|ticks = 0
+|tools = Watering can
+|mat1 = Apple seedling
+|mat1cost = No
+|output1 = Apple seedling (w)
+|output1pic = Apple seedling (w)
+|output1cost = No
+|output1subtxt = Watering
+}}
+
+==Products==
+===Planted===
+{{Uses material list|Apple seedling}}
+===Watered===
+{{Uses material list|Apple seedling (w)}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes 
+|date = 10 January 2019
+|update = The Kebos Lowlands
+|change = The watered version was graphically updated to distinguish it from the unwatered version.
+}}
+{{Subject changes
+|date = 30 January 2014
+|update = Patch Notes (30 January 2014)
+|change = The watered version was renamed from "Apple seedling" to "Apple seedling (w)".
+}}
+{{Subject changes
+|date = 11 July 2005
+|update = Farming
+|change = *The items were made obtainable.
+*The items were renamed from "Plant pot" to "Apple seedling".
+*The items' examines were changed from "''Farming skill coming soon!''"
+}}
+{{Subject changes
+|date = 6 June 2005
+|update = Seeds, Bankspace And Advisors
+|change = The items were added to the game cache.
+}}
+{{Subject changes footer}}
+
+===Gallery (historical)===
+{|style="text-align: center" cellpadding="15"
+|[[File:Apple seedling (w) (v1) detail.png|center|300x150px]]
+|[[File:Apple seedling (w) detail.png|center|300x150px]]
+|-
+|[[File:Apple seedling (w) v1.png|center]]
+|[[File:Apple seedling (w).png|center]]
+|-
+|6 June 2005 –<br/>10 January 2019
+|10 January 2019 –<br/>present
+|}
+
+{{Seedling}}

@@ -1,0 +1,49 @@
+{{#ifeq:{{PAGENAME}}|Temporary skill boost|===Prayer===|}}
+{| class="wikitable align-center-1"
+! colspan="2" |Boost
+!Level<br/>increase<ref name="nodecay" group="d">Extra prayer points ''do not'' enable use of a higher level prayer and ''do not'' decay, except for the [[Prayer cape]].</ref>
+!Visibility
+!Other info
+|-
+|{{plinkt|Prayer cape}}
+| +1
+|Visible
+|Activating the cape's effect will temporarily increase the corresponding skill by 1.
+|-
+|{{plinkp|Altar|pic=Gilded altar icon}}
+|[[Edgeville Monastery]] and [[Nature Grotto]]<br/> altars
+| +2
+|Visible
+|The Monastery requires 31 [[Prayer]] to enter, and is available to [[free-to-play]] players.<br/>[[Nature Grotto|Altar of nature]] requires completion of [[Nature Spirit]].
+|-
+|{{plinkt|Spicy stew}}<br/>([[yellow spice]])
+|±0-5
+|Visible
+|{{SCP|Hitpoints|link=yes}} 11<br/>Depending on type of stew, any skill except [[Hitpoints]] can be boosted or reduced by 0 to 5 levels randomly.
+|-
+|{{plinkp|Altar|pic=Gilded altar icon}}
+|[[God Wars Dungeon]] altars
+| +0-11
+|Visible
+|Gaining a boost requires a [[God Wars Dungeon#God equipment|god item]] in correspondence to the aligned god, restoring +1 for every item worn<br/>(e.g. 2 Armadyl items worn restores +2 extra prayer if praying at the Armadyl altar).
+|-
+|{{plinkp|Ambrosia (2)}}
+|[[Ambrosia]]
+|5-24
+|Visible
+|{{SCP|Hitpoints|link=yes}} 2 + floor(StaticLevel * 0.25)<br>{{SCP|Prayer|link=yes}} 5 + floor(StaticLevel * 0.2)<br/>Any lost Hitpoints or prayer points are fully restored prior to the boosts.<br/>''Only usable within the [[Tombs of Amascut]]''
+|-
+|{{plinkt|Ancient mace}}
+| +1-42
+|Visible
+|Requires completion of [[Another Slice of H.A.M.]]<br/>Uses 100% of [[Special attack]] bar and restores [[Prayer]] equal to the damage dealt.<br/>This can fill your [[Prayer]] up to your [[Prayer]] level + the damage dealt. For maximum effect, it's advised to use the special attack on an [[Undead combat dummy]] in conjunction with a high strength bonus and [[Slayer helmet]] or [[Salve amulet (e)]] prior to entering combat.
+|-
+|{{plinkt|Eldritch nightmare staff}}
+| +1-60
+|Visible
+|Uses 55% of [[Special attack]] bar and restores [[Prayer]] equal to 50% of the damage dealt. Similar to the [[Ancient mace]], this can boost [[Prayer]] above the base level up to a maximum of 120.
+|-
+|}{{#ifeq:{{PAGENAME}}|Prayer||[[Category:Prayer]]
+[[Category:Temporary skill boost]]
+}}<!-- categorisation is done by [[Template:Infobox Skill]] -->
+{{reflist|group=d}}

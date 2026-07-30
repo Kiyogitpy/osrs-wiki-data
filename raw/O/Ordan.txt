@@ -1,0 +1,66 @@
+{{External|rs}}
+{{Infobox NPC
+|name = Ordan
+|image = [[File:Ordan.png|110px]]
+|release = [[23 August]] [[2005]]
+|update = Blast Furnace
+|members = Yes
+|race = [[Dwarf]]
+|location = [[Keldagrim]]
+|shop = [[Ore seller.]]
+|gender = Male
+|options = Talk-to, Trade
+|examine = He smells of rock dust.
+|map = {{Map|name=Ordan|mapID=10022|x=1936|y=4966|z=0|r=3|mtype=square}}
+|id = 1560
+|leagueRegion = Fremennik
+}}
+[[File:Ordan chathead.png|left]]
+'''Ordan''' runs the [[Ore seller.]] and can be found downstairs in the [[Blast Furnace]] factory on the eastern side of [[Keldagrim]]. This shop stocks [[ore]] used for [[Smithing]], and has static prices regardless of stock for all account types, including overstocked ores. 
+
+In addition to the regular restock timer, the store is visted by a [[Dwarven Miner]] every 27 seconds (45t). When the miner vists, it will pick of one of the types of ore and restock anywhere from 20 to 40 of the chosen ore. If the shop already has 100 or more ore of a chosen type, the extra are "sent to storage". This won't increase the stock over 100 of the type of ore.
+
+==Stock==
+{{StoreTableHead|sellmultiplier=1500|buymultiplier=400|delta=0|bucket=No}}
+{{StoreLine|name=Copper ore|stock=100|restock=200}}
+{{StoreLine|name=Tin ore|stock=100|restock=200}}
+{{StoreLine|name=Iron ore|stock=100|restock=200}}
+{{StoreLine|name=Mithril ore|stock=100|restock=200}}
+{{StoreLine|name=Silver ore|stock=100|restock=200}}
+{{StoreLine|name=Gold ore|stock=100|restock=200}}
+{{StoreLine|name=Coal|stock=100|restock=200}}
+{{StoreTableBottom}}
+
+==Money making==
+{{Mmgsection|Buying iron ore from Ordan}}
+
+==Dialogue==
+{{Hastranscript|npc}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|change = Ore prices at Ordan's Shop now remain static for all players.
+|date = 11 January 2023
+|update = Secrets of the North & More!
+}}
+{{Subject changes
+|date = 30 November 2022
+|update = The Garden of Death & More
+|poll = Old School Content Poll 77: Quality of Life
+|change = * [[Ironman mode|Ironman]] players can now buy and sell [[ores]] at a fixed price from Ordan's Shop when the items are overstocked.
+* Ordan's shop now resets its contents towards the default stock faster than before. The previous time was sixteen hours and forty minutes for one ore to restock naturally.
+}}
+{{Subject changes
+|date = 28 May 2015
+|update = Farming & World Switcher Tweaks
+|change = Ordan is no longer obscured by other players standing on top of him.
+}}
+{{Subject changes footer}}
+
+==Trivia==
+*Ordan will only comment on sending the overstocked ores to storage if no ores are added to any version of the shop. If one has full stock and the other does not, he will still just say {{Overhead|Thanks.}}.
+
+{{Blast Furnace}}
+{{Keldagrim}}
+[[Category:Dwarves]]

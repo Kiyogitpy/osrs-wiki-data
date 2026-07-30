@@ -1,0 +1,44 @@
+{{External|rs}}
+{{Infobox Construction
+|name = Bell-pull
+|image = [[File:Bell-pull built.png|200px]]
+|icon = [[File:Bell-pull icon.png]]
+|furniturename = Bell-pull
+|release = [[31 May]] [[2006]]
+|update = PLAYER-OWNED HOUSES!
+|level = 37
+|experience = 120
+|room = [[Dining room]]
+|hotspot = [[Bell pull space]]
+|flatpack = No
+|examine = Can summon your servant.
+|id = 13308
+|itemid = 8100
+}}
+A '''bell-pull''' can be built in the [[bell pull space]] of the [[dining room]] in a [[player-owned house]]. It requires 37 [[Construction]] to build and gives 120 [[experience]] when built. The player must have a [[hammer]] and a [[saw]] in their inventory to build it.
+
+Bell-pulls immediately call the player's [[servant]] provided they currently have one employed, making the placement of a [[dining room]] important for efficient [[Construction]] training. It is functionally identical to a [[rope bell-pull]], making it solely a cosmetic upgrade.
+
+==Creation==
+{{Recipe
+|skill1 = Construction
+|skill1lvl = 37
+|skill1boostable = Yes
+|skill1exp = 120
+|members = Yes
+|ticks = 5
+|tools = Saw, Hammer
+|mat1 = Teak plank
+|mat2 = Bolt of cloth
+|mat2quantity = 2
+|output1 = Bell-pull
+|output1pic = Bell-pull icon
+|output1cost = 0
+}}
+
+==Sound effects==
+{{SFXTableHead}}
+{{SFXLine|file=Bell ringing.wav|desc=Ringing}}
+{{SFXTableBottom}}
+
+{{Dining room}}

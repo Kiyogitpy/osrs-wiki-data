@@ -1,0 +1,119 @@
+{{External|rsc=Adamantite bar|rs=Adamant bar|dw=Adamant Bar}}
+{{Infobox Item
+|name = Adamantite bar
+|image = [[File:Adamantite bar.png]]
+|release = [[4 January]] [[2001]]
+|update = Runescape beta is now online!
+|members = No
+|quest = No
+|tradeable = Yes
+|equipable = No
+|stackable = No
+|noteable = Yes
+|options = Drop
+|examine = It's a bar of adamantite.
+|value = 640
+|weight = 2.041
+|exchange = Yes
+|id = 2361
+}}
+[[File:Adamantite bar detail.png|120px|left]]
+'''Adamantite bars''' can be smelted with 6 [[coal]] and 1 [[adamantite ore]] at level 70 [[Smithing]]. Smelting the bar grants 37.5 Smithing [[experience]], and any item that is smithed from adamantite bars grants 62.5 Smithing experience per bar, yielding a net of 100 experience.
+
+==Creation==
+<tabber>
+Standard=
+{{Recipe
+|skill1 = Smithing
+|skill1lvl = 70
+|skill1boostable = Yes
+|skill1exp = 37.5
+|members = No
+|ticks = 4
+|facilities = Furnace
+|mat1 = Adamantite ore
+|mat2 = Coal
+|mat2quantity = 6
+|output1 = Adamantite bar
+|output1subtxt = Normal furnace
+}}
+|-|
+Blast Furnace=
+{{Recipe
+|skill1 = Smithing
+|skill1lvl = 70
+|skill1boostable = Yes
+|skill1exp = 37.5
+|members = Yes
+|ticks = 11
+|ticksnote = Multiple bars are completed at once. Smelting process does not begin until sufficient adamantite ore and coal is deposited at once
+|facilities = Blast Furnace
+|mat1 = Adamantite ore
+|mat2 = Coal
+|mat2quantity = 3
+|output1 = Adamantite bar
+|output1subtxt = Blast Furnace
+}}
+|-|
+Catalysed=
+{{Recipe
+|skill1 = Smithing
+|skill1lvl = 70
+|skill1boostable = Yes
+|skill1exp = 75
+|members = Yes
+|ticks = 4
+|facilities = Furnace
+|mat1 = Adamantite ore
+|mat2 = Coal
+|mat2quantity = 3
+|mat3 = Smithing catalyst
+|mat3cost = {{GEP|Kovac's grog}} * (15 / 300)
+|mat3costnote = Value based on the potential profit of using [[Foundry Reputation]] to instead purchase [[Kovac's grog]] from the [[Giants' Foundry Reward Shop]]
+|output1 = Adamantite bar
+|output1subtxt = Catalysed
+}}
+|-|
+Superheat=
+{{Recipe
+|skill1 = Smithing
+|skill1lvl = 70
+|skill1boostable = Yes
+|skill1exp = 37.5
+|skill2 = Magic
+|skill2lvl = 43
+|skill2boostable = Yes
+|skill2exp = 53
+|members = No
+|ticks = 3
+|mat1 = Adamantite ore
+|mat2 = Coal
+|mat2quantity = 6
+|mat3 = Nature rune
+|mat4 = Fire rune
+|mat4quantity = 4
+|output1 = Adamantite bar
+|output1subtxt = Superheat
+}}
+</tabber>
+
+==Money making==
+{{Mmgsection|Smelting adamantite bars at Blast Furnace|Smelting adamantite bars (Superheat Item)|Mining coal and superheating Adamantite bars}}
+
+==Smithing table==
+{{Smithing/Adamantite bar}}
+
+==Products==
+{{Uses material list|Adamantite bar}}
+
+==Item sources==
+{{Drop sources|Adamantite bar}}
+
+==Trivia==
+* Adamantite (referred to as ''adamant'') was used as one of the tiers of post count badges on the [[RuneScape Forums|official Runescape Forums]]. Players needed to have made 2,500 posts to be given the adamant badge.
+
+==References==
+{{Reflist}}
+
+{{Bar}}
+{{Adamant equipment}}

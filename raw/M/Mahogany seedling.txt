@@ -1,0 +1,95 @@
+{{Infobox Item
+|version1 = Unwatered
+|version2 = Watered
+|name1 = Mahogany seedling
+|name2 = Mahogany seedling (w)
+|image1 = [[File:Mahogany seedling.png]]
+|image2 = [[File:Mahogany seedling (w).png]]
+|release = [[7 September]] [[2017]]
+|update = Fossil Island
+|members = Yes
+|quest = No
+|tradeable = No
+|equipable = No
+|stackable = No
+|noteable = No
+|options = Drop
+|examine1 = A mahogany tree seed has been sown in this plant pot.
+|examine2 = A mahogany tree seed has been sown and watered in this plant pot.
+|value = 1
+|weight = 0.907
+|id1 = 21471
+|id2 = 21475
+}}
+{{Synced switch
+|version1 = [[File:Mahogany seedling detail.png|left|120px]]
+|version2 = [[File:Mahogany seedling (w) detail.png|left|120px]]
+}}
+A '''mahogany seedling''' is created by sowing a [[mahogany seed]] in a [[plant pot]] filled with soil with a [[gardening trowel]]. Once watered, it will grow into a [[mahogany sapling]]. A mahogany sapling requires level 55 Farming to plant in a [[tree patch]].
+
+After planting the sapling in a [[hardwood tree patch]] found in [[Fossil Island]] and waiting for it to fully grow, which takes 5,120 minutes (85.3 hours), the plant will grow into a [[mahogany]] tree which can be cut to yield [[mahogany logs]]. Planting the mahogany sapling yields 63 experience, and checking the health gives you 15,720.
+
+==Farming info==
+{{Farming page|Mahogany tree (Farming)}}
+
+==Creation==
+===Planting===
+{{Recipe
+|skill1 = Farming
+|skill1lvl = 55
+|skill1boostable = Yes
+|skill1exp = 0
+|members = Yes
+|ticks = 0
+|tools = Gardening trowel
+|mat1 = Filled plant pot
+|mat2 = Mahogany seed
+|output1 = Mahogany seedling
+|output1cost = No
+}}
+
+===Watering===
+{{Recipe
+|skill1 = Farming
+|skill1lvl = 55
+|skill1boostable = Yes
+|skill1exp = 0
+|members = Yes
+|ticks = 0
+|tools = Watering can
+|mat1 = Mahogany seedling
+|mat1cost = No
+|output1 = Mahogany seedling
+|output1pic = Mahogany seedling (w)
+|output1cost = No
+}}
+
+==Products==
+===Planted===
+{{Uses material list|Mahogany seedling}}
+
+===Watered===
+{{Uses material list|Mahogany seedling (w)}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes 
+|date = 10 January 2019
+|update = The Kebos Lowlands
+|change = The watered version was graphically updated to distinguish it from the unwatered version.
+}}
+{{Subject changes footer}}
+
+===Gallery (historical)===
+{|style="text-align: center" cellpadding="15"
+|[[File:Mahogany seedling (w) (v1) detail.png|center|300x150px]]
+|[[File:Mahogany seedling (w) detail.png|center|300x150px]]
+|-
+|[[File:Mahogany seedling (w) v1.png|center]]
+|[[File:Mahogany seedling (w).png|center]]
+|-
+|7 September 2017 –<br/>10 January 2019
+|10 January 2019 –<br/>present
+|}
+
+{{Seedling}}

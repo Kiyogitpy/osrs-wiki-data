@@ -1,0 +1,68 @@
+{{External|rs}}
+{{Infobox Item
+|version1 = Sulphur
+|version2 = Quicklime
+|name = Naphtha mix
+|image1 = [[File:Naphtha mix (sulphur).png]]
+|image2 = [[File:Naphtha mix (quicklime).png]]
+|release = [[20 September]] [[2004]]
+|update = Plague City Part 4 Released
+|members = Yes
+|quest = [[Regicide]]
+|tradeable = No
+|equipable = No
+|stackable = No
+|noteable = No
+|options = Drop
+|examine1 = A barrel full of naphtha and sulphur.
+|examine2 = A barrel full of naphtha and quicklime.
+|value = 1
+|alchable = No
+|weight = 32.000
+|id1 = 3222
+|id2 = 3223
+}}
+{{Synced switch
+|version1 = [[File:Naphtha mix (sulphur) detail.png|left|150px]]
+|version2 = [[File:Naphtha mix (quicklime) detail.png|left|150px]]
+}}
+'''Naphtha mix''' is created after mixing a [[pot of quicklime]] or [[ground sulphur]] into a [[barrel of naphtha]]. The other ingredient must be added to create a [[barrel bomb]] in the [[Regicide]] [[quest]].
+
+All Naphta mixes are removed from your inventory and bank upon completion of [[Regicide]].
+
+==Creation==
+<tabber>
+|-| Sulphur=
+{{Recipe
+|members = Yes
+|ticks = 1
+|skill = No
+|notes = Partial completion of [[Regicide]]
+|mat1 = Ground sulphur
+|mat1cost = No
+|mat2 = Barrel of naphtha
+|mat2cost = No
+|output1 = Naphtha mix (sulphur)
+|output1cost = no
+|output1subtxt = Sulphur
+}}
+|-| Quicklime=
+{{Recipe
+|members = Yes
+|ticks = 1
+|skill = No
+|notes = Partial completion of [[Regicide]]
+|mat1 = Pot of quicklime
+|mat1cost = No
+|mat2 = Barrel of naphtha
+|mat2cost = No
+|output1 = Naphtha mix (quicklime)
+|output1cost = no
+|output1subtxt = Quicklime
+}}
+</tabber>
+
+==Products==
+{{Uses material list|Naphtha mix (sulphur)|Naphtha mix (quicklime)}}
+
+{{Regicide}}

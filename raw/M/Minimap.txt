@@ -1,0 +1,247 @@
+{{External|rs}}
+[[File:Minimap.png|right]]
+The '''Minimap''' (also called '''mini-map''' in ''[[Old School RuneScape]]'' documentation) is the area of the game [[interface]] in the upper-right of the screen. It shows a bird's eye view of the player's surrounding area, with the player at the centre.
+
+The minimap appears as an approximately circular area with a 19 square-length radius (see below). White lines represent walls, fences, etc., although a red marker indicates a [[door]] or other penetrable features. Coloured dots act as markers to identify nearby items, players, monsters and [[Non-player character|NPCs]] (see below). Certain buildings and features (such as [[water source]]s) are marked by [[icon]]s. Quest start points are also shown on the minimap.
+
+The minimap does not function in certain areas, such as the [[Barrows]] tunnels (prior to studying the [[crypt map]]) and [[Puro-Puro]].
+
+==Navigation==
+Players can navigate by clicking directly on the minimap itself. A red flag will appear to show that the player is moving to the area clicked on; however, if one tries to enter a location that is inaccessible (due to a door being closed, or some other obstruction) then either nothing will happen, or the game will move your red flag to the nearest point that you can travel to.
+
+==Compass==
+[[File:Compass.png|left]]
+The compass is on the top-left of the minimap, and shows the player what direction the camera is facing. It can be left clicked to snap the camera north, or right clicked to snap the camera north, east, south, or west.
+
+{{Clear}}
+
+==Markers==
+{| class="wikitable"
+|-
+!Icon
+!Function
+|-
+|[[File:Minimap self marker.png|center]]
+|The square white dot at the centre of the minimap marks your own position.
+|-
+|[[File:Flag map marker.png|center]]
+|A red flag indicates the current destination of your character.
+|-
+|[[File:Minimap player marker.png|center]]
+|A white dot indicates another player.
+|-
+|[[File:Minimap item marker.png|center]]
+|A red dot indicates an [[Items|item]] or [[Stackable items|stack of items]] on the ground.
+|-
+|[[File:Minimap NPC marker.png|center]]
+|A yellow dot indicates a [[Non-player character]].
+|-
+|[[File:Minimap friend marker.png|center]]
+|A green dot indicates someone on your [[friends list]].
+|-
+|[[File:Minimap clan marker.png|center]]
+|A purple dot indicates a fellow [[chat-channel]] member.
+|-
+|[[File:Minimap clan chat marker.png|center]]
+|An orange dot indicates a fellow [[Clan|clan]] member.
+|-
+|[[File:Minimap team marker.png|center]]
+|A blue dot indicates another player wearing the same [[team cape]].
+|-
+|[[File:Yellow arrow map marker.png|center]]
+|A yellow arrow shows the exact location of a target.
+|-
+|[[File:Red arrow map marker.png|center]]
+|A red arrow shows the direction of a target beyond the view of the minimap.
+|-
+| rowspan="2" |[[File:Gate map marker.png|center]]
+|A red line marks a door, gate or stile, which can be opened, closed or inaccessible.
+|-
+|A white line marks a wall or barrier.
+|-
+|[[File:Map icon - Raft.png|center]][[File:Map icon - Skiff.png|center]][[File:Map icon - Sloop.png|center]]
+|Represents yours or another players' [[Boat]] of varying sizes.
+|}
+
+''There are no markers for followers.''
+
+==Scale==
+The scale of the minimap is 4 pixels for each [[Game square|game tile]], equivalent to that of the [[World Map]] at 100% zoom level. When rotated to its default orientation, the minimap displays a circular area with a radius of 19 tile-lengths.
+
+==User interface icons==
+{{see also|Icons}}
+The ''[[Old School RuneScape]]'' minimap includes four icons, called '''data orbs''', representing from top to bottom: [[Hitpoints]], [[Prayer]], [[Run]] energy, and [[Special attack]] energy. To the left of each icon is a number representing the player's remaining points in that category. In addition to these data orbs is a compass, and the ''XP drops'' button. The compass indicates north, and rotates relative to the orientation of the game world, also called the ''camera''. The compass may be clicked to reset the camera to a northerly orientation. The ''XP drops'' button, when clicked, provides a small information box to the left of the minimap, showing total [[experience]], or XP, earned. The ''XP drops'' button may be configured by right-clicking the button and selecting "Setup", allowing for configuration of many aspects of the XP information box, including position, size, setting trackers and goals for individual skills, etc.
+
+===[[File:Hitpoints orb.png]] Hitpoints orb===
+The '''Hitpoints''' orb shows the player's remaining Hitpoints. The background of the icon drains as the player's Hitpoints are reduced, and the colour of the number changes from green to yellow to red. The background will turn green if the player is [[poison]]ed, yellow if the player is [[disease]]d, or dark green if the player is [[venom|envenomed]]. If the player has a cure for poison/disease in their inventory, they can click on the icon to automatically use one dose of the appropriate cure ([[antipoison]] or [[Relicym's balm]]). If the player has different kinds of antipoison (such as regular antipoison and [[super antipoison]]), the highest level will be used (so in the above example, super antipoison would be used if the Hitpoints icon is clicked). The Hitpoints icon can also be clicked if the player is carrying a [[prayer book]] from [[The Great Brain Robbery]], in which case the book will be used to cure the poison at the expense of a few Prayer points. Regular forms of antipoison will take precedence over the prayer book however if both are present when clicking the icon.
+
+<gallery>
+Poison hitpoints minimap.png|Becoming [[poison]]ed will change the Hitpoints orb background into a '''{{Colour|#1FAA00|green}}''' colour.
+Venom hitpoints minimap.png|Becoming [[venom|envenomed]] will change the Hitpoints orb background into a '''{{Colour|#003F30|dark green-blue}}''' colour.
+Disease hitpoints minimap.png|Becoming [[disease]]d will change the Hitpoints orb background into a '''{{Colour|#E0BE00|yellow}}''' colour.
+Parasite infection hitpoints minimap.png|Becoming infected by [[Parasite|the Nightmare's parasite]] will change the Hitpoints orb background into a '''{{Colour|#A41D50|pink}}''' colour.
+Poison disease hitpoints minimap.png|Becoming [[poison]]ed and [[disease]]d at the same time will change the Hitpoints orb background to be split into half '''{{Colour|#1FAA00|green}}''' and half '''{{Colour|#E0BE00|yellow}}''' colours.
+Venom disease hitpoints minimap.png|Becoming [[venom|envenomed]] and [[disease]]d at the same time will change the Hitpoints orb background to be split into half '''{{Colour|#003F30|dark green-blue}}''' and half '''{{Colour|#E0BE00|yellow}}''' colours.
+Poison infected hitpoints minimap.png|Becoming [[poison]]ed and [[Parasite|infected]] at the same time will change the Hitpoints orb background to be split into half '''{{Colour|#1FAA00|green}}''' and half '''{{Colour|#A41D50|pink}}''' colours.
+Venom infected hitpoints minimap.png|Becoming [[venom|envenomed]] and [[Parasite|infected]] at the same time will change the Hitpoints orb background to be split into half '''{{Colour|#003F30|dark green-blue}}''' and half '''{{Colour|#A41D50|pink}}''' colours.
+</gallery>
+
+===[[File:Activating quick prayers.gif]] Prayer orb===
+The '''Prayer''' orb shows the player's remaining [[Prayer]] points. As with the Hitpoints icon, the background will drain and the numbers will change colour as the player's [[Prayer]] is reduced. The background will turn aquamarine if the player is [[Corruption (status)|corrupted]]. Clicking this orb toggles the player's Quick-prayers (which are set by right-clicking the Prayer icon and choosing "Setup Quick-prayers"). If the player already has prayers on, turning Quick-prayers on will turn them off and turn the quick prayers. If a player toggles the icon again, the prayers turn off. If a player turns on prayers without toggling the prayer icon, they can turn the prayers off completely by toggling the icon two times quickly. This can be a good strategy to reduce prayer point usage.
+
+<gallery>
+Corruption prayer points data orb.png|Becoming [[Corruption (status)|corrupted]] will change the Prayer orb background into a '''{{Colour|#54CBAA|aquamarine}}''' colour.
+</gallery>
+
+===[[File:Run energy orb.gif]] Energy orb===
+The '''Energy''' orb shows the player's remaining [[run energy]]. It can be clicked on to toggle running on or off. The background will also drain as energy is reduced.
+
+===[[File:Special attack orb.gif]] Special attack orb===
+The '''Special Attack''' orb shows the player's remaining [[Special attack energy]]. The orb is grey by default, but becomes light blue if equipping a weapon with a special attack. After a player activates their weapon's special attack, this orb will drain and the background will change from light blue to black. Clicking this orb activates the special attack.
+
+===[[File:XP drops icon.png]] XP drops orb===
+The '''XP drops''' orb shows the player's gained experience. Players can also right click and configure their XP drops.
+
+===[[File:World map icon.png]] World map===
+The [[world map]] shows the map of [[Gielinor]], including underground areas.
+
+===[[File:Wiki lookup.png]] Wiki lookup===
+Right clicking the [[Wiki lookup]] icon displays two options: 
+*The Lookup-entity option, which when clicked, allows players to click on an NPC, item or object to open the relevant Wiki page, if one is available, in the player's default web browser.
+*The Search option, allows players to enter a term in the chatbox and search the Wiki for any relevant pages. Players can also search by typing "::wiki (search term)" in the chatbox.
+
+It can be disabled in [[Settings]].
+[[File:Store orb interface.png|thumb|250px|The interface that opens when players tap the Store orb.]]
+
+===[[File:Store orb.png]] Store orb===
+The '''Store''' orb appears directly next to the special attack orb in resizable and mobile, or above the world map orb in fixed mode. On mobile, tapping it will open a screen in which players can buy [[membership]]. On desktop, clicking it will take players to the [[membership]] store, and right clicking it will take players to their [[bond]] pouch. It is enabled by default for [[free-to-play]] players.
+
+It can be disabled in [[Settings]].
+
+===[[File:Activity Adviser orb.png]] Activity Adviser===
+The '''Activity Adviser''' orb appears beneath the store orb; if the store orb is disabled, it will take its place. Clicking it opens the [[Activity Adviser]].
+
+It can be disabled in Settings.
+
+==Other icons==
+[[File:Multicombat.png]] This icon will appear below the minimap in the right corner of the screen if the player is in a [[multicombat area]].
+
+The current [[Combat Options|attack style]] will be displayed below the minimap on the [[Official Client]]. This can be disabled in Settings.
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 1 October 2025
+|update = Interface Uplift Round 2
+|change = 
+* Players can now minimise the minimap on the desktop client.
+* Hovering over the world map icon on desktop now displays the following tooltip: "Ctrl+m can be pressed to open the world map."
+}}
+{{Subject changes
+|update = World 45 & PvP Changes
+|date = 4 October 2023
+|change = Options on the minimap compass, used to point the camera in different directions, no longer affect the vertical angle.
+}}
+{{Subject changes
+|date = 3 May 2023
+|update = Points-Based Combat Achievements
+|change = The active area of the minimap where it overlaps with the [[Wiki_lookup|Wiki button]] has been reduced to prevent unintended walk requests.
+}}
+{{Subject changes
+|date = 5 April 2023
+|type = mobile
+|update = Easter 2023
+|change = The [[Old School RuneScape Mobile|mobile client]] will now remember whether or not your minimap was expanded the last time you logged out.
+}}
+{{Subject changes
+|date = 9 March 2023
+|update = Even More Poll 78 Changes
+|poll = New Skill: Community Consultation and Poll 78
+|change = The special attack orb can now be used in PvP areas.
+}}
+{{Subject changes
+|date = 10 November 2021
+|update = Wilderness & Small Changes
+|change = Players may now right-click the compass and set their camera to face East, West, and South, alongside the usual North option.
+}}
+{{Subject changes
+|date = 4 August 2021
+|update = New Client Features: Milestone 2
+|type = client
+|change = Minimap can now be zoomed in & out
+}}
+{{Subject changes
+|date = 28 April 2021
+|update = Arceuus Spellbook Beta and A Kingdom Divided Preparation
+|change = Data orbs have been visually updated.
+}}
+{{Subject changes
+|date = 13 June 2019
+|update = PvP Improvements and W45 Changes
+|change = The Hitpoints orb will now have a coloured background which changes colour if the player is poisoned, envenomed, diseased or a combination of the two. This is to help players that are on low Hitpoints be able to tell if they are under one of those effects.
+}}
+{{Subject changes
+|date = 7 March 2019
+|update = QoL and W45 Changes
+|change = Clicking on the Special attack data orb will now activate your special attack if you are wielding a weapon which has one.
+}}
+{{Subject changes
+|date = 8 March 2018
+|update = Tournament Worlds: Theatre of Blood rewards
+|poll = Quality of Life - PvM Suggestions 2018
+|change = Another data orb has been added beside the minimap to display your current special attack energy.
+}}
+{{Subject changes
+|date = 20 August 2015
+|update = Boss slayer & total worlds
+|change = Clicking on the compass by your minimap will now cause your camera to face north.
+}}
+{{Subject changes
+|date = 6 August 2015
+|update = XP Drops, Jad Pet & Slayer
+|change = Experience drops and the experience tracker were added.
+}}
+{{Subject changes
+|date = 3 April 2014
+|update = Chaos Elemental Pet & World Map
+|change = You will no longer appear as a green dot on the minimap to players on your ignore list or if you set Private to Off.
+}}
+{{Subject changes
+|date = 13 February 2014
+|update = Valentine's Day
+|change = The minimap orb buttons can no longer be clicked while the side-panel interfaces are unavailable, such as during certain cutscenes.
+}}
+{{Subject changes
+|date = 6 February 2014
+|update = Quick-prayers & Loot Broadcast
+|poll = Old School feature poll 15: Rejuvenating the Wilderness
+|change = <nowiki />
+The orbs by the minimap can now be clicked to:
+*Toggle [[Energy|run mode]] on or off.
+*Choose a selection of [[Prayer#Quick prayers|'quick-prayers']] and toggle them on and off.
+*Cure yourself of [[poison]] or [[disease]], provided you are carrying supplies that can do this.
+}}
+{{Subject changes
+|date = 16 January 2014
+|update = Minigame Rewards and Orbs
+|poll = Old School feature poll 14: Minigames
+|change = The minimap area of the gameframe has been updated with three new icons to show your health, prayer points and run energy.
+}}
+{{Subject changes
+|date = 16 January 2014
+|update = Patch Notes (16 January 2014)
+|change = The red flag on the minimap now updates to show your real destination after you've clicked on an inaccessible place.
+}}
+{{Subject changes footer}}
+
+==Historical==
+Until this behaviour was removed in [[2017]], the minimap's orientation (along with the actual world) would rotate slightly about once every minute or so. This was to prevent certain types of bots, such as autoclickers, from working for extended periods of time. The player "window" (where you are able to see your character and surroundings) would also minutely move from right to left, up to one tile in distance. This caused simpler bots to eventually click the wrong spot and no longer work.
+
+Also removed in [[2017]], when on the main land of ''RuneScape'', the compass and the game world had {{wp|Magnetic declination}} built into them, as though the compass indicates towards magnetic north, while the game world reflects {{wp|true north}}. However, on [[Great Kourend]], the camera and compass are aligned appropriately. This was most likely another anti-botting countermeasure, rather than an attempt at incorporating realistic properties for the compass.
+
+==Trivia==
+*The minimap shown in Jagex's test/private servers are comparably different to the minimap players see in the RuneScape main client.{{Citation needed|This was true in 2012, both clients have now changed considerably}}
+*The dragons on the border of the minimap are named [[Atlas and Meridian]].
+
+{{Interface}}
+[[Category:Interface]]

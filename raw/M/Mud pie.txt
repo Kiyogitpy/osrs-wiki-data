@@ -1,0 +1,101 @@
+{{External|rs}}
+{{Infobox Item
+|name = Mud pie
+|image = [[File:Mud pie.png]]
+|release = [[20 February]] [[2006]]
+|update = Updates, updates and more updates...
+|members = Yes
+|quest = No
+|tradeable = Yes
+|equipable = Yes
+|stackable = No
+|noteable = Yes
+|options = Wield, Drop
+|examine = All the good of the earth.
+|value = 54
+|weight = 0.001
+|exchange = Yes
+|id = 7170
+}}
+[[File:Mud pie detail.png|left|180px]]
+A '''mud pie''' is a special type of [[pie]] that does not restore [[Hitpoints]], and instead can be used as an equipable [[Weapons|weapon]] for [[PvP]]. The pie does no damage and is not stackable, but can be thrown at other players to reduce the target's current [[run energy]] by 25%, rounded down.{{CiteTwitter|author=Mod Ash|url=https://twitter.com/JagexAsh/status/1311269008386256897|date=30 September 2020|archiveurl=https://reldo.runescape.wiki/i/104534|archivedate=30 September 2020|quote=It's calculating 25% of the current energy, but it would round down, so you can expect to see slightly lower numbers in practice. Which sounds like what you describe.}} Mud pies have no effect on [[NPC]]s. When throwing a mud pie, a [[pie dish]] will drop underneath the target. As mud pies are considered a thrown weapon, a player targeted by mud pies should wear armour with high Ranged defence to lower their accuracy.
+
+It can be obtained by baking a [[raw mud pie]] on a [[cooking range]], requiring level 29 [[Cooking]] and granting 128 experience when successful. When cooking there is a chance to fail, resulting in [[burnt pie]]. The [[burn rate]] decreases as the player's [[Cooking]] level increases, and it will stop burning entirely at Cooking level 63. Alternatively, casting the [[Bake Pie]] spell from the [[lunar spellbook]] will always create a pie without burning it.
+
+Mud pie is a possible task from [[Romily Weaklax]] in the [[Cooks' Guild]].
+
+==Combat stats==
+{{Infobox Bonuses
+|astab = -100
+|aslash = -100
+|acrush = -50
+|amagic = 0
+|arange = 0
+|dstab = 0
+|dslash = 0
+|dcrush = 0
+|dmagic = 0
+|drange = 0
+|str = -10
+|rstr = 0
+|mdmg = 0
+|prayer = 0
+|slot = weapon
+|speed = 4
+|attackrange = 6
+|combatstyle = Thrown
+|image = [[File:Mud pie equipped.png|170px]]
+|altimage = [[File:Mud pie equipped female.png|170px]]
+}}
+
+{{CombatStyles|Thrown|speed=4|attackrange=6}}
+
+==Creation==
+{{Recipe
+|skill1 = Cooking
+|skill1lvl = 29
+|skill1boostable = Yes
+|skill1exp = 128
+|members = Yes
+|ticks = 1
+|ticksnote = The ticks increase to 4 when using the Make-X functionality.
+|facilities = Cooking range
+|mat1 = Raw mud pie
+|output1 = Mud pie
+}}
+
+{{Instructions
+|step1 = Use a [[pastry dough]] on a [[pie dish]] to make a [[pie shell]]
+|step2 = Use [[compost]] on the pie shell to make a [[part mud pie (compost)]]
+|step3 = Use a [[bucket of water]] on the part mud pie (compost) to make a [[part mud pie (water)]]
+|step4 = Use [[clay]] on the part mud pie (water) to make a [[raw mud pie]]
+|step5 = Cook the raw mud pie on a [[range]] to finish a mud pie
+}}
+
+===Cooking chance===
+{{Skilling success chart|label=Mud pie cooking chance
+|label1=Range|low1=58|high1=372|req1=29|color1=saddlebrown|image1=Mud pie.png
+|label2=Hosidius +5%|low2=70|high2=384|req2=29|color2=red|image2=Mud pie.png
+|label3=Hosidius +10%|low3=83|high3=397|req3=79|color3=blue|image3=Mud pie.png
+}}
+
+==Item sources==
+{{Drop sources|Mud pie}}
+
+===Shop locations===
+{{Store locations list|Mud pie}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 16 May 2006
+|update = Game engine upgraded!
+|change = The "Wear" option was renamed to "Wield".
+}}
+{{Subject changes footer}}
+
+==References==
+{{Reflist}}
+
+{{Pies}}
+{{Ranged weapons}}

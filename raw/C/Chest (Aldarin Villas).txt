@@ -1,0 +1,128 @@
+{{Infobox Scenery
+|version1 = Closed
+|version2 = Opened
+|name = Chest
+|image1 = [[File:Chest (Aldarin Villas).png|280px]]
+|image2 = [[File:Chest (Aldarin Villas, opened).png|280px]]
+|release = [[25 September]] [[2024]]
+|update = Varlamore: The Rising Darkness is OUT NOW
+|members = Yes
+|quest = No
+|location = [[Aldarin]]
+|options1 = Picklock
+|options2 = None
+|examine = I wonder what's inside...
+|map = no
+|id1 = 54773
+|id2 = 54774
+}}
+There are six [[Thieving#Thievable chests|thievable]] '''chests''' located upstairs in villas in the north-west part of [[Aldarin]]. They require 36 [[Thieving]] to unlock, and reward 200 [[experience]] on a successful attempt. Failure to unlock the chest carries a chance of [[Teleportation|teleporting]] the player to a nearby well. A [[lockpick]] increases the chance of looting the chest and never breaks while looting it. For the relatively low Thieving level required, these chests are a good source of coins, gems, [[Medium clues]], and Thieving experience. At level 60 Thieving, approximately 400 chests can be successfully opened per hour, yielding ~80,000 Thieving experience.
+
+==Strategy==
+The chest atop the stairs on the {{FloorNumber|uk=1}} of the western house is the quickest to return to after the teleport, with the stairs clickable from near the teleport location. In order to recover run energy, players may bring [[forester's rations]] and an axe and chop the regular trees or oaks by the [[copper longtails]] near the spot where the chest teleports to. The rations will have a 30% chance to trigger with each log collected, which will recover run energy by 20%, making it a cheap and stackable option for restoring run energy, especially for [[Ironmen]] which may not have easy access to [[energy potions]].
+
+Players can combine Thieving and [[Hunter]] training by bringing [[bird snares]] to set up near the copper longtails, go loot the chests, and reset the traps when the chest teleports them back to the birds. If doing this, it is best to bring extra traps, as the chests may fail to teleport the player for a long time and result in the traps falling to the ground and despawning after not being picked up.
+
+==Locations==
+{{ObjectTableHead}}
+{{ObjectLocLine
+|name = Chest
+|location = {{FloorNumber|uk=1}} of [[Aldarin]]
+|members = Yes
+|mapID = 0
+|plane = 1
+|x:1378,y:2960
+|x:1375,y:2958
+|x:1350,y:2947
+|mtype = pin
+|leagueRegion = Varlamore
+}}
+{{ObjectLocLine
+|name = Chest
+|location = {{FloorNumber|uk=2}} of [[Aldarin]]
+|members = Yes
+|mapID = 0
+|plane = 2
+|x:1381,y:2953
+|x:1350,y:2951
+|x:1351,y:2953
+|mtype = pin
+|leagueRegion = Varlamore
+}}
+{{ObjectTableBottom}}
+
+{{Map|mtype=square|1379,2971|r=3.5|caption=Teleport location|align=left|width=250|height=250|group=tele}}
+{{Clear|left}}
+==Thieving info==
+{{Thieving info
+|name = Chest
+|level = 36
+|xp = 200
+|type = Chest
+|time = 1.8 seconds}}
+
+===Success chance===
+{{DropLogProject|kills=11626|success=yes}}
+
+The chance of successfully opening the chest is 21.5% at level 36, and 59% at level 99, interpolating linearly in between. Carrying a [[lockpick]] increases the rate of success by about 10%.
+
+{{Skilling success chart|label=Aldarin Villas chest thieving chance|showbefore=no
+|label1=Normal|low1=0|high1=150|req1=36|color1=darkred|image1=Eclipse red.png
+|label2=Lockpick|low2=25|high2=175|req2=36|color2=dimgray|image2=Lockpick.png
+}}
+
+===Teleport chance===
+{{DropLogProject|kills=7361|success=yes}}
+
+If players fail to loot the chest, there is a chance to get teleported out of the villa, ranging from roughly 1 in every 5 '''failures''' at level 36, to 1 in 14 failures at level 99.{{Fact|More data is needed to find exact rates.}} The effects of [[tele block]] do not prevent this teleport from occurring.
+
+{{Skilling success chart|label=Teleport chance on failure|ylabel=Teleport chance|showbefore=no
+|label1=Normal|low1=73|high1=17|req1=36|color1=darkred|image1=Eclipse red.png
+}}
+
+==Loot==
+{{DropLogProject|kills=70520}}
+
+{{Average drop value|mobname=chest|killname=loot}} If completed, medium clues add {{Coins|floor(4 * {{MediumClueValue}})/90}} to the value of each successful chest opening.
+
+===Pre-roll===
+{{DropsTableHead}}
+{{DropsLineClue|type=medium|quantity=1|rarity=1/90|skill=thieving}}
+{{DropsTableBottom}}
+
+===Coins===
+{{DropsTableHead}}
+{{DropsLineSkill|name=Coins|quantity=100-200|rarity=20/60|skill=thieving}}
+{{DropsLineSkill|name=Coins|quantity=250-500|rarity=10/60|skill=thieving}}
+{{DropsLineSkill|name=Coins|quantity=600-1200|rarity=4/60|skill=thieving}}
+{{DropsTableBottom}}
+
+===Bars===
+{{DropsTableHead}}
+{{DropsLineSkill|name=Silver bar|quantity=1|rarity=3/60|skill=thieving}}
+{{DropsLineSkill|name=Gold bar|quantity=1|rarity=3/60|skill=thieving}}
+{{DropsTableBottom}}
+
+===Gems===
+''There is an 8/60 chance to receive an uncut gem.''
+{{DropsTableHead}}
+{{DropsLineSkill|name=Uncut sapphire|quantity=1|rarity=4/75|skill=thieving}} <!-- 8/60 * 4/10 -->
+{{DropsLineSkill|name=Uncut emerald|quantity=1|rarity=3/75|skill=thieving}} <!-- 8/60 * 3/10 -->
+{{DropsLineSkill|name=Uncut ruby|quantity=1|rarity=2/75|skill=thieving}} <!-- 8/60 * 2/10 -->
+{{DropsLineSkill|name=Uncut diamond|quantity=1|rarity=1/75|skill=thieving}} <!-- 8/60 * 1/10 -->
+{{DropsTableBottom}}
+
+===Other===
+{{DropsTableHead}}
+{{DropsLineSkill|name=Spinach roll|quantity=1|rarity=4/60|skill=thieving}}
+{{DropsLineSkill|name=Blessed bone shards|quantity=10-20|rarity=2/60|skill=thieving}}
+{{DropsLineSkill|name=Eclipse red|quantity=1|rarity=2/60|skill=thieving}}
+{{DropsTableBottom}}
+
+===Seeds===
+{{UncommonSeedDropTableInfo|4/60}}
+{{DropsTableHead}}
+{{UncommonSeedDropLines|4/60|skill=thieving}}
+{{DropsTableBottom}}
+
+{{Aldarin}}

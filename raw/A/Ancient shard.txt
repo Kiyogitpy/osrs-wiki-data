@@ -1,0 +1,71 @@
+{{Infobox Item
+|name = Ancient shard
+|image = [[File:Ancient shard.png]]
+|release = [[9 June]] [[2016]]
+|update = The Catacombs of Kourend
+|members = Yes
+|quest = No
+|tradeable = No
+|equipable = No
+|stackable = Yes
+|noteable = No
+|options = Drop
+|examine = You're not sure what this is, but it feels powerful.
+|value = 204
+|weight = 0.000
+|id = 19677
+|leagueRegion = Kourend
+}}
+[[File:Ancient shard detail.png|left|90px]]
+'''Ancient shards''' are obtained from monsters found within the [[Catacombs of Kourend]] (excluding [[ghost]]s). Three shards can be used with a [[Darklight]] at the [[Altar_(Catacombs_of_Kourend)|altar]] in the centre of the catacombs to create an [[Arclight]], a degradeable variant of the darklight that provides stats superior to the [[abyssal tentacle]] when used against demons. Ancient shards are also used to charge Arclight. One shard provides 333 charges, three shards provide 1,000 charges; up to a maximum of 10,000. They are also used on the altar in the centre of the catacombs for quick transportation to several areas (and are consumed on use):
+{{List|c=1
+|*Demon's Run - north-east corner with the [[lesser demons]].
+*Dragon's Den - north-west corner with the [[brutal blue dragons]].
+*Reeking Cove - south-west corner with the [[deviant spectres]].
+*The Shallows - south-east corner with the [[king sand crabs]].
+}}
+
+==Acquiring shards==
+As the drop rate for ancient shards are based on the number of [[hitpoints]] a monster has, the best methods of obtaining them will require the player to consider time-to-kill versus drop rate. Attacking multiple monsters at once will give players faster shard rates, making multi-hit attacks such as [[Ice Barrage]], [[black chinchompas]], and the [[venator bow]] the best weapons for this method. Barraging and using chinchompas will be more active, whereas the venator bow allows for a more reclined experience.
+
+Viable monsters to farm shards include [[greater nechryael]]s, [[abyssal demons]], [[Warped Jelly|warped jellies]], and [[dust devils]]. [[Mutated bloodvelds]] can also be viable when using the [[venator bow]], the trade off for lower effort being slower shard acquisition. Being on a slayer task will increase kills per hour, but prioritising that limits the amount of kills players can do consecutively to the length of their task. It is realistic to not get a single shard in the time it takes to complete a slayer task.
+
+Using a [[Dinh's bulwark]] in combination with a [[Lightbearer]] is an efficient way to lure the monsters, as is using a [[Goading potion]]. A cheaper alternative is to use [[Dart|darts]] or [[Knives|knives]].
+
+In addition, when farming shards players can also obtain [[dark totem]] pieces which give access to [[Skotizo]] and by extension more shards due to his guaranteed drops.
+
+Giants in the [[Giants' Den]] have access to the Catacombs of Kourend drop table, which includes dark totem pieces and ancient shards. Killing [[hill giants]] with a [[Dwarf Multicannon]] within it is a comparable method to killing higher level monsters.
+
+==Destinations==
+{{Map|name=Ancient shard locations|1719,10069,desc:Demon's Run|1627,10087,desc:Dragon's Den|1603,10008,desc:Reeking Cove|1697,9997,desc:The Shallows|plane=0|mapID=32|mtype=pin|icon=magentaPin|align=left}}{{clear|left}}
+
+==Products==
+{{Uses material list|Ancient shard}}
+
+==Item sources==
+The drop rate of ancient shards (excluding [[Skotizo]]) is determined by the amount of [[hitpoints]] the monster has.
+
+The exact formula is <math>\frac{3}{2 \times (500-\mathrm{min(hitpoints, 400)})}</math>.
+{{Drop sources|Ancient shard}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 23 October 2024
+|update = Halloween Fixes & Miscellaneous Changes
+|change = Players can now use a single shard on Arclight to give it 333 charges, rather than being required to use three at a time whenever the player wishes to charge Arclight.
+}}
+{{Subject changes
+|date = 30 June 2016
+|update = Item Incinerator
+|change = The item's value was increased from 1 to 204.
+}}
+{{Subject changes
+|date = 16 June 2016
+|update = Skotizo - The Archaic Demon
+|change = Ancient Shards are no longer destroyed if dropped on death.
+}}
+{{Subject changes footer}}
+
+{{Catacombs of Kourend}}
+[[Category:Collection log items]]

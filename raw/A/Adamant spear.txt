@@ -1,0 +1,232 @@
+{{External|rsc=Adamantite Spear|rs}}
+{{Infobox Item
+|version1 = Unpoisoned
+|version2 = Poison
+|version3 = Poison+
+|version4 = Poison++
+|version5 = Karambwan poison
+|bucketname1 = (unp)
+|bucketname2 = (p)
+|bucketname3 = (p+)
+|bucketname4 = (p++)
+|bucketname5 = (kp)
+|name1 = Adamant spear
+|name2 = Adamant spear(p)
+|name3 = Adamant spear(p+)
+|name4 = Adamant spear(p++)
+|name5 = Adamant spear(kp)
+|image1 = [[File:Adamant spear.png]]
+|image2 = [[File:Adamant spear(p).png]]
+|image3 = [[File:Adamant spear(p+).png]]
+|image4 = [[File:Adamant spear(p++).png]]
+|image5 = [[File:Adamant spear(kp).png]]
+|release1 = [[14 April]] [[2003]]
+|release2 = [[14 April]] [[2003]]
+|release3 = [[11 July]] [[2005]]
+|release4 = [[11 July]] [[2005]]
+|release5 = [[14 September]] [[2004]]
+|update1 = New Throwing Weapons!
+|update2 = New Throwing Weapons!
+|update3 = Farming
+|update4 = Farming
+|update5 = Tai Bwo Wannai Trio
+|members = Yes
+|quest = No
+|tradeable1 = Yes
+|tradeable2 = Yes
+|tradeable3 = Yes
+|tradeable4 = Yes
+|tradeable5 = No
+|equipable = Yes
+|stackable = No
+|noteable1 = Yes
+|noteable2 = Yes
+|noteable3 = Yes
+|noteable4 = Yes
+|noteable5 = No
+|options = Wield, Drop
+|examine1 = An adamantite tipped spear.
+|examine2 = A poisoned adamantite tipped spear.
+|examine3 = A poisoned adamantite tipped spear.
+|examine4 = A poisoned adamantite tipped spear.
+|examine5 = A Karambwan poisoned adamantite tipped spear.
+|value = 2080
+|weight = 2.721
+|exchange1 = Yes
+|exchange2 = Yes
+|exchange3 = Yes
+|exchange4 = Yes
+|exchange5 = No
+|id1 = 1245
+|id2 = 1259
+|id3 = 5712
+|id4 = 5726
+|id5 = 3174
+}}
+{{Synced switch
+|version1 = [[File:Adamant spear detail.png|left|100px]]
+|version2 = [[File:Adamant spear(p) detail.png|left|100px]]
+|version3 = [[File:Adamant spear(p+) detail.png|left|100px]]
+|version4 = [[File:Adamant spear(p++) detail.png|left|100px]]
+|version5 = [[File:Adamant spear(kp) detail.png|left|100px]]
+}}
+The '''adamant spear''' is a two-handed [[members]]'-only [[melee weapon]] requiring 30 [[Attack]] to wield. It can be bought from the [[Mount Karuulm Weapon Shop]] or [[Fortis Blacksmith]], or obtained as a drop from monsters. Using the [[Smithing]] skill, players can create adamant spears with level 75 [[Smithing]] This requires 1 [[adamantite bar]] and 1 [[Yew logs|yew log]]. However, players must have begun [[Barbarian Smithing]] training to be able to smith these spears. Like most spears, the adamant spear can be [[Poison#Weapon poisoning|poisoned]]. Smithing an adamant spear at the anvil at [[Otto's Grotto]] is a requirement for the [[Kandarin Hard Diary]].
+
+==Combat stats==
+{{Infobox Bonuses
+|version1 = Unpoisoned
+|version2 = Poison
+|version3 = Poison+
+|version4 = Poison++
+|version5 = Karambwan poison
+|bucketname1 = (unp)
+|bucketname2 = (p)
+|bucketname3 = (p+)
+|bucketname4 = (p++)
+|bucketname5 = (kp)
+|astab = +24
+|aslash = +24
+|acrush = +24
+|amagic = 0
+|arange = 0
+|dstab = +1
+|dslash = +1
+|dcrush = 0
+|dmagic = 0
+|drange = 0
+|str = +28
+|rstr = 0
+|mdmg = 0
+|prayer = 0
+|slot = 2h
+|speed = 4
+|attackrange = 1
+|combatstyle = Spear
+|image1 = [[File:Adamant spear equipped male.png|100px]]
+|image2 = [[File:Adamant spear(p) equipped male.png|100px]]
+|image3 = [[File:Adamant spear(p+) equipped male.png|100px]]
+|image4 = [[File:Adamant spear(p++) equipped male.png|100px]]
+|image5 = [[File:Adamant spear(kp) equipped male.png|100px]]
+|altimage1 = [[File:Adamant spear equipped female.png|100px]]
+|altimage2 = [[File:Adamant spear(p) equipped female.png|100px]]
+|altimage3 = [[File:Adamant spear(p+) equipped female.png|100px]]
+|altimage4 = [[File:Adamant spear(p++) equipped female.png|100px]]
+|altimage5 = [[File:Adamant spear(kp) equipped female.png|100px]]
+}}
+
+{{CombatStyles|Spear|speed=4|attackrange=1}}
+
+==Creation==
+{{Switch infobox
+|text1 = Unpoisoned
+|item1 = {{Recipe
+|skill1 = Smithing
+|skill1lvl = 75
+|skill1boostable =yes 
+|skill1exp = 125
+|notes = {{SCP|Quest}} Learn [[Barbarian Training#Barbarian Smithing|Barbarian Smithing]]
+|members = Yes
+|ticks = 4
+|tools = Hammer
+|facilities = Barbarian anvil
+|mat1 = Adamantite bar
+|mat2 = Yew logs
+|output1 = Adamant spear
+}}
+|text2 = Poison
+|item2 = {{Recipe
+|members = Yes
+|ticks = 0
+|mat1 = Adamant spear
+|mat1quantity = 1
+|mat2 = Weapon poison
+|mat2quantity = 1
+|output1 = Adamant spear(p)
+|output1quantity = 1
+}}
+|text3 = Poison+
+|item3 = {{Recipe
+|members = Yes
+|ticks = 0
+|mat1 = Adamant spear
+|mat1quantity = 1
+|mat2 = Weapon poison(+)
+|mat2quantity = 1
+|output1 = Adamant spear(p+)
+|output1quantity = 1
+}}
+|text4 = Poison++
+|item4 = {{Recipe
+|members = Yes
+|ticks = 0
+|mat1 = Adamant spear
+|mat1quantity = 1
+|mat2 = Weapon poison(++)
+|mat2quantity = 1
+|output1 = Adamant spear(p++)
+|output1quantity = 1
+}}
+|text5 = Karambwan poison
+|item5 = {{Recipe
+|members = Yes
+|ticks = 0
+|mat1 = Adamant spear
+|mat1quantity = 1
+|mat2 = Karambwan paste (poison)
+|mat2txt = Karambwan paste
+|mat2quantity = 1
+|mat2cost = No
+|output1 = Adamant spear(kp)
+|output1quantity = 1
+|output1cost = No
+}}
+}}
+
+==Item sources==
+===Adamant spear===
+{{Drop sources|Adamant spear}}
+
+====Shop locations====
+{{Store locations list|Adamant spear}}
+
+===Adamant spear(p)===
+{{Drop sources|Adamant spear(p)}}
+
+===Adamant spear(kp)===
+====Shop locations====
+{{Store locations list|Adamant spear(kp)}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 21 April 2021
+|update = Fishing Trawler Improvements and Equipment Rebalance: Part One
+|change = The spear's [[attack speed]] has been increased from 5 (every 3.0 seconds) to 4 (every 2.4 seconds).
+}}
+{{Subject changes
+|date = 26 February 2015
+|update = The Grand Exchange
+|change = The super strong poisoned variant was renamed from "Adam spear(p++)" to "Adamant spear(p++)".
+}}
+{{Subject changes
+|date = 22 August 2006
+|update = Naming conventions
+|change =
+*The extra strong poisoned variant was renamed from "Adamant spear(+)" to "Adamant spear(p+)".
+*The super strong poisoned variant was renamed from "Adamant spear(s)" to "Adam spear(p++)".
+}}
+{{Subject changes
+|date = 9 May 2005
+|update = Barrows
+|change = The spear's attack speed was increased to 5 ticks (3.0 seconds).
+}}
+{{Subject changes
+|daterange = 20 July –<br/>7 September 2004
+|change = The poisoned version's examine was changed from "''An adamantite tipped spear.''" to "''A poisoned adamantite tipped spear.''"
+}}
+{{Subject changes footer}}
+
+{{Stab weapons}}
+{{Adamant equipment}}
+
+[[Category:Weapons that inflict poison]]

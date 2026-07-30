@@ -1,0 +1,24 @@
+{{Mmgtable
+|Activity = Looting the [[Chest (nature runes)|nature rune chests]] upstairs in [[East Ardougne]]
+|Image = [[File:Chest (Nature runes) thieving.gif|300px]]
+|Skill = {{SCP|Thieving|28}}
+|Item = Some [[food]], preferably [[cake]]s stolen from [[Ardougne Baker's Stall.]]
+|Quest = None
+|Other = None
+|Other Benefits = {{SCP|Thieving|{{Formatexpr|240*25}}}}
+|Output1 = Coins
+|Output1num = 720
+|Output1value = 1
+|Output2 = Nature rune
+|Output2num = 240
+|Location = [[Ardougne Market]]
+|Category = Collecting
+|Members = Yes
+|Intensity = Low
+|Details = At 28 [[Thieving]], players are able to loot the nature rune [[chest (nature runes)|chests]] upstairs in [[East Ardougne]], which gives 3 [[coins]] and a nature rune. Each chest can be looted roughly once every 15 seconds for a max of 240 times in one hour without [[world hopping]], which is around {{Coins|{{Formatexpr|240*({{GEP|Nature rune}}+3)}}}} per hour.
+}}
+
+== Locations ==
+{{ObjectTableHead}}
+{{ObjectLocLine|2614,3314|2671,3301|name=Chest|location=[[East Ardougne]] {{FloorNumber|uk=1}}|members=Yes|mapID=0|plane=1|mtype=pin|leagueRegion=Kandarin}}
+{{ObjectTableBottom}}{{Money making}}

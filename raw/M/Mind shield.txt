@@ -1,0 +1,80 @@
+{{External|rs}}
+{{Infobox Item
+|name = Mind shield
+|image = [[File:Mind shield.png]]
+|release = [[2 October]] [[2006]]
+|update = Elemental Workshop II
+|members = Yes
+|quest = No
+|tradeable = Yes
+|equipable = Yes
+|stackable = No
+|noteable = Yes
+|options = Wield, Drop
+|examine = A magic shield.
+|value = 3000
+|weight = 0.226
+|exchange = Yes
+|id = 9731
+}}
+[[File:Mind shield detail.png|left|120px]]
+A '''mind shield''' is an upgraded version of the [[elemental shield]], offering an additional +3 magic defence bonus over the latter. It is made during and after the [[Elemental Workshop II]] quest in the elemental workshop dungeon.
+
+Making the shield requires 30 [[Smithing]], a [[primed mind bar]], a [[hammer]], and a [[slashed book]] in the inventory. Right-click the "Smith" option on a [[Workbench (Elemental Workshop)|workbench]] in the elemental workshop to smith the shield, which grants the player 30 Smithing [[experience]]. Equipping a mind shield requires completion of [[Elemental Workshop II]]. 
+
+'''Warning:''' When attempting to smith a mind shield, having a [[beaten book]], but no slashed book, will automatically create a [[mind helmet]], '''not''' a mind shield.
+
+A mind shield can be used as partial protection against the [[icy breath]] of [[skeletal wyvern]]s and [[wyverns]]. When worn, it reduces the maximum damage of wyvern icy breath attacks to 10.
+
+==Combat stats==
+{{Infobox Bonuses
+|astab = +0
+|aslash = +0
+|acrush = +0
+|amagic = +0
+|arange = +0
+|dstab = +0
+|dslash = +0
+|dcrush = +0
+|dmagic = +9
+|drange = +0
+|str = +0
+|rstr = 0
+|mdmg = 0
+|prayer = +0
+|slot = shield
+|image = [[File:Mind shield equipped male.png|180px]]
+|altimage = [[File:Mind shield equipped female.png|180px]]
+}}
+
+==Creation==
+{{Recipe
+|skill1 = Smithing
+|skill1lvl = 30
+|skill1boostable = Yes
+|skill1exp = 30
+|notes = {{SCP|Quest}} Completion of [[Elemental Workshop II]]
+|members = Yes
+|ticks = 4
+|tools = Hammer, Slashed book
+|facilities = Workbench (Elemental Workshop)
+|mat1 = Primed mind bar
+|mat1cost = No
+|output1 = Mind shield
+}}
+
+==Sound effects==
+{{SFXTableHead}}
+{{SFXLine|file=Elemental shields wield.wav|desc=Wielding}}
+{{SFXTableBottom}}
+
+==Treasure Trails==
+{{EmoteClueHeader}}
+{{EmoteClue|tier=elite|emote=Yawn|location=Top of [[Trollheim]]|item1=Mind shield|item2=lava battlestaff|item3=black d'hide vambraces}}
+{{EmoteClueBottom}}
+
+==Used in recommended equipment==
+{{Used in recommended equipment|Mind shield}}
+
+{{Elemental Workshop II}}
+{{Magic armour}}

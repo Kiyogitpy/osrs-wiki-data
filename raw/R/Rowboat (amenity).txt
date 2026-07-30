@@ -1,0 +1,91 @@
+{{Infobox Scenery
+|defver = 2
+|version1 = Unbuilt
+|version2 = Built
+|name1 = Rowboat space
+|name2 = Rowboat
+|image1 = [[File:Rowboat space (amenity).png|280px]]
+|image2 = [[File:Rowboat (amenity).png|280px]]
+|release = [[19 November]] [[2025]]
+|update = Sailing is OUT TODAY!
+|members = Yes
+|quest = No
+|location = [[Vatrachos Island]], [[Anglers' Retreat]], [[Tear of the Soul]], [[Ynysdail]], and [[Buccaneers' Haven]]
+|options1 = Build, Inspect
+|options2 = None
+|examine1 = I could build something here!
+|examine2 = I hope it doesn't sink.
+|map = No
+|id1 = 58658
+|id2 = 58659
+|leagueRegion = No
+}}
+'''Rowboats''' are [[island amenity|island amenities]] that can be built in rowboat spaces on several islands that can be accessed with the [[Sailing]] skill. Building any of the rowboats requires level 50 [[Construction]], a [[hammer]], and a [[saw]], and each rowboat needs 10 [[swamp paste]] and 8 [[camphor planks]]. Each rowboat built gives 1297 Construction experience.
+
+The rowboats can only be built at rowboat spaces found on islands accessed while [[Sailing]], but after being built, both sides will have a usable rowboat. The rowboats let the player move between an island and the mainland without needing to utilise a mooring point, which makes the islands faster and easier to access.
+
+==Creation==
+{{Recipe
+|skill1 = Construction
+|skill1lvl = 50
+|skill1exp = 1297
+|members = Yes
+|tools = Saw, Hammer
+|mat1 = Camphor plank
+|mat1quantity = 8
+|mat2 = Swamp paste
+|mat2quantity = 10
+|output1 = Rowboat (amenity)
+|output1txt = Rowboat
+|output1pic = Transportation icon
+|facilities = Rowboat space
+}}
+
+==Paths==
+{| class="wikitable align-left-1 align-center-2"
+!Location
+!style="width:100px" | Map
+|-
+|[[Anglers' Retreat]]
+|{{Map|mtype=line|stroke=#ff8822|x:2470,y:2725|x:2543,y:2843|zoom=0|group=paths}}
+|-
+|[[Buccaneers' Haven]]
+|{{Map|mtype=line|stroke=#ff8822|x:2085,y:3690|x:2202,y:3802|zoom=0|group=paths}}
+|-
+|[[Tear of the Soul]]
+|{{Map|mtype=line|stroke=#ff8822|x:2320,y:2780|x:2292,y:2796|zoom=0|group=paths}}
+|-
+|[[Vatrachos Island]]
+|{{Map|mtype=line|stroke=#ff8822|x:1876,y:2974|x:1773,y:2963|zoom=0|group=paths}}
+|-
+|[[Ynysdail]]
+|{{Map|mtype=line|stroke=#ff8822|x:2228,y:3468|x:2218,y:3425|zoom=1|group=paths}}
+|}
+
+==Locations==
+===Rowboat space===
+{{ObjectTableHead}}
+{{ObjectLocLine|location = [[Anglers' Retreat]]|x:2470,y:2725|name = Rowboat space|members = Yes|leagueRegion = N/A}}
+{{ObjectLocLine|location = [[Buccaneers' Haven]]|x:2085,y:3690|name = Rowboat space|members = Yes|leagueRegion = N/A}}
+{{ObjectLocLine|location = [[Tear of the Soul]]|x:2320,y:2780|name = Rowboat space|members = Yes|leagueRegion = N/A}}
+{{ObjectLocLine|location = [[Vatrachos Island]]|x:1876,y:2974|name = Rowboat space|members = Yes|leagueRegion = N/A}}
+{{ObjectLocLine|location = [[Ynysdail]]|x:2228,y:3468|name = Rowboat space|members = Yes
+|leagueRegion = N/A}}
+{{ObjectTableBottom}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 19 November 2025
+|update = Sailing is OUT TODAY!
+|change = The content was released.
+}}
+{{Subject changes
+|date = 5 November 2025
+|update = Sailing Technical Pre-Release
+|prerelease = yes
+|change = The object was added to the game, but was inaccessible.
+}}
+{{Subject changes footer}}
+
+{{Island amenities}}

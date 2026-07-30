@@ -1,0 +1,135 @@
+{{External|rs}}
+{{Infobox Activity
+|name = Maze
+|image = [[File:Maze entry.png|300px]]
+|release = [[2 August]] [[2004]]
+|update = New Random Events!
+|type = Random event
+|members = No
+|location = N/A
+|music = [[Time Out]]
+|map = {{Map|x=2912.5|y=4577|mapID=-1}}
+|leagueRegion = General
+}}
+
+
+The '''maze''' is a [[random event]] initiated randomly by the appearance of the [[Mysterious Old Man]], who offers the player a chance to complete a maze. It is favourable to complete over most other random events because the rewards it gives tend to be much more valuable than those given by other events despite taking longer to complete.
+
+The maze itself is a large square area full of "walls" made of floating cubes. The goal is to navigate through the maze to the centre and touch the rotating shrine found there; once the player does so, they will be teleported back to where they spoke to the Mysterious Old Man and will receive a reward. [[Run energy]] doesn't deplete at all in the maze.
+
+==Solutions==
+The maze layout is always the same but not the player's starting position. Meaning the path to the centre depends on where the player spawns. The maze may also be rotated to not face north.
+
+There are 4 possible starting locations.
+{{Map|align=left|width=480|height=510|x=2912|y=4578|plane=0|mapID=-1|zoom=3|caption=Routes to finish (map faces random direction when you enter)
+|mtype:pin,icon:cyanPin
+,2891:4597,2933:4597,2891:4555,2933:4555
+|mtype:line,stroke:#76F262,desc:green
+,2931.5:4555.5,2924:4555.5,2924:4553.5,2916:4553.5,2916:4551.5,2936.5:4551.5,2936.5:4560,2934.5:4560,2934.5:4565,2932.5:4565
+,2932.5:4561,2930.5:4561,2930.5:4573,2928.5:4573,2928.5:4581,2930.5:4581,2930.5:4586,2928.5:4586,2928.5:4588,2926.5:4588
+,2926.5:4578,2924.5:4578,2924.5:4583,2922.5:4583,2922.5:4586.5,2915.5:4586.5
+|mtype:line,stroke:#FC164C,desc:red
+,2931.5:4596.5,2928:4596.5,2928:4598.5,2921:4598.5,2921:4600.5,2914:4600.5,2914:4598.5,2910:4598.5,2910:4596.5,2915:4596.5,2915:4594.5,2903:4594.5
+,2903:4592.5,2908:4592.5,2908:4590.5,2897.5:4590.5,2897.5:4585,2899.5:4585,2899.5:4588.5,2903:4588.5,2903:4586.5,2901.5:4586.5,2901.5:4575,2903.5:4575
+|mtype:line,stroke:#4A32F4,desc:blue
+,2891.5:4595.5,2891.5:4592,2889.5:4592,2889.5:4587,2887.5:4587,2887.5:4600.5,2898:4600.5,2898:4598.5,2895:4598.5,2895:4596.5
+,2899:4596.5,2899:4594.5,2893.5:4594.5,2893.5:4587,2895.5:4587,2895.5:4583,2897.5:4583,2897.5:4570,2899.5:4570,2899.5:4567
+,2901.5:4567,2901.5:4565.5,2911:4565.5,2911:4567.5,2903.5:4567.5,2903.5:4573
+|mtype:line,stroke:#FFE14D,desc:yellow
+,2892.5:4555.5,2903:4555.5,2903:4553.5,2889.5:4553.5,2889.5:4563,2891.5:4563,2891.5:4574,2893.5:4574,2893.5:4580,2895.5:4580
+,2895.5:4562,2897.5:4562,2897.5:4561.5,2905:4561.5,2905:4559.5,2915:4559.5,2915:4561.5,2909:4561.5,2909:4563.5,2924.5:4563.5
+,2924.5:4566,2922.5:4566,2922.5:4575,2920.5:4575,2920.5:4567.5,2916:4567.5,2916:4569.5,2905.5:4569.5,2905.5:4573,2903.5:4573
+|mtype:line,stroke:#800080,desc:purple
+,2903.5:4573,2903.5:4584.5,2906:4584.5,2906:4586.5,2916:4586.5,2916:4586.5,2916:4584.5,2912:4584.5,2912:4582.5
+,2918.5:4582.5,2918.5:4576,2916.5:4576,2916.5:4571.5,2912:4571.5,2912:4573.5,2909.5:4573.5,2909.5:4576,2911.5:4576
+}}
+{{Listen
+|title = [[Maze Centre]]
+|align = right
+|filename = Maze Centre.ogg
+|desc = The jingle that plays upon interacting with the maze centre.}}
+{{clear}}
+==Rewards==
+{{Main|Strange shrine|Chest (Maze)}}
+While inside the maze, the bottom right corner of the screen displays the event's "reward potential", which starts at 100% and slowly drains away as the player spends time in the maze, at a rate of 1% every 5 ticks (3 seconds).{{CiteTwitter|author=Mod Ash|url=https://twitter.com/JagexAsh/status/1436702726780510211|date=11 September 2021|archiveurl=https://reldo.runescape.wiki/i/101949|archivedate=20 December 2022}} Players typically finish with 65-75% reward potential, though this can vary with starting location and it is possible to obtain up to 80-81%. Players who reach 0% reward potential will be teleported out of the maze (back to where they were before the event started) with no reward. Some rewards can be very valuable in the amounts they are offered, with the highest rewards possible around {{NoCoins|{{GEP|Death rune|840}}|c}} (three times ~280 Death Runes).
+
+Upon completion, the maze event will reward the player with varying amounts of three resources randomly selected from the table below, which can be the same or different resource each selection, scaled to the remaining reward potential and the player's skill total in the following manner:
+
+<math>\mathit{ItemQty} = \frac{\mathit{TotalLevel} \times \mathit{RewardPotential} \times \frac{10}{3}}{\mathit{ItemDivisor}},</math>
+
+where the divisor depends on the specific item rewarded in the following way:
+
+[[File:Maze exit.png|thumb|300px|Reaching the centre]]
+{| class="wikitable sortable"
+|-
+! Reward !! Divisor
+|-
+| [[Coins]] || 1
+|-
+| [[Feather]] || 2
+|-
+| [[Iron arrow]] || 3
+|-
+| [[Chaos rune]]|| 9
+|-
+| [[Steel arrow]]|| 12
+|-
+| [[Death rune]] || 18
+|-
+| [[Coal]]|| 45
+|-
+| [[Mithril ore]] || 162
+|-
+| [[Nature rune]]|| 180
+|}
+
+For example, a player with 1772 total and 75% completion could receive 4430 coins, 491 chaos runes, or 27 mithril ore. The practical maximum rewards where completing at 75% potential and at max total level are 5,693<!--5,692.5--> coins, 2,846 feathers, 1,898<!--1,897.5--> iron arrows, 632<!--632.5--> chaos runes, 474<!--474.375--> steel arrows, 316<!--316.25--> death runes, 126<!--126.5--> coal, 35<!--35.13888--> mithril ores, and 32<!--31.625--> nature runes.
+
+===Strange shrine===
+{{DropsTableHead|bucket=No}}
+{{DropsLineReward|name=Coins|quantity=0-7590|rarity=1/9|rolls=3|gemw=No}}
+{{DropsLineReward|name=Feather|quantity=0-3795|rarity=1/9|rolls=3}}
+{{DropsLineReward|name=Iron arrow|quantity=0-2530|rarity=1/9|rolls=3}}
+{{DropsLineReward|name=Chaos rune|quantity=0-843|rarity=1/9|rolls=3}}
+{{DropsLineReward|name=Steel arrow|quantity=0-632|rarity=1/9|rolls=3}}
+{{DropsLineReward|name=Death rune|quantity=0-421|rarity=1/9|rolls=3}}
+{{DropsLineReward|name=Coal|quantity=0-168 (noted)|rarity=1/9|rolls=3}}
+{{DropsLineReward|name=Nature rune|quantity=0-42|rarity=1/9|rolls=3}}
+{{DropsLineReward|name=Mithril ore|quantity=0-46 (noted)|rarity=1/9|rolls=3}}
+{{DropsTableBottom}}
+
+===Chests===
+Furthermore, there are several rewards chests along the way which may give low-tier resources like elemental [[runes]], [[bronze arrows]] and [[Bronze bolts|bolts]], [[iron arrows]], [[attack potion|attack]], [[strength potion|strength]], and [[defence potion]]s. Due to the reward timer not counting down during dialogue, players may keep the reward dialogue open for 60 seconds, allowing them to loot the chest again once it closes. It is possible to loot one chest numerous times during a single Maze random event, if the player is willing to wait 1 minute each time. Opening such a chest cost 1% reward potential, this combined with the amount of time it takes to take the slight detour is generally not worth the cheap rewards, but has proven useful for some specific ironman accounts.
+
+Players with a full inventory who have space in their bank for the rewarded item, will have the rewarded items be sent directly to their bank. [[Ultimate Ironman]] players with a full inventory will have the items drop to the floor instead.
+
+{{:Chest (Maze)/Rewards}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 8 November 2018
+|update = The Portal Nexus
+|change = The walls no longer have an option to open them and players are teleported out if they run out of time.
+}}
+{{Subject changes
+|date = 8 October 2015
+|update = Smoke Battlestaff Buff
+|change = When entering the Maze random event area from the Smokey Well Dungeon, it will no longer remove the Maze's head-up display when the smoke overlay is removed.
+}}
+{{Subject changes
+|date = 22 May 2014
+|update = Chat update and 'Operate'
+|change = Run energy no longer drains while you're in the random event Maze.
+}}
+{{Subject changes
+|date = 26 July 2013
+|update = Patch Notes (26 July 2013)
+|change = The Maze random event's warnings have been restored to some of its doors to prevent people from going down huge cul-de-sacs.
+}}
+{{Subject changes footer}}
+
+==References==
+{{Reflist}}
+
+{{Random events}}

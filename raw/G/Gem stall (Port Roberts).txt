@@ -1,0 +1,62 @@
+{{Infobox Scenery
+|name = Gem stall
+|image = [[File:Gem stall (Port Roberts).png|280px]]
+|release = [[19 November]] [[2025]]
+|update = Sailing is OUT TODAY!
+|members = Yes
+|quest = No
+|location = [[Port Roberts]]
+|options = Steal-from
+|examine = Precious stones from around the world.
+|map = No
+|id = 58106
+|leagueRegion = No
+}}
+'''Gem stall''' is a [[stall]] in [[Port Roberts]] which may be stolen from starting at level 75 [[Thieving]], granting 129.5  Thieving [[experience]]. This stall does not deplete when stolen from unlike other stalls throughout Gielinor. Three [[Market Guard (Port Roberts)|market guards]] patrol the area in a set pattern every 10 ticks or 6 seconds, allowing the player to steal several times, a maximum of 4, before they can be caught. Players can expect to gain an average of {{#expr:(210*50 + 34*67.5 + 10*85 + 2*107.5)/384 round 1}} [[Crafting]] experience if they cut the stolen uncut gems.
+
+==Locations==
+{{ObjectTableHead}}
+{{ObjectLocLine
+|x:1870,y:3289
+|location = [[Port Roberts]]
+|members = Yes
+|mtype=square
+|r=1
+|zoom=3
+|mapID = 0
+|plane = 0
+|leagueRegion = N/A
+}}
+{{ObjectTableBottom}}
+
+==Shops==
+*[[Port Roberts Gem Stall|Port Roberts Gem Stall]]
+
+==Thieving info==
+{{Thieving info
+|name = Gem stall
+|level = 75
+|xp = 129.5
+|type = Stall
+|time = N/A
+}}
+
+{{DropLogProject|kills=12061}}
+
+The average theft from the stall is worth {{Coins|{{Average drop value|raw=y}}}}.
+
+{{DropsTableHead}}
+{{DropsLineSkill|name=Uncut sapphire|quantity=1|rarity=210/384|skill=Thieving}}
+{{DropsLineSkill|name=Sapphire|quantity=1|rarity=105/384|skill=Thieving}}
+{{DropsLineSkill|name=Uncut emerald|quantity=1|rarity=34/384|skill=Thieving}}
+{{DropsLineSkill|name=Emerald|quantity=1|rarity=17/384|skill=Thieving}}
+{{DropsLineSkill|name=Uncut ruby|quantity=1|rarity=10/384|skill=Thieving}}
+{{DropsLineSkill|name=Ruby|quantity=1|rarity=5/384|skill=Thieving}}
+{{DropsLineSkill|name=Uncut diamond|quantity=1|rarity=2/384|skill=Thieving}}
+{{DropsLineSkill|name=Diamond|quantity=1|rarity=1/384|skill=Thieving}}
+{{DropsTableBottom}}
+
+Note that this gem stall does not drop [[dragonstone]] or [[onyx]]; these are only available from the [[Shop Counter (gems)|shop counter]] in [[Mor Ul Rek]].
+
+{{Port Roberts}}{{Stalls}}
+[[Category:Stalls]]

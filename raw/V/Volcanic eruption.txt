@@ -1,0 +1,53 @@
+{{Infobox Mechanic
+|name = Volcanic eruption
+|image = [[File:Volcanic eruption.gif]]
+|release = [[13 August]] [[2001]]
+|update = Wilderness system online
+|type = [[Area effect]]
+|deadly = Yes
+|protection = None
+|map = See table.
+}}
+
+'''Volcanic eruptions''' are an [[Area effects|area effect]] found around the [[Chaos Temple (Wilderness)|low-level Wilderness Chaos Temple]], the [[Blighted Volcano]], and the [[Fossil Island Volcano]]. The lava in these locations shoots out balls of fire at random intervals, which will first shoot up to a certain height, and then crash down onto [[Game square|game tiles]] within 8 tiles of the original source of the fire ball. The shaking of the screen at the [[Blighted Volcano]] is independent of the fireballs, and doesn't indicate when a fireball will launch.
+
+The fire balls in these eruptions can only land on walkable tiles, but this may include tiles that are inaccessible (e.g. walkable tiles on an inaccessible island in the lava). They will deal one [[hitpoint]] of damage to all players standing in a 3x3 square, centred around the impact location of the fire ball. Due to being area-of-effect damage, this is [[typeless]] damage, and therefore cannot by avoided by using protection [[prayer]]s. The damage is also lethal.
+
+Due to each fire ball source only shooting one fire ball per time interval, some areas around these volcanic locations are more heavily bombarded than others. The closer players are to multiple sources, the higher the chance of standing on a tile that gets targeted.
+
+==Locations==
+The fire ball effect of volcanic eruptions can be seen in three areas. Each of these locations has a different amount of fire ball sources, which is also listed in the table.
+
+{|class="wikitable"
+!Location
+!No. of sources
+!Map
+|-
+|[[Blighted Volcano]]
+|5
+|<span style="display:none;">{{Map|mapID=0|plane=0|mtype=pin|type=maplink|group=wildvolcano|desc=Fire ball source|icon=redPin
+|3367,3939|3364,3932|3355,3936|3354,3926|3359,3922
+}}</span>{{Map|mapID=0|plane=0|mtype=polygon|group=wildvolcano
+|3346,3918|3351,3918|3351,3914|3351,3914|3361,3914|3361,3924|3372,3924|3372,3931|3373,3931|3373,3937|3372,3937|3372,3948|3360,3948|3360,3939|3356,3939|3356,3945|3347,3945|3347,3935|3346,3935
+}}
+|-
+|[[Chaos Temple (Wilderness)|Low-Wilderness Chaos Temple]]
+|4
+|<span style="display:none;">{{Map|mapID=0|plane=0|mtype=pin|type=maplink|group=chaostemple|desc=Fire ball source|icon=redPin
+|3231,3631|3229,3627|3242,3631|3244,3627
+}}</span>{{Map|mapID=0|plane=0|mtype=polygon|group=chaostemple
+|3228,3619|3247,3619|3247,3636|3241,3636|3241,3640|3222,3640|3222,3636|3220,3636|3220,3630|3228,3630
+}}
+|-
+|[[Fossil Island Volcano]]
+|11
+|<span style="display:none;">{{Map|mapID=0|plane=0|mtype=pin|type=maplink|group=fossilisland|desc=Fire ball source|icon=redPin
+|3794,3801|3788,3800|3789,3795|3791,3787|3795,3789|3802,3789|3805,3788|3804,3784|3805,3795|3809,3800|3803,3806
+}}</span>{{Map|mapID=0|plane=0|mtype=polygon|group=fossilisland
+|3783,3779|3796,3779|3796,3776|3806,3776|3806,3780|3810,3780|3810,3787|3814,3787|3814,3792|3815,3792|3815,3800|3814,3800|3814,3809|3808,3809|3808,3815|3795,3815|3795,3810|3780,3810|3780,3792|3781,3792|3781,3787|3783,3787|
+}}
+|}
+
+{{Area effects}}
+{{Fossil Island}}
+{{Wilderness}}

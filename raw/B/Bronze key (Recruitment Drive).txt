@@ -1,0 +1,91 @@
+{{External|rs}}
+{{Infobox Item
+|name = Bronze key
+|image = [[File:Bronze key (Recruitment Drive).png]]
+|release = [[27 June]] [[2005]]
+|update = Recruitment Drive
+|members = Yes
+|quest = [[Recruitment Drive]]
+|tradeable = No
+|bankable = No
+|equipable = No
+|stackable = No
+|noteable = No
+|options = Drop
+|examine = I hope the mould was accurate enough... (Used in the Recruitment Drive quest).
+|value = 1
+|alchable = No
+|weight = 0.010
+|id = 5585
+}}
+[[File:Bronze key (Recruitment Drive) detail.png|left|140px]]
+A '''Bronze key''' is a [[quest items|quest item]] used only in [[Recruitment Drive]]. It is extracted from the [[Tin (key)|tin]] with a [[Knife (Recruitment Drive)|Knife]], [[Chisel (Recruitment Drive)|Chisel]], or [[Bronze wire (Recruitment Drive)|Bronze wire]].
+
+It is used to open the second door to exit the trial.
+
+<!-- Can this be added to the steel key ring? -->
+
+==Creation==
+===Tool===
+<tabber>
+Chisel=
+{{Recipe
+|notes = {{SCP|Quest}} Partial completion of [[Recruitment Drive]]
+|members = Yes
+|ticks = 
+|tools = Chisel (Recruitment Drive)
+|mat1 = Tin (key)
+|mat1cost = No
+|output1 = Bronze key (Recruitment Drive)
+|output1txt = Bronze key
+|output1cost = No
+|output1subtxt = Chisel
+|output2 = Tin (impression)
+|output2cost = No
+}}
+|-|
+Bronze wire=
+{{Recipe
+|notes = {{SCP|Quest}} Partial completion of [[Recruitment Drive]]
+|members = Yes
+|ticks = 
+|tools = Bronze wire (Recruitment Drive)
+|mat1 = Tin (key)
+|mat1cost = No
+|output1 = Bronze key (Recruitment Drive)
+|output1txt = Bronze key
+|output1cost = No
+|output1subtxt = Bronze wire
+|output2 = Tin (impression)
+|output2cost = No
+}}
+|-|
+Knife=
+{{Recipe
+|notes = {{SCP|Quest}} Partial completion of [[Recruitment Drive]]
+|members = Yes
+|ticks = 
+|tools = Knife (Recruitment Drive)
+|mat1 = Tin (key)
+|mat1cost = No
+|output1 = Bronze key (Recruitment Drive)
+|output1txt = Bronze key
+|output1cost = No
+|output1subtxt = Knife
+|output2 = Tin (impression)
+|output2cost = No
+}}
+</tabber>
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 10 December 2015
+|update = Key Update & Seaweed
+|poll = Old School Content Poll 37: Skillcape Perks
+|change = The examine of this key has been updated from "''I hope the mould was accurate enough...''" to "''I hope the mould was accurate enough... (Used in the Recruitment Drive quest).''" so its purpose is better described.
+}}
+{{Subject changes footer}}
+
+{{Recruitment Drive}}
+{{Keys}}

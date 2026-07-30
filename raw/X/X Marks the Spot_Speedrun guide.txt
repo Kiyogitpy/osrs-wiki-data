@@ -1,0 +1,71 @@
+{{SpeedrunGuide}}
+
+==Details==
+{{Quest details
+|start = Speak to [[Veos]] in [[The Sheared Ram]] in [[Lumbridge]].
+|difficulty = Novice
+|description = Veos has long been a lover of treasure hunts and his latest hunt has brought him to Lumbridge. However, not knowing the area well, Veos could use some help finding this treasure.
+|length = Very Short
+|requirements = These skills are given upon setting up the speedrun:
+*{{SCP|Agility|10|link=yes}}
+|items = These items are provided upon setting up the speedrun:
+* 100 [[Coins]]
+* 1 [[Energy potion(4)]]
+|kills = 
+|leagueRegion = Misthalin
+}}
+
+==Walkthrough==
+{{Checklist|
+* Speak to [[Veos]]. {{Chat option|1Can I help?|1Yes.}}
+* Purchase a [[spade]] from the [[Lumbridge General Store]].
+* Dig at the clue locations below.
+* Use the [[ancient casket]] on Veos at the end of the route instead of talking to him, as this saves several seconds.
+}}
+[[File:X Marks the Spot - speedrun route.png|thumb|center|800px|Optimised routing is key for this speedrun; the route above minimises the player's pathfinding around objects.]]
+<gallery mode="packed" heights="150" style="text-align:center">
+X Marks the Spot - first clue.png|The first clue location.
+X Marks the Spot - second clue.png|The second clue location.
+X Marks the Spot - third clue.png|The third clue location.
+X Marks the Spot - fourth clue.png|The fourth clue location.
+</gallery>
+
+==Optimizations==
+This is a great first quest to go for diamond on, as it is very short so you can do many attempts quickly to get a perfect run. It teaches mechanics for arrivedelay and shopping, which will be used in many other quests. Doing all of this perfectly, you can achieve a 1:36.0.
+
+===arrivedelay===
+When you do certain actions one tick after moving, like digging, the game adds a script called arrivedelay to your action that causes a 1 tick stall. This is intended to make gameplay look smoother, but it works to our detriment here. 
+What most players would do:
+{{Checklist|
+* Tick 1: move onto the dig tile
+* Tick 2: click on spade
+* Tick 3: be stuck in a stall due to arrivedelay, unable to move
+* Tick 4: click to move away from the spot
+}}
+What we can do instead:
+{{Checklist|
+* Tick 1: move onto the dig tile
+* Tick 2: ''stand still, do not dig''
+* Tick 3: click on spade and click to move away in the same tick
+}}
+This method saves 1 tick per dig, saving 2.4 seconds over the whole quest.
+
+It is also recommended to use the Ancient casket on Veos instead of talking with him to save a tick.
+
+===Shopping===
+Having the shopkeeper at the start held by an alt account can save several ticks.
+
+Additionally, it's important to buy the spade in only one tick. To do this, it's helpful to use a screen marker and have the left-click option swapped to "buy". You can click the correct spot exactly when your character steps onto the tile adjacent to the shopkeeper, then flick your mouse out of the window and click the ground within the same tick.
+
+==Rewards==
+[[File:X Marks the Spot reward scroll (Quest Speedrunning).png]]
+
+{{Quest Speedrunning trophy times
+|bronze = 3:15
+|silver = 2:30
+|gold = 2:00
+|platinum = 1:45
+|diamond = 1:40
+}}
+
+{{X Marks the Spot}}

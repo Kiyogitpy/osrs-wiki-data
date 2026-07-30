@@ -1,0 +1,45 @@
+{{Mmgtable
+|Activity = Mining [[coal]]
+|Image = [[File:Coal detail.png|210px]]
+|Skill = {{SCP|Mining|30+}} (60+ strongly recommended, for access to Mining Guild)
+|Item =
+* [[Rune pickaxe|Rune]] or [[Dragon pickaxe]]
+* [[Varrock armour]] (gives 10% chance of mining two [[ore]]s at once)
+* [[Celestial signet]] (+4 invisible mining boost, extra ore chance when charged, optional)
+* [[Mining gloves]] or [[Expert mining gloves]] (to gain more ore per rock, optional) 
+* [[Amulet of glory]] (higher gem rates, optional)
+* [[Coal bag]] (for longer runs, optional)
+|Quest = None
+|Experience1 = Mining
+|Experience1num = 50
+|isperkill = y
+|kph = 350
+|kph name = Ore per hour
+|Output1 = Coal
+|Output2 = Unidentified minerals
+|Output2num = {{#expr:1*(1/60)}}
+|Output2value = {{#vardefineecho:clayorgems|<!--
+-->{{#vardefine:clayprofit|{{GEP|Soft clay|10}}}}<!--
+-->{{#vardefine:gemprofit|{{#expr:{{Average drop value|Bag full of gems|raw=y}} / 20}}}}}}<!--
+-->{{max|{{#var:clayprofit}}|{{#var:gemprofit}}}}
+|Output2note = *   
+|Location = [[Mining Guild]]
+|Category = Skilling
+|SkillCategory = Mining
+|Intensity = Low
+|Members = Yes
+|Details = {{Map|name=Money making guide/Mining adamantite ore (free-to-play)|x=3019|y=3339|caption=The above-ground Mining Guild entrance|align=right|r=4|mtype=square}}
+[[File:Mining Guild interior.png|thumb|250px|Inside the Mining Guild.]]
+[[Coal]], worth ({{NoCoins|{{GEP|Coal}}}} coins), is in constant demand because it is a necessary ingredient in the production of all primary ores. P2P players looking to mine coal effectively should do so within the [[Mining Guild]]. The [[Mining Guild]] features twenty coal rocks, a bank and deposit box, an invisible +7 boost to mining, a 50% reduced rock respawn timer, and 1/60 chance per coal rock to acquire [[Unidentified minerals]], which can provide additional profit.
+
+Mining gloves are very useful for mining coal in the Mining Guild, as they provide a 40% non-depletion rate to coal. This means that the player will be able to move less while staying relatively close to the bank, saving potentially a large amount of time. The coal bag will also provide a similar effect, while the celestial signet, higher levels picks, and Varrock armour provide additional mining speed and profit. 
+
+Players can also find uncut [[gems]] while mining, which can marginally increase profit. Wearing a charged amulet of glory will increase the rate gems are acquired.
+
+Players can obtain around 200-500 pieces of coal every hour predicated on levels and efficiency. Thus, the hourly profit margin ranges from {{NoCoins|{{GEP|Coal|200}}}} to {{NoCoins|{{GEP|Coal|500}}}}. 
+
+Level 80 - 400-500 pieces of coal per hour. 
+
+For money making guides for acquiring coal through other means, see the [[Money_making_guide/Motherlode_Mine|Motherlode mine]] or [[Money_making_guide/Blast_Mining|Blast Mining]] pages. 
+}}
+{{Money making}}

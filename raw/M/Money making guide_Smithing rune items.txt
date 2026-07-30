@@ -1,0 +1,52 @@
+{{Mmgtable
+|Activity = Smithing rune items
+|Image = [[File:Runite bar.png]][[File:Runite bar.png]][[File:Runite bar.png]] + [[File:Hammer.png]] = [[File:{{#var:item_item}}.png]]
+|Skill = {{SCP|Smithing|99}}
+|Item =
+* [[Hammer]]
+* {{Coins|30,000,000}} coins
+* Recommended:
+* [[Smiths' Uniform]]
+|Quest = None
+|Category = Skilling
+|SkillCategory = Smithing
+|Members = No
+|Intensity = Low
+|Other = None
+|Experience1 = Smithing
+|Experience1num = 225
+|isperkill = y
+|kph = 900
+|kph name = Items made per hour
+|Input1 = Runite bar
+|Input1num = 3
+|Input1isph = No
+|Output1 = {{MaxPrice|var=item|Rune 2h sword|Rune platelegs|Rune plateskirt|format=item|link=n}}
+|Output1num = 1
+|Details =
+'''The profit rate assumes {{#var:kph}} items made per hour. Your actual profit may be higher or lower depending on speed.'''
+
+Runite bars can be smithed at 99 [[Smithing]] into [[rune 2h sword]]s, [[rune platelegs]], or [[rune plateskirt]]s. Due to these items' use in high-level alchemy, they can be fairly profitable to make, while  also being low-effort and giving a decent amount of Smithing experience. The most valuable item to smith currently is '''{{lc:{{#var:item_item}}}}'''<small>{{Purge}}</small>, with a value of {{Coins|{{#var:item_price}}-floor({{#var:item_price}}*0.02)}} (after [[tax]]). It is possible to increase profit by using high alchemy on the smithed rune items. Simply withdraw coins, nature runes, and equip a fire staff in addition to 24 bars and a hammer to efficiently utilise inventory space. It does not matter which 3-bar runite item is made when casting high-level alchemy, as they all have the same value, though the [[rune 2h sword]] is usually chosen for its lower weight.
+
+The optimal location to smith in free-to-play is the [[Varrock west bank]]; the optimal location for pay-to-play is [[Prifddinas]], which is 2 ticks faster per inventory. Simply withdraw a hammer and 27 runite bars, run to the anvil, and begin smithing your item of choice. The rune items can then be sold on the Grand Exchange, or to other players for a slightly higher price. There are often players willing to buy them on world 308 around the Varrock anvils, for 37900-37950, although this might be a slower process than selling them at the GE.
+
+The rate of items made per hour can be made quicker if the player is wearing the [[Smiths' Uniform]] obtained from the [[Giants' Foundry]]. Each of the four pieces of the outfit gives a 20% chance to speed up Smithing actions performed at an [[anvil]] by 1 tick, up to a 100% chance with the full set.
+
+}}
+{| class="wikitable align-left-2" style="text-align:center;"
+! colspan="2" |Item
+!Materials
+!Profit
+|-
+|{{plinkt|Rune 2h sword}}
+|{{plinkp|Runite bar}}<sup>x3</sup>
+|{{Coins|{{GEP|Rune 2h sword}}-floor({{GEP|Rune 2h sword}}*0.02)-{{GEP|Runite bar|3}}}}
+|-
+|{{plinkt|Rune platelegs}}
+|{{plinkp|Runite bar}}<sup>x3</sup>
+|{{Coins|{{GEP|Rune platelegs}}-floor({{GEP|Rune platelegs}}*0.02)-{{GEP|Runite bar|3}}}}
+|-
+|{{plinkt|Rune plateskirt}}
+|{{plinkp|Runite bar}}<sup>x3</sup>
+|{{Coins|{{GEP|Rune plateskirt}}-floor({{GEP|Rune plateskirt}}*0.02)-{{GEP|Runite bar|3}}}}
+|}

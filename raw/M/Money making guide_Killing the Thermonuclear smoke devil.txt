@@ -1,0 +1,181 @@
+{{Mmgtable
+|Activity = Killing [[Thermonuclear Smoke Devil]]
+|Image = [[File:Thermonuclear smoke devil.png|260px]]
+|Skill =
+* {{SCP|Slayer|93+}} required
+* {{SCP|Combat|90+}}, {{SCP|Hitpoints}}
+* {{SCP|Magic|94+}}
+|Item =
+* Weapons: [[abyssal whip]] or better
+* Armour: best magic defence gear
+* Food and potions: [[shark]]s, [[divine super combat potion]]s, and [[prayer potion]]s
+* See [[Thermonuclear smoke devil/Strategies]] for further equipment
+|Quest = None
+|Other = [[King's Ransom]] to use [[Piety]]
+|Experience1 = Combat
+|Experience1num = {{#expr:240*4}}
+|Experience2 = Hitpoints
+|Experience2num = {{#expr:240*4/3}}
+|Experience3 = Slayer
+|Experience3num = 240
+|isperkill = y
+|kph = 80
+|Input1 = Divine super combat potion(4)
+|Input1num = 3
+|Input1isph = y
+|Input2 = Prayer potion(4)
+|Input2num = 19
+|Input2isph = y
+|Input4 = Teleport to house (tablet)
+|Input4num = 3
+|Input4isph = y
+|Output1 = Occult necklace
+|Output1num = {{#expr:1*(1/350)}}
+|Output2 = Smoke battlestaff
+|Output2num = {{#expr:1*(1/512)}}
+|Output3 = Dragon chainbody
+|Output3num = {{#expr:1*(1/2000)}}
+|Output4 = Rune dagger
+|Output4num = {{#expr:1*(5/107)}}
+|Output5 = Rune battleaxe
+|Output5num = {{#expr:1*(3/107)}}
+|Output6 = Mystic air staff
+|Output6num = {{#expr:1*(3/107)}}
+|Output7 = Mystic fire staff
+|Output7num = {{#expr:1*(3/107)}}
+|Output8 = Rune scimitar
+|Output8num = {{#expr:1*(2/107)}}
+|Output9 = Dragon scimitar
+|Output9num = {{#expr:1*(1/107)}}
+|Output10 = Ancient staff
+|Output10num = {{#expr:1*(1/107)}}
+|Output11 = Rune chainbody
+|Output11num = {{#expr:1*(4/107)}}
+|Output12 = Red d'hide body
+|Output12num = {{#expr:1*(3/107)}}
+|Output13 = Smoke rune
+|Output13num = {{#expr:100*(10/107)}}
+|Output14 = Air rune
+|Output14num = {{#expr:300*(8/107)}}
+|Output15 = Soul rune
+|Output15num = {{#expr:100*(8/107)}}
+|Output16 = Rune arrow
+|Output16num = {{#expr:100*(2/107)}}
+|Output17 = Rune knife(p++)
+|Output17num = {{#expr:50*(1/107)}}
+|Output18 = Snapdragon seed
+|Output18num = {{#expr:2*(2/107)}}
+|Output19 = Magic seed
+|Output19num = {{#expr:1*(1/107)}}
+|Output20 = Pure essence
+|Output20num = {{#expr:300*(2/107)}}
+|Output21 = Desert goat horn
+|Output21num = {{#expr:50*(2/107)}}
+|Output22 = Molten glass
+|Output22num = {{#expr:100*(2/107)}}
+|Output23 = Mithril bar
+|Output23num = {{#expr:20*(2/107)}}
+|Output24 = Grimy toadflax
+|Output24num = {{#expr:15*(2/107)}}
+|Output25 = Ranarr seed
+|Output25num = {{#expr:2*(2/107)}}
+|Output26 = Onyx bolt tips
+|Output26num = {{#expr:12*(2/107)}}
+|Output27 = Magic logs
+|Output27num = {{#expr:20*(2/107)}}
+|Output28 = Gold ore
+|Output28num = {{#expr:200*(2/107)}}
+|Output29 = Grapes
+|Output29num = {{#expr:100*(1/107)}}
+|Output30 = Diamond
+|Output30num = {{#expr:10*(1/107)}}
+|Output31 = Ugthanki kebab
+|Output31num = {{#expr:3*(1/107)}}
+|Output32 = Tuna potato
+|Output32num = {{#expr:3*(3/107)}}
+|Output33 = Sanfew serum(4)
+|Output33num = {{#expr:2*(3/107)}}
+|Output34 = Prayer potion(4)
+|Output34num = {{#expr:2*(1/107)}}
+|Output35 = Coins
+|Output35num = {{#expr:15000*(15/107)}}
+|Output35value = 1
+|Output36 = Tinderbox
+|Output36num = {{#expr:1*(1/107)}}
+|Output37 = Fire talisman
+|Output37num = {{#expr:1*(1/107)}}
+|Output38 = Raw shark
+|Output38num = {{#expr:30*(1/214)}}
+|Output39 = Shark lure
+|Output39num = {{#expr:60*(1/214)}}
+|Output40 = Dragonstone ring
+|Output40num = {{#expr:1*(1/107)}}
+|Output41 = Crystal key
+|Output41num = {{#expr:1*(1/107)}}
+|Output42 = Jar of smoke
+|Output42num = {{#expr:1*(1/2000)}}
+|Output43 = Gem drop table
+|Output43num = {{#expr:1*(2/107)}}
+|Output43value = {{GDTValue}}
+
+|Location = Located in the [[Smoke Devil Dungeon]] south of [[Castle Wars]]
+|Category = Combat/High
+|Intensity = High
+|Members = Yes
+|Details = '''The profit rate assumes {{#var:kph}} kills per hour. Your actual profits may be higher or lower depending on your speed and luck.'''
+{{#vardefine:thermyAverage|{{#expr:
+1 * {{GEP|Ashes}} +
+(1/350) * {{GEP|Occult necklace}} +
+(1/512) * {{GEP|Smoke battlestaff}} +
+(1/2000) * {{GEP|Dragon chainbody}} +
+(5/107) * {{GEP|Rune dagger}} +
+(3/107) * {{GEP|Rune battleaxe}} +
+(3/107) * {{GEP|Mystic air staff}} +
+(3/107) * {{GEP|Mystic fire staff}} +
+(2/107) * {{GEP|Rune scimitar}} +
+(1/107) * {{GEP|Dragon scimitar}} +
+(1/107) * {{GEP|Ancient staff}} +
+(4/107) * {{GEP|Rune chainbody}} +
+(3/107) * {{GEP|Red d'hide body}} +
+(10/107) * 100 * {{GEP|Smoke rune}} +
+(8/107) * 300 * {{GEP|Air rune}} +
+(8/107) * 60 * {{GEP|Soul rune}} +
+(2/107) * 100 * {{GEP|Rune arrow}} +
+(1/107) * 50 * {{GEP|Rune knife(p++)}} +
+(2/107) * 2 * {{GEP|Snapdragon seed}} +
+(1/107) * 1 * {{GEP|Magic seed}} +
+(2/107) * 300 * {{GEP|Pure essence}} +
+(2/107) * 50 * {{GEP|Desert goat horn}} +
+(2/107) * 100 * {{GEP|Molten glass}} +
+(2/107) * 20 * {{GEP|Mithril bar}} +
+(2/107) * 15 * {{GEP|Grimy toadflax}} +
+(2/107) * 150 * {{GEP|Coal}} +
+(2/107) * 12 * {{GEP|Onyx bolt tips}} +
+(2/107) * 20 * {{GEP|Magic logs}} +
+(2/107) * 200 * {{GEP|Gold ore}} +
+(1/107) * 100 * {{GEP|Grapes}} +
+(1/107) * 10 * {{GEP|Diamond}} +
+(1/107) * 3 * {{GEP|Ugthanki kebab}} +
+(3/107) * 3 * {{GEP|Tuna potato}} +
+(3/107) * 2 * {{GEP|Sanfew serum(4)}} +
+(1/107) * 2 * {{GEP|Prayer potion(4)}} +
+(15/107) * 15000 +
+(1/107) * {{GEP|Tinderbox}} +
+(1/107) * {{GEP|Fire talisman}} +
+(1/107) * {{GEP|Bullseye lantern}} +
+(1/107) * {{GEP|Dragonstone ring}} +
+(1/107) * {{GEP|Crystal key}} +
+(1/2000) * {{GEP|Jar of smoke}} +
+(2/107) * {{GDTValue}}}}}}
+{{#vardefine:suppliesPerKill|{{#expr:(3 * {{GEP|Divine super combat potion(4)}} +19 * {{GEP|Prayer potion(4)}}) / 80}}}}
+The [[Thermonuclear smoke devil]]'s most profitable drops are the [[occult necklace]] ({{Coins|floor({{GEP|Occult necklace}})}}), [[smoke battlestaff]] ({{Coins|floor({{GEP|Smoke battlestaff}})}}), and the [[dragon chainbody]] ({{Coins|floor({{GEP|Dragon chainbody}})}}).
+
+The average kill is worth {{Coins|floor({{#var:thermyAverage}})}}; taking supplies into consideration, the average kill is worth {{Coins|floor({{#var:thermyAverage}} - {{#var:suppliesPerKill}})}}.
+
+Killing this boss requires the player to be on a slayer task. Players seeking consistent profit often prefer to kill other bosses such as [[Money making guide/Killing Zulrah|Zulrah]] or [[Money making guide/Killing Vorkath|Vorkath]].
+
+===Strategy===
+See the [[Thermonuclear smoke devil]] article and the [[Thermonuclear smoke devil/Strategies|strategies guide]] for additional information.
+}}
+{{Money making}}
+[[Category:MMG/Combat]]

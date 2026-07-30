@@ -1,0 +1,125 @@
+{{Mmgtable
+|Activity = Completing [[The Gauntlet#Corrupted Gauntlet|The Corrupted Gauntlet]]
+|Image = [[File:Fighting Corrupted Hunllef.png|300px]]
+|Skill =
+* All [[Song of the Elves]]' quest requirements.
+* {{SCP|Attack|80+}}, {{SCP|Strength|85+}}, {{SCP|Ranged|85+}}, {{SCP|Magic|80+}}, {{SCP|Prayer|77+}}
+|Item = None
+|Quest = [[Song of the Elves]]
+|Intensity = High
+|Other = None
+|Experience1 = Combat
+|Experience1num = 4000
+|Experience2 = Hitpoints
+|Experience2num = 1333.33
+|isperkill = y
+|kph = 6
+|Output1 = Crystal shard
+|Output1num = 9.5
+|Output1value = {{#expr:({{GEP|Divine super combat potion(4)}}-{{GEP|Super combat potion(4)}})*2.5}}
+|Output1note = <ref name="shards">Assumes you are using Crystal shards to make [[Divine super combat potion(4)|Divine super combat potions]].</ref>
+|Output2 = Enhanced crystal weapon seed
+|Output2num = {{#expr:1*(1/400)}}
+|Output3 = Crystal armour seed
+|Output3num = {{#expr:1*(1/50)}}
+|Output4 = Crystal weapon seed
+|Output4num = {{#expr:1*(1/50)}}
+|Output5 = Rune full helm
+|Output5num = {{#expr:3*4*(1/24)}}
+|Output6 = Rune chainbody
+|Output6num = {{#expr:3*2.5*(1/24)}}
+|Output7 = Rune platebody
+|Output7num = {{#expr:3*2*(1/24)}}
+|Output8 = Rune platelegs
+|Output8num = {{#expr:3*2.5*(1/24)}}
+|Output9 = Rune plateskirt
+|Output9num = {{#expr:3*2.5*(1/24)}}
+|Output10 = Rune halberd
+|Output10num = {{#expr:3*2.5*(1/24)}}
+|Output11 = Rune pickaxe
+|Output11num = {{#expr:3*2.5*(1/24)}}
+|Output12 = Dragon halberd
+|Output12num = {{#expr:3*1.5*(1/24)}}
+|Output13 = Cosmic rune
+|Output13num = {{#expr:3*212.5*(1/24)}}
+|Output14 = Nature rune
+|Output14num = {{#expr:3*137.5*(1/24)}}
+|Output15 = Law rune
+|Output15num = {{#expr:3*125*(1/24)}}
+|Output16 = Chaos rune
+|Output16num = {{#expr:3*275*(1/24)}}
+|Output17 = Death rune
+|Output17num = {{#expr:3*150*(1/24)}}
+|Output18 = Blood rune
+|Output18num = {{#expr:3*125*(1/24)}}
+|Output19 = Mithril arrow
+|Output19num = {{#expr:3*1250*(1/24)}}
+|Output20 = Adamant arrow
+|Output20num = {{#expr:3*625*(1/24)}}
+|Output21 = Rune arrow
+|Output21num = {{#expr:3*350*(1/24)}}
+|Output22 = Dragon arrow
+|Output22num = {{#expr:3*75*(1/24)}}
+|Output23 = Uncut sapphire
+|Output23num = {{#expr:3*45*(1/24)}}
+|Output24 = Uncut emerald
+|Output24num = {{#expr:3*37.5*(1/24)}}
+|Output25 = Uncut ruby
+|Output25num = {{#expr:3*25*(1/24)}}
+|Output26 = Uncut diamond
+|Output26num = {{#expr:3*10*(1/24)}}
+|Output27 = Battlestaff
+|Output27num = {{#expr:3*10*(1/24)}}
+|Output28 = Coins
+|Output28num = {{#expr:3*112500*(1/24)}}
+|Output28value = 1
+|Location = [[Prifddinas]]
+|Category = Combat/High
+|Members = Yes
+|Details = '''The profit rate assumes {{#var:kph}} completions per hour. Your actual profits may be higher or lower depending on your speed and luck.'''
+<br>
+Note that the value of the [[crystal shard]]s in this guide is based on using the shards for making [[divine super combat potion]]s, which requires level 97 [[Herblore]].
+<!--vardefine-->
+{{#vardefine:corruptLoot|{{#expr:
+9.5*2.5*({{GEP|Divine super combat potion(4)}}-{{GEP|Super combat potion(4)}}) +
+{{GEP|Adamant arrow}}*3*625*(1/24) +
+{{GEP|Battlestaff}}*3*10*(1/24) +
+{{GEP|Blood rune}}*3*125*(1/24) +
+{{GEP|Chaos rune}}*3*275*(1/24) +
+3*112500*(1/24) +
+{{GEP|Cosmic rune}}*3*212.5*(1/24) +
+{{GEP|Death rune}}*3*150*(1/24) +
+{{GEP|Dragon arrow}}*3*75*(1/24) +
+{{GEP|Dragon halberd}}*3*1.5*(1/24) +
+{{GEP|Law rune}}*3*125*(1/24) +
+{{GEP|Mithril arrow}}*3*1250*(1/24) +
+{{GEP|Nature rune}}*3*137.5*(1/24) +
+{{GEP|Rune arrow}}*3*350*(1/24) +
+{{GEP|Rune chainbody}}*3*2.5*(1/24) +
+{{GEP|Rune full helm}}*3*4*(1/24) +
+{{GEP|Rune halberd}}*3*2.5*(1/24) +
+{{GEP|Rune pickaxe}}*3*2.5*(1/24) +
+{{GEP|Rune platebody}}*3*2*(1/24) +
+{{GEP|Rune platelegs}}*3*2.5*(1/24) +
+{{GEP|Rune plateskirt}}*3*2.5*(1/24) +
+{{GEP|Uncut diamond}}*3*10*(1/24) +
+{{GEP|Uncut emerald}}*3*37.5*(1/24) +
+{{GEP|Uncut ruby}}*3*25*(1/24) +
+{{GEP|Uncut sapphire}}*3*45*(1/24)
+}}}}
+{{#vardefine:corruptLootPlus|{{#expr:
+{{GEP|Enhanced crystal weapon seed}}*1*(1/400) +
+{{GEP|Crystal armour seed}}*1*(1/50) +
+{{GEP|Crystal weapon seed}}*1*(1/50) +
+{{#var:corruptLoot}}
+}}}}
+[[The Gauntlet#Corrupted Gauntlet|The Corrupted Gauntlet]] is a solo [[minigame]] in [[Prifddinas]] in which the player is given a limited amount of time to explore a randomly generated dungeon layout, gather various resources and supplies by skilling and defeating crystalline monsters, all in preparation to defeat the [[Corrupted Hunllef]].
+Players '''cannot''' bring any items within The Gauntlet; a chest can be found by the entrance to temporarily store their items before they enter, but are returned once they leave The Gauntlet. In addition, it is classified as a dangerous minigame, despite not requiring any items to participate; rather, it means [[hardcore ironmen]] will lose their hardcore status should they die in The Gauntlet.
+The area contains crystals, roots, herbs and fish obtainable through Mining, Woodcutting, Fishing and other gathering methods, in order to make weapons, armour, potions and food. These various resources will not require a specific skill level to gather. The dungeon will also contain various crystalline monsters, such as bats, unicorns and dark beasts, which can be killed for further supplies. Higher level monsters will offer better drops at the cost of taking more time to defeat.
+
+Completion of The Gauntlet will reward players with various loot, including crystal armour seeds for crystal armour, the [[enhanced crystal weapon seed]], and [[crystal shard]]s to charge the previous items. Failing to finish, either by death or leaving early, will give a small token reward based upon how well the player performed, but won't grant any chance of unique items.
+
+The average Corrupted Gauntlet completion is worth {{Nocoins|{{#var:corruptLootPlus}} round 0|c}}. While average profit per hour may be high, actual profit per hour depends greatly on whether crystal seeds are received. If the player does not receive a seed (enhanced weapon, armour, or weapon), the average kill is worth only {{Nocoins|{{#var:corruptLoot}} round 0|c}}, thus making the profit only {{Nocoins|{{#var:default_kph}}*{{#var:corruptLoot}} round 0|c}} per hour.
+}}
+{{Money making}}
+[[Category:MMG/Combat]]

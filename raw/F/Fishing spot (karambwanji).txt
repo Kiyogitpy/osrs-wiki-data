@@ -1,0 +1,80 @@
+{{External|rs=Fishing spot (Holy Lake)}}
+{{Infobox NPC
+|name = Fishing spot
+|image = [[File:Fishing spot new.webp|300px]]
+|release = [[14 September]] [[2004]]
+|update = Tai Bwo Wannai Trio
+|members = Yes
+|quest = [[Tai Bwo Wannai Trio]]
+|location = '''See page'''
+|options = Net
+|examine = There are brightly coloured fish swimming in the water.
+|map = No
+|id = 4710
+|leagueRegion = Karamja
+}}
+'''Fishing spots''' can be found in [[Karamja]]. These spots are used to fish [[raw karambwanji]] which are used as bait in order to fish [[raw karambwan]]s and can also be used to make [[karambwanji paste]]. If the player has a full inventory and at least one slot containing karambwanji, they will no longer catch shrimp and only catch karambwanji.
+
+==Location==
+{{ObjectTableHead}}
+{{ObjectLocLine
+|name = Fishing spot (karambwanji)
+|location = [[Holy Lake]] south of [[Tai Bwo Wannai Village]] {{Fairycode|ckr}}
+|members = Yes
+|mapID = 0
+|plane = 0
+|x:2791,y:3019|x:2801,y:3010|x:2807,y:3021
+|mtype = pin
+|leagueRegion = karamja
+}}
+{{ObjectTableBottom}}
+
+==Fish==
+{{Fishing info
+|name = Fishing spot
+|level = 5
+|xp = 5
+|tool = {{plink|Small fishing net}}
+|bait = Nothing
+|bucket = No
+}}
+{{DropsTableHead}}
+{{DropsLineSkill|name=Raw karambwanji|quantity=varies|rarity=Common|skill=Fishing|level=5}}
+{{DropsLineSkill|name=Raw shrimps|quantity=varies|rarity=Uncommon|skill=Fishing|level=5}}
+{{DropsLineSkill|name=Nothing|quantity=varies|rarity=Uncommon|skill=Fishing|level=5}}
+{{DropsLineSkill|name=Clue bottle (beginner)|quantity=1|rarity=Rare|skill=Fishing}}
+{{DropsLineSkill|name=Clue bottle (easy)|quantity=1|rarity=Rare|skill=Fishing}}
+{{DropsLineSkill|name=Clue bottle (medium)|quantity=1|rarity=Rare|skill=Fishing}}
+{{DropsLineSkill|name=Clue bottle (hard)|quantity=1|rarity=Rare|skill=Fishing}}
+{{DropsLineSkill|name=Clue bottle (elite)|quantity=1|rarity=Rare|skill=Fishing}}
+{{DropsTableBottom}}
+
+The amount of karambwanji caught depends on the player's Fishing level, increasing every five levels. The exact formula is <math display='inline'>\left\lfloor \frac{1}{5} \times \mathit{FishingLevel} \right\rfloor + 1</math>, meaning players with a Fishing level of 95 or above will catch 20 karambwanji at a time, and boosting beyond 99 will result in 21 karambwanji caught per catch. 
+
+{| class="wikitable" style="text-align:center;"
+!{{SCP|Fishing}} Level
+!Catches
+!{{SCP|Fishing}} Level
+!Catches
+!{{SCP|Fishing}} Level
+!Catches
+|-
+|'''5-9'''||2||'''40-44'''||9||'''75-79'''||16
+|-
+|'''10-14'''||3||'''45-49'''||10||'''80-84'''||17
+|-
+|'''15-19'''||4||'''50-54'''||11||'''85-89'''||18
+|-
+|'''20-24'''||5||'''55-59'''||12||'''90-94'''||19
+|-
+|'''25-29'''||6||'''60-64'''||13||'''95-99'''||20
+|-
+|'''30-34'''||7||'''65-69'''||14||'''100+'''||21
+|-
+|'''35-39'''||8||'''70-74'''||15
+|}
+
+==Trivia==
+*Prior to an [[Update:Leagues V: Raging Echoes OUT NOW!|update]], catching [[raw shrimps]] at this spot produced a different [[game message]] from shrimps caught elsewhere. Here, it said {{Mes|You catch some shrimp.}} while everywhere else it said {{Mes|You catch some shrimps.}} After the update, all spots (except the [[Fishing spot (Tutorial Island)|ones on Tutorial Island]]) now say {{Mes|You catch some raw shrimps.}}
+
+{{Fishing spots}}

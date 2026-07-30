@@ -1,0 +1,47 @@
+{{Infobox Item
+|name = Secateurs attachment
+|image = [[File:Secateurs attachment.png]]
+|release = [[28 June]] [[2023]]
+|update = Forestry: The Way of the Forester - Part One
+|members = Yes
+|quest = No
+|tradeable = Yes
+|equipable = No
+|stackable = Yes
+|noteable = No
+|options = Drop
+|examine = Collects leaves when chopping trees.
+|value = 100
+|weight = 0.000
+|exchange = Yes
+|id = 28161
+}}
+[[File:Secateurs attachment detail.png|left|130px]]
+'''Secateurs attachments''' are a stackable item used in [[Woodcutting]]. While in the inventory or stored in a [[forestry kit]], when players receive a [[leaf]] from cutting trees (a 1/4 chance for every log cut, regardless of Woodcutting level), a secateurs attachment is consumed and an additional second leaf is obtained.
+
+They can be created by using a [[secateurs blade]], purchased from the [[Forestry Shop]], on an [[iron bar]]. This requires level 35 [[Woodcutting]] and [[Smithing]], granting 32 [[Crafting]] experience; each set will produce 50 attachments.
+
+They will not be consumed when failing to roll for a leaf, nor are they consumed from chopping trees that do not have a corresponding leaf, such as [[camphor tree|camphor]], [[Ironwood tree|ironwood]], or [[rosewood tree]]s.
+==Creation==
+{{Recipe
+|skill1 = Smithing
+|skill1lvl = 35
+|skill1boostable = Yes
+|skill1exp = 0 
+|skill2 = Woodcutting
+|skill2lvl = 35
+|skill2boostable = Yes
+|skill2exp = 0 
+|skill3 = Crafting
+|skill3lvl = 0
+|skill3boostable = 
+|skill3exp = 32
+|ticks = 3
+|members = Yes
+|mat1 = Secateurs blade
+|mat2 = Iron bar
+|output1 = Secateurs attachment
+|output1quantity = 50
+}}
+
+{{Forestry}}

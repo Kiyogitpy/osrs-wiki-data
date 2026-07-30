@@ -1,0 +1,172 @@
+'''Experience multipliers''' cause the default experience of an action to be multiplied. For example, something that gives an experience multiplier of 10 will cause each [[oak log]] being chopped to give 375 experience instead of the normal 37.5 experience that an oak log normally gives.
+
+=== Game modes and activities ===
+{| class="wikitable"
+|+
+!Game mode or activity
+!Skills affected
+!Multiplier
+|-
+|[[Leagues]] mode (varies based which [[relic]]s are used)
+| rowspan="4" |All
+|5-16x
+|-
+|[[Grid Master]] (varies based which [[Grid Master#Tasks and unlocks|tile rewards]] are claimed)
+|5-15x
+|-
+|[[King of the Skill]]
+|10x
+|-
+|[[Deadman mode]] 
+|5x
+|-
+|[[Shooting stars]] on [[free-to-play]] [[worlds]]
+|{{SCP|Mining}}
+|0.5x
+|-
+|[[Last Man Standing]]
+|{{SCP|Combat}}
+|0x
+|}
+
+=== Combat ===
+{| class="wikitable"
+!Game mode or activity
+!Skills affected
+!Multiplier
+|-
+|[[PvM]]<ref group="a">Varies based on the [[Combat#PvM_bonus_experience|combat stats and bonuses of the opponent]], with some exceptions for e.g. quest [[NPC]]s. The [[The_Leviathan#Awakened|awakened Leviathan]] currently has the highest multiplier.</ref>
+|{{SCP|Attack}}{{SCP|Strength}}{{SCP|Defence}}{{SCP|Ranged}}{{SCP|Magic}}{{SCP|Hitpoints}}{{SCP|Slayer}}
+|0.025-2.875x
+|-
+|[[PvP]]<ref group="a">Varies based on the [[Combat#PvP_bonus_experience|combat level of the opponent]].</ref>
+|{{SCP|Attack}}{{SCP|Strength}}{{SCP|Defence}}{{SCP|Ranged}}{{SCP|Magic}}{{SCP|Hitpoints}}
+|1-1.125x
+|}
+{{Reflist|group=a}}
+
+=== In-game items ===
+==== Increases ====
+{| class="wikitable"
+|+
+!Item
+!Skill affected
+!Multiplier
+|-
+|[[Ectofuntus]]
+| rowspan="5" |{{SCP|Prayer}}
+|4x
+|-
+|[[Chapel|POH altars]]<ref group="b">Depending on the altar and how many [[burners]] are lit.</ref>
+|up to 3.5x
+|-
+|[[Chaos Temple (church)#Chaos Altar|Chaos altar]]
+|3.5x
+|-
+|[[Sacred bone burner]]<ref group="b">Requires the appropriate [[Sacred_Bone_Burner#Faith_level|faith level]].</ref>
+| rowspan="2" |3x
+|-
+|[[Offering spells]]<ref group="b">Requires completion of [[A Kingdom Divided]].</ref>
+|-
+|{{Plink|Goldsmith gauntlets}}<ref group="b">Only applies to [[gold bars]].</ref>
+|{{SCP|Smithing}} 
+|2.5x
+|-
+|[[Ourania altar]]
+| rowspan="2" |{{SCP|Runecraft}}
+|1.7x
+|-
+|{{Plink|Daeyalt essence}}
+|1.5x
+|-
+|{{Plink|Crystal harpoon}}<ref group="b">Applied to a third of the fish launched against [[Tempoross]].</ref>
+|{{SCP|Fishing}}
+|1.2x
+|-
+|{{Plink|Forester's ration|txt=Forester's rations}}<ref group="b">Only when used with a [[felling axe]].</ref>
+| rowspan="2" |{{SCP|Woodcutting}} 
+|1.1x
+|-
+|[[lumberjack outfit|Lumberjack]] and [[Forestry outfit]]s
+| rowspan="6" |1.025x<ref group="b">Full 1.025x multiplier requires all parts of the set to be worn.</ref>
+|-
+|All forms of the [[angler's outfit]]
+|{{SCP|Fishing}}
+|-
+|All forms of the [[prospector kit]]
+|{{SCP|Mining}}
+|-
+|The [[carpenter's outfit]]
+|{{SCP|Construction}}
+|-
+|The [[farmer's outfit]]
+|{{SCP|Farming}}
+|-
+|The [[pyromancer's outfit]]
+|{{SCP|Firemaking}}
+|}
+{{Reflist|group=b}}
+
+==== Decreases====
+{| class="wikitable"
+|+
+!Item
+!Skill affected
+!Multiplier
+|-
+|{{Plink|Bonecrusher}}<ref group="c">Demultiplier is removed if elite [[Morytania diary]] is completed.</ref>
+| rowspan="2" |{{SCP|Prayer}}
+| rowspan="6" |0.5x
+|-
+|{{Plink|Ash sanctifier}}<ref group="c">Demultiplier is removed if elite [[Kourend & Kebos diary]] is completed.</ref>
+|-
+|{{Plink|Degrime}}
+|{{SCP|Herblore}}
+|-
+|{{Plink|Smouldering stone#Products|txt=Infernal items|pic=Smouldering stone}}<ref group="c">Affects items processed in from gathering skills at a rate of 1/3.</ref>
+|{{SCP|Firemaking}}{{SCP|Cooking}}{{SCP|Smithing}}
+|-
+|{{Plink|Dwarf multicannon|pic=Cannonball}}
+|{{SCP|Ranged}}
+|-
+|{{Plink|Lockpick|txt=Lockpicks}} opening doors in [[Pyramid Plunder]]
+|{{SCP|Thieving}}
+|}
+{{Reflist|group=c}}
+
+===Diary rewards===
+{| class="wikitable"
+|+
+!Diary
+! Skill and activity affected
+!Tier 
+!Multiplier
+|-
+| rowspan="3" |[[Morytania Diary|Morytania]]
+|{{SCP|Slayer|link=yes}} experience from monsters killed in the [[Slayer Tower]]
+|All
+|1.025x, 1.05x, 1.075x, or 1.1x
+|-
+|{{SCP|Firemaking|link=yes}} experience from burning shade remains 
+|Elite
+| rowspan="2" |1.5x
+|-
+|{{SCP|Prayer|link=yes}} experience from burning [[shade remains]]
+| rowspan="2" |Hard
+|-
+|[[Lumbridge & Draynor Diary|Lumbridge]]
+|Experience gained from the [[Tears of Guthix (minigame)|Tears of Guthix minigame]]
+| rowspan="4" |1.1x 
+|-
+|[[Falador Diary|Falador]]
+|{{SCP|Farming|link=yes}} experience from [[Farming/Patch locations|Falador farming patches]]
+| rowspan="3" |Medium 
+|-
+|[[Kandarin Diary|Kandarin]]
+|{{SCP|Woodcutting|link=yes}} experience when from {{Plink|maple logs}} chopped in [[Seers' Village]]
+|-
+|[[Karamja Diary|Karamja]]
+|{{SCP|Agility|link=yes}} experience from redeeming tickets or obstacles in the [[Brimhaven Agility Arena]]<ref group="d">Only while wearing [[Karamja gloves 2]].</ref>
+|}
+{{Reflist|group=d}}
+[[Category:Mechanics]]

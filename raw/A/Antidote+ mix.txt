@@ -1,0 +1,63 @@
+{{External|rs=Antipoison+ mix}}
+{{Infobox Item
+|defver = 2
+|version1 = 1 dose
+|version2 = 2 dose
+|bucketname1 = (1)
+|bucketname2 = (2)
+|name1 = Antidote+ mix(1)
+|name2 = Antidote+ mix(2)
+|image1 = [[File:Antidote+ mix(1).png]]
+|image2 = [[File:Antidote+ mix(2).png]]
+|release = [[3 July]] [[2007]]
+|update = Barbarian Training
+|members = Yes
+|quest = No
+|tradeable = Yes
+|equipable = No
+|stackable = No
+|noteable = Yes
+|options = Drink, Empty, Drop
+|examine1 = One dose of fishy extra strength antidote potion.
+|examine2 = Two doses of fishy extra strength antidote potion.
+|value1 = 144
+|value2 = 216
+|weight1 = 0.045
+|weight2 = 0.075
+|exchange = Yes
+|id1 = 11503
+|id2 = 11501
+}}
+{{Synced switch
+|version1 = [[File:Antidote+ mix(1) detail.png|left|130px]]
+|version2 = [[File:Antidote+ mix(2) detail.png|left|130px|class=pageimage]]
+}}
+'''Antidote+ mix''' is a [[barbarian potion]] that cures [[poison]], provides poison immunity for 9 minutes, and heals 6 [[Hitpoints]]. It is made by adding [[caviar]] to an [[antidote+(2)]], requiring level 74 [[Herblore]] and giving 52 [[experience]]. This mix can only be created after completing the [[Herblore]] part of the [[Barbarian Training]] [[miniquest]] with [[Otto Godblessed]].
+
+Drinking a sip of the potion gives the message ''"You drink the lumpy potion"''. If the player drinks all doses or empties the potion, it will become a regular empty [[vial]].
+
+==Creation==
+{{Recipe
+|skill1 = Herblore
+|skill1lvl = 74
+|skill1boostable = Yes
+|skill1exp = 52
+|notes = {{SCP|Quest}} Learn [[Barbarian_Training#Barbarian_Herblore| Barbarian Herblore]]
+|members = Yes
+|ticks = 1
+|mat1 = Antidote+(2)
+|mat2 = Caviar
+|output1 = Antidote+ mix(2)
+}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 15 April 2016
+|update = Bank Placeholder Feedback Changes
+|change = Half full potions could now be turned into bank placeholders.
+}}
+{{Subject changes footer}}
+
+{{Potions}}
+[[Category:Items storable in the potion storage]]

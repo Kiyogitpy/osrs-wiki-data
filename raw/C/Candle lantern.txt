@@ -1,0 +1,151 @@
+{{External|rs}}
+{{Infobox Item
+|version1 = Unlit (white candle)
+|version2 = Lit (white candle)
+|version3 = Unlit (black candle)
+|version4 = Lit (black candle)
+|name = Candle lantern
+|image1 = [[File:Candle lantern (white).png]]
+|image2 = [[File:Candle lantern (lit white).png]]
+|image3 = [[File:Candle lantern (black).png]]
+|image4 = [[File:Candle lantern (lit black).png]]
+|release = [[14 March]] [[2005]]
+|update = Lumbridge Swamp Caves
+|members = Yes
+|quest = No
+|tradeable1 = Yes
+|tradeable2 = No
+|tradeable3 = Yes
+|tradeable4 = No
+|equipable = No
+|stackable = No
+|noteable1 = Yes
+|noteable2 = No
+|noteable3 = Yes
+|noteable4 = No
+|options1 = Drop
+|options2 = Extinguish, Drop
+|options3 = Drop
+|options4 = Extinguish, Drop
+|examine1 = A candle in a glass cage.
+|examine2 = A flickering candle in a glass cage.
+|examine3 = A candle in a glass cage.
+|examine4 = A flickering candle in a glass cage.
+|value = 15
+|weight = 0.907
+|respawn1 = 100
+|respawn2 = No
+|respawn3 = No
+|respawn4 = No
+|exchange1 = Yes
+|exchange2 = No
+|exchange3 = Yes
+|exchange4 = No
+|gemwname1 = Candle lantern (white)
+|gemwname2 = 
+|gemwname3 = Candle lantern (black)
+|gemwname4 = 
+|id1 = 4529
+|id2 = 4531
+|id3 = 4532
+|id4 = 4534
+}}
+{{Synced switch
+|version1 = [[File:Candle lantern (white) detail.png|left|100px]]
+|version2 = [[File:Candle lantern (lit white) detail.png|left|100px]]
+|version3 = [[File:Candle lantern (black) detail.png|left|100px]]
+|version4 = [[File:Candle lantern (lit black) detail.png|left|100px]]
+}}
+The '''candle lantern''' is a type of members-only [[Light sources|light source]] used in the [[Firemaking]] skill. To make a candle lantern, the player must first have an unlit [[candle]], an [[empty candle lantern]], and at least level 4 Firemaking. The player places the white candle in the lantern frame and lights it, using a tinderbox. No experience is received when lighting a candle lantern. They cannot be traded whilst lit.
+
+The empty candle lantern can be filled with a [[black candle]] to give a black candle lantern.
+
+==Firemaking info==
+{{Firemaking info
+|version1 = Unlit (white candle)
+|version2 = Unlit (black candle)
+|name = Candle lantern
+|level = 4
+|type = light
+}}
+
+==Creation==
+<tabber>
+White candle =
+{{Recipe
+|skill1 = Firemaking
+|skill1lvl = 1
+|skill1boostable = Yes
+|skill1exp = 0
+|members = Yes
+|ticks = 
+|mat1 = Empty candle lantern
+|mat2 = Candle
+|output1 = Candle lantern (white)
+}}
+|-|
+Black candle =
+{{Recipe
+|skill1 = Firemaking
+|skill1lvl = 1
+|skill1boostable = Yes
+|skill1exp = 0
+|members = Yes
+|ticks = 
+|mat1 = Empty candle lantern
+|mat2 = Black candle
+|mat2cost = No
+|output1 = Candle lantern (black)
+}}
+|-|
+Lit white candle =
+{{Recipe
+|skill1 = Firemaking
+|skill1lvl = 4
+|skill1boostable = Yes
+|skill1exp = 0
+|members = Yes
+|ticks = 
+|mat1 = Empty candle lantern
+|mat2 = Lit candle
+|mat2cost = No
+|mat2txt = Lit white candle
+|output1 = Candle lantern (lit white)
+|output1cost = No
+|output1pic = Candle lantern (lit white)
+}}
+|-|
+Lit black candle =
+{{Recipe
+|skill1 = Firemaking
+|skill1lvl = 4
+|skill1boostable = Yes
+|skill1exp = 0
+|members = Yes
+|ticks = 
+|mat1 = Empty candle lantern
+|mat2 = Lit black candle
+|mat2cost = No
+|output1 = Candle lantern (lit black)
+|output1cost = No
+|output1pic = Candle lantern (lit black)
+}}
+</tabber>
+
+==Item Spawns==
+===Unlit (white candle)===
+
+{{ItemSpawnTableHead}}
+{{ItemSpawnLine|name=Candle lantern|location=North-east of [[Twilight Temple]]|members=Yes|1700,3272|leagueRegion = Varlamore}} 
+{{ItemSpawnTableBottom}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 17 November 2021
+|update = Duel Arena Changes
+|change = Placing a lit candle into a candle lantern now requires level 4 Firemaking. Previously, players could circumvent the Firemaking requirement by using a lit candle on the candle lantern instead of an unlit candle.
+}}
+{{Subject changes footer}}
+
+{{Light sources}}

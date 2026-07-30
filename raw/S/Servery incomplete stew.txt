@@ -1,0 +1,67 @@
+{{Infobox Item
+|version1 = Potato
+|version2 = Meat
+|name = Servery incomplete stew
+|image = [[File:Servery incomplete stew.png]]
+|release = [[7 January]] [[2016]]
+|update = Zeah: Great Kourend
+|members = Yes
+|quest = No
+|tradeable = No
+|equipable = No
+|stackable = No
+|noteable = No
+|options = Drop
+|examine1 = I need to add some meat too.
+|examine2 = I need to add some potato too.
+|value = 1
+|weight1 = 1.000
+|weight2 = 1.200
+|id1 = 13415
+|id2 = 13416
+}}
+[[File:Servery incomplete stew detail.png|left|150x150px]]
+'''Servery incomplete stew''' is obtained by using either a [[servery cooked meat]] or [[servery potato]] on a [[bowl of water]]. It is used in creating [[servery stew]], which is served to [[Shayzien]] soldiers in the [[Hosidius]] [[mess]].
+
+==Creation==
+<tabber>
+Meat=
+{{Recipe
+|skill1 = Cooking
+|skill1lvl = 25
+|skill1boostable = Yes
+|skill1exp = 0
+|members = Yes
+|ticks = 1
+|ticksnote = Auto-creating is 1, then 2, then 3 ticks.
+|mat1 = Servery cooked meat
+|mat1cost = No
+|mat2 = Bowl of water
+|output1 = Servery incomplete stew#Meat
+|output1pic = Servery incomplete stew
+|output1cost = No
+}}
+|-|
+Potato=
+{{Recipe
+|skill1 = Cooking
+|skill1lvl = 25
+|skill1boostable = Yes
+|skill1exp = 0
+|members = Yes
+|ticks = 1
+|ticksnote = Auto-creating is 1, then 2, then 3 ticks.
+|mat1 = Servery potato
+|mat1cost = No
+|mat2 = Bowl of water
+|output1 = Servery incomplete stew#Potato
+|output1pic = Servery incomplete stew
+|output1cost = No
+}}
+</tabber>
+
+==Products==
+{{Uses material list|Servery incomplete stew#Meat|Servery incomplete stew#Potato}}
+
+{{Servery items}}
+{{Bowls}}[[Category:Servery]]

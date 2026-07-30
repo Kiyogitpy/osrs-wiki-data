@@ -1,0 +1,100 @@
+{{Infobox Item
+|name = Unsired
+|image = [[File:Unsired.png]]
+|release = [[1 October]] [[2015]]
+|update = The Abyssal Sire
+|members = Yes
+|quest = No
+|tradeable = No
+|bankable = No
+|equipable = No
+|stackable = No
+|noteable = No
+|options = Drop
+|examine = Doesn't seem to have survived the death of its Sire.
+|value = 140000
+|alchable = No
+|weight = 1.400
+|id = 13273
+|leagueRegion = General
+}}
+[[File:Unsired detail.png|left|200px]]
+An '''unsired''' is an untradeable item dropped by the [[Abyssal Sire]]. They are to be placed at the [[The Font of Consumption|Font of Consumption]], which consumes the unsired, but gives the player a reward in the process.
+
+It cannot be deposited in the bank - attempting to do so will result in the chatbox stating ''A magical force prevents you from banking this item!''
+
+==Rewards==
+When an Unsired is dropped, a roll is performed to determine what will be received when the Unsired is turned in.
+* If you have not obtained the Abyssal orphan, a roll out of 128 is performed, with 5 values rewarding the pet.
+* If you have obtained the Abyssal orphan, a roll out of 123 is performed, with 0 values rewarding the pet.
+
+If an Unsired is dropped and successfully rolls the Abyssal orphan, but an Abyssal orphan is obtained from another Unsired before redeeming it, the reward for the Unsired will be re-rolled when offered to the Font.
+
+===Bludgeon pieces===
+''The drop rate of any bludgeon piece is 62/128. While the player may not obtain any duplicate pieces until all three pieces have been obtained per bludgeon, duplicates are possible if the player receives a second unsired before offering the first.'' 
+{{DropsTableHead|leagueRegion=General}}
+{{DropsLineReward|name=Bludgeon claw|quantity=1|rarity=62/128|altrarity=62/123|raritynotes={{CiteTwitter|author=Mod Kieren|url=https://twitter.com/JagexKieren/status/665177260698288128|date=13 November 2015|archiveurl=https://reldo.runescape.wiki/i/104972|archivedate=25 May 2020|quote=Here are the Abyssal Sire drop rates in case you didn't catch them on @JagexRonan's stream. 62/128 is any piece :) [https://pbs.twimg.com/media/CTsvMW6XIAIlDbd.png]|name=sire}}{{CiteDiscord|author=Mod Ash|url=https://discord.com/channels/324132423636090880/431834766325841920/1386618558557192252|date=23 June 2025|quote=If you DO have the pet already, it rolls out of 123, with none of those values giving the pet.|image=Sire droprate.png|ctximage=Sire_droprate_context.png|ctxquote=If you already have the Abyssal Sire pet, in what way does this affect the droprate of unsireds and/or the chances of the items you can get from an unsired?|name=hasPet|archiveurl=https://reldo.runescape.wiki/i/27962712#chat-messages-431834766325841920-1386618558557192252|archivedate=2026-03-07}}}}
+{{DropsLineReward|name=Bludgeon spine|quantity=1|rarity=62/128|altrarity=62/123|raritynotes={{NamedRef|sire}}{{NamedRef|hasPet}}}}
+{{DropsLineReward|name=Bludgeon axon|quantity=1|rarity=62/128|altrarity=62/123|raritynotes={{NamedRef|sire}}{{NamedRef|hasPet}}}}
+{{DropsTableBottom}}
+
+===Weapons===
+{{DropsTableHead|leagueRegion=General}}
+{{DropsLineReward|name=Abyssal dagger|quantity=1|rarity=26/128|altrarity=26/123|raritynotes={{NamedRef|sire}}{{NamedRef|hasPet}}}}
+{{DropsLineReward|name=Abyssal whip|quantity=1|rarity=12/128|altrarity=12/123|raritynotes={{NamedRef|sire}}{{NamedRef|hasPet}}}}
+{{DropsTableBottom}}
+
+===Other===
+{{DropsTableHead|leagueRegion=General}}
+{{DropsLineReward|name=Jar of miasma|quantity=1|rarity=13/128|altrarity=13/123|raritynotes={{NamedRef|sire}}{{NamedRef|hasPet}}}}
+{{DropsLineReward|name=Abyssal head|quantity=1|rarity=10/128|altrarity=10/123|raritynotes={{NamedRef|sire}}{{NamedRef|hasPet}}}}
+{{DropsLineReward|name=Abyssal orphan|quantity=1|rarity=5/128|altrarity=Never|raritynotes={{refn|group=d|The pet is removed as a potential drop if one is already owned, unless it is currently reclaimable from [[Probita]].{{CiteTwitter|author=Mod Ash|url=https://x.com/JagexAsh/status/1258351161561821189|date=7 May 2020|archiveurl=https://reldo.runescape.wiki/i/27963029|archivedate=11 May 2020|quote=It re-rolls the unsired's contents, omitting the pet from the table.}}}}{{NamedRef|sire}}
+}}
+{{DropsTableBottom}}
+
+When combined with the drop rate of the unsired, the effective chances of each item are:
+{| class="wikitable align-center-1"
+!
+!Item
+!Chance per<br/>Abyssal Sire kill
+|-
+|{{plinkt|Bludgeon claw}}
+| rowspan="3" | 1/206; 1/198
+|-
+|{{plinkt|Bludgeon spine}}
+|-
+|{{plinkt|Bludgeon axon}}
+|-
+|{{plinkt|Abyssal dagger}}
+|1/492; 1/473
+|-
+|{{plinkt|Jar of miasma}}
+|1/984; 1/946
+|-
+|{{plinkt|Abyssal whip}}
+|1/1,066; 1/1025
+|-
+|{{plinkt|Abyssal head}}
+|1/1,280; 1/1230
+|-
+|{{plinkt|Abyssal orphan}}
+|1/2,560; N/A
+|}
+
+Note that if a player has a bludgeon piece, duplicate pieces will be rerolled. For example, if the player obtains a [[bludgeon axon]] and the next unsired rolls into the bludgeon table, only a [[bludgeon spine]] or [[bludgeon claw|claw]] can be rolled. However, if the player places two unsired at the same time, it is possible to obtain duplicate pieces. The [[drop trick]] can also be used to obtain duplicate pieces.
+
+When the rarities and prices of each possible tradeable reward is taken into account, the expected value of an Unsired is {{Coins|floor((26/128)*{{GEP|Abyssal dagger}}+(12/128)*{{GEP|Abyssal whip}}+(13/128)*{{GEP|Jar of miasma}}+(62/128/3)*{{GEP|Abyssal bludgeon}})}}, or {{Coins|floor((26/123)*{{GEP|Abyssal dagger}}+(12/123)*{{GEP|Abyssal whip}}+(13/123)*{{GEP|Jar of miasma}}+(62/123/3)*{{GEP|Abyssal bludgeon}})}} if the player already owns the [[Abyssal orphan]].
+[[File:Unsired.gif|frame|A player places the unsired at the Font of Consumption, found behind The Overseer.]]
+
+==Item sources==
+{{Drop sources|Unsired}}
+
+==Trivia==
+*While untradeable and having a [[high alchemy]] value of 84,000 coins (in spite of its standard value of 144,000 coins), when obtained, the clan broadcast gives it a value of 200,000 coins.
+
+==References==
+{{Reflist}}
+
+{{Abyssal Sire}}
+
+[[Category:Collection log items]]

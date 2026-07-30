@@ -1,0 +1,107 @@
+{{Infobox Item
+|version1 = Closed
+|version2 = Open
+|name1 = Gold coffin
+|name2 = Open gold coffin
+|image1 = [[File:Gold coffin.png]]
+|image2 = [[File:Open gold coffin.png]]
+|release = [[27 January]] [[2021]]
+|update = Shades of Mort'ton Rework
+|members = Yes
+|quest = No
+|tradeable = No
+|stacksinbank = No
+|equipable = Yes
+|stackable = No
+|noteable = 
+|options = Fill, Wear, Configure, Empty, Destroy
+|wornoptions1 = Fill, Configure, Open, Empty
+|wornoptions2 = Fill, Configure, Close, Empty
+|destroy = You will lose the lock and any shade remains currently stored.
+|examine = Can store up to 28 shade remains.
+|value = 1
+|alchable = No
+|weight = 1.000
+|id1 = 25467
+|id2 = 25473
+}}
+{{Synced switch
+|version1 = [[File:Gold coffin detail.png|left|140px]]
+|version2 = [[File:Open gold coffin detail.png|left|140px]]
+}}
+The '''gold coffin''' is an item that can store up to 28 [[shade remains]] of any different type. It is obtained by bringing [[gold locks]] and a [[broken coffin]] to [[Dampe]] by the entrance to the [[Shade Catacombs]]. Shade remains cannot be burnt directly from the coffin and must be removed prior to constructing the pyre.
+
+The coffin has several right-click options available:
+* '''Fill''' - Stores all shade remains in the player's inventory into the coffin, providing there is space inside.
+* '''Configure''' - Gives three options for the player:
+** '''Check Shade Count''' - Informs the player of how many shade remains are inside the coffin.
+** '''Open/Close Coffin''' - Opens the coffin, which will have shade remains that the player picks up be automatically placed inside the coffin, providing there is space for it. Closing the coffin will instead have shade remains placed into the inventory when picked up.
+** '''Remove lock''' - Prompts the player if they really want to remove the lock, and warns that any shade remains stored will be lost.
+* '''Empty''' - Empties remains from the coffin into the player's inventory, with highest-tier remains being withdrawn first.
+
+==Combat stats==
+{{Infobox Bonuses
+|version1 = Closed
+|version2 = Open
+|astab = 0
+|aslash = 0
+|acrush = 0
+|amagic = 0
+|arange = 0
+|dstab = 0
+|dslash = 0
+|dcrush = 0
+|dmagic = 0
+|drange = 0
+|str = 0
+|rstr = 0
+|mdmg = 0
+|prayer = 0
+|slot = cape
+|image = [[File:Gold coffin equipped.png|200px]]
+|altimage = [[File:Gold coffin equipped female.png|200px]]
+}}
+
+==Creation==
+{{Recipe
+|facilities = Dampe
+|members = yes
+|mat1 = Broken coffin
+|mat1cost = no
+|mat2 = Gold locks
+|output1 = Gold coffin
+|output1cost = no
+}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 28 January 2026
+|update = Deadman: Annihilation Drops This Friday!
+|change = Shades of Mort'ton coffins now have a right-click "Empty" option while in the banking interface.
+}}
+{{Subject changes
+|date = 17 December 2025
+|update = More Sailing and Interface Changes
+|change =
+* You can now withdraw shade remains into your inventory from the right-click menu, without needing to open the 'Configure' dialogue.
+* When withdrawing shade remains from the coffin, it will now withdraw as many as possible into the inventory.
+* If you have multiple types of shade remains in your coffin, the highest-tier remains will now be withdrawn first.
+* The option to open and close the coffin is now available in the Configure menu as well.
+}}
+{{Subject changes 
+|date = 7 April 2021 
+|update = Collection Log Improvements and The Last of Poll 74 
+|change = The Shades of Mort'ton coffins have been adjusted to prevent graphical issues with shields. 
+}}
+{{Subject changes
+|date = 24 February 2021
+|update = Getting Ready For Steam and Poll 74 Changes
+|change = 
+*The "Remove lock" option was replaced by "Open" and "Close" options.
+*An "Open" and "Close" option while equipped was added.
+}}
+{{Subject changes footer}}
+
+{{Shades of Mort'ton (minigame)}}
+{{Storage Items}}

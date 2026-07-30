@@ -1,0 +1,156 @@
+{{External|rs=Traveller's necklace}}
+{{Infobox Item
+|defver = 5
+|version1 = (1)
+|version2 = (2)
+|version3 = (3)
+|version4 = (4)
+|version5 = (5)
+|name1 = Necklace of passage(1)
+|name2 = Necklace of passage(2)
+|name3 = Necklace of passage(3)
+|name4 = Necklace of passage(4)
+|name5 = Necklace of passage(5)
+|image = [[File:Necklace of passage.png]]
+|release = [[2 February]] [[2017]]
+|update = Silver Jewellery, Tournament World & QoL!
+|members = Yes
+|quest = No
+|tradeable = Yes
+|equipable = Yes
+|stackable = No
+|noteable = Yes
+|options = Wear, Rub, Drop
+|wornoptions = Wizards' Tower, The Outpost, Eagles' Eyrie
+|examine = This necklace can really take you places.
+|value = 1275
+|weight = 0.010
+|exchange1 = No
+|exchange2 = No
+|exchange3 = No
+|exchange4 = No
+|exchange5 = Yes
+|id1 = 21155
+|id2 = 21153
+|id3 = 21151
+|id4 = 21149
+|id5 = 21146
+}}
+[[File:Necklace of passage detail.png|left|140px]]
+The '''necklace of passage''' is a [[jade necklace]] enchanted via the [[Lvl-2 Enchant]] spell requiring a [[Magic]] level of 27. Right-clicking the necklace in your inventory and selecting "rub", or right-clicking it while equipped will allow the player to teleport to one of three possible locations. Using the necklace to teleport will consume a charge. After all five charges are used, the necklace will disintegrate into dust.
+
+When teleporting using the necklace, the message {{Mes|You rub the necklace...}} will be displayed, followed by a message with the number of charges remaining, ex. {{Mes|Your necklace of passage has three uses left.|colour=Purple}} If using the last charge on the necklace, the message {{Mes|Your necklace of passage crumbles away.|colour=Purple}} will be displayed instead.
+
+Equipping the necklace yields no [[Equipment Stats|stat bonuses]] so wearing it is purely cosmetic or to conserve inventory space. 
+
+The necklace of passage is one of the few pieces of teleportation jewellery excluded from [[jewellery box]]es, so players must retain a necklace if they wish to utilise its features. 
+
+==Combat stats==
+{{Infobox Bonuses
+|version1 = (1)
+|version2 = (2)
+|version3 = (3)
+|version4 = (4)
+|version5 = (5)
+|astab = 0
+|aslash = 0
+|acrush = 0
+|amagic = 0
+|arange = 0
+|dstab = 0
+|dslash = 0
+|dcrush = 0
+|dmagic = 0
+|drange = 0
+|str = 0
+|rstr = 0
+|mdmg = 0
+|prayer = 0
+|slot = neck
+|image = [[File:Necklace of passage equipped male.png|120px]]
+|altimage = [[File:Necklace of passage equipped female.png|120px]]
+}}
+
+==Creation==
+{{Recipe
+|skill1 = Magic
+|skill1lvl = 27
+|skill1boostable = Yes
+|skill1exp = 37
+|members = Yes
+|ticks = 1
+|ticksnote = Manual casting is 3 ticks, auto-casting is 7 ticks
+|mat1 = Jade necklace
+|mat2 = Cosmic rune
+|mat3 = Air rune
+|mat3quantity = 3
+|output1 = Necklace of passage(5)
+|output1pic = Necklace of passage
+}}
+
+==Teleportation options==
+Rubbing the necklace will let you teleport to the following locations:
+{{TeleportLocationTableHead}}
+{{TeleportLocationLine|name=[[Wizards' Tower]]|x=3114|y=3179|r=2}}
+{{TeleportLocationLine|name=[[The Outpost]]|x=2430|y=3349}}
+{{TeleportLocationLine|name=[[Eagles' Eyrie]]|x=3405|y=3158}}
+{{TableBottom}}
+
+===Convenience and practicality===
+*The Wizards' Tower is close to a [[fairy ring]] and useful for players completing quests such as [[Imp Catcher]] and [[Rune Mysteries]]. It is also close to the [[Guardians of the Rift]] minigame, which is located in the basement of the Wizards' Tower through a portal in [[Archmage Sedridor|Sedridor]]'s room.
+**The Guardians of the Rift minigame may reward you with an [[Amulet of the eye]], which has infinite teleports to the lobby area of the minigame. The necklace of passage may teleport the player to different parts of the bridge further away from the Tower, but it is still typically closer to the fairy ring than the Amulet of the eye and requires fewer clicks to reach.
+*The [[Outpost]] is inhabited by [[Jorral]], who features in [[The Slug Menace]] and [[Making History]]. He also gives the player the [[strange device]], which is used for the [[Treasure Trails/Guide/Hot Cold|Hot & Cold]] challenge of [[master clues]]. The Outpost is also very far from any other teleports and is in close proximity to [[West Ardougne]], [[Tree Gnome Stronghold]], and [[Arandar]].
+*Eagle's Eyrie provides fast access to the [[eagle transport system]], which can transport players to [[Hunter]] training areas in [[Rellekka Hunter area|Rellekka]], [[Piscatoris Hunter area|Piscatoris]], [[Uzer Hunter area|Uzer]], and the [[Feldip Hunter area|Feldip Hills]]. There is a rope spawn inside the cave for use with the eagles.
+
+===Price per teleport===
+Because the high alchemy value is the same regardless of the number of charges, some of the cost of usage can be reclaimed by alching when one charge remains.
+
+{| class="wikitable align-center-1"
+! colspan="2" |Item
+!Necklace Cost
+!Cost Per Teleport
+!Cost if Alching<ref group="n">Assuming a [[staff of fire]] or variant is used.</ref>
+|-
+|{{plinkp|Necklace of passage}}||Necklace of passage(5)
+|{{Coins|{{GEP|Necklace of passage(5)}}}}
+|{{Coins|(- {{GEP|Necklace of passage(5)}}) / 5 round 0}}
+|{{Coins|(765 - ({{GEP|Necklace of passage(5)}} + {{GEP|Nature rune}})) / 4 round 0}}
+|}
+<references group="n" />
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 31 August 2017
+|update = Fossil Island Kudos Display, the Champion's Cape, and much more.
+|change = Partially charged versions of the item could now be turned into bank placeholders.
+}}
+{{Subject changes 
+|date = 16 February 2017
+|update = Party Pete's Birthday Bash
+|change = The item's inventory sprite was rotated, so that unenchanted silver jewellery now has non-standard angles instead.
+}}
+{{Subject changes
+|date = 9 February 2017
+|update = Colourful Golems & Graphical Improvements
+|change = The "Rub" and "Use" options were switched so Use is now first.
+}}
+{{Subject changes footer}}
+
+===Gallery (historical)===
+{|style="text-align: center" cellpadding="15"
+|[[File:Necklace of passage (v1) detail.png|center|300x150px]]
+|[[File:Necklace of passage detail.png|center|300x150px]]
+|-
+|[[File:Necklace of passage v1.png|center]]
+|[[File:Necklace of passage.png|center]]
+|-
+|2 February 2017 –<br/>16 February 2017
+|16 February 2017 –<br/>present
+|}
+
+{{Necklace}}
+{{Jade}}
+{{Teleportation items}}
+
+[[Category:Items with charges]]

@@ -1,0 +1,203 @@
+{{external|rs=Weapon/Ranged weapons|rsc=Ranged#Weapons|dw}}
+'''Ranged''' is an [[attack type]] that is used primarily by weapons like [[bow]]s, [[Crossbow (weapon)|crossbow]]s, and [[thrown weapon]]s. In contrast to most [[melee]] weapons, ranged weapons can be used to deal damage to non-adjacent opponents up to a maximum range of 10 squares, depending on the weapon type. Ranged weapons are associated with the [[Ranged]] combat skill and, similar to melee weapons, have three distinct types of damage: [[Standard Ranged weapons|standard]], [[Heavy Ranged weapons|heavy]], and [[Light Ranged weapons|light]]. Some monsters are weaker to certain damage types than others. For example, most dragons are weaker to heavy ranged damage than other types. The type of damage a weapon inflicts usually depends on its ammunition.
+
+==Weapons==
+
+===Standard===
+The following weapon types inflict [[Standard Ranged weapons|standard ranged]] damage.
+
+====Bows====
+{{CombatStyles|Bow}}
+{{CombatStylesDisplay|Bow}}
+
+====Salamanders====
+Salamanders can attack with all three combat styles. Their ranged attack is of the standard ranged damage type.{{CombatStyles|Salamander}}
+{{CombatStylesDisplay|Salamander}}
+
+===Heavy===
+The following weapon types inflict [[Heavy Ranged weapons|heavy ranged]] damage.
+
+====Chinchompas====
+{{CombatStyles|Chinchompas}}
+{{CombatStylesDisplay|Chinchompas}}
+
+====Crossbows====
+{{CombatStyles|Crossbow}}
+{{CombatStylesDisplay|Crossbow}}
+
+===Light===
+The following weapon types inflict [[Light Ranged weapons|light ranged]] damage.
+
+====Thrown weapons====
+{{CombatStyles|Thrown}}
+{{CombatStylesDisplay|Thrown}}
+
+==Best Ranged attack bonus==
+
+{| class="mw-collapsible wikitable align-center-2" style="width: 100%;"<!--
+-->{{#vardefine:int|0}}{{#vardefine:1hweap|0}}{{#vardefine:2hweap|0}}{{#vardefine:shield|0}}{{#vardefine:ammo|0}}{{#vardefine:1htotal|0}}{{#vardefine:2htotal|0}}
+|-
+! width=0% |Slot
+! width=0% |Image
+! width=10% |Item
+! width=0% |Ranged<br/>bonus
+! width=100% |Notes
+|-
+|{{plinkp|Worn Equipment#Head slot|pic=Head slot}}
+|{{plinkt|Masori mask}}
+| {{+=|int|+12|echo=2}}
+|Requires {{SCP|Ranged|80}} and {{SCP|Defence|30}} to wear. Also gives +2 [[Ranged Strength]].
+The [[Masori mask (f)|fortified variant]] requires {{SCP|Ranged|80}} and {{SCP|Defence|80}} to wear, but has increased defence bonuses.
+|-
+|{{plinkp|Worn Equipment#Neck slot|pic=Neck slot}}
+|{{plinkt|Necklace of rupture}}
+| {{+=|int|+20|echo=2}}
+|Also gives +8 Ranged Strength. Requires {{SCP|Hitpoints|90}} to wear.
+|-
+|{{plinkp|Worn Equipment#Body slot|pic=Body slot}}
+|{{plinkt|Masori body}}
+| {{+=|int|+43|echo=2}}
+|Requires {{SCP|Ranged|80}} and {{SCP|Defence|30}} to wear. Also gives +4 Ranged Strength.
+The [[Masori body (f)|fortified variant]] requires {{SCP|Ranged|80}} and {{SCP|Defence|80}} to wear, but has increased defence bonuses.
+|-
+|{{plinkp|Worn Equipment#Legs slot|pic=Legs slot}}
+|{{plinkt|Masori chaps}}
+| {{+=|int|+27|echo=2}}
+|Requires {{SCP|Ranged|80}} and {{SCP|Defence|30}} to wear. Also gives +2 Ranged Strength.
+The [[Masori chaps (f)|fortified variant]] requires {{SCP|Ranged|80}} and {{SCP|Defence|80}} to wear, but has increased defence bonuses.
+|-
+|{{plinkp|Worn Equipment#Boots slot|pic=Boots slot}}
+|{{plinkt|Avernic treads}}
+| {{+=|int|+15|echo=2}}
+|Requires {{SCP|Strength|80}}, {{SCP|Defence|80}}, {{SCP|ranged|80}}, and {{SCP|magic|80}} to equip. Also gives +2 Ranged Strength.
+Variants with ranged upgrade have an increased +1 Ranged Strength.
+|-
+|{{plinkp|Worn Equipment#Cape slot|pic=Cape slot}}
+| {{plinkt|Dizana's quiver}}
+| {{+=|int|+18|echo=2}}
+|Requires {{SCP|Ranged|75}} to wear. Also gives +3 Ranged Strength.
+Has a passive effect when charged that gives an '''invisible''' +1 Ranged Strength and +10 Ranged accuracy bonus to fired arrows and bolts.
+|-
+|{{plinkp|Worn Equipment#Shield slot|pic=Shield slot}}
+|{{plinkt|Twisted buckler}}
+| {{#vardefineecho:shield|+18}}
+|Requires {{SCP|Ranged|75}} and {{SCP|Defence|75}} to wield. Also gives +10 Ranged Strength.
+|-
+|{{plinkp|Worn Equipment#Hands slot|pic=Hands slot}}
+|{{plinkt|Zaryte vambraces}}
+| {{+=|int|+18|echo=2}}
+|Requires {{SCP|Ranged|80}} and {{SCP|Defence|45}} to wear. Also gives +2 Ranged Strength.
+|-
+|{{plinkp|Worn Equipment#Ring slot|pic=Ring slot}}
+|{{plinkt|Venator ring}}
+| {{+=|int|+10|echo=2}}
+|Requires partial completion of [[Desert Treasure II - The Fallen Empire]] to wear. Also gives +2 Ranged Strength.
+|-
+|{{plinkp|Worn Equipment#Weapon slot|pic=Weapon slot}}
+|{{plinkt|Zaryte crossbow}}
+| {{#vardefineecho:1hweap|+110}}
+|Requires {{SCP|Ranged|80}} to wield. Unlike other crossbows, the [[Zaryte crossbow]] grants defensive bonuses.
+Has a passive effect that strengthens the effects of enchanted bolts by 10%.
+|-
+|{{plinkp|Worn Equipment#Two-handed items|pic=2h slot}}
+|{{plinkt|Scorching bow}}
+| {{#vardefineecho:2hweap|+124}}
+|Requires completion of [[While Guthix Sleeps]] alongside {{SCP|Ranged|77}} to wield.
+|-
+|{{plinkp|Worn Equipment#Ammo slot|pic=Ammo slot}}
+|{{plinkt|Seeking arrow|txt=Any seeking arrow|pic=Seeking dragon arrow}}
+| {{#vardefineecho:ammo|+20}}
+|Also provides a minimum hit of 3.
+|-
+! colspan="3" |TOTAL<!--
+-->{{+=|1htotal|{{#var:int}}+{{#var:1hweap}}+{{#var:shield}}}}{{+=|2htotal|{{#var:int}}+{{#var:2hweap}}+{{#var:ammo|0}}}}
+| style="text-align:left;" | '''+{{max|{{#var:1htotal}}|{{#var:2htotal}}}}'''
+| style="text-align:left;" | +{{min|{{#var:1htotal}}|{{#var:2htotal}}}} if using a [[Zaryte crossbow]] and a [[twisted buckler]].
+|}
+
+==Best Ranged defence bonus==
+
+{| class="mw-collapsible wikitable align-center-2" style="width: 100%;"<!--
+-->{{#vardefine:int|0}}{{#vardefine:1hweap|0}}{{#vardefine:2hweap|0}}{{#vardefine:shield|0}}{{#vardefine:1htotal|0}}{{#vardefine:2htotal|0}}
+|-
+! width=0% |Slot
+! width=0% |Image
+! width=10% |Item
+! width=0% |Ranged<br/>bonus
+! width=100% |Notes
+|-
+|{{plinkp|Worn Equipment#Head slot|pic=Head slot}}
+|{{plinkt|Justiciar faceguard}}
+| {{+=|int|+67|echo=2}}
+|Requires {{SCP|Defence|75}} to be worn.
+|-
+|{{plinkp|Worn Equipment#Neck slot|pic=Neck slot}}
+|{{plinkt|Amulet of fury}}
+| {{+=|int|+15|echo=2}}
+|
+|-
+|{{plinkp|Worn Equipment#Body slot|pic=Body slot}}
+|{{plinkt|Justiciar chestguard}}
+| {{+=|int|+142|echo=2}}
+|Requires {{SCP|Defence|75}} to be worn.
+|-
+|{{plinkp|Worn Equipment#Legs slot|pic=Legs slot}}
+|{{plinkt|Justiciar legguards}}
+| {{+=|int|+102|echo=2}}
+|Requires {{SCP|Defence|75}} to be worn.
+|-
+|{{plinkp|Worn Equipment#Boots slot|pic=Boots slot}}
+|{{plinkt|Guardian boots}}
+| {{+=|int|+24|echo=2}}
+|Requires {{SCP|Defence|75}} to wear.
+|-
+|{{plinkp|Worn Equipment#Cape slot|pic=Cape slot}}
+|{{plinkt|Infernal cape}}
+| {{+=|int|+12|echo=2}}
+|Requires completion of the [[Inferno]].
+|-
+|{{plinkp|Worn Equipment#Shield slot|pic=Shield slot}}
+|{{plinkt|Crystal shield}}
+| {{#vardefineecho:shield|+80}}
+|Requires {{SCP|Defence|70}}, {{SCP|Agility|50}}, and completion of [[Roving Elves]] to wield.
+|-
+|{{plinkp|Worn Equipment#Hands slot|pic=Hands slot}}
+|{{plinkt|Barrows gloves}}
+| {{+=|int|+12|echo=2}}
+|Requires the completion of [[Recipe for Disaster]], along with a minimum of 175 [[Quest points]].
+|-
+|{{plinkp|Worn Equipment#Ring slot|pic=Ring slot}}
+|{{plinkt|Ring of suffering (i)}}
+| {{+=|int|+20|echo=2}}
+|The [[Ring of suffering]] initially gives +10 [[Defence bonus]]. However, players can imbue their ring via [[Soul Wars]] or the [[Nightmare Zone]] to double the ring's bonuses to +20. Requires {{SCP|Hitpoints|75}} to wear.
+|-
+|{{plinkp|Worn Equipment#Weapon slot|pic=Weapon slot}}
+|{{plinkt|Zaryte crossbow}}
+| {{#vardefineecho:1hweap|+16}}
+|Requires {{SCP|Ranged|80}} to wield. Unlike other crossbows, the Zaryte crossbow grants defensive bonuses. 
+|-
+|{{plinkp|Worn Equipment#Two-handed items|pic=2h slot}}
+|{{plinkt|Dinh's bulwark}}
+| {{#vardefineecho:2hweap|+148}}
+| Requires {{SCP|Attack|75}} and {{SCP|Defence}} to wield.
+|-
+! colspan="3" |TOTAL<!--
+-->{{+=|1htotal|{{#var:int}}+{{#var:1hweap}}+{{#var:shield}}}}{{+=|2htotal|{{#var:int}}+{{#var:2hweap}}}}
+| style="text-align:left;" | '''+{{max|{{#var:1htotal}}|{{#var:2htotal}}}}'''
+| style="text-align:left;" | +{{min|{{#var:1htotal}}|{{#var:2htotal}}}} if using a [[Zaryte crossbow]] and a [[crystal shield]].
+|}
+
+==See also==
+
+* [[Standard Ranged weapons]]
+* [[Light Ranged weapons]]
+* [[Heavy Ranged weapons]]
+
+*[[Stab weapons]]
+*[[Slash weapons]]
+*[[Crush weapons]]
+*[[Magic weapons]]
+
+{{Weapon}}
+{{Ranged weapons}}
+[[Category:Weapon types]]

@@ -1,0 +1,78 @@
+{{External|rs}}
+{{Infobox Scenery
+|name = Food Stall
+|image = [[File:Food Stall.png|250px]]
+|release = [[6 December]] [[2004]]
+|update = Monkey Madness
+|members = Yes
+|quest = [[Monkey Madness I]]
+|location = [[Ape Atoll]]
+|options = Steal from
+|examine = This table has ripe bananas on show.
+|map = {{Map|x=2768|y=2789|mtype=pin|group=pinex}}
+|id = 4875
+|leagueRegion = kandarin
+}}
+
+The '''Food Stall''' is a unique thievable [[stall]] located on [[Ape Atoll]], owned by [[Solihib]] as part of the [[Solihib's Food Stall]], a [[food shop]]. A minimum level of 5 [[Thieving]] is required to steal from this stall, and the player must be in human form. A successful attempt will reward 16 Thieving [[experience]] and one [[banana]].
+
+The nearby [[monkey archers]] will attack players unless [[Monkey Madness II]] has been completed, though they can be avoided by standing on the east side of the stall. If attempting to steal when in [[Greegree|monkey form]], players will get the message {{Mes|You wouldn’t like to blow your cover by getting caught stealing.}}
+
+Unlike most thievable stalls, the player has a chance to fail when stealing from this stall, receiving the [[game message]] {{Mes|You attempt to steal from the stall but you miss your chance...}}, though it can be tried again immediately. It is possible to steal while in line of sight of the shop owner, and after stealing they will still trade with the player instead of calling for guards.
+
+Upon stealing from the stall, it reverts to a [[Bamboo Desk|bamboo desk]] until it restocks.
+
+==Thieving==
+===Thieving chance===
+{{DropLogProject|kills=2924|type=stalls|success=yes}}
+
+{{Skilling success chart|label=Food Stall thieving chance|showbefore=no
+|label1=Food Stall|low1=200|high1=480|req1=5|color1=yellow|image1=Banana.png
+}}
+
+===Thieving info===
+{{Thieving info
+|name = Food Stall
+|level = 5
+|xp = 16
+|type = Stall
+|time = 3.6 seconds
+}}
+
+{{DropLogProject|kills=2924|type=stalls}}
+
+{{DropsTableHead}}
+{{DropsLineSkill|name=Banana|quantity=1|rarity=Always|skill=Thieving}}
+{{DropsTableBottom}}
+===Tertiary===
+{{DropsTableHead}}
+{{DropsLineSkill
+|name=Rocky
+|quantity=1
+|skill=thieving
+|rarity=1/47,593
+|altrarity=1/45,243
+|altraritydash=yes
+|raritynotes=
+{{CiteTwitter
+|author=Mod Kieren
+|url=https://twitter.com/JagexKieren/status/780410304731709440
+|date=26 September 2016
+|archiveurl=https://reldo.runescape.wiki/i/104505
+|archivedate=26 May 2020
+|quote=Okay... first one! Thieving pet rates! Others soon :). Retweet! [https://pbs.twimg.com/media/CtSTBe9XEAABH3h.jpg]
+}}{{Refn|group=d| The drop rate increases with Thieving level; see [[Rocky#Drop_rates|Rocky]] page for more details.}}
+}}
+{{DropsTableBottom}}
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 8 May 2024
+|update = Project Rebalance: Skilling & Poll 81 MTA Changes
+|change = The respawn timer for the stall has been reduced to 3.6 seconds.
+}}
+{{Subject changes footer}}
+==References==
+{{Reflist}}
+{{Ape Atoll}}
+{{Stalls}}

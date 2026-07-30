@@ -1,0 +1,123 @@
+{{Infobox Item
+|version1 = Uncharged
+|version2 = Charged
+|name1 = Celestial signet (uncharged)
+|name2 = Celestial signet
+|image1 = [[File:Celestial signet (uncharged).png]]
+|image2 = [[File:Celestial signet.png]]
+|release = [[17 March]] [[2021]]
+|update = Shooting Stars
+|members = Yes
+|quest = No
+|tradeable = No
+|equipable = Yes
+|stackable = No
+|noteable = No
+|options1 = Wear, Charge, Drop
+|options2 = Wear, Check, Charge, Uncharge
+|wornoptions1 = None
+|wornoptions2 = Check
+|examine = A ring forged in the heart of a shooting star. It provides some useful mining boosts.
+|value = 2000
+|alchable = No
+|weight = 0.006
+|id1 = 25543
+|id2 = 25545
+|leagueRegion = Tirannwn&Asgarnia
+}}
+{{Synced switch
+|version1 = [[File:Celestial signet (uncharged) detail.png|left|170px]]
+|version2 = [[File:Celestial signet detail.png|left|170px]]
+}}
+The '''celestial signet''' is a [[mining enhancer]] that possesses the effects of the [[celestial ring]] and the [[elven signet]]. Players can create one via a [[singing bowl]] by combining a celestial ring, elven signet, 100 [[crystal shard]]s, and 1,000 [[stardust]]. Doing so requires level 70 [[Smithing]] and [[Crafting]] to [[crystal singing|sing]] the crystal (the levels can be [[Temporary skill boost|boosted]]), and grants 5,000 experience in both skills. If the player does not meet the Smithing and Crafting requirements, they can have [[Conwenna]] or [[Reese]] sing the crystal for them for an extra 50 crystal shards, for a total of 150. 
+
+Players can configure the charges while the signet is in their bank by right-clicking on Configure-Charges, as long as players have the required materials.
+
+Players can charge the ring with stardust, with each one added giving one charge (up to a maximum of 10,000).  Crystal shards cannot be used. Uncharging the signet will return all charges that were remaining in the ring.
+
+==Combat stats==
+{{Infobox Bonuses
+|version1 = Uncharged
+|version2 = Charged
+|astab = 0
+|aslash = 0
+|acrush = 0
+|amagic = 0
+|arange = 0
+|dstab = 0
+|dslash = 0
+|dcrush = 0
+|dmagic = 0
+|drange = 0
+|str = 0
+|rstr = 0
+|mdmg = 0
+|prayer = 0
+|slot = ring
+}}
+
+==Passive effect==
+The celestial signet offers the effects of the celestial ring and the elven signet in one item. The celestial ring gives players an invisible +4 boost to Mining regardless of charges; this stacks with both visible and invisible boosts, though visible boosts are capped to level 99. However, this bonus does not allow the player to receive ores higher than their level range. When charged, the ring has 1/10 chance of giving an extra ore when mining rocks up to [[Adamantite rocks|adamantite]], with [[Mining enhancers#Exceptions|some exceptions]], granting experience for both ores mined. If the player has only one inventory slot remaining and the ring's passive effect activates, the player will lose out on both the extra ore '''and''' the extra experience.{{CiteTwitter|author=Mod Ash|url=https://twitter.com/JagexAsh/status/1522252813958533127|date=5 May 2022|archiveurl=https://reldo.runescape.wiki/i/107396|archivedate=5 May 2022|quote=It would proc, fail to generate a second ore because you lack space, and NOT give the XP.}} Every time ore is mined from a suitable rock, a charge will be lost from the ring whether or not a second ore is mined. This effect stacks with other [[mining enhancers]].
+
+The effect gained from the elven signet offers a 10% chance to not use a charge when using [[crystal equipment]], excluding the [[Blade of saeldor|blade of Saeldor]] and the [[Bow of faerdhinen|bow of Faerdhinen]]. Since a charge can be saved more than once, one charge has the effective value of <math display="inline">10/9\;(1.11...)</math> charges when the ring is used, resulting in an additional 1/9th of the total.<!-- formula: S(x) = x \sum_{n=0}^{\infty} 10^{-n}--> Effectively, this also means that a user will not "break even" with the normal elven signet until ~900 shards are used with the celestial signet (which requires 100 to make).
+
+==Creation==
+{{#vardefine:stardustvalue|{{#ifexpr:{{#vardefineecho:stardustavggembag|({{GEP|Uncut sapphire|19.96}} + {{GEP|Uncut emerald|13.85}} + {{GEP|Uncut ruby|4.73}} + {{GEP|Uncut diamond|1.24}} + {{GEP|Uncut dragonstone|0.22}}) / 300}} > {{#vardefineecho:stardustclaypack|({{GEP|Soft clay|100}})/150}} | {{#var:stardustavggembag}} | {{#var:stardustclaypack}}}}}}
+{{#vardefine:crystalshardvalue|{{#ifexpr:{{#vardefineecho:seedvalue|{{GEP|Enhanced crystal teleport seed}} / 150}} > {{#vardefineecho:divinesupercombatvalue|({{GEP|Divine super combat potion(4)}} - {{GEP|Super combat potion(4)}}) / 0.4}} | {{#var:seedvalue}} | {{#var:divinesupercombatvalue}}}}}}
+{{Recipe
+|skill1 = Smithing
+|skill1lvl = 70
+|skill1boostable = Yes
+|skill1exp = 5,000
+|skill2 = Crafting
+|skill2lvl = 70
+|skill2boostable = Yes
+|skill2exp = 5,000
+|members = Yes
+|ticks = 3
+|ticksnote = Takes 3 ticks to create an entire inventory
+|facilities = Singing bowl
+|mat1 = Celestial ring
+|mat1cost = {{#var:stardustvalue}} * 2000
+|mat1itemnote = Value based on the value of the 2000 [[stardust]] used to purchase the celestial ring from [[Dusuri's Star Shop]]
+|mat2 = Elven signet
+|mat3 = Stardust
+|mat3quantity = 1000
+|mat3cost = {{#var:stardustvalue}}
+|mat3itemnote = Value based on the potential profit of using the stardust to purchase {{#ifexpr:{{#var:stardustavggembag}} > {{#var:stardustclaypack}} | [[Bag full of gems#Stardust|bags full of gems]] | [[Soft clay pack#Stardust|soft clay packs]]}} from [[Dusuri's Star Shop]]
+|mat4 = Crystal shard
+|mat4quantity = 100
+|mat4cost = {{#var:crystalshardvalue}}
+|mat4itemnote = Value based on {{#ifexpr:{{#var:seedvalue}} > {{#var:divinesupercombatvalue}} | the cost of obtaining by exchanging [[enhanced crystal teleport seed]]s with [[Amrod]] | the potential profit of using the crystal shards to create [[divine super combat potion]]s}}
+|output1 = Celestial signet
+|output1cost = No
+}}
+
+==Used in recommended equipment==
+{{Used in recommended equipment|Celestial signet}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 12 March 2025
+|update = Permanent Deadman: World 345 Improvements
+|change = The celestial signet now properly accesses charges information.
+}}
+{{Subject changes
+|date = 5 March 2025
+|update = Game Jam: Charges QoL
+|change = The celestial signet supports a bank item option for changing charges.
+}}
+{{Subject changes footer}}
+
+==References==
+{{Reflist}}
+
+{{Shooting Stars}}
+{{Mining}}
+{{Skilling outfits}}
+{{Rings}}
+
+[[Category:Items with charges]]
+[[Category:Temporary skill boost]]
+[[Category:Mining boosting items]]

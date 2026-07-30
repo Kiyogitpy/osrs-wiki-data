@@ -1,0 +1,47 @@
+{{External|rs=Rocks (Cairn Isle)|rsc=Rocks (Cairn Isle)}}
+{{Infobox Scenery
+|name = Rocks
+|image = [[File:Rock slide (Cairn Isle).png]]
+|release = [[14 September]] [[2004]]
+|update = Tai Bwo Wannai Trio
+|members = Yes
+|quest = No
+|location = [[Cairn Isle]]
+|options = Climb
+|examine = A rocky outcrop.
+|map = {{Map|name=Rock slide (Cairn Isle)|x=2793|y=2979|mtype=square|r=1.5|zoom=3}}
+|id = 2231
+}}
+The '''rock slide''' is an [[Agility]] [[shortcut]] in [[Karamja]] that allows the player to gain access to the bridge leading to [[Cairn Isle]]. Level 15 Agility is required to attempt using the shortcut, which grants 1 [[experience]] if the player succeeds. A failed attempt will cause the player to receive the message, {{Mes|You fall and hurt yourself.}} falling back to the ground, and take damage. The damage is split across two equal hitsplats based on the player's [[Hitpoints]] level, with the damage formula for each hitsplat being <math display="inline">\left\lfloor \text{Hitpoints} \cdot \frac{5}{100}\right\rfloor + 1</math>.
+
+{| class="wikitable" style="text-align:center;"
+!{{SCP|Hitpoints}} Level
+!Total damage
+|-
+|'''10–19'''||2
+|-
+|'''20–39'''||4
+|-
+|'''40–59'''||6
+|-
+|'''60–79'''||8
+|-
+|'''80–99'''||10
+|}
+
+==Agility info==
+{{Agility info
+|name = Rock slide
+|level = 15
+|xp = 1
+|type = Shortcut
+}}
+
+===Success chance===
+{{DropLogProject|jagex=yes|success=yes}}
+
+The chance of successfully climbing the rocks depends on your Agility level. It is possible to fail when climbing up or down the rocks.
+{{Skilling success chart|xlabel=Agility level|ylabel=Success chance
+|label1=Climbing the rocks|low1=170|high1=253|image1=Agility icon.png}}
+
+{{Agility shortcuts}}

@@ -1,0 +1,160 @@
+{{Infobox Scenery
+|version1 = Grand Exchange, closed
+|version2 = Grand Exchange, opened
+|version3 = Closed
+|version4 = Opened
+|version5 = Lumbridge, closed
+|version6 = Lumbridge, opened
+|name = Loot Chest
+|image1 = [[File:Loot Chest (Grand Exchange).png|257px]]
+|image2 = [[File:Loot Chest (Grand Exchange, opened).png|257px]]
+|image3 = [[File:Loot Chest.png|257px]]
+|image4 = [[File:Loot Chest (opened).png|257px]]
+|image5 = [[File:Loot Chest.png|257px]]
+|image6 = [[File:Loot Chest (opened).png|257px]]
+|release = [[23 February]] [[2022]]
+|update1 = Nex Achievements and Loot Keys
+|update2 = Nex Achievements and Loot Keys
+|update3 = Nex Achievements and Loot Keys
+|update4 = Nex Achievements and Loot Keys
+|update5 = Giants' Foundry Changes
+|update6 = Giants' Foundry Changes
+|members = No
+|quest = No
+|location1 = [[Grand Exchange]]
+|location2 = [[Grand Exchange]]
+|location3 = [[Ferox Enclave]], [[Daimon's Crater]], [[Mage Arena Bank]], [[Edgeville]], [[Grand Tree]]
+|location4 = [[Ferox Enclave]], [[Daimon's Crater]], [[Mage Arena Bank]], [[Edgeville]], [[Grand Tree]]
+|location5 = [[Lumbridge Castle]] courtyard
+|location6 = [[Lumbridge Castle]] courtyard
+|options = Loot
+|examine1 = Collect the loot from your Wilderness Keys here.
+|examine2 = Contains the loot from one of your Wilderness Keys.
+|examine3 = Collect the loot from your Wilderness Keys here.
+|examine4 = Contains the loot from one of your Wilderness Keys.
+|examine5 = Collect the loot from your Wilderness Keys here.
+|examine6 = Contains the loot from one of your Wilderness Keys.
+|map = No
+|id1 = 43468
+|id2 = 43469
+|id3 = 43484
+|id4 = 43485
+|id5 = 44780
+|id6 = 44781
+}}
+The '''Loot Chest''' allows players to retrieve items associated with the [[loot key]]s received after killing an opponent in dangerous [[PvP]] activities. Opening the chest requires entering the [[bank PIN]]. The chests are located at the [[Ferox Enclave]] next to [[Skully]], [[Daimon's Crater]], in the [[Edgeville]], [[Mage Arena]], and the [[Grand Tree]] banks, as well as the northern area of the [[Grand Exchange]]. There is also one chest available exclusively in [[PvP world]]s, in the [[Lumbridge Castle]] courtyard.
+
+Attempting to ''Loot'' the Ferox Enclave chest without any loot keys in the inventory will prompt a conversation with Skully, who will say that the player does not have any keys. Additionally, if the player does not have the loot keys unlocked, Skully will ask the player to talk to him about that feature. Trying to do so on a different chest will prompt a message with the following content: ''You do not currently have any Wilderness Loot Keys. For more information, speak to Skully in the Ferox Enclave.''
+
+After opening the chest with a loot key, it changes appearance to signify that it contains loot inside.
+
+If the player loots the chest with multiple [[loot key]]s in the inventory, a dialogue window will be displayed asking the player to choose which key should be used. The player can also choose a specific key on the chest to open it immediately. If the player has only a single key, no additional messages are displayed, and the Wilderness Loot Key interface is immediately shown instead.
+
+==Interface==
+The chest's interface allows to retrieve items looted from the defeated opponent. It summarizes the total value of the loot, and allows to pick and choose which items to retrieve. Additional options include buttons toggling whether the loot should be retrieved as items or [[bank note]]s, buttons that retrieve all items to the inventory or bank, as well as a button that allows to destroy the loot.
+
+The interface can be safely closed without removing the items. Players can log out or change the [[world]] without losing any items from the chest. As long as all items are not withdrawn or discarded, the chest changes its appearance to the opened chest variant, and clicking on the chest opens up the interface even without a [[loot key]] in the inventory, allowing to access the stored items.
+
+Attempting to discard all items will result in closing of the interface and displaying of a prompt that asks the player to confirm the action. If there are any items still inside, attempting to open the chest by using a [[loot key]] on it will bring up the interface with the existing items and will not consume the key or discard the items.
+
+If the player attempts to withdraw items from a [[loot key]] which contains members-only items while on a free-to-play world, they will be unable to withdraw the members-only items, but may withdraw non-members-only items.
+
+==Locations==
+{{ObjectTableHead}}
+{{ObjectLocLine
+|name = Loot Chest
+|location = [[Grand Exchange]]
+|members = No
+|mapID = -1
+|3168,3499
+|mtype = pin
+|leagueRegion = misthalin
+}}
+{{ObjectLocLine
+|name = Loot Chest
+|location = [[Edgeville bank]]
+|members = No
+|mapID = -1
+|3094,3488
+|mtype = pin
+|leagueRegion = misthalin
+}}
+{{ObjectLocLine
+|name = Loot Chest
+|location = [[Ferox Enclave]]
+|members = No
+|mapID = -1
+|3138,3626
+|mtype = pin
+|leagueRegion = wilderness
+}}
+{{ObjectLocLine
+|name = Loot Chest
+|location = [[Mage Arena bank]]
+|members = Yes
+|mapID = -1
+|2529,4713
+|mtype = pin
+|leagueRegion = wilderness
+}}
+{{ObjectLocLine
+|name = Loot Chest
+|location = [[Lumbridge Castle]] courtyard
+|members = No
+|mapID = -1
+|3220,3220
+|mtype = pin
+|leagueRegion = misthalin
+}}
+{{ObjectLocLine
+|name = Loot Chest
+|location = [[Gnome Stronghold north bank|Grand Tree bank]]
+|members = Yes
+|mapID = -1
+|2451,3490
+|plane = 1
+|mtype = pin
+|leagueRegion = kandarin
+}}
+{{ObjectTableBottom}}
+
+==Gallery==
+<gallery>
+File:Loot Chest (Ferox Enclave).png|Loot Chest next to [[Skully]] in the [[Ferox Enclave]].
+File:Loot Chest multiple keys prompt.png|A prompt displayed when the player attempts to ''Loot'' the chest with multiple [[loot key]]s in the inventory.
+File:Wilderness Loot Key deletion prompt.png|A prompt displayed when the player attempts to discard all items from the chest.
+File:Wilderness Loot Key interface.png|The Wilderness Loot Key interface displayed after the player succeeds to ''Loot'' the chest with a single [[loot key]].
+File:Loot Chest (Edgeville).png|Loot Chest in the [[Edgeville]] bank.
+File:Grand Exchange Loot Chest.png|Loot Chest in the northern area of the [[Grand Exchange]] bank.
+File:Grand Exchange Loot Chest (opened).png|Loot Chest in the [[Grand Exchange]] bank that was opened by a player with a [[loot key]] and still has loot that was not withdrawn or discarded. 
+</gallery>
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 20 August 2025
+|update = More Doom Tweaks, Poll 84, & Summer Sweep Up Changes
+|change = Loot key interface now matches the Deadman mode style.
+}}
+{{Subject changes
+|date = 30 August 2023
+|update = Poll 80 ToA Changes & DMM Tweaks
+|change = [[Clan settings]] have been added to broadcast messages when a [[clan]] member opens a loot chest.
+}}
+{{Subject changes
+|date = 24 May 2023
+|update = Bounty Hunter is Back!
+|change = A new loot chest has been added to [[Daimon's Crater]].
+}}
+{{Subject changes
+|date = 15 June 2022
+|update = Giants' Foundry Changes
+|change = New loot chests have been added to the [[Grand Tree]] bank and the [[Lumbridge Castle]] courtyard, with the latter only available to use on [[PvP world]]s.
+}}
+{{Subject changes footer}}
+
+{{Account build}}
+
+[[Category:Bank PIN protection]]
+[[Category:Wilderness]]
+[[Category:Ferox Enclave]]

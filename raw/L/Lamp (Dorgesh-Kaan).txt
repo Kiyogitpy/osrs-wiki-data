@@ -1,0 +1,45 @@
+{{External|rs}}
+{{Infobox Scenery
+|version1 = Intact
+|version2 = Broken
+|name1 = Lamp
+|name2 = Broken lamp
+|image1 = [[File:Lamp (Dorgesh-Kaan).png|250x250px]]
+|image2 = [[File:Broken lamp.png|250x250px]]
+|release = [[20 March]] [[2007]]
+|update = Dorgesh-Kaan
+|members = Yes
+|quest = No
+|location = [[Dorgesh-Kaan]]
+|options1 = None
+|options2 = Fix
+|examine1 = Powered by Dorgeshuun magic.
+|examine2 = The magic orb seems to be broken.
+|map = {{Map||2699,5256|2695,5260|2868,5392|2698,5269|2735,5278|2739,5253|2869,5411|2749,5261|2801,5337|2865,5426|2738,5283|2749,5292|2764,5370|2804,5351|2744,5299|2690,5302|2802,5359|2869,5422|2698,5302|2707,5274|2869,5415|2806,5348|2796,5337|2801,5343|2774,5335|2772,5343|2872,5410|2760,5359|2823,5422|2827,5417|2827,5433|2823,5429|2758,5396|2762,5409|2770,5419|2781,5429|2801,5428|2804,5427|2798,5415|2807,5400|2803,5389|2874,5483|2867,5490|2864,5491|2857,5496|2770,5413|2758,5398|2691,5328|2701,5345|2706,5354|2701,5362|2706,5369|2745,5360|2739,5360|2736,5350|2747,5348|2741,5344|2746,5323|2749,5329|2742,5327|2737,5324|2744,5348|2807,5406|2766,5431|mapID=5|mtype=pin}}
+|id1 = 22976
+|id2 = 22977
+|leagueRegion = Misthalin
+}}
+
+Many '''lamps''' can be found providing light for the [[Dorgeshuun|cave goblin]] city of [[Dorgesh-Kaan]]. At any one time, up to 10 of the lamps will be broken; players can fix these broken lamps by using [[light orb]]s, yielding 500 [[Firemaking]] and 500 [[Crafting]] experience each. Exactly which of the lamps appear as broken is unique to each player. Upon fixing a lamp, should the player still be carrying additional light orbs afterwards, they will be notified whether there is another lamp in need of fixing nearby, accompanied by a flashing arrow on their minimap if so.
+
+For every 50 lamps fixed, the player will receive an additional 2,500 experience in both Crafting and Firemaking, for a total of 27,500 experience in each skill, accompanied by the message {{Mes|You have fixed a batch of 50 lights and have gained some extra experience.|colour=#239929}} In addition, a filtered chatbox message will appear after every lamp fixed, stating the total number of lamps the player has fixed.
+
+Attempting to fix a broken lamp using the menu option without a light orb will result in a [[nothing interesting happens]] message. Attempting to fix one with an [[empty light orb]] will yield the message {{mes|You need to add a filament to that orb before you put it in.}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 8 May 2024
+|update = Project Rebalance: Skilling & Poll 81 MTA Changes
+|change = Improved the Light Orbs activity.
+* Lumbridge elite diary now offers double wire when being thieved.
+* Thieving wire fail rates have been reduced at the top end.
+* Replacing a light orb now grants 50% of the firemaking xp as crafting xp instead, with the addition of it now requiring the same crafting level.
+* Counter added to track how many light orbs you've replaced.
+* Bonus XP is now granted every 50 light orbs instead of 100.
+* Added an indicator that will show you where the closest broken light orb is when repairing one, if there is one nearby.
+}}
+{{Subject changes footer}}
+
+{{Dorgesh-Kaan}}

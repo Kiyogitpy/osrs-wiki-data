@@ -1,0 +1,237 @@
+{{Otheruses|def=no|other variants of the blade|Blade of saeldor (disambiguation)}}
+{{Infobox Item
+|name = Blade of saeldor (c)
+|image = [[File:Blade of saeldor (c).png]]
+|release = [[8 April]] [[2020]]
+|update = Poll 70 Improvements
+|members = Yes
+|quest = No
+|tradeable = No
+|equipable = Yes
+|stackable = No
+|noteable = No
+|options = Wield, Uncharge, Drop
+|examine = A magical elven sword, corrupted through the addition of too many shards.
+|value = 5000000
+|weight = 1.814
+|id = 24551
+|leagueRegion = Tirannwn
+}}
+[[File:Blade of saeldor (c) detail.png|left|140px]]
+The '''blade of Saeldor (c)''' is a corrupted version of the [[blade of Saeldor]] that does not [[Degradation|degrade]], with its appearance altered to resemble the corrupted crystal seen within the [[Corrupted Gauntlet]]. The blade's colours may be changed to other colours of the [[Elven Clans]] by buying crystals from [[Lliann's Wares]] in [[Prifddinas]], which cost 500,000 coins each. It can also be reverted to its original colour by using the [[crystal of Hefin]] on any variant of the corrupted blade.
+
+The blade can be upgraded by bringing it and 1,000 [[crystal shard]]s to a [[singing bowl]]. Doing so requires level 82 [[Smithing]] and [[Crafting]] (the levels can be [[Temporary skill boost|boosted]]), and grants no experience. If the player does not meet the Smithing and Crafting requirements, they can have [[Conwenna]] or [[Reese]] sing the crystal for them for an extra 500 crystal shards. Excess charges in the blade will be taken into account; for example, a fully charged blade (20,000 charges) will only cost 800 crystal shards to upgrade. Upon creating the corrupted blade, the chatbox message states "''With the help of the crystal bowl, you sing a dark song which corrupts the crystals.''"
+
+While untradeable, the blade can be uncharged, but the crystal shards used to upgrade it will '''not''' be returned.
+
+Like its regular variant, the blade requires level 80 [[Attack]] to wield, and provides the highest strength and slash bonus out of any weapon for its [[attack speed]], surpassing the [[abyssal tentacle]] as the best [[slash weapon]]. It is tied with the [[Ghrazi rapier]] as the second strongest one-handed melee weapon in the game, after the [[Inquisitor's mace]], although it is outperformed by the [[Scythe of Vitur]] against large monsters.
+
+==Combat stats==
+{{Infobox Bonuses
+|astab = +55
+|aslash = +100
+|acrush = 0
+|amagic = 0
+|arange = 0
+|dstab = 0
+|dslash = 0
+|dcrush = 0
+|dmagic = 0
+|drange = 0
+|str = +93
+|rstr = 0
+|mdmg = 0
+|prayer = 0
+|slot = weapon
+|speed = 4
+|attackrange = 1
+|combatstyle = Slash Sword
+|image = [[File:Blade of saeldor (c) equipped male.png|160px]]
+|altimage = [[File:Blade of saeldor (c) equipped female.png|160px]]
+}}
+
+{{CombatStyles|Slash Sword|speed=4|attackrange=1}}
+
+==Creation==
+{{#vardefine:crystalshardvalue|{{#ifexpr:{{#vardefineecho:seedvalue|{{GEP|Enhanced crystal teleport seed}} / 150}} > {{#vardefineecho:divinesupercombatvalue|({{GEP|Divine super combat potion(4)}} - {{GEP|Super combat potion(4)}}) / 0.4}} | {{#var:seedvalue}} | {{#var:divinesupercombatvalue}}}}}}
+
+===Upgrade===
+{{Recipe
+|skill1 = Smithing
+|skill1lvl = 82
+|skill1boostable = Yes
+|skill1exp = 0
+|skill2 = Crafting
+|skill2lvl = 82
+|skill2boostable = Yes
+|skill2exp = 0
+|members = Yes
+|ticks = 3
+|ticksnote = Takes 3 ticks to create an entire inventory
+|facilities = Singing bowl
+|mat1 = Blade of saeldor
+|mat1cost = {{GEP|Blade of saeldor (inactive)}}
+|mat2 = Crystal shard
+|mat2quantity = 1000
+|mat2cost = {{#var:crystalshardvalue}}
+|mat2costnote = Value based on {{#ifexpr:{{#var:seedvalue}} > {{#var:divinesupercombatvalue}} | the cost of obtaining by exchanging [[enhanced crystal teleport seed]]s with [[Amrod]] | the potential profit of using the crystal shards to create [[divine super combat potion]]s}}
+|mat2quantitynote = Quantity is the cost for a fully inactive blade. Excess charges in the blade will reduce the cost to corrupt by the number of shards required to give that many charges at a rate of 1 shard per 100 charges.
+|output1 = Blade of saeldor (c)
+|output1cost = {{GEP|Blade of saeldor (inactive)}}
+|output1costnote = Value based on the cost for a fully inactive blade
+|output1subtxt = Upgrade
+}}
+
+===Full process===
+{{Recipe
+|skill1 = Smithing
+|skill1lvl = 82
+|skill1boostable = Yes
+|skill1exp = 5,000
+|skill2 = Crafting
+|skill2lvl = 82
+|skill2boostable = Yes
+|skill2exp = 5,000
+|members = Yes
+|ticks = 8
+|ticksnote = Takes 5 ticks to create an entire inventory, and 3 ticks to corrupt an entire inventory
+|facilities = Singing bowl
+|mat1 = Enhanced crystal weapon seed
+|mat2 = Crystal shard
+|mat2quantity = 1000
+|mat2cost = {{#var:crystalshardvalue}}
+|mat2costnote = Value based on {{#ifexpr:{{#var:seedvalue}} > {{#var:divinesupercombatvalue}} | the cost of obtaining by exchanging [[enhanced crystal teleport seed]]s with [[Amrod]] | the potential profit of using the crystal shards to create [[divine super combat potion]]s}}
+|output1 = Blade of saeldor (c)
+|output1cost = {{GEP|Enhanced crystal weapon seed}}
+|output1costnote = Value based on the cost of an [[enhanced crystal weapon seed]]
+|output1subtxt = Full process
+}}
+
+===Recolour===
+{{Tabber
+|tab1 = Amlodd
+|tab1content = {{Recipe
+|members = Yes
+|ticks = 0
+|mat1 = Blade of saeldor (c) (Amlodd)
+|mat1cost = {{GEP|Blade of saeldor (inactive)}}
+|mat2 = Crystal of hefin
+|mat2cost = 500,000
+|output1 = Blade of saeldor (c)
+|output1cost = {{GEP|Blade of saeldor (inactive)}}
+|output1subtxt = Recolour (Amlodd)
+}}
+|tab2 = Cadarn
+|tab2content = {{Recipe
+|members = Yes
+|ticks = 0
+|mat1 = Blade of saeldor (c) (Cadarn)
+|mat1cost = {{GEP|Blade of saeldor (inactive)}}
+|mat2 = Crystal of hefin
+|mat2cost = 500,000
+|output1 = Blade of saeldor (c)
+|output1cost = {{GEP|Blade of saeldor (inactive)}}
+|output1subtxt = Recolour (Cadarn)
+}}
+|tab3 = Crwys
+|tab3content = {{Recipe
+|members = Yes
+|ticks = 0
+|mat1 = Blade of saeldor (c) (Crwys)
+|mat1cost = {{GEP|Blade of saeldor (inactive)}}
+|mat2 = Crystal of hefin
+|mat2cost = 500,000
+|output1 = Blade of saeldor (c)
+|output1cost = {{GEP|Blade of saeldor (inactive)}}
+|output1subtxt = Recolour (Crwys)
+}}
+|tab4 = Iorwerth
+|tab4content = {{Recipe
+|members = Yes
+|ticks = 0
+|mat1 = Blade of saeldor (c) (Iorwerth)
+|mat1cost = {{GEP|Blade of saeldor (inactive)}}
+|mat2 = Crystal of hefin
+|mat2cost = 500,000
+|output1 = Blade of saeldor (c)
+|output1cost = {{GEP|Blade of saeldor (inactive)}}
+|output1subtxt = Recolour (Iorwerth)
+}}
+|tab5 = Ithell
+|tab5content = {{Recipe
+|members = Yes
+|ticks = 0
+|mat1 = Blade of saeldor (c) (Ithell)
+|mat1cost = {{GEP|Blade of saeldor (inactive)}}
+|mat2 = Crystal of hefin
+|mat2cost = 500,000
+|output1 = Blade of saeldor (c)
+|output1cost = {{GEP|Blade of saeldor (inactive)}}
+|output1subtxt = Recolour (Ithell)
+}}
+|tab6 = Meilyr
+|tab6content = {{Recipe
+|members = Yes
+|ticks = 0
+|mat1 = Blade of saeldor (c) (Meilyr)
+|mat1cost = {{GEP|Blade of saeldor (inactive)}}
+|mat2 = Crystal of hefin
+|mat2cost = 500,000
+|output1 = Blade of saeldor (c)
+|output1cost = {{GEP|Blade of saeldor (inactive)}}
+|output1subtxt = Recolour (Meilyr)
+}}
+|tab7 = Trahaearn
+|tab7content = {{Recipe
+|members = Yes
+|ticks = 0
+|mat1 = Blade of saeldor (c) (Trahaearn)
+|mat1cost = {{GEP|Blade of saeldor (inactive)}}
+|mat2 = Crystal of hefin
+|mat2cost = 500,000
+|output1 = Blade of saeldor (c)
+|output1cost = {{GEP|Blade of saeldor (inactive)}}
+|output1subtxt = Recolour (Trahaearn)
+}}
+}}
+
+==Products==
+{{Uses material list|Blade of saeldor (c)}}
+
+==Used in recommended equipment==
+{{Used in recommended equipment|Blade of saeldor}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 22 July 2026
+|update = Summer Sweep-Up Gear & PvM Changes
+|change = The Blade of Saeldor has received the following changes:
+* [[Slash attack]] bonus increased from +94 to +100.
+* [[Strength bonus]] increased from +89 to +93.
+}}
+{{Subject changes
+|date = 11 May 2022
+|update = Equipment Rebalance Tier Changes & Poll 76
+|change = The blade of Saeldor now requires level 80 Attack to wield instead of level 75 Attack.
+}}
+{{Subject changes
+|date = 30 June 2021
+|update = Phosani's Nightmare
+|poll = A Night At The Theatre and Old School Content Poll 75: PvM
+|change = Crystals from [[Lliann's Wares]] can now be used to recolour the blade.
+}}
+{{Subject changes
+|date = 16 April 2020
+|update = Poll 70 Game Improvements
+|poll =
+|change = 
+*The item's name was changed from "Blade of saeldor (i)" to "Blade of saeldor (c)", wherein the (i) stood for "imbued".
+*The examine text was changed; previously, it was ''"A magical elven sword."''
+}}
+{{Subject changes footer}}
+
+{{Slash weapons}}
+{{Crystal items}}
+{{The Gauntlet}}
+[[Category:Lliann's Wares]]

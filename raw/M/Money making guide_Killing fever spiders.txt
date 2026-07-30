@@ -1,0 +1,50 @@
+{{Mmgtable
+|Activity = Killing [[fever spiders]]
+|Image = [[File:Fever spider.png|300px]]
+|Skill =
+* {{SCP|Attack|60+}}, {{SCP|Strength|60+}}, {{SCP|Magic|55}}, {{SCP|Slayer|42}}
+|Item =
+* Combat gear.
+|Quest =
+* Partial completion of [[Rum Deal]].
+|Intensity = High
+|Other = 
+* [[Nature rune]]s and [[fire rune]]s to cast [[High Level Alchemy]].
+|Other Benefits = Varies {{SCP|Combat}}
+|isperkill = y
+|kph = 400
+|Input1 = Nature rune
+|Input1num = {{#expr:1/3}}
+|Input2 = Fire rune
+|Input2num = {{#expr:5/3}}
+|Output1 = Coins
+|Output1num = {{#expr:8/36*400}}
+|Output1value = 1
+|Output2 = Limpwurt root
+|Output2num = {{#expr:4/36}}
+|Output3 = Adamant axe
+|Output3num = {{#expr:2/36}}
+|Output3value = 768
+|Output4 = Red d'hide chaps
+|Output4num = {{#expr:3/36}}
+|Output4value = 3108
+|Output5 = Adamant med helm
+|Output5num = {{#expr:2/36}}
+|Output5value = 768
+|Output6 = Adamant battleaxe
+|Output6num = {{#expr:1/36}}
+|Output6value = 2496
+|Output7 = Grimy kwuarm
+|Output7num = {{#expr:6/36}}
+|Location = [[Braindeath Island]]
+|Category = Combat/Low
+|Members = Yes
+|Details = 
+'''The profit rate assumes {{#var:kph}} kills per hour'''. It is not worth using a [[Dwarf multicannon]] to speed up kills as the cost of [[steel cannonball]]s outweighs the increased loot from more kills per hour. There is also an assumption that you are not spending time picking up pure essence, and not picking any bass up other than to heal.
+
+With decent focus and mid level gear with higher stats (can substitute with potions), you can easily reach 400 KPH. With weaker gear (dragon scimitar-ish) and base 65s combats, you can expect around 225-250 KPH instead.
+
+You can alch between attacks and kills to earn more money, as most of the items sell less on the [[Grand Exchange]] than what you would get via [[High Level Alchemy]]. It is not worth using a [[staff of fire]] or similar to save fire runes.
+}}
+{{Money making}}
+[[Category:MMG/Combat]]

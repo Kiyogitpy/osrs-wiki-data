@@ -1,0 +1,97 @@
+{{Infobox Item
+|version1 = Base
+|version2 = Sickly
+|version3 = Warm
+|version4 = Pulsating
+|version5 = Wriggling
+|version6 = Writhing
+|name = Maggot egg
+|image1 = [[File:Maggot egg (base).png]]
+|image2 = [[File:Maggot egg (sickly).png]]
+|image3 = [[File:Maggot egg (warm).png]]
+|image4 = [[File:Maggot egg (pulsating).png]]
+|image5 = [[File:Maggot egg (wriggling).png]]
+|image6 = [[File:Maggot egg (writhing).png]]
+|release = [[30 June]] [[2026]]
+|update = The Blood Moon Rises - Out Today!
+|members = Yes
+|quest = No
+|tradeable = No
+|placeholder = Yes
+|equipable = No
+|stackable = Yes
+|noteable = No
+|options = Pop, Drop
+|examine1 = It doesn't look ready.
+|examine2 = The runt of the litter.
+|examine3 = It's warm to the touch...
+|examine4 = It's moving...
+|examine5 = It's practically ready to burst.
+|examine6 = There's definitely something alive in this one. Definitely.
+|value = 1
+|weight = 0.000
+|id1 = 33665
+|id2 = 33667
+|id3 = 33669
+|id4 = 33671
+|id5 = 33673
+|id6 = 33675
+}}
+{{Synced switch
+|version1 = [[File:Maggot egg (base) detail.png|130px|left]]
+|version2 = [[File:Maggot egg (sickly) detail.png|130px|left]]
+|version3 = [[File:Maggot egg (warm) detail.png|130px|left]]
+|version4 = [[File:Maggot egg (pulsating) detail.png|130px|left]]
+|version5 = [[File:Maggot egg (wriggling) detail.png|130px|left]]
+|version6 = [[File:Maggot egg (writhing) detail.png|130px|left]]
+}}
+'''Maggot eggs''' are obtained by killing the [[Maggot King]] and taking eggs from its corpse rather than looting the stomach. There are six variants of maggot eggs, each offering a different chance of hatching into the [[maggot marquess]] pet.
+
+When taking into account the drop rate of all six eggs, alongside the pet rate from the eggs, the overall chance of receiving the pet from taking eggs is 1/{{formatnum:{{#vardefineecho:petdenom|{{#expr:1/(300/1500*1/3000 + 150/1500*1/2500 + 33/1500*1/1250 + 6/1500*1/500 + 3/1500*1/10 + 1/1500*1/2) round 1}}}}}} to receive the pet on a given kill, which is roughly {{#expr:3500/{{#var:petdenom}} round 2}} times the drop rate from looting the stomach.{{CiteNews|url=https://secure.runescape.com/m=news/the-blood-moon-rises--bank-tags-tweaks?oldschool=1|title=The Blood Moon Rises & Bank Tags Tweaks|newsdate=15 July 2026}}
+
+{|class="wikitable align-center-4 align-center-5"
+!colspan=2 | Egg type
+!Examine
+!Drop rate<br><small>Simplified</small>
+!Pet rate
+|-
+|{{plinkp|Maggot egg (base)}} || Base
+|It doesn't look ready.
+|class="table-bg-green" | 300/1,500<br><small>1/5</small>
+| class="table-bg-red" | 1/3,000
+|-
+|{{plinkp|Maggot egg (sickly)}} || Sickly
+|The runt of the litter.
+|class="table-bg-green" | 150/1,500<br><small>1/10</small>
+| class="table-bg-red" | 1/2,500
+|-
+|{{plinkp|Maggot egg (warm)}} || Warm
+|It's warm to the touch...
+|class="table-bg-yellow" | 33/1,500<br><small>1/45.45</small>
+| class="table-bg-red" | 1/1,250
+|-
+|{{plinkp|Maggot egg (pulsating)}} || Pulsating
+|It's moving...
+|class="table-bg-orange" | 6/1,500<br><small>1/250</small>
+| class="table-bg-orange" | 1/500
+|-
+|{{plinkp|Maggot egg (wriggling)}} || Wriggling
+|It's practically ready to burst.
+|class="table-bg-orange" | 3/1,500<br><small>1/500</small>
+| class="table-bg-green" | 1/10
+|-
+|{{plinkp|Maggot egg (writhing)}} || Writhing
+|There's definitely something alive in this one. Definitely.
+|class="table-bg-red" | 1/1,500
+| class="table-bg-green" | 1/2
+|-
+! colspan="5" style="text-align:center;" | Effective pet chance per kill = 1/{{formatnum:{{#var:petdenom}}}}
+|}
+
+==Transcript==
+{{Hastranscript|item}}
+
+==References==
+{{Reflist}}
+
+{{Maggot King}}

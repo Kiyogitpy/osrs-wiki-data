@@ -1,0 +1,112 @@
+{{External|rs}}
+{{Otheruses|def=no|a list of all pyre logs|Pyre logs (disambiguation)}}
+{{Infobox Item
+|name = Pyre logs
+|image = [[File:Pyre logs.png]]
+|release = [[18 October]] [[2004]]
+|update = Mortton Shades and Mage Armour
+|members = Yes
+|quest = No
+|tradeable = Yes
+|equipable = No
+|stackable = No
+|noteable = Yes
+|options = Drop
+|examine = Logs prepared with sacred oil for a funeral pyre.
+|value = 8
+|weight = 1.360
+|exchange = Yes
+|id = 3438
+}}
+[[File:Pyre logs detail.png|left|150px]]
+'''Pyre logs''' may be used during the [[Shades of Mort'ton (minigame)|Shades of Mort'ton]] [[minigame]] to cremate the remains of both [[Loar shade|Loar]] and [[Phrin shade|Phrin]] shades. They require level 5 [[Firemaking]] to light and grant 50 Firemaking experience when used to cremate a shade (75 with [[Morytania Diary|Morytania Diary 4]] complete).
+
+==Preparation==
+To make pyre logs, players must first obtain some [[sacred oil]]. Sacred oil may be purchased from other players or made during the [[Shades of Mort'ton (minigame)|Shades of Mort'ton]] minigame or the [[Shades of Mort'ton]] quest. To create the oil, players need to purchase normal olive oil from [[Razmire Keelgan]]'s store in [[Mort'ton]] and then help to restore the temple that lies to the north of the town. Once the temple is rebuilt, players may light the altar in the centre of the temple and use their olive oil on the fire. This converts the ordinary olive oil into sacred oil, which can then be used on logs. Different types of logs use a different number of doses of sacred oil to turn them into pyre logs.
+
+The amount of experience shown in the table below is the experience that is rewarded for using the required amount of oil on a log. This experience is calculated at a flat rate of 5 experience per dose of oil used. Making pyre logs does benefit from the pyromancer outfit's experience boosting properties unlike other Firemaking activities used in the Shades of Mort'ton minigame.
+
+{{PyreTableHead}}
+{{PyreLine|logs=|oil=2|xp=10}}
+{{PyreLine|logs=Oak|oil=2|xp=10}}
+{{PyreLine|logs=Arctic pine|pyre=Arctic|oil=2|xp=10}}
+{{PyreLine|logs=Willow|oil=3|xp=15}}
+{{PyreLine|logs=Teak|oil=3|xp=15}}
+{{PyreLine|logs=Maple|oil=3|xp=15}}
+{{PyreLine|logs=Mahogany|oil=3|xp=15}}
+{{PyreLine|logs=Yew|oil=4|xp=20}}
+{{PyreLine|logs=Camphor|oil=4|xp=20}}
+{{PyreLine|logs=Magic|oil=4|xp=20}}
+{{PyreLine|logs=Ironwood|oil=4|xp=20}}
+{{PyreLine|logs=Redwood|oil=4|xp=20}}
+{{PyreLine|logs=Rosewood|oil=4|xp=20}}
+{{PyreTableBottom}}
+
+==Creation==
+{{Recipe
+|skill1 = Firemaking
+|skill1lvl = 1
+|skill1boostable = 
+|skill1exp = 10
+|members = Yes
+|ticks = 4
+|mat1 = Logs
+|mat2 = Sacred oil(2)
+|output1 = Pyre logs
+|output2 = Vial
+}}
+
+==Use==
+{{Firemaking info
+|version1 = Loar
+|version2 = Phrin
+|name = Pyre logs
+|skill2name = Prayer
+|skill1lvl = 5
+|skill2lvl = 1
+|skill1exp = 50
+|skill2exp1 = 25
+|skill2exp2 = 37.5
+|item1 = {{plink|Loar remains}}
+|item2 = {{plink|Phrin remains}}
+|type = pyre
+}}
+Players may use the pyre logs, along with a set of [[Loar remains|Loar]] or [[Phrin remains|Phrin]] remains, on one of the numerous funeral pyres located in the south-west of Mort'ton. The pyre can then be lit using a [[tinderbox]], which releases the shade and rewards [[Firemaking]] and [[Prayer]] experience, as well as some [[coins]] or a [[Shade key|key]]. The type of key rewarded depends solely on the type of remains cremated, not the type of logs used.
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 31 July 2024
+|update = QoL Improvements & Further Deadman: Armageddon Tweaks
+|change = 
+* Players will be warned if trying to burn pyre logs without the appropriate shade remains.
+* A Make-All menu will now appear when using Sacred Oil to make Pyre Logs.
+* Adjusted the Firemaking XP of making Pyre Logs to be a flat 5 XP per dose of Sacred Oil consumed, instead of a variable rate based on how many doses are in the vial.
+Previously, experience gained was based on the number of doses in the vial prior to usage. This still used the same number of oil doses, but provided different amounts of experience. 3-dose oil provided 12 experience, and 4-dose oil provided 16 experience.
+}}
+{{Subject changes
+|date = 22 January 2015
+|update = Zulrah, Bank Space & More
+|change = Creating Pyre logs now provides the same firemaking experience no matter what item you click on first.
+}}
+{{Subject changes
+|date = 11 July 2005
+|update = Farming
+|change = The item was graphically updated with the release of [[Farming]].
+}}
+{{Subject changes footer}}
+
+===Gallery (historical)===
+{|style="text-align: center" cellpadding="15"
+|[[File:Pyre logs detail (historical).png|center|300x150px]]
+|[[File:Pyre logs detail.png|center|300x150px]]
+|-
+|[[File:Pyre logs (historical).png|center]]
+|[[File:Pyre logs.png|center]]
+|-
+|18 October 2004 ⁠–<br/>11 July 2005
+|11 July 2005 ⁠–<br/>present
+|}
+
+{{Logs}}
+{{Shades of Mort'ton (minigame)}}

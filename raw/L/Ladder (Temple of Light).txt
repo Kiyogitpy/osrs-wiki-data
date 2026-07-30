@@ -1,0 +1,44 @@
+{{external|rs}}
+{{Infobox Scenery
+|version1 = Ladder (first floor)
+|version2 = Ladder (second floor)
+|name = Ladder
+|image1 = [[File:Ladder (Temple of Light, 1st floor).png|300px]]
+|image2 = [[File:Ladder (Temple of Light, 2nd floor).png|300px]]
+|release = [[17 October]] [[2005]]
+|update = Mourning's Ends Pt II
+|members = Yes
+|quest = [[Mourning's End Part II]]
+|location = [[Temple of Light]]
+|options1 = Climb-up
+|options2 = Climb-down
+|examine = A ladder carved into the wall.
+|map1 = {{Map|x=1888|y=4642|1898,4668|1898,4610|mtype=pin|zoom=2|mapID=-1|plane=1}}
+|map2 = {{Map|x=1888|y=4642|1898,4667|1898,4610|mtype=pin|zoom=2|mapID=-1|plane=2}}
+|id1 = 9978
+|id2 = 9979
+}}
+Two sets of '''ladders''' connect the {{FloorNumber|uk=1}} of the [[Temple of Light]] to the {{FloorNumber|uk=2}}, at two points: one on the southern side, and another one at the northern. Unlike most ladders encountered throughout [[Gielinor]], these ladders also function as an [[Agility]] obstacle. Navigating between the two upper floors of the temple using these obstacles is necessary in order to complete the light puzzles during the events of [[Mourning's End Part II]].
+
+No specific Agility level is needed to climb the ladders, although 56 Agility is required as a prerequisite for the [[Regicide]] quest prior to gaining access to the temple. Upon successfully climbing up or down the ladders, 3 Agility [[experience]] will be awarded to the player. 
+
+It is however also possible to fail the obstacle, especially at lower Agility levels. If this happens while attempting to climb up a ladder, the player will slip and fall back down, taking 2 damage in the process (regardless of current [[Hitpoints]] level). The player will also automatically exclaim {{overhead|Ouch!}} in the [[Chat_Interface#Public|public chat]] panel, which is also displayed in the form of overhead dialogue. If the player slips while attempting to climb down a ladder, they will still arrive at their desired destination, although the fall will incur 6 points of damage (again irrespective of current Hitpoints level) and force the player to yell out {{overhead|Aargh!}}. In either scenario, no experience is granted for fumbling the ladder climb.
+
+==Agility info==
+{{Agility info
+|name = Ladder
+|level = 1
+|xp = 3
+|failxp = 0
+|type = Obstacle
+}}
+
+===Success chance===
+{{DropLogProject|success=yes|jagex=yes}}
+
+{{Skilling success chart|xlabel=Agility level|showbefore=no
+|label1=Climbing the ladder|low1=32|high1=352|req1=1|image1=Agility icon.png
+}}
+
+{{Mourning's End Part II}}
+[[Category:Forced speech]]

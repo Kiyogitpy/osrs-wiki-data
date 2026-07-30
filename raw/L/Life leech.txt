@@ -1,0 +1,115 @@
+'''Life leech''' is a utility effect that can turn a percentage of damage dealt into [[Hitpoints]] restoration. Life leech can occur actively through some [[special attacks]] or more passively through chance on hit effects. This effect is often sought by advanced players to increase the margin of error during harder content, or increase sustainability on longer outings. Some powerful monsters possess methods to leech health from players in return.
+
+Not all sources of life leech are equal and each method may have unique limitations. For example [[onyx bolts (e)]] cannot trigger when facing [[undead]] monsters and the [[Saradomin godsword]] can restore health when fighting some enemies which are completely immune to the sword's damage like a [[kurask]].
+[[File:Sanguinesti staff passive effect.gif|thumb|200px|Sanguinesti staff leech effect]]
+[[File:Infestation.gif|thumb|200px|frame|right|Guthan's set leech effect]]
+[[File:Blood Burst.gif|thumb|180px|right|Blood Burst's leech effect]]
+
+Sources of life leech often share a similar graphical style, a visible upwards flourish above the target when triggered in combat. This makes them easy to spot compared to attacks that do not trigger the effect.
+
+The following methods can provide a percentage of damage dealt as hitpoint restoration.
+{{/Sources}}
+
+===Cost===
+Passive life leech methods are often prohibitively expensive, each having an associated cost-per-hour for continual use. These methods can replace food entirely, and tend to be reserved for content that generates profit at a higher rate than this cost.
+
+{| class="wikitable align-center-1 align-right-3"
+!Source
+!Name
+!Cost Per Hour
+|-
+|{{plinkp|Guthan's warspear}} 
+|[[Guthan the Infested's equipment]]
+|{{efn|These are situational estimates for general comparison, check the item page for more precise calculations.|name=estimate}}   {{Coins|22,000}}
+|-
+|{{plinkt|Blood Rush}}
+|{{Coins|(({{GEP|Death rune}} + {{GEP|Chaos rune}} ) * 2 + {{GEP|Blood rune}}) * 1200}}
+|-
+|{{plinkt|Blood Burst}}
+||{{Coins|(({{GEP|Death rune}} * 2 ) + ({{GEP|Chaos rune}} * 4) + ({{GEP|Blood rune}} * 2)) * 1200}}
+|-
+|{{plinkt|Blood Blitz}}
+|{{Coins|(({{GEP|Death rune}} * 2 ) + ({{GEP|Blood rune}} * 4)) * 1200}}
+|-
+|{{plinkt|Blood Barrage}}
+|{{Coins|(({{GEP|Death rune}} * 4 ) + ({{GEP|Blood rune}} * 4) + {{GEP|Soul rune}}) * 1200}}
+|-
+|{{plinkt|Sanguinesti staff}}
+|{{Coins|{{GEP|Blood rune|2}}* 1500}}
+|-
+|{{plinkt|Amulet of blood fury}}
+|{{efn|name=estimate}}|{{Coins|{{#expr:{{GEP|Blood shard|0.15}} round 0}}}}
+|-
+|{{plinkt|Onyx bolts (e)}}
+|{{efn|name=estimate}}   {{Coins|{{GEP|Onyx bolts (e)}}* 300}}
+|-
+|}
+{{notelist}}
+
+===Special Attacks===
+Life leech from the [[Saradomin godsword]] or [[Ancient godsword]]  does not have a per-use gold cost. However restoration attempts are limited by the player's [[Special attacks|special attack]] energy pool. These special attacks can miss or hit for low amounts of damage and should be considered supplementary, instead of an outright replacement for food.
+
+Special attack energy naturally recharges at the rate of 10% every 30 seconds,  allowing one restoration from a godsword every 150 seconds ''(2.5 minutes)'' of recharge. The [[Lightbearer]] ring doubles natural energy regeneration speed, reducing it to 75 seconds ''(1.25 minutes)'' of recharge between special attacks. For this reason Lightbearer is strongly recommended to double the potential leech from these weapons.
+
+On a successful hit, the Saradomin godsword guarantees a minimum of 10 health restored, even if dealing less than 20 damage.  The following table is a rough estimate of how many hitpoints per minute may be restored with this method.
+
+{| class="wikitable align-center-1"
+!colspan=2|Source
+!Min HP/min
+!Max Potential
+|-
+|{{plinkt|Saradomin godsword}}
+|4
+|10+
+|-
+|{{plinkp|Saradomin godsword}} + {{plinkp|Lightbearer}}
+|[[Saradomin godsword]] + [[Lightbearer]]
+|8
+|20+
+|}
+
+On a successful hit, the Ancient godsword heals for 15% of the target's maximum hitpoints. The following table is a rough estimate of how many hitpoints per minute may be restored with this method.
+
+{| class="wikitable align-center-1"
+!colspan=2|Source
+!100 HP Target
+!250+ HP Target
+|-
+|{{plinkt|Ancient godsword}}
+|4
+|10
+|-
+|{{plinkp|Ancient godsword}} + {{plinkp|Lightbearer}}
+|[[Ancient godsword]] + [[Lightbearer]]
+|8
+|20
+|}
+
+==NPCs with Life Leech==
+Some [[monsters]] have a life leech mechanic that a player may have to deal with uniquely during a fight. This usually displayed as a [[File:Heal hitsplat.png]] with the amount healed above the monster's head but should not be confused with other healing effects that use the same graphic.
+
+*[[Corporeal Beast]] - When the smaller magic projectile successfully hits, it will heal itself a small amount.
+**[[Dark energy core]] - Leeches up to 13 health per player of all players adjacent and heals the Beast by the same amount.
+*[[Guthan the Infested|Guthan the infested]] - heals the same way his armour set does.
+*[[Nex]] and [[Cruor]] - Using [[blood spells]] during the third phase, also [[Soul Split]] for the latter in the final phase.
+*[[Rune dragon]] - Occasionally uses the onyx bolt special effect, where it heals itself 100% of the damage dealt.
+*[[Sarachnis]] - Leeches 10 health when successfully hitting a player with an attack.
+*[[Vorkath]] -  Vorkath's acid pools leech health from players to himself, up to 10 per tick.
+*[[Zebak]] - Zebak's blood clouds will leech health every tick a player stands next to one, as well with certain invocations Zebak gains access to blood magic spells. 
+*[[Phantom Muspah]] - Heals if the player is caught in a spike or when its [[Soul Split]] is active in the shielded phase.
+*[[Vardorvis]] - Auto-attacks heal Vardorvis for 50% of the damage dealt.
+*[[The Maiden of Sugadinti]] (within the [[Theatre of Blood]]) - Throws blood spots that when stood in, heal Maiden as well as drain the player's prayer.
+*[[Lowerniel Drakan]] fought during the finale of [[The Blood Moon Rises]].
+
+==Exceptions==
+There are some instances in which players cannot leech health from certain enemies or bosses:
+* Zebak - Has immunity to [[Blood spells]] and other sources with the life-leech tag.{{CiteTwitter|author=Mod Ash|url=https://twitter.com/JagexAsh/status/1573340298566324229|date=23 September 2022|archiveurl=https://reldo.runescape.wiki/i/106072|archivedate=01 October 2022|quote=Looks intentional - its devs have put a setting on it that blocks 'life-leech' effects.}}
+* [[Tumeken's Warden]] and [[Elidinis' Warden]] cannot be healed off of [[blood spells]].
+* The [[wight]]s fought during the final act of [[Desert Treasure II - The Fallen Empire]] are unaffected by life-leeching effects.{{CiteTwitter|author=Mod Ash|url=https://twitter.com/JagexAsh/status/1724059922260754638|date=13 November 2023|archiveurl=https://reldo.runescape.wiki/i/27963850|archivedate=13 April 2026|quote=[is Amulet of Blood Fury not meant to work on Sliske's Weights in DT2? (...)] (...) they do appear to have the 'immune to life-leech effects' setting on them.}}
+* [[Sotetseg]] within the [[Theatre of Blood]] is immune to [[Blood spells]].
+* [[Lowerniel Drakan]] fought during the finale of [[The Blood Moon Rises]].
+
+==References==
+{{Reflist}}
+
+[[Category:Combat]]

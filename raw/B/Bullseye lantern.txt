@@ -1,0 +1,111 @@
+{{External|rs}}
+{{Infobox Item
+|version1 = Unlit
+|version2 = Lit
+|name = Bullseye lantern
+|image1 = [[File:Bullseye lantern.png]]
+|image2 = [[File:Bullseye lantern (lit).png]]
+|release = [[14 March]] [[2005]]
+|update = Lumbridge Swamp Caves
+|members = Yes
+|quest = No
+|tradeable1 = Yes
+|tradeable2 = No
+|equipable = No
+|stackable = No
+|noteable1 = Yes
+|noteable2 = No
+|options1 = Drop
+|options2 = Extinguish, Drop
+|examine1 = A sturdy steel lantern.
+|examine2 = A sturdy steel lantern casting a bright beam.
+|value = 420
+|weight = 1.360
+|respawn = 100
+|exchange1 = Yes
+|exchange2 = No
+|id1 = 4548
+|id2 = 4550
+}}
+{{Synced switch
+|version1 = [[File:Bullseye lantern detail.png|left|100px]]
+|version2 = [[File:Bullseye lantern (lit) detail.png|left|120px]]
+}}
+A '''bullseye lantern''' is a [[light source]] used to illuminate dark areas with the highest brightness value of three. Lighting it with a [[tinderbox]] requires 49 [[Firemaking]]. Creating one from scratch requires 49 [[Smithing]] to make the [[bullseye lantern (unf)]] and 49 [[Crafting]] to make the [[lantern lens]]. Adding a lens to the unfinished bullseye lantern makes a [[bullseye lantern (empty)]] which must be filled up with [[lamp oil]] by distilling [[swamp tar]] in a [[lamp oil still]] at the [[Chemist's house]] in [[Rimmington]] or at [[Miltog's Lamps]] in [[Dorgesh-Kaan]].
+
+[[Lantern lens]], [[sapphire]]s, and [[emerald lens]] can be swapped with each other when the lantern is finished and unlit. Inserting the [[lantern lens]] requires 49 Crafting (cannot be boosted), inserting the [[sapphire]] lens requires 20 Crafting, and the [[emerald lens]] has no requirements.
+Bullseye lanterns do not ignite swamp gas in the [[Lumbridge Swamp Caves]] and they will not extinguish when falling into water except in the [[Abandoned Mine]]. In the [[Sophanem Dungeon]], the [[Scarab mage]] has a rare attack that magically extinguishes light sources including bullseye lanterns. Activating the scarab trap in the Sophanem Dungeon and falling into the trap extinguishes all light sources as well.
+
+==Firemaking info==
+{{Firemaking info
+|version = Unlit
+|name = Bullseye lantern
+|level = 49
+|type = light
+}}
+
+==Creation==
+<tabber>
+Normal=
+{{Recipe
+|members = Yes
+|ticks = 2
+|facilities = Lamp oil still
+|mat1 = Bullseye lantern (empty)
+|mat2 = Swamp tar
+|output1 = Bullseye lantern
+}}
+|-|
+Emerald lens=
+{{Recipe
+|members = Yes
+|ticks = 0
+|mat1 = Emerald lantern
+|mat1cost = No
+|mat1pic = Emerald lantern (lit)
+|mat2 = Lantern lens
+|output1 = Bullseye lantern
+|output2 = Emerald lens
+|output2cost = No
+}}
+|-|
+Sapphire lens=
+{{Recipe
+|members = Yes
+|ticks = 0
+|mat1 = Sapphire lantern
+|mat1cost = No
+|mat1pic = Sapphire lantern (lit)
+|mat2 = Lantern lens
+|output1 = Bullseye lantern
+|output2 = Sapphire
+}}
+</tabber>
+
+==Products==
+{{Uses material list|Bullseye lantern}}
+
+==Item sources==
+{{Drop sources|Bullseye lantern}}
+
+===Spawns===
+{{ItemSpawnTableHead}}
+{{ItemSpawnLine|name=Bullseye lantern|location=[[Darkmeyer]] - [[Lady Nadezhda Shadum]]'s house ({{FloorNumber|uk=1}})|members=Yes|3613,3337|leagueRegion=Morytania}}
+{{ItemSpawnTableBottom}}
+
+===Shop locations===
+{{Store locations list|Bullseye lantern}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 15 January 2015
+|update = Zulrah's_Snakelings
+|change = The different states of bullseye lanterns have had their names changed to avoid confusion in trading.
+}} 
+{{Subject changes footer}}
+
+==Trivia==
+* Despite being unable to add a lantern lens to a finished bullseye lantern below 49 Crafting with a boost, it is possible to add a lantern lens to an [[Bullseye lantern (unf)|''unfinished'' bullseye lantern]] below 49 Crafting with a boost.
+
+{{Light sources}}

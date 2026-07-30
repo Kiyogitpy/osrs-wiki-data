@@ -1,0 +1,52 @@
+{{Infobox Item
+|name = Marlin scales
+|image = [[File:Marlin scales.png]]
+|release = [[19 November]] [[2025]]
+|update = Sailing is OUT TODAY!
+|members = Yes
+|quest = No
+|tradeable = Yes
+|equipable = No
+|stackable = Yes
+|noteable = Yes
+|options = Drop
+|examine = Small shiny scales.
+|value = 50
+|weight = 0.000
+|exchange = Yes
+|id = 32362
+}}
+[[File:Marlin scales detail.png|130px|left]]
+'''Marlin scales''' is a [[Herblore secondaries|Herblore secondary]] used to make [[extended stamina potion]]s, requiring one scale per dose. It can be obtained by using a knife on a [[raw marlin]] from [[deep sea trawling]], yielding three scales per marlin upon success, whose chance scales with the player's [[Cooking]] level.
+
+If cutting on a [[chum facility]], players will receive scales equal to three times the number of marlin cut on that tick, assuming a successful cut. For example, a [[chum spreader]] can cut 4 marlins per tick, yielding a potential 12 marlin scales per tick.
+
+==Creation==
+{{Recipe
+|members = Yes
+|ticks = 3
+|tools = Knife
+|mat1 = Raw marlin
+|output1 = Marlin scales
+|output1quantity = 3
+|output2 = Fine fish offcuts
+|output2quantity = 1
+|skill1 = cooking
+|skill1lvl = 1
+|skill1exp = 2
+}}
+
+===Cut chance===
+{{DropLogProject|jagex=yes|success=yes}}
+{{Skilling success chart|label=Marlin scales success rate
+|label1=Marlin scales|low1=50|high1=255|req1=1|color1=green|image1=Marlin scales.png
+}}
+
+==Money making==
+{{Mmgsection|Cutting raw marlin}}
+
+==Products==
+{{Uses material list|Marlin scales}}
+
+{{Herblore secondaries}}
+{{Deep sea fishing}}

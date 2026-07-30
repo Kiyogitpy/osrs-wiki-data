@@ -1,0 +1,77 @@
+{{Infobox Scenery
+|version1 = 1
+|version2 = 2
+|version3 = 3
+|version4 = 4
+|version5 = 5
+|version6 = 6
+|name = Gap
+|image1 = [[File:Canifis Rooftop Course (2).png|300px]]
+|image2 = [[File:Canifis Rooftop Course (3).png|300px]]
+|image3 = [[File:Canifis Rooftop Course (4).png|300px]]
+|image4 = [[File:Canifis Rooftop Course (5).png|300px]]
+|image5 = [[File:Canifis Rooftop Course (7).png|300px]]
+|image6 = [[File:Canifis Rooftop Course (8).png|300px]]
+|release = [[5 December]] [[2013]]
+|update = Rooftop Agility Courses
+|members = Yes
+|quest = None
+|location = [[Canifis Rooftop Course]]
+|options = Jump
+|examine1 = It's a looooooong way down!
+|examine2 = Don't look down!
+|examine3 = Parkour; Go!
+|examine4 = Less examiney, more jumpy!
+|examine5 = It's not that far across...
+|examine6 = Try not to belly-flop.
+|map1 = {{Map|x=3505|y=3498|plane=2|r=4|mapID=-1|mtype=square}}
+|map2 = {{Map|x=3496|y=3504|plane=2|r=4|mapID=-1|mtype=square}}
+|map3 = {{Map|x=3485|y=3499|plane=2|r=4|mapID=-1|mtype=square}}
+|map4 = {{Map|x=3478|y=3491|plane=3|r=4|mapID=-1|mtype=square}}
+|map5 = {{Map|x=3503|y=3476|plane=3|r=4|mapID=-1|mtype=square}}
+|map6 = {{Map|x=3510|y=3483|plane=2|r=4|mapID=-1|mtype=square}}
+|id1 = 14844
+|id2 = 14845
+|id3 = 14848
+|id4 = 14846
+|id5 = 14847
+|id6 = 14897
+}}
+The '''gap''' is an [[Agility]] obstacle found multiple times within the [[Canifis Rooftop Course]]. An Agility level of 40 is required to pass the obstacle, which will then grant the player Agility experience.
+
+==Agility info==
+{{Agility info
+|version1 = 1
+|version2 = 2
+|version3 = 3
+|version4 = 4
+|version5 = 5
+|version6 = 6
+|name = Gap
+|level = 40
+|xp1 = 8
+|xp2 = 8
+|xp3 = 10
+|xp4 = 8
+|xp5 = 11
+|xp6 = 175
+|course = [[Canifis Rooftop Course]]
+|type = Obstacle
+}}
+===Success chance===
+The chance to successfully jump across the third gap (between the tannery and the general store) ranges from around 88% at level 40 Agility, up to a 100% success rate at level 64.{{CiteDiscord|author=Mod Ash|url=https://discord.com/channels/324132423636090880/431834766325841920/1469278345630843030|date=2026-02-06|archiveurl=https://reldo.runescape.wiki/i/27962766#chat-messages-431834766325841920-1469278345630843030|archivedate=7 March 2026|quote=Yup, the success chance is interpolated linearly between 69% at level 1 (if that were allowed) and 118% at level 99 (where anything over 100% is simply guaranteed success). You can calculate the chance for your level by interpolating btween those points.|image=Ash Canifis Rooftop gap success rate.png|ctximage=Ash Canifis Rooftop gap success rate (query).png|ctxquote=Good morning Ash, hope you're doing well. Do you happen to know how much of an impact an increased agility level has on the likelihood of failing the Canifis rooftop course specifically? Is there a formula, or is it a fixed rate that I just got lucky in avoiding?}}
+{{Skilling success chart|label=Gap|label1=Jump success rate|xlabel=Agility level|low1=175|high1=300|req1=40|color1=#446644|image1=Agility icon.png|showbefore=no}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 15 May 2024
+|update = Further Project Rebalance (Skilling) & Varlamore Changes
+|change = The fifth gap jump between the [[Hair of the Dog]] inn and the bank can no longer be failed.
+}}
+{{Subject changes footer}}
+
+==References==
+{{Reflist}}
+
+{{Agility rooftop obstacles}}

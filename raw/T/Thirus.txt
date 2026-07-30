@@ -1,0 +1,54 @@
+{{Infobox NPC
+|name = Thirus
+|image = [[File:Thirus.png|120px]]
+|release = [[19 May]] [[2016]]
+|update = Sand Crabs & Soul Bearers
+|members = Yes
+|race = [[Dwarf (race)|Dwarf]] ([[Imcando_dwarf#Status|Imcando-descendant]])
+|location = [[Lovakengj]]
+|shop = [[Thirus Urkar's Fine Dynamite Store]]
+|gender = Male
+|options = Talk-to, Trade, Claim
+|examine = A dynamite salesman.
+|map = {{Map|name=Thirus|1517,3834|mtype=pin}}
+|id = 8546,8547
+|leagueRegion = Kourend
+}}
+[[File:Thirus chathead.png|left]]
+'''Thirus Urkar''' is the owner of [[Thirus Urkar's Fine Dynamite Store]] in [[Lovakengj]].
+
+The player can claim 20, 40, or 80 free [[dynamite]] from Thirus once each day with completion of the medium, hard, or elite [[Kourend & Kebos Diary]], respectively. The quickest teleport to Thirus is teleporting to Xeric's Inferno using [[Xeric's talisman]].
+
+==Free dynamite==
+The value of the dynamite obtained each day is as follows:
+
+{| class="wikitable"
+|-
+! Medium !! Hard !! Elite
+|-
+| {{Coins|{{GEP|Dynamite}}*20}}
+| {{Coins|{{GEP|Dynamite}}*40}}
+| {{Coins|{{GEP|Dynamite}}*80}}
+|-
+|}
+
+==Stock==
+{{StoreTableHead|sellmultiplier=11500|buymultiplier=500|delta=10|bucket=No}}
+{{StoreLine|name=Dynamite|stock=2000|restock=2500}}
+{{StoreLine|name=Tinderbox|stock=2|restock=3}}
+{{StoreTableBottom}}
+
+==Dialogue==
+{{Hastranscript|npc}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 8 May 2024
+|update = Project Rebalance: Skilling & Poll 81 MTA Changes
+|change = Lowered the price of dynamite at Thirus Urkar's Fine Dynamite Store from 1,150 to 575 and increased the stock from 1,000 to 2,000.
+}}
+{{Subject changes footer}}
+
+{{Lovakengj}}
+[[Category:Dwarves]]

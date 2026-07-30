@@ -1,0 +1,149 @@
+{{External|rs|rsc}}
+{{Infobox Monster
+|version1 = No hood
+|version2 = Hood
+|name = Highwayman
+|image1 = [[File:Highwayman.png|250x250px]]
+|image2 = [[File:Highwayman (hood).png|250x250px]]
+|release1 = [[21 January]] [[2001]]
+|release2 = [[26 September]] [[2005]]
+|update1 = Newsletter 1
+|update2 = New graphics for Port Sarim, Rimmington and Thurgo's Peninsula
+|members = No
+|combat = 5
+|size = 1
+|examine = He holds up passers by.
+|xpbonus = 0
+|max hit = 1
+|aggressive = Yes
+|poisonous = No
+|attack style = [[Stab]]
+|attack speed = 4
+|respawn = 100
+|hitpoints = 13
+|att = 2
+|str = 2
+|def1 = 2
+|def2 = 4
+|mage = 1
+|range = 1
+|attbns = 6
+|strbns = 7
+|amagic = 0
+|mbns = 0
+|arange = 0
+|rngbns = 0
+|dstab = 0
+|dslash = 3
+|dcrush = 2
+|dmagic = 0
+|dlight = 2
+|dstandard = 2
+|dheavy = 2
+|poisonresistance = 0
+|venomresistance = 0
+|immunecannon = No
+|immunethrall = No
+|dropversion1 = No hood
+|dropversion2 = Hood
+|id1 = 518
+|id2 = 519
+}}
+{{Synced switch
+|version1 = [[File:Highwayman chathead.png|left]]
+|version2 = [[File:Highwayman (hood) chathead.png|left]]
+}}
+'''Highwaymen''' are a level five NPC which are aggressive towards players below a combat level of 11. One will always exclaim {{Overhead|Stand and deliver!}} when they target a player. Players with a [[Combat level]] below 11 are advised to quickly run past when encountering them.
+
+==Locations==
+{{LocTableHead}}
+{{LocLine
+|name = Highwayman
+|location = North of [[Seers' Village]]
+|levels = 5
+|members = Yes
+|mapID = 0
+|plane = 0
+|x:2735,y:3521|x:2749,y:3521
+|mtype = pin
+|dropversion = No hood
+|leagueRegion = kandarin
+}}
+{{LocLine
+|name = Highwayman
+|location = South of [[Draynor Manor]]
+|levels = 5
+|members = No
+|mapID = 0
+|plane = 0
+|x:3110,y:3295
+|mtype = pin
+|dropversion = No hood
+|leagueRegion = misthalin
+}}
+{{LocLine
+|name = Highwayman
+|location = South of [[Falador]]
+|levels = 5
+|members = No
+|mapID = 0
+|plane = 0
+|x:3007,y:3273|x:3009,y:3280
+|mtype = pin
+|dropversion = No hood,Hood
+|leagueRegion = asgarnia
+}}
+{{LocLine
+|name = Highwayman
+|location = West of [[Piscarilius]] docks
+|levels = 5
+|members = Yes
+|mapID = 0
+|plane = 0
+|x:1762,y:3695
+|mtype = pin
+|dropversion = No hood
+|leagueRegion = kourend
+}}
+{{LocTableBottom}}
+
+==Drops (no hood)==
+{{DropLogProject|jagex=yes}}
+
+{{Average drop value|Highwayman#No hood|mobname=highwayman}}
+===100%===
+{{DropsTableHead|dropversion=No hood}}
+{{DropsLine|name=Black cape|quantity=1|rarity=Always}}
+{{DropsLine|name=Iron bolts|namenotes={{(m)}}|quantity=2-12|rarity=5/100}}
+{{DropsLine|name=Bones|quantity=1|rarity=Always}}
+{{DropsTableBottom}}
+
+==Drops (hood)==
+''This highwayman is found south of [[Falador]], near the [[South Falador Farm]].''
+{{DropLogProject|jagex=yes}}
+===100%===
+{{DropsTableHead|dropversion=Hood}}
+{{DropsLine|name=Bones|quantity=1|rarity=Always}}
+{{DropsTableBottom}}
+
+==Dialogue==
+{{Hastranscript|npc}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|daterange = 7 – 15 February 2005
+|change = The NPC was graphically updated.
+}}
+{{Subject changes footer}}
+===Gallery (historical)===
+{|style="text-align: center" cellpadding="15"
+|[[File:Highwayman (historical).png|center|300x150px]]
+|[[File:Highwayman.png|center|300x150px]]
+|-
+|29 March 2004 –<br/>7-15 February 2005
+|7-15 February 2005 –<br/>present
+|}
+
+==Trivia==
+* Even though the hooded highwayman appears to have a slash attack style, and his attack makes a slashing sound, his attacks are still counted as stab attacks. This means the player's stab defence affects the chance of getting hit.

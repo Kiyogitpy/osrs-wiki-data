@@ -1,0 +1,227 @@
+{{External|rs=Bubbles}}
+{{Multi Infobox
+|text1 = Follower
+|item1 =
+{{Infobox NPC
+|version1 = Regular
+|version2 = Great blue
+|name1 = Heron
+|name2 = Great blue heron
+|image1 = [[File:Heron (follower).png|280px]]
+|image2 = [[File:Great blue heron (follower).png|280px]]
+|release1 = [[5 November]] [[2015]]
+|release2 = [[24 March]] [[2021]]
+|update1 = Skilling Pets & Deadman Tweaks
+|update2 = Fishing Skill Boss and Easter Event
+|members = Yes
+|race = [[Bird]]
+|location1 = [[Fishing]] training
+|location2 = [[Tempoross]]
+|options = Talk-to, Metamorphosis, Pick-up
+|examine = A long-legged bird that likes to fish.
+|map = No
+|id1 = 6715,6722
+|id2 = 6817,10636
+|leagueRegion1 = General
+|leagueRegion2 = Desert
+}}
+|text2 = Item
+|item2 =
+{{Infobox Item
+|version1 = Regular
+|version2 = Great blue
+|name1 = Heron
+|name2 = Great blue heron
+|image1 = [[File:Heron.png]]
+|image2 = [[File:Great blue heron.png]]
+|release1 = [[5 November]] [[2015]]
+|release2 = [[24 March]] [[2021]]
+|update1 = Skilling Pets & Deadman Tweaks
+|update2 = Fishing Skill Boss and Easter Event
+|members = Yes
+|quest = No
+|tradeable = No
+|equipable = No
+|stackable = No
+|noteable = No
+|options = Drop
+|examine = Smells a little fishy.
+|value = 1
+|alchable = No
+|weight = 0.015
+|id1 = 13320
+|id2 = 25600
+|leagueRegion1 = General
+|leagueRegion2 = Desert
+}}
+}}
+{{Synced switch
+|version1 = [[File:Heron chathead.png|left]]
+|version2 = [[File:Great blue heron chathead.png|left]]
+|version3 = [[File:Heron detail.png|left|150px]]
+|version4 = [[File:Great blue heron detail.png|left|150px]]
+}}
+The '''heron''' is a members-only skilling [[pet]] that can be obtained while training [[Fishing]]. The chances of getting it are dependent on the player's Fishing level, and the time it takes to gather a resource.
+
+A heron can be turned into a great blue heron by feeding it 3,000 [[spirit flakes]]. The recolouring can be reversed by feeding the great blue heron any raw fish, while one spirit flake can be used to turn it back to blue.
+
+When a player receives the pet, it will automatically try to appear as their follower. At the same time, a message in the [[Chat Interface|chatbox]] will state {{mes|You have a funny feeling like you're being followed.|color=red}} However, if a player receives a pet while having a follower out (for example, a [[cat]]), it will be placed into their [[inventory]]. When this occurs, the message in the chatbox will instead state {{mes|You feel something weird sneaking into your backpack.|color=red}} This message also occurs if there is one last inventory space while the player already has a pet following them, in which case the pet will appear in the inventory instead and the resource dropped to the ground.{{CiteTwitter|author=Mod Ash|url=https://twitter.com/JagexAsh/status/1033777201815191558|date=26 August 2018|archiveurl=https://reldo.runescape.wiki/i/102833|archivedate=30 May 2020|quote=Yes, though skilling features will aim to avoid that by putting a new pet in your inventory ahead of whatever skilling resource you were about to be given.}}
+
+On death, if a player loses their pet (as a follower or in your inventory) it will wander around for 30 seconds before disappearing completely. It can then be reclaimed from [[Probita]] in [[East Ardougne]].
+
+==Drop rate==
+Shown below are the base chances of receiving a heron.
+
+A player's actual chances of receiving it is '''1 in ''B'' - (''Lvl'' * 25)''', where ''B'' is the base chance and ''Lvl'' is the player's Fishing level. The only exception is [[Fishing Trawler]], which offers a 1/5000 chance  to obtain a heron following a successful trip at minimum, scaling up to a 1/2,500 chance with full contribution.{{CiteTwitter|author=Mod Ash|url=https://twitter.com/JagexAsh/status/1508852870308839433|date=29 March 2022|archiveurl=https://reldo.runescape.wiki/i/97621|archivedate=7 June 2023|quote=Looks to me like it scales with contribution, rather than having such a step.}} With minnows and karambwanji, the pet chance is rolled once each time fish are obtained (i.e. when experience is given), regardless of the number that were fished.
+
+The fastest method on average to receive the heron is through [[Tick manipulation|2-tick]] fishing, specifically sharks. If not using tick manipulation, anglerfish with [[diabolic worms]] are the fastest alternative. Using [[shark lure]]s to catch sharks reduces the drop rate of the heron, making it 4x, 5x, or 6x rarer depending on if you use 1, 3, or 5 lures at once respectively.
+
+To find the pet chance for a method at a given level, refer to the [[Calculator:Skill pet chance|skill pet chance calculator]].
+
+{| class="wikitable sortable"
+|-
+!Fish
+!Base chance
+|-
+|[[Raw shrimps|Shrimps]]/[[Raw anchovies|Anchovies]]
+|870,330
+|-
+|[[Raw karambwanji|Karambwanji]]
+|443,697
+|-
+|[[Raw sardine|Sardines]]/[[Raw herring|Herring]]
+|1,056,000
+|-
+|[[Big fishing net|Big net]] fishing
+|1,147,827
+|-
+|[[Raw trout|Trout]]/[[Raw salmon|Salmon]]
+|923,616
+|-
+|[[Raw pike|Pike]]
+|305,792
+|-
+|[[Raw rainbow fish|Rainbow fish]]
+|137,739
+|-
+|[[Raw tuna|Tuna]]/[[Raw swordfish|Swordfish]]
+|257,770
+|-
+|[[Raw lobster|Lobster]]
+|116,129
+|-
+|[[Aerial fishing]]
+|636,833
+|-
+|[[Raw cave eel|Cave eels]]  <!-- NOT in the ash picture-->
+|257,770{{CiteTwitter|author=Mod Ash|url=https://twitter.com/JagexAsh/status/1533859319988486149|date=6 June 2022|archiveurl=https://reldo.runescape.wiki/i/99416|archivedate=9 July 2022|quote=Same as for tuna: 257,770 No, spirit flakes don't give an extra pet roll.}}
+|-
+|[[Raw monkfish|Monkfish]]
+|138,583
+|-
+|[[Raw karambwan|Karambwan]]
+|170,874
+|-
+|[[Leaping trout]]
+|rowspan="3"|1,280,862
+|-
+|[[Leaping salmon]]
+|-
+|[[Leaping sturgeon]]
+|-
+|[[Raw shark|Sharks]]
+|82,243
+|-
+|[[Infernal eel]]s
+|165,000
+|-
+|[[Raw anglerfish|Anglerfish]]
+|78,649
+|-
+|[[Minnow]]
+|977,778
+|-
+|[[Raw dark crab|Dark crabs]]
+|149,434
+|-
+|[[Sacred eel]]s
+|99,000
+|-
+|[[Fishing Trawler]] minigame  <!-- NOT in the ash picture-->
+|5,000{{efn|Requires successful mini-game completion. Scales up to 1/2500 with a full contribution meter.}}{{CiteTwitter|author=Mod John C|url=https://twitter.com/JagexJohnC/status/686552122003947525|date=11 January 2016|archiveurl=https://reldo.runescape.wiki/i/99927|archivedate=26 May 2020|quote=Your level doesn't help with Trawler, it is the one exception.}}
+|-
+|[[Raw guppy|Guppies]]
+|820,330
+|-
+|[[Raw cavefish|Cavefish]]
+|300,792
+|-
+|[[Raw tetra|Tetra]]
+|257,770
+|-
+|[[Raw catfish|Catfish]]
+|152,120
+|-
+|[[Raw swordtip squid|Swordtip squid]]
+|257,770{{CiteNews|url=https://secure.runescape.com/m=news/a=13/more-sailing-and-interface-changes?oldschool=1|title=More Sailing and Interface Changes|newsdate=17 December 2025|name=Sailing}}
+|-
+|[[Raw jumbo squid|Jumbo squid]]
+|257,770{{NamedRef|Sailing}}
+|-
+|[[Raw giant krill|Giant krill]]
+|257,770{{NamedRef|Sailing}}
+|-
+|[[Raw haddock|Haddock]]
+|247,770{{NamedRef|Sailing}}
+|-
+|[[Raw yellowfin|Yellowfin]]
+|237,770{{NamedRef|Sailing}}
+|-
+|[[Raw halibut|Halibut]]
+|227,770{{NamedRef|Sailing}}
+|-
+|[[Raw bluefin|Bluefin]]
+|217,770{{NamedRef|Sailing}}
+|-
+|[[Raw marlin|Marlin]]
+|207,770{{NamedRef|Sailing}}
+|-
+|[[Leechfin]]
+|1,847,827{{CiteNews|url=https://secure.runescape.com/m=news/summer-sweep-up-gear--pvm-changes?oldschool=1|title=Summer Sweep-Up Gear & PvM Changes|newsdate=2026-07-22|quote=Leechfin fishing offers a small chance of dropping the Heron pet upon successful fishing.}}{{CiteDiscord|author=Mod Rice|url=https://discord.com/channels/177206626514632704/269673599554551808/1529480313032413245|date=2026-07-22|archivedate=2026-07-22|archiveurl=https://reldo.runescape.wiki/i/27964230#chat-messages-269673599554551808-1529480313032413245|quote=1847827}}
+|}
+{{notelist}}
+Note: The Heron cannot be obtained from Harpoonfish at the [[Tempoross]] activity.<!--
+idk if it's worth preserving outdated references but i will put them here if reldo ever needs them
+
+{{CiteTwitter|author=Mod John C|url=https://twitter.com/JagexJohnC/status/686516599533219840|date=11 January 2016|archiveurl=https://archive.is/W8tG5|archivedate=26 May 2020|quote=Skill Pet Drop Rates part 2 - Heron! [https://pbs.twimg.com/media/CYb_NYdWcAQnXLT.png]}}
+
+{{CiteTwitter|author=Mod Munro|url=https://twitter.com/JagexMunro/status/1095752074099339264|date=13 February 2019|archiveurl=https://reldo.runescape.wiki/i/106227|archivedate=25 March 2019|quote=As I mentioned on the Q & A, here are the pictures of the drop rates for various parts of Kebos. This time with the correct drop rate for the pieces of the Brimstone Ring.}}
+
+{{CiteTwitter|author=Mod Roq|url=https://twitter.com/JagexRoq/status/877937098858409985|date=22 June 2017|archiveurl=https://reldo.runescape.wiki/i/105980|archivedate=26 May 2020|quote=Infernal skilling drop rates:
+Heron = 1/160000 - (fishing level*25)
+Rocky = 1/176743 - (thieving level*25)}}
+
+{{CiteVideo|author=Old School RuneScape|title=DMM Rework/Torag's Hammers/Shackle - OSRS Q&A|url=https://www.youtube.com/watch?v=q7Sncg503ZI&t=26m33s|timestamp=00:26:33|date=6 July 2017|site=YouTube}}{{CiteTwitter|author=Mod Ash|url=https://twitter.com/JagexAsh/status/956959341189492738|date=26 January 2018|archiveurl=https://archive.is/a2GWx|archivedate=10 June 2023|quote=Depends on your level, as usual, based off about 1 / 980k.}}
+
+{{CiteTwitter|author=Mod Ash|url=https://twitter.com/JagexAsh/status/1613878887842291713?s=20|date=13 Jan 2023|archiveurl=https://web.archive.org/web/20230114144127/https://twitter.com/JagexAsh/status/1613878887842291713?s=20|quote=For tetra, which isn't yet listed, the base number would be 257,770.}}{{CiteTwitter|author=Mod Ash|url=https://twitter.com/JagexAsh/status/1618217406928949253|date=25 January 2023|archiveurl=https://archive.ph/zJAHV|archivedate=26 January 2023|quote=[What about the rate for Guppy and Cavefish?] Same number.}}-->
+
+==Dialogue==
+{{Hastranscript|npc}}
+
+==Trivia==
+*The heron's dialogue is a quote from the 2003 film ''{{WP|Finding Nemo}}'', in which Nigel, a pelican, attempts to save Dory and Marlin from seagulls by transporting them away in his mouth.
+*The heron's dialogue is similar to a quote from ''Terminator 2: Judgement Day'' when Sarah Connor is fleeing the T1000 in the mental hospital. "Come with me if you want to live!"
+*The great blue heron's dialogue makes multiple references:
+**If offered burnt fish, the player will state that it is valuable, referring to other players who collect piles of burnt food.
+***The heron's reply calling the player a dancing donkey is a combination of a reference to celebrity chef Gordon Ramsay and the [[Dancing Donkey Inn]].
+**If offered a cooked fish, the heron will demand that the player uncook it; when the player states that they cannot, the heron in turn remarks about a cat who mastered uncooking, referring to [[Evil Bob]] and [[ScapeRune]].
+**If offered eel sushi, the heron will talk about "bird culture", a reference to the popular cartoon ''Rick and Morty''.
+***Likewise, the quote "How could a member of my own house say something so horrible?" is a reference to the popular cartoon ''Avatar: The Last Airbender''.
+
+==References==
+{{Reflist}}
+
+{{Pets}}
+{{Tempoross}}
+[[Category:Birds]]
+[[Category:Collection log items]]

@@ -1,0 +1,394 @@
+==Suggested equipment==
+{{Equipment|align=right
+|head = Graceful hood
+|cape = Spottier cape
+|neck = 
+|ammo =
+|weapon = 
+|torso = Graceful top
+|legs = Graceful legs
+|shield = 
+|gloves = Smiths gloves (i)
+|boots = Boots of lightness
+|ring = Ring of endurance
+}}
+It is highly recommended to wear [[weight-reducing clothing]] to save run energy while moving heavy ore and smelted bars and for maximum efficiency. To run continuously, [[stamina potion]]s must be used, therefore run energy restoration rates are irrelevant compared to weight reduction, which is why some other pieces of weight-reducing clothing are preferred over the corresponding [[graceful outfit|graceful]] pieces. A [[ring of endurance]] is marginally helpful. Ironmen might prefer to use the [[Explorer's ring]] and [[Agility cape]]'s run energy restores to save stamina potions. For players with less than 60 Smithing, the [[ring of charos]] will provide a 50% discount on the periodic 10-minute fee, reducing the fee from 2,500 coins to 1,250 coins.
+
+[[Ice gloves]] or [[Smiths gloves (i)]] are recommended for convenience in retrieving the smelted ore, as when worn the bars are cooled automatically. If not wearing gloves, then a [[bucket of water]] is needed in the inventory. A [[coal bag]] is highly recommended if using an ore that requires coal, as it nearly halves the required trips. [[Goldsmith gauntlets]] are also carried when smelting gold, and swapped to before experience is received. The rest of the inventory should be filled with [[ore]]. Stamina potions and gold are withdrawn and used as needed to restore energy and pay fees.
+
+[[Smithing catalyst]]s can be used to double the experience received for smelting ores that require coal, though they do not further reduce the amount of coal needed in Blast Furnace. It is not recommended to use them here as gathering meaningful amounts of the catalyst takes considerable effort in the [[Giants' Foundry]], they cannot be purchased for gold, they cannot be used on gold ore, and they each occupy another inventory slot, as they do not stack.
+{{Clear|right}}
+
+==Possible methods==
+'''Note: A maximum of 254 [[coal]] and 28 primary [[ore]] can be deposited in the furnace at once. A maximum of 28 [[bar]]s of each type can be stored waiting for pickup.'''
+
+===Single-bar method===
+Smelting a single type of ore into bars is the simplest method of using the Blast Furnace.
+
+====Hourly rates====
+{| class="wikitable sortable align-center-1 align-center-2 align-left-3" style="text-align:right;"
+! Level
+! colspan="2" |Bar
+! colspan="3" |Bars/h<!-- assume 29 ticks per lap, mult by .98 for lag, round down to "clean" number, yadda yadda yadda -->
+! colspan="3" |XP/h
+! colspan="3" |GP/h
+|-
+|1
+|{{plinkt|Bronze bar|txt=Bronze}}
+|2900||{{NoBorder|–}}||3400
+|18.0k||{{NoBorder|–}}||20.1k
+|{{NoCoins|({{GEP|Bronze bar}} - {{GEP|Copper ore}} - {{GEP|Tin ore}}) * 2900 - (72000 + {{GEP|Stamina potion(4)|9}})}}
+|{{NoBorder|–}}
+|{{NoCoins|({{GEP|Bronze bar}} - {{GEP|Copper ore}} - {{GEP|Tin ore}}) * 3400 - (72000 + {{GEP|Stamina potion(4)|9}})}}
+|-
+|15
+|{{plinkt|Iron bar|txt=Iron}}
+|5800||{{NoBorder|–}}||6850
+|72.5k||{{NoBorder|–}}||85.6k
+|{{NoCoins|({{GEP|Iron bar}} - {{GEP|Iron ore}}) * 5800 - (72000 + {{GEP|Stamina potion(4)|9}})}}
+|{{NoBorder|–}}
+|{{NoCoins|({{GEP|Iron bar}} - {{GEP|Iron ore}}) * 6850 - (72000 + {{GEP|Stamina potion(4)|9}})}}
+|-
+|20
+|{{plinkt|Silver bar|txt=Silver}}
+|5800||{{NoBorder|–}}||6850
+|78.9k||{{NoBorder|–}}||93.2k
+|{{NoCoins|({{GEP|Silver bar}} - {{GEP|Silver ore}}) * 5800 - (72000 + {{GEP|Stamina potion(4)|9}})}}
+|{{NoBorder|–}}
+|{{NoCoins|({{GEP|Silver bar}} - {{GEP|Silver ore}}) * 6850 - (72000 + {{GEP|Stamina potion(4)|9}})}}
+|-
+|30
+|{{plinkt|Steel bar|txt=Steel}}
+|4650||{{NoBorder|–}}||5450
+|81.4k||{{NoBorder|–}}||95.4k
+|{{NoCoins|({{GEP|Steel bar}} - {{GEP|Coal}} - {{GEP|Iron ore}}) * 4650 - (72000 + {{GEP|Stamina potion(4)|9}})}}
+|{{NoBorder|–}}
+|{{NoCoins|({{GEP|Steel bar}} - {{GEP|Coal}} - {{GEP|Iron ore}}) * 5450 - (72000 + {{GEP|Stamina potion(4)|9}})}}
+|-
+|40
+|{{plinkt|Gold bar|txt=Gold}}
+|5600||{{NoBorder|–}}||6600
+|314.7k||{{NoBorder|–}}||370.9k
+|{{NoCoins|({{GEP|Gold bar}} - {{GEP|Gold ore}}) * 5600 - (72000 + {{GEP|Stamina potion(4)|9}})}}
+|{{NoBorder|–}}
+|{{NoCoins|({{GEP|Gold bar}} - {{GEP|Gold ore}}) * 6600 - (72000 + {{GEP|Stamina potion(4)|9}})}}
+|-
+|50
+|{{plinkt|Mithril bar|txt=Mithril}}
+|3150||{{NoBorder|–}}||3700
+|94.5k||{{NoBorder|–}}||111.0k
+|{{NoCoins|({{GEP|Mithril bar}} - {{GEP|Coal|2}} - {{GEP|Mithril ore}}) * 3150 - (72000 + {{GEP|Stamina potion(4)|9}})}}
+|{{NoBorder|–}}
+|{{NoCoins|({{GEP|Mithril bar}} - {{GEP|Coal|2}} - {{GEP|Mithril ore}}) * 3700 - (72000 + {{GEP|Stamina potion(4)|9}})}}
+|-
+|70
+|{{plinkt|Adamantite bar|txt=Adamantite}}
+|2400||{{NoBorder|–}}||2800
+|90.0k||{{NoBorder|–}}||105.0k
+|{{NoCoins|({{GEP|Adamantite bar}} - {{GEP|Coal|3}} - {{GEP|Adamantite ore}}) * 2400 - (72000 + {{GEP|Stamina potion(4)|9}})}}
+|{{NoBorder|–}}
+|{{NoCoins|({{GEP|Adamantite bar}} - {{GEP|Coal|3}} - {{GEP|Adamantite ore}}) * 2800 - (72000 + {{GEP|Stamina potion(4)|9}})}}
+|-
+|85
+|{{plinkt|Runite bar|txt=Runite}}
+|1900||{{NoBorder|–}}||2250
+|95.0k||{{NoBorder|–}}||112.5k
+|{{NoCoins|({{GEP|Runite bar}} - {{GEP|Coal|4}} - {{GEP|Runite ore}}) * 1900 - (72000 + {{GEP|Stamina potion(4)|9}})}}
+|{{NoBorder|–}}
+|{{NoCoins|({{GEP|Runite bar}} - {{GEP|Coal|4}} - {{GEP|Runite ore}}) * 2250 - (72000 + {{GEP|Stamina potion(4)|9}})}}
+|}
+
+====Bar patterns====
+Each bar has an optimal pattern to minimise the amount of running to the bank. Following these patterns you should never have to run back to the bank with ores, and never have to make a trip just to pick up bars. These patterns assume you have a [[coal bag]] and [[ice gloves]]. It is recommended to collect when returning from coal runs due the delay of smelting ('''adamantite''' and '''runite'''). 
+
+{| class="wikitable align-center-1"
+! Level
+! colspan="2" | Bar
+! Trip 1
+! Trip 2
+! Trip 3
+! Trip 4
+! Trip 5
+|-
+| 1
+| {{plinkt|Bronze bar|txt=Bronze}}
+| 14 '''Copper''', 14 '''Tin''', <u>Collect</u>
+| {{NA}}
+| {{NA}}
+| {{NA}}
+| {{NA}}
+|-
+| 15
+| {{plinkt|Iron bar|txt=Iron}}
+| 28 '''Iron''', <u>Collect</u>
+| {{NA}}
+| {{NA}}
+| {{NA}}
+| {{NA}}
+|-
+| 20
+| {{plinkt|Silver bar|txt=Silver}}
+| 28 '''Silver''', <u>Collect</u>
+| {{NA}}
+| {{NA}}
+| {{NA}}
+| {{NA}}
+|-
+| 30
+| {{plinkt|Steel bar|txt=Steel}}
+| 27 Coal, 27 '''Iron''', <u>Collect</u> <ref>Load furnace with at least 27 coal before starting, or iron bars will be made</ref>
+| {{NA}}
+| {{NA}}
+| {{NA}}
+| {{NA}}
+|-
+| 40
+| {{plinkt|Gold bar|txt=Gold}}
+| 27 '''Gold''', <u>Collect</u> <ref>[[Goldsmith gauntlets]] and [[ice gloves]] switch highly recommended, taking up 1 inventory spot</ref>
+| {{NA}}
+| {{NA}}
+| {{NA}}
+| {{NA}}
+|-
+| 50
+| {{plinkt|Mithril bar|txt=Mithril}}
+| 54 Coal
+| 27 Coal, 27 '''Mithril''', <u>Collect</u>
+| 27 Coal, 27 '''Mithril''', <u>Collect</u>
+| {{NA}}
+| {{NA}}
+|-
+| 70
+| {{plinkt|Adamantite bar|txt=Adamantite}}
+| 54 Coal
+| 27 Coal, 27 '''Adamantite''', <u>Collect</u>
+| {{NA}}
+| {{NA}}
+| {{NA}}
+|-
+| 85
+| {{plinkt|Runite bar|txt=Runite}}
+| 54 Coal
+| 54 Coal
+| 27 Coal, 27 '''Runite'''
+| 54 Coal, <u>Collect</u>
+| 27 Coal, 27 '''Runite''', <u>Collect</u>
+|}
+<references />
+
+===Hybrid method===
+By taking advantage of the [[coal bag]], it is possible to combine the smelting of [[gold ore]] with [[Mithril ore|mithril]], [[Adamantite ore|adamantite]], or [[runite ore]]. This method allows for time-efficient trips for players who wish to reduce the cost of goldsmithing at the Blast Furnace without greatly reducing experience per hour, or for players wishing to add additional experience per hour to traditional single-bar, mithril+ money-making methods at the Blast Furnace. 
+
+The method is relatively simple to execute. An inventory consists of a [[coal bag]], [[goldsmith gauntlets]] or [[ice gloves]] (the other pair being equipped), and 26 gold, mithril, adamantite, or runite ore. Each time a full inventory of gold ore (26) is added to the Blast Furnace, the player will also transport and deposit 26 coal with the coal bag. Every few trips, depending on the ore that is being smelted, the player will forgo an inventory of gold ore to deposit an inventory of the other ore of their choosing. This will occur every two, three, or four trips depending on if the ore is mithril, adamantite, or runite, respectively. There is a small inconvenience, though: the coal bag holds 27 coal, not 26, so upon depositing ore at the conveyor belt, there will be 1 leftover coal in the bag. When banking later, this will cause the option available on the bag to be "empty" rather than "fill", which can cause players to think they have filled up their bag, when they emptied it instead. So, players must remember to either click '''twice''' on the coal bag in the banking interface (once to empty the 1 coal, another to fill up the bag) or use the "empty containers" option next to deposit inventory or alternatively empty out the remaining 1 coal and deposit it at the conveyor belt each trip.
+
+{| class="wikitable align-left-3" style="text-align:center;"
+|+ Ratios
+! Level
+! colspan="2" | Combination
+! Coal
+! Gold
+! Primary
+! Cost per cycle
+|-
+| 50
+| {{plinkp|Mithril bar}}{{plinkp|Gold bar}}
+| [[Mithril bar|Mithril]] & [[Gold bar|gold]]
+| 2
+| 1
+| 1
+| {{Coins|-1* ({{GEP|Mithril ore|1}} + {{GEP|Coal|2}} + {{GEP|Gold ore|1}})}}
+|-
+| 70
+| {{plinkp|Adamantite bar}}{{plinkp|Gold bar}}
+| [[Adamantite bar|Adamantite]] & [[Gold bar|gold]]
+| 3
+| 2
+| 1
+| {{Coins|-1* ({{GEP|Adamantite ore|1}} + {{GEP|Coal|3}} + {{GEP|Gold ore|2}})}}
+|-
+| 85
+| {{plinkp|Runite bar}}{{plinkp|Gold bar}}
+| [[Runite bar|Runite]] & [[Gold bar|gold]]
+| 4
+| 3
+| 1
+| {{Coins|-1* ({{GEP|Runite ore|1}} + {{GEP|Coal|4}} + {{GEP|Gold ore|3}})}}
+|}
+
+{| class="wikitable sortable align-left-3 align-right-5" style="text-align:center;"
+|+ Averages per trip
+! Level
+!colspan="2" | Combination
+! Average XP/trip
+! Average GP/trip
+|-
+| 40
+| {{plinkt|Gold bar|txt=Gold}} only
+| {{#expr:27 * 56.2}}
+| {{Coins|{{GEP|Gold bar|27}} - {{GEP|Gold ore|27}}}}
+|-
+| 50
+| {{plinkt|Mithril bar|txt=Mithril}} only
+| {{#expr:(27 * 30) * 2 / 3}}
+| {{Coins|({{GEP|Mithril bar|27 * 2}} - {{GEP|Mithril ore|27 * 2}} - {{GEP|Coal|27 * 4}}) / 3}}
+|-
+| 50
+| {{plinkp|Mithril bar}}{{plinkp|Gold bar}}
+| [[Mithril bar|Mithril]] & [[Gold bar|gold]]
+| {{#expr:((26 * 30) + (26 * 56.2)) / 2}}
+| {{Coins|({{GEP|Gold bar|26}} + {{GEP|Mithril bar|26}} - {{GEP|Gold ore|26}} - {{GEP|Mithril ore|26}} - {{GEP|Coal|26 * 2}}) / 2}}
+|-
+| 70
+| {{plinkt|Adamantite bar|txt=Adamantite}} only
+| {{#expr:(27 * 37.5) / 2}}
+| {{Coins|({{GEP|Adamantite bar|27}} - {{GEP|Adamantite ore|27}} - {{GEP|Coal|27 * 3}}) / 2}}
+|-
+| 70
+| {{plinkp|Adamantite bar}}{{plinkp|Gold bar}}
+| [[Adamantite bar|Adamantite]] & [[Gold bar|gold]]
+| {{#expr:((26 * 56.2) * 2 + (26 * 37.5)) / 3 round 2}}
+| {{Coins|({{GEP|Gold bar|26}} + {{GEP|Adamantite bar|26}} - {{GEP|Gold ore|26 * 2}} - {{GEP|Adamantite ore|26}} - {{GEP|Coal|26 * 3}}) / 3}}
+|-
+| 85
+| {{plinkt|Runite bar|txt=Runite}} only
+| {{#expr:(27 * 50) * 2 / 5}}
+| {{Coins|({{GEP|Runite bar|27 * 2}} - {{GEP|Runite ore|27 * 2}} - {{GEP|Coal|27 * 8}}) / 5}}
+|-
+| 85
+| {{plinkp|Runite bar}}{{plinkp|Gold bar}}
+| [[Runite bar|Runite]] & [[Gold bar|gold]]
+| {{#expr:((26 * 56.2) * 3 + (26 * 50)) / 4}}
+| {{Coins|({{GEP|Gold bar|26 * 3}} + {{GEP|Runite bar|26}} - {{GEP|Gold ore|26 * 3}} - {{GEP|Runite ore|26}} - {{GEP|Coal|26 * 4}}) / 4}}
+|}
+
+====Hourly rates====
+All rates assume goldsmith gauntlets are worn when smelting gold, and include the expenditures of 36 doses of [[stamina potion]] and {{NoCoins|72,000|c}} per hour to use the Blast Furnace. Pure gold expects ~250 trips to the conveyor belt per hour, while hybrid patterns expect ~200 trips.
+
+As an example, doing 1,000 trips of adamantite and gold would result in 1,299,130 experience and {{NoCoins|floor((({{GEP|Gold bar|26}} - {{GEP|Gold ore|26}}) * 2 + {{GEP|Adamantite bar|26}} - {{GEP|Adamantite ore|26}} - {{GEP|Coal|78}})/3 * 1000)|c}}, while 500 trips of gold followed by 500 trips of just adamantite would result in 1,039,925 experience and {{NoCoins|floor({{GEP|Gold bar|28}} - {{GEP|Gold ore|28}} + ({{GEP|Adamantite bar|27}} - {{GEP|Adamantite ore|27}} - {{GEP|Coal|27 * 3}}) * .5) * 500|c}}.
+
+{| class="wikitable sortable align-left-3 align-right-7 align-right-9" style="text-align:center;"
+! rowspan="2" | Level
+! rowspan="2" colspan="2" | Combination
+! colspan="2" | Bars/h<!-- assume 29 ticks per lap, mult by .98 for lag, round down to "clean" number, yadda yadda yadda -->
+! rowspan="2" | XP/h
+! rowspan="2" colspan="3" | GP/h
+|-
+! Primary
+! Gold
+|-
+| 40
+| {{plinkt|Gold bar|txt=Gold}} only
+| {{NA}}
+| 5600–6600
+| 314.7k–370.9k
+| {{NoCoins|({{GEP|Gold bar}} - {{GEP|Gold ore}}) * 5600 - (72000 + {{GEP|Stamina potion(4)|9}})}}
+| {{NoBorder|–}}
+| {{Coins|({{GEP|Gold bar}} - {{GEP|Gold ore}}) * 6600 - (72000 + {{GEP|Stamina potion(4)|9}})}}
+|-
+| 50
+| {{plinkp|Mithril bar}}{{plinkp|Gold bar}}
+| [[Mithril bar|Mithril]] & [[Gold bar|gold]]
+| 2225–2625
+| 2225–2625
+| 191.8k–226.3k
+| {{NoCoins|({{GEP|Mithril bar}} + {{GEP|Gold bar}} - {{GEP|Coal|2}} - {{GEP|Mithril ore}} - {{GEP|Gold ore}}) * 2225 - (72000 + {{GEP|Stamina potion(4)|9}})}}
+| {{NoBorder|–}}
+| {{Coins|({{GEP|Mithril bar}} + {{GEP|Gold bar}} - {{GEP|Coal|2}} - {{GEP|Mithril ore}} - {{GEP|Gold ore}}) * 2625 - (72000 + {{GEP|Stamina potion(4)|9}})}}
+|-
+| 70
+| {{plinkp|Adamantite bar}}{{plinkp|Gold bar}}
+| [[Adamantite bar|Adamantite]] & [[Gold bar|gold]]
+| 1475–1750
+| 2950–3500
+| 221.1k–262.3k
+| {{NoCoins|({{GEP|Adamantite bar}} + {{GEP|Gold bar|2}} - {{GEP|Coal|3}} - {{GEP|Adamantite ore}} - {{GEP|Gold ore|2}}) * 1475 - (72000 + {{GEP|Stamina potion(4)|9}})}}
+| {{NoBorder|–}}
+| {{Coins|({{GEP|Adamantite bar}} + {{GEP|Gold bar|2}} - {{GEP|Coal|3}} - {{GEP|Adamantite ore}} - {{GEP|Gold ore|2}}) * 1750 - (72000 + {{GEP|Stamina potion(4)|9}})}}
+|-
+| 85
+| {{plinkp|Runite bar}}{{plinkp|Gold bar}}
+| [[Runite bar|Runite]] & [[Gold bar|gold]]
+| 1100–1300
+| 3300–3900
+| 240.5k–284.2k
+| {{NoCoins|({{GEP|Runite bar}} + {{GEP|Gold bar|3}} - {{GEP|Coal|4}} - {{GEP|Runite ore}} - {{GEP|Gold ore|3}}) * 1100 - (72000 + {{GEP|Stamina potion(4)|9}})}}
+| {{NoBorder|–}}
+| {{Coins|({{GEP|Runite bar}} + {{GEP|Gold bar|3}} - {{GEP|Coal|4}} - {{GEP|Runite ore}} - {{GEP|Gold ore|3}}) * 1300 - (72000 + {{GEP|Stamina potion(4)|9}})}}
+|}
+
+====Bar patterns====
+The following are the hybrid bar patterns when combining gold and another ore. This method only works on mithril and above, as steel only takes a single trip, eliminating the ability to use the hybrid method. These patterns require a coal bag, and have one less inventory slot due to needing the goldsmith gauntlets in your inventory. It is recommended to prep the Blast Furnace with an additional 26 coal to cut down on any coal transfer wait time when depositing ore.
+
+{| class="wikitable align-center-1 align-center-2"
+! Level
+! colspan="2" | Combination
+! Trip 1
+! Trip 2
+! Trip 3
+! Trip 4
+|-
+| 50
+| {{plinkp|Mithril bar}}{{plinkp|Gold bar}}
+| [[Mithril bar|Mithril]] & [[Gold bar|gold]]
+| 26 Coal, 26 ''Gold'', <u>Collect</u>
+| 26 Coal, 26 '''Mithril''', <u>Collect</u>
+| {{NA}}
+| {{NA}}
+|-
+| 70
+| {{plinkp|Adamantite bar}}{{plinkp|Gold bar}}
+| [[Adamantite bar|Adamantite]] & [[Gold bar|gold]]
+| 26 Coal, 26 ''Gold'', <u>Collect</u>
+| 26 Coal, 26 ''Gold'', <u>Collect</u>
+| 26 Coal, 26 '''Adamantite''', <u>Collect</u>
+| {{NA}}
+|-
+| 85
+| {{plinkp|Runite bar}}{{plinkp|Gold bar}}
+| [[Runite bar|Runite]] & [[Gold bar|gold]]
+| 26 Coal, 26 ''Gold'', <u>Collect</u>
+| 26 Coal, 26 ''Gold'', <u>Collect</u>
+| 26 Coal, 26 ''Gold'', <u>Collect</u>
+| 26 Coal, 26 '''Runite''', <u>Collect</u>
+|}
+
+=== '''Single bar with world hopping''' ===
+To decrease idle time while recharging stamina (if not using stamina potions), world hopping can be useful. This method is really only viable for smelting mithril and adamantite bars, as the coal bag cannot be utilized with runite without having leftover coal in the melting pot, and other bars don't normally need extra trips just for coal. Since up to 254 coal can be put onto the belt/in the melting pot, walking in a non-blast furnace world, while placing 27 ore and coal depending on number of bars to be smelted onto the belt, is an efficient way to be productive while stamina is recharging (without running down coffer gold). These numbers assume the use of the coal bag and ice gloves. Number of coal placed in non blast furnace world also adjusted for an even number of full inventories of bars (minus coal bag slot). Using the regular single bar patterns and switching to this method increases productivity. It can be used to save gold as well; however, the amount saved is negligible for the speed that bars can be smelted. It also may not save any gold if below 60 smithing due to the blast furnace fee needing to be repaid upon switching worlds.
+Using the no-payment world hopping strategy requires 30 Agility. The process for the World Hopping strategy is as follows:
+
+# Hop to a world that is not an official Blast Furnace world.
+# Load coal and/or ore on the conveyor belt. Load coal up to either the cap or the amount planned to be used if using coal, then load up to 28 ore.
+# If necessary, repair the drive belt using a hammer, requiring 30 Crafting. The '''[[Imcando hammer]]''' is preferred to save an inventory slot. Alternatively, begin the process on a world with a non-broken drive belt. '''Do not change worlds''' to hop to one with a functioning drive shaft while you have ores on the conveyor belt, as they will be lost.
+# Pedal for 4 ticks to deposit your ores into the '''[[Melting Pot]]'''.
+# Move to beside the bar dispenser with only coal bag in inventory.
+# Hop to an official Blast Furnace world.
+# Collect the bars from the bar dispenser.
+# Bank.
+# Fill coal bag. Fill inventory with ore. (27 coal, 27 ore).
+# Deposit coal and ore.
+# Repeat steps 7 - 10 until no coal remains in smelting pot after retrieving bars.
+# Switch to non-blast furnace if stamina regeneration is required. 
+
+{| class="wikitable align-center-1"
+! Level
+! colspan="2" | Bar
+! Non-blast furnace world
+! Bars made in blast furnace world
+!Total coal needed
+!Total smelting ore needed
+|-
+| 50
+| {{plinkt|Mithril bar|txt=Mithril}}
+| 243 Coal, 27 '''Mithril'''
+| 8 inventories of 27 bars
+|432
+|216
+|-
+| 70
+| {{plinkt|Adamantite bar|txt=Adamantite}}
+| 243 Coal, 27 '''Adamantite'''
+| 4  inventories of 27 bars
+|324
+|108
+|}{{Blast Furnace}}
+[[Category:Strategies]]

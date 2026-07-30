@@ -1,0 +1,102 @@
+{{Infobox Item
+|defver = 4
+|version1 = 1 dose
+|version2 = 2 dose
+|version3 = 3 dose
+|version4 = 4 dose
+|name1 = Rancid slimy potion (1)
+|name2 = Rancid slimy potion (2)
+|name3 = Rancid slimy potion (3)
+|name4 = Rancid slimy potion (4)
+|image1 = [[File:Rancid slimy potion (1).png]]
+|image2 = [[File:Rancid slimy potion (2).png]]
+|image3 = [[File:Rancid slimy potion (3).png]]
+|image4 = [[File:Rancid slimy potion (4).png]]
+|release = [[30 June]] [[2026]]
+|update = The Blood Moon Rises - Out Today!
+|members = Yes
+|quest = [[The Blood Moon Rises]]
+|tradeable = No
+|bankable = No
+|equipable = No
+|stackable = No
+|noteable = No
+|options = Drink, Drop
+|examine = Smooth like butter.
+|value = 30
+|alchable = No
+|weight1 = 0.015
+|weight2 = 0.020
+|weight3 = 0.025
+|weight4 = 0.030
+|id1 = 33814
+|id2 = 33813
+|id3 = 33812
+|id4 = 33811
+}}
+{{Synced switch
+|version1 = [[File:Rancid slimy potion (1) detail.png|100px|left]]
+|version2 = [[File:Rancid slimy potion (2) detail.png|100px|left]]
+|version3 = [[File:Rancid slimy potion (3) detail.png|100px|left]]
+|version4 = [[File:Rancid slimy potion (4) detail.png|100px|left|class=pageimage]]
+}}
+'''Rancid slimy potion''' is a [[potions|potion]] in the quest [[The Blood Moon Rises]].
+
+It is similar to a [[Saradomin brew]] in which it can overheal the player for the same amount (115 at 99 [[Hitpoints]]), but drains significantly less stats when consumed; -1 in combat stats each time it is drunk, rather than the fluctuating amount based on the player's combat levels. Each dose temporarily lowers [[Attack]], [[Strength]], [[Magic]], and [[Ranged]] by 1 and raises [[Hitpoints]] by 15 and [[Defence]] by 15% + 2 and by 20% + 2 of their base levels, rounded down. This can boost the player's Hitpoints and Defence above their base level by up to the amount restored. 
+
+As with other supplies found in [[Vampyrium]], it cannot be consumed outside of that realm. Attempting to do so results in the message {{mes|Given you're not in a hostile environment where supplies aren't highly limited, you don't see any need to consume something as disgusting as this.}}
+
+Drinking the potion displays the message {{mes|You drink the rancid slimy potion. You feel oddly robust.}}
+
+==Effects==
+===Hitpoints per dose===
+The amount of Hitpoints healed is based on a player's base Hitpoints level. The formula is <math display="inline">\left\lfloor \text{Hitpoints} \cdot \frac{15}{100}\right\rfloor + 2</math>.
+
+This heal is a boost to the Hitpoints skill and does allow for [[overhealing]] above the player's maximum Hitpoints.
+{| class="wikitable" style="text-align:center;"
+!{{SCP|Hitpoints}} Level
+!Boost
+!{{SCP|Hitpoints}} Level
+!Boost
+!{{SCP|Hitpoints}} Level
+!Boost
+|-
+|'''10–13'''||+3||'''40–46'''||+8||'''74–79'''||+13
+|-
+|'''14–19'''||+4||'''47–53'''||+9||'''80–86'''||+14
+|-
+|'''20–26'''||+5||'''54–59'''||+10||'''87–93'''||+15
+|-
+|'''27–33'''||+6||'''60–66'''||+11||'''94–99'''||+16
+|-
+|'''34–39'''||+7||'''67–73'''||+12|| ||
+|}
+
+===Defence boost by level===
+Defence boost is calculated with: <math display="inline">\left\lfloor\text{(Defence Level)} \cdot \frac{1}{5}\right\rfloor + 2</math>.
+
+{| class="wikitable" style="text-align:center;"
+!{{SCP|Defence}} Level
+!Boost
+!{{SCP|Defence}} Level
+!Boost
+!{{SCP|Defence}} Level
+!Boost
+|-
+|'''1–4'''||+2||'''35–39'''||+9||'''70–74'''||+16
+|-
+|'''5–9'''||+3||'''40–44'''||+10||'''75–79'''||+17
+|-
+|'''10–14'''||+4||'''45–49'''||+11||'''80–84'''||+18
+|-
+|'''15–19'''||+5||'''50–54'''||+12||'''85–89'''||+19
+|-
+|'''20–24'''||+6||'''55–59'''||+13||'''90–94'''||+20
+|-
+|'''25–29'''||+7||'''60–64'''||+14||'''95–99'''||+21
+|-
+|'''30–34'''||+8||'''65–69'''||+15
+|}
+
+{{Potions}}
+{{The Blood Moon Rises}}

@@ -1,0 +1,46 @@
+{{Infobox Item
+|name = Zalcano shard
+|image = [[File:Zalcano shard.png]]
+|release = [[25 July]] [[2019]]
+|update = Song of the Elves
+|members = Yes
+|quest = No
+|tradeable = Yes
+|equipable = No
+|stackable = No
+|noteable = Yes
+|options = Drop
+|examine = Makes a dragon pickaxe more beautiful.
+|value = 1600
+|weight = 0.500
+|exchange = Yes
+|id = 23908
+|leagueRegion = Tirannwn
+}}
+[[File:Zalcano shard detail.png|left|150px]]
+The '''Zalcano shard''' is an item dropped by [[Zalcano]]. It can be used on the [[dragon pickaxe]] to create the [[dragon pickaxe (or)]], which alters its appearance. It is solely a cosmetic upgrade and does not change the stats.
+
+The shard is the second cosmetic add-on for the dragon pickaxe, after the [[dragon pickaxe upgrade kit]]. However, unlike the upgrade kit, it will not be destroyed should players revert the dragon pickaxe to its regular appearance.
+
+==Products==
+{{Uses material list|Zalcano shard}}
+
+==Item sources==
+{{Drop sources|Zalcano shard}}
+
+===Drop mechanics===
+The Zalcano shard is rolled independently for each player that is eligible to receive a unique drop, by contributing a combined 31 shield or health damage to the kill. If the player is eligible to receive a unique drop, the drop rate for the Zalcano shard will scale with one's contribution, according to the following formula:
+
+<math>\begin{align}
+P &= \min(H, 400) + 2 \times \min(S, 300)
+\end{align}</math>
+
+Where <math display="inline">P</math> is the contribution points awarded to the player, <math display="inline">H</math> is damage to hitpoints, and <math display="inline">S</math> is damage to shield. If the player has contributed the maximum of 400 hitpoints damage and 300 shield damage, and is therefore awarded 1,000 contribution points, the drop rate for the Zalcano shard becomes 1/750. A drop rate of 1/1,500 is achieved by only contributing the bare minimum to become eligible for a unique drop.{{CiteTwitter|author=Mod Ed|url=https://twitter.com/JagexEd/status/1259855680795742226|date=11 May 2020|archiveurl=https://reldo.runescape.wiki/i/96818|archivedate=11 May 2020|quote=Between 1/750 and 1/1500 depending on contribution.}}
+
+==References==
+{{Reflist}}
+
+{{Ornament kits}}
+{{Zalcano}}
+[[Category:Collection log items]]
+[[Category:Ornament kits]]

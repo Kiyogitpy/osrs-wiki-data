@@ -1,0 +1,224 @@
+{{External|rs}}
+{{HasStrategy}}
+{{HasTask|Metal dragons}}
+{{Infobox Monster
+|name = Rune dragon
+|image = [[File:Rune dragon.png|280px]]
+|release = [[4 January]] [[2018]]
+|update = Dragon Slayer II
+|members = Yes
+|combat = 380
+|size = 5
+|examine = Its scales seem to be made of runite.
+|attributes = dragon,fiery
+|xpbonus = 10
+|max hit = 29 ([[Melee]]), 31 ([[Ranged]]), 26 ([[Magic]]), 40 (range special), 50 ([[Dragonfire]])
+|aggressive = Yes
+|poisonous = No
+|attack style = [[Slash]], [[Ranged]], [[Magic]], [[Dragonfire]]
+|attack speed = 4
+|respawn = 30
+|slayxp = 363
+|cat = Metal Dragons
+|assignedby = konar,nieve,duradel
+|hitpoints = 330
+|att = 284
+|str = 284
+|def = 276
+|mage = 196
+|range = 246
+|attbns = 0
+|strbns = 0
+|amagic = 0
+|mbns = 16
+|arange = 0
+|rngbns = 14
+|dstab = 20
+|dslash = 115
+|dcrush = 90
+|dmagic = 30
+|dlight = 95
+|dstandard = 95
+|dheavy = 50
+|elementalweaknesstype = Earth
+|elementalweaknesspercent = 50
+|poisonresistance = 100
+|venomresistance = 100
+|immunecannon = No
+|immunethrall = No
+|immuneburn = Immune to weak burns
+|id = 8031,8091
+|leagueRegion = Misthalin&Fremennik
+}}
+[[File:Rune dragon icon.png|left]]
+'''Rune dragons''' are [[metal dragon]]s first encountered during [[Dragon Slayer II]], in which the player must fight one during [[Zorgoth]]'s assault. After completion of the [[quest]], they can be found in the eastern chamber of the [[Lithkren Vault]].
+
+To get back to the laboratory underneath [[Lithkren]], players can travel using the rowboat from the quest on the west side of [[Fossil Island]] or, after completion, taking a [[digsite pendant]] and using it on the strange machine north of the rune dragon room, adding a teleport straight to Lithkren on it.
+
+Rune dragons are the result of a side project of Zorgoth's after being inspired by another [[dragonkin]], [[Forcae]], which involves infusing [[Dragon (race)|dragon]] eggs with various metals. While Forcae's metal dragons were created to find a solution to the dragonkin's infertility, Zorgoth had bred his metal dragons for his [[Dragonkin Conflicts|war against humanity]].
+
+At 99 [[Construction]], players can add [[Rune dragon (Construction)|them]] to their [[player-owned house]] [[treasure room]]s for 25,000,000 coins.
+
+==Locations==
+{{LocTableHead}}
+{{LocLine
+|name = Rune dragon
+|location = [[Lithkren Vault]]<ref group="l">Requires completion of [[Dragon Slayer II]]</ref>
+|levels = 380
+|members = y
+|mapID = 10099
+|plane = 0
+|x:1581,y:5072|x:1582,y:5079|x:1584,y:5066|x:1588,y:5080|x:1590,y:5067
+|mtype = pin
+|leagueRegion = Misthalin&Fremennik
+}}
+{{LocTableBottom}}
+{{reflist|group=l}}
+
+==Attacks==
+Rune dragons have multiple attack styles. Like all metallic dragons, they have long-range [[dragonfire]] attacks; like [[Mithril dragon|mithril]] and [[adamant dragon]]s, they have standard [[melee]], [[ranged]], and [[magic]] attacks; and they have an additional two special attacks of their own.
+
+The first attack is two small electric bolts, which are launched around the player's position and hones in on them. This deals 4–7 damage per tick for a few seconds. If a player is wearing [[insulated boots]], this damage is reduced to 1–2 per tick. Players can avoid the attack entirely by running four to five squares away from their original position when the attack was launched.
+
+The second attack is a ranged attack that hits up to 40 through [[Protect from Missiles]], and uses the ''Life Leech'' effect from [[onyx bolts (e)|enchanted onyx bolts]], where the dragon will heal itself for 100% of the damage dealt to the player.
+
+==Money making==
+{{Mmgsection|Killing rune dragons}}
+
+==Drops==
+{{DropLogProject|jagex=yes}}
+
+The average rune dragon kill, including its unique drops, is worth {{Coins|{{#vardefineecho:onerunedragLoot|{{#expr:
+
+{{#vardefineecho:runedragUniq|{{#expr:
+1/800*{{GEP|Dragon limbs}} +
+1/5000*{{GEP|Dragon metal lump}} +
+1/8000*{{GEP|Draconic visage}}
+}}}} +
+
+{{#vardefineecho:runedragReg|{{#expr:
+1 * {{GEP|Dragon bones}} +
+1 * {{GEP|Runite bar}} +
+(9/127) * 1 * {{GEP|Rune platebody}} +
+(8/127) * 1 * {{GEP|Rune longsword}} +
+(7/127) * 1 * {{GEP|Rune mace}} +
+(7/127) * 1 * {{GEP|Rune scimitar}} +
+(7/127) * 1 * {{GEP|Rune warhammer}} +
+(6/127) * 1 * {{GEP|Rune platelegs}} +
+(1/127) * 1 * {{GEP|Dragon platelegs}} +
+(1/127) * 1 * {{GEP|Dragon plateskirt}} +
+(1/127) * 1 * {{GEP|Dragon med helm}} +
+(8/127) * 40 * {{GEP|Wrath rune}} +
+(7/127) * 112.5 * {{GEP|Chaos rune}} +
+(7/127) * 75 * {{GEP|Death rune}} +
+(11/127) * 25 * {{GEP|Runite bolts (unf)}} +
+(10/127) * 25 * {{GEP|Rune javelin tips}} +
+(8/127) * 35 * {{GEP|Rune arrow}} +
+(5/127) * 35 * {{GEP|Dragon javelin tips}} +
+(1/127) * 30 * {{GEP|Dragon bolts (unf)}} +
+(8/127*10/32) * 1 * {{GEP|Grimy avantoe}} +
+(8/127*8/32) * 1 * {{GEP|Grimy ranarr weed}} +
+(8/127*8/32) * 1 * {{GEP|Grimy snapdragon}} +
+(8/127*6/32) * 1 * {{GEP|Grimy torstol}} +
+(7/127) * 1 * {{GEP|Dragonstone}} +
+(6/127) * 3.5 * {{GEP|Runite ore}} +
+(1/127) * 1 * {{GEP|Wrath talisman}} +
+(1/127) * 1 * {{RDTValue}}
+}}}}
+}} }} round 0}}. Without the unique drops, the average kill is worth {{Coins|floor({{#var:runedragReg}})}}.
+
+===100%===
+{{DropsTableHead}}
+{{DropsLine|name=Dragon bones|quantity=1|rarity=Always}}
+{{DropsLine|name=Runite bar|quantity=1|rarity=Always}}
+{{DropsTableBottom}}
+
+===Weapons and armour===
+{{DropsTableHead}}
+{{DropsLine|name=Rune platebody|quantity=1|rarity=9/127}}
+{{DropsLine|name=Rune longsword|quantity=1|rarity=8/127}}
+{{DropsLine|name=Rune mace|quantity=1|rarity=7/127}}
+{{DropsLine|name=Rune scimitar|quantity=1|rarity=7/127}}
+{{DropsLine|name=Rune warhammer|quantity=1|rarity=7/127}}
+{{DropsLine|name=Rune platelegs|quantity=1|rarity=6/127}}
+{{DropsLine|name=Dragon platelegs|quantity=1|rarity=1/127}}
+{{DropsLine|name=Dragon plateskirt|quantity=1|rarity=1/127}}
+{{DropsLine|name=Dragon med helm|quantity=1|rarity=1/127}}
+{{DropsTableBottom}}
+
+===Runes and ammunition===
+{{DropsTableHead}}
+{{DropsLine|name=Rune arrow|quantity=30-40|rarity=8/127}}
+{{DropsLine|name=Wrath rune|quantity=30-50|rarity=8/127}}
+{{DropsLine|name=Chaos rune|quantity=75-150|rarity=7/127}}
+{{DropsLine|name=Death rune|quantity=50-100|rarity=7/127}}
+{{DropsTableBottom}}
+
+===Herbs===
+{{UsefulHerbDropTableInfo|8/127}}
+{{DropsTableHead}}
+{{UsefulHerbDropLines|8/127}}
+{{DropsTableBottom}}
+
+===Other===
+{{DropsTableHead}}
+{{DropsLine|name=Runite bolts (unf)|quantity=20-30|rarity=11/127}}
+{{DropsLine|name=Rune javelin tips|quantity=20-30|rarity=15/127|raritynotes=<ref group=d>Rune javelin tips drop rate decreases to 10/127 after completion of [[Monkey Madness II]].</ref>|altrarity=10/127}}
+{{DropsLine|name=Dragonstone|quantity=1 (noted)|rarity=7/127}}
+{{DropsLine|name=Runite ore|quantity=2-5 (noted)|rarity=6/127}}
+{{DropsLine|name=Dragon javelin tips|quantity=30-40|rarity=5/127|raritynotes=<ref group=d>Dragon javelin tips are only dropped after completion of [[Monkey Madness II]].</ref>}}
+{{DropsLine|name=Dragon bolts (unf)|quantity=20-40|rarity=1/127}}
+{{DropsLine|name=Wrath talisman|quantity=1|rarity=1/127}}
+{{DropsTableBottom}}
+{{Reflist|group=d}}
+
+===Rare drop table===
+{{RareDropTable|1/127|naturetalisman=yes}}
+
+===Tertiary===
+{{DropsTableHead}}
+{{DropsLine|name=Brimstone key|quantity=1|rarity={{Brimstone rarity|380}}|raritynotes=<ref group=d>Brimstone keys are only dropped if killed on a [[Slayer task]] given by [[Konar quo Maten]].</ref>|gemw=No|leagueRegion=Misthalin&Fremennik&Kourend}}
+{{DropsLineClue|type=elite|rarity=1/300}}
+{{DropsLine|name=Dragon limbs|quantity=1|rarity=1/800}}
+{{DropsLine|name=Dragon metal lump|quantity=1|rarity=1/5000}}
+{{DropsLine|name=Draconic visage|quantity=1|rarity=1/8000}}
+{{DropsTableBottom}}
+
+{{Reflist|group=d}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 25 June 2025
+|update = Summer Sweep Up: Combat
+|change = Rune dragon's heavy [[Ranged]] defence has been decreased from 65 to 50.
+}}
+{{Subject changes
+|date = 29 May 2024
+|update = Project Rebalance: Combat Changes
+|change = * Rune dragons now have 50% elemental weakness to [[earth spell]]s.
+* Rune dragon's heavy [[Ranged]] defence has been lowered from 95 to 65.
+* Rune dragon's stab defence has been lowered from 30 to 20.
+}}
+{{Subject changes
+|date = 25 January 2018
+|update = Barbarian Assault Ranged Rework
+|change = Rune dragons no longer have a 1/3 chance of their dragon bones being replaced by [[superior dragon bones]].
+}}
+{{Subject changes
+|date = 8 January 2018
+|update = Vorkath & Metal Dragons: Further Changes
+|change = It is now more difficult for aggro to be stolen by another player whilst dealing with the special attack.
+}}
+{{Subject changes
+|date = 5 January 2018
+|update = Vorkath & Metal Dragons: Feedback Tweaks
+|change = The frequency of special attacks was reduced.
+}}
+{{Subject changes footer}}
+
+==Trivia==
+*Their model is the original model of the [[mithril dragon]]s, which were also graphically updated when the rune dragons were released to better resemble their respective metals.
+
+{{Dragon}}
+{{Dragon Slayer II}}

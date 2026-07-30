@@ -1,0 +1,162 @@
+{{Infobox Item
+|name = Clothes pouch
+|image = [[File:Clothes pouch.png]]
+|release = [[28 June]] [[2023]]
+|update = Forestry: The Way of the Forester - Part One
+|members = Yes
+|quest = No
+|tradeable = Yes
+|equipable = No
+|stackable = No
+|noteable = Yes
+|options = Drop
+|examine = A pouch for your dirty work clothes!
+|value = 100
+|weight = 1.000
+|exchange = Yes
+|id = 28163
+}}
+[[File:Clothes pouch detail.png|left|130px]]
+The '''clothes pouch''' is an item that needs to be attached to the [[Forestry kit]] or [[Forestry basket|basket]] (irreversible process) to allow the player to store the [[lumberjack outfit|lumberjack]] or [[Forestry outfit]] to receive the outfit's benefits without having to wear them. Players can receive a partial amount of [[Woodcutting]] experience if at least one piece of either the lumberjack or Forestry outfit is placed inside. The upgraded Forestry kit must be equipped or in the player's inventory to receive the bonus. Players who have achieved level 99 Woodcutting can store both the clothes and [[cape pouch]]es inside the Forestry kit.
+
+They can be created by using a piece of [[leather]] on the [[clothes pouch blueprint]] with a [[thread]] in the inventory. Doing so requires level 50 Woodcutting and [[Crafting]], and the blueprint is consumed in the process. The kit does not change any interface options when the clothes pouch is attached to the Forestry kit. 
+
+While the clothes pouch item itself weighs 1kg, when attached to the Forestry kit and with an outfit stored, the Forestry kit weighs 0 kg when worn.
+
+==Set effect compatibility==
+Equipping any piece of other outfits in the hat, body, legs, or boot slots which would be part of a set effect bonus, including various [[Skilling equipment|skilling outfits]] (including the [[Graceful outfit]]), Barrows sets, [[inquisitor's armour]], etc. will disable the lumberjack effect for those slots.{{CiteReddit|author=Mod Sarnie|url=https://www.reddit.com/r/2007scape/comments/14l51pf/comment/jpu7eui|title=Forestry: The Way of the Forester - Part One|quote=So it will nullify once you equip any piece with a set effect bonus. So even wearing one Rogue's Outfit piece would stop the Lumberjack effect.|date=28 June 2023|archiveurl=https://archive.li/PFdZ6|archivedate=30 August 2023}}{{CiteReddit|author=Mod Sarnie|url=https://www.reddit.com/r/2007scape/comments/14l51pf/comment/jpu7eui|title=Forestry: The Way of the Forester - Part One|quote=It's only pieces that go into the slots that the Lumberjack Outfit would take up|date=28 June 2023|archiveurl=https://archive.li/PFdZ6|archivedate=30 August 2023}}
+{| class="wikitable sortable"
+!Outfit/Armour
+!Compatible with Lumberjack <br>effect in clothes pouch?
+|-
+|[[Forestry outfit]]
+|{{Yes}}<ref name="a" group="d">Wearing any piece of the Forestry or Lumberjack outfit whilst having the clothes pouch carrying the same and full outfit will '''NOT''' disable the bonus effect. For example, wearing only a Lumberjack hat while storing the Forestry or Lumberjack outfit in the pouch will not interrupt or disable the bonus effect inside the pouch. You cannot stack the bonus effect by wearing one of the outfits while also having another stored in the forestry kit at the same time.</ref>
+|-
+|[[Lumberjack outfit]]
+|{{Yes}}<ref name="a" group="d"/>
+|-
+|[[Angler's outfit]]
+|{{No}}
+|-
+|[[Barrows equipment]]
+|{{No}}
+|-
+|[[Blood moon armour]]
+|{{Yes}}
+|-
+|[[Bloodbark armour]]
+|{{No}}
+|-
+|[[Blue moon armour]]
+|{{Yes}}
+|-
+|[[Carpenter's outfit]]
+|{{No}}
+|-
+|[[Crystal equipment]]
+|{{No}}
+|-
+|[[Eclipse moon armour]]
+|{{Yes}}
+|-
+|[[Farmer's outfit]]
+|{{No}}
+|-
+|[[Graceful outfit]]
+|{{No}}
+|-
+|[[Guild hunter outfit]]
+|{{No}}
+|-
+|[[Inquisitor's armour]]
+|{{No}}
+|-
+|[[Justiciar armour]]
+|{{Yes}}
+|-
+|[[Obsidian equipment]]
+|{{No}}
+|-
+|[[Prospector kit]]
+|{{No}}
+|-
+|[[Pyromancer outfit]]
+|{{No}}
+|-
+|[[Raiments of the Eye]]
+|{{No}}
+|-
+|[[Rogue equipment]]
+|{{No}}
+|-
+|[[Shayzien armour]]
+|{{No}}
+|-
+|[[Smiths' Uniform]]
+|{{No}}
+|-
+|[[Spirit angler's outfit]]
+|{{No}}
+|-
+|[[Swampbark armour]]
+|{{No}}
+|-
+|[[Virtus robes]]
+|{{No}}
+|-
+|[[Void Knight equipment]]
+|{{No}}
+|-
+|[[Zealot's robes|Zealot's Robes]]
+|{{No}}
+|}
+
+<references group="d" />
+
+==Creation==
+{{tabber
+|tab1 = Needle
+|tab2 = Costume needle
+|tab1content =
+{{Recipe
+|skill1 = Crafting
+|skill1lvl = 50
+|skill1boostable = Yes
+|skill1exp = 47
+|skill2 = Woodcutting
+|skill2lvl = 50
+|skill2boostable = Yes
+|skill2exp = 0
+|members = Yes
+|ticks = 3
+|tools = Needle
+|mat1 = Clothes pouch blueprint
+|mat2 = Thread
+|mat3 = Leather
+|output1 = Clothes pouch
+|output1subtxt = Needle
+}}
+|tab2content =
+{{Recipe
+|skill1 = Crafting
+|skill1lvl = 50
+|skill1boostable = Yes
+|skill1exp = 47
+|skill2 = Woodcutting
+|skill2lvl = 50
+|skill2boostable = Yes
+|skill2exp = 0
+|members = Yes
+|ticks = 3
+|tools = Costume needle
+|mat1 = Clothes pouch blueprint
+|mat2 = Leather
+|output1 = Clothes pouch
+|output1subtxt = Costume needle
+}}
+}}
+
+==References==
+{{Reflist}}
+
+{{Forestry}}

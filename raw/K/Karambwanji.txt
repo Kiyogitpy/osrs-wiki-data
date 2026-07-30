@@ -1,0 +1,73 @@
+{{External|rs}}
+{{Otheruses|cooked karambwanji|the raw version|Raw karambwanji}}
+{{Infobox Item
+|name = Karambwanji
+|image = [[File:Karambwanji.png]]
+|release = [[10 August]] [[2017]]
+|update = Fireworks and karambwan!
+|members = Yes
+|quest = [[Tai Bwo Wannai Trio]]
+|tradeable = No
+|equipable = No
+|stackable = No
+|noteable = No
+|edible = No
+|options = Drop
+|examine = Small brightly coloured tropical fish. Looks tasty.
+|value = 10
+|weight = 0.120
+|id = 21394
+}}
+[[File:Karambwanji detail.png|left|190px]]
+'''Karambwanji''' is a type of inedible [[fish]] cooked during the [[Tai Bwo Wannai Trio]] [[quest]]. It can be obtained by cooking [[raw karambwanji]] on a [[fire]] or [[cooking range]], granting 10 [[experience]] when successful. When cooking there is a chance to fail, resulting in the fish turning into ashes with the message {{mes|You accidentally burn the karambwanji to ashes.}}. The [[burn rate]] decreases as the player's [[Cooking]] level increases, and it will stop burning entirely at Cooking level 28.
+
+Because [[raw karambwanji]] are stackable, but cooked karambwanji aren't, cooking these fish will slowly cause one's inventory to be filled with cooked karambwanji. However, when using the 'Cook all' option, exactly 28 karambwanji will be cooked at a time, before the player stops. Any fish that do not fit in the inventory will automatically fall to the floor.
+
+Only [[raw karambwanji]] can be used as bait when fishing for [[Raw karambwan|karambwan]].
+
+After completing a certain step of [[Tai Bwo Wannai Trio]], raw karambwanji can no longer be cooked and attempting to do so will cause the player to receive the message {{mes|You don't feel that would be useful now.}}
+
+==Creation==
+{{Recipe
+|skill1 = Cooking
+|skill1lvl = 1
+|skill1exp = 10
+|members = Yes
+|ticks = 4
+|facilities = Cooking range
+|mat1 = Raw karambwanji
+|mat1cost = No
+|output1 = Karambwanji
+|output1cost = No
+}}
+
+===Cooking chance===
+{{Skilling success chart|label=Karambwanji cooking chance
+|label1=Fire or Range|low1=200|high1=400|req1=1|color1=gray|image1=Karambwanji.png
+|label2=Hosidius +5%|low2=212|high2=412|req2=1|color2=red|image2=Karambwanji.png
+|label3=Hosidius +10%|low3=225|high3=425|req3=79|color3=blue|image3=Karambwanji.png
+}}
+
+==Products==
+{{Uses material list|Karambwanji}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 10 August 2017
+|update = Fireworks and karambwan!
+|change = It is no longer possible to cook raw karambwanji, except when required during the Tai Bwo Wannai Trio quest.
+}}
+{{Subject changes
+|date = 22 May 2014
+|update = Chat update and 'Operate'
+|change = When you eat a karambwan or karambwanji during combat, the fish no longer blocks you from taking damage for a moment.
+}}
+{{Subject changes footer}}
+
+==Trivia==
+*This item replaced a previous item, also named [[karambwanji (historical)|karambwanji]]. They were converted into [[raw karambwanji]] in an [[Update:Fireworks and karambwan!|update]] on [[10 August]] [[2017]], as the raw variant was made stackable. This was done in order to prevent creating a stackable food source.
+*Before an update made karambwanji inedible, karambwanji healed 3 [[Hitpoints]].
+
+{{Tai Bwo Wannai Trio}}
+{{Fish}}

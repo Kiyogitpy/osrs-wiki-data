@@ -1,0 +1,61 @@
+{{Mmgtable
+|Activity = Casting [[Hunter Kit (spell)|Hunter kit]]
+|Category = Skilling
+|Experience1 = Magic
+|Experience1num = 70
+|Image = [[File:Hunter_Kit.gif]]
+|Input1 = Astral rune
+|Input1num = 2
+|Intensity = High
+|Item =
+* [[Earth staff]]
+* [[Astral runes]]
+|Location = [[Deposit box]] and/or [[bank chest]] recommended
+|Members = Yes
+|Other = [[Lunar Spellbook]]
+|Output1 = Noose wand
+|Output1num = 1
+|Output2 = Butterfly net
+|Output2num = 1
+|Output3 = Bird snare
+|Output3num = 1
+|Output4 = Rabbit snare
+|Output4num = 1
+|Output5 = Teasing stick
+|Output5num = 1
+|Output6 = Unlit torch
+|Output6num = 1
+|Output7 = Impling jar
+|Output7num = 1
+|Output8 = Box trap
+|Output8num = 1
+|Quest = [[Dream Mentor]]
+|Skill = {{SCP|Magic|71}}
+|SkillCategory = Magic
+|isperkill = y
+|kph = 1000
+|kph name = Opened hunter kits per hour
+|Details = 
+'''The profit rate assumes {{#var:kph}} [[hunter kit]]s opened per hour. Your expected profit will vary depending on your click efficiency.''' 
+
+After completion of [[Dream Mentor]], players can use the [[Lunar spell]] [[Hunter Kit (spell)|Hunter kit]] and opening the kits to receive various hunter related items. A majority of the profit comes from [[Impling jar]]s, at the current price of {{NoCoins|{{GEP|Impling jar|1}}}} coins. This method allows to open around 1000 [[Hunter kit]]s per hour at high efficiency, while also giving the player approximately {{SCP|Magic|70,000}} experience per hour.
+}}
+
+The current cost of the [[Hunter Kit (spell)|Hunter kit]] spell is {{NoCoins|{{GEP|Astral rune|2}}}} coins. Making it a profit of {{NoCoins|{{#expr:{{GEP|Noose wand|1}}+{{GEP|Butterfly net|1}}+{{GEP|Bird snare|1}}+{{GEP|Rabbit snare|1}}+{{GEP|Teasing stick|1}}+{{GEP|Unlit torch|1}}+{{GEP|Impling jar|1}}+{{GEP|Box trap|1}}-{{GEP|Astral rune|2}}}}}} coins per kit opened.
+
+== Strategy ==
+
+=== Casting Hunter Kit ===
+
+The Hunter Kit spell has a [[tick|3-tick delay]], and the player can only possess one [[hunter kit]] in their inventory at any time.<br/>
+[[Deposit box]]es can be used at an advantage to deposit the kit between each spell cast by using the kit on the deposit box 3 ticks after casting the spell and waiting 1 tick for the item to be deposited, making this method a 4-tick cycle, meaning up to 1500 hunter kits can be cast per hour.<br/>
+[[Menu entry swapper|Menu entry swapping]] the "use" option on the hunter kit can be used at an advantage to reduce the amount of clicks required.
+
+=== Opening kits ===
+
+Opening the [[hunter kit]]s can be done at a [[bank]]. Opening a kit requires 7 empty inventory slots, meaning up to 3 kits can be opened per inventory.<br/>
+At high efficiency, it is possible to open 3 kits every 4 to 5 ticks on average by repeatedly clicking on the kits, then depositing the entire inventory at a bank and withdrawing 3 more kits.<br/>
+The combination of both casting then opening the kits results in up to 1000 hunter kits opened per hour.
+
+{{Money making}}
+[[Category:MMG/Skilling]]

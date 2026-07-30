@@ -1,0 +1,205 @@
+{{External|rs}}
+{{Infobox Item
+|name = Sapphire bolts (e)
+|image = [[File:Sapphire bolts (e) 1.png]] [[File:Sapphire bolts (e) 2.png]] [[File:Sapphire bolts (e) 3.png]] [[File:Sapphire bolts (e) 4.png]] [[File:Sapphire bolts (e) 5.png]]
+|release = [[31 July]] [[2006]]
+|update = Crossbows
+|aka = Enchanted sapphire bolts
+|members = Yes
+|quest = No
+|tradeable = Yes
+|equipable = Yes
+|stackable = Yes
+|noteable = No
+|options = Wield, Drop
+|examine = Enchanted Sapphire tipped Mithril Crossbow Bolts.
+|value = 40
+|weight = 0.000
+|exchange = Yes
+|id = 9240
+}}
+[[File:Sapphire bolts (e) detail.png|left|130px]]
+'''Sapphire bolts (e)''' are [[mithril bolts]] tipped with enchanted [[sapphire]]. [[Sapphire bolts]] can be enchanted through the spell [[Enchant Crossbow Bolt (Sapphire)]] by a player with level 7 [[Magic]]. The spell enchants 10 sapphire bolts at a time.
+
+{{Listen
+|title = Clear Mind
+|align = right
+|filename = Sapphire bolts (e).ogg
+|image = [[File:Sapphire bolts special.gif]]
+|desc = A player activates the ''Clear Mind'' effect
+}}
+
+==Combat stats==
+{{Infobox Bonuses
+|astab = 0
+|aslash = 0
+|acrush = 0
+|amagic = 0
+|arange = 0
+|dstab = 0
+|dslash = 0
+|dcrush = 0
+|dmagic = 0
+|drange = 0
+|str = 0
+|rstr = +83
+|mdmg = 0
+|prayer = 0
+|slot = ammo
+}}
+
+==Special effect==
+
+Sapphire bolts (e) have a chance of triggering the '''''Clear Mind''''' effect. 
+
+''Clear Mind'' drains a portion of the target's [[Prayer points]] and grants them to the attacker. The chance of this effect occurring and amount drained varies when attacking [[Monsters]] or [[Players]].
+
+If the player has completed the [[Kandarin Diary#Hard|Hard Kandarin Diary]], there is a 10% increase of the likelihood that the special effect of an enchanted bolt will occur. This effect is '''always''' active regardless of whether or not the headgear is equipped.
+
+=== NPC mechanics ===
+The chance of the special effect occurring is 25% in PvM{{CiteTwitter|author=Mod Ash|url=https://twitter.com/jagexash/status/1633115030588731395|date=7 March 2023|archiveurl=https://reldo.runescape.wiki/i/27964003|archivedate=13 May 2026|quote=I think it'd be based on 25% (plus diary buffs) for any eligible NPC *if* you pass the accuracy/defence roll first.}} and increases to 27.5% with the Hard Diary completion.
+
+''Clear Mind'' drains 1/10th of the '''target's''' current [[Ranged]] level, rounded down, from the target's [[Prayer points]]. The attacker restores 1/8th of this amount as prayer points, even if the target does not visibly use overhead prayers. This means in most situations a player can expect to recover points equal to 1/80th of the enemy's Ranged level, rounded down.
+
+For example on creatures such as the [[Taloned Wyvern]] (Ranged level 90) you can expect to restore 1 Prayer point per activation, on a boss like [[Zulrah]] (Ranged level 300) the bolts can restore 3 Prayer points and on [[TzTok-Jad]] (Ranged level 960) the sapphire bolts can restore up to 12 Prayer points per activation. 
+
+Without the [[Kandarin Diary#Hard|Hard Kandarin Diary]], sapphire bolts (e) would restore about 260-520 [[Prayer points]] across the entire Fight Cave. Unlike diamond or ruby (e) bolts, they don’t boost DPS — which means you won’t save prayer through faster kills. Most of the restoration comes at the very end: roughly 50-160 points from the earlier waves versus 210-360 points from [[TzTok-Jad]] alone.
+
+=== Player mechanics ===
+The base chance of the special effect occurring is 5% in PvP{{CiteTwitter|author=Mod Ash|url=https://twitter.com/jagexash/status/1633115030588731395|date=7 March 2023|archiveurl=https://reldo.runescape.wiki/i/27964003|archivedate=13 May 2026|quote=I think it'd be based on 25% (plus diary buffs) for any eligible NPC *if* you pass the accuracy/defence roll first.}} and increases to 5.5% with the Hard Diary completion.
+
+''Clear Mind'' drains 1/20th of the '''attacker's''' current [[Ranged]] level, rounded down, from the target's [[Prayer point|Prayer points]]. The attacker gains half of that amount, rounded down again.{{CiteTwitter|author=Mod Ash|url=https://twitter.com/JagexAsh/status/731076518181490689|date=13 May 2016|archiveurl=https://reldo.runescape.wiki/i/104127|archivedate=13 February 2021|quote=The target loses points calculated as 1/20 of the attacker's current Ranged stat, and the attacker gains about half of them.}} For example, if the attacker has level 99 in Ranged, then the target loses 4 Prayer points, and the attacker gains 2. With boosts, up to 5 points can be drained, though only 2 points will be restored still.
+
+If the amount of Prayer points to be drained is higher than the number of Hitpoints the target has left, no more Prayer points can be drained than that number. The Prayer drain calculation also takes overhitting into account, resulting at times in a lower drain than might be expected from the damage roll alone.{{CiteTwitter|author=Mod Ash|url=https://twitter.com/JagexAsh/status/1671450166610501632|date=21 June 2023|archiveurl=https://reldo.runescape.wiki/i/107090|archivedate=21 June 2023|quote=I believe it calculates 5% of the attacker's visible stat, capped at the target's remaining health, taking into account any overhitting going on. The overhitting check may make it prone to draining a lot less than one might expect.}}
+
+==Creation==
+{{Recipe
+|skill1 = Magic
+|skill1lvl = 7
+|skill1boostable = Yes
+|skill1exp = 17.5
+|members = Yes
+|ticks = 3
+|mat1 = Sapphire bolts
+|mat1quantity = 10
+|mat2 = Water rune
+|mat3 = Mind rune
+|mat4 = Cosmic rune
+|output1 = Sapphire bolts (e)
+|output1quantity = 10
+}}
+
+{| class="wikitable sortable align-center-1 align-center-3 align-center-4 align-center-5" |
+|+ Steps
+! colspan="2" | Product !! Members !! Skills !! XP !! Materials
+|-
+| {{plinkt|Mithril bolts (unf)}} × 10
+| {{Members|yes}}
+| {{Plainlist|
+* {{SCP|Smithing|53}}
+}}
+| {{Plainlist|
+* {{SCP|Smithing|50}}
+}}
+| {{Plainlist|
+* 1 × {{Ilink|Mithril bar|size=25x25|pic=Mithril bar}}
+}}
+|-
+| {{plinkt|Mithril bolts}} × 10
+| {{Members|yes}}
+| {{Plainlist|
+* {{SCP|Fletching|54}}
+}}
+| {{Plainlist|
+* {{SCP|Fletching|50}}
+}}
+| {{Plainlist|
+* 10 × {{Ilink|Mithril bolts (unf)|size=25x25|pic=Mithril bolts (unf)}}
+* 10 × {{Ilink|Feather|size=25x25|pic=Feather}}
+}}
+|-
+| {{plinkt|Sapphire bolt tips}} × 12
+| {{Members|yes}}
+| {{Plainlist|
+* {{SCP|Fletching|56}}
+}}
+| {{Plainlist|
+* {{SCP|Fletching|4}}
+}}
+| {{Plainlist|
+* 1 × {{Ilink|Sapphire|size=25x25|pic=Sapphire}}
+}}
+|-
+| {{plinkt|Sapphire bolts}} × 10
+| {{Members|yes}}
+| {{Plainlist|
+* {{SCP|Fletching|56}}
+}}
+| {{Plainlist|
+* {{SCP|Fletching|47}}
+}}
+| {{Plainlist|
+* 10 × {{Ilink|Mithril bolts|size=25x25|pic=Mithril bolts}}
+* 10 × {{Ilink|Sapphire bolt tips|size=25x25|pic=Sapphire bolt tips}}
+}}
+|-
+| {{plinkt|Sapphire bolts (e)}} × 10
+| {{Members|yes}}
+| {{Plainlist|
+* {{SCP|Magic|7}}
+}}
+| {{Plainlist|
+* {{SCP|Magic|17.5}}
+}}
+| {{Plainlist|
+* 10 × {{Ilink|Sapphire bolts|size=25x25|pic=Sapphire bolts}}
+* 1 × {{Ilink|Water rune|size=25x25|pic=Water rune}}
+* 1 × {{Ilink|Mind rune|size=25x25|pic=Mind rune}}
+* 1 × {{Ilink|Cosmic rune|size=25x25|pic=Cosmic rune}}
+}}
+|}
+
+==Used in recommended equipment==
+{{Used in recommended equipment|Sapphire bolts (e)}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 25 January 2023
+|update = Wilderness Boss Rework
+|change = 
+*If the target's remaining Hitpoints are less than 5% of the attacker's Ranged level, the Prayer drain will be calculated using the target's remaining Hitpoints instead.
+*The ''Clear Mind'' special effect will now only activate if a bolt passes its accuracy check.
+}}
+{{Subject changes
+|date = 16 April 2015
+|update = Clan Wars Game Modes & More
+|change = Completing the [[Kandarin Hard Diary]] now increases the chance of [[enchanted bolt]] special effects activating by 10%, even without wearing [[Kandarin headgear 3]].
+}}
+{{Subject changes
+|date = 5 March 2015
+|update = Achievement Diaries
+|poll = Old School Achievement Diary Rewards Poll
+|change = The chance of [[enchanted bolt]] special effects activating is increased by 10% wearing [[Kandarin headgear 3]].
+}}
+{{Subject changes
+|date = 18 June 2007
+|update = Game Improvements
+|change = The item's value was increased from 1 to 40.
+}}
+{{Subject changes footer}}
+
+==Gallery==
+<gallery captionalign="center" widths="120">
+Sapphire bolts (e) 1 detail.png|One sapphire bolt (e)
+Sapphire bolts (e) 2 detail.png|Two sapphire bolts (e)
+Sapphire bolts (e) 3 detail.png|Three sapphire bolts (e)
+Sapphire bolts (e) 4 detail.png|Four sapphire bolts (e)
+Sapphire bolts (e) detail.png|Five sapphire bolts (e)
+</gallery>
+
+==References==
+{{Reflist}}
+
+{{Bolts}}
+{{Sapphire}}

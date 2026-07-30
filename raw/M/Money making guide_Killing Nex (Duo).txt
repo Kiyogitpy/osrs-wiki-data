@@ -1,0 +1,118 @@
+{{Mmgtable
+|Activity = Killing [[Nex]] (Duo)
+|Image = [[File:Fighting Nex.png|300px]]
+|Skill =
+* {{SCP|Attack|95+}}, {{SCP|Strength|95+}}, {{SCP|Defence|90+}}, {{SCP|Ranged|90+}} recommended
+* {{SCP|Magic|90+}} recommended for magic defence and [[resurrection spells|summoning thralls]]
+* {{SCP|Prayer|74+}} recommended for [[Rigour]]
+|Item =
+* Melee: [[Osmumten's fang]]<br/>[[Amulet of blood fury]], [[Lightbearer]], [[Primordial boots]], [[Fire cape]] or [[Infernal cape]], [[Ferocious gloves]] or [[Barrows gloves]], [[Dragon defender]] or [[Avernic defender]]<br/>[[Karil's leathertop]] or [[Masori body (f)]], [[Karil's leatherskirt]] or [[Masori chaps (f)]], [[Neitiznot faceguard]] or [[Torva full helm]]
+* Ranged: [[Zaryte crossbow]] with [[Ruby dragon bolts (e)]] or [[Twisted bow]] with [[Dragon arrow]]s<br/>[[Zaryte vambraces]] (if using ferocious gloves), [[Ava's assembler]], [[Necklace of anguish]] (optional)<br/>
+* Other: [[Rune pouch]] containing runes for [[resurrection spells|thralls]], [[Voidwaker]] for specs.
+* '''For recommended equipment and recommended inventory, see this page:'''
+* [[Nex/Strategies#Equipment]]
+|Quest =
+* Partial completion of [[Troll Stronghold]] (must have defeated [[Dad]]) or completion of [[easy Combat Achievements]]
+* [[The Frozen Door]] [[miniquest]]
+|Intensity = High
+|Other = 
+* Food & Potions: [[Super combat potion]]s, [[Ranging potion]]s, [[Saradomin brew]]s, [[Super restore]]s<br/> [[Anglerfish]], [[Antidote++]] for pre-potting<br/>
+[[Imbued heart]] / [[Saturated heart]], [[Menaphite remedy|Menaphite remedies]] (optional) for pre-potting.
+Completion of at least hard [[Combat Achievement]]s are highly recommended to reduce the number of killcount required to enter the boss room.
+|Other Benefits = Varies {{SCP|Combat}}
+|isperkill = y
+|kph = 6
+{{#vardefine:regchance|0.9884}} <!-- Chance player will receive regular loot (i.e. no unique) -->
+|Input1 = Anglerfish
+|Input1num = 1
+|Input2 = Super combat potion(4)
+|Input2num = 2
+|Input3 = Ranging potion(4)
+|Input3num = 1.25
+|Input4 = Saradomin brew(4)
+|Input4num = 9
+|Input5 = Antidote++(4)
+|Input5num = 0.25
+|Input6=Super restore(4)
+|Input6num=5.5
+|Input7 = Dragon arrow
+|Input7num = 25
+|Input8 = Blood shard
+|Input8num = 0.008
+|Input9 = Resurrect Greater Ghost
+|Input9num = 45
+|Input9value = {{GEP|Fire rune|10}} + {{GEP|Blood rune|5}} + {{GEP|Cosmic rune}}
+|Input9isph = true
+|Output1 = Zaryte vambraces
+|Output1num = {{#expr:1*(1/172)*(1/2)*(1.05)}} <!-- 10% bonus divided by number of players -->
+|Output2 = Nihil horn
+|Output2num = {{#expr:1*(1/258)*(1/2)*(1.05)}}
+|Output3 = Torva full helm (damaged)
+|Output3num = {{#expr:1*(1/258)*(1/2)*(1.05)}}
+|Output4 = Torva platebody (damaged)
+|Output4num = {{#expr:1*(1/258)*(1/2)*(1.05)}}
+|Output5 = Torva platelegs (damaged)
+|Output5num = {{#expr:1*(1/258)*(1/2)*(1.05)}}
+|Output6 = Ancient hilt
+|Output6num = {{#expr:1*(1/516)*(1/2)*(1.05)}}
+|Output7 = Blood rune
+|Output7num = {{#expr:2*((1/22)*325)*(1.05)*{{#var:regchance}}}}
+|Output8 = Death rune
+|Output8num = {{#expr:2*((1/22)*255)*(1.05)*{{#var:regchance}}}}
+|Output9 = Soul rune
+|Output9num = {{#expr:2*((1/22)*313)*(1.05)*{{#var:regchance}}}}
+|Output10 = Dragon bolts (unf)
+|Output10num = {{#expr:2*((1/22)*102)*(1.05)*{{#var:regchance}}}}
+|Output11 = Steel cannonball
+|Output11num = {{#expr:2*((1/22)*340)*(1.05)*{{#var:regchance}}}}
+|Output12 = Air rune
+|Output12num = {{#expr:2*((1/22)*1488)*(1.05)*{{#var:regchance}}}}
+|Output13 = Fire rune
+|Output13num = {{#expr:2*((1/22)*1865)*(1.05)*{{#var:regchance}}}}
+|Output14 = Water rune
+|Output14num = {{#expr:2*((1/22)*1792)*(1.05)*{{#var:regchance}}}}
+|Output15 = Onyx bolts (e)
+|Output15num = {{#expr:2*((1/22)*40)*(1.05)*{{#var:regchance}}}}
+|Output16 = Air orb
+|Output16num = {{#expr:2*((1/22)*26)*(1.05)*{{#var:regchance}}}}
+|Output17 = Uncut ruby
+|Output17num = {{#expr:2*((1/22)*29)*(1.05)*{{#var:regchance}}}}
+|Output18 = Uncut diamond
+|Output18num = {{#expr:2*((1/22)*20)*(1.05)*{{#var:regchance}}}}
+|Output19 = Wine of zamorak
+|Output19num = {{#expr:2*((1/22)*18)*(1.05)*{{#var:regchance}}}}
+|Output20 = Coal
+|Output20num = {{#expr:2*((1/22)*118)*(1.05)*{{#var:regchance}}}}
+|Output21 = Runite ore
+|Output21num = {{#expr:2*((1/22)*30)*(1.05)*{{#var:regchance}}}}
+|Output22 = Nihil shard
+|Output22num = {{#expr:(((5/82)*41.25)+((8/209)*45)*(1.05))*{{#var:regchance}}}} <!-- Assume the quoted nihil shard rates are for each loot roll-->
+|Output23 = Blood essence
+|Output23num = {{#expr:2*((1/22)*2)*(1.05)*{{#var:regchance}}}}
+|Output24 = Coins
+|Output24num = {{#expr:2*((1/22)*35287)*(1.05)*{{#var:regchance}}}}
+|Output24value = 1
+|Output25 = Rune sword
+|Output25num = {{#expr:2*((1/22)*1)*(1.05)*{{#var:regchance}}}}
+|Output26 = Ancient ceremonial mask
+|Output26num = {{#expr:4*(1/1000)}}
+|Output27 = Ancient ceremonial top
+|Output27num = {{#expr:4*(1/1000)}}
+|Output28 = Ancient ceremonial legs
+|Output28num = {{#expr:4*(1/1000)}}
+|Output29 = Ancient ceremonial gloves
+|Output29num = {{#expr:4*(1/1000)}}
+|Output30 = Ancient ceremonial boots
+|Output30num = {{#expr:4*(1/1000)}}
+|Location = [[God Wars Dungeon#Ancient Prison|Ancient Prison]] in [[God Wars Dungeon]]
+|Category = Combat/High
+|Members = Yes
+|Details = [[File:God Wars Dungeon Route Map.png|thumb|right|Getting to the God Wars Dungeon.]]
+'''The profit rate assumes {{#var:kph}} kills per hour in a 2-man team. A reasonably efficient 2-man team can kill 6 [[Nex]] per hour but a maxed team can hit 8 kills per hour. The average drop rate is 1 per 41.2 kills for a unique reward. Depending on team speed and size, your personal unique rolls per hour may vary greatly.
+
+Under the assumption that both players are contributing equally towards killing [[Nex]]; <br/>For the player with 50% contribution, the drop rate is 1/86 for a unique drop. For the player with the MvP bonus with 55% contribution, the drop rate is 1/78.18. The chance of '''''at least''''' one of the 2 players receiving a unique drop per kill is 1/41.2.
+
+Unlike the other generals in [[God Wars Dungeon]], Nex has her own room, the [[God Wars Dungeon#Ancient Prison|Ancient Prison]], where she can be reached by first completing [[The Frozen Door]] [[miniquest]] and then using either an [[ecumenical key]] or by collecting 40 essence (this decreases with the completion of [[Combat Achievement]] tiers) of her followers. Once enough essence is obtained, the player can enter the boss room. Unlike other generals within the [[God Wars Dungeon]], there is a small safe room before entering the area to fight [[Nex]] where [[Ashuelot Reis]] resides. In this small safe room, [[Ashuelot Reis]] will act as a [[Banker]]; allowing you to change gear and withdraw / deposit items in-between kills.
+}}
+{{Money making}}
+[[Category:MMG/Combat]]

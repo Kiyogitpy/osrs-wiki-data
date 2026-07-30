@@ -1,0 +1,50 @@
+{{External|rs}}
+{{Infobox Item
+|name = Roast rabbit
+|image = [[File:Roast rabbit.png]]
+|release = [[20 February]] [[2006]]
+|update = Updates, updates and more updates...
+|members = Yes
+|quest = No
+|tradeable = Yes
+|equipable = No
+|stackable = No
+|noteable = Yes
+|edible = Yes
+|options = Eat, Drop
+|examine = A delicious looking piece of roast rabbit.
+|value = 20
+|weight = 0.300
+|exchange = Yes
+|id = 7223
+}}
+[[File:Roast rabbit detail.png|left|130px]]
+'''Roast rabbit''' are a type of [[food]] that can be obtained by cooking a [[skewered rabbit]] on a [[fire]], requiring level 16 [[Cooking]] and granting 72.5 experience when successful. Players may burn the meat while cooking one, resulting in [[burnt rabbit]]; the [[burn rate]] while cooking these will decrease as players reach higher Cooking levels. It will stop burning entirely at [[Cooking]] level 99.
+
+When eaten, roast rabbit heals 7 hitpoints.
+
+Either roast rabbit or [[cooked rabbit]] is required for the quest [[Regicide]].
+
+==Creation==
+{{Recipe
+|skill1 = Cooking
+|skill1lvl = 16
+|skill1boostable = Yes
+|skill1exp = 72.5
+|members = Yes
+|ticks = 3
+|facilities = Fire
+|mat1 = Skewered rabbit
+|mat1cost = {{GEP|Raw rabbit}}
+|mat1costnote = Value of raw rabbit
+|output1 = Roast rabbit
+|output2 = Iron spit
+|output2cost = No
+}}
+
+{{Skilling success chart|label=Roast rabbit cooking chance
+|label1=Fire|low1=160|high1=255|req1=16|color1=orange|image1=Firemaking icon.png
+}}
+
+{{Meat}}
+[[Category:Meat]]

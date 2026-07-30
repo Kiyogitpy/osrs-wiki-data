@@ -1,0 +1,75 @@
+{{Infobox Item
+|name = Cooked moss lizard
+|image = [[File:Cooked moss lizard.png]]
+|release = [[20 March]] [[2024]]
+|update = Varlamore: Part One
+|members = Yes
+|quest = No
+|tradeable = No
+|equipable = No
+|stackable = No
+|noteable = No
+|options = Eat, Drop
+|examine = Mmm, this looks tasty.
+|value = 50
+|alchable = No
+|weight = 0.141
+|id = 29077
+}}
+[[File:Cooked moss lizard detail.png|130px|left]]
+'''Cooked moss lizard''' is a type of food obtained by cooking [[raw moss lizard]]s at the campsites within [[Neypotzli]] after partial completion of [[Perilous Moons]]. It can be used as food whilst fighting the [[Moons of Peril]].
+
+Level 30 [[Cooking]] is required to cook moss lizards, and up to three cuts of meat can be obtained from cooking one, with the chance depending on the player's Cooking level.
+
+The amount of Hitpoints restored is 1/3rd of the player's Cooking level or 1/2 of their Hunter level, whichever heals less, rounded down.
+
+When leaving Neypotzli, this item is removed from the player's inventory with the message: {{Mes|The resources from Neypotzli fizzle to dust as they are severed from its magic.}}
+
+==Amount healed==
+
+Following table shows the amount healed based on [[Hunter|hunter]] and [[Cooking|cooking]] levels. The '''lowest value''' based on these levels is the amount healed.
+
+{| class="wikitable" style="text-align: center;"
+! {{SCP|Cooking}} !! {{SCP|Hunter}} !! {{SCP|Hitpoints}} !! !! {{SCP|Cooking}} !! {{SCP|Hunter}} !! {{SCP|Hitpoints}} !! !! {{SCP|Cooking}} !! {{SCP|Hunter}} !! {{SCP|Hitpoints}}
+|-
+| 30 || 20 || 10 || || 60 || 40 || 20 || || 90 || 60 || 30
+|-
+| 33 || 22 || 11 || || 63 || 42 || 21 || || 93 || 62 || 31
+|-
+| 36 || 24 || 12 || || 66 || 44 || 22 || || 96 || 64 || 32
+|-
+| 39 || 26 || 13 || || 69 || 46 || 23 || || 99 || 66 || 33
+|-
+| 42 || 28 || 14 || || 72 || 48 || 24 || || 99 || >66 || 33
+|-
+| 45 || 30 || 15 || || 75 || 50 || 25 || || 102 || >68 || 34
+|-
+| 48 || 32 || 16 || || 78 || 52 || 26 || ||  ||  || 
+|-
+| 51 || 34 || 17 || || 81 || 54 || 27 || ||  ||  || 
+|-
+| 54 || 36 || 18 || || 84 || 56 || 28 || ||  ||  || 
+|-
+| 57 || 38 || 19 || || 87 || 58 || 29 || ||  ||  || 
+|-
+|}
+
+==Creation==
+{{Recipe
+|skill1 = Cooking
+|skill1lvl = 30
+|skill1boostable =Yes 
+|skill1exp = 60
+|members = Yes
+|ticks = 1
+|facilities = Cooking range
+|mat1 = Raw moss lizard
+|output1 = Cooked moss lizard
+}}
+
+==Trivia==
+
+* A player is able to heal 35 if they use a [[chef's delight(m)]] to boost their cooking level to 106 and has at least 70 hunter.
+{{Neypotzli}}
+{{Meat}}
+[[Category:Meat]]

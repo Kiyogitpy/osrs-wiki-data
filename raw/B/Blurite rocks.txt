@@ -1,0 +1,114 @@
+{{External|rs=Blurite rock|rsc=Blurite rock|dw=Blurite Ore Node}}
+{{Infobox Scenery
+|version1 = Variant 1
+|version2 = Variant 2
+|name = Blurite rocks
+|image1 = [[File:Blurite rocks.png|220px]]
+|image2 = [[File:Blurite rocks (2).png|220px]]
+|release = [[6 April]] [[2001]]
+|update = Massive update!
+|members = No
+|quest = [[The Knight's Sword]]
+|location = [[Asgarnian Ice Dungeon]]
+|options = Mine
+|icon = [[File:Map icon - Blurite rocks.png]]
+|examine = A rocky outcrop.
+|map = No
+|id1 = 11379
+|id2 = 11378
+}}
+'''Blurite rock''' is a rock that, when mined, gives [[blurite ore]], which can be used in the making of the hilt of the [[blurite sword]] in [[The Knight's Sword]] quest and in [[Blurite crossbow|crossbows]] and [[Blurite bolts|bolts]]. It can be mined by a player with level 10 [[Mining]].
+Blurite rocks can only be found in the [[Asgarnian Ice Dungeon | Asgarnian Ice Dungeon mine]] in the [[Asgarnian Ice Dungeon]], located south of [[Port Sarim]] on the tip of the [[Asgarnia]]n Peninsula.
+
+Low-level players should take caution before entering the caves due to the presence of [[Ice warrior]]s and [[Ice giant]]s. However, there is a [[safespot]]. Situated right in front of the blurite ore is a single stalagmite. You can mine one of the rocks from directly behind it and trap all attackers on the other side. To get the other rock, you may run around, mine it, and situate yourself back in the safespot.
+
+==Locations==
+{{ObjectTableHead}}
+{{ObjectLocLine
+|name = Blurite rocks
+|location = [[Asgarnian Ice Dungeon]]
+|members = No
+|mapID = -1
+|plane = 0
+|3049,9566|3067,9582|3059,9564|3067,9581
+|mtype=pin
+|leagueRegion = asgarnia
+}}
+{{ObjectTableBottom}}
+
+==Mining info==
+{{Mining info
+|name = Blurite rocks
+|level = 10
+|xp = 17.5
+|tool = [[Pickaxe]]
+|time = 25 seconds
+}}
+
+Rocks deplete and produce one [[blurite ore]] on every successful mining attempt, though more ore can be gained using [[#Equipment|special equipment]].
+
+{{DropsTableHead}}
+{{DropsLineSkill|name=Blurite ore|quantity=1|rarity=Always|skill=Mining|gemw=no}}
+{{DropsTableBottom}}
+
+The probability to succeed on a given mining attempt scales with Mining level according to the figure below.
+
+{{Skilling success chart|label=Blurite rocks mining chance|showbefore=no
+|label1=Blurite rocks|low1=90|high1=350|req1=10|color1=#489ffb|image1=Blurite ore.png
+}}
+
+===Pre-roll===
+{{MiningPreGemDropTable}}
+
+===Tertiary===
+The following items can drop together with the main resource. The rates shown are for a successful mining attempt.
+
+{{DropsTableHead}}
+{{SkillingTertiaryDropLines|skill=mining|baserate=741600|minlevel=10|maxlevel=99|varlamore=no}}
+{{DropsTableBottom}}
+
+==Equipment==
+*{{plink|Varrock armour 1}}, 2, 3, and and 4 give a 10% chance to receive an extra ore.
+*{{plink|Celestial ring}}s and [[Celestial signet|signets]] provide an invisible +4 boost to Mining level, regardless of charges. When charged with [[stardust]], they also give a 10% chance to receive an extra ore.
+*{{plink|Prospector kit|pic=Prospector helmet}} boosts Mining experience by 2.5%.
+*{{plink|Amulet of glory|pic=Amulet of glory(4)}} increases the chance of obtaining gems when charged.
+*{{plink|Mining cape}}s give a 5% chance to receive an extra ore.
+*Varrock armour, celestial rings, and Mining capes roll independently; multiple bonus resources can be given.
+*[[Mining gloves]] and all their variants have no effect.
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 20 March 2024
+|update = Varlamore: Part One
+|change = Map icon changed from [[File:Map icon - Rock 2.png]] to [[File:Map icon - Blurite rocks.png]].
+}}
+{{Subject changes
+|date = 15 March 2023
+|update = The Last of Poll 78
+|poll= New Skill: Community Consultation and Poll 78
+|change = * The object has been renamed from "Rocks" to "Blurite rocks".
+* The "Prospect" option was removed.
+}}
+{{Subject changes
+|date = 7 December 2022
+|update = Quest Speedrunning: Batch 3 & More
+|poll = Old School Content Poll 77: Quality of Life
+|change = The random tick delay after mining blurite has been removed.
+}}
+{{Subject_changes
+|date = 21 January 2016
+|update = The Dragon Warhammer
+|poll = Old School Content Poll 37: Skillcape Perks
+|change = The object was graphically updated
+}}
+{{Subject changes footer}}
+
+==References==
+{{Reflist}}
+
+{{Blurite}}
+{{Mining}}
+{{Asgarnian Ice Dungeon}}
+
+[[Category:Needs skilling success chart]]

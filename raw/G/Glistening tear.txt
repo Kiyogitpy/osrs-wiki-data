@@ -1,0 +1,176 @@
+{{Infobox Item
+|name = Glistening tear
+|image = [[File:Glistening tear 1.png]] [[File:Glistening tear 2.png]] [[File:Glistening tear 3.png]] [[File:Glistening tear 4.png]] [[File:Glistening tear 5.png]]
+|release = [[18 January]] [[2018]]
+|update = Fossil Island Improvements
+|members = Yes
+|quest = No
+|tradeable = No
+|bankable = No
+|equipable = No
+|stackable = Yes
+|noteable = No
+|options = Destroy
+|destroy = You will have to gather more tears underwater around Fossil Island.
+|examine = In the darkness of sorrow, even a tear shines with hope.
+|value = 40
+|weight = 0.000
+|id = 22207
+}}
+[[File:Glistening tear detail.png|left|100px]]
+'''Glistening tears''' are a form of currency found in the [[Underwater Agility and Thieving]] training activity, located in the [[Underwater]] section of [[Fossil Island]]. Glistening tears can be exchanged with [[Mairin]] for experience in [[Agility]], [[Thieving]], or both, and are obtained by looting [[Chest (underwater)|chest]]s and [[clam]]s during the activity. Glistening tears are always obtained alongside a [[mermaid's tear]]. Approximately 150 tears are obtainable per hour.
+
+The most efficient way of exchanging glistening tears is selecting both skills. While it gives less experience in an individual skill, its value is higher than training the two skills independently, due to Agility being proportionally slower to train.
+
+Players can only exchange a maximum of 700 glistening tears at once; if players exchange them for experience with more than 700 glistening tears in the inventory, the excess will be '''discarded'''. In addition, they cannot be deposited into a [[bank]].
+{| class="wikitable"
+|+
+! colspan="8" |Experience per Tear
+|-
+!Level
+!{{SCP|Agility}}XP 
+! rowspan="7" |ᚼ
+!{{SCP|Thieving}} XP
+! rowspan="7" |ᚼ
+!{{SCP|Agility}}& 
+!{{SCP|Thieving}} XP
+!(Total)
+|-
+|25
+|16.9
+|61.9
+|11.3
+|41.3
+|52.5
+|-
+|40
+|43.2
+|158.4
+|28.8
+|105.6
+|134.4
+|-
+|60
+|97.2
+|356.4
+|64.8
+|237.6
+|302.4
+|-
+|80
+|172.8
+|633.6
+|115.2
+|422.4
+|537.6
+|-
+|92
+|228.5
+|837.9
+|152.4
+|558.6
+|711.0
+|-
+|99
+|264.6
+|970.3
+|176.4
+|646.9
+|823.3
+|}
+<small>Choosing Agility and Thieving, the experience granted by each Glistening Tear is defined by the following equations; When exchanging for one skill, experience is multiplied by 1.5:{{CiteTwitter|author=Mod Ash|url=https://twitter.com/JagexAsh/status/1106166489277784065|date=14 March 2018|archiveurl=https://reldo.runescape.wiki/i/107881|archivedate=29 May 2020|quote=Assuming I'm reading this correctly...
+If choosing both, you receive A in Agility and T in Thieving where:
+A = (3 x (Agility * Agility)) / 150
+T = (11 x (Thieving * Thieving)) / 150
+If choosing just Agility, you get 1.5 x A.
+If choosing just Thieving, you get 1.5 x T.|notes='''Note:''' The data in this tweet is outdated; the 16 May 2019 update to this content on added a times 0.9 to the formulas.}}</small>
+
+<small><math>\begin{align}
+\underset{\lfloor0.1\rfloor}{E_{A}} = \frac{3 \times A^2 \times \frac{9}{10}}{150} = 0.018 \times A^2 
+\qquad \qquad \qquad
+ \ \underset{\lfloor0.1\rfloor}{E_{T}} \ = \frac{11 \times T^2 \times \frac{9}{10}}{150} = 0.066 \times T^2
+\end{align}</math></small>
+
+<small>E<sub>A</sub> is Agility experience; E<sub>T</sub> is Thieving experience; A is Agility level; T is Thieving level.</small>
+{| class="wikitable"
+! colspan="8" |Experience per Hour
+|-
+!Level
+!{{SCP|Agility}}XP 
+! rowspan="7" |ᚼ
+!{{SCP|Thieving}} XP
+! rowspan="7" |ᚼ
+!{{SCP|Agility}}& 
+!{{SCP|Thieving}} XP
+!(Total)
+|-
+|25
+|2,535
+|9,285
+|1,695
+|6,195
+|7,875
+|-
+|40
+|6,480
+|23,760
+|4,320
+|15,840
+|20,160
+|-
+|60
+|14,580
+|53,460
+|9,720
+|35,640
+|45,360
+|-
+|80
+|25,920
+|95,040
+|17,280
+|63,360
+|80,640
+|-
+|92
+|34,275
+|125,685
+|22,860
+|83,790
+|106,650
+|-
+|99
+|39,690
+|145,545
+|26,460
+|97,035
+|123,495
+|}
+<small>Based on 150 tears per hour.</small>
+
+==Item sources==
+{{Drop sources|Glistening tear}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 16 May 2019
+|update = Farming Improvements and Rebalancing Existing Content
+|change = The XP rates for underwater activities (Thieving and Agility) was reduced by 10%, as the rates given were slightly higher than the content was originally polled at.
+}}
+{{Subject changes footer}}
+
+==Gallery==
+<gallery captionalign="center" widths="120">
+Glistening tear 1 detail.png|One glistening tear
+Glistening tear 2 detail.png|Two glistening tears
+Glistening tear 3 detail.png|Three glistening tears
+Glistening tear 4 detail.png|Four glistening tears
+Glistening tear detail.png|Five glistening tears
+</gallery>
+
+==References==
+{{Reflist}}
+
+{{Currencies}}
+{{Fossil Island}}

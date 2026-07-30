@@ -1,0 +1,49 @@
+{{Infobox Item
+|name = Servery stew
+|image = [[File:Servery stew.png]]
+|release = [[7 January]] [[2016]]
+|update = Zeah: Great Kourend
+|members = Yes
+|quest = No
+|tradeable = No
+|equipable = No
+|stackable = No
+|noteable = No
+|options = Eat, Drop
+|examine = Put it on the servery table to feed the troops.
+|value = 1
+|weight = 1.500
+|id = 13418
+}}
+[[File:Servery stew detail.png|left|150x150px]]
+'''Servery stew''' is obtained from cooking a [[servery uncooked stew]] in the [[Hosidius]] [[mess]]. It is then served at the [[buffet table]] for the [[Shayzien]] soldiers. A [[Cooking]] level of 25 is required to make this stew.
+==How to make==
+Servery stew is made the same way regular [[stew]] is made:
+*Get an empty bowl from the [[utensil cupboard]].
+*Fill it with water.
+*Use the resulting bowl of water with raw potato from the [[food cupboard]] to get an incomplete servery stew.
+*Use the incomplete servery stew with cooked meat (get raw meat from the [[meat table]]) to get an uncooked servery stew.
+*Cook the stew on the [[clay oven]].
+==Creation==
+{{Recipe
+|skill1 = Cooking
+|skill1lvl = 25
+|skill1boostable = Yes
+|skill1exp = 4
+|members = Yes
+|ticks = 1
+|ticksnote = Auto-cooking is 1, then 3, then 4 ticks
+|facilities = Clay oven
+|mat1 = Servery uncooked stew
+|mat1cost = No
+|output1 = Servery stew
+|output1cost = No
+}}
+
+===Cooking chance===
+{{Skilling success chart|label=Servery stew cooking chance
+|label1=Clay oven|low1=68|high1=392|req1=25|color1=saddlebrown|image1=Cooking range icon.png
+}}
+
+{{Servery items}}
+{{Bowls}}[[Category:Servery]]

@@ -1,0 +1,240 @@
+{{External|rs|rsc=Steel Spear}}
+{{Infobox Item
+|version1 = Unpoisoned
+|version2 = Poison
+|version3 = Poison+
+|version4 = Poison++
+|version5 = Karambwan poison
+|bucketname1 = (unp)
+|bucketname2 = (p)
+|bucketname3 = (p+)
+|bucketname4 = (p++)
+|bucketname5 = (kp)
+|name1 = Steel spear
+|name2 = Steel spear(p)
+|name3 = Steel spear(p+)
+|name4 = Steel spear(p++)
+|name5 = Steel spear(kp)
+|image1 = [[File:Steel spear.png]]
+|image2 = [[File:Steel spear(p).png]]
+|image3 = [[File:Steel spear(p+).png]]
+|image4 = [[File:Steel spear(p++).png]]
+|image5 = [[File:Steel spear(kp).png]]
+|release1 = [[14 April]] [[2003]]
+|release2 = [[14 April]] [[2003]]
+|release3 = [[11 July]] [[2005]]
+|release4 = [[11 July]] [[2005]]
+|release5 = [[14 September]] [[2004]]
+|update1 = New Throwing Weapons!
+|update2 = New Throwing Weapons!
+|update3 = Farming
+|update4 = Farming
+|update5 = Tai Bwo Wannai Trio
+|members = Yes
+|quest = No
+|tradeable1 = Yes
+|tradeable2 = Yes
+|tradeable3 = Yes
+|tradeable4 = Yes
+|tradeable5 = No
+|equipable = Yes
+|stackable = No
+|noteable1 = Yes
+|noteable2 = Yes
+|noteable3 = Yes
+|noteable4 = Yes
+|noteable5 = No
+|options = Wield, Drop
+|examine1 = A steel tipped spear.
+|examine2 = A poisoned steel tipped spear.
+|examine3 = A poisoned steel tipped spear.
+|examine4 = A poisoned steel tipped spear.
+|examine5 = A Karambwan poisoned steel tipped spear.
+|value = 325
+|weight = 2.267
+|respawn1 = 100
+|respawn2 = No
+|respawn3 = No
+|respawn4 = No
+|respawn5 = No
+|exchange1 = Yes
+|exchange2 = Yes
+|exchange3 = Yes
+|exchange4 = Yes
+|exchange5 = No
+|id1 = 1241
+|id2 = 1255
+|id3 = 5708
+|id4 = 5722
+|id5 = 3172
+}}
+{{Synced switch
+|version1 = [[File:Steel spear detail.png|left|100px]]
+|version2 = [[File:Steel spear(p) detail.png|left|100px]]
+|version3 = [[File:Steel spear(p+) detail.png|left|100px]]
+|version4 = [[File:Steel spear(p++) detail.png|left|100px]]
+|version5 = [[File:Steel spear(kp) detail.png|left|100px]]
+}}
+The '''steel spear''' is a two-handed [[melee]] [[weapon]] that requires 5 [[Attack]] to wield. It can be bought from the [[Mount Karuulm Weapon Shop]] or [[Fortis Blacksmith]], or obtained as a drop from monsters. Players who have started learning [[Barbarian Smithing]] and have level 35 [[Smithing]] may produce a spear at a [[Barbarian anvil]] from one [[steel bar]] and one [[willow log]], receiving 75 Smithing [[experience]]. Smithing spears at the Barbarian anvil requires completion of [[Tai Bwo Wannai Trio]]. Like most [[spear]]s, it can be [[Poison#Weapon poisoning|poisoned]].
+
+==Combat stats==
+{{Infobox Bonuses
+|version1 = Unpoisoned
+|version2 = Poison
+|version3 = Poison+
+|version4 = Poison++
+|version5 = Karambwan poison
+|bucketname1 = (unp)
+|bucketname2 = (p)
+|bucketname3 = (p+)
+|bucketname4 = (p++)
+|bucketname5 = (kp)
+|astab = +12
+|aslash = +12
+|acrush = +12
+|amagic = 0
+|arange = 0
+|dstab = +1
+|dslash = +1
+|dcrush = 0
+|dmagic = 0
+|drange = 0
+|str = +12
+|rstr = 0
+|mdmg = 0
+|prayer = 0
+|slot = 2h
+|speed = 4
+|attackrange = 1
+|combatstyle = Spear
+|image1 = [[File:Steel spear equipped male.png|100px]]
+|image2 = [[File:Steel spear(p) equipped male.png|100px]]
+|image3 = [[File:Steel spear(p+) equipped male.png|100px]]
+|image4 = [[File:Steel spear(p++) equipped male.png|100px]]
+|image5 = [[File:Steel spear(kp) equipped male.png|100px]]
+|altimage1 = [[File:Steel spear equipped female.png|100px]]
+|altimage2 = [[File:Steel spear(p) equipped female.png|100px]]
+|altimage3 = [[File:Steel spear(p+) equipped female.png|100px]]
+|altimage4 = [[File:Steel spear(p++) equipped female.png|100px]]
+|altimage5 = [[File:Steel spear(kp) equipped female.png|100px]]
+}}
+
+{{CombatStyles|Spear|speed=4|attackrange=1}}
+
+==Creation==
+{{Switch infobox
+|text1 = Unpoisoned
+|item1 = {{Recipe
+|skill1 = Smithing
+|skill1lvl = 35
+|skill1boostable = Yes
+|skill1exp = 75
+|notes = {{SCP|Quest}} Learn [[Barbarian Training#Barbarian Smithing|Barbarian Smithing]]
+|members = Yes
+|ticks = 4
+|tools = Hammer
+|facilities = Barbarian anvil
+|mat1 = Steel bar
+|mat2 = Willow logs
+|output1 = Steel spear
+}}
+|text2 = Poison
+|item2 = {{Recipe
+|members = Yes
+|ticks = 0
+|mat1 = Steel spear
+|mat1quantity = 1
+|mat2 = Weapon poison
+|mat2quantity = 1
+|output1 = Steel spear(p)
+|output1quantity = 1
+}}
+|text3 = Poison+
+|item3 = {{Recipe
+|members = Yes
+|ticks = 0
+|mat1 = Steel spear
+|mat1quantity = 1
+|mat2 = Weapon poison(+)
+|mat2quantity = 1
+|output1 = Steel spear(p+)
+|output1quantity = 1
+}}
+|text4 = Poison++
+|item4 = {{Recipe
+|members = Yes
+|ticks = 0
+|mat1 = Steel spear
+|mat1quantity = 1
+|mat2 = Weapon poison(++)
+|mat2quantity = 1
+|output1 = Steel spear(p++)
+|output1quantity = 1
+}}
+|text5 = Karambwan poison
+|item5 = {{Recipe
+|members = Yes
+|ticks = 0
+|mat1 = Steel spear
+|mat1quantity = 1
+|mat2 = Karambwan paste (poison)
+|mat2txt = Karambwan paste
+|mat2quantity = 1
+|mat2cost = No
+|output1 = Steel spear(kp)
+|output1quantity = 1
+|output1cost = No
+}}
+}}
+
+==Item sources==
+===Steel spear===
+{{Drop sources|Steel spear}}
+
+====Shop locations====
+{{Store locations list|Steel spear}}
+
+====Item spawns====
+{{ItemSpawnTableHead}}
+{{ItemSpawnLine|name=Steel spear|location=[[Neypotzli]] |members=Yes|plane=0|mapID=-1|1349,9565|leagueRegion = Varlamore}}
+{{ItemSpawnTableBottom}}
+
+===Steel spear(p)===
+{{Drop sources|Steel spear(p)}}
+
+===Steel spear(p++)===
+{{Drop sources|Steel spear(p++)}}
+
+===Steel spear(kp)===
+====Shop locations====
+{{Store locations list|Steel spear(kp)}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 21 April 2021
+|update = Fishing Trawler Improvements and Equipment Rebalance: Part One
+|change = The spear's [[attack speed]] has been increased from 5 (every 3.0 seconds) to 4 (every 2.4 seconds).
+}}
+{{Subject changes
+|date = 22 August 2006
+|update = Naming conventions
+|change =
+*The extra strong poisoned variant was renamed from "Steel spear(+)" to "Steel spear(p+)".
+*The super strong poisoned variant was renamed from "Steel spear(s)" to "Steel spear(p++)".
+}}
+{{Subject changes
+|date = 9 May 2005
+|update = Barrows
+|change = The spear's attack speed was increased to 5 ticks (3.0 seconds).
+}}
+{{Subject changes
+|daterange = 20 July –<br/>7 September 2004
+|change = The poisoned version's examine was changed from "''A steel tipped spear.''" to "''A poisoned steel tipped spear.''"
+}}
+{{Subject changes footer}}
+
+{{Stab weapons}}
+{{Steel equipment}}
+
+[[Category:Weapons that inflict poison]]

@@ -1,0 +1,38 @@
+{{External|rs}}
+{{Infobox NPC
+|name = Lurgon
+|image = [[File:Lurgon.png|x300px]]
+|release = [[20 March]] [[2007]]
+|update = Dorgesh-Kaan
+|members = Yes
+|race = [[Dorgeshuun]]
+|location = [[Dorgesh-Kaan]]
+|shop = [[Dorgesh-Kaan General Supplies]]
+|gender = Male
+|options = Talk-to, Trade
+|examine = Oversees the market.
+|map = {{Map|name=Lurgon|x=2718|y=5312|mapID=5|r=8|mtype=square}}
+|id = 2314
+|leagueRegion = Misthalin
+}}
+[[File:Lurgon chathead.png|left]]
+'''Lurgon''' is the market overseer in [[Dorgesh-Kaan]] who runs [[Dorgesh-Kaan General Supplies]]. He informs the player about the [[Dorgesh-Kaan market trading]] minigame. Lurgon will estimate the price of [[food]] used on him that the [[gourmet]]s will pay. He also mentions which council member will grant the player permission to participate in the trading.
+
+==Stock==
+{{StoreTableHead|sellmultiplier=1300|buymultiplier=550|delta=30|bucket=No}}
+{{StoreLine|name=Unlit torch|stock=5|restock=10}}
+{{StoreLine|name=Tinderbox|stock=2|restock=100}}
+{{StoreLine|name=Pot|stock=5|restock=10}}
+{{StoreLine|name=Jug|stock=2|restock=100}}
+{{StoreLine|name=Empty jug pack|stock=6|restock=15|gemw=No}}
+{{StoreLine|name=Bowl|stock=2|restock=50}}
+{{StoreLine|name=Cake tin|stock=2|restock=50}}
+{{StoreLine|name=Rope|stock=3|restock=50}}
+{{StoreLine|name=Glassblowing pipe|stock=1|restock=10}}
+{{StoreTableBottom}}
+
+==Dialogue==
+{{hastranscript|npc}}
+
+{{Dorgesh-Kaan}}
+[[Category:Dorgeshuun]]

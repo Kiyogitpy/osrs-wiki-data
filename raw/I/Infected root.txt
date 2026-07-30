@@ -1,0 +1,64 @@
+{{Infobox Scenery
+|name = Infected root
+|image = [[File:Infected root.png|220px]]
+|release = [[23 July]] [[2025]]
+|update = Varlamore: The Final Dawn Out Now
+|members = Yes
+|quest = No
+|location = [[Ruins of Mokhaiotl]]
+|options = Chop
+|examine = A root that is seeping demon tears.
+|map = {{Map|mapID=-1|plane=1|zoom=2|mtype=focusarea|1278,9536|1278,9471|1345,9471|1345,9536|x:1289,y:9515,mtype:pin|x:1295,y:9516,mtype:pin|x:1300,y:9509,mtype:pin|x:1321,y:9509,mtype:pin|x:1325,y:9516,mtype:pin|x:1332,y:9508,mtype:pin}}
+|id = 56780,56781,56782
+|leagueRegion = Varlamore
+}}
+
+'''Infected roots''' can be found at the northern end of the [[Ruins of Mokhaiotl]] and cut with 80 [[Woodcutting]], after completion of the [[The Final Dawn]] quest.
+
+[[Demon tear]]s and [[logs]] can be chopped from the roots, with rates up to 700 tears and ~9,100 experience per hour being possible at 99 Woodcutting and with a [[dragon axe]]. Infected roots don't deplete, so one action will continue cutting until a player's inventory is filled with [[logs]]. Despite rewarding normal logs, the [[Kandarin helmet]] will not double the logs received, and [[felling axe]]s will not consume [[forester's ration]]s or destroy any logs or tears received; however an [[infernal axe]] can destroy logs.
+
+The roots function similarly to the [[sacred eel]]s of [[Zul-Andra]] and [[ancient essence]] at the [[Ancient essence crystals]]: while they provide very little experience, they offer a low intensity skilling alternative to gather a common boss resource. Demon tears collected from these roots are not counted in the [[Collection log]].
+
+Starting with an empty inventory, a single click will yield an average of 202.5 demon tears and 2,700 Woodcutting experience before the inventory is filled with 27 logs, assuming that one is not using the infernal axe or [[log basket]]; with both upgrades one can expect up to around 650 demon tears, although it may be necessary to still interact with the game client to avoid getting logged out for inactivity.
+
+Fires cannot be lit within the area, stating {{mes|An ancient magical force won't let you light a fire here.}}, so the logs are only able to be dropped or [[Fletching|fletched]].
+
+Unlike most other resources, the player can still chop the roots even if they fall below 80 Woodcutting, provided that they meet the level requirement upon initiating the action.
+==Money making==
+{{Mmgsection|Chopping infected roots}}
+
+==Woodcutting info==
+Experience per cut varies, with 10 XP given if a tear is received, 25 XP given if a [[Logs|log]] is received, and 35 XP given if both are received.
+
+{{Woodcutting info
+|name = Infected root
+|level = 80
+|xp = 10 - 35
+|tool = [[Axe]]
+|time = 0 seconds
+}}
+
+{{DropLogProject|kills=2723232}}
+
+{{DropsTableHead}}
+{{DropsLineSkill|name=Demon tear|quantity=1|rarity=15/17|skill=Woodcutting}}
+{{DropsLineSkill|name=Logs|quantity=1|rarity=2/17|skill=Woodcutting}}
+{{DropsTableBottom}}
+
+==Mechanics==
+A roll to receive a log is done every 4 game [[ticks]] when chopping. The chance to successfully chop is affected by the [[axe]] used and Woodcutting level: better axes and a higher woodcutting level increase the likelihood of successfully receiving a log.
+
+===Cut chance===
+{{Skilling success chart|label=Infected root cut chance|showbefore=no
+|label1=Iron|low1=24|high1=75|req1=80|color1=dimgray|image1=Iron axe.png
+|label2=Steel|low2=32|high2=100|req2=80|color2=lightgray|image2=Steel axe.png
+|label3=Black|low3=36|high3=112|req3=80|color3=black|image3=Black axe.png
+|label4=Mithril|low4=40|high4=125|req4=80|color4=slateblue|image4=Mithril axe.png
+|label5=Adamant|low5=48|high5=150|req5=80|color5=seagreen|image5=Adamant axe.png
+|label6=Rune|low6=56|high6=175|req6=80|color6=steelblue|image6=Rune axe.png
+|label7=Dragon|low7=60|high7=187|req7=80|color7=firebrick|image7=Dragon axe.png
+|label8=Crystal|low8=64|high8=195|req8=80|color8=cyan|image8=Crystal axe.png
+}}
+
+{{Trees}}
+[[Category:Woodcutting]]

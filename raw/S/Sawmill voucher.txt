@@ -1,0 +1,350 @@
+{{Infobox Item
+|name = Sawmill voucher
+|image = [[File:Sawmill voucher.png]]
+|release = [[25 October]] [[2023]]
+|update = Forestry: Part Two
+|members = Yes
+|quest = No
+|tradeable = Yes
+|equipable = No
+|stackable = Yes
+|noteable = No
+|options = Drop
+|examine = Used to provide additional planks at the sawmill.
+|value = 100
+|weight = 0.000
+|exchange = Yes
+|id = 28628
+|leagueRegion = Misthalin,Kandarin,Tirannwn,Varlamore
+}}
+[[File:Sawmill voucher detail.png|left|130px]]
+'''Sawmill vouchers''' are an item purchased from the [[Forestry Shop]]. 10 can be purchased for 150 [[anima-infused bark]]. The voucher can be redeemed for an extra plank per log at a [[sawmill]], or when using the [[Plank Make]] spell. Players must have sufficient space in their inventory or [[plank sack]] to do so, or the vouchers will '''not''' be used, with the excess logs that cannot be converted into 2 planks (due to lack of inventory space) being converted into 1 plank (without using a voucher) instead, which is more costly for the player.
+
+Sawmill vouchers cannot be used by [[Butler|butlers]] when asking them to convert logs into planks.
+
+==Creation==
+===Forestry Shop===
+{{Recipe
+|members = Yes
+|ticks = 1
+|facilities = Sawmill
+|mat1 = Anima-infused bark
+|mat1cost = No
+|mat1quantity = 150
+|output1 = Sawmill voucher
+|output1quantity = 10
+}}
+
+===Sawmill===
+<tabber>
+Regular =
+{{Recipe
+|bucket = No
+|members = Yes
+|ticks = 1
+|facilities = Sawmill
+|mat1 = Logs
+|mat2 = Coins
+|mat3 = Sawmill voucher
+|mat2quantity = 100
+|mat2cost = 1
+|output1 = Plank
+|output1quantity = 2
+|output1subtxt = Sawmill
+}}
+|-|
+Oak =
+{{Recipe
+|bucket = No
+|members = Yes
+|ticks = 1
+|facilities = Sawmill
+|mat1 = Oak logs
+|mat2 = Coins
+|mat3 = Sawmill voucher
+|mat2quantity = 250
+|mat2cost = 1
+|output1 = Oak plank
+|output1quantity = 2
+|output1subtxt = Sawmill
+}}
+|-|
+Teak =
+{{Recipe
+|bucket = No
+|members = Yes
+|ticks = 1
+|facilities = Sawmill
+|mat1 = Teak logs
+|mat2 = Coins
+|mat3 = Sawmill voucher
+|mat2quantity = 500
+|mat2cost = 1
+|output1 = Teak plank
+|output1quantity = 2
+|output1subtxt = Sawmill
+}}
+|-|
+Mahogany =
+{{Recipe
+|bucket = No
+|members = Yes
+|ticks = 1
+|facilities = Sawmill
+|mat1 = Mahogany logs
+|mat2 = Coins
+|mat3 = Sawmill voucher
+|mat2quantity = 1500
+|mat2cost = 1
+|output1 = Mahogany plank
+|output1quantity = 2
+|output1subtxt = Sawmill
+}}
+|-|
+Camphor =
+{{Recipe
+|bucket = No
+|members = Yes
+|ticks = 1
+|facilities = Sawmill
+|mat1 = Camphor logs
+|mat2 = Coins
+|mat3 = Sawmill voucher
+|mat2quantity = 2500
+|mat2cost = 1
+|output1 = Camphor plank
+|output1quantity = 2
+|output1subtxt = Sawmill
+}}
+|-|
+Ironwood =
+{{Recipe
+|bucket = No
+|members = Yes
+|ticks = 1
+|facilities = Sawmill
+|mat1 = Ironwood logs
+|mat2 = Coins
+|mat3 = Sawmill voucher
+|mat2quantity = 5000
+|mat2cost = 1
+|output1 = Ironwood plank
+|output1quantity = 2
+|output1subtxt = Sawmill
+}}
+|-|
+Rosewood =
+{{Recipe
+|bucket = No
+|members = Yes
+|ticks = 1
+|facilities = Sawmill
+|mat1 = Rosewood logs
+|mat2 = Coins
+|mat3 = Sawmill voucher
+|mat2quantity = 7500
+|mat2cost = 1
+|output1 = Rosewood plank
+|output1quantity = 2
+|output1subtxt = Sawmill
+}}
+</tabber>
+
+===Plank Make===
+<tabber>
+Regular =
+{{Recipe
+|bucket = No
+|skill1 = Magic
+|skill1lvl = 86
+|skill1boostable = Yes
+|skill1exp = 90
+|notes = {{SCP|Quest}} Completion of [[Lunar Diplomacy]]
+|members = Yes
+|ticks = 5
+|ticksnote = Manual casting is 3 ticks, auto-casting is 5 ticks
+|mat1 = Logs
+|mat2 = Coins
+|mat2quantity = 70
+|mat2cost = 1
+|mat3 = Nature rune
+|mat4 = Astral rune
+|mat4quantity = 2
+|mat5 = Earth rune
+|mat5quantity = 15
+|mat6 = Sawmill voucher
+|output1 = Plank
+|output1quantity = 2
+|output1subtxt = Plank Make
+}}
+|-|
+Oak =
+{{Recipe
+|bucket = No
+|skill1 = Magic
+|skill1lvl = 86
+|skill1boostable = Yes
+|skill1exp = 90
+|notes = {{SCP|Quest}} Completion of [[Dream Mentor]]
+|members = Yes
+|ticks = 5
+|ticksnote = Manual casting is 3 ticks, auto-casting is 5 ticks
+|mat1 = Oak logs
+|mat2 = Coins
+|mat2quantity = 175
+|mat2cost = 1
+|mat3 = Nature rune
+|mat4 = Astral rune
+|mat4quantity = 2
+|mat5 = Earth rune
+|mat5quantity = 15
+|mat6 = Sawmill voucher
+|output1 = Oak plank
+|output1quantity = 2
+|output1subtxt = Plank Make
+}}
+|-|
+Teak =
+{{Recipe
+|bucket = No
+|skill1 = Magic
+|skill1lvl = 86
+|skill1boostable = Yes
+|skill1exp = 90
+|notes = {{SCP|Quest}} Completion of [[Dream Mentor]]
+|members = Yes
+|ticks = 5
+|ticksnote = Manual casting is 3 ticks, auto-casting is 5 ticks
+|mat1 = Teak logs
+|mat2 = Coins
+|mat2quantity = 350
+|mat2cost = 1
+|mat3 = Nature rune
+|mat4 = Astral rune
+|mat4quantity = 2
+|mat5 = Earth rune
+|mat5quantity = 15
+|mat6 = Sawmill voucher
+|output1 = Teak plank
+|output1quantity = 2
+|output1subtxt = Plank Make
+}}
+|-|
+Mahogany =
+{{Recipe
+|bucket = No
+|skill1 = Magic
+|skill1lvl = 86
+|skill1boostable = Yes
+|skill1exp = 90
+|notes = {{SCP|Quest}} Completion of [[Dream Mentor]]
+|members = Yes
+|ticks = 5
+|ticksnote = Manual casting is 3 ticks, auto-casting is 5 ticks
+|mat1 = Mahogany logs
+|mat2 = Coins
+|mat2quantity = 1050
+|mat2cost = 1
+|mat3 = Nature rune
+|mat4 = Astral rune
+|mat4quantity = 2
+|mat5 = Earth rune
+|mat5quantity = 15
+|mat6 = Sawmill voucher
+|output1 = Mahogany plank
+|output1quantity = 2
+|output1subtxt = Plank Make
+}}
+|-|
+Camphor =
+{{Recipe
+|bucket = No
+|skill1 = Magic
+|skill1lvl = 86
+|skill1boostable = Yes
+|skill1exp = 90
+|notes = {{SCP|Quest}} Completion of [[Dream Mentor]]
+|members = Yes
+|ticks = 5
+|ticksnote = Manual casting is 3 ticks, auto-casting is 5 ticks
+|mat1 = Camphor logs
+|mat2 = Coins
+|mat2quantity = 1750
+|mat2cost = 1
+|mat3 = Nature rune
+|mat4 = Astral rune
+|mat4quantity = 2
+|mat5 = Earth rune
+|mat5quantity = 15
+|mat6 = Sawmill voucher
+|output1 = Camphor plank
+|output1quantity = 2
+|output1subtxt = Plank Make
+}}
+|-|
+Ironwood =
+{{Recipe
+|bucket = No
+|skill1 = Magic
+|skill1lvl = 86
+|skill1boostable = Yes
+|skill1exp = 90
+|notes = {{SCP|Quest}} Completion of [[Dream Mentor]]
+|members = Yes
+|ticks = 5
+|ticksnote = Manual casting is 3 ticks, auto-casting is 5 ticks
+|mat1 = Ironwood logs
+|mat2 = Coins
+|mat2quantity = 3500
+|mat2cost = 1
+|mat3 = Nature rune
+|mat4 = Astral rune
+|mat4quantity = 2
+|mat5 = Earth rune
+|mat5quantity = 15
+|mat6 = Sawmill voucher
+|output1 = Ironwood plank
+|output1quantity = 2
+|output1subtxt = Plank Make
+}}
+|-|
+Rosewood =
+{{Recipe
+|bucket = No
+|skill1 = Magic
+|skill1lvl = 86
+|skill1boostable = Yes
+|skill1exp = 90
+|notes = {{SCP|Quest}} Completion of [[Dream Mentor]]
+|members = Yes
+|ticks = 5
+|ticksnote = Manual casting is 3 ticks, auto-casting is 5 ticks
+|mat1 = Rosewood logs
+|mat2 = Coins
+|mat2quantity = 5250
+|mat2cost = 1
+|mat3 = Nature rune
+|mat4 = Astral rune
+|mat4quantity = 2
+|mat5 = Earth rune
+|mat5quantity = 15
+|mat6 = Sawmill voucher
+|output1 = Rosewood plank
+|output1quantity = 2
+|output1subtxt = Plank Make
+}}
+</tabber>
+
+==Money making==
+{{Mmgsection|Casting plank make}}
+
+==Products==
+{{Uses material list|Sawmill voucher}}
+
+==Shop locations==
+{{Store locations list|Sawmill voucher}}
+
+==Transcript==
+{{Hastranscript|item}}
+
+{{Forestry}}

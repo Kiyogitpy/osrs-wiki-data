@@ -1,0 +1,123 @@
+{{Infobox Item
+|name = Mixed hide legs
+|image = [[File:Mixed hide legs.png]]
+|release = [[20 March]] [[2024]]
+|update = Varlamore: Part One
+|members = Yes
+|quest = No
+|tradeable = Yes
+|equipable = Yes
+|stackable = No
+|noteable = Yes
+|options = Wear, Drop
+|examine = Made from the hide of a few different creatures.
+|value = 4000
+|alchable = No
+|weight = 2.000
+|exchange = Yes
+|id = 29283
+}}
+[[File:Mixed hide legs detail.png|100px|left]]
+'''Mixed hide legs''' are part of the [[mixed hide armour]] set, requiring level 60 [[Ranged]] to wear. It provides bonuses that are meant to complement the [[hunter's spear]]. However, because of the added stab bonus, this item may be preferable to the [[Bandos tassets]] in situations where the additional 2 Strength bonus does not grant a max hit.
+
+Players with level 71 [[Crafting]] can create the legs with a [[mixed hide base]] and three [[fox fur]]s, alongside a [[needle]] and [[thread]] (or a [[costume needle]]). Players without the required level may instead pay 20,000 [[coins]] to [[Pellem]] at the [[Hunter Guild]] to make one on their behalf, whilst providing the aforementioned fur (you do not need to provide the mixed hide base).
+
+{{Costume storage|armour case|[[mixed hide armour]] set|set=true}}
+
+==Combat stats==
+{{Infobox Bonuses
+|astab = 3
+|aslash = -1
+|acrush = -2
+|amagic = -10
+|arange = +14
+|dstab = +20
+|dslash = +23
+|dcrush = +22
+|dmagic = +16
+|drange = +20
+|str = 0
+|rstr = 0
+|mdmg = 0
+|prayer = 0
+|slot = legs
+|image = [[File:Mixed hide legs equipped male.png|130px]]
+|altimage = [[File:Mixed hide legs equipped female.png|130px]]
+}}
+
+==Creation==
+{{Tabber
+|tab1 = Needle
+|tab2 = Costume needle
+|tab3 = Pellem
+|tab1content = {{Recipe
+|skill1 = Crafting
+|skill1lvl = 71
+|skill1boostable = Yes
+|skill1exp = 210
+|tools = Needle
+|members = Yes
+|ticks = 3
+|mat1 = Mixed hide base
+|mat1quantity = 1
+|mat2 = Fox fur
+|mat2quantity = 3
+|mat3 = Thread
+|mat3quantity = 0.2
+|output1 = Mixed hide legs
+|output1subtxt = Needle
+}}
+|tab2content = {{Recipe
+|skill1 = Crafting
+|skill1lvl = 71
+|skill1boostable = Yes
+|skill1exp = 210
+|tools = Costume needle
+|members = Yes
+|ticks = 3
+|mat1 = Mixed hide base
+|mat1quantity = 1
+|mat2 = Fox fur
+|mat2quantity = 3
+|output1 = Mixed hide legs
+|output1subtxt = Costume needle
+}}
+|tab3content = {{Recipe
+|notes = {{SCP|Quest}} Completion of [[Children of the Sun]]
+|skill1 = Hunter
+|skill1lvl = 46
+|skill1boostable = No
+|skill1exp = 0
+|members = Yes
+|ticks = 0
+|facilities = Pellem
+|mat1 = Fox fur
+|mat1quantity = 3
+|mat2 = Coins
+|mat2quantity = 20000
+|mat2cost = 1
+|output1 = Mixed hide legs
+|output1subtxt = Pellem
+}}
+}}
+
+==Gallery==
+<gallery heights="250" style="text-align:left">
+Mixed hide armour equipped male.png|Mixed hide armour on body type A.
+Mixed hide armour equipped female.png|Mixed hide armour on body type B.
+</gallery>
+
+==Used in recommended equipment==
+{{Used in recommended equipment|Mixed hide legs}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 3 April 2024
+|update = Varlamore Tweaks & Drop Rates
+|change = Mixed hide armour can now be stored in the [[armour case]] of a [[costume room]].
+}}
+{{Subject changes footer}}
+
+{{Hunter Guild}}
+{{Ranged armour}}

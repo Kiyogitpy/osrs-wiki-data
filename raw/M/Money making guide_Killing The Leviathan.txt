@@ -1,0 +1,126 @@
+{{Mmgtable
+|Activity = Killing [[The Leviathan]]
+|Image = [[File:Fighting the Leviathan.png|300px]]
+|Skill = {{SCP|Ranged|90+}}<br/>{{SCP|Defence|70+}}<br/>{{SCP|Prayer|74+}} recommended for [[Rigour]]
+|Item =
+Weapons: [[Bow of faerdhinen]], [[Zaryte crossbow]], [[Webweaver bow]]
+Armour: [[Crystal helm]], [[Crystal body]], [[Crystal legs]], [[Necklace of anguish]], [[Ava's assembler]], [[Lightbearer]], [[Pegasian boots]], [[Zaryte vambraces]]
+Food & Potions: [[Shark]] or better, [[Divine ranging potion]]s, [[Super restore]]s
+|Quest = [[Desert Treasure II]]
+|Other = If you can get a [[The Leviathan]] task from [[Konar quo Maten]], [[Nieve]], or [[Duradel]] wear the [[Slayer helmet (i)]].
+|Experience1 = Ranged
+|Experience1num = {{#expr:900*1.975*4}}
+|Experience2 = Hitpoints
+|Experience2num = {{#expr:900*1.975*4/3}}
+|isperkill = y
+|kph = 24
+|Input1 = Divine ranging potion(4)
+|Input1num = 4/24
+|Input2 = Super restore(4)
+|Input2num = 16/24
+|Input3 = {{Cheap food}}
+|Input3num = 100/24
+|Input4 = Shadow Rush
+|Input4num = 5
+|Input4value = {{GEP|Air rune|1}} + {{GEP|Chaos rune|2}} + {{GEP|Death rune|2}} + {{GEP|Soul rune|1}}
+
+
+{{#vardefine:smokeQuartzValue|{{#expr:
+  {{GEP|Dragon bolts (unf)|100}}*(1/5) +
+  {{GEP|Dragon javelin tips|100}}*(1/5) +
+  {{GEP|Smoke rune|500}}*(1/5) +
+  {{GEP|Raw manta ray|100}}*(1/5) +
+  {{GEP|Gold ore|400}}*(1/5)
+}}}}
+
+|Output1 = Venator ring
+|Output1num = {{#expr:1*(1/768)}}
+|Output1value = {{#expr:{{GEP|Venator ring}} - 3*{{GEP|Chromium ingot}} - 500*{{GEP|Blood rune}} - {{GEP|Archer icon}}}}
+|Output2 = Leviathan's lure
+|Output2num = {{#expr:1*(1/768)}}
+|Output2value = {{#expr:({{GEP|Soulreaper axe}} - 500*{{GEP|Blood rune}})/4}}
+|Output3 = Chromium ingot
+|Output3num = {{#expr:1*(1/256)}}
+|Output4 = Virtus mask
+|Output4num = {{#expr:1*(1/2304)}}
+|Output5 = Virtus robe top
+|Output5num = {{#expr:1*(1/2304)}}
+|Output6 = Virtus robe bottom
+|Output6num = {{#expr:1*(1/2304)}}
+|Output7 = Awakener's orb
+|Output7num = {{#expr:1*(1/53.6)}}
+|Output8 = Smoke quartz
+|Output8num = {{#expr:1*(1/206)}}
+|Output8value = {{#var:smokeQuartzValue}}
+|Output8note = <ref name="smokeQuartz">Assumes you are using the Smoke quartz to open the [[Chest (Ancient Vault)|chest]] in the [[Ancient Vault]].</ref>
+|Output9 = Prayer potion(3)
+|Output9num = {{#expr:1*(1/5.4)}}
+|Output10 = Ranging potion(2)
+|Output10num = {{#expr:1*(1/5.4)}}
+|Output11 = Sea turtle
+|Output11num = {{#expr:3.5*(1/5.4)}}
+|Output12 = Coal
+|Output12num = {{#expr:292*(8/100)}}
+|Output13 = Gold ore
+|Output13num = {{#expr:101*(8/100)}}
+|Output14 = Dragon javelin tips
+|Output14num = {{#expr:81*(8/100)}}
+|Output15 = Anglerfish
+|Output15num = {{#expr:6*(8/100)}}
+|Output16 = Uncut ruby
+|Output16num = {{#expr:56*(1/20)}}
+|Output17 = Uncut diamond
+|Output17num = {{#expr:56*(1/20)}}
+|Output18 = Runite ore
+|Output18num = {{#expr:40*(1/50)}}
+|Output19 = Dragon bolts (unf)
+|Output19num = {{#expr:225*(1/50)}}
+|Output20 = Aether catalyst
+|Output20num = {{#expr:2250*(1/100)}}
+|Output21 = Iron ore
+|Output21num = {{#expr:85*(1/100)}}
+|Output22 = Silver ore
+|Output22num = {{#expr:85*(1/100)}}
+|Output23 = Adamantite ore
+|Output23num = {{#expr:85*(1/100)}}
+|Output24 = Sapphire
+|Output24num = {{#expr:38*(1/100)}}
+|Output25 = Emerald
+|Output25num = {{#expr:38*(1/100)}}
+|Output26 = Ruby
+|Output26num = {{#expr:38*(1/100)}}
+|Output27 = Onyx bolt tips
+|Output27num = {{#expr:135*(1/100)}}
+|Output28 = Raw manta ray
+|Output28num = {{#expr:270*(1/100)}}
+|Output29 = Rune arrow
+|Output29num = {{#expr:81*(8/100)}}
+|Output30 = Smoke rune
+|Output30num = {{#expr:450*(8/100)}}
+|Output31 = Soul rune
+|Output31num = {{#expr:900*(1/50)}}
+|Output32 = Bronze arrow
+|Output32num = {{#expr:94*(1/100)}}
+|Output33 = Mithril arrow
+|Output33num = {{#expr:94*(1/100)}}
+|Output34 = Adamant arrow
+|Output34num = {{#expr:94*(1/100)}}
+|Output35 = Body rune
+|Output35num = {{#expr:270*(1/100)}}
+|Output36 = Earth rune
+|Output36num = {{#expr:270*(1/100)}}
+|Output37 = Gold ring
+|Output37num = {{#expr:1*(2/768)}}
+|Location = [[the Scar]]
+|Category = Combat/High
+|Intensity = High
+|Members = Yes
+|Details = The profit rate assumes you are killing [[The Leviathan]] with a [[Bow of faerdhinen]] or [[Zaryte crossbow]] and averaging {{#var:kph}} kills per hour. This calculator's default estimate of {{#var:kph}} kills per hour assumes the player is using excellent equipment, has maximum combat stats and will not take unnecessary damage to get the additional 50% loot from the standard drop table. Your actual profits will likely vary depending on your speed, luck and how often you take avoidable damage or die.
+
+[[The Leviathan]]'s most valuable drops include the [[Venator ring]], [[Awakener's orb]], [[Virtus mask]], [[Virtus robe top]], [[Virtus robe bottom]], and [[Leviathan's lure]].
+
+'''Note:''' The profit per hour assumes the player crafts the [[Soulreaper axe]] using [[Leviathan's lure]], which requires one to obtain a similarly rare drop from each of three other bosses. If the player does not complete the axe, they can expect much lower profits.
+
+===Strategy===
+See the [[The Leviathan]] article and the [[The Leviathan/Strategies|strategy guide]] for additional information.
+}}

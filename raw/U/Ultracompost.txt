@@ -1,0 +1,176 @@
+{{External|rs}}
+{{Infobox Item
+|name = Ultracompost
+|image = [[File:Ultracompost.png]]
+|release = [[7 September]] [[2017]]
+|update = Fossil Island
+|members = Yes
+|quest = No
+|tradeable = Yes
+|equipable = No
+|stackable = No
+|noteable = Yes
+|options = Empty, Drop
+|examine = Ultra-good for the smallest or largest of plants.
+|value = 85
+|weight = 3.000
+|exchange = Yes
+|id = 21483
+|leagueRegion = Misthalin,<br>{{ilink|Transmute (Demonic Pacts League)|txt=Transmute}}
+}}
+[[File:Ultracompost detail.png|130px|left]]
+'''Ultracompost''' is the most potent version of [[compost]], outclassing [[supercompost]], that is used in the [[Farming]] skill to greatly reduce the chance of a farming patch from becoming [[Disease (Farming)|diseased]] per growth stage by 90%{{CiteTwitter|author=Mod Kieren|url=https://twitter.com/JagexKieren/status/906202229677359104|date=8 September 2017|archiveurl=https://reldo.runescape.wiki/i/109604|archivedate=28 May 2020|quote=Ubercompost has been updated to have 1/10 x Chance now! :) Meaning fruit trees have a 96.9% chance of surviving.}} (compared to 50% for [[compost]] and 80% for [[supercompost]]). This effect stacks with the effect provided by the [[iasor plant]].<ref>{{PlainCiteTwitter|author=Mod Ash|url=https://x.com/JagexAsh/status/1841765407968903625|date=3 October 2024|archiveurl=https://reldo.runescape.wiki/i/27963414|archivedate=7 April 2026|quote=They stack, so if you've got both in effect, you're a LOT less likely to get disease.}}</ref>  When used on a farming patch, each bucket grants 36 Farming experience.
+
+In addition, it also increases the minimum yield and maximum number of harvests received from [[allotment]]s, [[hops]], and [[herb]]s.{{CiteTwitter|author=Mod Ash|url=https://twitter.com/JagexAsh/status/1088561370432487424|date=24 January 2019|archiveurl=https://reldo.runescape.wiki/i/106504|archivedate=28 May 2020|quote=[Flower/berry/cactus patches] don't depend on the compost state. Allotments, hops and herbs do.}} This also applies to [[giant seaweed]] patches [[underwater]],{{CiteTwitter|author=Mod Ash|url=https://twitter.com/JagexAsh/status/1019207794350845953|date=17 July 2018|archiveurl=https://reldo.runescape.wiki/i/108470|archivedate=28 May 2020|quote=[Does compost increase giant seaweed yield?] Yeah.}} [[Celastrus bark]] from a fully grown [[Celastrus seed]],{{CiteTwitter|author=Mod Ash|url=https://twitter.com/JagexAsh/status/1088630402284224512|date=24 January 2019|archiveurl=https://reldo.runescape.wiki/i/98850|archivedate=28 May 2020|quote=Yes, celastrus would be helped by composting.}} and [[Crystal shard| Crystal shards]] from a fully grown [[Crystal tree]].{{CiteTwitter|author=Mod Ash|url=https://twitter.com/JagexAsh/status/1158691826775265282|date=6 August 2019|archiveurl=https://reldo.runescape.wiki/i/105761|archivedate=28 May 2020|quote=[Does using magic secateurs increase the amount of crystal shards from harvesting crystal tree?] No, the secateurs don't help with that. Compost does.}}
+
+The minimum number of [[herbs]] increases from five to six{{CiteTwitter|author=Mod Ash|url=https://twitter.com/JagexAsh/status/1131004000256630791|date=22 May 2019|archiveurl=https://reldo.runescape.wiki/i/104362|archivedate=21 September 2021|quote=4 for standard compost, 5 for super compost, 6 for the ultra one.}} (when compared to [[supercompost]]) and the overall crop yield increases around 20% on average. The combined effects increase expected yield per patch to about 8.6 herbs at high Farming levels.
+
+As a rule of thumb, ultracompost is nearly always worth using as it boosts the yield of valuable patches, providing additional experience and gold overall, and is typically more cost effective and easier to manage than paying to protect a patch with a [[Group of Advanced Gardeners|gardener]]. 
+
+However, ultracompost does not increase the yield of [[trees]], [[fruit trees]], [[Special patches|cactus]], [[bush patch]]es, and [[flower patch]]es; using it only protects these crops from disease.
+
+==Farming info==
+{{Skill info
+|name = Ultracompost
+|skill1name = Farming
+|skill1lvl = 1
+|skill1exp = 36
+|facilityname = [[Farming patch]]
+|facility = Any un-ultracomposted farming patch
+}}
+
+==Creation==
+To make ultracompost, players must use two [[volcanic ash]] on a bucket of [[supercompost]]. To make it in a compost bin, players must add 25 volcanic ash to a [[compost bin]] (50 on a [[Big Compost Bin]]) containing supercompost, and then collect it using [[bucket]]s. 25 (or 50) volcanic ash is consumed regardless of the "fullness level" of the compost bin, so it is recommended to add it before removing any supercompost. Each bucket of ultracompost collected grants the player 10 Farming experience.
+
+After the player has read the [[ash covered tome]], they can use the [[Lunar spells|Lunar spell]] [[Fertile Soil]] on a patch with two [[volcanic ash]] in their inventory to give the same effect as ultracompost.
+
+{{Tabber
+|tab1 = Direct
+|tab1content = 
+{{Recipe
+|skill1 = Farming
+|skill1lvl = 1
+|skill1exp = 1.1
+|members = Yes
+|ticks = 2
+|mat1 = Supercompost
+|mat2 = Volcanic ash
+|mat2quantity = 2
+|output1 = Ultracompost
+|output1subtxt = Direct addition
+}}
+|tab2 = Compost bin
+|tab2content = 
+{{Recipe
+|skill1 = Farming
+|skill1lvl = 1
+|skill1exp = 10
+|members = Yes
+|ticks = 60
+|ticksnote = Filling 1 bucket takes 4 ticks, 60 ticks for 15.
+|facilities = Compost Bin
+|mat1 = Watermelon
+|mat1quantity = 15
+|mat2 = Volcanic ash
+|mat2quantity = 25
+|mat3 = Bucket
+|mat3quantity = 15
+|output1 = Ultracompost
+|output1quantity = 15
+|output1subtxt = Compost bin
+}}
+|tab3 = Big Compost Bin
+|tab3content = 
+{{Recipe
+|skill1 = Farming
+|skill1lvl = 45
+|skill1boostable = Yes
+|skill1exp = 10
+|members = Yes
+|ticks = 120
+|ticksnote = Filling 1 bucket takes 4 ticks, 120 ticks for 30.
+|facilities = Big Compost Bin
+|mat1 = Watermelon
+|mat1quantity = 30
+|mat2 = Volcanic ash
+|mat2quantity = 50
+|mat3 = Bucket
+|mat3quantity = 30
+|output1 = Ultracompost
+|output1quantity = 30
+|output1subtxt = Big compost bin
+}}
+|tab4 = Compost potion
+|tab4content = 
+{{Recipe
+|skill1 = Farming
+|skill1lvl = 1
+|skill1exp = 10
+|members = Yes
+|ticks = 60
+|ticksnote = Filling 1 bucket takes 4 ticks, 60 ticks for 15.
+|facilities = Compost Bin
+|mat1 = Weeds
+|mat1quantity = 15
+|mat2 = Compost potion(1)
+|mat2quantity = 1
+|mat3 = Volcanic ash
+|mat3quantity = 25
+|mat4 = Bucket
+|mat4quantity = 15
+|output1 = Ultracompost
+|output1quantity = 15
+|output1subtxt = Compost potion
+}}
+|tab5 = Compost potion (big bin)
+|tab5content = 
+{{Recipe
+|skill1 = Farming
+|skill1lvl = 45
+|skill1boostable = Yes
+|skill1exp = 10
+|members = Yes
+|ticks = 120
+|ticksnote = Filling 1 bucket takes 4 ticks, 120 ticks for 30.
+|facilities = Big Compost Bin
+|mat1 = Weeds
+|mat1quantity = 30
+|mat2 = Compost potion(1)
+|mat2quantity = 1
+|mat3 = Volcanic ash
+|mat3quantity = 50
+|mat4 = Bucket
+|mat4quantity = 30
+|output1 = Ultracompost
+|output1quantity = 30
+|output1subtxt = Compost potion (big bin)
+}}
+}}
+
+==Money making==
+{{Mmgsection|Making ultracompost}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 25 September 2024
+|update = Varlamore: The Rising Darkness is OUT NOW
+|change = Now gives a small amount of Farming exp when created
+}}
+{{Subject changes
+|date = 10 September 2020
+|update = A Porcine of Interest
+|poll =
+|change = The [[Grand Exchange]] buy limit was changed from 600 to 2,000.
+}}
+{{Subject changes footer}}
+
+==Trivia==
+*Ultracompost was also referred to as ''ubercompost'' during development.{{CiteTwitter|author=Mod Kieren|url=https://twitter.com/JagexKieren/status/906203910297280512|date=8 September 2017|archiveurl=https://reldo.runescape.wiki/i/100589|archivedate=29 May 2020|quote=[Ubercompost] was an alternative name at one point}}
+
+==References==
+{{Reflist}}
+
+{{Buckets}}
+{{Farming tools}}
+[[Category:Farming]]

@@ -1,0 +1,32 @@
+{{External|rs=Secure chest (Desert Treasure)}}
+{{Infobox Scenery
+|name = Secure chest
+|image = [[File:Secure chest.png|284px]]
+|release = [[18 April]] [[2005]]
+|update = Desert Treasure
+|members = Yes
+|quest = Yes
+|location = Southern tent in the [[Kharidian Desert]]'s [[Bandit Camp (Kharidian Desert)|Bandit Camp]]
+|options = Open
+|examine = It looks very sturdy.
+|map = {{Map|name=Secure chest|x=3169|y=2967|mtype=pin|mapID=0}}
+|id = 6448
+}}
+The '''secure chest''' is a chest that is opened with a [[lockpick]] during [[Desert Treasure I]]. Opening this chest requires 53 [[Thieving]], successfully opening it gives 150 [[Thieving]] experience and yields the [[Gilded cross]].
+
+The chest has 3 locks, all of which must be unlocked in a row to open the chest. Failing to open one of the locks causes all the locks to reset, breaks the lockpick and deals 2-3 one-time damage to the player. It may also apply up to 6 points of recurrent poison damage on the player. After successfully unlocking this chest, it remains unlocked and can be opened without a lockpick.
+
+The nearby [[Bandit (Bandit Camp)|Bandits]] may be pickpocketed for lockpicks and [[antipoison(1)]] potions.
+
+==Success chance==
+The chance of successfully opening the secure chest is 52/256 at level 1, and 128/256 at level 99, interpolating linearly in between.{{CiteTwitter|author=Mod Ash|url=https://twitter.com/JagexAsh/status/1149240089316380672|date=11 July 2019|archiveurl=https://reldo.runescape.wiki/i/102268|archivedate=2 February 2021|quote=[The chance of success at the secure chest] is 20.4% at level 1 (if that were allowed), 50.2% at level 99, interpolating linearly between.|notes=|name=|group=}}
+
+{{Skilling success chart|label=Secure chest success chance|showbefore=no
+|label1=Each lock|low1=52|high1=128|req1=53|color1=gray|image1=Lockpick.png
+|label2=Overall success|low2=52|high2=128|req2=53|color2=goldenrod|image2=Gilded cross.png|exponent2=3
+}}
+
+==References==
+{{reflist}}
+
+{{Desert Treasure I}}

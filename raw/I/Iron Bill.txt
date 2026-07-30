@@ -1,0 +1,35 @@
+{{Infobox NPC
+|name = Iron Bill
+|image = [[File:Iron Bill.png|120px]]
+|release = [[19 November]] [[2025]]
+|update = Sailing is OUT TODAY!
+|members = Yes
+|race = [[Human]]
+|location = [[Port Roberts]]
+|shop = [[Port Roberts Cannonball Stall]]
+|gender = Male
+|options = Talk-to, Trade
+|examine = Has a bit of a heavy personality.
+|map = {{Map|1867,3298|mtype=pin}}
+|id = 14915
+|leagueRegion = No
+}}
+[[File:Iron Bill chathead.png|left]]
+'''Iron Bill''' is a cannonball trader who runs the [[Port Roberts Cannonball Stall|cannonball stall]] in [[Port Roberts]].
+
+He sells [[Bronze cannonball|bronze]], [[Iron cannonball|iron]], and [[mithril cannonball]]s for static prices, unrelated to their [[Value|item value]]. His shop contains a separate stock for each account type. 
+
+==Stock==
+{{StoreTableHead|sellmultiplier=2500|buymultiplier=500|delta=0|bucket=n}}
+{{StoreLine|name=Bronze cannonball|stock=10000|restock=10|sell=5|buy=1}}
+{{StoreLine|name=Iron cannonball|stock=10000|restock=15|sell=10|buy=2}}
+{{StoreLine|name=Steel cannonball|stock=0|restock=100|sell=12|buy=2}}
+{{StoreLine|name=Mithril cannonball|stock=8000|restock=15|sell=150|buy=30}}
+{{StoreLine|name=Adamant cannonball|stock=0|restock=100|sell=450|buy=90}}
+{{StoreLine|name=Rune cannonball|stock=0|restock=200|sell=3500|buy=700}}
+{{StoreTableBottom}}
+
+==Dialogue==
+{{Hastranscript|npc}}
+
+{{Port Roberts}}

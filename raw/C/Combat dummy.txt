@@ -1,0 +1,84 @@
+{{External|rs}}
+{{Switch infobox
+|text1 = Detached
+|item1 = 
+{{Infobox Construction
+|name = Combat dummy
+|image = [[File:Combat dummy built.png|250x250px]]
+|icon = [[File:Combat dummy icon.png]]
+|furniturename = Combat dummy
+|release = [[29 September]] [[2016]]
+|update = Duel Arena Improvements
+|level = 48
+|experience = 660
+|room = [[Combat Room]]
+|hotspot = [[Combat dummy space]]
+|flatpack = No
+|examine = The sandbag needs attaching before I can use it.
+|id = 29336
+|itemid = 20745
+|leagueRegion = No
+}}
+|text2 = Attached
+|item2 = 
+{{Infobox NPC
+|name = Combat dummy
+|image = [[File:Combat dummy (NPC).png|250x250px]]
+|release = [[29 September]] [[2016]]
+|update = Duel Arena Improvements
+|members = Yes
+|location = Player-owned houses
+|options = Attack, Detach, Upgrade, Remove
+|examine = This dummy is very susceptible to any sort of combat.
+|map = No
+|id = 2668
+|leagueRegion = No
+}}
+}}
+The '''combat dummy''' can be built in the [[combat dummy space]] of the [[combat room]] in a [[player-owned house]]. It requires 48 [[Construction]] to build and gives 660 [[experience]] when built. The player must have a [[hammer]] and a [[saw]] in their inventory to build it.
+
+The combat dummy is used to test the strength of a player's [[worn equipment]]. In order to attack the dummy, players must attach the sandbag. The player will '''always''' hit their [[max hit]] when attacking the dummy, but no [[experience]] will be granted for hitting it. Any ammunition fired at it will always be lost.
+
+It can be upgraded into an [[undead combat dummy]] at level 53 Construction, but the sandbag must be detached before upgrading.
+
+Note that the [[ancient mace]]'s [[special attack]] will restore the player's Prayer points even if they hit a combat dummy. This allows players to easily restore their [[Prayer]] points above their maximum by an amount equal to their max hit simply by restoring themselves to full Prayer points and then hitting a dummy with the ancient mace's special attack. This can be used to help players meet quest requirements in [[Legends' Quest]] or [[Rum Deal]] even when they are well below the listed level.
+
+==Creation==
+{{Recipe
+|skill1 = Construction
+|skill1lvl = 48
+|skill1boostable = Yes
+|skill1exp = 660
+|members = Yes
+|ticks = 5
+|tools = Saw, Hammer
+|mat1 = Teak plank
+|mat1quantity = 5
+|mat2 = Bolt of cloth
+|mat2quantity = 4
+|mat3 = Bucket of sand
+|mat3quantity = 5
+|output1 = Combat dummy
+|output1pic = Combat dummy icon
+|output1cost = 0
+}}
+
+==Products==
+{{Uses material list|Combat dummy}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 7 February 2024
+|update = Poll 80 Wilderness Changes & More
+|poll = 
+|change = Players can now attack the dummy whilst equipping imbued weapons and [[Ancient Warriors' equipment]] from the [[Bounty Hunter Store]].
+}}
+{{Subject changes
+|date = 7 July 2020
+|update = Grotesque_Guardian_Changes_and_Monkey_Backpacks
+|change = Players can now attack the dummy with Vesta's Longsword on any world.
+}}
+{{Subject changes footer}}
+
+{{Combat room}}

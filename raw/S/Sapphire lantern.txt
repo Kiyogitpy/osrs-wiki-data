@@ -1,0 +1,100 @@
+{{External|rs}}
+{{Infobox Item
+|version1 = Empty
+|version2 = Unlit
+|version3 = Lit
+|name = Sapphire lantern
+|image1 = [[File:Sapphire lantern (empty).png]]
+|image2 = [[File:Sapphire lantern (unlit).png]]
+|image3 = [[File:Sapphire lantern (lit).png]]
+|release = [[4 May]] [[2005]]
+|update = Earthquake Rocks Lumbridge
+|members = Yes
+|quest = [[Tears of Guthix]], [[While Guthix Sleeps]]
+|tradeable = No
+|equipable = No
+|stackable = No
+|noteable = No
+|options1 = Drop
+|options2 = Drop
+|options3 = Extinguish, Drop
+|examine1 = You need to add lamp oil before you can use it.
+|examine2 = A bullseye lantern with a sapphire for a lens.
+|examine3 = A lantern casting a bright blue beam.
+|value = 600
+|weight = 1.360
+|id1 = 4700
+|id2 = 4701
+|id3 = 4702
+}}
+{{Synced switch
+|version1 = [[File:Sapphire lantern (empty) detail.png|left|150x150px]]
+|version2 = [[File:Sapphire lantern (unlit) detail.png|left|150x150px]]
+|version3 = [[File:Sapphire lantern (lit) detail.png|left|150x150px]]
+}}
+A '''sapphire lantern''' is a [[bullseye lantern]] that has a [[sapphire]] in place of its more usual glass lens. Making the lantern from scratch requires level 49 [[Smithing]] (Frame) and 20 [[Crafting]] (Cut Sapphire).
+
+<u>Note</u>: [[Lamp oil]] needs to be added before the lantern can be lit if crafted with a [[Bullseye lantern (empty)]]. This can be accomplished by either bringing [[swamp tar]] to the [[chemist]] in [[Rimmington]], or using swamp tar on the Lamp Still at [[Miltog's Lamps|Miltog's market stall]] within [[Dorgesh-Kaan]] while the lantern is still in your inventory.
+
+To make the Sapphire Lantern, the player must use a cut sapphire on a normal or unlensed bullseye lantern. If the lantern used had a lens, the player will receive a lens in their inventory. After the player is finished using the sapphire lantern, they may use a bullseye [[lantern lens]] to convert it back into a normal bullseye lantern and retrieve the sapphire.
+
+The lantern is a [[Light sources|light source]] and is used for attracting [[light creature]]s in the [[Chasm of Tears]]. Players need to use these creatures to traverse the cavern in the [[Tears of Guthix]] and [[While Guthix Sleeps]] quests.
+
+When extinguished, the message {{Mes|You extinguish the lantern.}} is displayed. 
+
+The lantern can be made at any time, independent of quests and activities. The lantern is kept in the inventory on death.
+
+==Firemaking info==
+{{Firemaking info
+|version = Unlit
+|name = Sapphire lantern
+|level = 49
+|type = light
+}}
+
+==Creation==
+<tabber>
+Bullseye lantern (unf)=
+{{Recipe
+|members = Yes
+|ticks = 1
+|mat1 = Bullseye lantern (unf)
+|mat2 = Sapphire
+|output1 = Sapphire lantern
+|output1pic = Sapphire lantern (empty)
+|output1cost = No
+|crafting = 20
+}}
+|-|
+Bullseye lantern=
+{{Recipe
+|members = Yes
+|ticks = 1
+|mat1 = Bullseye lantern
+|mat2 = Sapphire
+|output1 = Sapphire lantern
+|output1pic = Sapphire lantern (empty)
+|output1cost = No
+|output2 = Lantern lens
+|output2cost = No
+}}
+</tabber>
+
+==Products==
+{{Uses material list|Sapphire lantern}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 24 July 2024
+|update = Deadman: Armageddon & While Guthix Sleeps Tweaks
+|change = Sapphire lanterns are no longer destroyed on death.
+}}
+{{Subject changes footer}}
+
+==Trivia==
+* While the examine text states that the sapphire lantern casts a blue light, the screen appears the same as any other light source.
+
+{{Light sources}}
+{{Sapphire}}
+{{Tears of Guthix}}

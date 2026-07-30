@@ -1,0 +1,121 @@
+{{Infobox Item
+|name = Mixed hide cape
+|image = [[File:Mixed hide cape.png]]
+|release = [[20 March]] [[2024]]
+|update = Varlamore: Part One
+|members = Yes
+|quest = No
+|tradeable = Yes
+|equipable = Yes
+|stackable = No
+|noteable = Yes
+|options = Wear, Drop
+|examine = Made from the hide of a few different creatures.
+|value = 4000
+|alchable = No
+|weight = 3.000
+|exchange = Yes
+|id = 29289
+}}
+[[File:Mixed hide cape detail.png|130px|left]]
+A '''mixed hide cape''' is a part of the [[mixed hide armour]] set, requiring level 60 [[Ranged]] and 50 [[Defence]] to wear. It provides bonuses that complement the [[hunter's spear]].
+
+Players with level 68 [[Crafting]] can create the cape with a [[mixed hide base]] and a [[jaguar fur]], alongside a [[needle]] and [[thread]]. Players without the required level may instead pay 20,000 [[coins]] to [[Pellem]] at the [[Hunter Guild]] to make one on their behalf, whilst providing the aforementioned fur (you do not need to provide the mixed hide base).
+
+This is the only tradeable cape to provide a strength bonus. Because of this, it may be desirable for those who cannot earn a [[Fire cape]]. It is also notable for being the only cape slot item to have a negative magic attack bonus.
+
+{{Costume storage|armour case|[[mixed hide armour]] set|set=true}}
+
+==Combat stats==
+{{Infobox Bonuses
+|astab = 0
+|aslash = 0
+|acrush = 0
+|amagic = -15
+|arange = +5
+|dstab = +2
+|dslash = +2
+|dcrush = +2
+|dmagic = +5
+|drange = +1
+|str = +1
+|rstr = 0
+|mdmg = 0
+|prayer = 0
+|slot = cape
+|image = [[File:Mixed hide cape equipped male.png|130px]]
+|altimage = [[File:Mixed hide cape equipped female.png|130px]]
+}}
+
+==Creation==
+{{Tabber
+|tab1 = Needle
+|tab2 = Costume needle
+|tab3 = Pellem
+|tab1content = {{Recipe
+|skill1 = Crafting
+|skill1lvl = 68
+|skill1boostable = Yes
+|skill1exp = 62
+|tools = Needle
+|members = Yes
+|ticks = 3
+|mat1 = Mixed hide base
+|mat2 = Jaguar fur
+|mat3 = Thread
+|mat3quantity = 0.2
+|output1 = Mixed hide cape
+|output1subtxt = Needle
+}}
+|tab2content = {{Recipe
+|skill1 = Crafting
+|skill1lvl = 68
+|skill1boostable = Yes
+|skill1exp = 62
+|tools = Costume needle
+|members = Yes
+|ticks = 3
+|mat1 = Mixed hide base
+|mat2 = Jaguar fur
+|output1 = Mixed hide cape
+|output1subtxt = Costume needle
+}}
+|tab3content = {{Recipe
+|notes = {{SCP|Quest}} Completion of [[Children of the Sun]]
+|skill1 = Hunter
+|skill1lvl = 46
+|skill1boostable = No
+|skill1exp = 0
+|members = Yes
+|ticks = 0
+|facilities = Pellem
+|mat1 = Jaguar fur
+|mat2 = Coins
+|mat2quantity = 20000
+|mat2cost = 1
+|output1 = Mixed hide cape
+|output1subtxt = Pellem
+}}
+}}
+
+==Used in recommended equipment==
+{{Used in recommended equipment|Mixed hide cape}}
+
+==Gallery==
+<gallery heights="250" style="text-align:left">
+Mixed hide armour equipped male.png|Mixed hide armour on body type A.
+Mixed hide armour equipped female.png|Mixed hide armour on body type B.
+</gallery>
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 3 April 2024
+|update = Varlamore Tweaks & Drop Rates
+|change = Mixed hide armour can now be stored in the [[armour case]] of a [[costume room]].
+}}
+{{Subject changes footer}}
+
+{{Hunter Guild}}
+{{Ranged armour}}
+{{Strength armour}}

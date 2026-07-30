@@ -1,0 +1,48 @@
+{{External|rs|rsc=Ogre potion}}
+{{Infobox Item
+|name = Potion
+|image = [[File:Potion (Watchtower).png]]
+|release = [[7 May]] [[2003]]
+|update = New - Watch Tower Quest!
+|members = Yes
+|quest = [[Watchtower]]
+|tradeable = No
+|equipable = No
+|stackable = No
+|noteable = No
+|options = Drop
+|destroy = This item will likely break if you put it down here, and you will have to go looking for another.
+|examine = A strange brew.
+|value = 120
+|weight = 0.025
+|id = 2394
+}}
+[[File:Potion (Watchtower) detail.png|left|100px]]
+The '''potion''' is a quest item that is created during the [[Watchtower]] quest. It is used to kill the [[ogre shaman]] that lives in the caves below [[Gu'Tanoth]].
+
+To make the potion the player must mix [[guam leaf]], [[jangerberries]], and [[ground bat bones]] into a [[vial of water]]. This specific order must be followed or the potion will explode, damaging the player. Then, it needs to be enchanted by the [[Watchtower Wizard]], to turn it into a [[Magic ogre potion]]. This item will disappear when dropped. Before dropping the item, it will ask for confirmation, stating: ''"This item will likely break if you put it down here, and you will have to go looking for another."''
+
+The mixture can be created after completing the quest; however, it has no further use. Additionally, using the potion on the Watchtower Wizard will result in the wizard taking the item, stating that it is too dangerous and may cause an injury.
+
+Mixing the ground bat bones into the vial (jangerberries and guam leaf) to create the potion prints the message {{mes|You mix the ground bones into the liquid.}}, followed by {{mes|You produce a strong potion.}}.
+
+==Creation==
+{{Recipe
+|skill1 = Herblore
+|skill1lvl = 14
+|skill1boostable = Yes
+|skill1exp = 10
+|members = Yes
+|ticks = 0
+|mat1 = Vial (jangerberries and guam leaf)
+|mat1cost = No
+|mat2 = Ground bat bones
+|mat2cost = No
+|output1 = Potion (Watchtower)
+|output1cost = No
+}}
+
+==Products==
+{{Uses material list|Potion (Watchtower)}}
+
+{{Potions}}

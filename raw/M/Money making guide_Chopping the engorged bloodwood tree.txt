@@ -1,0 +1,92 @@
+{{Mmgtable
+|Activity = Chopping the [[engorged bloodwood tree]]
+|kph = 16
+|kph name = Buckets of bloodwood sap harvested
+|isperkill = yes
+|Image = [[File:Engorged bloodwood tree.png|100px]]
+|Skill = {{SCP|Woodcutting|77}}+
+{{SCP|Fletching|90}} recommended for [[Redwood logs]]
+|Item = [[Dragon axe]], [[bucket]], [[knife]], [[Arrows]]
+|Quest = [[The Blood Moon Rises]]
+|Other = [[Log basket]] for prolonged trips between banking
+[[Fletching knife]] for faster log processing
+|Experience1 = Woodcutting
+|Experience1num = 2970
+|Experience2 = Fletching
+|Experience2num = 35+105 <!--35 for redwood log xp + 105 for fletching headless arrows-->
+|Input1 = Redwood logs
+|Input1num = 1
+|Input2 = Feather
+|Input2num = 105
+|Input3 = {{#vardefineecho:bestarrow|<!--
+-->{{#vardefine:runeprofit|{{#expr:{{GEP|Seeking rune arrow}}-{{GEP|Rune arrow}}}}}}<!--
+ -->{{#vardefine:amethystprofit|{{#expr:{{GEP|Seeking amethyst arrow}}-{{GEP|Amethyst arrow}}}}}}<!--
+  -->{{#vardefine:dragonprofit|{{#expr:{{GEP|Seeking dragon arrow}}-{{GEP|Dragon arrow}}}}}}<!--
+-->{{#switch:{{max|{{#var:runeprofit}}|{{#var:amethystprofit}}|{{#var:dragonprofit}}}}<!--
+-->|{{#var:runeprofit}}=Rune<!--
+-->|{{#var:amethystprofit}}=Amethyst<!--
+-->|{{#var:dragonprofit}}=Dragon}} arrow
+}}
+|Input3num = 105
+|Output1 = Seeking {{#switch:{{max|{{#var:runeprofit}}|{{#var:amethystprofit}}|{{#var:dragonprofit}}}}<!--
+-->|{{#var:runeprofit}}=rune<!--
+-->|{{#var:amethystprofit}}=amethyst<!--
+-->|{{#var:dragonprofit}}=dragon}} arrow
+|Output1num = 105
+|Location = [[Vampyrium]]
+|Category = Skilling
+|SkillCategory = Woodcutting
+|Members = Yes
+|Intensity = Low
+|Details = The [[engorged bloodwood tree]] can be chopped to receive [[Bucket of bloodwood sap|buckets of bloodwood sap]]. This sap can be used on various types of log to create sap-treated logs. These can be fletched with a knife into [[seeking arrow shaft]]s, which can be made into [[seeking arrow]]s for profit.
+
+Chop the engorged tree, and after a few minutes you can begin filling a bucket with sap. If logs are brought to the tree, they can be treated with the sap and fletched on the spot. A [[log basket]] allows 28 additional logs to be brought, reducing the need to bank to several hours between trips. Higher tier logs grant more arrow shafts per bucket of sap, with [[redwood logs]] providing 105 arrow shafts per bucket of sap collected.
+
+Neither seeking arrow shafts nor [[seeking headless arrow]]s are tradeable, and must be fletched into arrows to be sold. This can be normally in place of regular [[arrow shafts]] or seeking headless arrows can be used directly on other finished arrows to upgrade them. Replacing any arrow with seeking headless arrows does have a Fletching level requirement.
+
+}}
+{| class="wikitable"
+|+Seeking arrow shafts
+!Log
+!Quantity
+!Price per seeking arrow shaft
+|-
+|{{Plink|Yew logs}}
+|75
+|{{Coins|{{GEP|Yew logs|1/75}}+{{GEP|Feather}}}}
+|-
+|{{Plink|Magic logs}}
+|90
+|{{Coins|{{GEP|Magic logs|1/90}}+{{GEP|Feather}}}}
+|-
+|{{Plink|Redwood logs}}
+|105
+|{{Coins|{{GEP|Redwood logs|1/105}}+{{GEP|Feather}}}}
+|}
+{| class="wikitable"
+|+Profit per arrow
+!Base arrow
+!Seeking arrow
+!Base price
+!Seeking price
+!Profit
+|-
+|{{Plink|Rune arrow}}
+|{{Plink|Seeking rune arrow}}
+|{{Coins|{{GEP|Rune arrow}}}}
+|{{Coins|{{GEP|Seeking rune arrow}}}}
+|{{Coins|{{GEP|Seeking rune arrow}}-{{GEP|Rune arrow}}}}
+|-
+|{{Plink|Amethyst arrow}}
+|{{Plink|Seeking amethyst arrow}}
+|{{Coins|{{GEP|Amethyst arrow}}}}
+|{{Coins|{{GEP|Seeking amethyst arrow}}}}
+|{{Coins|{{GEP|Seeking amethyst arrow}}-{{GEP|Amethyst arrow}}}}
+|-
+|{{Plink|Dragon arrow}}
+|{{Plink|Seeking dragon arrow}}
+|{{Coins|{{GEP|Dragon arrow}}}}
+|{{Coins|{{GEP|Seeking dragon arrow}}}}
+|{{Coins|{{GEP|Seeking dragon arrow}}-{{GEP|Dragon arrow}}}}
+|}
+{{Money making}}

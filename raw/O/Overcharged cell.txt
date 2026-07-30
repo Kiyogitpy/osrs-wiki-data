@@ -1,0 +1,95 @@
+{{Infobox Item
+|name = Overcharged cell
+|image = [[File:Overcharged cell.png]]
+|release = [[23 March]] [[2022]]
+|update = Guardians of the Rift Launch
+|members = Yes
+|quest = No
+|tradeable = No
+|bankable = No
+|equipable = No
+|stackable = No
+|noteable = 
+|options = Inspect, Drop
+|destroy = ''The Overcharged cell is destroyed as you drop it.''
+|examine = Contains an immense amount of runic energy.
+|value = 30
+|alchable = No
+|weight = 1.000
+|id = 26886
+}}
+[[File:Overcharged cell detail.png|left|120px]]
+'''Overcharged cells''' are items obtained during the [[Guardians of the Rift]] [[minigame]]. Players can obtain one by imbuing an [[uncharged cell]] at the [[Fire Altar|Fire]], [[Death Altar|Death]], or [[Blood Altar]], which are accessible directly by entering the active Portal Guardians of that type.
+
+The overcharged cell can be used alongside a [[chisel]] to create [[Overcharged elemental guardian|overcharged elemental]] and [[Overcharged catalytic guardian|catalytic guardians]]. They can also be placed on a [[strong cell tile]] to create [[Overcharged Barrier|overcharged barriers]], or reinforce existing ones. Doing so will grant 250 [[Runecraft]] and 80 [[Crafting]] experience.
+
+When inspected, the chatbox will display a message similar to the cell's examine text, describing the cell as "a magical cell charged with an immense amount of runic energy."
+
+==Creation==
+{{Tabber
+|tab1=Fire Altar
+|tab1content={{Recipe
+|skill1 = Runecraft
+|skill1lvl = 27
+|skill1boostable = no
+|skill1exp = 10
+|members = yes
+|ticks = 1
+|facilities = Fire Altar
+|notes = Accessible only in the [[Guardians of the Rift]] minigame.
+|mat1 = Uncharged cell
+|mat1itemnote = A charged weak, medium, or strong cell can be used instead.
+|mat1cost = no
+|output1 = Overcharged cell
+|output1itemnote = Only one charged cell can be carried at a time.
+|output1cost = no
+|output1subtxt = Fire Altar
+}}
+|tab2=Death Altar
+|tab2content={{Recipe
+|skill1 = Runecraft
+|skill1lvl = 65 
+|skill1boostable = yes
+|skill1exp = 10
+|members = yes
+|ticks = 1
+|facilities = Death Altar
+|notes = Accessible only in the [[Guardians of the Rift]] minigame.
+|mat1 = Uncharged cell
+|mat1itemnote = A charged weak, medium, or strong cell can be used instead.
+|mat1cost = no
+|output1 = Overcharged cell
+|output1itemnote = Only one charged cell can be carried at a time.
+|output1cost = no
+|output1subtxt = Death Altar
+}}
+|tab3=Blood Altar
+|tab3content={{Recipe
+|skill1 = Runecraft
+|skill1lvl = 77
+|skill1boostable = yes
+|skill1exp = 10
+|members = yes
+|ticks = 1
+|facilities = Blood Altar
+|notes = Accessible only in the [[Guardians of the Rift]] minigame.
+|mat1 = Uncharged cell
+|mat1itemnote = A charged weak, medium, or strong cell can be used instead.
+|mat1cost = no
+|output1 = Overcharged cell
+|output1itemnote = Only one charged cell can be carried at a time.
+|output1cost = no
+|output1subtxt = Blood Altar
+}}
+}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 30 March 2022
+|update = Guardians of the Rift Improvements
+|change = The item now has a "Drop" option instead of "Destroy". Previously, the destroy text was "You will have to charge another uncharged cell at a runic altar."
+}}
+{{Subject changes footer}}
+
+{{Guardians of the Rift}}

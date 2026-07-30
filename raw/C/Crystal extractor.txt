@@ -1,0 +1,90 @@
+{{Infobox Ship Part
+|version1 = Active
+|version2 = Inactive
+|name = Crystal extractor
+|image1 = [[File:Crystal extractor (active).png|x250px]]
+|image2 = [[File:Crystal extractor (inactive).png|x250px]]
+|icon = [[File:Crystal extractor icon.png]]
+|release = [[19 November]] [[2025]]
+|update = Sailing is OUT TODAY!
+|members = Yes
+|options1 = Harvest, Deactivate
+|options2 = Activate
+|examine = An elven inspired device used to extract crystal motes from the sea.
+|id1 = 59702
+|id2 = 59703
+|itemid = 32235
+}}
+The '''crystal extractor''' is a [[boat facility]] that periodically generates wind motes for a [[Wind catcher|wind]] or [[gale catcher]]. It can be built at specific [[facility hotspot]]s on the boat, requiring level 73 [[Sailing]] and 67 [[Construction]], granting 3,066 Construction experience. Though boosts can be used to build the facility, the extractor requires a [[Heart of Ithell]] to build, so players must also have 72 [[Sailing]] to clear the Shark rank of [[the Gwenith Glide]] [[Barracuda Trial]].
+
+Players can only build one crystal extractor on their boat.
+
+==Mechanics==
+Every 109 [[ticks]] (65.4s), players can harvest one wind mote from the crystal extractor, granting 250 [[Sailing]] experience. If [[Song of the Elves]] has been completed, harvesting also grants a ~1/6 chance of obtaining one [[crystal shard]] (two if sailing in [[crystal-flecked waters]]). Players can harvest from the extractor for the experience and shards even if a wind or gale catcher is not built on the boat.
+
+Harvesting from the extractor takes 4 game ticks (2.4s), and interruptions, such as performing another action such as steering the boat, will cancel the harvesting process. Performing an action via the sailing options sidepanel (such as releasing a wind mote) does not cause an interruption. Players can only harvest from the extractor when activated and outside the area of the [[bank boat]].
+
+If players harvest from the extractor every time they are able to when at sea (such as when [[salvaging shipwrecks]] or running [[Barracuda Trials]]), players will gain an additional 13,761 experience per hour (or 14,103 experience per hour if using a Keg of horizon's lure).
+
+===Placement===
+The location of the extractor on the [[boat]] is important depending on preferred use case. To be used while operating the [[helm]], the extractor must be in exact position depending on the type of boat:
+* For a [[sloop]], the crystal extractor must be positioned diagonally to the left (port side) of the helm.
+* For a [[skiff]], the extractor must be placed directly beside the helm to the right (starboard side, in the only [[Facility_hotspot|hotspot]] that allows an [[Anchor (facility)|anchor]])
+
+If optimising extractor usage for [[shipwreck salvaging]] or [[deep sea trawling]], place it adjacent to the [[salvaging hook]] or [[trawling net]]; specifically, the left (port side) on a sloop.
+
+==Creation==
+The [[Heart of Ithell]] is not consumed when building this facility.
+
+{{Recipe
+|skill1 = Sailing
+|skill1lvl = 73
+|skill1boostable = Yes
+|skill1exp = 0
+|skill2 = Construction
+|skill2lvl = 67
+|skill2boostable = Yes
+|skill2exp = 3066
+|members = Yes
+|ticks = 5
+|tools = Saw, Hammer, Heart of ithell
+|mat1 = Ironwood plank
+|mat1quantity = 6
+|mat2 = Cupronickel bar
+|mat2quantity = 5
+|mat3 = Magic stone
+|mat3quantity = 2
+|output1 = Crystal extractor
+|output1pic = Crystal extractor icon
+}}
+
+==Sailing info==
+{{Sailing info
+|level = 73
+|xp = 250
+}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 3 December 2025
+|update = Sailing XP Review & Further Fixes
+|change = * The crystal extractor now gives 250 XP per harvest, down from 600 XP.
+*  The crystal extractor now charges while at a dock or port and continues charging for around 10 seconds after disembarking.
+}}
+{{Subject changes
+|date = 26 November 2025
+|update = Sailing: Week One Feedback & Fixes
+|change = * The crystal extractor no longer works while near a dock or bank boat.
+* The crystal extractor will now reset its charge progress when the player restarts a [[Barracuda Trial]], and will not charge while the trial is 'paused'.
+** When you interact with it, the trial timer will start. If it was activated before the trial started, it will re-activate automatically when you start moving.
+}}
+{{Subject changes
+|date = 5 November 2025
+|update = Sailing Technical Pre-Release
+|change = The scenery was added to the game but unobtainable.
+}}
+{{Subject changes footer}}
+
+{{Shipbuilding}}
+{{Sailing}}

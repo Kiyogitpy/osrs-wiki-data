@@ -1,0 +1,60 @@
+{{External|rs}}
+{{Infobox Scenery
+|version1 = Empty
+|version2 = Bad ale
+|version3 = Bad cider
+|version4 = Unfermented
+|name = Barrel
+|image1 = [[File:Barrel (brewing, empty).png|250x250px]]
+|image2 = [[File:Barrel (brewing, bad ale).png|250x250px]]
+|image3 = [[File:Fermenting vat (brewing, bad cider).png|250x250px]]
+|image4 = [[File:Barrel (brewing, unfermented).png|250x250px]]
+|release = [[11 July]] [[2005]]
+|update = Farming
+|members = Yes
+|quest = No
+|location = [[Keldagrim]]<br/>[[Port Phasmatys]]<br/>[[Aldarin]]
+|options1 = None
+|options2 = Drain
+|options3 = Drain
+|options4 = Drain
+|examine1 = An empty ale barrel.
+|examine2 = A barrel of bad ale.
+|examine3 = A barrel of bad cider.
+|examine4 = A barrel of unfermented liquid.
+|map = No
+|id1 = 11671
+|id2 = 11672
+|id3 = 11674
+|id4 = 11673
+}}
+'''Barrels''' are connected to a [[fermenting vat]] via a [[Valve (brewing)|valve]]. The contents of the vat can be drained into the barrel at any time by using the valve. If they contain a successfully made [[ale]] or [[cider]], there will be 8 [[beer glass]]es or 2 [[calquat keg]]s worth of alcohol inside of it. 
+
+When the barrel contains bad ale, bad cider, or unfermented liquid, it can only be drained.
+
+==Locations==
+{{ObjectTableHead}}
+{{ObjectLocLine
+|name = Barrel
+|location = [[Laughing Miner Pub]], {{FloorNumber|uk=1}}
+|members = Yes
+|mapID = 10
+|plane = 1
+|x:2917,y:10193
+|mtype=pin
+|leagueRegion = fremennik
+}}
+{{ObjectLocLine
+|name = Barrel
+|location = [[The Green Ghost]], basement
+|members = Yes
+|mapID = -1
+|plane = 0
+|x:3679,y:9960
+|mtype=pin
+|leagueRegion = morytania
+}}
+{{ObjectTableBottom}}
+
+
+{{Brewing}}

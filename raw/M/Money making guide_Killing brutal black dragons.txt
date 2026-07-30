@@ -1,0 +1,184 @@
+{{Mmgtable
+|Activity = Killing [[brutal black dragon]]s
+|Image = [[File:Brutal black dragon.png|250px]]
+|Skill =
+* {{SCP|Slayer|77}}
+* {{SCP|Prayer|37+}} ([[Protect from Magic]])
+* {{SCP|Construction|45}} ([[Chapel]] with at least [[Oak altar]])
+* {{SCP|Ranged|85+}} recommended
+|Item =
+* [[Dragon hunter crossbow]] with a [[twisted buckler]], [[dragonfire ward]], [[odium ward]] or [[book of law]], or [[twisted bow]]
+* [[Diamond bolts (e)]], or [[amethyst arrow]]s if using twisted bow
+* [[Elite Void Knight equipment|Elite]] [[Void Knight equipment]], or [[Black dragonhide armour|black dragonhide]] or [[Armadyl armour]] or [[Masori armour]] if using twisted bow
+* [[Xeric's talisman]]
+* [[Teleport to House]] or [[ring of dueling|rings of dueling]]
+* [[Extended antifire]]s
+* [[Divine ranging potion]]s
+* [[Prayer potion]]s (depending on [[Prayer]] level)
+|Quest = None
+|Other = None
+|Experience1 = Ranged
+|Experience1num = 1386
+|Experience2 = Hitpoints
+|Experience2num = 462
+|Experience3 = Slayer
+|Experience3num = 346.5
+|isperkill = y
+|kph = 65
+|Input1 = Diamond bolts (e)
+|Input1num = 230
+|Input1isph = y
+|Input2 = Lizardman fang
+|Input2num = 8
+|Input2isph = y
+|Input3 = Teleport to house (tablet)
+|Input3num = 8
+|Input3isph = y
+|Input4 = Extended antifire(4)
+|Input4num = 1.5
+|Input4isph = y
+|Input5 = Divine ranging potion(4)
+|Input5num = 3
+|Input5isph = y
+|Input6 = Prayer potion(4)
+|Input6num = 12
+|Input6isph = y
+|Output1 = Dragon bones
+|Output1num = {{#expr:1*(1)}}
+|Output2 = Black dragonhide
+|Output2num = {{#expr:2*(1)}}
+|Output3 = Dragon platelegs
+|Output3num = {{#expr:1*(1/512)}}
+|Output4 = Dragon plateskirt
+|Output4num = {{#expr:1*(1/512)}}
+|Output5 = Dragon spear
+|Output5num = {{#expr:1*(1/512)}}
+|Output6 = Uncut dragonstone
+|Output6num = {{#expr:1*(1/512)}}
+|Output7 = Rune hasta
+|Output7num = {{#expr:1*(10/128)}}
+|Output8 = Rune platelegs
+|Output8num = {{#expr:1*(7/128)}}
+|Output9 = Rune full helm
+|Output9num = {{#expr:2*(6/128)}}
+|Output10 = Rune longsword
+|Output10num = {{#expr:1*(5/128)}}
+|Output11 = Black d'hide body
+|Output11num = {{#expr:1*(2/128)}}
+|Output12 = Black d'hide vambraces
+|Output12num = {{#expr:1*(1/128)}}
+|Output13 = Rune platebody
+|Output13num = {{#expr:1*(1/128)}}
+|Output14 = Dragon med helm
+|Output14num = {{#expr:1*(1/128)}}
+|Output15 = Dragon longsword
+|Output15num = {{#expr:1*(1/128)}}
+|Output16 = Dragon dagger
+|Output16num = {{#expr:1*(1/128)}}
+|Output17 = Rune javelin
+|Output17num = {{#expr:50*(8/128)}}
+|Output18 = Blood rune
+|Output18num = {{#expr:50*(8/128)}}
+|Output19 = Soul rune
+|Output19num = {{#expr:50*(8/128)}}
+|Output20 = Death rune
+|Output20num = {{#expr:75*(7/128)}}
+|Output21 = Law rune
+|Output21num = {{#expr:75*(7/128)}}
+|Output22 = Rune arrow
+|Output22num = {{#expr:75*(7/128)}}
+|Output23 = Rune dart
+|Output23num = {{#expr:20*(5/128)}}
+|Output24 = Rune knife
+|Output24num = {{#expr:25*(2/128)}}
+|Output25 = Rune thrownaxe
+|Output25num = {{#expr:30*(2/128)}}
+|Output26 = Anglerfish
+|Output26num = {{#expr:2*(8/128)}}
+|Output27 = Lava scale
+|Output27num = {{#expr:5*(8/128)}}
+|Output28 = Dragon dart tip
+|Output28num = {{#expr:40*(3/128)}}
+|Output29 = Dragon javelin tips
+|Output29num = {{#expr:40*(2/128)}}
+|Output29note = Only after completion of [[Monkey Madness II]]
+|Output30 = Dragon arrowtips
+|Output30num = {{#expr:40*(2/128)}}
+|Output31 = Runite ore
+|Output31num = {{#expr:3*(2/128)}}
+|Output32 = Ensouled dragon head
+|Output32num = {{#expr:1*(1/20)}}
+|Output33 = Coins
+|Output33num = {{#expr:(370*(11/128)+734.5*(1/128))}}
+|Output33value = 1
+|Output34 = Rare drop table
+|Output34num = {{#expr:1*(2/128)}}
+|Output34value = {{RDTValue}}
+|Output35 = Gem drop table
+|Output35num = {{#expr:1*(3/128)}}
+|Output35value = {{GDTValue}}
+|Output36 = Draconic visage
+|Output36num = {{#expr:0.0001}}
+|Location = [[Catacombs of Kourend]]
+|Category = Combat/High
+|Members = Yes
+|Intensity = Low
+|Details = '''The profit rate assumes {{#var:kph}} kills per hour. Your actual profits may be higher or lower depending on your speed and luck.''' At maximum efficiency, it is possible to obtain ~80+ kills per hour.
+
+[[Brutal black dragon]]s may be found in the [[Catacombs of Kourend]]. The average value of one kill is {{NoCoins|{{#vardefineecho:oneBBDLoot|{{#expr:
+  {{GEP|Dragon bones|1}}*(1) +
+  {{GEP|Black dragonhide|2}}*(1) +
+  {{GEP|Dragon platelegs|1}}*(1/512) +
+  {{GEP|Dragon plateskirt|1}}*(1/512) +
+  {{GEP|Dragon spear|1}}*(1/512) +
+  {{GEP|Uncut dragonstone|1}}*(1/512) +
+  {{GEP|Rune hasta|1}}*(10/128) +
+  {{GEP|Rune platelegs|1}}*(7/128) +
+  {{GEP|Rune full helm|2}}*(6/128) +
+  {{GEP|Rune longsword|1}}*(5/128) +
+  {{GEP|Black d'hide body|1}}*(2/128) +
+  {{GEP|Black d'hide vambraces|1}}*(1/128) +
+  {{GEP|Rune platebody|1}}*(1/128) +
+  {{GEP|Dragon med helm|1}}*(1/128) +
+  {{GEP|Dragon longsword|1}}*(1/128) +
+  {{GEP|Dragon dagger|1}}*(1/128) +
+  {{GEP|Rune javelin|50}}*(8/128) +
+  {{GEP|Blood rune|50}}*(8/128) +
+  {{GEP|Soul rune|50}}*(8/128) +
+  {{GEP|Death rune|75}}*(7/128) +
+  {{GEP|Law rune|75}}*(7/128) +
+  {{GEP|Rune arrow|75}}*(7/128) +
+  {{GEP|Rune dart|20}}*(5/128) +
+  {{GEP|Rune knife|25}}*(2/128) +
+  {{GEP|Rune thrownaxe|30}}*(2/128) +
+  {{GEP|Anglerfish|2}}*(8/128) +
+  {{GEP|Lava scale|5}}*(8/128) +
+  {{GEP|Dragon dart tip|40}}*(3/128) +
+  {{GEP|Dragon javelin tips|40}}*(2/128) +
+  {{GEP|Dragon arrowtips|40}}*(2/128) +
+  {{GEP|Runite ore|3}}*(2/128) +
+  {{GEP|Ensouled dragon head|1}}*(1/20) +
+  370*(11/128) +
+  734.5*(1/128) +
+  {{RDTValue}}*(2/128) +
+  {{GDTValue}}*(3/128) +
+  {{GEP|Draconic visage|1}}*(1/10000)
+}}}}}} coins. It is recommended to bring 2-3 [[Prayer potion]]s (depending on [[Prayer]] level and whether you bury the [[dragon bones]]), a [[divine ranging potion]] and an [[extended antifire]]. [[Protect from Magic]] should always be activated, or death is certain due to their extremely powerful magical attacks as well as [[dragonfire]]. Together, Protect from Magic and Antifire nullify all damage from a distance, but players need to make sure that both are on simultaneously. Melee damage is still highly damaging, so players should be careful if picking up loot while next to an attacking dragon.
+
+Players should always restore prayer and health at [[Player-owned house]] or at [[Ferox Enclave]] and teleport back using [[Xeric's talisman]]. Restoring at Ferox using a ring of dueling is a good option for players without an [[Ornate rejuvenation pool]]. It also can be faster than restoring at a POH, since a bank box is right next to the Ferox [[Pool of refreshment]], eliminating the need to teleport a second time to bank loot from kills. The Pool of Refreshment will remove any stat bonuses, as from Divine ranging potions.
+
+Since banking and returning is so quick it is vital players pick up all [[black d'hide]], bank and return. Often the player will have to cut their trips short due to filling up their inventory rather than running out of supplies. Players should bring the runes to cast [[high level alchemy]]. This will allow them to get 1-2 more kills per trip.
+
+'''At high kill rates it is easier and the same gp/hr to extend trips by burying/leaving all dragon bones and fill up only with [[black d'hide]]!'''
+
+Players should bury [[dragon bones]] to restore prayer due to the [[Catacombs of Kourend|catacombs]] prayer effect. This requires increased effort to save a mere ~1 prayer potion per trip thus many may opt to just bring an extra prayer potion instead ([[bonecrusher necklace]] nullifies this but will decrease kills/hr). Additionally due to the minor stat increases of rings and boots for ranging, bringing boots/rings with high prayer bonus ([[ring of the gods]] and/or [[devout boots]]) over offensive boot/rings is a practical choice.
+
+==== Kills per hour estimates, estimated drops (not profit), and methodology ====
+* 50+ kills/hr ({{NoCoins|floor{{#expr: 50*{{#var:oneBBDLoot}} }} }} gp) with 90+ {{SCP|Ranged}}, [[blessed dragonhide armour|blessed d'hide]]/[[Hueycoatl hide armour|hueycoatl]], [[hunters' sunlight crossbow]], [[odium ward]], [[amulet of fury|fury]], [[Ava's Accumulator|accumulator]] and [[deadeye]]/[[eagle eye]]. Should bank dragon bones.
+* 65+ kills/hr ({{NoCoins|floor{{#expr: 65*{{#var:oneBBDLoot}} }} }} gp) with max {{SCP|Ranged}}, [[elite void knight equipment|(elite)]] [[Void_Knight_equipment|void]], [[dragon hunter crossbow]], [[odium ward]], [[necklace of anguish|anguish]], [[Ava's Assembler|assembler]] and [[rigour]]. Don't bank dragon bones, only pick up black d'hide.
+* 70+ kills/hr ({{NoCoins|floor{{#expr: 70*{{#var:oneBBDLoot}} }} }} gp) with max {{SCP|Ranged}}, [[Masori armour]], [[dragon hunter crossbow]], [[twisted buckler]], [[necklace of anguish|anguish]], [[Ava's Assembler|assembler]] and [[rigour]]. Don't bank dragon bones, only pick up black d'hide.
+* 80+ kills/hr ({{NoCoins|floor{{#expr: 80*{{#var:oneBBDLoot}} }} }} gp) with max {{SCP|Ranged}}, [[Masori armour]], [[twisted bow]], [[necklace of anguish]], [[Dizana's Quiver|quiver]] and [[rigour]]. Don't bank dragon bones, only pick up black d'hide.
+
+}}
+{{Money making}}
+[[Category:MMG/Combat]]

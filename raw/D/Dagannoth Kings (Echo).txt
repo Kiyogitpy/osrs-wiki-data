@@ -1,0 +1,163 @@
+{{Infobox Monster
+|version1 = Prime
+|version2 = Rex
+|version3 = Supreme
+|name1 = Dagannoth Prime (Echo)
+|name2 = Dagannoth Rex (Echo)
+|name3 = Dagannoth Supreme (Echo)
+|image1 = [[File:Dagannoth Prime (Echo).png|190px]]
+|image2 = [[File:Dagannoth Rex (Echo).png|190px]]
+|image3 = [[File:Dagannoth Supreme (Echo).png|x300px]]
+|release = [[27 November]] [[2024]]
+|update = Leagues V: Raging Echoes OUT NOW!
+|removal = [[22 January]] [[2025]]
+|removalupdate = Bank QoL & Mini Menu Improvements
+|members = Yes
+|combat1 = 454
+|combat2 = 454
+|combat3 = 681
+|size = 3
+|examine1 = A legendary dagannoth king, rumoured to fly on the North winds.
+|examine2 = Firstborn of the legendary dagannoth kings.
+|examine3 = The dagannoth king responsible for the death of the Bukalla.
+|attributes = <!-- if no monster attributes apply, remove this parameter -->
+|xpbonus = 
+|max hit1 = At least 49
+|max hit2 = 48+
+|max hit3 = 26
+|aggressive = Yes
+|poisonous = No
+|attack style1 = [[Magic]]
+|attack style2 = [[Slash]]
+|attack style3 = [[Ranged]]
+|attack speed = 5
+|slaylvl = None
+|slayxp1 = 2475 <!-- if not a slayer monster, remove this parameter -->
+|slayxp2 = <!-- if not a slayer monster, remove this parameter -->
+|slayxp3 = <!-- if not a slayer monster, remove this parameter -->
+|cat = Bosses, Dagannoth
+|assignedby = vannaka,chaeldar,konar,nieve,duradel
+|hitpoints1 = 1800
+|hitpoints2 = 1800
+|hitpoints3 = 1,800
+|att1 = 255
+|att2 = 400
+|att3 = 255
+|str1 = 255
+|str2 = 400
+|str3 = 128
+|def = 255
+|mage1 = 400
+|mage2 = 0
+|mage3 = 255
+|range1 = 0
+|range2 = 255
+|range3 = 550
+|attbns = 0
+|strbns = 0
+|amagic = 0
+|mbns = 0
+|arange = 0
+|rngbns = 0
+|dstab1 = 100
+|dstab2 = 100
+|dstab3 = 10
+|dslash1 = 100
+|dslash2 = 100
+|dslash3 = 10
+|dcrush1 = 100
+|dcrush2 = 100
+|dcrush3 = 10
+|dmagic1 = 100
+|dmagic2 = 10
+|dmagic3 = 100
+|dlight1 = 10
+|dlight2 = 100
+|dlight3 = 150
+|dstandard1 = 10
+|dstandard2 = 100
+|dstandard3 = 150
+|dheavy1 = 10
+|dheavy2 = 100
+|dheavy3 = 150
+|poisonresistance = 0
+|venomresistance = 100
+|id1 = override2266
+|id2 = override2267
+|id3 = override2265
+|leagueRegion = Fremennik
+}}
+The '''Echo Dagannoth Kings''' are a more challenging variant of the [[Dagannoth Kings]] that are accessible during the [[Demonic Pacts League]]. To fight them, the player must carry a [[Fremennik echo orb]], which is dropped by the Dagannoth Kings.
+
+==Mechanics==
+The fight consists of echo variants of [[Dagannoth Prime (Echo)|Dagannoth Prime]], [[Dagannoth Supreme (Echo)|Dagannoth Supreme]] and [[Dagannoth Rex (Echo)|Dagannoth Rex]]. The Echo kings share a health pool of 1,800 [[hitpoints]]. All three are immediately aggressive regardless of where the player is standing in the arena. They will be off-ticked, allowing you to pray against all three of them. They follow a 5-tick attack cycle; on the first tick Prime attacks with magic, the second tick Supreme with ranged, the third tick Rex with melee, then no attacks for the final two ticks. If Rex's attack is staggered, he will delay himself to align back on sync with the other Kings' attacks.
+
+Upon spawning, Prime and Rex will simultaneously use all three protection prayers, while Supreme will have no prayers. Every 250 damage taken, the cave will rumble and the surrounding [[spinolyp]]s will launch spines across the arena, including one aimed at the player's position when used. Standing on poison will deal 6-7 damage every tick and inflict a poison status that starts at 2 damage. Unlike those in the standard and slayer caves, these are not attackable. Additionally, the Kings will swap prayers. Rex will be next in line to drop prayers, then the next instance will be Prime, after which it loops back to Supreme.
+
+Upon reaching 350 health, the enrage phase begins; all of the Kings will drop their prayers, and poison will start to fall every 4th tick right after the melee hit. Once the health pool is fully depleted, all three Kings will die.
+
+==Strategy==
+Use Prime to time your prayer switches. Damage is calculated when the animation starts, so if you are not praying properly at that time, you will take damage. A lot of mistakes with prayer switching happen due to panic or moving too fast, so try to get used to the rhythm instead.
+
+Since the fight operates on a consistent 5 tick cycle, the following pattern can be followed always and is necessary for the enrage phase:
+
+Starting the cycle with Pray Mage up and on Prime's animation tick:
+
+# Switch to Ranged
+# Switch to Melee
+# Switch to Magic (Prepares for the next cycle)
+# Move (to avoid acid)
+# Click to attack (This tick is a 1-tick pause from the DKS)
+
+Acid is only ever thrown during Prime's attack and, during phase 1, only at set health intervals.
+
+Follow the 1 action per cycle rule. During phase 1, there is a 2-tick window where the player does not have to worry about prayer switching. Use that to relax.
+
+During enrage, if you find yourself in poison, do not panic. It does not do that much damage (5 damage per tick). Stay on cycle and move out during the next cycle. Missing a prayer switch will cost a lot more health.
+
+== Tips ==
+Players should keep combo food in the event of a missed prayer, as the Kings can deal quite high damage.
+
+Like the original, Echo Rex is not immune to binds and players who are struggling to flick all three Kings can choose to freeze him with (if playing {{DPIcon|Desert}}, {{DPIcon|Wilderness}} or have the [[Grimoire (Demonic Pacts League)|Grimoire relic]]) to keep Rex off them for a short duration, allowing them to focus more on Prime and Supreme. Prayers can be bypassed with sufficient prayer penetration, although the Kings' high defence stats mean that investing into accuracy nodes are recommended if hitting them with other combat styles.
+
+Try to prioritise [[Protect from Magic]] if flicking cannot be maintained, as Rex and Supreme will generally be less accurate and the latter has a much lower max hit.
+
+Players with tier 6 magic or melee mastery can alternatively ignore the unprotected King and focus on the King they are strongest to, though this will be slightly slower compared to killing them normally. Tier 6 range mastery will not have this issue and can simply focus on the unprotected King during the entire encounter.
+
+Once enrage phase starts, it is important to keep moving to avoid getting hit by poison launched by the spinolyps. Likewise, the player should change target to the King they are strongest against, to end the phase quickly before the poison pools become too overwhelming.
+
+==Drops==
+{{Main|Dagannoth_Prime#Drops}}
+{{Main|Dagannoth_Rex#Drops}}
+{{Main|Dagannoth_Supreme#Drops}}
+Dagannoth Kings (Echo) roll the same drops as regular Dagannoth Kings, in addition to a roll for one of their unique echo items. The player must deal at least 1 damage to each of the Kings in order to receive the full amount of loot (i.e. a drop from Rex, Prime, and Supreme), otherwise they will only receive a drop from the sole King targeted.
+
+{{DropsTableHead}}
+{{DropsLine|name=V's helm|quantity=1|rarity=1/25|gemw=No|raritynotes={{refn|group=d|In addition to having a 1/25 chance to drop, players will '''always''' receive V's helm on their 50th Dagannoth Kings (Echo) kill if they haven't received one yet.}}}}
+{{DropsTableBottom}}
+
+==Past appearances==
+This boss has appeared in a previous [[temporary event]]:
+*[[Raging Echoes League]]
+** The unique drops were the [[amulet of the monarchs]] and the [[emperor ring]]
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 23 April 2026
+|update = Leagues VI Changes
+|change =
+* Echo Dagannoth Rex's melee and ranged defence were reduced from 255 to 100.
+* Echo Dagannoth Prime's melee and magic defence were reduced from 255 to 100.
+* Echo Dagannoth Supreme's ranged defence was reduced from 550 to 150, and his magic defence was reduced from 255 to 100.
+}}
+{{Subject changes footer}}
+
+==Gallery==
+<gallery>
+File:Dagannoth Prime (Echo).png|[[Dagannoth Prime (Echo)]]
+File:Dagannoth Rex (Echo).png|[[Dagannoth Rex (Echo)]]
+File:Dagannoth Supreme (Echo).png|[[Dagannoth Supreme (Echo)]]
+</gallery>
+
+{{Demonic Pacts League}}

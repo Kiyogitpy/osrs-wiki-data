@@ -1,0 +1,33 @@
+{{Infobox NPC
+|name = Lenyig Karna
+|image = [[File:Lenyig Karna.png|150px]]
+|release = [[4 June]] [[2020]]
+|update = Darkmeyer
+|members = Yes
+|race = [[Vampyre]]
+|location = North [[Darkmeyer]]
+|shop = [[Darkmeyer Meat Shop]]
+|gender = Male
+|options = Talk-to, Trade
+|examine = A vampyric butcher.
+|map = {{Map|name=Lenyig Karna|3620,3387|mtype=pin}}
+|id = 9723
+|leagueRegion = Morytania
+}}
+[[File:Lenyig Karna chathead.png|left]]
+'''Lenyig Karna''' is a vampyre found in the northern area of [[Darkmeyer]]. He runs the [[Darkmeyer Meat Shop]] which sells a variety of meat.
+
+==Dialogue==
+{{Hastranscript|npc}}
+
+==Stock==
+{{StoreTableHead|sellmultiplier=1000|buymultiplier=600|delta=30|bucket=No}}
+{{StoreLine|name=Raw beef|stock=15|restock=100}}
+{{StoreLine|name=Raw chicken|stock=15|restock=100}}
+{{StoreLine|name=Raw rat meat|stock=20|restock=100}}
+{{StoreLine|name=Raw mystery meat|stock=25|restock=80}}
+{{StoreLine|name=Raw bear meat|stock=10|restock=120}}
+{{StoreTableBottom}}
+
+{{Darkmeyer}}
+{{Vampyres}}

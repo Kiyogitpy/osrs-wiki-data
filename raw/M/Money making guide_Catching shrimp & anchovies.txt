@@ -1,0 +1,90 @@
+{{Mmgtable
+|Activity = Catching [[Raw shrimps|shrimps]] & [[Raw anchovies|anchovies]] (free-to-play)
+|Image = [[File:Draynor Village.png|400px]]
+|Skill = {{SCP|Fishing|15+}} <br/> ({{SCP|Fishing|1}} for just {{plink|Raw shrimps}})
+|Item = [[Small net]]
+|Quest = None
+|Intensity = Low
+|Other = None
+|Experience1 = Fishing
+|Experience1num = .4*40 + .6*10
+|isperkill = y
+|kph = 620
+|kph name = Catches per hour
+|Output1 = Raw anchovies
+|Output1num = .4
+|Output2 = Raw shrimps
+|Output2num = .6
+|Location = [[Draynor Village]]
+|Category = Skilling
+|SkillCategory = Fishing
+|Members = No
+|Details = The profitability of this method varies greatly depending on your current {{SCP|Fishing}} fishing level, as this determines both the rate at which you catch fish and the proportion of shrimps vs anchovies.  For more details, see the chart below.
+
+Neither [[raw shrimps]] ({{Coins|{{GEP|raw_shrimps}}}}) nor [[raw anchovies]] ({{Coins|{{GEP|raw_anchovies}}}}) are worth much, but they have very low requirements to fish and provide decent low level [[Fishing]] experience. [[Draynor Village]] is the most viable fishing spot as it offers the closest bank. [[Small net]]s can be purchased from fishing shops or found from an item spawn south of [[Lumbridge]] near the [[Fishing tutor]].
+}}
+
+
+
+{| class="wikitable sortable"
+|+ Profitability of small net fishing, by level (per hour)
+|-
+! {{SCP|Fishing}} Level
+! % Anchovy
+! Trips
+! Total Fish
+! Fish Caught
+! {{plink|Coins}} Profit
+! Profit/Fish
+! {{SCP|Fishing}} Experience
+! {{SCP|Fishing}} Exp/Fish
+|-
+| 1 || 0% || 8 || 216 || {{plink|Raw shrimps}} x216<br/>{{plink|Raw anchovies}} x0 || {{Coins|{{GEP|Raw shrimps|216}}+{{GEP|Raw anchovies|0}}}} || {{Coins|{{GEP|Raw shrimps|1.0000}}+{{GEP|Raw anchovies|0.0000}}}} || 2,160 || 10
+|-
+| 10 || 0% || 11 || 297 || {{plink|Raw shrimps}} x297<br/>{{plink|Raw anchovies}} x0 || {{Coins|{{GEP|Raw shrimps|297}}+{{GEP|Raw anchovies|0}}}} || {{Coins|{{GEP|Raw shrimps|1.0000}}+{{GEP|Raw anchovies|0.0000}}}} || 2,970 || 10
+|-
+| 15 || 38% || 17 || 459 || {{plink|Raw shrimps}} x287<br/>{{plink|Raw anchovies}} x172 || {{Coins|{{GEP|Raw shrimps|287}}+{{GEP|Raw anchovies|172}}}} || {{Coins|{{GEP|Raw shrimps|0.5394}}+{{GEP|Raw anchovies|0.4603}}}} || 9,750 || 21.25
+|-
+| 20 || 38% || 18 || 486 || {{plink|Raw shrimps}} x301<br/>{{plink|Raw anchovies}} x185 || {{Coins|{{GEP|Raw shrimps|301}}+{{GEP|Raw anchovies|185}}}} || {{Coins|{{GEP|Raw shrimps|0.5394}}+{{GEP|Raw anchovies|0.4603}}}} || 10,410 || 21.41
+|-
+| 30 || 39% || 22 || 594 || {{plink|Raw shrimps}} x361<br/>{{plink|Raw anchovies}} x233 || {{Coins|{{GEP|Raw shrimps|361}}+{{GEP|Raw anchovies|233}}}} || {{Coins|{{GEP|Raw shrimps|0.5273}}+{{GEP|Raw anchovies|0.4727}}}} || 12,930 || 21.77
+|-
+| 40 || 40% || 25 || 675 || {{plink|Raw shrimps}} x403<br/>{{plink|Raw anchovies}} x272 || {{Coins|{{GEP|Raw shrimps|403}}+{{GEP|Raw anchovies|272}}}} || {{Coins|{{GEP|Raw shrimps|0.5217}}+{{GEP|Raw anchovies|0.4783}}}} || 14,910 || 22.07
+|-
+| 50 || 42% || 28 || 756 || {{plink|Raw shrimps}} x440<br/>{{plink|Raw anchovies}} x316 || {{Coins|{{GEP|Raw shrimps|440}}+{{GEP|Raw anchovies|316}}}} || {{Coins|{{GEP|Raw shrimps|0.5064}}+{{GEP|Raw anchovies|0.4936}}}} || 17,040 || 22.56
+|-
+| 60 || 44% || 30 || 810 || {{plink|Raw shrimps}} x457<br/>{{plink|Raw anchovies}} x383 || {{Coins|{{GEP|Raw shrimps|457}}+{{GEP|Raw anchovies|353}}}} || {{Coins|{{GEP|Raw shrimps|0.4903}}+{{GEP|Raw anchovies|0.5097}}}} || 18,690 || 23.06
+|-
+| 70 || 45% || 32|| 864 || {{plink|Raw shrimps}} x476<br/>{{plink|Raw anchovies}} x388 || {{Coins|{{GEP|Raw shrimps|476}}+{{GEP|Raw anchovies|388}}}} || {{Coins|{{GEP|Raw shrimps|0.4790}}+{{GEP|Raw anchovies|0.5210}}}} || 20,280 || 23.46
+|-
+| 80 || 47% || 34 || 918 || {{plink|Raw shrimps}} x490<br/>{{plink|Raw anchovies}} x428 || {{Coins|{{GEP|Raw shrimps|490}}+{{GEP|Raw anchovies|428}}}} || {{Coins|{{GEP|Raw shrimps|0.4605}}+{{GEP|Raw anchovies|0.5395}}}} || 22,020 || 24.00
+|-
+| 90 || 48% || 36 || 972 || {{plink|Raw shrimps}} x503<br/>{{plink|Raw anchovies}} x469 || {{Coins|{{GEP|Raw shrimps|503}}+{{GEP|Raw anchovies|469}}}} || {{Coins|{{GEP|Raw shrimps|0.4446}}+{{GEP|Raw anchovies|0.5554}}}} || 23,790 || 24.49
+|-
+| 99 || 50% || 37 || 999 || {{plink|Raw shrimps}} x496<br/>{{plink|Raw anchovies}} x503 || {{Coins|{{GEP|Raw shrimps|496}}+{{GEP|Raw anchovies|503}}}} || {{Coins|{{GEP|Raw shrimps|0.4260}}+{{GEP|Raw anchovies|0.5740}}}} || 25,080 || 25.12
+|}
+
+This table assumes fishing until an inventory of 27 fish is filled and it takes ~15 seconds per banking cycle of travel.  If there is a large discrepancy between the prices of  [[raw shrimps]] ({{Coins|{{GEP|raw_shrimps}}}}) versus [[raw anchovies]] ({{Coins|{{GEP|raw_anchovies}}}}), you may find it more profitable to simply drop the cheaper fish.
+
+===Cooking===
+The [[raw shrimps]] and [[raw anchovies]] can be cooked; however, this cuts deeply into your profits and is not recommended if your aim is simply to accumulate {{plink|coins}}.  [[Grand exchange]] prices between the cooked and uncooked versions are often unfavourable.  Also, there is a chance to burn the fish and make it worthless if your cooking level is not sufficiently high.
+
+{| class="wikitable sortable"
+|+ Cooking Profitability
+|-
+! Fish
+! Minimum {{SCP|Cooking}} Level
+! {{SCP|Cooking}} Level to never burn
+! {{SCP|Cooking}} Experience
+! Uncooked Price
+! Cooked Price
+! Profit/Loss
+! GP/EXP
+|-
+| {{plink|Shrimps}} || 1 || 34 || 30 || {{Coins|{{GEP|raw_shrimps}}}} || {{Coins|{{GEP|shrimps}}}} || {{Coins|{{GEP|shrimps}}-{{GEP|raw_shrimps}}}} || {{Coins|({{GEP|shrimps}}-{{GEP|raw_shrimps}})/30}}
+|-
+| {{plink|Anchovies}} || 1 || 34 || 30 || {{Coins|{{GEP|raw_anchovies}}}} || {{Coins|{{GEP|anchovies}}}} || {{Coins|{{GEP|anchovies}}-{{GEP|raw_anchovies}}}} || {{Coins|({{GEP|anchovies}}-{{GEP|raw_anchovies}})/30}}
+|}
+
+{{Money making}}
+[[Category:MMG/F2P]]

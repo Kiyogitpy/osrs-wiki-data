@@ -1,0 +1,46 @@
+{{External|rs=Torch (player-owned house)}}
+{{Infobox Construction
+|name = Torches
+|image = [[File:Torches (Construction) built.png|50px]]
+|icon = [[File:Torches (Construction) icon.png]]
+|furniturename = Torch
+|release = [[31 May]] [[2006]]
+|update = PLAYER-OWNED HOUSES!
+|level = 84
+|experience = 244
+|room = [[Dungeon (Construction)|Dungeon]], [[Oubliette]], [[Treasure Room]]
+|hotspot = [[Lighting space]]
+|flatpack = No
+|examine = Even a dungeon needs light!
+|id = 13341
+|itemid = 8129
+}}
+A '''torch''' can be built in the [[Lighting space]] of the [[Dungeon (Construction)|Dungeon]], [[Oubliette]], and [[Treasure Room]] in a [[player-owned house]]. It requires 84 [[Construction]] to build and gives 244 [[experience]] when built. The player must have a [[hammer]] and a [[saw]] in their inventory to build it.
+
+Their only significance is for decorative purpose.
+
+==Creation==
+{{Recipe
+|skill1 = Construction
+|skill1lvl = 84
+|skill1boostable = Yes
+|skill1exp = 244
+|members = Yes
+|ticks = 5
+|tools = Saw, Hammer
+|mat1 = Oak plank
+|mat1quantity = 4
+|mat2 = Lit torch
+|mat2quantity = 4
+|mat2cost = {{GEP|Unlit torch}}
+|mat2costnote = Value calculated based on price of 4 unlit torches, instead of untradeable lit torches
+|output1 = Torches (Construction)
+|output1pic = Torches (Construction) icon
+|output1txt = Torches
+|output1cost = 4*({{GEP|Oak plank}}+{{GEP|Unlit torch}})-{{GEP|Tinderbox}}
+|output1costnote = Value calculated based on GE price of 4 unlit torches, 4 Oak planks, and a tinderbox to light the torches
+}}
+
+{{Oubliette}}
+{{Dungeon (Construction)}}
+{{Treasure room}}

@@ -1,0 +1,34 @@
+{{Infobox NPC
+|name = Grinka Krast
+|image = [[File:Grinka Krast.png|x300px]]
+|release = [[4 June]] [[2020]]
+|update = Darkmeyer
+|members = Yes
+|race = [[Vampyre]]
+|location = East [[Darkmeyer]]
+|shop = [[Darkmeyer Lantern Shop]]
+|gender = Male
+|options = Talk-to, Trade
+|examine = A juvenile vampyre. Looks to be selling something.
+|map = {{Map|name=Grinka Krast|3645,3359|mtype=pin}}
+|id = 9720
+|leagueRegion = Morytania
+}}
+[[File:Grinka Krast chathead.png|left]]
+'''Grinka Krast''' is a vampyre found in the eastern area of [[Darkmeyer]]. He runs the [[Darkmeyer Lantern Shop]] which sells a variety of lighting equipment.
+
+==Dialogue==
+{{Hastranscript|npc}}
+
+==Stock==
+{{StoreTableHead|sellmultiplier=1200|buymultiplier=400|delta=30|bucket=No}}
+{{StoreLine|name=Tinderbox|stock=5|restock=50}}
+{{StoreLine|name=Candle|stock=20|restock=80}}
+{{StoreLine|name=Unlit torch|stock=10|restock=100}}
+{{StoreLine|name=Empty oil lamp|stock=5|restock=100}}
+{{StoreLine|name=Empty oil lantern|stock=5|restock=100}}
+{{StoreLine|name=Bullseye lantern (empty)|stock=5|restock=100}}
+{{StoreTableBottom}}
+
+{{Darkmeyer}}
+{{Vampyres}}

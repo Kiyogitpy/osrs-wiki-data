@@ -1,0 +1,66 @@
+{{External|rs|rsc}}
+{{Infobox Item
+|name = Unfermented wine
+|image = [[File:Unfermented wine.png]]
+|release = [[29 March]] [[2004]]
+|update = RS2 Launched!
+|members = No
+|quest = No
+|tradeable = No
+|equipable = No
+|stackable = No
+|noteable = No
+|options = Drop
+|examine = This wine needs to ferment before it can be drunk.
+|value = 10
+|weight = 1.500
+|id = 1995
+}}
+[[File:Unfermented wine detail.png|left|130px]]
+An '''Unfermented wine''' is created when a player with a [[Cooking]] level of 35 or more uses [[grapes]] with a [[jug of water]]. After 12 seconds, this item will automatically turn to either a [[jug of wine]], granting 200 Cooking experience, or a [[jug of bad wine]], granting none. With 14 wines possible per inventory, each inventory grants you 2800 experience once fermented. The player will also stop making bad wine at level 68 Cooking.
+[[File:Making jug of wine.gif|thumb|left|160px|A player creating a jug of Unfermented wine.]]
+Wine ferments on a single 12 second timer that resets each time the player makes a new jug of unfermented wine, whether banked or in their inventory. This means that any stack of wine in their bank will ferment all at once. Due to that, players can obtain massive amounts of experience in one tick.
+
+==Creation==
+{{Recipe
+|skill1 = Cooking
+|skill1lvl = 35
+|skill1boostable = Yes
+|skill1exp = 0
+|members = No
+|ticks = 3
+|ticksnote = Make-X is 3, then 2 ticks.
+|mat1 = Grapes
+|mat2 = Jug of water
+|output1 = Unfermented wine
+|output1cost = No
+}}
+
+==Products==
+{{Uses material list|Unfermented wine}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 10 January 2024
+|update = Children of the Sun
+|change = You can now only craft up to 60,000 Unfermented wine and [[Zamorak's unfermented wine]]. Once you've reached this limit, you won't be able to craft any more.
+}}
+{{Subject changes
+|date = 22 January 2007
+|update = The Lair of Tarn Razorlor
+|change = The item was made untradeable.
+}}
+{{Subject changes
+|date = 29 March 2004
+|update = RS2 Launched!
+|change = The item became permanently available with the launch of ''RuneScape 2''.
+}}
+{{Subject changes
+|date = 1 December 2003
+|update = RuneScape 2 Beta is Here!
+|change = The item was added to the ''RuneScape 2'' Beta.
+}}
+{{Subject changes footer}}
+
+{{Jugs}}

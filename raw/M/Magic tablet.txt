@@ -1,0 +1,570 @@
+{{External|rs}}
+[[File:Teleport Tablet.gif|frame|A player using a magic tablet.]]
+'''Magic tablets''' are stackable, single-use magic [[spells]] that are cached in [[soft clay]] for future use. Using a magic tablet activates the spell and consumes the tablet. While making a magic tablet for a spell requires the same [[Magic]] level (and active spellbook) as casting the spell outright, ''using'' one has no level requirements.
+
+==Making magic tablets==
+[[File:Making magic tablets.gif|right|frame|A player creates tablets with a [[marble lectern]].]]
+Magic tablets are created at a [[lectern]] suitable for the desired spell by combining soft clay with the same quantity of [[runes]] as for casting the spell. Just as with normal casting, [[elemental staves]] and charged tomes of [[Tome of fire|fire]], [[Tome of water|water]], and [[Tome of earth|earth]] can be used as stand-ins for the required runes. Interacting with a lectern presents a list of the magic tablets that can be constructed at that lectern, with different lecterns supporting the creation of different (and more) tablets. Selecting a magic tablet from this list creates the tablet, taking 4 ticks (2.4s) to complete.
+
+==Experience==
+[[Magic]] [[experience]] is granted during the creation of the tablets equal to the experience granted by the normal casting of the spell. No magic experience is gained by activating the magic tablet.
+
+==Usage information==
+[[File:Magic tablet creation interface.png|thumb|280px|The magic tablet creation interface.]]
+Magic tablets provide players with a method to gain the benefit of a spell before reaching the required Magic level to cast it. They are also useful in situations where inventory space is critical and/or where speed of activation is useful. Players on a different [[spellbook]] ([[Lunar spells|Lunar magic]] or [[Ancient Magicks]]) may find it useful to have access to a subset of spells from the [[Standard spells|standard spellbook]].
+
+===Standard magic tablets===
+These magic tablets are made using a [[lectern]] in a [[player-owned house]]. The table below lists all the possible magic tablets. The columns in the table represent the different type of [[lectern]] that is required to make a magic tablet. The [[marble lectern]] has the ability to create all tablets in one lectern. (Note that, unlike the other lecterns, you may create standard spellbook tablets without being on the standard spellbook.)
+
+The tablets that can be made on each lectern are as follows:
+
+{| class="wikitable sortable align-left-3 align-right-12 align-right-13 align-right-14 align-right-15" style="text-align:center;"
+! rowspan="2" |Level
+! rowspan="2" colspan="2" | Tablet
+! rowspan="2" |[[Oak lectern|Oak]]
+! colspan="3" |Eagle
+! colspan="3" |Demon
+! rowspan="2" |[[Marble lectern|Marble]]
+! rowspan="2" |Materials
+! rowspan="2" |Cost<ref group="n" name="staff">Assumes the appropriate rune-providing staff is used.</ref>
+! rowspan="2" |[[Grand Exchange|GE]] Price
+! rowspan="2" |Profit<ref group="n" name="staff" />
+! rowspan="2" |{{SCP|Magic}} XP
+|-
+![[Eagle lectern|Oak]]!! [[Teak eagle lectern|Teak]]!![[Mahogany eagle lectern|Mahogany]]
+![[Demon lectern|Oak]]!![[Teak demon lectern|Teak]]!![[Mahogany demon lectern|Mahogany]]
+|-
+|{{SCP|Magic|25}}
+|{{plinkt|Varrock teleport (tablet)|txt=Varrock teleport}}
+|{{Yes}} || {{Yes}} || {{Yes}} || {{Yes}} || {{Yes}} || {{Yes}} || {{Yes}} || {{Yes}}
+|{{RuneReq|Air=3|Fire=1|Law=1}}{{Nowrap|<sup>1</sup>{{plinkp|Soft clay}}}}
+|{{Coins|{{GEP|Law rune}} + {{GEP|Soft clay}}}}
+|{{Coins|{{GEP|Varrock teleport (tablet)}}}}
+|{{Coins|{{GEP|Varrock teleport (tablet)}} - ({{GEP|Law rune}} + {{GEP|Soft clay}})}}
+|35
+|-
+|{{SCP|Magic|31}}
+|{{plinkt|Lumbridge teleport (tablet)|txt=Lumbridge teleport}}
+|{{No}} || {{Yes}} || {{Yes}} || {{Yes}} || {{No}} || {{No}} || {{No}} || {{Yes}}
+|{{RuneReq|Air=3|Earth=1|Law=1}}{{Nowrap|<sup>1</sup>{{plinkp|Soft clay}}}}
+|{{Coins|{{GEP|Law rune}} + {{GEP|Soft clay}}}}
+|{{Coins|{{GEP|Lumbridge teleport (tablet)}}}}
+|{{Coins|{{GEP|Lumbridge teleport (tablet)}} - ({{GEP|Law rune}} + {{GEP|Soft clay}})}}
+|41
+|-
+|{{SCP|Magic|37}}
+|{{plinkt|Falador teleport (tablet)|txt=Falador teleport}}
+|{{No}} || {{Yes}} || {{Yes}} || {{Yes}} || {{No}} || {{No}} || {{No}} || {{Yes}}
+|{{RuneReq|Air=3|Water=1|Law=1}}{{Nowrap|<sup>1</sup>{{plinkp|Soft clay}}}}
+|{{Coins|{{GEP|Law rune}} + {{GEP|Soft clay}}}}
+|{{Coins|{{GEP|Falador teleport (tablet)}}}}
+|{{Coins|{{GEP|Falador teleport (tablet)}} - ({{GEP|Law rune}} + {{GEP|Soft clay}})}}
+|48
+|-
+|{{SCP|Magic|45}}
+|{{plinkt|Camelot teleport (tablet)|txt=Camelot teleport}}
+|{{No}} || {{No}} || {{Yes}} || {{Yes}} || {{No}} || {{No}} || {{No}} || {{Yes}}
+|{{RuneReq|Air=5|Law=1}}{{Nowrap|<sup>1</sup>{{plinkp|Soft clay}}}}
+|{{Coins|{{GEP|Law rune}} + {{GEP|Soft clay}}}}
+|{{Coins|{{GEP|Camelot teleport (tablet)}}}}
+|{{Coins|{{GEP|Camelot teleport (tablet)}} - ({{GEP|Law rune}} + {{GEP|Soft clay}})}}
+|55.5
+|-
+|{{SCP|Magic|48}}
+|{{plinkt|Kourend castle teleport (tablet)|txt=Kourend castle teleport}}
+|{{No}} || {{No}} || {{Yes}} || {{Yes}} || {{No}} || {{No}} || {{No}} || {{Yes}}
+|{{RuneReq|Fire=1|Water=1|Law=2}}{{Nowrap|<sup>1</sup>{{plinkp|Soft clay}}}}
+|{{Coins|{{GEP|Law rune|2}} + {{GEP|Soft clay}}}}
+|{{Coins|{{GEP|Kourend castle teleport (tablet)}}}}
+|{{Coins|{{GEP|Kourend castle teleport (tablet)}} - ({{GEP|Law rune|2}} + {{GEP|Soft clay}})}}
+|58
+|-
+|{{SCP|Magic|51}}
+|{{plinkt|Ardougne teleport (tablet)|txt=Ardougne teleport}}
+|{{No}} || {{No}} || {{Yes}} || {{Yes}} || {{No}} || {{No}} || {{No}} || {{Yes}}
+|{{RuneReq|Water=2|Law=2}}{{Nowrap|<sup>1</sup>{{plinkp|Soft clay}}}}
+|{{Coins|{{GEP|Law rune|2}} + {{GEP|Soft clay}}}}
+|{{Coins|{{GEP|Ardougne teleport (tablet)}}}}
+|{{Coins|{{GEP|Ardougne teleport (tablet)}} - ({{GEP|Law rune|2}} + {{GEP|Soft clay}})}}
+|61
+|-
+|{{SCP|Magic|54}}
+|{{plinkt|Civitas illa fortis teleport (tablet)|txt=Civitas illa fortis teleport}}
+|{{No}} || {{No}} || {{No}} || {{Yes}} || {{No}} || {{No}} || {{No}} || {{Yes}}
+|{{RuneReq|Fire=1|Earth=1|Law=2}}{{Nowrap|<sup>1</sup>{{plinkp|Soft clay}}}}
+|{{Coins|{{GEP|Law rune|2}} + {{GEP|Soft clay}}}}
+|{{Coins|{{GEP|Civitas illa fortis teleport}}}}
+|{{Coins|{{GEP|Civitas illa fortis teleport}} - ({{GEP|Law rune|2}} + {{GEP|Soft clay}})}}
+|64
+|-
+|{{SCP|Magic|58}}
+|{{plinkt|Watchtower teleport (tablet)|txt=Watchtower teleport}}
+|{{No}} || {{No}} || {{No}} || {{Yes}} || {{No}} || {{No}} || {{No}} || {{Yes}}
+|{{RuneReq|Earth=2|Law=2}}{{Nowrap|<sup>1</sup>{{plinkp|Soft clay}}}}
+|{{Coins|{{GEP|Law rune|2}} + {{GEP|Soft clay}}}}
+|{{Coins|{{GEP|Watchtower teleport (tablet)}}}}
+|{{Coins|{{GEP|Watchtower teleport (tablet)}} - ({{GEP|Law rune|2}} + {{GEP|Soft clay}})}}
+|68
+|-
+|{{SCP|Magic|40}}
+|{{plinkt|Teleport to house (tablet)|txt=Teleport to house}}
+|{{No}} || {{No}} || {{No}} || {{Yes}} || {{No}} || {{No}} || {{No}} || {{Yes}}
+|{{RuneReq|Air=1|Earth=1|Law=1}}{{Nowrap|<sup>1</sup>{{plinkp|Soft clay}}}}
+|{{Coins|{{GEP|Law rune}} + {{GEP|Soft clay}}}}
+|{{Coins|{{GEP|Teleport to house (tablet)}}}}
+|{{Coins|{{GEP|Teleport to house (tablet)}} - ({{GEP|Law rune}} + {{GEP|Soft clay}})}}
+|30
+|-
+|{{SCP|Magic|56}}
+|{{plinkt|Summon boat (tablet)|txt=Summon boat}}
+|{{No}} || {{No}} || {{No}} || {{Yes}} || {{No}} || {{No}} || {{No}} || {{Yes}}
+|{{RuneReq|Law=2|Earth=1|Water=1}}{{Nowrap|<sup>1</sup>{{plinkp|Soft clay}}}}
+|{{Coins|{{GEP|Law rune|2}} + {{GEP|Soft clay}}}}
+|{{Coins|{{GEP|Summon boat}}}}
+|{{Coins|{{GEP|Summon boat}} - ({{GEP|Law rune|2}} + {{GEP|Soft clay}})}}
+|66
+|-
+|{{SCP|Magic|67}}
+|{{plinkt|Teleport to boat (tablet)|txt=Teleport to boat}}
+|{{No}} || {{No}} || {{No}} || {{Yes}} || {{No}} || {{No}} || {{No}} || {{Yes}}
+|{{RuneReq|Law=2|Earth=2|Water=2}}{{Nowrap|<sup>1</sup>{{plinkp|Soft clay}}}}
+|{{Coins|{{GEP|Law rune|2}} + {{GEP|Soft clay}}}}
+|{{Coins|{{GEP|Teleport to boat}}}}
+|{{Coins|{{GEP|Teleport to boat}} - ({{GEP|Law rune|2}} + {{GEP|Soft clay}})}}
+|77
+|-
+|{{SCP|Magic|7}}
+|{{plinkt|Enchant sapphire or opal}}
+|{{Yes}} || {{Yes}} || {{Yes}} || {{Yes}} || {{Yes}} || {{Yes}} || {{Yes}} || {{Yes}}
+|{{RuneReq|Water=1|Cosmic=1}}{{Nowrap|<sup>1</sup>{{plinkp|Soft clay}}}}
+|{{Coins|{{GEP|Cosmic rune}} + {{GEP|Soft clay}}}}
+|{{Coins|{{GEP|Enchant sapphire or opal}}}}
+|{{Coins|{{GEP|Enchant sapphire or opal}} - ({{GEP|Cosmic rune}} + {{GEP|Soft clay}})}}
+|17.5
+|-
+|{{SCP|Magic|27}}
+|{{plinkt|Enchant emerald or jade}}
+|{{No}} || {{No}} || {{No}} || {{No}} || {{Yes}} || {{Yes}} || {{Yes}} || {{Yes}}
+|{{RuneReq|Air=3|Cosmic=1}}{{Nowrap|<sup>1</sup>{{plinkp|Soft clay}}}}
+|{{Coins|{{GEP|Cosmic rune}} + {{GEP|Soft clay}}}}
+|{{Coins|{{GEP|Enchant emerald or jade}}}}
+|{{Coins|{{GEP|Enchant emerald or jade}} - ({{GEP|Cosmic rune}} + {{GEP|Soft clay}})}}
+|27.8
+|-
+|{{SCP|Magic|49}}
+|{{plinkt|Enchant ruby or topaz}}
+|{{No}} || {{No}} || {{No}} || {{No}} || {{No}} || {{Yes}} || {{Yes}} || {{Yes}}
+|{{RuneReq|Fire=5|Cosmic=1}}{{Nowrap|<sup>1</sup>{{plinkp|Soft clay}}}}
+|{{Coins|{{GEP|Cosmic rune}} + {{GEP|Soft clay}}}}
+|{{Coins|{{GEP|Enchant ruby or topaz}}}}
+|{{Coins|{{GEP|Enchant ruby or topaz}} - ({{GEP|Cosmic rune}} + {{GEP|Soft clay}})}}
+|44.5
+
+|-
+|{{SCP|Magic|57}}
+|{{plinkt|Enchant diamond}}
+|{{No}} || {{No}} || {{No}} || {{No}} || {{No}} || {{Yes}} || {{Yes}} || {{Yes}}
+|{{RuneReq|Earth=10|Cosmic=1}}{{Nowrap|<sup>1</sup>{{plinkp|Soft clay}}}}
+|{{Coins|{{GEP|Cosmic rune}} + {{GEP|Soft clay}}}}
+|{{Coins|{{GEP|Enchant diamond}}}}
+|{{Coins|{{GEP|Enchant diamond}} - ({{GEP|Cosmic rune}} + {{GEP|Soft clay}})}}
+|50.3
+|-
+|{{SCP|Magic|68}}
+|{{plinkt|Enchant dragonstone}}
+|{{No}} || {{No}} || {{No}} || {{No}} || {{No}} || {{No}} || {{Yes}} || {{Yes}}
+|{{RuneReq|Earth=15|Water=15|Cosmic=1}}{{Nowrap|<sup>1</sup>{{plinkp|Soft clay}}}}
+|{{Coins|{{GEP|Cosmic rune}} + {{GEP|Soft clay}}}}
+|{{Coins|{{GEP|Enchant dragonstone}}}}
+|{{Coins|{{GEP|Enchant dragonstone}} - ({{GEP|Cosmic rune}} + {{GEP|Soft clay}})}}
+|58.5
+|-
+|{{SCP|Magic|87}}
+|{{plinkt|Enchant onyx}}
+|{{No}} || {{No}} || {{No}} || {{No}} || {{No}} || {{No}} || {{Yes}} || {{Yes}}
+|{{RuneReq|Earth=20|Fire=20|Cosmic=1}}{{Nowrap|<sup>1</sup>{{plinkp|Soft clay}}}}
+|{{Coins|{{GEP|Cosmic rune}} + {{GEP|Soft clay}}}}
+|{{Coins|{{GEP|Enchant onyx}}}}
+|{{Coins|{{GEP|Enchant onyx}} - ({{GEP|Cosmic rune}} + {{GEP|Soft clay}})}}
+|73
+|-
+|{{SCP|Magic|15}}
+|{{plinkt|Bones to bananas (tablet)|txt=Bones to bananas}}
+|{{No}} || {{No}} || {{No}} || {{No}} || {{Yes}} || {{Yes}} || {{Yes}} || {{Yes}}
+|{{RuneReq|Earth=2|Water=2|Nature=1}}{{Nowrap|<sup>1</sup>{{plinkp|Soft clay}}}}
+|{{Coins|{{GEP|Nature rune}} + {{GEP|Soft clay}}}}
+|{{Coins|{{GEP|Bones to bananas (tablet)}}}}
+|{{Coins|{{GEP|Bones to bananas (tablet)}} - ({{GEP|Nature rune}} + {{GEP|Soft clay}})}}
+|25
+|-
+|{{SCP|Magic|60}}
+|{{plinkt|Bones to peaches (tablet)|txt=Bones to peaches}}
+|{{No}} || {{No}} || {{No}} || {{No}} || {{No}} || {{No}} || {{Yes}} || {{Yes}}
+|{{RuneReq|Earth=4|Water=4|Nature=2}}{{Nowrap|<sup>1</sup>{{plinkp|Soft clay}}}}
+|{{Coins|{{GEP|Nature rune|2}} + {{GEP|Soft clay}}}}
+|{{Coins|{{GEP|Bones to peaches (tablet)}}}}
+|{{Coins|{{GEP|Bones to peaches (tablet)}} - ({{GEP|Nature rune|2}} + {{GEP|Soft clay}})}}
+|35.5
+|}
+<references group="n" />
+
+===Redirected magic tablets===
+[[Teleport to house (tablet)|Teleport to house]] tablets can be redirected using [[Scroll of redirection|scrolls of redirection]] to one of the [[POH portal|player-owned house portals]] or to [[Trollheim]], provided the player has a sufficient [[Construction]] level. This makes the tablet '''untradeable'''. This process can be reverted at any time. However, [[Scroll of redirection|scrolls of redirection]] are not returned to the player when the process is reverted.
+
+Based on the expected value of spending [[Nightmare Zone]] reward points on [[herb box]]es, redirected teleport to house tablets have a value of {{NoCoins|{{GEP|Teleport to house (tablet)}} + (775 * (10 * ({{GEP|Grimy guam leaf|32/128}} + {{GEP|Grimy marrentill|24/128}} + {{GEP|Grimy tarromin|18/128}} + {{GEP|Grimy harralander|14/128}} + {{GEP|Grimy ranarr weed|11/128}} + {{GEP|Grimy irit leaf|8/128}} + {{GEP|Grimy avantoe|6/128}} + {{GEP|Grimy kwuarm|5/128}} + {{GEP|Grimy cadantine|4/128}} + {{GEP|Grimy lantadyme|3/128}} + {{GEP|Grimy dwarf weed|3/128}}) / 9500)) round 0|c}}.
+
+{| class="wikitable sortable align-center-1 align-center-2 align-right-4 align-right-5 align-right-6 align-right-7"
+!Level
+! colspan="2" |Tablet
+!{{SCP|Magic}} XP
+|-
+|{{SCP|Construction|1}}
+|{{plinkt|Rimmington teleport}}
+|0
+|-
+|{{SCP|Construction|10}}
+|{{plinkt|Taverley teleport}}
+|0
+|-
+|{{SCP|Construction|20}}
+|{{plinkt|Pollnivneach teleport}}
+|0
+|-
+|{{SCP|Construction|25}}
+|{{plinkt|Hosidius teleport}}
+|0
+|-
+|{{SCP|Construction|30}}
+|{{plinkt|Rellekka teleport}}
+|0
+|-
+|{{SCP|Construction|35}}
+|{{plinkt|Aldarin teleport}}
+|0
+|-
+|{{SCP|Construction|40}}
+|{{plinkt|Brimhaven teleport}}
+|0
+|-
+|{{SCP|Construction|50}}
+|{{plinkt|Yanille teleport}}
+|0
+|-
+|{{SCP|Construction|70}}
+|{{plinkt|Prifddinas teleport}}
+|0
+|-
+|{{SCP|Construction|1}}
+|{{plinkt|Trollheim teleport (tablet)|txt=Trollheim teleport}}
+|0
+|}
+
+===Arceuus teleport tablets===
+These teleport tablets are made at a [[Lectern (Arceuus)|lectern]] located in the [[Ouditor]]'s house in [[Arceuus]]. Making these tablets require the respective runes and Magic levels to create while being on the [[Arceuus spellbook]]. In addition, a [[dark essence block]] is required to substitute soft clay, which requires 38 [[Mining]] to obtain.
+
+{| class="wikitable sortable align-center-1 align-center-2 align-right-4 align-right-5 align-right-6 align-right-7"
+!Level
+! colspan="2" |Tablet
+!Materials
+!Cost<ref group="n" name="staff">Assumes the appropriate rune-providing staff is used.</ref>
+![[Grand Exchange|GE]] Price 
+!Profit<ref group="n" name="staff" />
+! {{SCP|Magic}} XP
+|-
+|{{SCP|Magic|6}}
+|{{plinkt|Arceuus library teleport (tablet)|txt=Arceuus library teleport}}
+|{{RuneReq|Earth=2|Law=1}}{{Nowrap|<sup>1</sup>{{plinkp|Dark essence block}}}}
+|{{Coins|{{GEP|Law rune}}}}
+|{{Coins|{{GEP|Arceuus library teleport (tablet)}}}}
+|{{Coins|{{GEP|Arceuus library teleport (tablet)}} - {{GEP|Law rune}}}}
+|9.5
+|-
+|{{SCP|Magic|17}}
+|{{plinkt|Draynor manor teleport (tablet)|txt=Draynor manor teleport}}
+|{{RuneReq|Earth=1|Water=1|Law=1}}{{Nowrap|<sup>1</sup>{{plinkp|Dark essence block}}}}
+|{{Coins|{{GEP|Law rune}}}}
+|{{Coins|{{GEP|Draynor manor teleport (tablet)}}}}
+|{{Coins|{{GEP|Draynor manor teleport (tablet)}} - {{GEP|Law rune}}}}
+|16
+|-
+|{{SCP|Magic|23}}
+|{{plinkt|Battlefront teleport (tablet)|txt=Battlefront teleport}}
+|{{RuneReq|Earth=1|Fire=1|Law=1}}{{Nowrap|<sup>1</sup>{{plinkp|Dark essence block}}}}
+|{{Coins|{{GEP|Law rune}}}}
+|{{Coins|{{GEP|Battlefront teleport (tablet)}}}}
+|{{Coins|{{GEP|Battlefront teleport (tablet)}} - {{GEP|Law rune}}}}
+|19
+|-
+|{{SCP|Magic|28}}
+|{{plinkt|Mind altar teleport (tablet)|txt=Mind altar teleport}}
+|{{RuneReq|Mind=2|Law=1}}{{Nowrap|<sup>1</sup>{{plinkp|Dark essence block}}}}
+|{{Coins|{{GEP|Mind rune|2}} + {{GEP|Law rune}}}}
+|{{Coins|{{GEP|Mind altar teleport (tablet)}}}}
+|{{Coins|{{GEP|Mind altar teleport (tablet)}} - ({{GEP|Mind rune|2}} + {{GEP|Law rune}})}}
+|22
+|-
+|{{SCP|Magic|40}}
+|{{plinkt|Salve graveyard teleport (tablet)|txt=Salve graveyard teleport}}
+|{{RuneReq|Soul=2|Law=1}}{{Nowrap|<sup>1</sup>{{plinkp|Dark essence block}}}}
+|{{Coins|{{GEP|Soul rune|2}} + {{GEP|Law rune}}}}
+|{{Coins|{{GEP|Salve graveyard teleport (tablet)}}}}
+|{{Coins|{{GEP|Salve graveyard teleport (tablet)}} - ({{GEP|Soul rune|2}} + {{GEP|Law rune}})}}
+|30
+|-
+|{{SCP|Magic|48}}
+|{{plinkt|Fenkenstrain's castle teleport (tablet)|txt=Fenkenstrain's castle teleport}}
+|{{RuneReq|Earth=1|Soul=1|Law=1}}{{Nowrap|<sup>1</sup>{{plinkp|Dark essence block}}}}
+|{{Coins|{{GEP|Soul rune}} + {{GEP|Law rune}}}}
+|{{Coins|{{GEP|Fenkenstrain's castle teleport (tablet)}}}}
+|{{Coins|{{GEP|Fenkenstrain's castle teleport (tablet)}} - ({{GEP|Soul rune}} + {{GEP|Law rune}})}}
+|50
+|-
+|{{SCP|Magic|61}}
+|{{plinkt|West ardougne teleport (tablet)|txt=West ardougne teleport}}
+|{{RuneReq|Soul=2|Law=2}}{{Nowrap|<sup>1</sup>{{plinkp|Dark essence block}}}}
+|{{Coins|{{GEP|Soul rune|2}} + {{GEP|Law rune|2}}}}
+|{{Coins|{{GEP|West ardougne teleport (tablet)}}}}
+|{{Coins|{{GEP|West ardougne teleport (tablet)}} - ({{GEP|Soul rune|2}} + {{GEP|Law rune|2}})}}
+|68
+|-
+|{{SCP|Magic|65}}
+|{{plinkt|Harmony island teleport (tablet)|txt=Harmony island teleport}}
+|{{RuneReq|Nature=1|Soul=1|Law=1}}{{Nowrap|<sup>1</sup>{{plinkp|Dark essence block}}}}
+|{{Coins|{{GEP|Nature rune}} + {{GEP|Soul rune}} + {{GEP|Law rune}}}}
+|{{Coins|{{GEP|Harmony island teleport (tablet)}}}}
+|{{Coins|{{GEP|Harmony island teleport (tablet)}} - ({{GEP|Nature rune}} + {{GEP|Soul rune}} + {{GEP|Law rune}})}}
+|74
+|-
+|{{SCP|Magic|71}}
+|{{plinkt|Cemetery teleport (tablet)|txt=Cemetery teleport}}
+|{{RuneReq|Blood=1|Soul=1|Law=1}}{{Nowrap|<sup>1</sup>{{plinkp|Dark essence block}}}}
+|{{Coins|{{GEP|Blood rune}} + {{GEP|Soul rune}} + {{GEP|Law rune}}}}
+|{{Coins|{{GEP|Cemetery teleport (tablet)}}}}
+|{{Coins|{{GEP|Cemetery teleport (tablet)}} - ({{GEP|Blood rune}} + {{GEP|Soul rune}} + {{GEP|Law rune}})}}
+|82
+|-
+|{{SCP|Magic|83}}
+|{{plinkt|Barrows teleport (tablet)|txt=Barrows teleport}}
+|{{RuneReq|Blood=1|Soul=2|Law=2}}{{Nowrap|<sup>1</sup>{{plinkp|Dark essence block}}}}
+|{{Coins|{{GEP|Blood rune}} + {{GEP|Soul rune|2}} + {{GEP|Law rune|2}}}}
+|{{Coins|{{GEP|Barrows teleport (tablet)}}}}
+|{{Coins|{{GEP|Barrows teleport (tablet)}} - ({{GEP|Blood rune}} + {{GEP|Soul rune|2}} + {{GEP|Law rune|2}})}}
+|90
+|-
+|{{SCP|Magic|90}}
+|{{plinkt|Ape atoll teleport (tablet)|txt=Ape atoll teleport}}
+|{{RuneReq|Blood=2|Soul=2|Law=2}}{{Nowrap|<sup>1</sup>{{plinkp|Dark essence block}}}}
+|{{Coins|{{GEP|Blood rune|2}} + {{GEP|Soul rune|2}} + {{GEP|Law rune|2}}}}
+|{{Coins|{{GEP|Ape atoll teleport (tablet)}}}}
+|{{Coins|{{GEP|Ape atoll teleport (tablet)}} - ({{GEP|Blood rune|2}} + {{GEP|Soul rune|2}} + {{GEP|Law rune|2}})}}
+|100
+|}
+<references group="n" />
+
+===Ancient Magicks tablets===
+These teleport tablets can be made at the [[Lectern (Ancient)|lectern]] by the altar inside the [[Ancient Pyramid]] and can also be bought from [[Justine's stuff for the Last Shopper Standing]] for 1 point per 2 tablets. Completion of [[Desert Treasure I]] is required in order to use them.  You must be on the Ancients spellbook in order to make the tablets.
+
+The following table shows the materials, costs, and profit made using the [[Pharaoh's sceptre]] teleport to craft them.
+
+{| class="wikitable sortable align-center-1 align-center-2 align-right-4 align-right-5 align-right-6 align-right-7"
+!Level
+! colspan="2" |Tablet
+!Materials
+! Cost<ref group="n" name="staff">Assumes the appropriate rune-providing staff is used.</ref>
+![[Grand Exchange|GE]] Price
+!Profit<ref group="n" name="staff" />
+!{{SCP|Magic}} XP
+|-
+|{{SCP|Magic|54}}
+|{{plinkt|Paddewwa teleport (tablet)|txt=Paddewwa teleport}}
+|{{RuneReq|Air=1|Fire=1|Law=2}}{{Nowrap|<sup>1</sup>{{plinkp|Soft clay}}}}
+|{{Coins|{{GEP|Law rune|2}} + {{GEP|Soft clay}} + 40 round 0}}
+|{{Coins|{{GEP|Paddewwa teleport (tablet)}}}}
+|{{Coins|{{GEP|Paddewwa teleport (tablet)}} - ({{GEP|Law rune|2}} + {{GEP|Soft clay}} + 40) round 0}}
+|64
+|-
+|{{SCP|Magic|60}}
+|{{plinkt|Senntisten teleport (tablet)|txt=Senntisten teleport}}
+|{{RuneReq|Soul=1|Law=2}}{{Nowrap|<sup>1</sup>{{plinkp|Soft clay}}}}
+|{{Coins|{{GEP|Soul rune}} + {{GEP|Law rune|2}} + {{GEP|Soft clay}} + 40 round 0}}
+|{{Coins|{{GEP|Senntisten teleport (tablet)}}}}
+|{{Coins|{{GEP|Senntisten teleport (tablet)}} - ({{GEP|Soul rune}} + {{GEP|Law rune|2}} + {{GEP|Soft clay}} + 40) round 0}}
+|70
+|-
+|{{SCP|Magic|66}}
+|{{plinkt|Kharyrll teleport (tablet)|txt=Kharyrll teleport}}
+|{{RuneReq|Blood=1|Law=2}}{{Nowrap|<sup>1</sup>{{plinkp|Soft clay}}}}
+|{{Coins|{{GEP|Blood rune}} + {{GEP|Law rune|2}} + {{GEP|Soft clay}} + 40 round 0}}
+|{{Coins|{{GEP|Kharyrll teleport (tablet)}}}}
+|{{Coins|{{GEP|Kharyrll teleport (tablet)}} - ({{GEP|Blood rune}} + {{GEP|Law rune|2}} + {{GEP|Soft clay}} + 40) round 0}}
+|76
+|-
+|{{SCP|Magic|72}}
+|{{plinkt|Lassar teleport (tablet)|txt=Lassar teleport}}
+|{{RuneReq|Water=4|Law=2}}{{Nowrap|<sup>1</sup>{{plinkp|Soft clay}}}}
+|{{Coins|{{GEP|Law rune|2}} + {{GEP|Soft clay}} + 40 round 0}}
+|{{Coins|{{GEP|Lassar teleport (tablet)}}}}
+|{{Coins|{{GEP|Lassar teleport (tablet)}} - ({{GEP|Law rune|2}} + {{GEP|Soft clay}} + 40) round 0}}
+|82
+|-
+|{{SCP|Magic|78}}
+|{{plinkt|Dareeyak teleport (tablet)|txt=Dareeyak teleport}}
+|{{RuneReq|Air=2|Fire=3|Law=2}}{{Nowrap|<sup>1</sup>{{plinkp|Soft clay}}}}
+|{{Coins|{{GEP|Law rune|2}} + {{GEP|Soft clay}} + 40 round 0}}
+|{{Coins|{{GEP|Dareeyak teleport (tablet)}}}}
+|{{Coins|{{GEP|Dareeyak teleport (tablet)}} - ({{GEP|Law rune|2}} + {{GEP|Soft clay}} + 40) round 0}}
+|88
+|-
+|{{SCP|Magic|84}}
+|{{plinkt|Carrallanger teleport (tablet)|txt=Carrallanger teleport}}
+|{{RuneReq|Soul=2|Law=2}}{{Nowrap|<sup>1</sup>{{plinkp|Soft clay}}}}
+|{{Coins|{{GEP|Soul rune|2}} + {{GEP|Law rune|2}} + {{GEP|Soft clay}} + 40 round 0}}
+|{{Coins|{{GEP|Carrallanger teleport (tablet)}}}}
+|{{Coins|{{GEP|Carrallanger teleport (tablet)}} - ({{GEP|Soul rune|2}} + {{GEP|Law rune|2}} + {{GEP|Soft clay}} + 40) round 0}}
+|94
+|-
+|{{SCP|Magic|90}}
+|{{plinkt|Annakarl teleport (tablet)|txt=Annakarl teleport}}
+|{{RuneReq|Blood=2|Law=2}}{{Nowrap|<sup>1</sup>{{plinkp|Soft clay}}}}
+|{{Coins|{{GEP|Blood rune|2}} + {{GEP|Law rune|2}} + {{GEP|Soft clay}} + 40 round 0}}
+|{{Coins|{{GEP|Annakarl teleport (tablet)}}}}
+|{{Coins|{{GEP|Annakarl teleport (tablet)}} - ({{GEP|Blood rune|2}} + {{GEP|Law rune|2}} + {{GEP|Soft clay}} + 40) round 0}}
+| 100
+|-
+|{{SCP|Magic|96}}
+|{{plinkt|Ghorrock teleport (tablet)|txt=Ghorrock teleport}}
+|{{RuneReq|Water=8|Law=2}}{{Nowrap|<sup>1</sup>{{plinkp|Soft clay}}}}
+|{{Coins|{{GEP|Law rune|2}} + {{GEP|Soft clay}} + 40 round 0}}
+|{{Coins|{{GEP|Ghorrock teleport (tablet)}}}}
+|{{Coins|{{GEP|Ghorrock teleport (tablet)}} - ({{GEP|Law rune|2}} + {{GEP|Soft clay}} + 40) round 0}}
+|106
+|}
+<references group="n" />
+
+===Lunar teleport tablets===
+These tablets can be made at the [[Lectern (Lunar)|lectern]] in the ceremonial building on [[Lunar Isle]], where the ceremonial brazier can be found. Completion of [[Lunar Diplomacy]] is required in order to use some of them. This includes Moonclan teleport and Ourania teleport. You must be on the Lunar spellbook in order to make the tablets.
+
+{| class="wikitable sortable align-center-1 align-center-2 align-right-4 align-right-5 align-right-6 align-right-7"
+!Level
+! colspan="2" |Tablet
+!Materials
+!Cost<ref group="n" name="staff">Assumes the appropriate rune-providing staff is used.</ref>
+![[Grand Exchange|GE]] Price
+!Profit<ref group="n" name="staff" />
+!{{SCP|Magic}} XP
+|-
+|{{SCP|Magic|69}}
+|{{plinkt|Moonclan teleport (tablet)|txt=Moonclan teleport}}
+|{{RuneReq|Earth=2|Astral=2|Law=1}}{{Nowrap|<sup>1</sup>{{plinkp|Soft clay}}}}
+|{{Coins|{{GEP|Astral rune|2}} + {{GEP|Law rune}} + {{GEP|Soft clay}}}}
+|{{Coins|{{GEP|Moonclan teleport (tablet)}}}}
+|{{Coins|{{GEP|Moonclan teleport (tablet)}} - ({{GEP|Astral rune|2}} + {{GEP|Law rune}} + {{GEP|Soft clay}})}}
+|66
+|-
+|{{SCP|Magic|71}}
+|{{plinkt|Ourania teleport (tablet)|txt=Ourania teleport}}
+|{{RuneReq|Earth=6|Astral=2|Law=1}}{{Nowrap|<sup>1</sup>{{plinkp|Soft clay}}}}
+|{{Coins|{{GEP|Astral rune|2}} + {{GEP|Law rune}} + {{GEP|Soft clay}}}}
+|{{Coins|{{GEP|Ourania teleport (tablet)}}}}
+|{{Coins|{{GEP|Ourania teleport (tablet)}} - ({{GEP|Astral rune|2}} + {{GEP|Law rune}} + {{GEP|Soft clay}})}}
+|69
+|-
+|{{SCP|Magic|72}}
+|{{plinkt|Waterbirth teleport (tablet)|txt=Waterbirth teleport}}
+|{{RuneReq|Water=1|Astral=2|Law=1}}{{Nowrap|<sup>1</sup>{{plinkp|Soft clay}}}}
+|{{Coins|{{GEP|Astral rune|2}} + {{GEP|Law rune}} + {{GEP|Soft clay}}}}
+|{{Coins|{{GEP|Waterbirth teleport (tablet)}}}}
+|{{Coins|{{GEP|Waterbirth teleport (tablet)}} - ({{GEP|Astral rune|2}} + {{GEP|Law rune}} + {{GEP|Soft clay}})}}
+|71
+|-
+|{{SCP|Magic|75}}
+|{{plinkt|Barbarian teleport (tablet)|txt=Barbarian teleport}}
+|{{RuneReq|Fire=3|Astral=2|Law=2}}{{Nowrap|<sup>1</sup>{{plinkp|Soft clay}}}}
+|{{Coins|{{GEP|Astral rune|2}} + {{GEP|Law rune|2}} + {{GEP|Soft clay}}}}
+|{{Coins|{{GEP|Barbarian teleport (tablet)}}}}
+|{{Coins|{{GEP|Barbarian teleport (tablet)}} - ({{GEP|Astral rune|2}} + {{GEP|Law rune|2}} + {{GEP|Soft clay}})}}
+|72
+|-
+|{{SCP|Magic|78}}
+|{{plinkt|Khazard teleport (tablet)|txt=Khazard teleport}}
+|{{RuneReq|Water=4|Astral=2|Law=2}}{{Nowrap|<sup>1</sup>{{plinkp|Soft clay}}}}
+|{{Coins|{{GEP|Astral rune|2}} + {{GEP|Law rune|2}} + {{GEP|Soft clay}}}}
+|{{Coins|{{GEP|Khazard teleport (tablet)}}}}
+|{{Coins|{{GEP|Khazard teleport (tablet)}} - ({{GEP|Astral rune|2}} + {{GEP|Law rune|2}} + {{GEP|Soft clay}})}}
+|76
+|-
+|{{SCP|Magic|85}}
+|{{plinkt|Fishing guild teleport (tablet)|txt=Fishing guild teleport}}
+|{{RuneReq|Water=10|Astral=3|Law=3}}{{Nowrap|<sup>1</sup>{{plinkp|Soft clay}}}}
+|{{Coins|{{GEP|Astral rune|3}} + {{GEP|Law rune|3}} + {{GEP|Soft clay}}}}
+|{{Coins|{{GEP|Fishing guild teleport (tablet)}}}}
+|{{Coins|{{GEP|Fishing guild teleport (tablet)}} - ({{GEP|Astral rune|3}} + {{GEP|Law rune|3}} + {{GEP|Soft clay}})}}
+|80
+|-
+|{{SCP|Magic|87}}
+|{{plinkt|Catherby teleport (tablet)|txt=Catherby teleport}}
+|{{RuneReq|Water=10|Astral=3|Law=3}}{{Nowrap|<sup>1</sup>{{plinkp|Soft clay}}}}
+|{{Coins|{{GEP|Astral rune|3}} + {{GEP|Law rune|3}} + {{GEP|Soft clay}}}}
+|{{Coins|{{GEP|Catherby teleport (tablet)}}}}
+|{{Coins|{{GEP|Catherby teleport (tablet)}} - ({{GEP|Astral rune|3}} + {{GEP|Law rune|3}} + {{GEP|Soft clay}})}}
+|89
+|-
+|{{SCP|Magic|89}}
+|{{plinkt|Ice plateau teleport (tablet)|txt=Ice plateau teleport}}
+|{{RuneReq|Water=8|Astral=3|Law=3}}{{Nowrap|<sup>1</sup>{{plinkp|Soft clay}}}}
+|{{Coins|{{GEP|Astral rune|3}} + {{GEP|Law rune|3}} + {{GEP|Soft clay}}}}
+|{{Coins|{{GEP|Ice plateau teleport (tablet)}}}}
+|{{Coins|{{GEP|Ice plateau teleport (tablet)}} - ({{GEP|Astral rune|3}} + {{GEP|Law rune|3}} + {{GEP|Soft clay}})}}
+|92
+|}
+<references group="n" />
+
+===Other tablets===
+These tablets are either [[Unobtainable items|unobtainable]], limited to [[holiday events]], or otherwise do not fit in any of the above categories.
+
+{{CostTableHead}}
+{{CostLine|Target teleport}}
+{{CostLine|Deadman teleport tablet|cost=no}}
+{{CostLine|Telekinetic grab (tablet)|txt=Telekinetic grab|cost=no}}
+{{CostLine|Volcanic mine teleport|cost=no}}
+{{CostLine|Wilderness crabs teleport}}
+{{CostLine|Wise old man's teleport tablet|cost=no}}
+{{CostLine|Scaperune teleport|cost=no}}
+{{CostTableBottom}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 10 January 2024
+|update = Children of the Sun
+|change = The magic tablet creation interface has been improved and players can now create Kourend Castle Teleport tablets. 
+}}
+{{Subject changes
+|date = 7 October 2020
+|update = Blowpipe Ammo Changes and Small Fixes
+|change = Lunar Teleport Tablets are now tradeable on the Grand Exchange.
+}}
+{{Subject changes
+|date = 30 September 2020
+|update = Last Poll 72 Updates
+|poll = Old School Content Poll 72: Costume Rooms & Skilling
+|change = Players can now create magic tablets for Ancient Magicks and Lunar teleport spells.
+}}
+{{Subject changes
+|date = 30 April 2015
+|update = Mutagens, Mo & Much More
+|poll = Old School Content Poll 32: Resizable Mode
+|change = Ancient teleport tabs and redirected house teleport tablets have been given [[graphical updates]].
+}}
+{{Subject changes
+|date = 6 March 2014
+|update = Teletabs, Clues and Poll 17
+|poll = Old School feature poll 16
+|change = When making spell tablets in a player-owned house, the [[lectern]] now offers options for Make-X and Make-All.
+}}
+{{Subject changes footer}}
+
+{{Magic tablet}}
+{{Teleportation items}}
+[[Category:Magic]]
+[[Category:Transportation]]

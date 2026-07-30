@@ -1,0 +1,173 @@
+{{External|rs=Dwarf weed (Farming)}}
+{{Multi Infobox
+|text1 = Growing
+|item1 =
+{{Infobox Scenery
+|defver = 5
+|version1 = Stage 1
+|version2 = Stage 2
+|version3 = Stage 3
+|version4 = Stage 4
+|version5 = Grown
+|name = Dwarf weed
+|image1 = [[File:Dwarf weed stage 1.png|36px]]
+|image2 = [[File:Dwarf weed stage 2.png|95px]]
+|image3 = [[File:Dwarf weed stage 3.png|130px]]
+|image4 = [[File:Dwarf weed stage 4.png|180px]]
+|image5 = [[File:Dwarf weed stage 5.png|200px]]
+|release = [[11 July]] [[2005]]
+|update = Farming
+|members = Yes
+|quest = No
+|location = [[Herb patch]]
+|options1 = Inspect, Guide
+|options2 = Inspect, Guide
+|options3 = Inspect, Guide
+|options4 = Inspect, Guide
+|options5 = Pick, Inspect, Guide
+|examine1 = Some dwarf weed seeds have been sown in this patch.
+|examine2 = A dwarf weed is growing in this patch.
+|examine3 = A dwarf weed is growing in this patch.
+|examine4 = A dwarf weed is growing in this patch.
+|examine5 = A fully grown dwarf weed.
+|map = No
+|id1 = 39797
+|id2 = 39798
+|id3 = 39799
+|id4 = 39800
+|id5 = 39801
+|leagueRegion = Asgarnia, Morytania, Kandarin, Kourend, Fremennik, Varlamore
+}}
+|text2 = Diseased
+|item2 =
+{{Infobox Scenery
+|version1 = Diseased, stage 2
+|version2 = Diseased, stage 3
+|version3 = Diseased, stage 4
+|name = Diseased dwarf weed
+|image1 = [[File:Diseased dwarf weed (stage 2).png|95px]]
+|image2 = [[File:Diseased dwarf weed (stage 3).png|130px]]
+|image3 = [[File:Diseased dwarf weed (stage 4).png|180px]]
+|release = [[3 June]] [[2026]]
+|update = New Regional Worlds Launch TODAY!
+|members = Yes
+|quest = No
+|location = [[Herb patch]] 
+|options = Cure, Inspect, Guide
+|examine = This dwarf weed has become diseased.
+|map = No
+|id1 = 29601
+|id2 = 29602
+|id3 = 29603
+|leagueRegion = Asgarnia, Morytania, Kandarin, Kourend, Fremennik, Varlamore
+}}
+|text3 = Troll
+|item3 =
+{{Infobox Scenery
+|version1 = Stage 1
+|version2 = Stage 2
+|version3 = Stage 3
+|version4 = Stage 4
+|version5 = Grown
+|name = Dwarf weed
+|image1 = [[File:Dwarf weed (troll, stage 1).png|280px]]
+|image2 = [[File:Dwarf weed (troll, stage 2).png|280px]]
+|image3 = [[File:Dwarf weed (troll, stage 3).png|280px]]
+|image4 = [[File:Dwarf weed (troll, stage 4).png|280px]]
+|image5 = [[File:Dwarf weed (troll, stage 5).png|280px]]
+|release = [[23 October]] [[2006]]
+|update = Would you like to see My Arm?
+|members = Yes
+|quest = No
+|location = [[Troll Stronghold]] and [[Weiss]] [[Herb patch|herb patches]]
+|options1 = Inspect
+|options2 = Inspect
+|options3 = Inspect
+|options4 = Inspect
+|options5 = Pick, Inspect
+|examine = A dwarf weed is growing in this patch.
+|map = No
+|id1 = 39867
+|id2 = 39868
+|id3 = 39869
+|id4 = 39870
+|id5 = 39871
+|leagueRegion = Fremennik
+}}
+}}
+'''Dwarf weed''' is a [[Farming]] plant that grows after planting a [[dwarf weed seed]] in a [[herb patch]], requiring level 79 Farming. It takes 80 minutes to grow, in 4 stages of 20 minutes each, and when fully grown can be harvested for [[grimy dwarf weed]].
+
+Dwarf weed can become diseased while growing, and can be cured using [[plant cure]]. If not cured, it will eventually become [[dead herbs]].
+
+As with all herb patch crops, nearby gardeners will '''not''' watch over growing dwarf weed.
+
+The yield is [[variable crop yield|variable]], using the "harvest lives" mechanic with a minimum of 3 lives. The number of lives can be increased by 1 using [[compost]], 2 using [[supercompost]], or 3 with [[ultracompost]]. The chance to save harvest lives is improved with higher Farming level, and can be further improved using [[magic secateurs]], the [[Farming cape]], or having a growing [[Attas plant]]. Additionally, completing the [[Kandarin Diary]] will improve the yield in the [[Catherby]] herb patch, and the [[Kourend & Kebos Diary]] will improve the yield in [[Hosidius]] and the [[Farming Guild]].
+
+==Farming info==
+{{Farming info
+|name = Dwarf weed
+|level = 79
+|patch = [[Herb patch]]
+|seed = {{plink|Dwarf weed seed}}
+|seedsper = 1
+|payment = No
+|time = 80 min (4x20 min)
+|plant = [[Dwarf weed (plant)]]
+|crop = {{plink|Grimy dwarf weed}}
+|yield = 3+ ([[Variable crop yield|varies]])
+|regrow = No
+|plantxp = 170.5<ref>This experience is gained upon harvesting the final herb, rather than when planting the seed.</ref>
+|checkxp = No
+|harvestxp = 192
+}}
+<references/>
+
+{{DropsTableHead}}
+{{DropsLineSkill|name=Grimy dwarf weed|quantity=1|rarity=Always|skill=Farming}}
+{{DropsTableBottom}}
+{{Reflist|group=d}}
+
+===Average harvest yield===
+Dwarf weed has a minimum of 3 [[Farming#Variable crop yield|harvest lives]], increasing by 1 for each tier of [[compost]] used (for a maximum of 6 when using [[ultracompost]]). While harvesting dwarf weed, there is a chance to not consume a harvest life dependent on the player's Farming level. This chance scales from 26.6% at level 1 to 31.6% at level 99, interpolating linearly in between.
+
+{{Farming yield calculator|name=Dwarf weed|lvlreq=79|low=67|high=80|diary=y|farmingCape=y}}
+
+==Growth stages==
+{{Growth stages
+|stage1 = [[File:Dwarf weed stage 1.png|36px]]
+|stage2 = [[File:Dwarf weed stage 2.png|95px]]
+|stage3 = [[File:Dwarf weed stage 3.png|130px]]
+|stage4 = [[File:Dwarf weed stage 4.png|180px]]
+|stage5 = [[File:Dwarf weed stage 5.png|200px]]
+|diseased2 = [[File:Diseased dwarf weed (stage 2).png|95px]]
+|diseased3 = [[File:Diseased dwarf weed (stage 3).png|130px]]
+|diseased4 = [[File:Diseased dwarf weed (stage 4).png|180px]]
+|dead2 = [[File:Dead herbs stage 2.png|95px]]
+|dead3 = [[File:Dead herbs stage 3.png|130px]]
+|dead4 = [[File:Dead herbs stage 4.png|180px]]
+}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 17 June 2026
+|update = Bank Tags, Trouver System Rework & More!
+|change = The troll variants were renamed from "Herb patch" and "Herbs" to "Dwarf weed".
+}}
+{{Subject changes
+|date = 3 June 2026
+|update = New Regional Worlds Launch TODAY!
+|change =
+* The healthy version was renamed from "Herbs" to "Dwarf weed".
+* The diseased version was renamed from "Diseased herbs" to "Diseased dwarf weed".
+}}
+{{Subject changes
+|date = 7 August 2024
+|update = Poll 82 Changes
+|change = For standard herb patches that are in a state where they need attention, such as harvesting or curing, the click-zone now covers the full 2x2 patch to enable easier clicking.
+}}
+{{Subject changes footer}}
+
+{{Farming plants}}
+
+[[Category:Needs skilling success chart]]

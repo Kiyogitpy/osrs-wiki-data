@@ -1,0 +1,175 @@
+{{External|rs|rsc=Steel throwing knife}}
+{{Infobox Item
+|version1 = Unpoisoned
+|version2 = Poison
+|version3 = Poison+
+|version4 = Poison++
+|bucketname1 = (unp)
+|bucketname2 = (p)
+|bucketname3 = (p+)
+|bucketname4 = (p++)
+|name1 = Steel knife
+|name2 = Steel knife(p)
+|name3 = Steel knife(p+)
+|name4 = Steel knife(p++)
+|image1 = [[File:Steel knife.png]]
+|image2 = [[File:Steel knife(p).png]]
+|image3 = [[File:Steel knife(p+).png]]
+|image4 = [[File:Steel knife(p++).png]]
+|release1 = [[14 April]] [[2003]]
+|release2 = [[14 April]] [[2003]]
+|release3 = [[11 July]] [[2005]]
+|release4 = [[11 July]] [[2005]]
+|update1 = New Throwing Weapons!
+|update2 = New Throwing Weapons!
+|update3 = Farming
+|update4 = Farming
+|members = Yes
+|quest = No
+|tradeable = Yes
+|equipable = Yes
+|stackable = Yes
+|noteable = No
+|options = Wield, Drop
+|examine = A finely balanced throwing knife.
+|value1 = 11
+|value2 = 10
+|value3 = 10
+|value4 = 10
+|weight = 0.000
+|exchange = Yes
+|id1 = 865
+|id2 = 872
+|id3 = 5656
+|id4 = 5663
+}}
+{{Synced switch
+|version1 = [[File:Steel knife detail.png|left|100px]]
+|version2 = [[File:Steel knife(p) detail.png|left|100px]]
+|version3 = [[File:Steel knife(p+) detail.png|left|100px]]
+|version4 = [[File:Steel knife(p++) detail.png|left|100px]]
+}}
+The '''steel knife''' is a [[throwing knife]] that requires a [[Ranged]] level of 5 to wield. It is stronger than an [[iron knife]] but weaker than a [[black knife]]. To create steel knives, the player must have at least 37 [[Smithing]]. Each [[steel bar]] will create 5 steel knives and give the player 37.5 Smithing experience. They can be [[Poison#Weapon poisoning|poisoned]] and can be wielded with a [[shield]] or [[god book]] for protection.
+
+Throwing knives are among the fastest weapons in the game (along with [[dart]]s), and are commonly used for [[PKing]] or training Ranged. Steel knives can be purchased from [[Martin Thwait's Lost and Found]] shop in the [[Rogues' Den]] with 50 [[Thieving]] and 50 [[Agility]]. A single steel knife also spawns in the cave of the Kendal located north of the [[Mountain Camp]].
+
+==Combat stats==
+{{Infobox Bonuses
+|version1 = Unpoisoned
+|version2 = Poison
+|version3 = Poison+
+|version4 = Poison++
+|bucketname1 = (unp)
+|bucketname2 = (p)
+|bucketname3 = (p+)
+|bucketname4 = (p++)
+|astab = 0
+|aslash = 0
+|acrush = 0
+|amagic = 0
+|arange = +8
+|dstab = 0
+|dslash = 0
+|dcrush = 0
+|dmagic = 0
+|drange = 0
+|str = 0
+|rstr = +7
+|mdmg = 0
+|prayer = 0
+|slot = weapon
+|speed = 3
+|attackrange = 4
+|combatstyle = Thrown
+|image1 = [[File:Steel knife equipped.png|100px]]
+|image2 = [[File:Steel knife(p) equipped.png|100px]]
+|image3 = [[File:Steel knife(p) equipped.png|100px]]
+|image4 = [[File:Steel knife(p) equipped.png|100px]]
+|altimage = [[File:Steel knife equipped female.png|100px]]
+}}
+
+{{CombatStyles|Thrown|speed=3|attackrange=4}}
+
+==Creation==
+{{Switch infobox
+|text1 = Unpoisoned
+|item1 = {{Recipe
+|skill1 = Smithing
+|skill1lvl = 37
+|skill1boostable = Yes
+|skill1exp = 37.5
+|members = Yes
+|ticks = 5
+|tools = Hammer
+|facilities = Anvil
+|mat1 = Steel bar
+|output1 = Steel knife
+|output1quantity = 5
+}}
+|text2 = Poison
+|item2 = {{Recipe
+|members = Yes
+|ticks = 0
+|mat1 = Steel knife
+|mat1quantity = 5
+|mat2 = Weapon poison
+|mat2quantity = 1
+|output1 = Steel knife(p)
+|output1quantity = 5
+}}
+|text3 = Poison+
+|item3 = {{Recipe
+|members = Yes
+|ticks = 0
+|mat1 = Steel knife
+|mat1quantity = 5
+|mat2 = Weapon poison(+)
+|mat2quantity = 1
+|output1 = Steel knife(p+)
+|output1quantity = 5
+}}
+|text4 = Poison++
+|item4 = {{Recipe
+|members = Yes
+|ticks = 0
+|mat1 = Steel knife
+|mat1quantity = 5
+|mat2 = Weapon poison(++)
+|mat2quantity = 1
+|output1 = Steel knife(p++)
+|output1quantity = 5
+}}
+}}
+
+==Item sources==
+{{Drop sources|Steel knife}}
+
+===Spawns===
+{{ItemSpawnTableHead}}
+{{ItemSpawnLine|name=Steel knife|location=[[Kendal's Lair]]|members=Yes|2805,3703|leagueRegion = Fremennik}}
+{{ItemSpawnTableBottom}}
+
+===Shop locations===
+{{Store locations list}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 7 July 2021
+|update = Small Changes & Tweaks
+|poll =
+|change = The position of the weapon and its variants on female players has been adjusted so that they appear to be equipped properly.
+}}
+{{Subject changes
+|date = 20 September 2006
+|update = Slug Menace
+|change =
+*The extra strong poisoned variant was renamed from "Steel knife(+)" to "Steel knife(p+)".
+*The super strong poisoned variant was renamed from "Steel knife(s)" to "Steel knife(p++)".
+}}
+{{Subject changes footer}}
+
+{{Ranged weapons}}
+{{Steel equipment}}
+[[Category:Throwing knives]]
+[[Category:Weapons that inflict poison]]

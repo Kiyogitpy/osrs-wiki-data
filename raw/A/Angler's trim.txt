@@ -1,0 +1,56 @@
+{{Infobox Ship Part
+|name = Angler's trim
+|image = [[File:Boat trim (skiff, Angler's).png|200px]]
+|icon = [[File:Angler's paint.png]]
+|release = [[19 November]] [[2025]]
+|update = Sailing is OUT TODAY!
+|members = Yes
+|examine = A salmon pink trim to decorate your boat. Doesn't smell as fishy as you'd expect.
+|id = 59634,59652
+|itemid = 32299
+}}
+The '''Angler's trim''' is a cosmetic boat [[trim]] which changes the colour of the trim on [[skiff]]s and [[sloop]]s. It is built via the [[boat schematics]] board at the [[Shipyard]], requiring level 25 [[Sailing]] and 20 [[Construction]].
+
+==Creation==
+<tabber>
+|-| Skiff=
+{{Recipe
+|skill1 = Sailing
+|skill1lvl = 25
+|skill1boostable = Yes
+|skill1exp = 0
+|skill2 = Construction
+|skill2lvl = 20
+|skill2boostable = Yes
+|skill2exp = 10
+|members = Yes
+|ticks = 5
+|facilities = Boat schematics
+|mat1 = Angler's paint
+|mat1quantity = 1
+|output1 = Angler's trim
+|output1pic = Angler's paint
+|output1subtxt = Skiff
+}}
+|-| Sloop=
+{{Recipe
+|skill1 = Sailing
+|skill1lvl = 25
+|skill1boostable = Yes
+|skill1exp = 0
+|skill2 = Construction
+|skill2lvl = 20
+|skill2boostable = Yes
+|skill2exp = 20
+|members = Yes
+|ticks = 5
+|facilities = Boat schematics
+|mat1 = Angler's paint
+|mat1quantity = 2
+|output1 = Angler's trim
+|output1pic = Angler's paint
+|output1subtxt = Sloop
+}}
+</tabber>
+
+{{Shipbuilding}}

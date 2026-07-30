@@ -1,0 +1,149 @@
+{{Infobox Scenery
+|version1 = Broken Bridge
+|version2 = Bridge
+|name1 = Broken bridge
+|name2 = Bridge
+|image1 = [[File:Bridge (broken, Hallowed Sepulchre).png]]
+|image2 = [[File:Bridge (Hallowed Sepulchre).png]]
+|release = [[4 June]] [[2020]]
+|update = Darkmeyer
+|members = Yes
+|quest = Sins of the Father
+|location = [[Hallowed Sepulchre]]
+|options1 = Fix
+|options2 = Walk-over
+|examine1 = Can we fix it?
+|examine2 = Yes we can!
+|map = No
+|id1 = 38806,38807,38809,38810
+|id2 = 38808,38811
+}}
+Broken '''bridges''' can be found inside of the [[Hallowed Sepulchre]]. The player can fix them using a [[hammer]], a [[saw]], 2 [[planks]], and 5 [[nails]], allowing them to reach the other side and loot the [[Coffin (Hallowed Sepulchre)|coffin]]. Fixing the bridge requires 56 [[Construction]] (boostable from 53 with [[crystal saw]]). Crossing the bridge will reward the player from 50 to 80 [[Agility]] experience when crossing both ways, the experience increasing the lower you descend into the sepulchre. The bridge can be crossed again, but experience is only awarded for the first crossing and return. After the timer runs out, the bridge can no longer be built, but can still be crossed for experience.
+
+When attempting to build a bridge, it is possible to fail and break the nails. If equipped or in the inventory, the [[hallowed hammer]] will never break nails, regardless of the plank and nail combination used.
+
+{| class="wikitable sortable"
+|-
+! width=0% |Planks
+! width=0% |Nails
+! width=0% |Experience
+! width=0% |Cost
+! width=0% |Cost per experience
+|-
+| [[Plank]]
+| [[Steel nails]]
+| 150 {{SCP|Construction|link=yes}}
+| {{Coins|({{GEP|Plank}}*2+{{GEP|Steel nails}}*5)}}
+| {{Coins|({{GEP|Plank}}*2+{{GEP|Steel nails}}*5)/150}}
+|-
+| [[Oak plank]]
+| [[Mithril nails]]
+| 300 {{SCP|Construction|link=yes}}
+| {{Coins|({{GEP|Oak plank}}*2+{{GEP|Mithril nails}}*5)}}
+| {{Coins|({{GEP|Oak plank}}*2+{{GEP|Mithril nails}}*5)/300}}
+|-
+| [[Teak plank]]
+| [[Adamantite nails]]
+| 450 {{SCP|Construction|link=yes}}
+| {{Coins|({{GEP|Teak plank}}*2+{{GEP|Adamantite nails}}*5)}}
+| {{Coins|({{GEP|Teak plank}}*2+{{GEP|Adamantite nails}}*5)/450}}
+|-
+| [[Mahogany plank]]
+| [[Rune nails]]
+| 700 {{SCP|Construction|link=yes}}
+| {{Coins|({{GEP|Mahogany plank}}*2+{{GEP|Rune nails}}*5)}}
+| {{Coins|({{GEP|Mahogany plank}}*2+{{GEP|Rune nails}}*5)/700}}
+|}
+
+==Skill info==
+===Repairing===
+{{Skill info
+|version1 = Plank
+|version2 = Oak plank
+|version3 = Teak plank
+|version4 = Mahogany plank
+|name = Bridge
+|skill1name = Construction
+|skill1lvl = 56
+|skill1exp1 = 150
+|skill1exp2 = 300
+|skill1exp3 = 450
+|skill1exp4 = 700
+|location = [[Hallowed Sepulchre]]
+|tool = {{plink|Hammer}} or {{plink|Hallowed hammer}} and a {{plink|Saw}}
+|item1 = 2 {{plink|Plank|txt=Planks}} and 5 {{plink|Steel nails}}
+|item2 = 2 {{plink|Oak plank|txt=Oak planks}} and 5 {{plink|Mithril nails}}
+|item3 = 2 {{plink|Teak plank|txt=Teak planks}} and 5 {{plink|Adamantite nails}}
+|item4 = 2 {{plink|Mahogany plank|txt=Mahogany planks}} and 5 {{plink|Rune nails}}
+}}
+===Passing===
+Agility experience is only awarded on the first crossing and return.
+{{Agility info
+|version1 = Floor 1
+|version2 = Floor 4
+|version3 = Floor 5
+|name = Bridge
+|level = 52
+|xp1 = 50
+|xp2 = 75
+|xp3 = 80
+|course = [[Hallowed Sepulchre]]
+|type = Obstacle
+}}
+
+==Locations==
+{{ObjectTableHead}}
+{{ObjectLocLine
+|name = Bridge
+|location = [[Hallowed Sepulchre]] Floor 5, Lower level
+|members = Yes
+|mapID = -1
+|plane = 0
+|x:2244,y:5859|x:2244,y:5863
+|mtype = pin
+|version = 38810
+|leagueRegion = morytania
+}}
+{{ObjectLocLine
+|name = Bridge
+|location = [[Hallowed Sepulchre]] Floor 1, Lower level
+|members = Yes
+|mapID = -1
+|plane = 0
+|x:2262,y:5976|x:2262,y:5980
+|mtype = pin
+|version = 38807
+|leagueRegion = morytania
+}}
+{{ObjectLocLine
+|name = Bridge
+|location = [[Hallowed Sepulchre]] Floor 4, Upper level
+|members = Yes
+|mapID = -1
+|plane = 1
+|x:2553,y:5844|x:2553,y:5848
+|mtype = pin
+|version = 38807
+|leagueRegion = morytania
+}}
+{{ObjectTableBottom}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 2 July 2020
+|update = Poll 71 and Death Feedback Changes
+|change = The Agility XP gained from treasure encounters on Floor 5 of the Hallowed Sepulchre has been reduced from 100XP to 80XP.
+}}
+{{Subject changes
+|date = 24 June 2020
+|update = Death Changes
+|change = The XP rates for completing a treasure encounter have been adjusted. Floor 4 changed from 50 to 75, and floor 5 changed from 50 to 100.
+}}
+{{Subject changes footer}}
+
+==Trivia==
+* The examine texts for the broken and repaired versions of the bridge are a reference to {{Wp|Bob the Builder}}, who's catchphrase is "can we fix it," to which others respond "yes we can!"
+
+{{Hallowed Sepulchre}}
+{{Agility course obstacles}}

@@ -1,0 +1,209 @@
+{{Mmgtable recurring
+|Exclude = Yes
+|Activity = Farming [[Herb|Herbs]]
+|Image = [[File:Farming herbs.gif]]
+|Activity Time = 6
+|Recurrence Time = 90 minutes
+|Skill =
+* {{#switch:{{max|{{#var:guamprofit}}|{{#var:marrentillprofit}}|{{#var:tarrominprofit}}|{{#var:harralanderprofit}}||{{#var:ranarrprofit}}||{{#var:toadflaxprofit}}||{{#var:iritprofit}}||{{#var:avantoeprofit}}||{{#var:kwuarmprofit}}||{{#var:snapdragonprofit}}||{{#var:huascaprofit}}||{{#var:cadantineprofit}}||{{#var:lantadymeprofit}}||{{#var:dwarfweedprofit}}||{{#var:torstolprofit}}}}
+|{{#var:guamprofit}} = {{SCP|Farming|9}}
+|{{#var:marrentillprofit}} = {{SCP|Farming|14}}
+|{{#var:tarrominprofit}} = {{SCP|Farming|19}}
+|{{#var:harralanderprofit}} = {{SCP|Farming|26}}
+|{{#var:ranarrprofit}} = {{SCP|Farming|32}}
+|{{#var:toadflaxprofit}} = {{SCP|Farming|38}}
+|{{#var:iritprofit}} = {{SCP|Farming|44}}
+|{{#var:avantoeprofit}} = {{SCP|Farming|50}}
+|{{#var:kwuarmprofit}} = {{SCP|Farming|56}}
+|{{#var:snapdragonprofit}} = {{SCP|Farming|62}}
+|{{#var:huascaprofit}} = {{SCP|Farming|65}}
+|{{#var:cadantineprofit}} = {{SCP|Farming|67}}
+|{{#var:lantadymeprofit}} = {{SCP|Farming|73}}       
+|{{#var:dwarfweedprofit}} = {{SCP|Farming|79}}
+|{{#var:torstolprofit}} = {{SCP|Farming|85}} }} (9 minimum, 32+ highly recommended, 65+ if using the [[Farming Guild]] [[herb patch]])
+* {{SCP|Agility|73}} (optional - for improved access to the [[Trollheim]] [[herb patch]]) 
+|Item =
+* '''Farming equipment:'''
+* [[{{#var:bestseed}}]]s
+* [[Magic secateurs]] (highly recommended)
+* [[Farming cape]] (optional)
+* [[Bottomless compost bucket]] (highly recommended)
+* [[Amulet of nature]] (optional)
+* [[Runes]] for [[teleportation]] and [[spells]] (optional)
+* An [[Elemental staves|Elemental staff]] to reduce [[teleportation]] and [[spell]] costs (optional)
+* '''Transportation recommendations:'''
+* [[Player-owned house]] for access to all teleports
+* [[Ardougne cloak 2]]/[[Ardougne cloak 3|3]]/[[Ardougne cloak 4|4]] or [[Skills necklace]] for the [[Ardougne]] [[herb patch]]  
+* [[Catherby]] [[herb patch]] - [[Catherby teleport]] or [[Camelot Teleport]]
+* [[Explorer's ring 2]]/[[Explorer's ring 3|3]]/[[Explorer's ring 4|4]] or [[amulet of glory]] for the [[Falador]] [[herb patch]]
+* [[Farming cape]] or [[Skills necklace]] for the [[Farming guild]] [[herb patch]] 
+* [[Harmony island teleport]] for the [[Harmony island]] [[herb patch]]
+* [[Xeric's talisman]] or [[Hosidius teleport]] for the [[Hosidius]] [[herb patch]]
+* [[Ectophial]] or [[Fairy ring]] {{Fairycode|alq}} for the [[Port Phasmatys]] [[herb patch]]
+* [[Stony basalt]] or [[Trollheim teleport]] for the [[Trollheim]] [[herb patch]]
+* [[Quetzal whistle]] or [[Civitas illa fortis teleport]] for the [[Varlamore]] [[herb patch]]
+* [[Icy basalt]] for [[Weiss]] [[herb patch]] 
+ |Quest =
+* [[Ghosts Ahoy]]
+* [[My Arm's Big Adventure]]
+* [[Fairytale I - Growing Pains]]
+* [[Making Friends with My Arm]] for the [[Weiss]] [[herb patch]] (optional)
+* [[Children of the Sun]] for the [[Civitas illa Fortis]] herb patch (optional)
+* [[Dream Mentor]] (optional)
+|Other = [[Tool leprechaun]] with a [[seed dibber]], a [[spade]], a [[rake]], and some [[Ultracompost]] <br>
+{{SCP|Diary}} [[Medium Lumbridge & Draynor Diary]] (or higher) for [[Explorer's ring 2]] teleport to cabbage patch adjacent to the [[Falador farm]] [[herb patch]] (optional) <br>
+{{SCP|Diary}} [[Medium Ardougne Diary]] (or higher) for [[Ardougne cloak 2]] teleport to [[Ardougne]] [[herb patch]] (optional) <br>
+{{SCP|Diary}} [[Hard Fremennik Diary]] for the enhanced [[Stony basalt]] teleport (optional)
+{{SCP|Diary}} [[Elite Morytania Diary]] if using the [[Harmony Island]] [[herb patch]] (optional)
+|Other Benefits = 
+{{#switch:{{max|{{#var:guamprofit}}|{{#var:marrentillprofit}}|{{#var:tarrominprofit}}|{{#var:harralanderprofit}}||{{#var:ranarrprofit}}||{{#var:toadflaxprofit}}||{{#var:iritprofit}}||{{#var:avantoeprofit}}||{{#var:kwuarmprofit}}||{{#var:snapdragonprofit}}||{{#var:huascaprofit}}||{{#var:cadantineprofit}}||{{#var:lantadymeprofit}}||{{#var:dwarfweedprofit}}||{{#var:torstolprofit}}}}
+|{{#var:guamprofit}} = {{SCP|Farming|{{Formatexpr|10*(11+12.5*8.8+36) round 0}}}}
+|{{#var:marrentillprofit}} = {{SCP|Farming|{{Formatexpr|10*(13.5+15*8.8+36) round 0}}}}
+|{{#var:tarrominprofit}} = {{SCP|Farming|{{Formatexpr|10*(16+18*8.8+36) round 0}}}}
+|{{#var:harralanderprofit}} = {{SCP|Farming|{{Formatexpr|10*(21.5+24*8.8+36) round 0}}}}
+|{{#var:ranarrprofit}} = {{SCP|Farming|{{Formatexpr|10*(26.5+30.5*8.8+36) round 0}}}}
+|{{#var:toadflaxprofit}} = {{SCP|Farming|{{Formatexpr|10*(34+38.5*8.8+36) round 0}}}}
+|{{#var:iritprofit}} = {{SCP|Farming|{{Formatexpr|10*(43+48.5*8.8+36) round 0}}}}
+|{{#var:avantoeprofit}} = {{SCP|Farming|{{Formatexpr|10*(54.5+61.5*8.8+36) round 0}}}}
+|{{#var:kwuarmprofit}} = {{SCP|Farming|{{Formatexpr|10*(69+78*8.8+36) round 0}}}}
+|{{#var:snapdragonprofit}} = {{SCP|Farming|{{Formatexpr|10*(87.5+98.5*8.8+36) round 0}}}}
+|{{#var:huascaprofit}} = {{SCP|Farming|{{Formatexpr|10*(86.5+110*8.8+36) round 0}}}}
+|{{#var:cadantineprofit}} = {{SCP|Farming|{{Formatexpr|10*(106.5+120*8.8+36) round 0}}}}
+|{{#var:lantadymeprofit}} = {{SCP|Farming|{{Formatexpr|10*(134.5+151.5*8.8+36) round 0}}}}       
+|{{#var:dwarfweedprofit}} = {{SCP|Farming|{{Formatexpr|10*(170.5+192*8.8+36) round 0}}}}
+|{{#var:torstolprofit}} = {{SCP|Farming|{{Formatexpr|10*(199.5+224.5*8.8+36) round 0}}}} }}
+|Input1 = 
+{{#vardefineecho:bestseed|
+{{#vardefine:guamprofit|{{#expr:({{GEP|Grimy guam leaf}}-floor({{GEP|Grimy guam leaf|}}/50))*88-({{GEP|Guam seed|10}}+{{GEP|Ultracompost|5}})}}}}
+{{#vardefine:marrentillprofit|{{#expr:({{GEP|Grimy marrentill}}-floor({{GEP|Grimy marrentill|}}/50))*88-({{GEP|Marrentill seed|10}}+{{GEP|Ultracompost|5}})}}}}
+{{#vardefine:tarrominprofit|{{#expr:({{GEP|Grimy tarromin}}-floor({{GEP|Grimy tarromin|}}/50))*88-({{GEP|Tarromin seed|10}}+{{GEP|Ultracompost|5}})}}}}
+{{#vardefine:harralanderprofit|{{#expr:({{GEP|Grimy harralander}}-floor({{GEP|Grimy harralander|}}/50))*88-({{GEP|Harralander seed|10}}+{{GEP|Ultracompost|5}})}}}}
+{{#vardefine:ranarrprofit|{{#expr:({{GEP|Grimy ranarr weed}}-floor({{GEP|Grimy ranarr weed|}}/50))*88-({{GEP|Ranarr seed|10}}+{{GEP|Ultracompost|5}})}}}}
+{{#vardefine:toadflaxprofit|{{#expr:({{GEP|Grimy toadflax}}-floor({{GEP|Grimy toadflax|}}/50))*88-({{GEP|Toadflax seed|10}}+{{GEP|Ultracompost|5}})}}}}
+{{#vardefine:iritprofit|{{#expr:({{GEP|Grimy irit leaf}}-floor({{GEP|Grimy irit leaf|}}/50))*88-({{GEP|Irit seed|10}}+{{GEP|Ultracompost|5}})}}}}
+{{#vardefine:avantoeprofit|{{#expr:({{GEP|Grimy avantoe}}-floor({{GEP|Grimy avantoe|}}/50))*88-({{GEP|Avantoe seed|10}}+{{GEP|Ultracompost|5}})}}}}
+{{#vardefine:kwuarmprofit|{{#expr:({{GEP|Grimy kwuarm}}-floor({{GEP|Grimy kwuarm|}}/50))*88-({{GEP|Kwuarm seed|10}}+{{GEP|Ultracompost|5}})}}}}
+{{#vardefine:huascaprofit|{{#expr:({{GEP|Grimy huasca}}-floor({{GEP|Grimy huasca|}}/50))*88-({{GEP|Huasca seed|10}}+{{GEP|Ultracompost|5}})}}}}
+{{#vardefine:snapdragonprofit|{{#expr:({{GEP|Grimy snapdragon}}-floor({{GEP|Grimy snapdragon|}}/50))*88-({{GEP|Snapdragon seed|10}}+{{GEP|Ultracompost|5}})}}}}
+{{#vardefine:cadantineprofit|{{#expr:({{GEP|Grimy cadantine}}-floor({{GEP|Grimy cadantine|}}/50))*88-({{GEP|Cadantine seed|10}}+{{GEP|Ultracompost|5}})}}}}
+{{#vardefine:lantadymeprofit|{{#expr:({{GEP|Grimy lantadyme}}-floor({{GEP|Grimy lantadyme|}}/50))*88-({{GEP|Lantadyme seed|10}}+{{GEP|Ultracompost|5}})}}}}
+{{#vardefine:dwarfweedprofit|{{#expr:({{GEP|Grimy dwarf weed}}-floor({{GEP|Grimy dwarf weed|}}/50))*88-({{GEP|Dwarf weed seed|10}}+{{GEP|Ultracompost|5}})}}}}
+{{#vardefine:torstolprofit|{{#expr:({{GEP|Grimy torstol}}-floor({{GEP|Grimy torstol|}}/50))*88-{{GEP|Torstol seed|10}}+{{GEP|Ultracompost|5}}}}}}
+{{#switch:{{max|{{#var:guamprofit}}|{{#var:marrentillprofit}}|{{#var:tarrominprofit}}|{{#var:harralanderprofit}}||{{#var:ranarrprofit}}||{{#var:toadflaxprofit}}||{{#var:iritprofit}}||{{#var:avantoeprofit}}||{{#var:kwuarmprofit}}||{{#var:snapdragonprofit}}||{{#var:huascaprofit}}||{{#var:cadantineprofit}}||{{#var:lantadymeprofit}}||{{#var:dwarfweedprofit}}||{{#var:torstolprofit}}}}
+|{{#var:guamprofit}} = Guam seed
+|{{#var:marrentillprofit}} = Marrentill seed
+|{{#var:tarrominprofit}} = Tarromin seed
+|{{#var:harralanderprofit}} = Harralander seed
+|{{#var:ranarrprofit}} = Ranarr seed
+|{{#var:toadflaxprofit}} = Toadflax seed
+|{{#var:iritprofit}} = Irit seed
+|{{#var:avantoeprofit}} = Avantoe seed
+|{{#var:kwuarmprofit}} = Kwuarm seed
+|{{#var:snapdragonprofit}} = Snapdragon seed
+|{{#var:huascaprofit}} = Huasca seed
+|{{#var:cadantineprofit}} = Cadantine seed
+|{{#var:lantadymeprofit}} = Lantadyme seed
+|{{#var:dwarfweedprofit}} = Dwarf weed seed
+|{{#var:torstolprofit}} = Torstol seed}}}}
+|Input1num = 10
+|Input2 = Ultracompost
+|Input2num = 5
+|Output1 = 
+{{#vardefineecho:bestherb|
+{{#switch:{{max|{{#var:guamprofit}}|{{#var:marrentillprofit}}|{{#var:tarrominprofit}}|{{#var:harralanderprofit}}||{{#var:ranarrprofit}}||{{#var:toadflaxprofit}}||{{#var:iritprofit}}||{{#var:avantoeprofit}}||{{#var:kwuarmprofit}}||{{#var:snapdragonprofit}}||{{#var:huascaprofit}}||{{#var:cadantineprofit}}||{{#var:lantadymeprofit}}||{{#var:dwarfweedprofit}}||{{#var:torstolprofit}}}}
+|{{#var:guamprofit}} = Grimy guam leaf
+|{{#var:marrentillprofit}} = Grimy marrentill
+|{{#var:tarrominprofit}} = Grimy tarromin
+|{{#var:harralanderprofit}} = Grimy harralander
+|{{#var:ranarrprofit}} = Grimy ranarr weed
+|{{#var:toadflaxprofit}} = Grimy toadflax
+|{{#var:iritprofit}} = Grimy irit leaf
+|{{#var:avantoeprofit}} = Grimy avantoe
+|{{#var:kwuarmprofit}} = Grimy kwuarm
+|{{#var:snapdragonprofit}} = Grimy snapdragon
+|{{#var:huascaprofit}} = Grimy huasca
+|{{#var:cadantineprofit}} = Grimy cadantine
+|{{#var:lantadymeprofit}} = Grimy lantadyme
+|{{#var:dwarfweedprofit}} = Grimy dwarf weed
+|{{#var:torstolprofit}} = Grimy torstol}}}}
+|Output1num = 88
+|Location = [[Ardougne]], [[Catherby]], [[Falador]], [[Farming Guild]],  [[Harmony Island]], [[Hosidius]], [[Port Phasmatys]], [[Trollheim]], [[Varlamore]] and [[Weiss]] [[herb patch]]es
+|Category = Farming
+|Details = '''This guide assumes 8.8 [[herbs]] from each [[Herb patch|patch]], thus 88 herbs per run. Your profit per run may vary depending on a multitude of factors, exact rates for your specific conditions can be calculated using the following calculator: [[Calculator:Farming/Herbs]].'''
+
+[[Farming]] [[herb]]s  can be a very profitable way to spend a few minutes at a time, with [[{{#var:bestherb}}]] currently being the most profitable. [[Magic secateurs]] help increase profits slightly due to the 10% boost to crop yield. Generally, good harvests yield 6-15 herbs per patch, but the norm is six to ten, so players can expect an average of 8.8 herbs per patch.
+
+Players can further increase their profits:
+*If they use a [[Bottomless compost bucket]] to halve the amount of [[Ultracompost]] used and make inventory management easier. This is generally preferable to the use of [[Fertile Soil]] as it is lower cost and minimises use of inventory space.
+*If they use [[Resurrect crops]] to revive dead crops. Note that this is only recommended for high value seeds as the high cost of casting the spell can result in reduced profit for low value seeds.
+*If they plant [[Anima]] plants ({{SCP|Farming|76}}, boostable). [[Iasor]], [[Kronos]], and [[Attas]] decrease the rate of disease, decrease the amount of time it takes for crops to grow, and increase the yield of crops, respectively.
+*If they own a [[Farming cape]], due to the 5% boost to crop yield. 
+*If they attune an [[Amulet of Nature]] to one of their herb patches, and keep it with them while doing other tasks around the game, so that they can check frequently whether their crops are fully grown.
+*If they use the [[Geomancy]] spell that can monitor the health of their patches and tell them when their patches are fully grown.
+
+Players should have 10 [[{{#var:bestseed}}]]s and their selected means of [[teleportation]]. The player can start their herb run at any herb patch and withdraw any additional supplies needed from the [[tool leprechaun]]. Pick any [[{{#var:bestherb}}]]s that have survived (or clear dead herbs), plant a new [[{{#var:bestseed}}]] and use [[Ultracompost]] on the patch. The player can then move onto the next patch in any order. An example of a herb run is provided below. 
+
+*Use the [[Catherby teleport]] and run north to the patch.
+*Use the [[Ardougne cloak 2]]/[[Ardougne cloak 3|3]]/[[Ardougne cloak 4|4]] teleport to get to the patch instantly.
+*Empty the [[Ectophial]] and run west of the undead farm to the [[Port Phasmatys]] patch.
+*Use a [[Stony basalt]] to be teleported next to the shortcut leading to the [[Trollheim]] patch (requires completion of Making Friends with My Arm.)
+*Use the [[Explorer's ring 2]]/[[Explorer's ring 3|3]]/[[Explorer's ring 4|4]] teleport and run north to the [[Falador]] patch.
+*Teleport to Xeric's Glade using the [[Xeric's Talisman]] and run south to the [[Hosidius]] patch.
+*Use an [[Icy basalt]] teleport to get to the [[Weiss]] patch instantly.
+*Use the [[Farming Guild]] teleport on the [[Skills necklace]] to get to the patch instantly.
+*Teleport to the [[Hunter Guild]] via a [[Quetzal whistle]] and run north to the [[Varlamore]] patch.
+*If you have the [[Morytania_Diary#Elite|Morytania Elite Diary]], cast [[Harmony island teleport]] and run south to the patch.
+}}
+
+=Farming Herb Profitability=
+
+The below table details all farmable herbs, their profitability, and the expected experience gained per run based on an average of 88 herbs per run. Players wishing to level farming may want to consider farming herbs with a slightly lower Profit Per Instance but significantly higher Average Farming Experience Per Instance. 
+
+All prices are calculated using current [[Grand Exchange]] market prices, meaning the actual profit per hour may vary from what is stated here, especially for lower volume items. If you notice a discrepancy between profits listed here and profits listed on guide pages, it is possibly a caching issue. You can force this page to update by clicking {{Purge|here|tag=span|noinplace=true}}.
+
+{| class="wikitable sortable"
+|+ Farming Herbs Profitability
+|-
+! Farming <br> Level
+! Input Seed
+! Output Herb
+! Input Cost
+! Output Value <br> (includes G.E. tax)
+! Profit <br> (per instance) 
+! Effective Profit <br> (per hour)  
+! Average Farming Experience <br> (per instance)
+|-
+| {{SCP|Farming|9}} || {{plink|Guam seed}} || {{plink|Grimy guam leaf}} || {{Coins|{{GEP|Guam seed|10}}+{{GEP|Ultracompost|5}}}} || {{Coins|{{decimals|({{GEP|Grimy guam leaf}}-floor({{GEP|Grimy guam leaf}}/50))*88|0}}}} || {{Coins|{{#var:guamprofit}}}} || {{Coins|{{decimals|60/6*{{#var:guamprofit}}|0}}}} || {{SCP|Farming|{{Formatexpr|10*(11+12.5*8.8+36) round 0}}}}
+|-
+| {{SCP|Farming|14}} || {{plink|Marrentill seed}} || {{plink|Grimy marrentill}} || {{Coins|{{GEP|Marrentill seed|10}}+{{GEP|Ultracompost|5}}}} || {{Coins|{{decimals|({{GEP|Grimy marrentill}}-floor({{GEP|Grimy marrentill}}/50))*88|0}}}} || {{Coins|{{#var:marrentillprofit}}}} || {{Coins|{{decimals|60/6*{{#var:marrentillprofit}}|0}}}} || {{SCP|Farming|{{Formatexpr|10*(13.5+15*8.8+36) round 0}}}}
+|-
+| {{SCP|Farming|19}} || {{plink|Tarromin seed}} || {{plink|Grimy tarromin}} || {{Coins|{{GEP|Tarromin seed|10}}+{{GEP|Ultracompost|5}}}} || {{Coins|{{decimals|({{GEP|Grimy tarromin}}-floor({{GEP|Grimy tarromin}}/50))*88|0}}}} || {{Coins|{{#var:tarrominprofit}}}} || {{Coins|{{decimals|60/6*{{#var:tarrominprofit}}|0}}}} || {{SCP|Farming|{{Formatexpr|10*(16+18*8.8+36) round 0}}}}
+|-
+| {{SCP|Farming|26}} || {{plink|Harralander seed}} || {{plink|Grimy harralander}} || {{Coins|{{GEP|Harralander seed|10}}+{{GEP|Ultracompost|5}}}} || {{Coins|{{decimals|({{GEP|Grimy harralander}}-floor({{GEP|Grimy harralander}}/50))*88|0}}}} || {{Coins|{{#var:harralanderprofit}}}} || {{Coins|{{decimals|60/6*{{#var:harralanderprofit}}|0}}}} || {{SCP|Farming|{{Formatexpr|10*(21.5+24*8.8+36) round 0}}}}
+|-
+| {{SCP|Farming|32}} || {{plink|Ranarr seed}} || {{plink|Grimy ranarr weed}} || {{Coins|{{GEP|Ranarr seed|10}}+{{GEP|Ultracompost|5}}}} || {{Coins|{{decimals|({{GEP|Grimy ranarr weed}}-floor({{GEP|Grimy ranarr weed}}/50))*88|0}}}} || {{Coins|{{#var:ranarrprofit}}}} || {{Coins|{{decimals|60/6*{{#var:ranarrprofit}}|0}}}} || {{SCP|Farming|{{Formatexpr|10*(26.5+30.5*8.8+36) round 0}}}}
+|-
+| {{SCP|Farming|38}} || {{plink|Toadflax seed}} || {{plink|Grimy toadflax}} || {{Coins|{{GEP|Toadflax seed|10}}+{{GEP|Ultracompost|5}}}} || {{Coins|{{decimals|({{GEP|Grimy toadflax}}-floor({{GEP|Grimy toadflax}}/50))*88|0}}}} || {{Coins|{{#var:toadflaxprofit}}}} || {{Coins|{{decimals|60/6*{{#var:toadflaxprofit}}|0}}}} || {{SCP|Farming|{{Formatexpr|10*(34+38.5*8.8+36) round 0}}}}
+|-
+| {{SCP|Farming|44}} || {{plink|Irit seed}} || {{plink|Grimy irit leaf}} || {{Coins|{{GEP|Irit seed|10}}+{{GEP|Ultracompost|5}}}} || {{Coins|{{decimals|({{GEP|Grimy irit leaf}}-floor({{GEP|Grimy irit leaf}}/50))*88|0}}}} || {{Coins|{{#var:iritprofit}}}} || {{Coins|{{decimals|60/6*{{#var:iritprofit}}|0}}}} || {{SCP|Farming|{{Formatexpr|10*(43+48.5*8.8+36) round 0}}}}
+|-
+| {{SCP|Farming|50}} || {{plink|Avantoe seed}} || {{plink|Grimy avantoe}} || {{Coins|{{GEP|Avantoe seed|10}}+{{GEP|Ultracompost|5}}}} || {{Coins|{{decimals|({{GEP|Grimy avantoe}}-floor({{GEP|Grimy avantoe}}/50))*88|0}}}} || {{Coins|{{#var:avantoeprofit}}}} || {{Coins|{{decimals|60/6*{{#var:avantoeprofit}}|0}}}} || {{SCP|Farming|{{Formatexpr|10*(54.5+61.5*8.8+36) round 0}}}}
+|-
+| {{SCP|Farming|56}} || {{plink|Kwuarm seed}} || {{plink|Grimy kwuarm}} || {{Coins|{{GEP|Kwuarm seed|10}}+{{GEP|Ultracompost|5}}}} || {{Coins|{{decimals|({{GEP|Grimy kwuarm}}-floor({{GEP|Grimy kwuarm}}/50))*88|0}}}} || {{Coins|{{#var:kwuarmprofit}}}} || {{Coins|{{decimals|60/6*{{#var:kwuarmprofit}}|0}}}} || {{SCP|Farming|{{Formatexpr|10*(69+78*8.8+36) round 0}}}}
+|-
+| {{SCP|Farming|62}} || {{plink|Snapdragon seed}} || {{plink|Grimy snapdragon}} || {{Coins|{{GEP|Snapdragon seed|10}}+{{GEP|Ultracompost|5}}}} || {{Coins|{{decimals|({{GEP|Grimy snapdragon}}-floor({{GEP|Grimy snapdragon}}/50))*88|0}}}} || {{Coins|{{#var:snapdragonprofit}}}} || {{Coins|{{decimals|60/6*{{#var:snapdragonprofit}}|0}}}} || {{SCP|Farming|{{Formatexpr|10*(87.5+98.5*8.8+36) round 0}}}}
+|-
+| {{SCP|Farming|65}} || {{plink|Huasca seed}} || {{plink|Grimy huasca}} || {{Coins|{{GEP|Huasca seed|10}}+{{GEP|Ultracompost|5}}}} || {{Coins|{{decimals|({{GEP|Grimy huasca}}-floor({{GEP|Grimy huasca}}/50))*88|0}}}} || {{Coins|{{#var:huascaprofit}}}} || {{Coins|{{decimals|60/6*{{#var:huascaprofit}}|0}}}} || {{SCP|Farming|{{Formatexpr|10*(86.5+110*8.8+36) round 0}}}}
+|-
+| {{SCP|Farming|67}} || {{plink|Cadantine seed}} || {{plink|Grimy cadantine}} || {{Coins|{{GEP|Cadantine seed|10}}+{{GEP|Ultracompost|5}}}} || {{Coins|{{decimals|({{GEP|Grimy cadantine}}-floor({{GEP|Grimy cadantine}}/50))*88|0}}}} || {{Coins|{{#var:cadantineprofit}}}} || {{Coins|{{decimals|60/6*{{#var:cadantineprofit}}|0}}}} || {{SCP|Farming|{{Formatexpr|10*(106.5+120*8.8+36) round 0}}}}
+|-
+| {{SCP|Farming|73}} || {{plink|Lantadyme seed}} || {{plink|Grimy lantadyme}} || {{Coins|{{GEP|Lantadyme seed|10}}+{{GEP|Ultracompost|5}}}} || {{Coins|{{decimals|({{GEP|Grimy lantadyme}}-floor({{GEP|Grimy lantadyme}}/50))*88|0}}}} || {{Coins|{{#var:lantadymeprofit}}}} || {{Coins|{{decimals|60/6*{{#var:lantadymeprofit}}|0}}}} || {{SCP|Farming|{{Formatexpr|10*(134.5+151.5*8.8+36) round 0}}}}
+|-
+| {{SCP|Farming|79}} || {{plink|Dwarf weed seed}} || {{plink|Grimy dwarf weed}} || {{Coins|{{GEP|Dwarf weed seed|10}}+{{GEP|Ultracompost|5}}}} || {{Coins|{{decimals|({{GEP|Grimy dwarf weed}}-floor({{GEP|Grimy dwarf weed}}/50))*88|0}}}} || {{Coins|{{#var:dwarfweedprofit}}}} || {{Coins|{{decimals|60/6*{{#var:dwarfweedprofit}}|0}}}} || {{SCP|Farming|{{Formatexpr|10*(170.5+192*8.8+36) round 0}}}}
+|-
+| {{SCP|Farming|85}} || {{plink|Torstol seed}} || {{plink|Grimy torstol}} || {{Coins|{{GEP|Torstol seed|10}}+{{GEP|Ultracompost|5}}}} || {{Coins|{{decimals|({{GEP|Grimy torstol}}-floor({{GEP|Grimy torstol}}/50))*88|0}}}} || {{Coins|{{#var:torstolprofit}}}} || {{Coins|{{decimals|60/6*{{#var:torstolprofit}}|0}}}} || {{SCP|Farming|{{Formatexpr|10*(199.5+224.5*8.8+36) round 0}}}} 
+|-
+|}
+
+{{Money making}}
+[[Category:MMG/Skilling]]

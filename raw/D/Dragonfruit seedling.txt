@@ -1,0 +1,71 @@
+{{Infobox Item
+|version1 = Unwatered
+|version2 = Watered
+|name1 = Dragonfruit seedling
+|name2 = Dragonfruit seedling (w)
+|image1 = [[File:Dragonfruit seedling.png]]
+|image2 = [[File:Dragonfruit seedling (w).png]]
+|release = [[10 January]] [[2019]]
+|update = The Kebos Lowlands
+|members = Yes
+|quest = No
+|tradeable = No
+|equipable = No
+|stackable = No
+|noteable = No
+|options = Drop
+|examine1 = A Dragonfruit tree seed has been sown in this plant pot.
+|examine2 = A Dragonfruit tree seed has been sown and watered in this plant pot.
+|value = 1
+|weight = 0.907
+|id1 = 22862
+|id2 = 22864
+}}
+{{Synced switch
+|version1 = [[File:Dragonfruit seedling detail.png|left|120px]]
+|version2 = [[File:Dragonfruit seedling (w) detail.png|left|120px]]
+}}
+'''Dragonfruit seedlings''' are the result of planting a [[dragonfruit tree seed]] in a [[plant pot]] with a [[gardening trowel]]. Once watered, these seedlings will take approximately 5 minutes to grow into a [[dragonfruit sapling]]. 81 [[Farming]] is needed to plant the seed. When it has grown, players may place it in a [[fruit tree patch]] to grow a [[dragonfruit tree]]. Players can pay 15 [[coconut]]s for the farmer to look after it.
+
+==Farming info==
+{{Farming page|Dragonfruit tree}}
+
+==Creation==
+===Planting===
+{{Recipe
+|skill1 = Farming
+|skill1lvl = 81
+|skill1boostable = Yes
+|skill1exp = 0
+|members = Yes
+|ticks = 0
+|tools = Gardening trowel
+|mat1 = Filled plant pot
+|mat2 = Dragonfruit tree seed
+|output1 = Dragonfruit seedling
+|output1cost = No
+}}
+
+===Watering===
+{{Recipe
+|skill1 = Farming
+|skill1lvl = 81
+|skill1boostable = Yes
+|skill1exp = 0
+|members = Yes
+|ticks = 0
+|tools = Watering can
+|mat1 = Dragonfruit seedling
+|mat1cost = No
+|output1 = Dragonfruit seedling
+|output1pic = Dragonfruit seedling (w)
+|output1cost = No
+}}
+
+==Products==
+{{Uses material list|Dragonfruit seedling}}
+
+===Watered===
+{{Uses material list|Dragonfruit seedling (w)}}
+
+{{Seedling}}

@@ -1,0 +1,152 @@
+{{Infobox Ship Part
+|defver = 2
+|version1 = Raft
+|version2 = Skiff
+|version3 = Sloop
+|name = Sails
+|image1 = [[File:Rosewood mast and cotton sails (raft).png|x300px]]
+|image2 = [[File:Rosewood mast and cotton sails (skiff).png|x300px]]
+|image3 = [[File:Rosewood mast and cotton sails (sloop).png|x300px]]
+|icon = [[File:Rosewood mast and cotton sails icon.png]]
+|type = [[Mast and sails]]
+|release = [[19 November]] [[2025]]
+|update = Sailing is OUT TODAY!
+|members = Yes
+|examine = Cotton sails with a rosewood mast.
+|id1 = 59536
+|id2 = 59543
+|id3 = 59550
+|itemid1 = 32178
+|itemid2 = 32179
+|itemid3 = 32180
+}}
+A '''rosewood mast and cotton sails''' are a [[core boat part]] used to control [[boat]] speed. It is built via the [[boat schematics]] board at the [[Shipyard]] after reading the [[rosewood & cotton sails schematic]], requiring level 94 [[Sailing]] and 85 [[Construction]], granting a variable amount of Construction experience depending on the type of boat.
+
+==Sailing info==
+{{Sailing info
+|type = Trimming
+|typename = Action
+|level = 94
+|xp = 125
+}}
+
+==Comparison==
+===Required materials===
+{| class="wikitable"
+!colspan=2| Raft
+!
+!colspan=2| Skiff
+!
+!colspan=2| Sloop
+|-
+|{{plinkt|Rosewood logs}} x 5
+!
+|{{plinkt|Rosewood logs}} x 10
+!
+|{{plinkt|Rosewood logs}} x 15
+|-
+|{{plinkt|Dragon nails}} x 20
+!
+|{{plinkt|Dragon nails}} x 40
+!
+|{{plinkt|Dragon nails}} x 60
+|-
+|{{plinkt|Bolt of cotton}} x 5
+!
+|{{plinkt|Bolt of cotton}} x 5
+!
+|{{plinkt|Bolt of cotton}} x 10
+|}
+
+===Mast and sails===
+{{Boat Mast and sails Stats}}
+
+==Creation==
+'''Ingredients and requirements are different for each of the three types of boats. Select the type below for accurate information.'''
+{{Switch infobox
+|text1 = Raft
+|item1 = 
+{{Recipe
+|skill1 = Sailing
+|skill1lvl = 94
+|skill1exp = 0
+|skill1boostable = Yes
+|skill2 = Construction
+|skill2lvl = 85
+|skill2exp = 175
+|skill2boostable = Yes
+|notes = Have read {{plink|Rosewood & cotton sails schematic}}
+|members = Yes
+|ticks = 5
+|facilities = Boat schematics
+|mat1 = Rosewood logs
+|mat1quantity = 5
+|mat2 = Dragon nails
+|mat2quantity = 20
+|mat3 = Bolt of cotton
+|mat3quantity = 5
+|output1= Rosewood mast and cotton sails
+|output1pic = Rosewood mast and cotton sails icon
+|output1subtxt = Raft
+}}
+|text2 = Skiff
+|item2 = 
+{{Recipe
+|skill1 = Sailing
+|skill1lvl = 94
+|skill1exp = 0
+|skill1boostable = Yes
+|skill2 = Construction
+|skill2lvl = 85
+|skill2exp = 231
+|skill2boostable = Yes
+|notes = Have read {{plink|Rosewood & cotton sails schematic}}
+|members = Yes
+|ticks = 5
+|facilities = Boat schematics
+|mat1 = Rosewood logs
+|mat1quantity = 10
+|mat2 = Dragon nails
+|mat2quantity = 40
+|mat3 = Bolt of cotton
+|mat3quantity = 5
+|output1= Rosewood mast and cotton sails
+|output1pic = Rosewood mast and cotton sails icon
+|output1subtxt = Skiff
+}}
+|text3 = Sloop
+|item3 = 
+{{Recipe
+|skill1 = Sailing
+|skill1lvl = 94
+|skill1exp = 0
+|skill1boostable = Yes
+|skill2 = Construction
+|skill2lvl = 85
+|skill2exp = 291
+|skill2boostable = Yes
+|notes = Have read {{plink|Rosewood & cotton sails schematic}}
+|members = Yes
+|ticks = 5
+|facilities = Boat schematics
+|mat1 = Rosewood logs
+|mat1quantity = 15
+|mat2 = Dragon nails
+|mat2quantity = 60
+|mat3 = Bolt of cotton
+|mat3quantity = 10
+|output1= Rosewood mast and cotton sails
+|output1pic = Rosewood mast and cotton sails icon
+|output1subtxt = Sloop
+}}}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 5 November 2025
+|update = Sailing Technical Pre-Release
+|change = The object was added to the game but unobtainable.
+}}
+{{Subject changes footer}}
+
+{{Shipbuilding}}

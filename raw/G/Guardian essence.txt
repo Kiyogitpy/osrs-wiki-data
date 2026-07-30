@@ -1,0 +1,66 @@
+{{Infobox Item
+|name = Guardian essence
+|image = [[File:Guardian essence.png]]
+|release = [[23 March]] [[2022]]
+|update = Guardians of the Rift Launch
+|members = Yes
+|quest = No
+|tradeable = No
+|bankable = No
+|equipable = No
+|stackable = No
+|noteable = 
+|options = Drop
+|destroy = ''The Guardian essence is destroyed as you drop it.''
+|examine = Pure essence combined with rune guardian remnants. It looks like it can be imbued with energy.
+|value = 30
+|alchable = No
+|weight = 0.402
+|id = 26879
+}}
+[[File:Guardian essence detail.png|left|120px]]
+'''Guardian essence''' is an item obtained during the [[Guardians of the Rift]] [[minigame]]. Guardian essence can be stored in [[essence pouch]]es. This item can be obtained by using [[guardian fragments]] on the [[Workbench (Guardians of the Rift)|workbench]] in the [[Guardians of the Rift]] minigame. Alternatively, this item can be obtained by mining the [[huge guardian remains]] or [[fallen guardian]]s which provide essence rather than fragments like the other [[guardian remains]].
+
+==Creation==
+{{Recipe
+|skill1 = Crafting
+|skill1lvl = 1
+|skill1exp = 1-5
+|members = Yes
+|ticks = 1
+|facilities = Workbench (Guardians of the Rift)
+|notes = Accessible only in the [[Guardians of the Rift]] minigame.
+|mat1 = Guardian fragments
+|mat1cost = no
+|output1 = Guardian essence
+|output1cost = no
+}}
+'''Note:''' The experience is <math>CraftingLevel / 10</math>, clamped between 1 and 5 experience (1xp below level 10; 5xp above level 50, or using the formula otherwise).
+
+==Mining==
+The doubling effect of certain [[mining enhancers]]—such as [[Varrock armour]] (all tiers) and charged [[Celestial ring|celestial rings]]—will apply when mining for guardian essence.{{Mining info
+|name = Guardian essence
+|level = 1
+|xp = 5
+|rock = [[Huge guardian remains]], [[Fallen guardian]]
+|tool = [[Pickaxe]]
+|time = NA
+}}
+
+==Item sources==
+{{Drop sources|Guardian essence}}
+
+==Products==
+{{Uses material list|Guardian essence}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 30 March 2022
+|update = Guardians of the Rift Improvements
+|change = The item now has a "Drop" option instead of "Destroy". Previously, the destroy text was "You can make more by combining guardian fragments with pure essence."
+}}
+{{Subject changes footer}}
+
+{{Guardians of the Rift}}
+{{Runecraft}}

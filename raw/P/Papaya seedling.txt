@@ -1,0 +1,111 @@
+{{External|rs}}
+{{Infobox Item
+|version1 = Unwatered
+|version2 = Watered
+|name1 = Papaya seedling
+|name2 = Papaya seedling (w)
+|image1 = [[File:Papaya seedling.png]]
+|image2 = [[File:Papaya seedling (w).png]]
+|release = [[11 July]] [[2005]]
+|update = Farming
+|members = Yes
+|quest = No
+|tradeable = No
+|equipable = No
+|stackable = No
+|noteable = No
+|options = Drop
+|examine1 = A papaya tree seed has been sown in this plant pot.
+|examine2 = A papaya tree seed has been sown and watered in this plant pot.
+|value = 1
+|weight = 0.907
+|id1 = 5485
+|id2 = 5493
+}}
+{{Synced switch
+|version1 = [[File:Papaya seedling detail.png|left|120px]]
+|version2 = [[File:Papaya seedling (w) detail.png|left|120px]]
+}}
+'''Papaya seedlings''' are created by planting a [[papaya tree seed]] in a [[plant pot]] with a [[gardening trowel]]. Once watered, these saplings will grow into an [[papaya sapling]], which can then be planted in a [[fruit tree patch]]. You must have 57 [[farming]] to plant the [[seeds]]. Once the seedling is in the patch, you can pay the nearby farmer 10 [[pineapple]]s to protect it. The farmer will accept noted pineapples.
+
+==Farming info==
+{{Farming page|Papaya tree}}
+
+==Creation==
+===Planting===
+{{Recipe
+|skill1 = Farming
+|skill1lvl = 57
+|skill1boostable = Yes
+|skill1exp = 0
+|members = Yes
+|ticks = 0
+|tools = Gardening trowel
+|mat1 = Filled plant pot
+|mat2 = Papaya tree seed
+|output1 = Papaya seedling
+|output1cost = No
+}}
+
+===Watering===
+{{Recipe
+|skill1 = Farming
+|skill1lvl = 15
+|skill1boostable = Yes
+|skill1exp = 0
+|members = Yes
+|ticks = 0
+|tools = Watering can
+|mat1 = Papaya seedling
+|mat1cost = No
+|output1 = Papaya seedling
+|output1pic = Papaya seedling (w)
+|output1cost = No
+}}
+
+==Products==
+===Planted===
+{{Uses material list|Papaya seedling}}
+
+===Watered===
+{{Uses material list|Papaya seedling (w)}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes 
+|date = 10 January 2019
+|update = The Kebos Lowlands
+|change = The watered version was graphically updated to distinguish it from the unwatered version.
+}}
+{{Subject changes
+|date = 30 January 2014
+|update = Patch Notes (30 January 2014)
+|change = The watered version was renamed from "Papaya seedling" to "Papaya seedling (w)".
+}}
+{{Subject changes
+|date = 11 July 2005
+|update = Farming
+|change = *The items were made obtainable.
+*The items were renamed from "Plant pot" to "Papaya seedling".
+*The items' examines were changed from "''Farming skill coming soon!''"
+}}
+{{Subject changes
+|date = 6 June 2005
+|update = Seeds, Bankspace And Advisors
+|change = The items were added to the game cache.
+}}
+{{Subject changes footer}}
+
+===Gallery (historical)===
+{|style="text-align: center" cellpadding="15"
+|[[File:Papaya seedling (w) (v1) detail.png|center|300x150px]]
+|[[File:Papaya seedling (w) detail.png|center|300x150px]]
+|-
+|[[File:Papaya seedling (w) v1.png|center]]
+|[[File:Papaya seedling (w).png|center]]
+|-
+|6 June 2005 –<br/>10 January 2019
+|10 January 2019 –<br/>present
+|}
+
+{{Seedling}}

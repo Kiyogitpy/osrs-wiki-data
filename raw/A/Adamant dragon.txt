@@ -1,0 +1,213 @@
+{{External|rs}}
+{{HasStrategy}}
+{{HasTask|Metal dragons}}
+{{Infobox Monster
+|name = Adamant dragon
+|image = [[File:Adamant dragon.png|280px]]
+|release = [[4 January]] [[2018]]
+|update = Dragon Slayer II
+|members = Yes
+|combat = 338
+|size = 5
+|examine = Its scales seem to be made of adamantite.
+|attributes = dragon,fiery
+|xpbonus = 7.5
+|max hit = 29 ([[Melee]]), 20 ([[Ranged]]), 20 ([[Magic]]), 50 ([[Dragonfire]]), 25 (Poison special)
+|aggressive = Yes
+|poisonous = No, but has special attack that deals more damage if player is not immune to poison
+|attack style = [[Slash]], [[Ranged]], [[Magic]], [[Dragonfire]]
+|attack speed = 4
+|respawn = 22
+|slayxp = 324.5
+|cat = Metal Dragons
+|assignedby = konar,nieve,duradel
+|hitpoints = 295
+|att = 280
+|str = 280
+|def = 272
+|mage = 186
+|range = 186
+|attbns = 0
+|strbns = 0
+|amagic = 0
+|mbns = 0
+|arange = 0
+|rngbns = 0
+|dstab = 20
+|dslash = 110
+|dcrush = 85
+|dmagic = 30
+|dlight = 95
+|dstandard = 95
+|dheavy = 65
+|elementalweaknesstype = Earth
+|elementalweaknesspercent = 50
+|poisonresistance = 100
+|venomresistance = 100
+|id = 8030,8090
+|leagueRegion = Misthalin&Fremennik
+}}
+[[File:Adamant dragon icon.png|left]]
+'''Adamant dragons''' are [[metal dragon]]s first encountered during [[Dragon Slayer II]], in which the player must fight against one during [[Zorgoth]]'s assault. After completion of the quest, they can be found in the western chamber of the [[Lithkren Vault]].
+
+To get back to the laboratory underneath [[Lithkren]], players can travel using the rowboat from the quest or, after completion, taking a [[digsite pendant]] and using it on the strange machine north of the rune dragon room, adding a teleport straight to [[Lithkren]] on it.
+
+Adamant dragons are the result of a side project of [[Zorgoth]]'s after being inspired by another [[dragonkin]], [[Forcae]], which involves infusing [[Dragon (race)|dragon]] eggs with various metals. While Forcae's metal dragons were created to find a solution to the dragonkin's infertility, Zorgoth had bred his metal dragons for his [[Dragonkin Conflicts|war against humanity]].
+
+==Locations==
+{{LocTableHead}}
+{{LocLine
+|name = Adamant dragon
+|location = [[Lithkren Vault]] <ref group="l">Requires completion of [[Dragon Slayer II]]</ref>
+|levels = 338
+|members = yes
+|mapID = 10099
+|plane = 0
+|x:1542,y:5081|x:1543,y:5067|x:1547,y:5073|x:1549,y:5066|x:1550,y:5079
+|mtype = pin
+|leagueRegion = Misthalin&Fremennik
+}}
+{{LocTableBottom}}
+{{reflist|group=l}}
+
+==Attacks==
+Adamant dragons have multiple attacks, similar to [[Mithril dragon|mithril]] and [[rune dragon]]s. Along with long-range [[dragonfire]] attacks, they have a standard [[melee]], [[ranged]] and [[magic]] attack (which resembles [[Earth Wave]]), as well as two unique attacks of their own.
+
+The first attack is a [[poison]] projectile, which lands on the player's position and splits into two more projectiles around the original projectile in a 5x5 area. These projectiles can hit from 14-25, but can be reduced to 4-8 by being under the effect of any poison protection. Players can avoid the attack entirely by moving three squares away from their original position when the attack was launched.
+
+The second attack is a Ranged attack that hits through [[Protect from Missiles]], and uses the ''Blood Forfeit'' effect from [[ruby bolts (e)|enchanted ruby bolts]], where the dragon sacrifices 10% of its current hitpoints to deal damage equal to 20% of the player's current hitpoints. Because of this effect, it is recommended to keep the player's hitpoints around 40-50 to minimise the damage dealt from this attack.
+
+== Money making ==
+{{Mmgsection|Killing adamant dragons}}
+
+==Drops==
+{{DropLogProject|jagex=yes}}<!--
+
+-->{{#vardefine:admanatDragUnique|{{#expr:
+(1/1000) * 1 * {{GEP|Dragon limbs}} +
+(1/5000) * 1 * {{GEP|Dragon metal slice}} +
+(1/9000) * 1 * {{GEP|Draconic visage}}
+}}}}
+
+{| class="wikitable"
+! rowspan="2" |[[Konar quo Maten|Konar]] task
+! colspan="4" |Average drop value
+|-
+![[Grand Exchange|GE]]
+![[Grand Exchange|GE]] w/o uniques
+![[High Level Alchemy|HA]]
+![[High Level Alchemy|HA]] w/o uniques
+|-
+|{{No}}
+|{{Coins|{{Average drop value|raw=y}}}}
+|{{Coins|floor({{Average drop value|raw=y}} - {{#var:admanatDragUnique}})}}
+|{{Coins|{{Average drop value|alch=yes|raw=y}}}}
+|{{Coins|floor({{Average drop value|alch=yes|raw=y}} - 116.3333)}}
+|-
+|{{Yes}}
+|{{Coins|{{Average drop value|brimstone=yes|raw=y}}}}
+|{{Coins|floor({{Average drop value|brimstone=yes|raw=y}} - {{#var:admanatDragUnique}})}}
+|{{Coins|{{Average drop value|brimstone=yes|alch=yes|raw=y}}}}
+|{{Coins|floor({{Average drop value|brimstone=yes|alch=yes|raw=y}} - 116.3333)}}
+|}
+
+The unique drops that are excluded are the [[Dragon limbs]], the [[Dragon metal slice]], and the [[Draconic visage]].
+===100%===
+{{DropsTableHead}}
+{{DropsLine|name=Dragon bones|quantity=1|rarity=Always}}
+{{DropsLine|name=Adamantite bar|quantity=2|rarity=Always}}
+{{DropsTableBottom}}
+
+===Weapons and armour===
+{{DropsTableHead}}
+{{DropsLine|name=Adamant platebody|quantity=1|rarity=9/110}}
+{{DropsLine|name=Rune mace|quantity=1|rarity=7/110}}
+{{DropsLine|name=Rune scimitar|quantity=1|rarity=7/110}}
+{{DropsLine|name=Dragon med helm|quantity=1|rarity=1/110}}
+{{DropsLine|name=Dragon platelegs|quantity=1|rarity=1/110}}
+{{DropsLine|name=Dragon plateskirt|quantity=1|rarity=1/110}}
+{{DropsTableBottom}}
+
+===Runes and ammunition===
+{{DropsTableHead}}
+{{DropsLine|name=Adamant arrow|quantity=30-40|rarity=8/110}}
+{{DropsLine|name=Wrath rune|quantity=10-30|rarity=8/110}}
+{{DropsLine|name=Chaos rune|quantity=60-120|rarity=7/110}}
+{{DropsLine|name=Death rune|quantity=30-60|rarity=7/110}}
+{{DropsTableBottom}}
+
+===Herbs===
+{{UsefulHerbDropTableInfo|8/110}}
+{{DropsTableHead}}
+{{UsefulHerbDropLines|8/110|unnoted=yes}}
+{{DropsTableBottom}}
+
+===Materials===
+{{DropsTableHead}}
+{{DropsLine|name=Adamant javelin tips|quantity=40-50|rarity=8/110|raritynotes=<ref group=d>If [[Monkey Madness II]] has not been completed, the drop rate of adamant javelin tips are 15/110.</ref>|altrarity=15/110}}
+{{DropsLine|name=Adamant bolts(unf)|quantity=20-40|rarity=11/110}}
+{{DropsLine|name=Diamond|quantity=1-3 (noted)|rarity=7/110}}
+{{DropsLine|name=Dragon javelin tips|quantity=20-30|rarity=7/110|raritynotes=<ref group=d>Dragon javelin tips are only dropped after completion of [[Monkey Madness II]].</ref>}}
+{{DropsLine|name=Adamantite ore|quantity=8-20 (noted)|rarity=6/110}}
+{{DropsLine|name=Adamantite bar|quantity=5-35 (noted)|rarity=4/110}}
+{{DropsLine|name=Dragon bolts (unf)|quantity=15-20|rarity=1/110}}
+{{DropsTableBottom}}
+{{Reflist|group=d}}
+
+===Other===
+{{DropsTableHead}}
+{{DropsLine|name=Wrath talisman|quantity=1|rarity=1/110}}
+{{DropsTableBottom}}
+
+===Rare drop table===
+{{RareDropTable|1/110|naturetalisman=yes}}
+
+===Tertiary===
+{{DropsTableHead}}
+{{DropsLine|name=Brimstone key|quantity=1|rarity={{Brimstone rarity|338}}|raritynotes=<ref group=d>Brimstone keys are only dropped if killed on a [[Slayer task]] given by [[Konar quo Maten]].</ref>|gemw=No|leagueRegion=Misthalin&Fremennik&Kourend}}
+{{DropsLineClue|type=elite|rarity=1/320}}
+{{DropsLine|name=Dragon limbs|quantity=1|rarity=1/1000}}
+{{DropsLine|name=Dragon metal slice|quantity=1|rarity=1/5000}}
+{{DropsLine|name=Draconic visage|quantity=1|rarity=1/9000}}
+{{DropsTableBottom}}
+{{Reflist|group=d}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 27 August 2025
+|update = Summer Sweep Up Slayer & More
+|change = Adamant dragons now drop herbs unnoted instead of noted.
+}}
+{{Subject changes
+|date = 29 May 2024
+|update = Project Rebalance: Combat Changes
+|change = * Adamant dragons now have a 50% elemental weakness to [[earth spell]]s.
+* Adamant dragon's heavy [[Ranged]] defence has been lowered from 95 to 65.
+* Adamant dragon's stab defence has been lowered from 30 to 20.
+}}
+{{Subject changes
+|date = 23 May 2019
+|update = Hosidius Rework and Deadman Beta
+|change = Adamant dragons now play a sound effect when they launch their poison attack.
+}}
+{{Subject changes
+|date = 26 July 2018
+|update = Revenant Cave Rewards and Troll Quest Announcement
+|change = The [[Slayer task tip|Slayer tip]] given by [[Slayer master]]s assigning adamant dragons has been updated. Previously, the tip was "''Adamant dragons can fire metal bolts right through your armour as though it weren't there. Watch out for their poison bombs too.''"
+}}
+{{Subject changes
+|date = 25 January 2018
+|update = Barbarian Assault Ranged Rework
+|change = Adamant dragons no longer have a 1/5 chance to have their dragon bones replaced by [[superior dragon bones]].
+}}
+{{Subject changes
+|date = 8 January 2018
+|update = Vorkath & Metal Dragons: Further Changes
+|change = * Adamant dragons' ranged special attack was changed from [[diamond bolts (e)|enchanted diamond bolts]]' ''Armour Piercing'' to [[Ruby bolts (e)|enchanted ruby bolts]]' ''Blood Forfeit''.
+* It is now more difficult for aggro to be stolen by another player whilst dealing with the special attack.
+}}
+{{Subject changes footer}}
+
+{{Dragon}}
+{{Dragon Slayer II}}

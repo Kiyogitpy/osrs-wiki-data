@@ -1,0 +1,58 @@
+{{Infobox Scenery
+|version1 = Generic
+|version2 = Morytania
+|name = Easel
+|image1 = [[File:Easel (scenery).png|150px]]
+|image2 = [[File:Easel (Morytania).png|150px]]
+|release1 = [[26 September]] [[2005]]
+|release2 = [[24 May]] [[2018]]
+|update1 = New graphics for Port Sarim, Rimmington and Thurgo's Peninsula
+|update2 = A Taste of Hope
+|members = No
+|quest = None
+|location1 = [[Rimmington]], [[Land's End]]
+|location2 = [[Lumbridge General Store]]
+|options = None
+|examine1 = An artist's easel.
+|examine2 = Maybe it's a scene from Morytania.
+|map = No
+|id1 = 9610
+|id2 = 32685
+|leagueRegion1 = Asgarnia,Kourend
+|leagueRegion2 = Misthalin
+}}
+An '''easel''' is a piece of non-interactive scenery depicting a cloudy day with a lone tree on a stranded island.
+
+There are two variants, one of which is found by [[Da Vinci]] in [[Rimmington]] and [[Robert Boss]] in [[Land's End]]. The other variant, which is slightly darker, is found upstairs in the [[Lumbridge General Store]], where [[Abigaila]], a [[Morytania]]n refugee, resides.
+
+==Locations==
+{{ObjectTableHead}}
+{{ObjectLocLine
+|name = Easel
+|location = West of [[Rimmington]]
+|members = No
+|x:2926,y:3218
+|mtype = pin
+|version = Generic
+|leagueRegion = Asgarnia
+}}
+{{ObjectLocLine
+|name = Easel
+|location = East of [[Land's End]]
+|members = Yes
+|x:1528,y:3422
+|mtype = pin
+|version = Generic
+|leagueRegion = Kourend
+}}
+{{ObjectLocLine
+|name = Easel
+|location = [[Lumbridge General Store]], upstairs
+|members = Yes
+|x:3213,y:3250
+|plane = 1
+|mtype = pin
+|version = Morytania
+|leagueRegion = Misthalin
+}}
+{{ObjectTableBottom}}

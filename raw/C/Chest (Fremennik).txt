@@ -1,0 +1,59 @@
+{{Otheruses|untrapped chests in the Fremennik region|the trapped, thievable chests|Thievable chest}}
+{{Infobox Scenery
+|version1 = Closed
+|version2 = Open
+|name = Chest
+|image1 = [[File:Chest (Fremennik).png|250x250px]]
+|image2 = [[File:Chest (Fremennik, open).png|250x250px]]
+|release = 
+|update = 
+|members = Yes
+|location = [[Etceteria]], [[Rellekka]]
+|options1 = Open
+|options2 = Close, Search
+|examine = I wonder what's inside?
+|map = No
+|id1 = 4252
+|id2 = 4253
+}}
+'''Chests''' are scenery found [[Etceteria]] and [[Rellekka]]. Chests can be searched for a small chance to receive an [[uncut red topaz]]. No other items can be obtained from searching.
+
+==Locations==
+{{ObjectTableHead}}
+{{ObjectLocLine
+|name = Chest
+|location = [[Etceteria]]
+|members = Yes
+|mapID = -1
+|plane = 0
+|2603,3881|2612,3880|2616,3898
+|mtype = pin
+|leagueRegion = Fremennik
+}}
+{{ObjectLocLine
+|name = Chest
+|location = [[Rellekka]]
+|members = Yes
+|mapID = -1
+|plane = 0
+|2679,3683
+|mtype = pin
+|leagueRegion = Fremennik
+}}
+{{ObjectTableBottom}}
+
+==Drops==
+{{DropsTableHead}}
+{{DropsLineReward|name=Uncut red topaz|quantity=1|rarity=1/1000|members=Yes}}
+{{DropsTableBottom}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 14 June 2023
+|update = Ruinous Powers Beta v2
+|change = It is now possible to find a red topaz when searching the chests.
+}}
+{{Subject changes footer}}
+
+{{Something nice}}

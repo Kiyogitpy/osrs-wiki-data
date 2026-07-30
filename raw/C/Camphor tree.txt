@@ -1,0 +1,103 @@
+{{Otheruses|the [[Woodcutting]] trees|the [[Farming]] trees|Camphor tree (Farming)}}
+{{Infobox Scenery
+|version1 = Tree
+|version2 = Stump
+|name1 = Camphor tree
+|name2 = Tree stump
+|image1 = [[File:Camphor tree.png|250px]]
+|image2 = [[File:Tree stump (camphor tree).png|250px]]
+|release = [[19 November]] [[2025]]
+|update = Sailing is OUT TODAY!
+|members = Yes
+|location = [[The Great Conch]]
+|options = Chop down
+|examine1 = A tough tree with a pleasant aroma.
+|examine2 = This is what is left of a camphor tree.
+|map = no
+|id1 = 58557
+|id2 = 58558
+|leagueRegion = No
+}}
+A '''camphor tree''' is a lumber tree requiring level 66 [[Woodcutting]] to cut, granting 143 Woodcutting [[experience]] for each set of [[camphor logs]] received. Players can expect to receive 80-85k experience per hour at level 90 with a dragon axe on a [[Forestry]] world.
+
+Camphor trees fall after 2 minutes of chopping.
+
+==Tree locations==
+{{ObjectTableHead}}
+{{ObjectLocLine
+|name = Camphor tree
+|location = [[The Sacred Grove]]
+|members = Yes
+|x:3189,y:2481|x:3205,y:2484|x:3201,y:2488|x:3200,y:2474|x:3196,y:2480|x:3194,y:2484|x:3193,y:2473|x:3191,y:2488
+|mapID = -1
+|mtype = pin
+|leagueRegion = N/A
+}}
+{{ObjectLocLine
+|name = Camphor tree
+|location = West of [[The Summer Shore]]
+|members = Yes
+|x:3106,y:2410|x:3112,y:2408|x:3110,y:2416
+|mapID = -1
+|mtype = pin
+|leagueRegion = N/A
+}}
+{{ObjectLocLine
+|name = Camphor tree
+|location = North-west of [[Cape Conch]]
+|members = Yes
+|x:3240,y:2396|x:3251,y:2392|x:3249,y:2400
+|mapID = -1
+|mtype = pin
+|leagueRegion = N/A
+}}
+{{ObjectTableBottom}}
+
+==Woodcutting info==
+{{Woodcutting info
+|level = 66
+|name = Camphor Tree
+|tool = [[Axe]]
+|xp = 143.5
+|time = 59.4 seconds
+}}
+
+{{DropsTableHead}}
+{{DropsLineSkill|name=Camphor logs|quantity=1|rarity=Always|skill=Woodcutting}}
+{{DropsTableBottom}}
+
+===Conditional drops===
+The following table shows items that can be received in addition to the main resource.
+
+{{DropsTableHead}}
+{{DropsLineSkill|name=Clue nest|quantity=1|rarity=Unknown|skill=Woodcutting|image=Clue nest (beginner).png|raritynotes=<ref group=d name=twitcher>[[Twitcher's gloves]] allow the wearer to make a specific type of nest 20% more likely to appear.</ref>|namenotes=<ref group=d>Clue nests will drop as [[Bird nest (empty)]] and [[scroll boxes]] after the completion of [[X Marks the Spot]]</ref>}}
+{{DropsLineSkill|name=Bird nest (egg)|quantity=1|rarity=Unknown|skill=Woodcutting|raritynotes=<ref group=d name=twitcher></ref><ref group=d name=rabbit></ref>|image=Bird nest (blue egg).png}}
+{{DropsLineSkill|name=Bird nest (seeds)|quantity=1|rarity=Unknown|skill=Woodcutting|raritynotes=<ref group=d name=twitcher></ref><ref group=d name=rabbit>The [[Strung rabbit foot]] makes seeds nests slightly less likely to appear, increasing the chances of receiving a ring or egg nest.</ref>}}
+{{DropsLineSkill|name=Bird nest (ring)|quantity=1|rarity=Unknown|raritynotes=<ref group=d name=twitcher></ref><ref group=d name=rabbit></ref>|skill=Woodcutting}}
+{{DropsLineSkill|name=Loop half of key (moon key)|quantity=1|rarity=1/966|raritynotes=<ref group=d name=varlamore>Only in [[Varlamore]]. Camphor trees can currently only be chopped in Varlamore if one is grown in the [[Locus Oasis]] [[hardwood tree patch]].</ref>|skill=Woodcutting|leagueRegion=Varlamore}}
+{{DropsLineSkill|name=Ent seed|quantity=1|rarity=1/400|skill=Woodcutting|raritynotes=<ref group=d name=varlamore></ref>|image=Ent seed 3.png|leagueRegion=Varlamore}}
+{{DropsLineSkill|name=Beaver|quantity=1|rarity=1/143000|approx=yes|skill=Woodcutting|raritynotes=<ref group=d>Scales from 1 in 143,363 chance at level 66 to 1 in 142,538 chance at level 99.</ref>}}
+{{DropsTableBottom}}
+
+==Mechanics==
+A roll to receive a log is done every 4 game [[ticks]] when chopping. The chance to successfully chop is affected by the [[axe]] used and Woodcutting level: better axes and a higher woodcutting level increase the likelihood of successfully receiving a log.
+
+===Cut chance===
+{{Skilling success chart|label=Camphor tree cut chance|showbefore=no
+|label1=Bronze|low1=8|high1=23|req1=66|color1=saddlebrown|image1=Bronze axe.png
+|label2=Iron|low2=11|high2=36|req2=66|color2=dimgray|image2=Iron axe.png
+|label3=Steel|low3=15|high3=47|req3=66|color3=lightgray|image3=Steel axe.png
+|label4=Black|low4=17|high4=71|req4=66|color4=black|image4=Black axe.png
+|label5=Mithril|low5=19|high5=59|req5=66|color5=slateblue|image5=Mithril axe.png
+|label6=Adamant|low6=23|high6=71|req6=66|color6=seagreen|image6=Adamant axe.png
+|label7=Rune|low7=27|high7=83|req7=66|color7=steelblue|image7=Rune axe.png
+|label8=Dragon|low8=32|high8=89|req8=66|color8=firebrick|image8=Dragon axe.png
+|label9=Crystal|low9=34|high9=93|req9=71|color9=cyan|image9=Crystal axe.png
+}}
+
+==Trivia==
+* The "pleasant aroma" mentioned in the examine text is referring to the chemical ''{{WP|camphor}}'' present in the tree, which is an odorant historically used as a spice, incense, and insect repellant among other purposes and for which the tree is notable.
+
+{{Sailing resources}}
+{{Trees}}
+[[Category:Woodcutting]]

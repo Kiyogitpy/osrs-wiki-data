@@ -1,0 +1,58 @@
+{{External|rs}}
+{{Infobox Scenery
+|version1 = Tree
+|version2 = Stump
+|name = Scrapey Tree
+|image1 = [[File:Scrapey tree.png|200px]]
+|image2 = [[File:Scrapey tree (stump).png|200px]]
+|release = [[4 July]] [[2006]]
+|update = Trouble Brewing
+|members = Yes
+|quest = No
+|location = [[Trouble Brewing]]
+|options1 = Cut-Down
+|options2 = None
+|examine1 = A gnarled jungle tree, good for its bark.
+|examine2 = What's left of a tree.
+|map = {{Map|name=Scrapey tree|x:3784,y:2956|x:3787,y:2991|x:3788,y:3001|x:3789,y:2972|x:3795,y:2946|x:3814,y:2975|x:3834,y:2999|x:3835,y:2953|plane=0|mapID=0|mtype=pin}}
+|id1 = 15970
+|id2 = 15971
+|leagueRegion = Morytania
+}}
+'''Scrapey trees''' are [[tree]]s used in the [[Trouble Brewing]] [[minigame]]. They yield [[scrapey tree logs]] when cut, which can be fletched with a [[knife]] into [[scrapey bark]], an ingredient for brewing rum.
+
+Unlike the [[jungle tree (Trouble Brewing)|jungle trees]] in the minigame, scrapey trees cannot be burnt down.
+
+==Woodcutting info==
+{{Woodcutting info
+|name = Scrapey tree
+|level = 1
+|xp = 25
+|tool = [[Axe]]
+|time = 14.4 seconds
+}}
+
+{{DropsTableHead}}
+{{DropsLineSkill|name=Scrapey tree logs|quantity=1|rarity=Always|skill=Woodcutting}}
+{{DropsTableBottom}}
+
+==Mechanics==
+A scrapey tree functions using the original pre-[[Forestry]] mechanics, meaning that it has a 1/8 chance to deplete whenever someone chopping the tree receives a log. Once felled, it will take 24 ticks (14.4 seconds) to respawn.
+
+A roll to receive a log is done every 4 game [[ticks]] when chopping. The chance to successfully chop is affected by the [[axe]] used and Woodcutting level: better axes and a higher woodcutting level increases the likelihood of successfully receiving a log.
+
+===Cut chance===
+{{Skilling success chart|label=Scrapey tree cut chance|xlabel=Woodcutting level
+|label1=Bronze|low1=22|high1=74|req1=1|color1=saddlebrown|image1=Bronze axe.png
+|label2=Iron|low2=35|high2=112|req2=1|color2=dimgray|image2=Iron axe.png
+|label3=Steel|low3=48|high3=150|req3=6|color3=lightgray|image3=Steel axe.png
+|label4=Black|low4=54|high4=158|req4=11|color4=black|image4=Black axe.png
+|label5=Mithril|low5=61|high5=190|req5=21|color5=slateblue|image5=Mithril axe.png
+|label6=Adamant|low6=75|high6=225|req6=31|color6=seagreen|image6=Adamant axe.png
+|label7=Rune|low7=84|high7=263|req7=41|color7=steelblue|image7=Rune axe.png
+|label8=Dragon|low8=89|high8=285|req8=61|color8=firebrick|image8=Dragon axe.png
+|label9=Crystal|low9=91|high9=296|req9=71|color9=cyan|image9=Crystal axe.png
+}}
+
+{{Trouble Brewing}}
+{{Trees}}

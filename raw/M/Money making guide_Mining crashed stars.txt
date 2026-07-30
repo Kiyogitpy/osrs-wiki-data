@@ -1,0 +1,43 @@
+{{Mmgtable
+|Activity = Mining [[crashed stars]]
+|Image = [[File:Shooting Stars.png|400px]]
+|Skill = {{SCP|Mining|10}} (60+ recommended)
+|Item =
+[[Dragon pickaxe|Dragon]], [[Rune pickaxe|Rune]], or your best available [[pickaxe]]<br>
+[[Amulet of glory (4)|Amulet of glory]] (Optional for more gems)<br>
+[[Gem bag]] (Optional to store more gems)
+|Quest = None<br>Additional quests such as [[Priest in peril]] and [[Children of the sun]] gain access to more [[Shooting_Stars#Landing_sites|star landing sites]]
+|Intensity = Low
+|Other = [[Celestial ring]] (For improved mining success)<br>[[Prospector kit]] (Optional for increased XP)<br>Various [[Teleportation|teleports]] to get across Gielinor 
+|isperkill = y
+|kph = 850
+|kph name = Stardust mined per hour
+|Experience1 = Mining
+|Experience1num = 32.8
+|Output1 = Stardust
+|Output1num = 1
+|Output1value = {{#vardefineecho:clayorgems|<!--
+-->{{#vardefine:clayprofit|{{GEP|Soft clay|10}}/150}}<!--
+-->{{#vardefine:gemprofit|{{#expr:{{Average drop value|Bag full of gems|raw=y}}/300}}}}}}<!--
+-->{{max|{{#var:clayprofit}}|{{#var:gemprofit}}}}
+<!-- 2.5x is approximate ration of mining actions to stardust received, if approximately 40% chance to receive stardust -->
+|Output2 = Uncut sapphire
+|Output2num = 32/8216*2.5 
+|Output3 = Uncut emerald
+|Output3num = 16/8216*2.5
+|Output4 = Uncut ruby
+|Output4num = 8/8216*2.5
+|Output5 = Uncut diamond
+|Output5num = 2/8216*2.5
+|Location = [[Shooting stars#Landing sites|Landing sites]]
+|Category = Skilling
+|SkillCategory = Mining
+|Members = Yes
+|Details = 
+[[Shooting stars]] is a minimal effort mining activity that takes players across Gielinor finding [[crashed stars]] to train Mining and generate [[Stardust]], which can be spent at [[Dusuri's Star Shop]] in the [[Mining guild]]. Stardust can be exchanged for [[soft clay pack|soft clay packs]] ({{Coins|{{GEP|Soft clay|100}}/150}}/{{plinkp|Stardust}}) or [[bag full of gems|bags full of gems]] ({{Coins|{{Average drop value|Bag full of gems|raw=y}} / 300}}/{{plinkp|Stardust}}). Although F2P players can participate in [[Shooting stars|shooting stars]], they can only exchange their stardust on a members world.
+
+[[Shooting star|Shooting stars]] can be [[Shooting_Stars#Locating|located]] by yourself with a [[telescope space|telescope]] in your POH, or by coordinating with other players. Whilst the lowest sized stars can be mined at level 10, they will always spawn at size 6 or above, requiring at least 60 mining until they deplete to lower sizes.
+
+Players can expect anywhere from 600 - 950 stardust per hour depending on Mining level, type of [[pickaxe]], attentiveness, and how quickly you can find new stars.
+}}
+{{Money making}}

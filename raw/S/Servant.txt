@@ -1,0 +1,125 @@
+{{External|rs}}
+{{otheruses|the NPCs in player-owned houses}}
+{{Map|2668,3332|mtype=square|r=6|align=right|caption=Location of the servants.}}
+A '''servant''' is an [[Non-player character|NPC]] that players can hire for various services in their [[player-owned house]]. There are five different servants, each having a higher [[Construction]] level requirement and offering better services than the last.
+
+==Hiring a servant==
+{{Hiring servants}}
+
+==Types of servants==
+<onlyinclude>
+{| class="wikitable align-center-1 align-center-3 align-center-6"
+! colspan="2" | Servant
+!{{SCP|Construction}}<br/>Level
+!Cost
+!Food served
+!Sawmill
+!Capacity
+!Cost per trip
+!Minimum cost per item
+!Trip time
+!Maximum cost per hour
+|-
+|[[File:Rick chathead.png|x50px]]
+|[[Rick]]
+|20
+|500 coins
+|[[Shrimps]]
+|No
+|6 items
+|{{Coins|{{#expr:500/8 round 0}}}}
+|{{Coins|{{#expr:500/8/6 round 0}}}}
+|60s
+|{{Coins|{{#expr:500/8/60*3600 round 0}}}}
+|-
+|[[File:Maid chathead.png|x50px]]
+|[[Maid]]
+|25
+|1,000 coins
+|[[Stew]]
+|No
+|10 items
+|{{Coins|{{#expr:1000/8 round 0}}}}
+|{{Coins|{{#expr:1000/8/10 round 0}}}}
+|30s
+|{{Coins|{{#expr:1000/8/30*3600 round 0}}}}
+|-
+|[[File:Cook (servant) chathead.png|x50px]]
+|[[Cook (servant)|Cook]]
+|30
+|3,000 coins
+|[[Pineapple pizza]]
+|Yes
+|16 items
+|{{Coins|{{#expr:3000/8 round 0}}}}
+|{{Coins|{{#expr:3000/8/16 round 0}}}}
+|17s
+|{{Coins|{{#expr:3000/8/17*3600 round 0}}}}
+|-
+|[[File:Butler chathead.png|x50px]]
+|[[Butler]]
+|40
+|5,000 coins
+|[[Chocolate cake]]
+|Yes
+|20 items
+|{{Coins|{{#expr:5000/8 round 0}}}}
+|{{Coins|{{#expr:5000/8/20 round 0}}}}
+|12s
+|{{Coins|{{#expr:5000/8/12*3600 round 0}}}}
+|-
+|[[File:Demon butler chathead.png|x50px]]
+|[[Demon butler]]
+|50
+|10,000 coins
+|[[Curry]]
+|Yes
+|26 items
+|{{Coins|{{#expr:10000/8 round 0}}}}
+|{{Coins|{{#expr:10000/8/26 round 0}}}}
+|7s
+|{{Coins|{{#expr:10000/8/7*3600 round 0}}}}
+|}</onlyinclude>
+
+==Services==
+{{Servant services}}
+
+==Payment==
+Servants only accept money directly from the player's inventory or by storing coins in a [[servant's money bag]].
+
+After using a servant's paid services eight times, players are required to either pay or fire them. The servant cannot be used for anything else before the payment is made; the servant will temporarily keep the items and will not give them until the player pays. Any items that the servant is holding will be deposited in the bank if the player leaves the house or if the servant is fired.
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 14 January 2026
+|update = New Player Improvements Round 2
+|change = Servants now correctly repeat their last sawmill task when making [[Ironwood plank|ironwood]], [[Camphor plank|camphor]], and [[rosewood plank]]s.
+}}
+{{Subject changes
+|date = 30 July 2015
+|update = Custom F-Keys & Music Cape
+|change = It is now possible to call your PoH Servant using the house options menu found in settings.
+}}
+{{Subject changes
+|date = 30 April 2015
+|update = Mutagens, Mo & Much More
+|change = Added missing full stops on some POH Servant dialogue.
+}}
+{{Subject changes
+|date = 8 May 2014
+|update = Your banks, it has tabs!
+|change = POH Butlers now spawn more reliably when fetching items.
+}}
+{{Subject changes
+|date = 6 February 2007
+|update = Fremennik Isles
+|change = Servants will now require players to enter their [[Bank PIN]] when they ask them to withdraw items from their [[bank]].
+}}
+{{Subject changes footer}}
+
+==References==
+{{Reflist}}
+{{Servants}}
+
+[[Category:Bank PIN protection]]

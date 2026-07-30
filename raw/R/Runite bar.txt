@@ -1,0 +1,122 @@
+{{External|rs=Rune bar|rsc}}
+{{Infobox Item
+|name = Runite bar
+|image = [[File:Runite bar.png]]
+|release = [[13 August]] [[2001]]
+|update = Wilderness system online
+|members = No
+|quest = No
+|tradeable = Yes
+|equipable = No
+|stackable = No
+|noteable = Yes
+|options = Drop
+|examine = It's a bar of runite.
+|value = 5000
+|weight = 1.814
+|exchange = Yes
+|id = 2363
+}}
+[[File:Runite bar detail.png|120px|left]]
+'''Runite bars''' are used in the [[Smithing]] skill to smith various runite [[weaponry]] and [[armour]]. At level 85 Smithing, players can smelt a runite bar by using [[runite ore]] and 8 pieces of [[coal]] with a [[furnace]], granting 50 Smithing [[experience]] for smelting and 75 Smithing experience for smithing, yielding a net of 125 experience. 
+
+For [[free-to-play]], apart from smelting, the [[Chest_(Bryophyta's_lair)|chest in Bryophyta's lair]] is the only way of obtaining runite bars.
+
+Three of them can be obtained occasionally when opening the [[crystal chest]].
+
+A runite bar is required for [[Song of the Elves]]; [[Ironmen]] may choose to offer the buyable [[rune platelegs]] to the [[Nest (nice)|nest]] on the top of the [[Aldarin windmill]] as an easy way of quickly obtaining one.
+
+==Creation==
+<tabber>
+Standard=
+{{Recipe
+|skill1 = Smithing
+|skill1lvl = 85
+|skill1boostable = Yes
+|skill1exp = 50
+|members = No
+|ticks = 4
+|facilities = Furnace
+|mat1 = Runite ore
+|mat2 = Coal
+|mat2quantity = 8
+|output1 = Runite bar
+|output1subtxt = Normal furnace
+}}
+|-|
+Blast Furnace=
+{{Recipe
+|skill1 = Smithing
+|skill1lvl = 85
+|skill1boostable = Yes
+|skill1exp = 50
+|members = Yes
+|ticks = 11
+|ticksnote = Multiple bars are completed at once. Smelting process does not begin until sufficient runite ore and coal is deposited at once.
+|facilities = Blast Furnace
+|mat1 = Runite ore
+|mat2 = Coal
+|mat2quantity = 4
+|output1 = Runite bar
+|output1subtxt = Blast Furnace
+}}
+|-|
+Catalysed=
+{{Recipe
+|skill1 = Smithing
+|skill1lvl = 85
+|skill1boostable = Yes
+|skill1exp = 100
+|members = Yes
+|ticks = 4
+|facilities = Furnace
+|mat1 = Runite ore
+|mat2 = Coal
+|mat2quantity = 4
+|mat3 = Smithing catalyst
+|mat3cost = {{GEP|Kovac's grog}} * (15 / 300)
+|mat3costnote = Value based on the potential profit of using [[Foundry Reputation]] to instead purchase [[Kovac's grog]] from the [[Giants' Foundry Reward Shop]]
+|output1 = Runite bar
+|output1subtxt = Catalysed
+}}
+|-|
+Superheat=
+{{Recipe
+|skill1 = Smithing
+|skill1lvl = 85
+|skill1boostable = Yes
+|skill1exp = 50
+|skill2 = Magic
+|skill2lvl = 43
+|skill2boostable = Yes
+|skill2exp = 53
+|members = No
+|ticks = 3
+|mat1 = Runite ore
+|mat2 = Coal
+|mat2quantity = 8
+|mat3 = Nature rune
+|mat4 = Fire rune
+|mat4quantity = 4
+|output1 = Runite bar
+|output1subtxt = Superheat
+}}
+</tabber>
+
+==Money making==
+{{Mmgsection|Smithing rune items|Smelting runite bars at Blast Furnace}}
+
+==Smithing table==
+{{Smithing/Runite bar}}
+
+==Products==
+{{Uses material list|Runite bar}}
+
+==Item sources==
+{{Drop sources|Runite bar}}
+
+==Trivia==
+* Runite (referred to as ''rune'') was used as one of the tiers of post count badges on the [[RuneScape Forums|official Runescape Forums]]. Players needed to have made 5,000 posts to be given the rune badge.
+
+{{Bar}}
+{{Rune equipment}}

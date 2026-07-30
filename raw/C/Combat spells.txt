@@ -1,0 +1,975 @@
+{{External|rs}}
+[[File:Fire Wave.gif|frame|right|thumb|A snapshot of a [[Fire Wave]] cast.]]
+'''Combat spells''' are a type of magic spell used by players, mostly in battle, for their offensive capabilities. Combat spells can be separated into three sub-types. The first type of spells, offensive spells, are primarily used to deal magical damage against opponents. The second type, curse spells, are used to disable or debilitate an opponent, and make dealing damage easier or safer for the mage casting them. Finally, there are support spells, which offer a range of benefits to the caster, such as preventing damage, curing poison, and healing other players.
+
+==Offensive spells==
+Offensive spells result in a [[spell]]-related amount of [[experience]] when cast, but they also give experience depending on the amount of damage caused to the opponent. Each damage point caused by an offensive spell yields 2 [[Magic]] experience points (i.e. hitting a 30 with a spell yields the spell's base XP + 60 Magic XP) and 1.33 [[Hitpoint]] experience points. All offensive spells have an [[attack range]] of 10 squares. Generally, most offensive spells use some [[Air rune]]s in combination with some other "Combat" runes, though there are exceptions with the special spells such as ''[[Magic Dart]]''.
+
+A [[shield]] icon in the [[Combat Options]] panel represents 'defensive casting'. If this button is clicked instead of the regular option, the player will gain [[Defence]] experience whenever offensive spells are cast at the cost of receiving a reduced amount of Magic experience. Rather than 2 Magic experience points, defensive casting yields 1.33 Magic experience points and 1 Defence experience point for every damage point inflicted as well as the usual 1.33 Hitpoint experience points and base Magic experience that is earned for each cast.
+
+Offensive spells will occasionally splash upon contact with a target and thus deal no damage. When splashing, the caster will receive only the base experience for that spell and no additional experience. As a result, there is no physical difference between splashing with a spell and hitting a 0 with the same spell. The splash rate depends on five things:
+*The caster's Magic level
+*The Magic attack bonus of the equipment the caster is wearing
+*The target's Magic level
+*The target's Defence level (PvP only)
+*The Magic defence bonus of the equipment the target is wearing
+
+All spells have equal accuracy, and the magical accuracy is only derived from the current Magic level (and applicable boosts such as from potions or prayer) and Magic accuracy bonus from equipment. To maximise accuracy, especially in training and [[player killing]], players are advised to equip magic-boosting equipment, unequip magic-lowering equipment, and raise Magic levels.
+
+Some monsters are immune to all Magic damage except certain types of spells. For example, the bosses fought in the [[Mage Arena II]] can only be damaged by the corresponding [[God spells|god spell]] of the god they represent, [[Salarin the twisted]] can only be damaged by [[strike spells]], and [[Fareed]] can only be damaged by [[water spells]] via Magic.
+
+===Standard spellbook===
+Standard offensive spells consist primarily of element-based attacks. Some monsters have a partial weakness against them, in which the player's accuracy and damage are increased by 1% for each % the monster is vulnerable to it. For example, [[ice giant]]s, who have a 100% weakness to [[fire spells]], result in the player's accuracy and damage doubled.
+ 
+{|class="wikitable sortable" style="text-align:center; width:700px;"
+!class="unsortable"|Icon
+! class="unsortable" |[[Mobile]]<br/>icon
+!Spell
+!Level
+!class="unsortable"|[[Runes]]
+!Cost of runes
+!Cost with a suitable [[elemental staff]]
+!XP
+!Base Max hit<ref>Maximum hit may be increased by using equipment which increases [[magic damage]]. Please see the [[Maximum magic hit#Spellbook-Based|maximum magic hit]] page for complete statistics.</ref><ref>The max hit of every elemental spell will increase to match the highest level spell of that tier that the player has unlocked.</ref>
+![[Members]]
+|-
+|[[File:Wind Strike.png]]
+|[[File:Wind Strike icon (mobile).png]]
+|[[Wind Strike]]
+|1
+|{{RuneReq|Air=1|Mind=1}}
+|{{Coins|{{GEP|Air rune}}+{{GEP|Mind rune}}}}
+|{{Coins|{{GEP|Mind rune}}}}
+|5.5
+|2→8
+|{{members|no}}
+|-
+|[[File:Water Strike.png]]
+|[[File:Water Strike icon (mobile).png]]
+|[[Water Strike]]
+|5
+|{{RuneReq|Air=1|Water=1|Mind=1}}
+|{{Coins|{{GEP|Air rune}}+{{GEP|Water rune}}+{{GEP|Mind rune}}}}
+|{{Coins|{{GEP|Mind rune}}}}
+|7.5
+|4→8
+|{{members|no}}
+|-
+|[[File:Earth Strike.png]]
+|[[File:Earth Strike icon (mobile).png]]
+|[[Earth Strike]]
+|9
+|{{RuneReq|Air=1|Earth=2|Mind=1}}
+|{{Coins|{{GEP|Air rune}}+2*{{GEP|Earth rune}}+{{GEP|Mind rune}}}}
+|{{Coins|{{GEP|Mind rune}}}}
+|9.5
+|6→8
+|{{members|no}}
+|-
+|[[File:Fire Strike.png]]
+|[[File:Fire Strike icon (mobile).png]]
+|[[Fire Strike]]
+|13
+|{{RuneReq|Air=2|Fire=3|Mind=1}}
+|{{Coins|2*{{GEP|Air rune}}+3*{{GEP|Fire rune}}+{{GEP|Mind rune}}}}
+|{{Coins|{{GEP|Mind rune}}}}
+|11.5
+|8
+|{{members|no}}
+|-
+|[[File:Wind Bolt.png]]
+|[[File:Wind Bolt icon (mobile).png]]
+|[[Wind Bolt]]
+|17
+|{{RuneReq|Chaos=1|Air=2}}
+|{{Coins|2*{{GEP|Air rune}}+{{GEP|Chaos rune}}}}
+|{{Coins|{{GEP|Chaos rune}}}}
+|13.5
+|9→12
+|{{members|no}}
+|-
+|[[File:Water Bolt.png]]
+|[[File:Water Bolt icon (mobile).png]]
+|[[Water Bolt]]
+|23
+|{{RuneReq|Chaos=1|Air=2|Water=2}}
+|{{Coins|2*{{GEP|Air rune}}+2*{{GEP|Water rune}}+{{GEP|Chaos rune}}}}
+|{{Coins|{{GEP|Chaos rune}}}}
+|16.5
+|10→12
+|{{members|no}}
+|-
+|[[File:Earth Bolt.png]]
+|[[File:Earth Bolt icon (mobile).png]]
+|[[Earth Bolt]]
+|29
+|{{RuneReq|Chaos=1|Air=2|Earth=3}}
+|{{Coins|2*{{GEP|Air rune}}+3*{{GEP|Earth rune}}+{{GEP|Chaos rune}}}}
+|{{Coins|{{GEP|Chaos rune}}}}
+|19.5
+|11→12
+|{{members|no}}
+|-
+|[[File:Fire Bolt.png]]
+|[[File:Fire Bolt icon (mobile).png]]
+|[[Fire Bolt]]
+|35
+|{{RuneReq|Chaos=1|Air=3|Fire=4}}
+|{{Coins|3*{{GEP|Air rune}}+4*{{GEP|Fire rune}}+{{GEP|Chaos rune}}}}
+|{{Coins|{{GEP|Chaos rune}}}}
+|22.5
+|12
+|{{members|no}}
+|-
+|[[File:Crumble Undead.png]]
+|[[File:Crumble Undead icon (mobile).png]]
+|[[Crumble Undead]]
+|39
+|{{RuneReq|Air=2|Earth=2|Chaos=1}}
+|{{Coins|2*{{GEP|Air rune}}+2*{{GEP|Earth rune}}+{{GEP|Chaos rune}}}}
+|{{Coins|{{GEP|Chaos rune}}}}
+|24.5
+|15
+|{{members|no}}
+|-
+|[[File:Wind Blast.png]]
+|[[File:Wind Blast icon (mobile).png]]
+|[[Wind Blast]]
+|41
+|{{RuneReq|Death=1|Air=3}}
+|{{Coins|3*{{GEP|Air rune}}+{{GEP|Death rune}}}}
+|{{Coins|{{GEP|Death rune}}}}
+|25.5
+|13→16
+|{{members|no}}
+|-
+|[[File:Water Blast.png]]
+|[[File:Water Blast icon (mobile).png]]
+|[[Water Blast]]
+|47
+|{{RuneReq|Death=1|Air=3|Water=3}}
+|{{Coins|3*{{GEP|Air rune}}+3*{{GEP|Water rune}}+{{GEP|Death rune}}}}
+|{{Coins|{{GEP|Death rune}}}}
+|28.5
+|14→16
+|{{members|no}}
+|-
+|[[File:Iban Blast.png]]
+|[[File:Iban Blast icon (mobile).png]]
+|[[Iban Blast]]
+|50
+|{{RuneReq|Fire=5|Death=1}}+[[File:Iban's staff.png|link=Iban's staff]]
+|{{Coins|5*{{GEP|Fire rune}}+{{GEP|Death rune}}}}
+|{{NA}}
+|30
+|25
+|{{members|yes}}
+|-
+|[[File:Magic Dart.png]]
+|[[File:Magic Dart icon (mobile).png]]
+|[[Magic Dart]]
+|50
+|{{RuneReq|Mind=4|Death=1}}+[[File:Slayer's staff.png|link=Slayer's staff]]
+|{{Coins|4*{{GEP|Mind rune}}+{{GEP|Death rune}}}}
+|{{NA}}
+|30
+|15
+|{{members|yes}}
+|-
+|[[File:Earth Blast.png]]
+|[[File:Earth Blast icon (mobile).png]]
+|[[Earth Blast]]
+|53
+|{{RuneReq|Earth=4|Air=3|Death=1}}
+|{{Coins|3*{{GEP|Air rune}}+4*{{GEP|Earth rune}}+{{GEP|Death rune}}}}
+|{{Coins|{{GEP|Death rune}}}}
+|31.5
+|15→16
+|{{members|no}}
+|-
+|[[File:Fire Blast.png]]
+|[[File:Fire Blast icon (mobile).png]]
+|[[Fire Blast]]
+|59
+|{{RuneReq|Fire=5|Air=4|Death=1}}
+|{{Coins|4*{{GEP|Air rune}}+5*{{GEP|Fire rune}}+{{GEP|Death rune}}}}
+|{{Coins|{{GEP|Death rune}}}}
+|34.5
+|16
+|{{members|no}}
+|-
+|[[File:Saradomin Strike.png]]
+|[[File:Saradomin Strike icon (mobile).png]]
+|[[Saradomin Strike]]
+|60
+|{{RuneReq|Blood=2|Fire=2|Air=4}}+[[File:Saradomin staff.png|link=Saradomin staff]]
+|{{Coins|4*{{GEP|Air rune}}+2*{{GEP|Fire rune}}+2*{{GEP|Blood rune}}}}
+|{{NA}}
+|35
+|20
+|{{members|yes}}
+|-
+|[[File:Flames of Zamorak.png]]
+|[[File:Flames of Zamorak icon (mobile).png]]
+|[[Flames of Zamorak]]
+|60
+|{{RuneReq|Blood=2|Fire=4|Air=1}}+[[File:Zamorak staff.png|link=Zamorak staff]]
+|{{Coins|1*{{GEP|Air rune}}+4*{{GEP|Fire rune}}+2*{{GEP|Blood rune}}}}
+|{{NA}}
+|35
+|20
+|{{members|yes}}
+|-
+|[[File:Claws of Guthix.png]]
+|[[File:Claws of Guthix icon (mobile).png]]
+|[[Claws of Guthix]]
+|60
+|{{RuneReq|Blood=2|Fire=1|Air=4}}+[[File:Guthix staff.png|link=Guthix staff]]
+|{{Coins|4*{{GEP|Air rune}}+1*{{GEP|Fire rune}}+2*{{GEP|Blood rune}}}}
+|{{NA}}
+|35
+|20
+|{{members|yes}}
+|-
+|[[File:Wind Wave.png]]
+|[[File:Wind Wave icon (mobile).png]]
+|[[Wind Wave]]
+|62
+|{{RuneReq|Air=5|Blood=1}}
+|{{Coins|5*{{GEP|Air rune}}+1*{{GEP|Blood rune}}}}
+|{{Coins|{{GEP|Blood rune}}}}
+|36
+|17→20
+|{{members|yes}}
+|-
+|[[File:Water Wave.png]]
+|[[File:Water Wave icon (mobile).png]]
+|[[Water Wave]]
+|65
+|{{RuneReq|Water=7|Air=5|Blood=1}}
+|{{Coins|5*{{GEP|Air rune}}+7*{{GEP|Water rune}}+1*{{GEP|Blood rune}}}}
+|{{Coins|{{GEP|Blood rune}}}}
+|37.5
+|18→20
+|{{members|yes}}
+|-
+|[[File:Earth Wave.png]]
+|[[File:Earth Wave icon (mobile).png]]
+|[[Earth Wave]]
+|70
+|{{RuneReq|Earth=7|Air=5|Blood=1}}
+|{{Coins|5*{{GEP|Air rune}}+7*{{GEP|Earth rune}}+1*{{GEP|Blood rune}}}}
+|{{Coins|{{GEP|Blood rune}}}}
+|40
+|19→20
+|{{members|yes}}
+|-
+|[[File:Fire Wave.png]]
+|[[File:Fire Wave icon (mobile).png]]
+|[[Fire Wave]]
+|75
+|{{RuneReq|Fire=7|Air=5|Blood=1}}
+|{{Coins|5*{{GEP|Air rune}}+7*{{GEP|Fire rune}}+1*{{GEP|Blood rune}}}}
+|{{Coins|{{GEP|Blood rune}}}}
+|42.5
+|20
+|{{members|yes}}
+|-
+|[[File:Wind Surge.png]]
+|[[File:Wind Surge icon (mobile).png]]
+|[[Wind Surge]]
+|81
+|{{RuneReq|Wrath=1|Air=7}}
+|{{Coins|7*{{GEP|Air rune}}+1*{{GEP|Wrath rune}}}}
+|{{Coins|{{GEP|Wrath rune}}}}
+|44.5
+|21→24
+|{{members|yes}}
+|-
+|[[File:Water Surge.png]]
+|[[File:Water Surge icon (mobile).png]]
+|[[Water Surge]]
+|85
+|{{RuneReq|Wrath=1|Air=7|Water=10}}
+|{{Coins|7*{{GEP|Air rune}}+10*{{GEP|Water rune}}+1*{{GEP|Wrath rune}}}}
+|{{Coins|{{GEP|Wrath rune}}}}
+|46.5
+|22→24
+|{{members|yes}}
+|-
+|[[File:Earth Surge.png]]
+|[[File:Earth Surge icon (mobile).png]]
+|[[Earth Surge]]
+|90
+|{{RuneReq|Wrath=1|Air=7|Earth=10}}
+|{{Coins|7*{{GEP|Air rune}}+10*{{GEP|Earth rune}}+1*{{GEP|Wrath rune}}}}
+|{{Coins|{{GEP|Wrath rune}}}}
+|48.5
+|23→24
+|{{members|yes}}
+|-
+|[[File:Fire Surge.png]]
+|[[File:Fire Surge icon (mobile).png]]
+|[[Fire Surge]]
+|95
+|{{RuneReq|Wrath=1|Air=7|Fire=10}}
+|{{Coins|7*{{GEP|Air rune}}+10*{{GEP|Fire rune}}+1*{{GEP|Wrath rune}}}}
+|{{Coins|{{GEP|Wrath rune}}}}
+|50.5
+|24
+|{{members|yes}}
+|}
+<references/>
+
+===Arceuus spellbook===
+{|class="wikitable sortable" style="text-align:center; width:800px;"
+!class="unsortable"|Icon
+! class="unsortable" |[[Mobile]]<br/>icon
+!Spell
+!Level
+!class="unsortable"|[[Runes]]
+!Cost of runes
+!Cost with a suitable [[elemental staff]]
+!XP
+!Base Max hit<ref>Maximum hit may be increased by using equipment which increases [[magic damage]]. Please see the [[Maximum magic hit#Spellbook-Based|maximum magic hit]] page for complete statistics.</ref>
+!Effect
+|-
+|[[File:Ghostly Grasp.png]]
+|[[File:Ghostly Grasp icon (mobile).png]]
+|[[Ghostly Grasp]]
+|35
+|{{RuneReq|Air=4|Chaos=1}}
+|{{Coins|4*{{GEP|Air rune}}+1*{{GEP|Chaos rune}}}}
+|{{Coins|{{GEP|Chaos rune}}}}
+|22.5
+|12
+| style="text-align: left;" | 10% chance to bind the target for 1.2 seconds.
+|-
+|[[File:Inferior Demonbane.png]]
+|[[File:Inferior Demonbane icon (mobile).png]]
+|[[Inferior Demonbane]]
+|44
+|{{RuneReq|Fire=3|Chaos=1}}
+|{{Coins|4*{{GEP|Fire rune}}+1*{{GEP|Chaos rune}}}}
+|{{Coins|{{GEP|Chaos rune}}}}
+|27
+|16
+| style="text-align: left;" | Can only be cast on [[Demon (attribute)|demonic]] creatures. Damage and accuracy are increased by 25% if the caster is under the effects of the [[Mark of Darkness]] spell.
+|-
+|[[File:Skeletal Grasp.png]]
+|[[File:Skeletal Grasp icon (mobile).png]]
+|[[Skeletal Grasp]]
+|56
+|{{RuneReq|Earth=8|Death=1}}
+|{{Coins|8*{{GEP|Earth rune}}+1*{{GEP|Death rune}}}}
+|{{Coins|{{GEP|Death rune}}}}
+|33
+|17
+| style="text-align: left;" | 25% chance to bind the target for 1.8 seconds.
+|-
+|[[File:Superior Demonbane.png]]
+|[[File:Superior Demonbane icon (mobile).png]]
+|[[Superior Demonbane]]
+|62
+|{{RuneReq|Fire=5|Soul=1}}
+|{{Coins|8*{{GEP|Fire rune}}+1*{{GEP|Soul rune}}}}
+|{{Coins|{{GEP|Soul rune}}}}
+|36
+|23
+| style="text-align: left;" | Can only be cast on demonic creatures. Damage and accuracy are increased by 25% if the caster is under the effects of the Mark of Darkness spell.
+|-
+|[[File:Undead Grasp.png]]
+|[[File:Undead Grasp icon (mobile).png]]
+|[[Undead Grasp]]
+|79
+|{{RuneReq|Fire=12|Blood=1}}
+|{{Coins|12*{{GEP|Fire rune}}+1*{{GEP|Blood rune}}}}
+|{{Coins|{{GEP|Blood rune}}}}
+|46.5
+|24
+| style="text-align: left;" | 50% chance to bind the target for 2.4 seconds.
+|-
+|[[File:Dark Demonbane.png]]
+|[[File:Dark Demonbane icon (mobile).png]]
+|[[Dark Demonbane]]
+|82
+|{{RuneReq|Fire=7|Soul=2}}
+|{{Coins|12*{{GEP|Fire rune}}+2*{{GEP|Soul rune}}}}
+|{{Coins|2*{{GEP|Soul rune}}}}
+|43.5
+|30
+| style="text-align: left;" | Can only be cast on demonic creatures. Damage and accuracy are increased by 25% if the caster is under the effects of the Mark of Darkness spell.
+|}
+<references />
+
+===Ancient Magicks===
+{|class="wikitable sortable" style="text-align:center; width:800px;"
+!class="unsortable"|Icon
+! class="unsortable" |[[Mobile]]<br/>icon
+!Spell
+!Level
+!class="unsortable"|[[Runes]]
+!Cost of runes
+!Cost with a suitable [[elemental staff]]
+!XP
+!Base Max hit<ref>Maximum hit may be increased by using equipment which increases [[magic damage]]. Please see the [[Maximum magic hit#Spellbook-Based|maximum magic hit]] page for complete statistics.</ref>
+!Effect
+|-
+|[[File:Smoke Rush.png]]
+|[[File:Smoke Rush icon (mobile).png]]
+|[[Smoke Rush]]
+|50
+|{{RuneReq|Air=1|Fire=1|Chaos=2|Death=2}}
+|{{Coins|1*{{GEP|Air rune}}+1*{{GEP|Fire rune}}+2*{{GEP|Chaos rune}}+2*{{GEP|Death rune}}}}
+|{{Coins|2*{{GEP|Chaos rune}}+2*{{GEP|Death rune}}}}
+|30
+|13
+| style="text-align: left;" | [[Poison]]s target starting at 2 damage.
+|-
+|[[File:Shadow Rush.png]]
+|[[File:Shadow Rush icon (mobile).png]]
+|[[Shadow Rush]]
+|52
+|{{RuneReq|Soul=1|Death=2|Chaos=2|Air=1}}
+|{{Coins|1*{{GEP|Air rune}}+1*{{GEP|Soul rune}}+2*{{GEP|Chaos rune}}+2*{{GEP|Death rune}}}}
+|{{Coins|1*{{GEP|Soul rune}}+2*{{GEP|Chaos rune}}+2*{{GEP|Death rune}}}}
+|31
+|14
+| style="text-align: left;" | Reduces target's [[Attack]] level by 10%.
+|-
+|[[File:Blood Rush.png]]
+|[[File:Blood Rush icon (mobile).png]]
+|[[Blood Rush]]
+|56
+|{{RuneReq|Blood=1|Death=2|Chaos=2}}
+|{{Coins|1*{{GEP|Blood rune}}+2*{{GEP|Chaos rune}}+2*{{GEP|Death rune}}}}
+|{{Coins|1*{{GEP|Blood rune}}+2*{{GEP|Chaos rune}}+2*{{GEP|Death rune}}}}
+|33
+|15
+| style="text-align: left;" | Heals the caster for 25% of the damage inflicted on the target.
+|-
+|[[File:Ice Rush.png]]
+|[[File:Ice Rush icon (mobile).png]]
+|[[Ice Rush]]
+|58
+|{{RuneReq|Death=2|Chaos=2|Water=2}}
+|{{Coins|+2*{{GEP|Water rune}}+2*{{GEP|Chaos rune}}+2*{{GEP|Death rune}}}}
+|{{Coins|2*{{GEP|Chaos rune}}+2*{{GEP|Death rune}}}}
+|34
+|16
+| style="text-align: left;" | Freezes the target for 5 seconds.
+|-
+|[[File:Smoke Burst.png]]
+|[[File:Smoke Burst icon (mobile).png]]
+|[[Smoke Burst]]
+|62
+|{{RuneReq|Air=2|Fire=2|Chaos=4|Death=2}}
+|{{Coins|2*{{GEP|Air rune}}+2*{{GEP|Fire rune}}+4*{{GEP|Chaos rune}}+2*{{GEP|Death rune}}}}
+|{{Coins|+4*{{GEP|Chaos rune}}+2*{{GEP|Death rune}}}}
+|36
+|17
+| style="text-align: left;" | Hits a 3x3 area around a target. [[Poison]]s targets starting at 2 damage.
+|-
+|[[File:Shadow Burst.png]]
+|[[File:Shadow Burst icon (mobile).png]]
+|[[Shadow Burst]]
+|64
+|{{RuneReq|Soul=2|Chaos=4|Air=1|Death=2}}
+|{{Coins|1*{{GEP|Air rune}}+2*{{GEP|Soul rune}}+4*{{GEP|Chaos rune}}+2*{{GEP|Death rune}}}}
+|{{Coins|2*{{GEP|Soul rune}}+4*{{GEP|Chaos rune}}+2*{{GEP|Death rune}}}}
+|37
+|18
+| style="text-align: left;" | Hits a 3x3 area around a target. Reduces targets' [[Attack]] levels by 10% each.
+|-
+|[[File:Blood Burst.png]]
+|[[File:Blood Burst icon (mobile).png]]
+|[[Blood Burst]]
+|68
+|{{RuneReq|Death=2|Blood=2|Chaos=4}}
+|{{Coins|2*{{GEP|Blood rune}}+4*{{GEP|Chaos rune}}+2*{{GEP|Death rune}}}}
+|{{Coins|2*{{GEP|Blood rune}}+4*{{GEP|Chaos rune}}+2*{{GEP|Death rune}}}}
+|39
+|21
+| style="text-align: left;" | Hits a 3x3 area around a target. Heals the caster for 25% of the damage inflicted on the targets.
+|-
+|[[File:Ice Burst.png]]
+|[[File:Ice Burst icon (mobile).png]]
+|[[Ice Burst]]
+|70
+|{{RuneReq|Death=2|Chaos=4|Water=4}}
+|{{Coins|4*{{GEP|Water rune}}+4*{{GEP|Chaos rune}}+2*{{GEP|Death rune}}}}
+|{{Coins|4*{{GEP|Chaos rune}}+2*{{GEP|Death rune}}}}
+|40
+|22
+| style="text-align: left;" | Hits a 3x3 area around a target. Freezes targets for 10 seconds.
+|-
+|[[File:Smoke Blitz.png]]
+|[[File:Smoke Blitz icon (mobile).png]]
+|[[Smoke Blitz]]
+|74
+|{{RuneReq|Blood=2|Air=2|Death=2|Fire=2}}
+|{{Coins|2*{{GEP|Air rune}}+2*{{GEP|Fire rune}}+2*{{GEP|Blood rune}}+2*{{GEP|Death rune}}}}
+|{{Coins|2*{{GEP|Blood rune}}+2*{{GEP|Death rune}}}}
+|42
+|23
+| style="text-align: left;" | [[Poison]]s target starting at 4 damage.
+|-
+|[[File:Shadow Blitz.png]]
+|[[File:Shadow Blitz icon (mobile).png]]
+|[[Shadow Blitz]]
+|76
+|{{RuneReq|Soul=2|Blood=2|Air=2|Death=2}}
+|{{Coins|2*{{GEP|Air rune}}+2*{{GEP|Soul rune}}+2*{{GEP|Blood rune}}+2*{{GEP|Death rune}}}}
+|{{Coins|2*{{GEP|Soul rune}}+2*{{GEP|Blood rune}}+2*{{GEP|Death rune}}}}
+|43
+|24
+| style="text-align: left;" | Reduces target's [[Attack]] level by 15%.
+|-
+|[[File:Blood Blitz.png]]
+|[[File:Blood Blitz icon (mobile).png]]
+|[[Blood Blitz]]
+|80
+|{{RuneReq|Death=2|Blood=4}}
+|{{Coins|4*{{GEP|Blood rune}}+2*{{GEP|Death rune}}}}
+|{{Coins|4*{{GEP|Blood rune}}+2*{{GEP|Death rune}}}}
+|45
+|25
+| style="text-align: left;" | Heals the caster for 25% of the damage inflicted on the target.
+|-
+|[[File:Ice Blitz.png]]
+|[[File:Ice Blitz icon (mobile).png]]
+|[[Ice Blitz]]
+|82
+|{{RuneReq|Death=2|Blood=2|Water=3}}
+|{{Coins|3*{{GEP|Water rune}}+2*{{GEP|Blood rune}}+2*{{GEP|Death rune}}}}
+|{{Coins|2*{{GEP|Blood rune}}+2*{{GEP|Death rune}}}}
+
+|46
+|26
+| style="text-align: left;" | Freezes target for 15 seconds.
+|-
+|[[File:Smoke Barrage.png]]
+|[[File:Smoke Barrage icon (mobile).png]]
+|[[Smoke Barrage]]
+|86
+|{{RuneReq|Blood=2|Air=4|Death=4|Fire=4}}
+|{{Coins|4*{{GEP|Air rune}}+4*{{GEP|Fire rune}}+2*{{GEP|Blood rune}}+4*{{GEP|Death rune}}}}
+|{{Coins|2*{{GEP|Blood rune}}+4*{{GEP|Death rune}}}}
+|48
+|27
+| style="text-align: left;" | Hits a 3x3 area around a target. Poisons targets starting at 4 damage.
+|-
+|[[File:Shadow Barrage.png]]
+|[[File:Shadow Barrage icon (mobile).png]]
+|[[Shadow Barrage]]
+|88
+|{{RuneReq|Air=4|Soul=3|Blood=2|Death=4}}
+|{{Coins|4*{{GEP|Air rune}}+3*{{GEP|Soul rune}}+2*{{GEP|Blood rune}}+4*{{GEP|Death rune}}}}
+|{{Coins|3*{{GEP|Soul rune}}+2*{{GEP|Blood rune}}+4*{{GEP|Death rune}}}}
+|49
+|28
+| style="text-align: left;" | Hits a 3x3 area around a target. Reduces targets' [[Attack]] levels by 15%.
+|-
+|[[File:Blood Barrage.png]]
+|[[File:Blood Barrage icon (mobile).png]]
+|[[Blood Barrage]]
+|92
+|{{RuneReq|Death=4|Blood=4|Soul=1}}
+|{{Coins|1*{{GEP|Soul rune}}+4*{{GEP|Blood rune}}+4*{{GEP|Death rune}}}}
+|{{Coins|1*{{GEP|Soul rune}}+4*{{GEP|Blood rune}}+4*{{GEP|Death rune}}}}
+|51
+|29
+| style="text-align: left;" | Hits a 3x3 area around a target. Heals the caster for 25% of the damage inflicted on the targets.
+|-
+|[[File:Ice Barrage.png]]
+|[[File:Ice Barrage icon (mobile).png]]
+|[[Ice Barrage]]
+|94
+|{{RuneReq|Death=4|Blood=2|Water=6}}
+|{{Coins|6*{{GEP|Water rune}}+2*{{GEP|Blood rune}}+4*{{GEP|Death rune}}}}
+|{{Coins|2*{{GEP|Blood rune}}+4*{{GEP|Death rune}}}}
+|52
+|30
+| style="text-align: left;" | Hits a 3x3 area around a target. Freezes targets for 20 seconds.
+|}
+<references />
+
+==Curse spells==
+Curse spells are mainly used to cause a negative effect to its target other than damage. Curse spells are an underused part of [[Magic]], mainly because spellcasters have little time to waste on casting them when they could be casting offensive spells instead.
+
+In prolonged or group fights, using a curse spell or two at the beginning may be a good idea. Curses also are useful when competing for a [[monster]] [[respawn]] in [[single-way combat]], as the curse immediately engages the monster. Curse spells can only be used again on the same target once the first spell wore off, unless the curse 'splashes' and does not affect the opponent.
+
+===Standard spellbook===
+{|class="wikitable sortable" style="text-align:center; width:700px;"
+!class="unsortable"|Icon
+! class="unsortable" |[[Mobile]]<br/>icon
+!Spell
+!Level
+!class="unsortable"|[[Runes]]
+!XP
+![[Members]]
+!Effect
+|-
+|[[File:Confuse.png]]
+|[[File:Confuse icon (mobile).png]]
+|[[Confuse]]
+|3
+|{{RuneReq|Body=1|Earth=2|Water=3}}
+|13
+|{{members|no}}
+| style="text-align: left;" | Reduces the target's Attack by 5%.
+|-
+|[[File:Weaken.png]]
+|[[File:Weaken icon (mobile).png]]
+|[[Weaken]]
+|11
+|{{RuneReq|Body=1|Earth=2|Water=3}}
+|21
+|{{members|no}}
+| style="text-align: left;" | Reduces the target's Strength by 5%.
+|-
+|[[File:Curse.png]]
+|[[File:Curse icon (mobile).png]]
+|[[Curse]]
+|19
+|{{RuneReq|Body=1|Earth=3|Water=2}}
+|29
+|{{members|no}}
+| style="text-align: left;" | Reduces the target's Defence by 5%.
+|-
+|[[File:Bind.png]]
+|[[File:Bind icon (mobile).png]]
+|[[Bind]]
+|20
+|{{RuneReq|Nature=2|Earth=3|Water=3}}
+|30
+|{{members|no}}
+| style="text-align: left;" | Prevents the target from moving for 4.8 seconds.
+|-
+|[[File:Snare.png]]
+|[[File:Snare icon (mobile).png]]
+|[[Snare]]
+|50
+|{{RuneReq|Nature=3|Earth=4|Water=4}}
+|60
+|{{members|no}}
+| style="text-align: left;" | Prevents the target from moving for 9.6 seconds.
+|-
+|[[File:Vulnerability.png]]
+|[[File:Vulnerability icon (mobile).png]]
+|[[Vulnerability]]
+|66
+|{{RuneReq|Water=5|Earth=5|Soul=1}}
+|76
+|{{members|yes}}
+| style="text-align: left;" | Reduces the target's Defence by 10%.
+|-
+|[[File:Enfeeble.png]]
+|[[File:Enfeeble icon (mobile).png]]
+|[[Enfeeble]]
+|73
+|{{RuneReq|Earth=8|Water=8|Soul=1}}
+|83
+|{{members|yes}}
+| style="text-align: left;" | Reduces the target's Strength by 10%.
+|-
+|[[File:Entangle.png]]
+|[[File:Entangle icon (mobile).png]]
+|[[Entangle]]
+|79
+|{{RuneReq|Nature=4|Earth=5|Water=5}}
+|89
+|{{members|yes}}
+| style="text-align: left;" | Prevents the target from moving for 14.4 seconds.
+|-
+|[[File:Stun.png]]
+|[[File:Stun icon (mobile).png]]
+|[[Stun]]
+|80
+|{{RuneReq|Earth=12|Water=12|Soul=1}}
+|90
+|{{members|yes}}
+| style="text-align: left;" | Reduces the target's Attack by 10%.
+|-
+|[[File:Tele Block.png]]
+|[[File:Tele Block icon (mobile).png]]
+|[[Tele Block]]
+|85
+|{{RuneReq|Chaos=1|Law=1|Death=1}}
+|80
+|{{members|no}}
+| style="text-align: left;" | Prevents the target from teleporting for five minutes (half if they are using [[Protect from Magic]]).
+|}
+
+===Arceuus spellbook===
+{|class="wikitable sortable" style="text-align:center; width:700px;"
+!class="unsortable"|Icon
+! class="unsortable" |[[Mobile]]<br/>icon
+!Spell
+!Level
+!class="unsortable"|[[Runes]]
+!XP
+!Effect
+|-
+|[[File:Dark Lure.png]]
+|[[File:Dark Lure icon (mobile).png]]
+|[[Dark Lure]]
+|50
+|{{RuneReq|Nature=1|Death=1}}
+|60
+| style="text-align: left;" | Lures monsters to attack you, and stops them from [[retreat]]ing. Can also be cast on [[impling]]s.
+|-
+|[[File:Lesser Corruption.png]]
+|[[File:Lesser Corruption icon (mobile).png]]
+|[[Lesser Corruption]]
+|64
+|{{RuneReq|Death=1|Soul=2}}
+|75
+| style="text-align: left;" | 33% chance to inflict [[Corruption (status)|corruption]] on the caster's next [[successful hit]].
+|-
+|[[File:Greater Corruption.png]]
+|[[File:Greater Corruption icon (mobile).png]]
+|[[Greater Corruption]]
+|85
+|{{RuneReq|Blood=1|Soul=3}}
+|95
+| style="text-align: left;" | 66% chance to inflict corruption on the caster's next successful hit.
+|}
+
+==Support spells==
+Support spells are used to help support the player or their partners during a fight, and see the most usage during [[raids]]. Support spells range from healing players, sharing doses of [[potions]], and buffing the player's damage output.
+
+===Standard spellbook===
+{|class="wikitable sortable" style="text-align:center; width:700px;"
+!class="unsortable"|Icon
+! class="unsortable" |[[Mobile]]<br/>icon
+!Spell
+!Level
+!class="unsortable"|[[Runes]]
+!XP
+!Effect
+|-
+|[[File:Charge.png]]
+|[[File:Charge icon (mobile).png]]
+|[[Charge]]
+|80
+|{{RuneReq|Air=3|Fire=3|Blood=3}}
+|180
+| style="text-align: left;" | Increases the max hit of [[god spells]] from 20 to 30.
+|}
+
+===Arceuus spellbook===
+{|class="wikitable sortable" style="text-align:center; width:800px;"
+!class="unsortable"|Icon
+! class="unsortable" |[[Mobile]]<br/>icon
+!Spell
+!Level
+!class="unsortable"|[[Runes]]
+!XP
+!Effect
+|-
+|[[File:Resurrect Lesser Ghost.png]]
+|[[File:Resurrect Lesser Ghost icon (mobile).png]]
+|[[Resurrect Lesser Ghost]]
+|38
+|{{RuneReq|Air=10|Mind=5|Cosmic=1}}
+|55
+| style="text-align: left;" | Costing two [[prayer points]], the spell summons a [[lesser ghostly thrall]] that attacks the player's current target with [[magic]].
+|-
+|[[File:Resurrect Lesser Skeleton.png]]
+|[[File:Resurrect Lesser Skeleton icon (mobile).png]]
+|[[Resurrect Lesser Skeleton]]
+|38
+|{{RuneReq|Air=10|Mind=5|Cosmic=1}}
+|55
+| style="text-align: left;" | Costing two [[prayer points]], the spell summons a [[lesser skeletal thrall]] that attacks the player's current target with [[ranged]].
+|-
+|[[File:Resurrect Lesser Zombie.png]]
+|[[File:Resurrect Lesser Zombie icon (mobile).png]]
+|[[Resurrect Lesser Zombie]]
+|38
+|{{RuneReq|Air=10|Mind=5|Cosmic=1}}
+|55
+| style="text-align: left;" | Costing two [[prayer points]], the spell summons a [[lesser zombified thrall]] that attacks the player's current target with [[melee]].
+|-
+|[[File:Resurrect Superior Ghost.png]]
+|[[File:Resurrect Superior Ghost icon (mobile).png]]
+|[[Resurrect Superior Ghost]]
+|57
+|{{RuneReq|Earth=10|Death=5|Cosmic=1}}
+|70
+| style="text-align: left;" | Costing four [[prayer points]], the spell summons a [[superior ghostly thrall]] that attacks the player's current target with [[magic]].
+|-
+|[[File:Resurrect Superior Skeleton.png]]
+|[[File:Resurrect Superior Skeleton icon (mobile).png]]
+|[[Resurrect Superior Skeleton]]
+|57
+|{{RuneReq|Earth=10|Death=5|Cosmic=1}}
+|70
+| style="text-align: left;" | Costing four [[prayer points]], the spell summons a [[superior skeletal thrall]] that attacks the player's current target with [[ranged]].
+|-
+|[[File:Resurrect Superior Zombie.png]]
+|[[File:Resurrect Superior Zombie icon (mobile).png]]
+|[[Resurrect Superior Zombie]]
+|57
+|{{RuneReq|Earth=10|Death=5|Cosmic=1}}
+|70
+| style="text-align: left;" | Costing four [[prayer points]], the spell summons a [[superior zombified thrall]] that attacks the player's current target with [[melee]].
+|-
+|[[File:Mark of Darkness.png]]
+|[[File:Mark of Darkness icon (mobile).png]]
+|[[Mark of Darkness]]
+|59
+|{{RuneReq|Cosmic=1|Soul=1}}
+|70
+| style="text-align: left;" | Gives various offensive buffs to oneself that lasts for a set amount of time.
+|-
+|[[File:Ward of Arceuus.png]]
+|[[File:Ward of Arceuus icon (mobile).png]]
+|[[Ward of Arceuus]]
+|73
+|{{RuneReq|Cosmic=1|Nature=2|Soul=4}}
+|83
+| style="text-align: left;" | Gives various defensive buffs to oneself that lasts for a set amount of time.
+|-
+|[[File:Resurrect Greater Ghost.png]]
+|[[File:Resurrect Greater Ghost icon (mobile).png]]
+|[[Resurrect Greater Ghost]]
+|76
+|{{RuneReq|Fire=10|Blood=5|Cosmic=1}}
+|70
+| style="text-align: left;" | Costing six [[prayer points]], the spell summons a [[greater ghostly thrall]] that attacks the player's current target with [[magic]].
+|-
+|[[File:Resurrect Greater Skeleton.png]]
+|[[File:Resurrect Greater Skeleton icon (mobile).png]]
+|[[Resurrect Greater Skeleton]]
+|76
+|{{RuneReq|Fire=10|Blood=5|Cosmic=1}}
+|70
+| style="text-align: left;" | Costing six [[prayer points]], the spell summons a [[greater skeletal thrall]] that attacks the player's current target with [[ranged]].
+|-
+|[[File:Resurrect Greater Zombie.png]]
+|[[File:Resurrect Greater Zombie icon (mobile).png]]
+|[[Resurrect Greater Zombie]]
+|76
+|{{RuneReq|Fire=10|Blood=5|Cosmic=1}}
+|70
+| style="text-align: left;" | Costing six [[prayer points]], the spell summons a [[greater zombified thrall]] that attacks the player's current target with [[melee]].
+|}
+
+===Lunar spellbook===
+{|class="wikitable sortable" style="text-align:center; width:800px;"
+!class="unsortable"|Icon
+! class="unsortable" |[[Mobile]]<br/>icon
+!Spell
+!Level
+!class="unsortable"|[[Runes]]
+!XP
+!Effect
+|-
+|[[File:Monster Examine.png]]
+|[[File:Monster Examine icon (mobile).png]]
+|[[Monster Examine]]
+|66
+|{{RuneReq|Astral=1|Cosmic=1|Mind=1}}
+|61
+| style="text-align: left;" | Displays information about the monster the spell is casted on, such as its combat stats, defensive bonuses, and whether it can be killed as part of a [[Slayer task]].
+|-
+|[[File:Cure Other.png]]
+|[[File:Cure Other icon (mobile).png]]
+|[[Cure Other]]
+|68
+|{{RuneReq|Astral=1|Law=1|Earth=10}}
+|65
+| style="text-align: left;" | Cures a targeted player that is [[poison]]ed. The targeted player must have '''Accept Aid''' turned on.
+|-
+|[[File:Cure Me.png]]
+|[[File:Cure Me icon (mobile).png]]
+|[[Cure Me]]
+|71
+|{{RuneReq|Astral=2|Law=1|Cosmic=2}}
+|69
+| style="text-align: left;" | Cures the caster of poison as though they had taken an [[antipoison]].
+|-
+|[[File:Cure Group.png]]
+|[[File:Cure Group icon (mobile).png]]
+|[[Cure Group]]
+|74
+|{{RuneReq|Astral=2|Law=2|Cosmic=2}}
+|74
+| style="text-align: left;" | Cures all players of poison within a 3x3 square area of the caster (including standing on the caster's square). Players need to have '''Accept Aid''' turned on in order to benefit from this spell.
+|-
+|[[File:Stat Spy.png]]
+|[[File:Stat Spy icon (mobile).png]]
+|[[Stat Spy]]
+|75
+|{{RuneReq|Astral=2|Cosmic=1|Body=5}}
+|76
+| style="text-align: left;" | Cast on other players to see their combat stats as well as non-combat stats. It also shows their current stats, i.e. their current hitpoints and prayer points.
+|-
+|[[File:Dream.png]]
+|[[File:Dream icon (mobile).png]]
+|[[Dream]]
+|79
+|{{RuneReq|Astral=2|Cosmic=1|Body=5}}
+|82
+| style="text-align: left;" | Puts the caster into a dream-like state where hitpoints recharge at three times the normal rate (1 hitpoint every 20 seconds). The caster will stay in this state until they move or reach full health.
+|-
+|[[File:Stat Restore Pot Share.png]]
+|[[File:Stat Restore Pot Share icon (mobile).png]]
+|[[Stat Restore Pot Share]]
+|81
+|{{RuneReq|Astral=2|Earth=10|Water=10}}
+|84
+| style="text-align: left;" | Casting this on a [[stat restore potion]] causes the caster to administer 1 dose to each player in a 3x3 square area (including standing on the caster's square) if they have '''Accept Aid''' turned on.
+|-
+|[[File:Boost Potion Share.png]]
+|[[File:Boost Potion Share icon (mobile).png]]
+|[[Boost Potion Share]]
+|84
+|{{RuneReq|Astral=3|Earth=12|Water=10}}
+|88
+| style="text-align: left;" | Casting this on almost any potion causes the caster to administer 1 dose to each player in a 3x3 square area (including standing on the caster's square) if they have '''Accept Aid''' turned on.
+|-
+|[[File:Energy Transfer.png]]
+|[[File:Energy Transfer icon (mobile).png]]
+|[[Energy Transfer]]
+|91
+|{{RuneReq|Astral=3|Law=2|Nature=1}}
+|100
+| style="text-align: left;" | Transfers to the targeted player 100% of the caster's [[special attack]] energy and some of their [[Running|run]] energy. Cannot be cast unless the caster has a full special attack energy bar. Players must have '''Accept Aid''' turned on to benefit from this spell.
+|-
+|[[File:Heal Other.png]]
+|[[File:Heal Other icon (mobile).png]]
+|[[Heal Other]]
+|92
+|{{RuneReq|Astral=3|Law=3|Blood=1}}
+|101
+| style="text-align: left;" | Transfers 75% of the caster's current [[Hitpoints]] to the targeted player. The targeted player must have '''Accept Aid''' turned on to be healed by this spell.
+|-
+|[[File:Vengeance Other.png]]
+|[[File:Vengeance Other icon (mobile).png]]
+|[[Vengeance Other]]
+|93
+|{{RuneReq|Astral=3|Earth=10|Death=2}}
+|108
+| style="text-align: left;" | The targeted player will be under the effect of the [[Vengeance]] spell. The targeted player must have '''Accept Aid''' turned on to receive this benefit.
+|-
+|[[File:Vengeance.png]]
+|[[File:Vengeance icon (mobile).png]]
+|[[Vengeance]]
+|94
+|{{RuneReq|Astral=4|Earth=10|Death=2}}
+|112
+| style="text-align: left;" | The next damaging attack that hits the caster will also hit the opponent dealing the damage for up to 75% of the original damage dealt.
+|-
+|[[File:Heal Group.png]]
+|[[File:Heal Group icon (mobile).png]]
+|[[Heal Group]]
+|95
+|{{RuneReq|Astral=4|Law=6|Blood=3}}
+|124
+| style="text-align: left;" | Transfers 75% of the caster's current [[Hitpoints]] among injured players who are within a 3x3 square area of the caster (including standing on the caster's square). Players must have '''Accept Aid''' turned on to benefit from this spell.
+|}
+
+{{Combat spells}}

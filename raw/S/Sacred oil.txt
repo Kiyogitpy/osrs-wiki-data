@@ -1,0 +1,153 @@
+{{External|rs|dw=Sacred Oil}}
+{{otheruses|def=no|other sacred items or objects|Sacred (disambiguation)}}
+{{Infobox Item
+|defver = 4
+|version1 = 1 dose
+|version2 = 2 dose
+|version3 = 3 dose
+|version4 = 4 dose
+|bucketname1 = (1)
+|bucketname2 = (2)
+|bucketname3 = (3)
+|bucketname4 = (4)
+|name1 = Sacred oil(1)
+|name2 = Sacred oil(2)
+|name3 = Sacred oil(3)
+|name4 = Sacred oil(4)
+|image1 = [[File:Sacred oil(1).png]]
+|image2 = [[File:Sacred oil(2).png]]
+|image3 = [[File:Sacred oil(3).png]]
+|image4 = [[File:Sacred oil(4).png]]
+|release = [[18 October]] [[2004]]
+|update = Mortton Shades and Mage Armour
+|members = Yes
+|quest = No
+|tradeable = Yes
+|equipable = No
+|stackable = No
+|noteable = Yes
+|options = Empty, Drop
+|examine1 = 1 dose of sacred Oil.
+|examine2 = 2 doses of sacred Oil.
+|examine3 = 3 doses of sacred Oil.
+|examine4 = 4 doses of sacred Oil.
+|value1 = 60
+|value2 = 75
+|value3 = 90
+|value4 = 100
+|weight1 = 0.020
+|weight2 = 0.025
+|weight3 = 0.030
+|weight4 = 0.035
+|exchange = Yes
+|id1 = 3436
+|id2 = 3434
+|id3 = 3432
+|id4 = 3430
+}}
+{{Synced switch
+|version1 = [[File:Sacred oil(1) detail.png|left|120px]]
+|version2 = [[File:Sacred oil(2) detail.png|left|120px]]
+|version3 = [[File:Sacred oil(3) detail.png|left|120px]]
+|version4 = [[File:Sacred oil(4) detail.png|left|120px|class=pageimage]]
+}}
+'''Sacred oil''' is a vial of blessed [[olive oil]] that is used to make [[pyre logs]]. It is obtained from the [[Shades of Mort'ton (minigame)|Shades of Mort'ton minigame]], by using vials of olive oil on the [[Fire altar (Flamtaer)|fire altar]], once the temple has been fully repaired and the altar lit. Converting olive oil to sacred oil costs sanctity points, which are gained by repairing the temple's walls or by killing the [[loar shade]]s that attack the temple. Each dose of olive oil costs about 0.9% sanctity to convert; a 4-dose vial of olive oil will cost about 3.6% sanctity to convert into sacred oil. Additionally, players must have at least 10% sanctity in order to convert olive oil into sacred oil.
+
+Sacred oil's sole use is to create pyre logs, which may be used to cremate the remains of various shades. Pyre logs are made by adding sacred oil to [[Log (disambiguation)|logs]], which grants 5 [[Firemaking]] experience per dose of oil used on the log. Different logs require different amounts of sacred oil, with low-end logs requiring 2 doses, mid-tier logs requiring 3 doses, and high-end logs requiring 4 doses. 
+
+'''Note:''' Players who haven't completed the [[Shades of Mort'ton]] quest '''will not''' be able to use sacred oil to create pyre logs. Attempting to do so gives the message {{mes|This sacred oil doesn't seem fresh. You should make your own.}}
+
+Cremating shade remains in [[Mort'ton]] is necessary to obtain various keys that allow access to the [[Shade Catacombs]] and the reward chests within. In both cases, Firemaking and [[Prayer]] experience are gained in the process.
+
+==Creation==
+{{Switch infobox
+|text1 = 1 dose
+|item1 = {{Recipe
+|skill1 = Herblore
+|skill1lvl = 1
+|skill1exp = 0
+|notes = {{SCP|Quest}} [[Shades of Mort'ton]]<br/>{{SCP|Minigame}} 10% sanctity in the [[Shades of Mort'ton (minigame)|Shades of Mort'ton minigame]]
+|members = Yes
+|ticks = 1
+|facilities = Fire altar (Flamtaer)
+|mat1 = Olive oil(1)
+|output1 = Sacred oil(1)
+}}
+|text2 = 2 dose
+|item2 = {{Recipe
+|skill1 = Herblore
+|skill1lvl = 1
+|skill1exp = 0
+|notes = {{SCP|Quest}} [[Shades of Mort'ton]]<br/>{{SCP|Minigame}} 10% sanctity in the [[Shades of Mort'ton (minigame)|Shades of Mort'ton minigame]]
+|members = Yes
+|ticks = 1
+|facilities = Fire altar (Flamtaer)
+|mat1 = Olive oil(2)
+|output1 = Sacred oil(2)
+}}
+|text3 = 3 dose
+|item3 = {{Recipe
+|skill1 = Herblore
+|skill1lvl = 1
+|skill1exp = 0
+|notes = {{SCP|Quest}} [[Shades of Mort'ton]]<br/>{{SCP|Minigame}} 10% sanctity in the [[Shades of Mort'ton (minigame)|Shades of Mort'ton minigame]]
+|members = Yes
+|ticks = 1
+|facilities = Fire altar (Flamtaer)
+|mat1 = Olive oil(3)
+|output1 = Sacred oil(3)
+}}
+|text4 = 4 dose
+|item4 = {{Recipe
+|skill1 = Herblore
+|skill1lvl = 1
+|skill1exp = 0
+|notes = {{SCP|Quest}} [[Shades of Mort'ton]]<br/>{{SCP|Minigame}} 10% sanctity in the [[Shades of Mort'ton (minigame)|Shades of Mort'ton minigame]]
+|members = Yes
+|ticks = 1
+|facilities = Fire altar (Flamtaer)
+|mat1 = Olive oil(4)
+|output1 = Sacred oil(4)
+}}
+}}
+
+==Money making==
+{{Mmgsection|Making sacred oil}}
+
+==Products==
+Creating pyre logs makes use of a "Make-X" menu and processing queue. While processing, an item is created every 4 game ticks.
+
+{{Uses material list|Sacred oil(1)|Sacred oil(2)|Sacred oil(3)|Sacred oil(4)}}
+
+==Price per dose==
+{{Price per dose|Sacred oil}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 31 July 2024
+|update = QoL Improvements & Further Deadman: Armageddon Tweaks
+|change = Adjusted the Firemaking XP of making Pyre Logs to be a flat 5 XP per dose of Sacred Oil consumed, instead of a variable rate based on how many doses are in the vial.
+
+Previously, experience gained was based on the number of doses in the vial prior to usage. This still used the same number of oil doses, but provided different amounts of experience. 2-dose oil provided 10 experience, 3-dose oil provided 12 experience, and 4-dose oil provided 16 experience.
+
+Additionally, a 'make-all' menu will now appear when using sacred oil to make pyre logs.
+}}
+{{Subject changes
+|date = 15 April 2016
+|update = Bank Placeholder Feedback Changes
+|change = Half full potions could now be turned into bank placeholders.
+}}
+{{Subject changes
+|daterange = 26 April –<br/>6 June 2005
+|change = The item's examine was changed from "''n doses of sacred oil''"{{sic}} to "''n doses of sacred oil.''"
+}}
+{{Subject changes
+|daterange = 7 – 14 March 2005
+|change = An "Empty" option was added.
+}}
+{{Subject changes footer}}
+
+{{Shades of Mort'ton}}
+{{Shades of Mort'ton (minigame)}}
+{{Potions}}

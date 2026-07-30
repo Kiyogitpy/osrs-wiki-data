@@ -1,0 +1,164 @@
+{{Otheruses|the [[area effect]]|other articles related to darkness|Darkness (disambiguation)}}
+{{Infobox Mechanic
+|name = Darkness
+|image = [[File:Darkness.gif]]
+|release = [[17 June]] [[2002]]
+|update = Latest RuneScape News (17 June 2002)
+|type = [[Area effect]]
+|lethal = Yes
+|protection = [[Light sources]]
+|map = See below
+}}
+'''Darkness''' is a game mechanic that darkens the player's screen. Not having a [[Light sources|light source]] in the darkest areas will cause rapid damage from biting insects, and the player will be unable to attack anything. The damage is lethal.
+
+Light sources can dispel darkness to varying degrees, though even the dimmest will prevent damage from biting insects. Some dark areas have environmental hazards or hostile monsters that can extinguish weaker light sources, with higher tier light sources being resistant to these hazards while also being brighter.
+
+==Darkness levels==
+There are three different levels of darkness which may be encountered:
+{| class="wikitable" style="width:480px"
+! Level !! Effect
+|-
+|style="text-align:center"|1
+|Slightly dims the player's screen.
+|-
+|style="text-align:center"|2
+|Darkens the player's screen even more, potentially making it difficult to see the environment, but still has no penalties.
+|-
+|style="text-align:center"|3
+|Almost completely obscures the player's screen. Without a light source, it is impossible to attack anything. After 9 seconds the player is warned, "You hear tiny insects skittering over the ground...". After another 9 seconds, there will be another message, {{mes|{{color|red|Tiny biting insects swarm all over you!}}}} and one point of damage will be dealt after a set amount of ticks based on the location. This damage cannot be reduced by any means, but will stop upon igniting a light source or leaving the dark area. Logging out and back in will reset the damage timer.
+|}
+
+==Dark areas==
+The following is a list of dark areas and whether each has biting insects or explosive gas, and also notes the insects' attack delay in [[RuneScape clock|ticks]]:
+{| class="wikitable sortable align-center-2 align-center-3 align-center-4 align-center-5"
+! Location !! Darkness !! Insects || Gas || Ticks between<br>insect damage
+|-
+|[[Abandoned Mine#Level 6|Abandoned Mine]] bottom floor{{Refn|[[Glowing fungus]] must be used for the bottom floor. Normal light sources will be extinguished and [[tinderbox]]es will get drenched.}}
+|1
+|No
+|No
+|{{NA}}
+|-
+|[[Chasm of Tears]]
+|2
+|No
+|No
+|{{NA}}
+|-
+|[[Crombwick Manor]] upper level
+|1
+|No
+|No
+|{{NA}}
+|-
+|[[Dorgesh-Kaan mine]]
+|3
+|{{No|Yes}}
+|No
+|
+|-
+|[[Dorgesh-Kaan South Dungeon]]
+|3
+|{{No|Yes}}
+|No
+|
+|-
+|[[Enakhra's Temple]] shadow puzzle room
+|
+|{{No|Yes}}{{efn|group=c|Insects permanently disappear after lighting all six [[Brazier (Enakhra's Lament)|braziers]].}}
+|No
+|
+|-
+|[[Genie (Spirits of the Elid|Genie's]] crevice
+|3
+|{{No|Yes}}
+|No
+|1
+|-
+|[[Kruk's Dungeon]]
+|3
+|{{No|Yes}}
+|No
+|
+|-
+|[[Lumbridge Swamp Caves]]
+|3
+|{{No|Yes}}
+|{{No|Yes}}
+|1
+|-
+|[[Mole Hole]]
+|3
+|{{No|Yes}}
+|No
+|
+|-
+|[[Mos Le'Harmless Cave]]
+|3
+|{{No|Yes}}
+|No
+|
+|-
+|[[Shayzien Crypts]]
+|3
+|{{No|Yes}}
+|No
+|-
+|[[Skavid Caves]]
+|3
+|{{No|Yes}}{{efn|group=c|{{fact|Not observed; could be speedrunning, D&I, or never was. Might be watchtower completion or fire pits}}}}
+|No
+|{{NA}}
+|-
+|[[Slayer Tower]] basement
+|1
+|No
+|No
+|{{NA}}
+|-
+|[[Sophanem Dungeon]]
+|3
+|{{No|Yes}}
+|No
+|1
+|-
+|[[Temple of Ikov (dungeon)|Temple of Ikov]] lower level{{Refn|Any light source will provide full brightness. Without one, only a few tiles around the stairs can be walked on. Getting rid of the light source will eject the player from the room.}}
+|1
+|No
+|No
+|{{NA}}
+|-
+|[[Ver Sinhaza]]{{Refn|Light sources do not remove the darkness effect here.}}
+|1
+|No
+|No
+|{{NA}}
+|-
+|[[God Wars Dungeon#Zamorak's Fortress|Zamorak's Fortress]]{{Refn|[[Saradomin's light]] must be consumed to lift the supernatural darkness. Normal light sources do not work.}}
+|1
+|No
+|No
+|{{NA}}
+|}
+{{Reflist}}
+{{Notelist}}
+
+==Dispelling darkness==
+{{main|Light sources#Light sources}}
+The darkness level in an area is reduced by the cumulative strength of all carried and equipped light sources. Thus, carrying a [[candle]] in level 3 darkness will reduce the darkness to level 2, and another candle would reduce it to level 1.
+
+A [[Fire of Eternal Light]] can be lit in the Lumbridge Swamp Caves, the Mole Hole, and the Mos Le'Harmless Cave to permanently dispel the darkness there, making a light source unnecessary.
+
+==Lumbridge Swamp Caves==
+{{Map|x=3169|y=9571|mtype=square|r=4.5|mapID=-1|align=right|zoom=3|width=220|height=220|caption=The region inside which players are forgiven for lacking a light source.}}
+If players are near the entrance to the [[Lumbridge Swamp Caves]] the moment {{Mes|Tiny biting insects swarm all over you!}} appears in the chatbox, they will automatically path toward the exit and leave the caves, accompanied by the message {{Mes|You manage to find your way to the exit.}} This forced movement respects the current [[Energy|run/walk setting]]. No damage is dealt by the invisible insects if the swarming begins immediately adjacent to the ladder.
+
+==Trivia==
+*Entering areas in the Temple of Ikov and the Abandoned Mine without a light source does not dim the screen, but rather teleports the player to a darkened copy of the normal room. Scenery in these areas are coloured black.
+{|
+|{{Map|align=left|mapID=-1|x=2721|y=4577|width=200|height=200|caption=Dark copy of level 6 of the Abandoned Mine.}}
+|{{Map|align=left|mapID=-1|x=2646|y=9753|width=200|height=200|caption=Light and dark copies of the [[boots of lightness]] room.}}
+|[[File:Chair (Temple of Ikov).png|thumb|left|x200px|A [[Chair (Temple of Ikov)|chair]] near the boots of lightness.]]
+|}
+
+{{Area effects}}

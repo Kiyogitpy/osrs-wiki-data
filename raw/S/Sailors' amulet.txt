@@ -1,0 +1,112 @@
+{{Infobox Item
+|defver = 2
+|version1 = Inert
+|version2 = Charged
+|name1 = Sailors' amulet (inert)
+|name2 = Sailors' amulet
+|image1 = [[File:Sailors' amulet (inert).png]]
+|image2 = [[File:Sailors' amulet.png]]
+|release = [[19 November]] [[2025]]
+|update = Sailing is OUT TODAY!
+|members = Yes
+|quest = No
+|tradeable = No
+|equipable = Yes
+|stackable = No
+|noteable = No
+|options1 = Wear, Inspect, Destroy
+|options2 = Wear, Teleport (The Pandemonium, Port Roberts, Red Rock, Deepfin Point), Check, Destroy
+|destroy = You'll need to find another while salvaging shipwrecks.
+|examine1 = An old crewhand's trinket. It currently doesn't seem to do anything.
+|examine2 = An old crewhand's trinket.
+|value1 = 350
+|value2 = 351
+|alchable1 = Yes
+|alchable2 = No
+|weight = 0.060
+|id1 = 32398
+|id2 = 32399
+|leagueRegion = No
+}}
+{{Synced switch
+|version1 = [[File:Sailors' amulet (inert) detail.png|130px|left]]
+|version2 = [[File:Sailors' amulet detail.png|130px|left]]
+}}
+{{Confuse|Medallion of the deep}}
+The '''sailors' amulet''' is an item that can be obtained as loot when sorting through [[salvage]] obtained from [[shipwreck salvaging]]. The amulet allows the player to teleport to [[the Pandemonium]], [[Port Roberts]], [[Red Rock]], and [[Deepfin Point]]. In order to make use of the amulet's destinations, the player must activate their corresponding [[Sailors' Marker]] there. 
+
+The amulet uses one charge per teleport. Ten charges can be added by using one [[law rune]] and 10 [[water rune]]s on the amulet, up to a maximum of 10,000 charges. This makes the cost of ''ten'' charges {{NoCoins|({{GEP|Law rune|1}}+{{GEP|Water rune|10}})|c}} and the cost of fully charging it {{NoCoins|({{GEP|Law rune|1000}}+{{GEP|Water rune|10000}})|c}}. The amulet '''cannot be uncharged'''. No experience points are granted when charging the amulet, and rune-saving equipment such as a [[staff of water]] cannot be used to decrease the rune cost.
+
+The amulet's capabilities are at its best when the player has access to Deepfin Point with level 67 [[Sailing]], as the teleport places the player [[Fastest bank teleports|around eight tiles]] from the [[bank chest]], making it incredibly useful for players who do not have a [[Crafting cape]] for a quick bank. The Deepfin Point teleport is also very close to a [[furnace]], [[anvil]], and [[charter ship]].
+
+Only one sailors' amulet can be owned at a time. If lost, players must sort through salvage for another one.
+
+==Combat stats==
+{{Infobox Bonuses
+|version1 = Inert
+|version2 = Active
+|astab = 0
+|aslash = 0
+|acrush = 0
+|amagic = 0
+|arange = 0
+|dstab = 0
+|dslash = 0
+|dcrush = 0
+|dmagic = 0
+|drange = 0
+|str = 0
+|rstr = 0
+|mdmg = 0
+|prayer = 0
+|slot = neck
+|image1 = [[File:Sailors' amulet (inert) equipped male.png]]
+|image2 = [[File:Sailors' amulet equipped male.png]]
+|altimage1 = [[File:Sailors' amulet (inert) equipped female.png]]
+|altimage2 = [[File:Sailors' amulet equipped female.png]]
+}}
+
+==Teleportation options==
+The teleport to [[The Pandemonium]] is unlocked by default. To use the teleports to [[Port Roberts]], [[Red Rock]], and [[Deepfin Point]], the player must first inspect the [[Sailors' Marker]] on their docks. The Red Rock teleport requires partial completion of the quest [[The Red Reef]] to land at the port and be able to inspect the Sailors' Marker.
+
+{| class="wikitable"
+!Location
+!Teleport destination
+!Unlock location
+|-
+|[[The Pandemonium]]
+|{{Map|text=Maplink|x=3058|y=2974|r=1.5|mtype=square|width=200|height=200|zoom=3}}
+|{{NA}}
+|-
+|[[Port Roberts]] ({{SCP|Sailing|50}})
+|{{Map|text=Maplink|x=1889|y=3292|r=1.5|mtype=square|width=200|height=200|zoom=3}}
+|{{Map|text=Maplink|x=1902|y=3304|mtype=pin|width=200|height=200|group=unlocks}}
+|-
+|[[Red Rock]] ({{SCP|Sailing|52}})
+|{{Map|text=Maplink|x=2797|y=2521|r=1.5|mtype=square|width=200|height=200|zoom=3}}
+|{{Map|text=Maplink|x=2803|y=2523|mtype=pin|width=200|height=200|group=unlocks}}
+|-|-
+|[[Deepfin Point]] ({{SCP|Sailing|67}})
+|{{Map|text=Maplink|x=1943|y=2758|r=1.5|mtype=square|width=200|height=200|zoom=3}}
+|{{Map|text=Maplink|x=1936|y=2766|mtype=pin|width=200|height=200|group=unlocks}}
+|}
+
+==Item sources==
+{{Drop sources|Sailors' amulet (inert)}}
+
+==Transcript==
+{{hastranscript|item}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 20 May 2026
+|update = The Red Reef is Out Today!
+|change = [[Red Rock]] was added as a possible teleport destination.
+}}
+{{Subject changes footer}}
+
+{{Amulets}}
+{{Teleportation items}}
+[[Category:Collection log items]]
+[[Category:Items with charges]]

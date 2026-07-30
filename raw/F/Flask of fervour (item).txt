@@ -1,0 +1,88 @@
+{{Infobox Item
+|version1 = Full
+|version2 = Empty
+|name = Flask of fervour
+|image1 = [[File:Flask of fervour.png]]
+|image2 = [[File:Flask of fervour (empty).png]]
+|release = [[15 April]] [[2026]]
+|update = Leagues VI: Demonic Pacts - Launches Today!
+|members = Yes
+|quest = No
+|tradeable = No
+|equipable = No
+|stackable = No
+|noteable = No
+|options = Activate, Check, Destroy
+|destroy = You can get this item back by talking to the Leagues tutor in Yama's lair.
+|examine1 = A flask generously filled with demonic energy.
+|examine2 = An ornate flask of demonic origin. It seems to be slowly refilling itself.
+|value = 1
+|alchable = No
+|weight = 0.004
+|id1 = 33239
+|id2 = 33241
+}}
+{{Synced switch
+|version1 = [[File:Flask of fervour detail.png|130px|left]]
+|version2 = [[File:Flask of fervour (empty) detail.png|130px|left]]
+}}
+[[File:Flask of fervour.webm|thumb|350px|A player using the Flask of fervour]]
+The '''flask of fervour''' is an item obtained during the [[Demonic Pacts League]], given to players who picked the [[flask of Fervour (Demonic Pacts League)|Flask of Fervour]] relic.
+
+When the Flask is consumed, [[Hitpoints]], [[prayer points]], and [[Special_attacks#Energy|special attack energy]] are fully restored. The player may also use this when their hitpoints reach 0 but has not started the death animation. Over the next 4 [[ticks]] (2.4s), three explosions hit all enemies (with some exceptions, see below) within 3 tiles of the player's position at each intervals (follows the player) typeless damage equal to 60% of base [[Prayer]] level (30% in PvP). During the active effect, all damage taken is reduced to 0. Venom is cured upon use and sanity is restored to 100%.
+
+The flask has a base cooldown of 3 minutes (300 ticks) which is reduced by 1 tick (0.6s) for each instance of 10 damage dealt in a single hit, meaning that a player who attacks for 40 damage, or deals 2x20 damage reduces the cooldown by 4 ticks (2.4s). Dealing 2x9 damage does not reduce the cooldown. Its own explosion damage also does not reduce the cooldown.
+
+The flask can be retrieved from the [[Leagues Tutor]] in [[Yama's Lair]] if lost.
+
+==Notes==
+* The flask's healing restores the player to their base maximum Hitpoints; it does not overheal even if the player has overheal Demonic Pacts. If the player is above their base maximum Hitpoints upon activation, the increased level will be preserved.
+* The damage from the explosion benefits from the [[Demonic Pacts League/Demonic Pacts|Demonic Pact]] effect that causes recoil and Thorns style effects to deal additional damage equal to 1% of your total defence bonuses.
+* Unlike surge potions, the flask's cooldown timer is '''not''' paused between delve levels when fighting the [[Doom of Mokhaiotl]].
+* The flask is available within [[The Gauntlet]] and its explosions work on all enemies. Its cooldown also resets upon entering.
+
+===Exceptions===
+The explosions from the flask do not damage the following bosses:
+* [[Fragment of Seren]]
+* [[Moons of Peril]]
+
+* [[Yama]]
+* Bosses in phases where they are completely immune to damage (eg. [[Hespori]] while flowers are active, [[Abyssal Sire]] immediately after teleporting the player)
+
+The explosions from the flask do not damage the following enemies:
+
+*Tier 3 or higher [[Vampyre (attribute)|vampyres]], even if an appropriate weapon is wielded
+* [[Husk (Phosani's Nightmare)|Husk]]s, [[Parasite (Phosani's Nightmare)|parasite]]s and [[Sleepwalker (monster)|sleepwalker]]s in both normal and Phosani's Nightmare
+
+The explosions from the flask deal reduced damage to the following enemies:
+* [[Great Olm]]
+* [[Alchemical Hydra]] (normal damage is dealt if lured over the correct vent)
+* Chambers of Xeric [[Guardian (Chambers of Xeric)|Guardians]]
+* [[Skotizo]] (even if altars are inactive)
+* [[Vyrewatch Sentinel]]
+* [[The Nightmare]]/[[Phosani's Nightmare]]
+** [[Parasite (Phosani's Nightmare)|Parasite]]
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 6 May 2026
+|update = Further Leagues VI Changes
+|change =
+* The [[lithic sceptre]] no longer loses charges upon using the Flask of Fervour.
+* The Flask of Fervour now properly blocks certain damage in its invulnerability phase. Upon using the Flask:
+** [[Status effect]]s such as bleed, poison and venom will now get cleared.
+** Pact nodes that consume overhealed [[Hitpoints]] will now take the immunity into account.
+** All [[Player killing|PvP]] damage will be negated.
+}}
+{{Subject changes
+|date = 23 April 2026
+|update = Leagues VI Changes
+|change = Flask of Fervour now will no longer clear any antipoison effects.
+}}
+{{Subject changes footer}}
+
+==Trivia==
+* Despite an empty version of the item existing in the game cache, activating a charged one ingame does not empty it, making it impossible to obtain.
+
+{{Demonic Pacts League}}

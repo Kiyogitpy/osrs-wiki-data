@@ -1,0 +1,105 @@
+{{Infobox Item
+|defver = 2
+|version1 = 1 dose
+|version2 = 2 dose
+|bucketname1 = (1)
+|bucketname2 = (2)
+|name1 = Ancient mix(1)
+|name2 = Ancient mix(2)
+|image1 = [[File:Ancient mix(1).png]]
+|image2 = [[File:Ancient mix(2).png]]
+|release = [[5 January]] [[2022]]
+|update = Nex: The Fifth General
+|members = Yes
+|quest = No
+|tradeable = Yes
+|equipable = No
+|stackable = No
+|noteable = Yes
+|options = Drink, Empty, Drop
+|examine1 = One dose of fishy ancient brew.
+|examine2 = Two doses of fishy ancient brew.
+|value1 = 125
+|value2 = 150
+|weight1 = 0.045
+|weight2 = 0.075
+|exchange = Yes
+|id1 = 26353
+|id2 = 26350
+}}
+{{Synced switch
+|version1 = [[File:Ancient mix(1) detail.png|left|130px]]
+|version2 = [[File:Ancient mix(2) detail.png|left|130px|class=pageimage]]
+}}
+'''Ancient mix''' is a [[barbarian potion]] that [[boosts]] the player's [[Magic]] level by 2 + 5% of their base Magic level, as well as restoring [[prayer points]] equal to 2 + 10% of their base [[Prayer]] level (with the ability to restore up to 5% over). However, it will also lower their current [[Attack]], [[Strength]], and [[Defence]] levels by 2 + 10%. Drinking the mix heals 6 [[Hitpoints]]. 
+
+It is made by adding [[caviar]] to an [[ancient brew(2)]], requiring level 92 [[Herblore]] and giving 63 [[experience]]. This mix can only be created after completing the [[Herblore]] part of [[Barbarian training]] with [[Otto Godblessed]].
+
+Drinking a sip of the potion gives the message ''"You drink the lumpy potion"''. If the player drinks all doses or empties the potion, it will become a regular empty [[vial]].
+
+==Effects==
+===Magic boost===
+Magic boost is calculated with: <math>\lfloor MagicLevel \times \frac{5}{100} \rfloor + 2</math>
+
+{| class="wikitable" style="text-align:center"
+!{{SCP|Magic}} Level!!Boost
+|-
+|'''1-19'''||+2
+|-
+|'''20-39'''||+3
+|-
+|'''40-59'''||+4
+|-
+|'''60-79'''||+5
+|-
+|'''80-99'''||+6
+|}
+
+===Prayer restore===
+Prayer restore is calculated with: <math>\lfloor PrayerLevel \times \frac{1}{10} \rfloor + 2</math>
+
+{| class="wikitable" style="text-align:center"
+!{{SCP|Prayer}} Level!!Boost!!{{SCP|Prayer}} Level!!Boost
+|-
+|'''1-9'''||+2||'''50-59'''||+7
+|-
+|'''10-19'''||+3||'''60-69'''||+8
+|-
+|'''20-29'''||+4||'''70-79'''||+9
+|-
+|'''30-39'''||+5||'''80-89'''||+10
+|-
+|'''40-49'''||+6||'''90-99'''||+11
+|}
+
+==Creation==
+{{Recipe
+|skill1 = Herblore
+|skill1lvl = 92
+|skill1boostable = Yes
+|skill1exp = 63
+|notes = {{SCP|Quest}} Learn [[Barbarian_Training#Barbarian_Herblore|Barbarian Herblore]]
+|members = Yes
+|ticks = 1
+|mat1 = Ancient brew(2)
+|mat2 = Caviar
+|output1 = Ancient mix(2)
+}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 5 January 2022
+|update = Nex: The Fifth General
+|poll = Nex and Old School's Economy Poll
+|change = The item is now obtainable.
+}}
+{{Subject changes
+|date = 16 December 2021
+|update = Christmas 2021
+|change = The item was added to the game, but was unobtainable.
+}}
+{{Subject changes footer}}
+
+{{Potions}}
+[[Category:Items storable in the potion storage]]

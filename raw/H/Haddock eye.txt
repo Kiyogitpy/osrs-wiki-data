@@ -1,0 +1,49 @@
+{{Infobox Item
+|name = Haddock eye
+|image = [[File:Haddock eye.png]]
+|release = [[19 November]] [[2025]]
+|update = Sailing is OUT TODAY!
+|members = Yes
+|quest = No
+|tradeable = Yes
+|equipable = No
+|stackable = No
+|noteable = Yes
+|options = Drop
+|examine = I wonder what this tastes like.
+|value = 3
+|weight = 0.007
+|exchange = Yes
+|id = 32357
+}}
+[[File:Haddock eye detail.png|130px|left]]
+A '''haddock eye''' is a [[Herblore secondaries|Herblore secondary]] used to make [[super fishing potion]]s. It can be obtained by using a knife on a [[raw haddock]] from [[deep sea trawling]], yielding one eye per haddock upon success, whose chance scales with the player's [[Cooking]] level.
+
+If cutting on a [[chum facility]], players will receive haddock eyes equal to the number of haddocks cut on that tick, assuming a successful cut. For example, a [[chum spreader]] can cut 4 haddocks per tick, yielding a potential 4 haddock eyes scales per tick.
+
+==Creation==
+{{Recipe
+|members = Yes
+|ticks = 3
+|tools = Knife
+|mat1 = Raw haddock
+|output1 = Haddock eye
+|output1quantity = 1
+|output2 = Fish offcuts
+|output2quantity = 1
+|skill1 = cooking
+|skill1lvl = 1
+|skill1exp = 2
+}}
+
+===Cut chance===
+{{DropLogProject|jagex=yes|success=yes}}
+{{Skilling success chart|label=Haddock eye success rate
+|label1=Haddock eye|low1=50|high1=255|req1=1|color1=green|image1=Haddock eye.png
+}}
+
+==Products==
+{{Uses material list|Haddock eye}}
+
+{{Herblore secondaries}}
+{{Deep sea fishing}}

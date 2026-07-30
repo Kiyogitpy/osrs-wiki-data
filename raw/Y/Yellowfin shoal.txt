@@ -1,0 +1,134 @@
+{{Infobox Scenery
+|name = Yellowfin shoal
+|image = [[File:Yellowfin shoal.png|290px]]
+|release = [[19 November]] [[2025]]
+|update = Sailing is OUT TODAY!
+|members = Yes
+|location = Varies
+|options = Rod-fish
+|examine = A shoal of yellowfin.
+|map = No
+|id = 59736
+|leagueRegion = No
+}}
+'''Yellowfin shoals''' are a type of fish shoal found out at sea. They can be fished for [[raw yellowfin]] via [[deep sea trawling]], requiring level 79 [[Fishing]] and granting 155.5 experience per successful catch with a [[trawling net]], or 31.1 if caught with a [[fishing rod]].
+
+Unlike coastal fishing spots, players must use a [[boat]] to reach fish shoals and operate a trawling net within range of it, whilst matching the depth the shoal is currently swimming in. Yellowfin shoals swim at shallow and moderate depths, and as such must be caught with a [[linen trawling net]] or greater to consistently catch them.
+
+While the shoal is moving to the next stop, they will always be at '''moderate''' depths. Upon stopping, they will swim up to '''shallow''' depths, before swimming back down to '''moderate''' depths once the timer reaches the halfway point.
+
+Operating a trawling net is always preferred over rod fishing, as the latter requires the use of one [[fish offcut]] or [[fine fish offcut]] per fish, while the former uses it as optional bait to grant a 20% chance of catching an extra fish during a stop.
+
+Regardless of the route chosen, Yellowfin shoals always stop for {{ticks|100}} at specific points along their path.
+
+==Locations==
+{{ObjectTableHead}}
+{{ObjectLocLine
+|location = [[The Crown Jewel]]
+|members = Yes
+|1706,2662
+|leagueRegion = N/A
+}}
+{{ObjectLocLine
+|location = [[Deepfin Point]]
+|members = Yes
+|1866,2784
+|leagueRegion = N/A
+}}
+{{ObjectLocLine
+|location = [[Sea of Souls]]
+|members = Yes
+|2272,2678
+|leagueRegion = N/A
+}}
+{{LocTableBottom}}
+
+==Fishing info==
+{{Fishing info
+|version1 = Deep sea trawling
+|version2 = Fishing rod
+|name = Raw yellowfin
+|level = 79
+|skill1exp1 = 155.5
+|skill1exp2 = 31.1
+|tool1 = None
+|tool2 = {{plink|Fishing rod}}
+|bait1 = None, but using {{plink|Fish offcuts}} or {{plink|Fine fish offcuts}} can increase catch yield.
+|bait2 = {{plink|Fish offcuts}} or {{plink|Fine fish offcuts}}
+|bucket = No
+}}
+{{DropsTableHead}}
+{{DropsLineSkill|name=Raw yellowfin|quantity=1|rarity=Always|skill=Fishing|level=79}}
+{{DropsLineSkill|name=Orangefin|quantity=1|rarity=1/4000|skill=Fishing|level=79}}
+{{DropsLineSkill|name=Angler's paint|quantity=1|rarity=1/18000|raritynotes=<ref group=d>Only when using trawling nets.</ref>|skill=Fishing|level=79}}
+{{DropsTableBottom}}
+
+===Catch chance===
+A roll for a successful catch is performed every 3 ticks (1.8s), indicated by the small amount of [[Sailing]] experience granted whenever this occurs. This can be increased to every 2 ticks (1.2s) by clicking the trawling net every tick. For [[crewmates]], a roll is performed every 5 ticks (3s), giving a flat 4% chance of a successful catch.
+
+If rod fishing, a roll is performed every 5 ticks (3s) - the same as regular fishing.
+
+{{DropLogProject|jagex=yes|success=yes}}
+{{Skilling success chart|label=Yellowfin catch chance|showbefore=no|xlabel=Fishing Level
+|label1=Trawling net|low1=8|high1=27|req1=79|color1=cyan|image1=Linen trawling net icon.png
+|label2=Fishing rod|low2=3|high2=22|req2=79|color2=saddlebrown|image2=Fishing rod.png
+}}
+
+==Routes==
+===The Crown Jewel===
+One lap of the Crown Jewel route takes 1,201 ticks (12 minutes and 1 second). The shoal stops in two places where there are [[tiger shark]]s.
+{{Tile markers box|Module:Tile markers/Yellowfin crown jewel.json|showpreview=false}}
+{{Map|mtype=dot|align=left|group=TheCrownJewel|1706,2662|1760,2618|1781,2677|1750,2720|1669,2654|1661,2591|1764,2543|1747,2589|1706,2662|group=routes
+|mtype:line,1746:2589,1726:2589,1716:2594,1700:2609,1689:2626,1686:2633,1688:2651,1693:2659,1699:2662,1704:2660,1719:2655,1727:2648,1743:2620,1760:2619,1781:2619,1792:2640,1792:2664,1781:2672,1781:2677,1781:2704,1787:2713,1786:2717,1780:2721,1750:2721,1724:2703,1692:2702,1684:2690,1684:2675,1668:2654,1668:2638,1665:2633,1643:2620,1652:2595,1662:2591,1665:2589,1668:2576,1677:2570,1693:2569,1703:2576,1716:2576,1732:2563,1745:2546,1750:2543,1765:2543,1785:2543,1803:2552,1809:2563,1809:2578,1805:2585,1796:2589,1746:2589}}
+{{clear}}
+
+===Deepfin Point===
+One lap of the Deepfin Point route takes 1,611 ticks (16 minutes and 7 seconds). This route passes [[pygmy kraken]] on the eastern side. 
+{{Tile markers box|Module:Tile markers/Yellowfin deepfin point.json|showpreview=false}}
+{{Map|mtype=dot|align=left|group=DeepfinPoint|1866,2784|1934,2842|2014,2787|1997,2732|1977,2675|1900,2720|1870,2782|1892,2841|1821,2867|1796,2804|1823,2734|1866,2784|group=routes
+|mtype:line,1977:2675,1916:2676,1906:2689,1906:2708,1900:2721,1900:2741,1911:2752,1909:2760,1904:2770,1895:2777,1885:2782,1870:2782,1865:2789,1872:2803,1882:2812,1895:2812,1902:2825,1898:2837,1892:2841,1886:2859,1871:2870,1859:2869,1854:2854,1850:2851,1843:2852,1830:2865,1821:2867,1816:2867,1807:2853,1808:2845,1815:2838,1819:2820,1808:2809,1796:2804,1791:2799,1791:2762,1800:2743,1806:2737,1811:2734,1823:2734,1840:2764,1841:2772,1853:2782,1865:2782,1872:2792,1872:2803,1879:2811,1894:2811,1908:2836,1920:2842,1934:2842,1948:2852,1966:2852,1970:2848,1972:2837,1984:2832,1995:2849,2007:2845,2011:2839,2009:2801,2014:2787,2014:2778,2010:2770,2012:2747,1997:2733,1979:2725,1969:2714,1969:2696,1987:2683,1985:2676,1977:2675}}
+{{clear}}
+
+===Sea of Souls===
+One lap of the Sea of Souls route takes 1,765 ticks (17 minutes and 39 seconds). The shoal stops in two places where there are [[tiger shark]]s.
+{{Tile markers box|Module:Tile markers/Yellowfin sea of souls.json|showpreview=false}}
+{{Map|mtype=dot|align=left|group=SeaOfSouls|2272,2678|2303,2690|2354,2651|2287,2595|2224,2610|2191,2641|2268,2674|2303,2658|2354,2696|2287,2753|2223,2737|2191,2707|2272,2678|group=routes
+|mtype:line,2288:2676,2303:2690,2310:2693,2351:2692,2354:2688,2354:2651,2352:2607,2340:2605,2319:2625,2311:2629,2300:2629,2296:2622,2303:2602,2301:2598,2287:2595,2277:2595,2266:2600,2256:2600,2246:2595,2188:2595,2183:2599,2186:2609,2224:2611,2236:2611,2239:2615,2231:2634,2196:2635,2191:2641,2198:2661,2203:2664,2249:2664,2269:2674,2284:2674,2303:2658,2310:2655,2348:2655,2354:2664,2354:2696,2354:2737,2351:2741,2341:2743,2312:2719,2301:2719,2296:2726,2303:2747,2294:2753,2287:2753,2277:2753,2266:2748,2256:2748,2246:2753,2188:2753,2183:2748,2186:2739,2224:2738,2234:2738,2239:2733,2231:2714,2197:2713,2191:2707,2196:2690,2203:2684,2248:2684,2270:2674,2288:2676}}
+{{clear}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 19 November 2025
+|update = Sailing is OUT TODAY!
+|change = The content was released.
+}}
+{{Subject changes
+|prerelease = yes
+|date = 5 November 2025
+|update = Sailing Technical Pre-Release
+|change = The content was added to the game but inaccessible.
+}}
+{{Subject changes
+|date = 3 July 2025
+|update = Introducing a New Renderer for the Official Client!
+|change = Removed from the beta cache with the end of the [[June 2025 Sailing Alpha|Sailing Beta]].
+}}
+{{Subject changes
+|date = 26 June 2025
+|update = Sailing Beta - Available Now On Desktop or Mobile
+|change = Added to the beta cache during the Sailing Beta. The name was updated from ''Yellowfin tuna Shoal'' to ''Yellowfin tuna shoal''.
+}}
+{{Subject changes
+|date = 26 March 2025
+|update = Poll 83 QoL Changes
+|change = Removed from the beta cache with the end of the [[March 2025 Sailing Alpha|Sailing Alpha]].
+}}
+{{Subject changes
+|date = 20 March 2025
+|update = Sailing Alpha Live Now!
+|change = Added to the beta cache during the Sailing Alpha with the name ''Yellowfin tuna Shoal''.
+}}
+{{Subject changes footer}}
+
+{{Deep sea fishing}}

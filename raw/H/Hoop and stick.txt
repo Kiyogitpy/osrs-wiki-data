@@ -1,0 +1,57 @@
+{{External|rs}}
+{{Infobox Construction
+|name = Hoop and stick
+|image = [[File:Hoop and stick built.png|200px]]
+|icon = [[File:Hoop and stick icon.png]]
+|furniturename = Stick and hoop
+|release = [[31 May]] [[2006]]
+|update = PLAYER-OWNED HOUSES!
+|level = 30
+|experience = 120
+|room = [[Games room]]
+|hotspot = [[Ranging game space]]
+|flatpack = No
+|examine = You can try to get a hoop over this.
+|id = 13398, 13399
+|itemid = 8162
+}}
+The '''hoop and stick''' can be built in the [[ranging game space]] of the [[games room]] in a [[player-owned house]]. It requires 30 [[Construction]] to build and gives 120 [[experience]] when built. The player must have a [[hammer]] and a [[saw]] in their inventory to build it.
+
+The game is simple, simply click the hoop and the player will make 10 attempts at landing the hoop on the stick. Success depends on the player's [[Ranged]] level. Upon successfully landing a shot, the player is awarded with 2.5 Ranged experience. A scoreboard will pop up when the first shot is thrown by the player showing the score of all players throwing.
+
+This activity is frequently built instead of the [[dartboard]] or [[archery target]] because ranging gear is not needed to play this game.
+
+==Creation==
+{{Recipe
+|skill1 = Construction
+|skill1lvl = 30
+|skill1boostable = Yes
+|skill1exp = 120
+|members = Yes
+|ticks = 5
+|tools = Saw, Hammer
+|mat1 = Oak plank
+|mat1quantity = 2
+|output1 = Hoop and stick
+|output1pic = Hoop and stick icon
+|output1cost = 0
+}}
+
+==Ranged info==
+{{Skill info
+|skill1name = Ranged
+|skill1lvl = 1
+|skill1exp = 2.5
+|loc = [[Games room]]
+}}
+
+===Success chance===
+{{DropLogProject|jagex=yes|success=yes}}
+
+{{Skilling success chart|xlabel=Ranged level|showbefore=no
+|label1=Hooping the stick|low1=75|high1=240|req1=1|image1=Hoop.png
+|label2=A perfect game!|low2=75|high2=240|req2=1|image2=Yes check.svg|exponent2=10
+}}
+
+
+{{Games room}}

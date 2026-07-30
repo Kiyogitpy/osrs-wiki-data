@@ -1,0 +1,127 @@
+{{Infobox Scenery
+|version1 = Closed
+|version2 = Open
+|name = Rusty chest
+|image1 = [[File:Rusty chest (closed).png|280px]]
+|image2 = [[File:Rusty chest (open).png|280px]]
+|release = [[19 November]] [[2025]]
+|update = Sailing is OUT TODAY!
+|members = Yes
+|quest = No
+|location = [[Dognose Island]], [[Vatrachos Island]]
+|options1 = Picklock
+|options2 = None
+|examine = I wonder what's inside...
+|map = No
+|id1 = 60511,60512
+|id2 = 60513
+|leagueRegion = No
+}}
+The '''rusty chest''' is located on [[Dognose Island|Dognose]] and [[Vatrachos Island]]s requiring level 40 and 46 [[Sailing]] respectively to [[Mooring point|moor]] at. It requires 33 [[Thieving]] level to picklock. A [[lockpick]] is not required to open it, but increases the success rate of opening the chest.
+
+Upon failing to pick the lock, there is a chance{{clarify|What is the rate?}} to be teleported away from the chest. On Vatrachos Island, it teleports you near the [[Raccoon (Vatrachos Island)|raccoon]], whereas on Dognose Island, it teleports you to near the mooring point.<!-- would be nice to find the exact boundaries on these teleports and add maps to the page -->
+
+The chest is a great source of [[Elkhorn frag|elkhorn frags]], giving them at a higher rate than other [[frags]].
+
+==Locations==
+{{ObjectTableHead}}
+{{ObjectLocLine
+|name = Rusty chest
+|location = [[Dognose Island]]
+|members = Yes
+|mapID = 0
+|x:3054,y:2650
+|mtype = pin
+|leagueRegion = N/A
+}}
+{{ObjectLocLine
+|name = Rusty chest
+|location = [[Vatrachos Island]]
+|members = Yes
+|mapID = 0
+|x:1884,y:2973
+|mtype = pin
+|leagueRegion = N/A
+}}
+{{ObjectTableBottom}}
+
+==Thieving info==
+{{Thieving info
+|name = Rusty chest
+|level = 33
+|xp = 90
+|type = Chest
+}}
+
+===Success chance===
+{{DropLogProject|kills=962297|success=yes}}
+
+Carrying a [[lockpick]] is not required, but it increases the success chance considerably.
+
+{{Skilling success chart|label=Rusty chest thieving chance|showbefore=no
+|label1=No lockpick|low1=-5|high1=155|req1=33|color1=indianred|image1=Bank filler.png
+|label2=Lockpick|low2=20|high2=180|req2=33|color2=MediumSlateBlue|image2=Lockpick.png
+}}
+
+===Teleport chance===
+{{DropLogProject|kills=412842|success=yes}}
+
+If players fail to loot the chest, there is a small chance to get teleported across the island. The effects of [[tele block]] or [[teleport anchoring scroll]] do not prevent this.
+
+{{Skilling success chart|label=Teleport chance upon failure|ylabel=Teleport chance|showbefore=no
+|label1=Normal & lockpick|low1=50|high1=20|req1=33|color1=slateblue|image1=Teleother Falador.png
+}}
+
+==Loot==
+{{DropLogProject|kills=22528}}
+
+===Pre-roll===
+{{DropsTableHead}}
+{{DropsLineSkill|name=Medallion fragment#1|alt=Medallion fragment|image=Medallion fragment (1).png|rarity=1/4|approx=yes|raritynotes=<ref group=d>If you don't already have the fragment or the [[Medallion of the deep]]. Only drops from the rusty chest on [[Dognose Island]].</ref>|quantity=1|skill=Thieving|gemw=no}}
+{{DropsLineClue|type=medium|rarity=1/200|approx=yes|skill=Thieving}}
+{{DropsTableBottom}}
+
+===Weapons===
+{{DropsTableHead}}
+{{DropsLineSkill|name=Steel dagger|quantity=1|rarity=3/60|skill=Thieving}}
+{{DropsLineSkill|name=Steel scimitar|quantity=1|rarity=3/60|skill=Thieving}}
+{{DropsLineSkill|name=Bronze cannonball|quantity=5-10|rarity=3/60|skill=Thieving}}
+{{DropsLineSkill|name=Iron cannonball|quantity=5-10|rarity=2/60|skill=Thieving}}
+{{DropsLineSkill|name=Steel cannonball|quantity=5-10|rarity=1/60|skill=Thieving}}
+{{DropsTableBottom}}
+
+===Gems===
+''There is an 8/60 (1/7.5) chance of rolling the gem table.''
+{{DropsTableHead}}
+{{DropsLineSkill|name=Uncut sapphire|quantity=1|rarity=4/75|skill=Thieving}}
+{{DropsLineSkill|name=Uncut emerald|quantity=1|rarity=3/75|skill=Thieving}}
+{{DropsLineSkill|name=Uncut ruby|quantity=1|rarity=2/75|skill=Thieving}}
+{{DropsLineSkill|name=Uncut diamond|quantity=1|rarity=1/75|skill=Thieving}}
+{{DropsTableBottom}}
+
+===Frags===
+''There is a 1/60 chance of rolling the [[Sailing frag drop table]], and an additional 4/60 chance to receive two elkhorn frags.''
+{{DropsTableHead}}
+{{DropsLineSkill|name=Elkhorn frag|quantity=2|rarity=4/60|skill=Thieving}}
+{{DropsLineSkill|name=Elkhorn frag|quantity=1|rarity=6/600|skill=Thieving}}
+{{DropsLineSkill|name=Pillar frag|quantity=1|rarity=3/600|skill=Thieving}}
+{{DropsLineSkill|name=Umbral frag|quantity=1|rarity=1/600|skill=Thieving}}
+{{DropsTableBottom}}
+
+===Other===
+{{DropsTableHead}}
+{{DropsLineSkill|name=Coins|quantity=100-200|rarity=20/60|skill=Thieving}}
+{{DropsLineSkill|name=Silver bar|quantity=1|rarity=4/60|skill=Thieving}}
+{{DropsLineSkill|name=Gold bar|quantity=1|rarity=4/60|skill=Thieving}}
+{{DropsLineSkill|name=Mind rune|quantity=5-10|rarity=3/60|skill=Thieving}}
+{{DropsLineSkill|name=Sapphire necklace|quantity=1|rarity=2/60|skill=Thieving}}
+{{DropsLineSkill|name=Emerald necklace|quantity=1|rarity=2/60|skill=Thieving}}
+{{DropsTableBottom}}
+
+==See also==
+*[[Tarnished chest]] &ndash; a similar chest requiring 54 Thieving
+*[[Reinforced chest]] &ndash; a similar chest requiring 76 Thieving
+
+{{Chests}}
+{{Sailing resources}}
+[[Category:Needs skilling success chart]]

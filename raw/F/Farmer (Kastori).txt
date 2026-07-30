@@ -1,0 +1,83 @@
+{{otheruses|the monster|other farmers|Farmer (disambiguation)}}
+{{Infobox NPC
+|version1 = 1
+|version2 = 2
+|version3 = 3
+|version4 = 4
+|name = Farmer
+|image1 = [[File:Farmer_(Kastori, 1).png|150px]]
+|image2 = [[File:Farmer_(Kastori, 2).png|150px]]
+|image3 = [[File:Farmer_(Kastori, 3).png|150px]]
+|image4 = [[File:Farmer_(Kastori, 4).png|150px]]
+|release = [[23 July]] [[2025]]
+|update = Varlamore: The Final Dawn Out Now
+|members = Yes
+|race = [[Human]]
+|location = [[Kastori]]
+|gender1 = Male
+|gender2 = Male
+|gender3 = Female
+|gender4 = Female
+|options = Talk-to, Pickpocket
+|examine = A local farmer.
+|map = No
+|id1 = 14751
+|id2 = 14752
+|id3 = 14753
+|id4 = 14754
+|leagueRegion = Varlamore
+}}
+{{Synced switch
+|version1 = [[File:Farmer (Kastori,_1)_chathead.png|left]]
+|version2 = [[File:Farmer (Kastori,_2)_chathead.png|left]]
+|version3 = [[File:Farmer (Kastori,_3)_chathead.png|left]]
+|version4 = [[File:Farmer (Kastori,_4)_chathead.png|left]]
+}}
+'''Farmers''' work on the farms in [[Kastori]]. Players with level 10 [[Thieving]] can pickpocket farmers, gaining 14.5 [[experience]].
+
+==Locations==
+{{LocTableHead}}
+{{LocLine
+|name = Farmer
+|location = [[Kastori]]
+|members = Yes
+|levels = N/A
+|mapID = 0
+|plane = 0
+|x:1382,y:3068|x:1360,y:3015|x:1376,y:3029|x:1387,y:3051|x:1368,y:3058|x:1350,y:3051
+|mtype = pin
+|leagueRegion = Varlamore
+}}
+{{LocTableBottom}}
+
+==Pickpocketing==
+===Pickpocket chance===
+{{Skilling success chart|label=Farmer pickpocket chance|showbefore=yes
+|label1=Normal|low1=150|high1=240|req1=7|color1=grey|image1=Thieving icon.png
+|label2=Gloves of silence|low2=157|high2=252|req2=7|color2=darkblue|image2=Gloves of silence.png
+|label3=Ardougne Diary|low3=165|high3=264|req3=38|color3=black|image3=Ardougne cloak 3.png
+|label4=Thieving cape + Ardougne Diary|low4=181|high4=290|req4=99|color4=purple|image4=Thieving cape.png
+}}
+
+{{Thieving info
+|name = Farmer
+|level = 10
+|xp = 14.5
+|type = Pickpocket
+|tool = None
+|timename = [[Stun_(status)#Thieving|Stun]] Timer
+|time = 5s
+|damage = 1
+}}
+
+A successful pickpocket attempt will gain one of the following items:
+{{DropLogProject|kills=2324719|type=pickpockets}}
+{{DropsTableHead}}
+{{DropsLineSkill|name=Coins|quantity=9|rarity=123/128|gemw=No|skill=Thieving}}
+{{DropsLineSkill|name=Potato seed|quantity=1|rarity=5/128|skill=Thieving}}
+{{DropsTableBottom}}
+
+==Dialogue==
+{{Hastranscript|npc}}
+
+{{Pickpocket}}

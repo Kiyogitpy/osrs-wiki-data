@@ -1,0 +1,110 @@
+{{External|rs}}
+{{Infobox Item
+|name = Opal amulet
+|image = [[File:Opal amulet.png]]
+|release = [[2 February]] [[2017]]
+|update = Silver Jewellery, Tournament World & QoL!
+|members = Yes
+|quest = No
+|tradeable = Yes
+|equipable = Yes
+|stackable = No
+|noteable = Yes
+|options = Wear, Drop
+|examine = I wonder if I can get this enchanted.
+|value = 900
+|weight = 0.007
+|exchange = Yes
+|id = 21108
+}}
+[[File:Opal amulet detail.png|left|140px]]
+The '''opal amulet''' is made by stringing an [[opal amulet (u)|unstrung opal amulet]] with a [[ball of wool]] or the [[String Jewellery]] spell.
+
+It can be enchanted into an [[amulet of bounty]] through the use of the [[Lvl-1 Enchant]] spell.
+
+==Combat stats==
+{{Infobox Bonuses
+|astab = 0
+|aslash = 0
+|acrush = 0
+|amagic = 0
+|arange = 0
+|dstab = 0
+|dslash = 0
+|dcrush = 0
+|dmagic = 0
+|drange = 0
+|str = 0
+|rstr = 0
+|mdmg = 0
+|prayer = 0
+|slot = neck
+|image = [[File:Opal amulet equipped male.png|120px]]
+|altimage = [[File:Opal amulet equipped female.png|120px]]
+}}
+
+==Creation==
+<tabber>
+|-| Stringing=
+{{Recipe
+|skill1 = Crafting
+|skill1lvl = 1 <!--This is for STRINGING the amulet and NOT for creating the unstrung amulet-->
+|skill1exp = 4
+|members = Yes
+|ticks = 2
+|mat1 = Opal amulet (u)
+|mat2 = Ball of wool
+|output1 = Opal amulet
+}}
+|-| String Jewellery=
+{{Recipe
+|ticks = 3
+|members = Yes
+|notes = {{SCP|Quest}} Completion of [[Lunar Diplomacy]]
+|tools = String Jewellery
+|skill1 = Magic
+|skill1lvl = 80
+|skill1boostable = Yes
+|skill1exp = 83
+|skill2 = Crafting
+|skill2lvl = 1
+|skill2boostable = 
+|skill2exp = 4
+|mat1 = Opal amulet (u)
+|mat2 = Water rune
+|mat2quantity = 5
+|mat3 = Earth rune
+|mat3quantity = 10
+|mat4 = Astral rune
+|mat4quantity = 2
+|output1 = Opal amulet
+|output1subtxt = String Jewellery
+}}
+</tabber>
+
+==Products==
+{{Uses material list|Opal amulet}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes 
+|date = 16 February 2017
+|update = Party Pete's Birthday Bash
+|change = The item's inventory sprite was rotated, so that unenchanted silver jewellery now has non-standard angles instead.
+}}
+{{Subject changes footer}}
+
+===Gallery (historical)===
+{|style="text-align: center" cellpadding="15"
+|[[File:Opal amulet (v1) detail.png|center|300x150px]]
+|[[File:Opal amulet detail.png|center|300x150px]]
+|-
+|[[File:Opal amulet v1.png|center]]
+|[[File:Opal amulet.png|center]]
+|-
+|2 February 2017 –<br/>16 February 2017
+|16 February 2017 –<br/>present
+|}
+
+{{Amulets}}
+{{Opal}}

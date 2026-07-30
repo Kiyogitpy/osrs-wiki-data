@@ -1,0 +1,65 @@
+{{Mmgtable
+|Activity = Opening [[eclectic impling jar]]s
+|Image = [[File:Eclectic impling.png|300px]]
+|Skill = {{SCP|Construction|42}} recommended<br/>
+{{SCP|Magic|96}} recommended<br/>
+[[Clue scroll (medium)#Skill requirements|Various]] (for clue steps)
+|Item =
+* {{Coins|5000000}}+ recommended
+* [[Spade]]
+* A [[Light sources|light source]]
+* [[Graceful outfit]]
+* [[Stamina potion]]s
+* [[Teleportation]] items
+* [[STASH#Medium|Medium STASH units]] built and filled
+|Quest = [[Clue scroll (medium)#Quest requirements|Various]] (for clue steps)
+|Intensity = High
+|Other =
+* [[Tree Gnome Village]] to use [[Spirit tree]]s
+* Partial completion of [[Fairytale II - Cure a Queen]] to use [[Fairy rings]]
+* [[Ardougne Diary#Easy|Ardougne Easy Diary]] for the [[Ardougne cloak]]
+* [[Kandarin Diary#Easy|Kandarin Easy Diary]] for the [[Kandarin headgear]]
+|Other Benefits = Some {{SCP|Combat}}
+|isperkill = y
+|kph = 20
+|kph name = Clues per hour
+|Input1 = Eclectic impling jar
+|Input1num = 25
+|Input2 = Stamina potion(4)
+|Input2num = 8
+|Input2isph = y
+|Input3 = Coins
+|Input3num = 80000
+|Input3value = 1
+|Input3isph = y
+|Input3note = Runes and teleport charges
+|Output1 = Impling jar
+|Output1num = 25*0.9
+|Output2 = Eclectic impling jar
+|Output2num = 25
+|Output2value = {{ImpValue|eclectic|jar=no}}
+|Output2note = (regular loot)
+|Output3 = Clue scroll (medium)
+|Output3num = 1
+|Output3value = {{#vardefineecho:valmedclue|{{#expr:4*{{MediumClueValue}}}}}}
+|Output4note = Other [[Clue scroll (medium)|medium clue scroll]] loot
+|Location = All over [[Gielinor]] except the [[Wilderness]]
+|Category = Processing
+|Members = Yes
+|Details = Please note the listed profit rate assumes medium clue scroll completion rate of 20 per hour. Speedrunners have completed 24 clues per hour, with 25 or more being completed as a possibility, given enough practice and luck.
+
+[[Eclectic impling jar]]s can be opened to obtain various items. One of these items is a [[Clue scroll (medium)|medium clue scroll]]. Completing medium clue scrolls is the only way to obtain certain [[Treasure Trails#Medium rewards|cosmetic items]] as well as the very valuable [[ranger boots]] (worth {{NoCoins|{{GEP|Ranger boots}}|c}}). This makes completing medium clues rather profitable, with the average clue reward valued at {{NoCoins|floor({{#var:valmedclue}})|c}}.
+
+Eclectic impling jars can be bought on the [[Grand Exchange]] for {{NoCoins|floor({{GEP|Eclectic impling jar}})|c}} each. Opening one gives an average of {{NoCoins|floor({{#vardefineecho:valeclectic|{{ImpValue|eclectic|jar=yes}}}})|c}} in common loot as well as a 1/25 chance of a medium clue scroll. When including the weighted value of the medium clue scroll loot, the average total loot of each eclectic impling jar is worth {{NoCoins|floor({{#var:valeclectic}} + 1/25.0 * {{#var:valmedclue}})|c}}, meaning extracting the contents of each jar results in an effective profit of {{NoCoins|floor({{#var:valeclectic}} + 1/25.0 * {{#var:valmedclue}} - {{GEP|Eclectic impling jar}} )|c}}. Players who have unlocked high-requirement teleports and shortcuts have reported completing 20-25 medium clues per hour using this method.{{CiteVideo|author=Kelvino Runescape|title=Medium Clues|url=https://www.youtube.com/watch?v=hqyBZhA0Ta0|timestamp=|date=5 August 2017|site=YouTube}} High-requirement teleports are not a requirement though, and players without them should expect around 10-15 clues per hour with decent profit.
+
+At 10 medium clues per hour, players should expect {{NoCoins|floor(10*25*({{#var:valeclectic}} + 1/25.0 * {{#var:valmedclue}} - {{GEP|Eclectic impling jar}}) )|c}} in loot; at 15 medium clues per hour, {{NoCoins|floor(15*25*({{#var:valeclectic}} + 1/25.0 * {{#var:valmedclue}} - {{GEP|Eclectic impling jar}}) )|c}} in loot; at 20 medium clues per hour, {{NoCoins|floor(20*25*({{#var:valeclectic}} + 1/25.0 * {{#var:valmedclue}} - {{GEP|Eclectic impling jar}}) )|c}} in loot. Note that the very rare [[ranger boots]] make up {{#expr:100*0.00390745960395*{{GEP|Ranger boots}}/({{#var:valmedclue}} + 25*{{#var:valeclectic}}) round 1}}% of the loot. If you do not receive ranger boots, the expected profit per hour decreases to {{NoCoins|floor(12*(25*{{#var:valeclectic}} + {{#var:valmedclue}} - 0.00390745960395*{{GEP|Ranger boots}} - 25*{{GEP|Eclectic impling jar}} - 0.33*{{GEP|Stamina potion(4)}} - 4000) )|c}}. At 20 medium clues per hour, the average player running this method will require 12 hours to obtain ranger boots, however 5% of players will require 38 hours to obtain their first pair. Because profit is so heavily reliant on a single rare loot, it recommended players pursue this moneymaking method only if they have significant funds to spare.
+
+To maximise profit per hour, it is important to complete each step of the clue as quickly as possible. While using [[Teleportation|teleports]] to get around is expensive, it will save a lot of time. The [[amulet of glory]], [[games necklace]], [[ring of dueling]], [[necklace of passage]], [[Digsite pendant]], and [[Xeric's talisman]] are essential. [[Spellbook Swap]] can be used to cast teleport from every [[spellbook]]. As you need inventory space for these teleportation items, [[STASH#Medium|STASH units]] can be used to save inventory space on [[Treasure Trails/Guide/Emote clues/Items#Level 2 Clues (medium)|clue items]]. Alternatively, building portals in your [[player-owned house]] and carrying a stack of [[Teleport to house|house teletabs]] can save on inventory space, runes and spellbook switching.
+
+[[Clue scroll (master)|Master clue scrolls]] have a drop rate of 1/30, and if completed in an effective manner, in 6-8 minutes, the hourly profit from opening eclectic impling jars will increase by approximately {{NoCoins|floor(({{#vardefineecho:valmasterclue|{{#expr:6*{{MasterClueValue}}}}}}*(60.0/7.0))/(30.0))}} gp/h
+
+==References==
+{{Reflist}}
+}}
+{{Money making}}
+[[Category:MMG/Processing]]

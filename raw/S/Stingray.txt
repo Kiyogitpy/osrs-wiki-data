@@ -1,0 +1,232 @@
+{{Switch infobox
+|text1 = In combat
+|item1 =
+{{Infobox Monster
+|name = Stingray
+|image = [[File:Stingray.png|250x250px]]
+|release = [[19 November]] [[2025]]
+|update = Sailing is OUT TODAY!
+|members = Yes
+|combat = 92
+|size = 2
+|examine = Has the potential to sting anyone, regardless of if they're called Ray.
+|xpbonus = 
+|max hit = 6
+|aggressive = No
+|poisonous = No
+|attack style = [[Slash]]
+|attack speed = 4
+|hitpoints = 106
+|att = 130
+|str = 55
+|def = 25
+|mage = 1
+|range = 0
+|attbns = 0
+|strbns = 0
+|amagic = 0
+|mbns = 0
+|arange = 0
+|rngbns = 0
+|dstab = 0
+|dslash = 0
+|dcrush = 0
+|dmagic = 0
+|dlight = 50
+|dstandard = 50
+|dheavy = 20
+|poisonresistance = 0
+|venomresistance = 100
+|immuneburn = Immune to strong burns
+|id = 15218
+|leagueRegion = N/A
+}}
+|text2 = Defeated
+|item2 =
+{{Infobox NPC
+|name = Stingray
+|image = [[File:Stingray (defeated).png|250px]]
+|release = [[19 November]] [[2025]]
+|update = Sailing is OUT TODAY!
+|level = 92
+|members = Yes
+|location = Varies
+|options = Harvest
+|examine = Won't be doing much stinging now.
+|map = No
+|id = 15219
+|leagueRegion = No
+}}
+}}
+'''Stingrays''' are monsters that can be found in the [[Unquiet Ocean]], [[Sunset Ocean]], and [[Shrouded Ocean]]. They can be assigned as [[bounty tasks]] starting at level 45 [[Sailing]]. A guaranteed bounty task can be received from [[Corsair Cove]]. They commonly drop [[ray barbs]] which can be used to make [[trawling net]]s.
+
+Stingrays west of the [[Colossal Wyrm Remains]] can be safespotted across many of the nearby rock formations, and they can not deal damage to boats with an [[adamant keel]] or better.
+
+With a combined drop rate of 1/20, [[camphor seed|camphor]], [[ironwood seed|ironwood]], and [[rosewood seed]]s drop far more frequently from stingrays than from any other source.
+
+==Locations==
+{{LocTableHead}}
+{{LocLine
+|location = [[The Lonely Sea]] - west of [[Charred Island]] 
+|levels = 92
+|members = Yes
+|2613,2426|2613,2411|2618,2420|2622,2411|2620,2393|2614,2396|2617,2404|2583,2404|2591,2403|2598,2399|2593,2396|2593,2389|2602,2390|2600,2383
+|leagueRegion = N/A
+}}
+{{LocLine
+|location = [[Sea of Souls]] - south of the [[Tear of the Soul]]
+|levels = 92
+|members = Yes
+|2345,2741|2350,2745|2357,2748|2364,2751|2363,2745|2342,2750|2313,2751|2320,2748|2321,2742|2332,2742|2329,2748|2338,2745
+|leagueRegion = N/A
+}}
+{{LocLine
+|location = [[The Simian Sea]] - north-east of the [[Void Knights' Outpost]]
+|levels = 92
+|members = Yes
+|2692,2688|2698,2692|2707,2686|2717,2687|2724,2683|2722,2690|2731,2685|2739,2678|2748,2683|2741,2685|2747,2689
+|leagueRegion = N/A
+}}
+{{LocLine
+|location = [[Southern Expanse]] - north-west of the [[Isle of Serpents]]
+|levels = 92
+|members = Yes
+|1845,2478|1839,2471|1807,2459|1804,2449|1813,2448|1815,2459|1820,2465|1821,2444|1833,2445|1830,2452|1840,2457|1832,2462|1837,2466
+|leagueRegion = N/A
+}}
+{{LocLine
+|location = [[Sunset Bay]] - south-east of the [[Sunset Coast]]
+|levels = 92
+|members = Yes
+|1568,2914|1580,2887|1549,2910|1544,2924|1557,2925|1569,2921|1563,2913|1571,2907|1556,2897|1568,2887|1575,2896
+|leagueRegion = N/A
+}}
+{{LocTableBottom}}
+
+==Bounty info==
+{{BountyTaskList|monster=Stingray}}
+
+==Drops==
+{{DropLogProject|kills=762883}}
+
+The average value of a stingray kill is {{Coins|{{Average drop value|raw=yes}}}}.
+
+===Pre-roll===
+{{DropsTableHead}}
+{{DropsLine|name=Ray barbs|quantity=1|rarity=1/30}}
+{{DropsTableBottom}}
+
+===Sailing seeds and frags===
+''There is a 6/100 chance of rolling the [[Sailing frag drop table]], and a 5/100 chance of rolling the [[Sailing hardwood drop table]].''
+{{DropsTableHead}}
+{{DropsLine|name=Elkhorn frag|quantity=1-2|rarity=18/500}} <!-- 6/100 then 6,3,1 / 10 -->
+{{DropsLine|name=Pillar frag|quantity=1-2|rarity=9/500}}
+{{DropsLine|name=Umbral frag|quantity=1-2|rarity=3/500}}
+{{DropsLine|name=Camphor seed|quantity=1|rarity=15/400}} <!-- 5/100 then 15,4,1 / 20 -->
+{{DropsLine|name=Ironwood seed|quantity=1|rarity=4/400}}
+{{DropsLine|name=Rosewood seed|quantity=1|rarity=1/400}}
+{{DropsTableBottom}}
+
+===Seeds===
+''There is a 40/100 chance of rolling the [[uncommon seed drop table]], and a 6/100 chance of rolling the [[rare seed drop table]].''
+{{#vardefine:rareseed|6/100 / 1090}}{{#vardefine:uncseed|40/100 / 1046}}
+{{DropsTableHead}}
+{{DropsLine|name=Limpwurt seed|quantity=1|rarity=1/{{#expr:1/({{#var:uncseed}}*137) round 1}}}}
+{{DropsLine|name=Strawberry seed|quantity=1|rarity=1/{{#expr:1/({{#var:uncseed}}*131) round 1}}}}
+{{DropsLine|name=Marrentill seed|quantity=1|rarity=1/{{#expr:1/({{#var:uncseed}}*125) round 1}}}}
+{{DropsLine|name=Jangerberry seed|quantity=1|rarity=1/{{#expr:1/({{#var:uncseed}}*92) round 1}}}}
+{{DropsLine|name=Tarromin seed|quantity=1|rarity=1/{{#expr:1/({{#var:uncseed}}*85) round 1}}}}
+{{DropsLine|name=Wildblood seed|quantity=1|rarity=1/{{#expr:1/({{#var:uncseed}}*83) round 1}}}}
+{{DropsLine|name=Watermelon seed|quantity=1|rarity=1/{{#expr:1/({{#var:uncseed}}*63) round 1}}}}
+{{DropsLine|name=Toadflax seed|quantity=1|rarity=1/{{#expr:1/({{#var:rareseed}}*216 + {{#var:uncseed}}*27) round 1}}}}
+{{DropsLine|name=Harralander seed|quantity=1|rarity=1/{{#expr:1/({{#var:uncseed}}*56) round 1}}}}
+{{DropsLine|name=Snape grass seed|quantity=1|rarity=1/{{#expr:1/({{#var:uncseed}}*40) round 1}}}}
+{{DropsLine|name=Irit seed|quantity=1|rarity=1/{{#expr:1/({{#var:rareseed}}*148 + {{#var:uncseed}}*18) round 1}}}}
+{{DropsLine|name=Ranarr seed|quantity=1|rarity=1/{{#expr:1/({{#var:uncseed}}*39) round 1}}}}
+{{DropsLine|name=Belladonna seed|quantity=1|rarity=1/{{#expr:1/({{#var:rareseed}}*143 + {{#var:uncseed}}*18) round 1}}}}
+{{DropsLine|name=Whiteberry seed|quantity=1|rarity=1/{{#expr:1/({{#var:uncseed}}*34) round 1}}}}
+{{DropsLine|name=Mushroom spore|quantity=1|rarity=1/{{#expr:1/({{#var:uncseed}}*29) round 1}}}}
+{{DropsLine|name=Poison ivy seed|quantity=1|rarity=1/{{#expr:1/({{#var:rareseed}}*101 + {{#var:uncseed}}*13) round 1}}}}
+{{DropsLine|name=Avantoe seed|quantity=1|rarity=1/{{#expr:1/({{#var:rareseed}}*103 + {{#var:uncseed}}*12) round 1}}}}
+{{DropsLine|name=Cactus seed|quantity=1|rarity=1/{{#expr:1/({{#var:rareseed}}*96 + {{#var:uncseed}}*12) round 1}}}}
+{{DropsLine|name=Kwuarm seed|quantity=1|rarity=1/{{#expr:1/({{#var:rareseed}}*69 + {{#var:uncseed}}*9) round 1}}}}
+{{DropsLine|name=Potato cactus seed|quantity=1|rarity=1/{{#expr:1/({{#var:rareseed}}*70 + {{#var:uncseed}}*8) round 1}}}}
+{{DropsLine|name=Snapdragon seed|quantity=1|rarity=1/{{#expr:1/({{#var:rareseed}}*46 + {{#var:uncseed}}*5) round 1}}}}
+{{DropsLine|name=Cadantine seed|quantity=1|rarity=1/{{#expr:1/({{#var:rareseed}}*32 + {{#var:uncseed}}*4) round 1}}}}
+{{DropsLine|name=Lantadyme seed|quantity=1|rarity=1/{{#expr:1/({{#var:rareseed}}*23 + {{#var:uncseed}}*3) round 1}}}}
+{{DropsLine|name=Dwarf weed seed|quantity=1|rarity=1/{{#expr:1/({{#var:rareseed}}*14 + {{#var:uncseed}}*2) round 1}}}}
+{{DropsLine|name=Snape grass seed|quantity=3|rarity=1/{{#expr:1/({{#var:rareseed}}*20) round 1}}}}
+{{DropsLine|name=Torstol seed|quantity=1|rarity=1/{{#expr:1/({{#var:rareseed}}*9 + {{#var:uncseed}}*1) round 0}}}}
+{{DropsTableBottom}}
+
+===Unnoted herbs===
+''There is a 28/100 chance of rolling the [[herb drop table]], and a 1/100 chance of rolling the [[useful herb drop table]].''
+{{#vardefine:hdt|28/100 / 128}}{{#vardefine:usefulHdt|1/100 / 16}}
+{{DropsTableHead}}
+{{DropsLine|name=Grimy guam leaf|quantity=1-2|rarity=1/{{#expr:1/({{#var:hdt}}*32) round 1}}}}
+{{DropsLine|name=Grimy marrentill|quantity=1-2|rarity=1/{{#expr:1/({{#var:hdt}}*24) round 1}}}}
+{{DropsLine|name=Grimy tarromin|quantity=1-2|rarity=1/{{#expr:1/({{#var:hdt}}*18) round 1}}}}
+{{DropsLine|name=Grimy harralander|quantity=1-2|rarity=1/{{#expr:1/({{#var:hdt}}*14) round 1}}}}
+{{DropsLine|name=Grimy ranarr weed|quantity=1-2|rarity=1/{{#expr:1/({{#var:hdt}}*11 + {{#var:usefulHdt}}*4) round 1}}}}
+{{DropsLine|name=Grimy irit leaf|quantity=1-2|rarity=1/{{#expr:1/({{#var:hdt}}*8) round 1}}}}
+{{DropsLine|name=Grimy avantoe|quantity=1-2|rarity=1/{{#expr:1/({{#var:hdt}}*6 + {{#var:usefulHdt}}*5) round 1}}}}
+{{DropsLine|name=Grimy kwuarm|quantity=1-2|rarity=1/{{#expr:1/({{#var:hdt}}*5) round 1}}}}
+{{DropsLine|name=Grimy cadantine|quantity=1-2|rarity=1/{{#expr:1/({{#var:hdt}}*4) round 1}}}}
+{{DropsLine|name=Grimy lantadyme|quantity=1-2|rarity=1/{{#expr:1/({{#var:hdt}}*3) round 1}}}}
+{{DropsLine|name=Grimy dwarf weed|quantity=1-2|rarity=1/{{#expr:1/({{#var:hdt}}*3) round 1}}}}
+{{DropsLine|name=Grimy snapdragon|quantity=1-2|rarity=1/{{#expr:1/({{#var:usefulHdt}}*4) round 1}}}}
+{{DropsLine|name=Grimy torstol|quantity=1-2|rarity=1/{{#expr:1/({{#var:usefulHdt}}*3) round 1}}}}
+{{DropsTableBottom}}
+
+===Noted herbs===
+{{CombatHerbDropTableInfo|4/100}}
+{{DropsTableHead}}
+{{CombatHerbDropLines|4/100|1-2 (noted)}}
+{{DropsTableBottom}}
+
+===Other===
+{{DropsTableHead}}
+{{DropsLine|name=Bucket of sand|quantity=10-15 (noted)|rarity=3/100}}
+{{DropsLine|name=Seaweed|quantity=10-15 (noted)|rarity=3/100}}
+{{DropsLine|name=Weapon poison(+)|quantity=1|rarity=2/100}}
+{{DropsLine|name=Weapon poison(++)|quantity=1|rarity=2/100}}
+{{DropsTableBottom}}
+
+===Tertiary===
+{{DropsTableHead}}
+{{DropsLine|name=Stingray skin|quantity=1|rarity=1/10|raritynotes=<ref name=bounty group=d>Only dropped while on an applicable [[bounty task]].</ref>|gemw=no}}
+{{DropsLine|name=Stingray fin|quantity=1|rarity=1/2|raritynotes=<ref name=bounty group=d />|gemw=no}}
+{{DropsLineClue|type=hard|rarity=1/185|approx=yes}}
+{{DropsTableBottom}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 1 April 2026
+|update = Remaining Getting Around Changes
+|change = Reduced Hitpoints from 128 to 106 and combat level from 98 to 92.
+}}
+{{Subject changes
+|date = 18 March 2026
+|update = Boat Combat Fixes
+|change = To compensate for [[boat combat]] changes, stingrays received the following adjustments:
+* Hitpoints increased from 90 to 128.
+* Defence level increased from 0 to 25.
+* Combat level increased from 82 to 98.
+* Ray barbs drop rate decreased from 1/22.8 to 1/30.
+}}
+{{Subject changes
+|date = 26 November 2025
+|update = Sailing: Week One Feedback & Fixes
+|change = Sea creatures that shouldn’t drop bones (such as sharks, rays, and kraken) no longer do so.
+}}
+{{Subject changes footer}}
+
+==Trivia==
+* [[Ray barbs]] were originally intended to be a 1 in 150 drop,{{CiteNews|url=https://secure.runescape.com/m=news/sailing-xp-review--further-fixes?oldschool=1|title=Sailing XP Review & Further Fixes|newsdate=03 December 2025}} but due to a bug they were much more common, at a rate of <math>150 / \left(1 + H_{149}\right) \approx 1/22.781</math> where <math>H_N</math> is the ''N''<sup>th</sup> {{wp|harmonic number}}.{{CiteReddit|author=Mod Goblin|url=https://www.reddit.com/r/2007scape/comments/1pdv5o8/beyond_kneecapping_salvaging_jagex_posted_the/ns8rspb/|title=Beyond kneecapping salvaging, Jagex posted the official rates of sailing drops. Can we discuss their absurdity?|quote=There are a handful of drops that are rolling twice|date=4 December 2025}}
+
+==References==
+{{Reflist}}
+
+{{Ship combat}}
+{{Port tasks}}

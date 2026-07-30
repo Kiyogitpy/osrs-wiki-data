@@ -1,0 +1,182 @@
+{{External|rs}}
+{{Infobox Item
+|name = Emerald bolts (e)
+|image = [[File:Emerald bolts (e) 1.png]] [[File:Emerald bolts (e) 2.png]] [[File:Emerald bolts (e) 3.png]] [[File:Emerald bolts (e) 4.png]] [[File:Emerald bolts (e) 5.png]]
+|release = [[31 July]] [[2006]]
+|update = Crossbows
+|aka = Enchanted emerald bolts
+|members = Yes
+|quest = No
+|tradeable = Yes
+|equipable = Yes
+|stackable = Yes
+|noteable = No
+|options = Wield, Drop
+|examine = Enchanted Emerald tipped Mithril Crossbow Bolts.
+|value = 59
+|weight = 0.000
+|exchange = Yes
+|id = 9241
+}}
+[[File:Emerald bolts (e) detail.png|left|130px]]
+'''Emerald bolts (e)''' are [[mithril bolts]] tipped with enchanted [[emerald]]. [[Emerald bolts]] can be enchanted through the spell [[Enchant Crossbow Bolt (Emerald)]] by a player with level 27 [[Magic]]. The spell enchants 10 emerald bolts at a time. Like [[Mithril bolts|mithril]] and emerald bolts, firing them requires a [[mithril crossbow]], or better.
+
+{{Listen
+|title = Magical Poison
+|align = right
+|filename = Emerald bolts (e).ogg
+|image = [[File:Emerald bolts special.gif]]
+|desc = A player activates the ''Magical Poison'' effect
+}}
+
+==Combat stats==
+{{Infobox Bonuses
+|astab = 0
+|aslash = 0
+|acrush = 0
+|amagic = 0
+|arange = 0
+|dstab = 0
+|dslash = 0
+|dcrush = 0
+|dmagic = 0
+|drange = 0
+|str = 0
+|rstr = +85
+|mdmg = 0
+|prayer = 0
+|slot = ammo
+}}
+
+==Special effect==
+Emerald bolts (e) have a 55% (54% against other players) chance of triggering the '''''Magical Poison''''' effect. This makes the bolts count as being [[poison]]ed (5 poison damage, even higher than [[Weapon poison(++)|super-poison]]ed projectiles, which have an initial damage of 4). If used with a [[Zaryte crossbow]], the initial poison severity will be increased from 5 to 6. When the ability is activated, a cloud of green gas rises up below the target. The [[serpentine helm]]'s increased chance of inflicting [[venom]] by using poisoned [[Ranged]] ammunition does '''NOT''' apply when using enchanted emerald bolts.
+
+These are commonly used by low-level [[Player killing|PKers]] to inflict poison. They are also common when fighting the [[Corporeal Beast]], to [[Stun (status)|stun]] the [[Dark energy core]].
+
+If the player has completed the [[Kandarin Diary#Hard|Hard Kandarin Diary]], there is a 10% increase of the likelihood that the special effect of an enchanted bolt will occur (even if the [[Kandarin headgear]] is not equipped).
+
+Poison damage is inflicted every 30 game ticks (18 seconds). The total poison damage dealt by a single emerald bolt proc is 75 health points over 7.5 minutes. With the [[Zaryte crossbow]], this is increased to 87 over 8.1 minutes. The timer resets each time the 'magical poison' sound and animation occur.
+
+This effect can only activate on a [[successful hit]].
+
+==Creation==
+{{Recipe
+|skill1 = Magic
+|skill1lvl = 27
+|skill1boostable = Yes
+|skill1exp = 37
+|members = Yes
+|ticks = 3
+|mat1 = Emerald bolts
+|mat1quantity = 10
+|mat2 = Air rune
+|mat2quantity = 3
+|mat3 = Nature rune
+|mat4 = Cosmic rune
+|output1 = Emerald bolts (e)
+|output1quantity = 10
+}}
+
+{| class="wikitable sortable align-center-1 align-center-3 align-center-4 align-center-5" |
+|+ Steps
+! colspan="2" | Product !! Members !! Skills !! XP !! Materials
+|-
+| {{plinkt|Mithril bolts (unf)}} × 10
+| {{Members|yes}}
+| {{Plainlist|
+* {{SCP|Smithing|53}}
+}}
+| {{Plainlist|
+* {{SCP|Smithing|50}}
+}}
+| {{Plainlist|
+* 1 × {{Ilink|Mithril bar|size=25x25|pic=Mithril bar}}
+}}
+|-
+| {{plinkt|Mithril bolts}} × 10
+| {{Members|yes}}
+| {{Plainlist|
+* {{SCP|Fletching|54}}
+}}
+| {{Plainlist|
+* {{SCP|Fletching|50}}
+}}
+| {{Plainlist|
+* 10 × {{Ilink|Mithril bolts (unf)|size=25x25|pic=Mithril bolts (unf)}}
+* 10 × {{Ilink|Feather|size=25x25|pic=Feather}}
+}}
+|-
+| {{plinkt|Emerald bolt tips}} × 12
+| {{Members|yes}}
+| {{Plainlist|
+* {{SCP|Fletching|58}}
+}}
+| {{Plainlist|
+* {{SCP|Fletching|5.5}}
+}}
+| {{Plainlist|
+* 1 × {{Ilink|Emerald|size=25x25|pic=Emerald}}
+}}
+|-
+| {{plinkt|Emerald bolts}} × 10
+| {{Members|yes}}
+| {{Plainlist|
+* {{SCP|Fletching|58}}
+}}
+| {{Plainlist|
+* {{SCP|Fletching|55}}
+}}
+| {{Plainlist|
+* 10 × {{Ilink|Mithril bolts|size=25x25|pic=Mithril bolts}}
+* 10 × {{Ilink|Emerald bolt tips|size=25x25|pic=Emerald bolt tips}}
+}}
+|-
+| {{plinkt|Emerald bolts (e)}} × 10
+| {{Members|yes}}
+| {{Plainlist|
+* {{SCP|Magic|27}}
+}}
+| {{Plainlist|
+* {{SCP|Magic|37}}
+}}
+| {{Plainlist|
+* 10 × {{Ilink|Emerald bolts|size=25x25|pic=Emerald bolts}}
+* 3 × {{Ilink|Air rune|size=25x25|pic=Air rune}}
+* 1 × {{Ilink|Nature rune|size=25x25|pic=Nature rune}}
+* 1 × {{Ilink|Cosmic rune|size=25x25|pic=Cosmic rune}}
+}}
+|}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 16 April 2015
+|update = Clan Wars Game Modes & More
+|change = Completing the [[Kandarin Hard Diary]] now increases the chance of [[enchanted bolt]] special effects activating by 10%, even without wearing [[Kandarin headgear 3]].
+}}
+{{Subject changes
+|date = 5 March 2015
+|update = Achievement Diaries
+|poll = Old School Achievement Diary Rewards Poll
+|change = The chance of [[enchanted bolt]] special effects activating is increased by 10% wearing [[Kandarin headgear 3]].
+}}
+{{Subject changes
+|date = 18 June 2007
+|update = Game Improvements
+|change = The item's value was increased from 1 to 59.
+}}
+{{Subject changes footer}}
+
+==Gallery==
+<gallery captionalign="center" widths="120">
+Emerald bolts (e) 1 detail.png|One emerald bolt (e)
+Emerald bolts (e) 2 detail.png|Two emerald bolts (e)
+Emerald bolts (e) 3 detail.png|Three emerald bolts (e)
+Emerald bolts (e) 4 detail.png|Four emerald bolts (e)
+Emerald bolts (e) detail.png|Five emerald bolts (e)
+</gallery>
+
+{{Bolts}}
+{{Emerald}}
+
+[[Category:Weapons that inflict poison]]

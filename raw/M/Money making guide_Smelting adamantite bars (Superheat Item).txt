@@ -1,0 +1,95 @@
+{{Mmgtable
+|Activity = Smelting [[adamantite bars]] with [[superheat item]]
+|Image = {{Inventory|align=center
+|Nature rune|Adamantite bar|Adamantite bar|Adamantite bar
+|Adamantite ore|Adamantite ore|Adamantite ore|Adamantite ore
+|Adamantite ore|Adamantite ore|Coal|Coal
+|Coal|Coal|Coal|Coal
+|Coal|Coal|Coal|Coal
+|Coal|Coal|Coal|Coal
+|Coal|Coal|Coal|Coal
+}}
+|Skill = {{SCP|Smithing|70}}, {{SCP|Magic|43}}
+|Item = [[Staff of fire]]
+|Quest = None
+|Intensity = Moderate
+|Other = Starting bankroll to buy materials (recommended ~{{Coins|1,000,000}})
+|Experience1 = Smithing
+|Experience1num = 37.5
+|Experience2 = Magic
+|Experience2num = 53
+|isperkill = y
+|kph = 1900
+|kph name = Adamantite bars smelted per hour
+|Input1 = Adamantite ore
+|Input2 = Coal
+|Input2num = 6
+|Input3 = Nature rune
+|Output1 = Adamantite bar
+|Location = Anywhere (typically [[grand exchange]])
+|Category = Skilling
+|SkillCategory = Smithing
+|Members = No
+
+|Details = [[Adamantite bar]]s ({{Coins|{{GEP|Adamantite bar}}}}) are frequently traded due to their use in smithing [[adamant equipment]]. Instead of visiting a [[furnace]] to smelt the bars, players with {{SCP|Magic|43}} can cast [[superheat item]] to smelt ore into bars from anywhere.  This costs the usual ore and coal, as well as a [[nature rune]] (and four [[fire rune]]s, but this requirement can be ignored when a [[staff of fire]] is wielded).  The advantages of using superheat item (instead of a furnace) is that the spell is faster ([[RuneScape clock|3 ticks]], or about 1.8 seconds) than smelting at a furnace (4 ticks ~ 2.4 seconds) and the player doesn't waste time walking.  This allows bars to be produced significantly faster (1300 bars/hour, or up to 1700 bars/hour when using {{plink|Bryophyta's staff}} and a {{plink|Tome of fire}}), which more than makes up for the cost of the nature runes.
+
+The player still gets the usual 37.5 {{SCP|Smithing}} experience when creating a bar, plus 53 {{SCP|Magic}} experience as well, making this a profitable way to train both skills.
+
+==Bryophyta's staff and Tome of fire==
+By equipping {{plink|Bryophyta's staff}} and a {{plink|Tome of fire}}, players can smelt four {{plink|adamantite bar}}s at a time. This method allows for up to 1,900 casts per hour. A drawback to this method is that the staff must be recharged approximately every 1,070 casts (or roughly every 34 minutes).
+
+When using only the filter "Show Utility spells" without "Enable icon resizing", if you withdraw 4 adamantite ores first, your mouse doesn't need to move when superheating.
+
+To completely offset the purchase price of the staff, players need to cast the spell {{Formatexpr|ceil(15*{{GEP|Bryophyta's staff (uncharged)}}/{{GEP|Nature rune}})}} times. If a player intends to resell the staff, they only need to offset the Grand Exchange tax, which requires {{Formatexpr|ceil(2*0.15*{{GEP|Bryophyta's staff (uncharged)}}/{{GEP|Nature rune}})}} casts. However, breaking even on the tax alone still takes almost {{Formatexpr|ceil(2*0.15*{{GEP|Bryophyta's staff (uncharged)}}/({{GEP|Nature rune}}*1800))}} hours of continuous casting.
+
+==Optimised Banking without Bryophyta's staff and Tome of fire==
+Because the [[nature rune]] takes up an inventory spot, there is only enough space to make three bars per bank.  However, with clever organisation, we can minimise the number of banking clicks.
+
+First, carefully withdraw the following quantities of items:
+
+*{{plink|nature rune}} (many)
+*9x{{plink|adamantite ore}}
+*18x{{plink|coal|18}}
+
+Cast [[superheat item]] on the adamantite ore three times.  You now have
+
+*{{plink|nature rune}} (many)
+*6x{{plink|adamantite ore}}
+*3x{{plink|adamantite bar}}
+
+Open the bank and 'Withdraw ALL' coal.  This will add 18 coal to your inventory.  Don't touch the ore or bars yet!
+
+*{{plink|nature rune}} (many)
+*6x{{plink|adamantite ore}}
+*3x{{plink|adamantite bar}}
+*18x{{plink|coal|18}}
+
+You now have the supplies to cast superheat item three more times.  
+
+*{{plink|nature rune}} (many)
+*3x{{plink|adamantite ore}}
+*6x{{plink|adamantite bar}}
+
+Open the bank and 'Withdraw ALL' coal again.  This will add 18 coal to your inventory.  Don't touch the ore or bars yet!
+
+*{{plink|nature rune}} (many)
+*3x{{plink|adamantite ore}}
+*6x{{plink|adamantite bar}}
+*18x{{plink|coal|18}}
+
+You now have the supplies to cast superheat item three more times.  
+
+*{{plink|nature rune}} (many)
+*9x{{plink|adamantite bar}}
+
+Open the bank a third time.  'Withdraw ALL' coal again.  This will add 18 coal to your inventory.  Now, you can 'Deposit All' (9) bars and 'Withdraw ALL' (9) ore.  
+
+*{{plink|nature rune}} (many)
+*9x{{plink|adamantite ore}}
+*18x{{plink|coal|18}}
+
+You're now ready to perform the cycle again.  
+
+}}
+{{Money making}}
+[[Category:MMG/F2P]]

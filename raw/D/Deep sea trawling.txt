@@ -1,0 +1,520 @@
+{{HasStrategy}}
+{{Redirect|Trawling|the minigame|Fishing Trawler}}
+[[File:Deep sea trawling.png|thumb|right|The player deploys their [[trawling nets|trawling net]] at a nearby [[trawling shoal]] to catch fish]]
+'''Deep sea trawling''' is an intensive mid to high level [[Fishing]] and [[Sailing]] activity which involves catching fish from shoals out at sea with a [[trawling net]]. Though providing low experience per hour compared to other training methods, the quantity of deep sea fish obtained is much higher to compensate for the amount of effort required, especially with higher tier trawling nets.
+
+==Gameplay==
+[[Netmaster Kellan]], a retired trawler found at [[the Rolling Tide]] pub in [[Port Roberts]], provides an in-game explanation on the basics of deep sea trawling.
+
+===Locating a shoal===
+Shoals of fish are found out at sea in the vicinity of the [[File:Trawling shoal icon.png|link=]] [[icon]] on the world map. The movements of each shoal are predetermined, making their path, speed, stopping points, and time spent still cyclical in nature.
+
+Locating a shoal can be made quicker by use of a [[fathom stone]], which guides players in the cardinal direction of a nearby shoal; a [[fathom pearl]] will instead direct players to the shoal's current location, displaying an arrow marker ([[File:Yellow arrow map marker.png|link=]]) on the [[minimap]]. However, since a shoal's route is predictable, these have limited utility aside from convenience when starting a trip or resuming one after having taken a break.
+
+===Operating the net===
+When the player's [[boat]] is in range of a shoal, the trawling net can be lowered (via the net's right-click options or within the [[Sailing Options]] tab) to begin catching deep sea fish. Certain shoals, upon stopping, will also swim at either lower or higher depths upon stopping, which require the player raise or lower the nets in order to resume fishing; higher tier nets are required for fishing shoals with multiple depths.
+
+For shoal types with multiple depths, the shoal will always move to either the "shallow" or "deep" position upon stopping, then move back to "moderate" when the timer (the blue "health" bar) is about halfway empty, and remain there as it resumes moving to the next stop. Players can visually differentiate between the two positions, where the "shallow" position is indicated with two pulsating waves and visible fish, and the "deep" position is indicated with a single pulsating wave.
+
+Failure to keep nets at the correct depth halves the amount of fish received on a successful skilling roll.{{CiteReddit|author=Mod Husky|title=Hello! We're the developers behind Old School RuneScape's first NEW SKILL, Sailing. Ask us anything! (SAILING AMA: Friday 13:00 UTC - 16:30 UTC)|url=https://www.reddit.com/r/2007scape/comments/1ppwftp/comment/nuv9z61/|quote=Having your net at the correct level gives you more fish per catch, but doesn't change the amount of successful skilling rolls. (It's around a 50% nerf to quantity of fish if it's at the wrong depth so it's really important!)|date=19 December 2025|archiveurl=https://reldo.runescape.wiki/i/27963882|archivedate=20 December 2025}} If an odd number of fish was caught, the quantity is randomly rounded up or down.
+
+It is recommended to use the [[Sailing Options]] tab to quickly adjust the depth of the trawling net with a single click.
+
+===Catching deep sea fish===
+A small amount of [[Sailing]] experience is provided every {{ticks|3}} indicating that the trawling net is being operated in range of the shoal. When operated by a crewmate, this occurs every {{ticks|5}} instead. The experience is halved if the net is at an incorrect depth.
+
+The small Sailing experience received from operating the trawling net also serves as a visual indicator that the game is performing a Fishing skill roll; if the player/crewmate passes the skilling success roll, the net will catch at least one deep sea fish and provide additional Fishing experience. Fishing experience from deep sea trawling is not boosted by the [[angler's outfit]].
+
+{{Bug|If the trawling net is set to the wrong height and a successful fishing attempt rolls 1 fish, and this subsequently passes the 50% chance to be rounded down to 0, the player will not receive any fishing experience.}} <!-- game message "Your nets are too full", probably doesn't roll rare fish/paint/heron either.-->
+
+Higher tier trawling nets are able to catch higher quantities of fish per successful roll, but this can be further increased by utilising a number of methods:
+* '''1-tick clicking''' - players can effectively fish 50% faster by clicking the net every tick, which will perform the Fishing skill roll every {{ticks|2}} instead of 3 ticks (1.8s), but this can be difficult to do when the shoal is moving to their next stop.
+* '''Spreading offcuts''' - players with a [[chum station]] or better can bait shoals by spreading [[fish offcuts|plain]] or [[fine fish offcuts]] (depending on the shoal type) to gain on average 20% more fish per successful catch. One offcut is used per stop, and players can also use the station to quickly cut the fish they've caught for self-sustaining offcuts.
+** Crewmates can automatically spread offcuts, provided that they are stored in the [[cargo hold]]. Crewmates will use the required bait for the shoal if both types of bait are stored.
+** Baiting a shoal effectively turns every fish into 1.2 fish &ndash; for each fish caught, the chance to receive one additional fish increases by 20%:
+::{|class=wikitable style="text-align:center;"
+!Quantity
+!Chance
+|-
+|1
+|20%
+|-
+|2
+|40%
+|-
+|3
+|60%
+|-
+|4
+|80%
+|-
+|5
+|100%
+|}
+* '''Keg of trawler's trust''' - a [[Keg (facility)|keg]] filled with [[trawler's trust]] can be built for a 5% chance to catch an extra fish per successful roll. This chance is rolled independently from spreading offcuts, allowing a maximum of two extra fish per successful roll on top of the base max amount provided by trawling nets.
+
+While higher-tier nets and operation at the correct depth both increase the quantity of fish caught, they do not increase the probability of catching fish or other resources like the [[angler's paint]]. Players seeking [[collection log]] items rather than fish benefit very slightly from using worse nets at the wrong depths, as their nets and [[cargo holds]] will fill up more slowly.
+
+Lastly, players can also use a [[fishing rod]] to catch deep sea fish. Doing so requires a plain/fine fish offcut for each fish caught, has the roll for a successful catch performed every 5 ticks, and the success chance being around 2% lower. As such, this is never recommended.
+
+===Transporting deep sea fish===
+Trawling nets, regardless of type and number present on a boat, have a shared capacity of 250 fish. When a boat's nets are full, players must right-click the net's "Collect-from" option, which will then give the player the option to empty the net's contents into the player's inventory or the [[cargo hold]]. If multiple players are on a boat, fish in nets are tracked individually per player; one player can empty the nets while the other can still have fish in them.
+
+[[Fish crate (empty)|Empty fish crates]] can be used to drastically lengthen a trawling trip. As each crate can store 10 fish, players can effectively store up to 10 times the cargo hold's capacity in fish by storing crates filled with fish. When emptying a trawling net into the cargo hold with empty fish crates stored inside, the crates will automatically be filled, with any remainders stored as normal.
+
+Always empty trawling nets before disembarking or teleporting away, as uncollected fish will be '''discarded''' upon doing so. When logging out via the logout button, fish in the nets will be automatically transferred to the cargo hold as long as there is available space for them; any excess fish will be '''discarded'''. World-hopping and forced logouts (such as X-log, 6-hour log, or disconnection) will result in any uncollected fish being '''discarded''' without a warning message. 
+
+If both the cargo hold and inventory are full and there are still fish in the nets that haven't been collected, players can empty their cargo at the [[bank boat]] without disembarking. Alternatively, the player can manually fill empty fish crates or use the excess fish on a chum facility.
+
+==Facilities==
+===Trawling nets===
+[[Trawling net]]s can be upgraded to allow players to reach deeper depths, which are required for higher-tier shoals. Higher-tier trawling nets do not grant better chances of a successful roll, but instead increases the base max amount for fish caught per successful roll.
+
+{|class="wikitable align-left-2" style="text-align:center;"
+|-
+! colspan="2" |Type
+!{{SCP|Sailing|Level}}
+!{{SCP|Construction|Level}}
+!Sea depth(s)
+!Max fish per catch
+!Deckhandiness required
+!{{SCP|Sailing|XP}}<ref name=":0" group="b">Per roll when trawling. Experience is halved if the net is at the wrong depth.</ref>
+!Materials
+!{{SCP|Construction|XP}}
+!Cost
+|-
+|{{ilinkt|Rope trawling net}}
+|56
+|45
+|Shallow
+|2
+|1
+|7
+|{{plink|Rope}} x7<br/>{{plink|Teak plank}} x4<br/>{{plink|Steel bar}} x4<br/>{{plink|Lead bar}} x2
+|458
+|{{Coins|{{GEP|Rope|7}} + {{GEP|Teak plank|4}} + {{GEP|Steel bar|4}} + {{GEP|Lead bar|2}}}}
+|-
+|{{ilinkt|Linen trawling net}}
+|65
+|61
+|Shallow,<br/>Moderate
+|3
+|2
+|9
+|{{plink|Linen yarn}} x6<br/>{{plink|Rope}} x1<br/>{{plink|Mahogany plank}} x4<br/>{{plink|Mithril bar}} x4<br/>{{plink|Lead bar}} x2
+|697
+|{{Coins|{{GEP|Linen yarn|6}} + {{GEP|Rope}} + {{GEP|Mahogany plank|4}} + {{GEP|Mithril bar|4}} + {{GEP|Lead bar|2}}}}
+|-
+|{{ilinkt|Hemp trawling net}}
+|76
+|65
+|Shallow,<br/>Moderate, Deep
+|4
+|3
+|11
+|{{plink|Hemp yarn}} x6<br/>{{plink|Rope}} x1<br/>{{plink|Camphor plank}} x4<br/>{{plink|Adamantite bar}} x4<br/>{{plink|Cupronickel bar}} x2<br/>{{plink|Ray barbs}} x4
+|1,003
+|{{Coins|{{GEP|Hemp yarn|6}} + {{GEP|Rope}} + {{GEP|Camphor plank|4}} + {{GEP|Adamantite bar|4}} + {{GEP|Cupronickel bar|2}} + {{GEP|Ray barbs|4}}}}
+|-
+|{{ilinkt|Cotton trawling net}}
+|84
+|73
+|Shallow,<br/>Moderate, Deep
+|5
+|4
+|15
+|{{plink|Cotton yarn}} x6<br/>{{plink|Rope}} x1<br/>{{plink|Ironwood plank}} x4<br/>{{plink|Runite bar}} x4<br/>{{plink|Cupronickel bar}} x2<br/>{{plink|Ray barbs}} x8
+|1,289
+|{{Coins|{{GEP|Cotton yarn|6}} + {{GEP|Rope}} + {{GEP|Ironwood plank|4}} + {{GEP|Runite bar|4}} + {{GEP|Cupronickel bar|2}} + {{GEP|Ray barbs|8}}}}
+|}
+<references group="b" />
+
+===Chum stations===
+Chum stations can cut fish into regular [[fish offcuts]] or [[fine fish offcuts]] as well as spread them, though spreading fine offcuts - which are required to bait higher-tier shoals - require an [[advanced chum station]] or better.
+
+{|class="wikitable align-left-2" style="text-align:center;"
+|-
+! colspan="2" |Type
+!{{SCP|Sailing|Level}}
+!{{SCP|Construction|Level}}
+!Fish cut per tick
+!Deckhandiness required
+!Materials
+!{{SCP|Construction|XP}}
+!Cost
+|-
+|{{ilinkt|Chum station}}
+|56
+|45
+|2
+|1
+|{{plink|Mahogany plank}} x10<br/>{{plink|Mithril nails}} x40<br/>{{plink|Steel bar}} x2<br/>{{plink|Fishing bait}} x1,000<br/>{{plink|Knife}} x1
+|1,522
+|{{Coins|{{GEP|Mahogany plank|10}} + {{GEP|Mithril nails|40}} + {{GEP|Steel bar|2}} + {{GEP|Fishing bait|1000}} + {{GEP|Knife}}}}
+|-
+|{{ilinkt|Advanced chum station}}
+|68
+|61
+|3
+|2
+|{{plink|Camphor plank}} x10<br/>{{plink|Adamantite nails}} x40<br/>{{plink|Steel bar}} x2<br/>{{plink|Fishing bait}} x1,000<br/>{{plink|Knife}} x1
+|1,738
+|{{Coins|{{GEP|Camphor plank|10}} + {{GEP|Adamantite nails|40}} + {{GEP|Steel bar|2}} + {{GEP|Fishing bait|1000}} + {{GEP|Knife}}}}
+|-
+|{{ilinkt|Chum spreader}}
+|82
+|74
+|4
+|2
+|{{plink|Ironwood plank}} x10<br/>{{plink|Rune nails}} x40<br/>{{plink|Cupronickel bar}} x5<br/>{{plink|Fishing bait}} x10,000<br/>{{plink|Narwhal horn knife}} x1
+|2,028
+|{{Coins|{{GEP|Ironwood plank|10}} + {{GEP|Rune nails|40}} + {{GEP|Cupronickel bar|5}} + {{GEP|Fishing bait|10000}} + {{GEP|Narwhal horn}}}}
+|}
+
+===Shoal locators===
+These can be used to quickly locate a nearby shoal. However, these are mostly built for convenience since a shoal's route is predetermined.
+
+{|class="wikitable align-left-2" style="text-align:center;"
+|-
+! colspan="2" |Type
+!{{SCP|Sailing|Level}}
+!{{SCP|Construction|Level}}
+!Materials
+!{{SCP|Construction|XP}}
+!Cost
+|-
+|{{ilinkt|Fathom stone}}
+|70
+|62
+|{{plink|Camphor plank}} x10<br/>{{plink|Adamantite nails}} x40<br/>{{plink|Molten glass}} x4<br/>{{plink|Cupronickel bar}} x2
+|1,652
+|{{Coins|{{GEP|Camphor plank|10}} + {{GEP|Adamantite nails|40}} + {{GEP|Molten glass|4}} + {{GEP|Cupronickel bar|2}}}}
+|-
+|{{ilinkt|Fathom pearl}}
+|91
+|83
+|{{plink|Rosewood plank}} x10<br/>{{plink|Dragon nails}} x40<br/>{{plink|Dragon metal sheet}} x2<br/>{{plink|Echo pearl}} x1
+|2,307
+|{{Coins|{{GEP|Rosewood plank|10}} + {{GEP|Dragon nails|40}} + {{GEP|Dragon metal sheet|2}} + {{GEP|Echo pearl}}}}
+|}
+
+==Shoals==
+{| class="wikitable sortable"
+! {{SCP|Fishing}} Level
+! Shoal
+! Sea depth(s)
+! Stop Duration
+! Bait
+!Fish
+|-
+|69
+|[[Giant krill shoal]]
+|Shallow
+|90s
+|[[Fish offcuts]]
+|{{plink|Raw giant krill}}
+|-
+|73
+|[[Haddock shoal]]
+|Shallow
+|72s
+|[[Fish offcuts]]
+|{{plink|Raw haddock}}
+|-
+|79
+|[[Yellowfin shoal]]
+|Shallow, Moderate
+|60s
+|[[Fish offcuts]], [[Fine fish offcuts]]
+|{{plink|Raw yellowfin}}
+|-
+|83
+|[[Halibut shoal]]
+|Shallow, Moderate
+|48s
+|[[Fine fish offcuts]]
+|{{plink|Raw halibut}}
+|-
+|87
+|[[Bluefin shoal]]
+|Shallow, Moderate, Deep
+|42s
+|[[Fine fish offcuts]]
+|{{plink|Raw bluefin}}
+|-
+|91
+|[[Marlin shoal]]{{efn|An [[eternal brazier]] is required to reach marlin shoals as they are only located in the [[Northern Ocean]].}}
+|Shallow, Moderate, Deep
+|30s
+|[[Fine fish offcuts]]
+|{{plink|Raw marlin}}
+|}
+{{notelist}}
+
+===Mixed shoals===
+When a shoal resumes moving after a stop, there is a 10% chance of a mixed shoal spawning in place of the original. These mixed shoals offer a better catch rate for deep sea fish, and can give deep sea fish from other shoals with varying distributions, allowing players to catch deep sea fish that they normally would not be able to catch otherwise.
+
+Mixed shoals have identical movements and stop timers as the original shoals, and will last for two stops before reverting back to the original shoal. The type of bait necessary is determined by the original shoal, i.e. a glistening shoal spawned from a yellowfin shoal would still require fish offcuts, not fine fish offcuts.
+
+{| class="wikitable sortable"
+! {{SCP|Fishing}} Level
+! Shoal
+! Sea depth(s)
+! Bait
+! Fish
+! width=200px|Spawn
+|-
+| rowspan="4"| 69
+| rowspan="4"| [[Shimmering shoal]]
+| rowspan="4"| Shallow
+| rowspan="4"| [[Fish offcuts]]
+|{{plink|Raw giant krill}}
+| rowspan="4"| Randomly spawns in place of [[giant krill shoal]]s or [[haddock shoal]]s
+|-
+|{{plink|Raw haddock}}
+|-
+|{{plink|Raw yellowfin}}
+|-
+|{{plink|Raw halibut}}
+|-
+| rowspan="4" |76
+| rowspan="4" |[[Glistening shoal]]
+| rowspan="4" |Shallow, Moderate
+| rowspan="4" |[[Fish offcuts]],
+[[Fine fish offcuts]]
+|{{plink|Raw yellowfin}}
+| rowspan="4"| Randomly spawns in place of [[yellowfin shoal]]s or [[halibut shoal]]s
+|-
+|{{plink|Raw halibut}}
+|-
+|{{plink|Raw bluefin}}
+|-
+|{{plink|Raw marlin}}
+|-
+| rowspan="2" |86
+| rowspan="2" |[[Vibrant shoal]]
+| rowspan="2" |Shallow, Moderate, Deep
+| rowspan="2" |[[Fine fish offcuts]]
+|{{plink|Raw bluefin}}
+| rowspan="2"| Randomly spawns in place of [[bluefin shoal]]s or [[marlin shoal]]s
+|-
+|{{plink|Raw marlin}}
+|}
+
+==Rewards==
+Deep sea trawling rewards unique species of fish that can't be fished from shore. These fish can be cooked into foods (some with additional effects), or they can be cut with a [[knife]] to obtain offcuts, as well as [[Herblore secondaries]] for certain fish.
+
+{|class="wikitable"
+!Fish
+!Process
+!Product(s)
+!Use
+|-
+|rowspan=2|{{plink|Raw giant krill}}
+|Cook (requires 69 {{SCP|Cooking}})
+|{{plink|Giant krill}}
+|Heals 17 [[Hitpoints]]
+|-
+|Cut with {{plink|Knife}}
+|{{plink|Fish offcuts}}
+|Bait [[trawling shoal|shoal]]s in shallow waters while deep sea trawling
+|-
+|rowspan=3|{{plink|Raw haddock}}
+|Cook (requires 73 {{SCP|Cooking}})
+|{{plink|Haddock}}
+|Heals 18 [[Hitpoints]]. Overheals up to 10 Hitpoints.
+|-
+|rowspan=2|Cut with {{plink|Knife}}
+|{{plink|Fish offcuts}}
+|Bait [[trawling shoal|shoal]]s in shallow waters while deep sea trawling
+|-
+|{{plink|Haddock eye}}
+|Make {{plink|Super fishing potion|pic=Super fishing potion(4)}}s (requires 62 {{SCP|Herblore}})
+|-
+|rowspan=3|{{plink|Raw yellowfin}}
+|Cook (requires 79 {{SCP|Cooking}})
+|{{plink|Yellowfin}}
+|Heals 19 [[Hitpoints]]. Restores 20% [[run energy]].
+|-
+|rowspan=2|Cut with {{plink|Knife}}
+|{{plink|Fine fish offcuts}}
+|Bait all [[trawling shoal|shoal]]s while deep sea trawling
+|-
+|{{plink|Yellow fin}}
+|Make {{plink|Extreme energy potion|pic=Extreme energy potion(4)}}s (requires 66 {{SCP|Herblore}})
+|-
+|rowspan=2|{{plink|Raw halibut}}
+|Cook (requires 83 {{SCP|Cooking}})
+|{{plink|Halibut}}
+|Heals 20 [[Hitpoints]]. [[Fast food]] (like [[Cooked karambwan|karambwan]]s).
+|-
+|Cut with {{plink|Knife}}
+|{{plink|Fine fish offcuts}}
+|Bait all [[trawling shoal|shoal]]s while deep sea trawling
+|-
+|rowspan=2|{{plink|Raw bluefin}}
+|Cook (requires 87 {{SCP|Cooking}})
+|{{plink|Bluefin}}
+|Heals 22 [[Hitpoints]]. Restores 5 [[Prayer points]].
+|-
+|Cut with {{plink|Knife}}
+|{{plink|Fine fish offcuts}}
+|Bait all [[trawling shoal|shoal]]s while deep sea trawling
+|-
+|rowspan=3|{{plink|Raw marlin}}
+|Cook (requires 91 {{SCP|Cooking}})
+|{{plink|Marlin}}
+|Heals 24 [[Hitpoints]]
+|-
+|rowspan=2|Cut with {{plink|Knife}}
+|{{plink|Fine fish offcuts}}
+|Bait all [[trawling shoal|shoal]]s while deep sea trawling
+|-
+|{{plink|Marlin scales}}
+|Make {{plink|Extended stamina potion|pic=Extended stamina potion(4)}}s (requires 85 {{SCP|Herblore}})
+|}
+
+===Rare fish===
+In addition to deep sea fish, rare fish can also be caught from shoals (including rod fishing), which can be stuffed by the [[taxidermist]] in [[Canifis]] and then mounted within the [[skill hall]] in a [[player-owned house]].
+
+The roll for rare fish occurs upon a successful catch (rather than rolling once for each fish caught){{CiteReddit|author=Mod Husky|url=https://www.reddit.com/r/2007scape/comments/1poub9b/comment/nuhztg0/|title=🦀🦀🦀It's been 4 weeks since sailing release and fish offcuts still do nothing for deep sea trawling🦀🦀🦀|quote=[There's also a bug or unfortunate mechanic with the rare trophy fish which seem to be rolled per catch rather than per fish which makes them a lot rarer than intended I believe.] I'll at least confirm that it isn't a bug that it is implemented that way, so the rates you're seeing are intended.|date=17 December 2025|archiveurl=https://reldo.runescape.wiki/i/27963881|archivedate=18 December 2025}} by the player or crewmate, which is indicated by a filtered game message or, for a player catch, by a [[Fishing]] experience drop. When caught with a trawling net, the rare fish will be stored in the trawling net until the player transfers the net's contents to their inventory or cargo hold.
+
+The [[keg of trawler's trust]] can also proc upon catching a rare fish; however, the extra rare fish received will not increment the respective collection log entry. It is also possible to roll for a rare fish even if the nets are full, resulting in a game message stating {{mes|Your net has no more space for any [rare fish].}} This will result in the loss of the rare fish, and will not be tracked as received in the collection log. 
+
+Mixed shoals will roll for rare fish at a more common rate, after which it will perform another roll to determine the fish the player will receive. 
+
+{|class="wikitable lighttable align-center-3 align-center-4 align-center-5 align-center-6 align-center-7"
+!colspan=2|Rare fish
+!colspan=2|Regular shoal rarity
+![[Shimmering shoal]] rarity<br/>(1/1,000)
+![[Glistening shoal]] rarity<br/>(1/2,000)
+![[Vibrant shoal]] rarity<br/>(1/3,000)
+|-
+| {{plinkt|Giant blue krill}}
+|[[Giant krill shoal]]
+|class="table-bg-red"| 1/2,000
+|class="table-bg-red" | 9/20,000
+|{{NA}}
+|{{NA}}
+|-
+|{{plinkt|Golden haddock}}
+|[[Haddock shoal]]
+|class="table-bg-red"| 1/2,000
+|class="table-bg-red" | 1/2,500
+|{{NA}}
+|{{NA}}
+|-
+|{{plinkt|Orangefin}}
+|[[Yellowfin shoal]]
+|class="table-bg-red"| 1/4,000
+|class="table-bg-red" | 1/10,000
+|class="table-bg-red" | 9/40,000
+|{{NA}}
+|-
+|{{plinkt|Huge halibut}}
+|[[Halibut shoal]]
+|class="table-bg-red"| 1/4,000
+|class="table-bg-red" | 1/20,000
+|class="table-bg-red" | 1/5,000
+|{{NA}}
+|-
+|{{plinkt|Purplefin}}
+|[[Bluefin shoal]]
+|class="table-bg-red"| 1/6,000
+|{{NA}}
+|class="table-bg-red" | 1/20,000
+|class="table-bg-red" | 1/6,000
+|-
+|{{plinkt|Swift marlin}}
+|[[Marlin shoal]]
+|class="table-bg-red"| 1/6,000
+|{{NA}}
+|class="table-bg-red" | 1/40,000
+|class="table-bg-red" | 1/6,000
+|}
+
+===Paint and pet===
+Deep sea trawling can also roll for an [[angler's paint]] – which are used for [[boat trim]]s – at a rate of 1/18,000 from regular shoals, or 1/16,200 from mixed shoals. However, it is only rolled upon a successful catch by the player using the trawling net; rod fishing and crewmates will '''not''' roll for the angler's paint.{{CiteReddit|author=Mod Husky|url=https://www.reddit.com/r/2007scape/comments/1ppwftp/hello_were_the_developers_behind_old_school/nuv9z61/|title=Hello! We're the developers behind Old School RuneScape's first NEW SKILL, Sailing. Ask us anything! (SAILING AMA: Friday 13:00 UTC - 16:30 UTC)|quote=Crew can get rare fish but cannot roll for the fishing pet or the paint, these roll for the player and only when they get a fishing XP drop.|date=19 December 2025|archiveurl=https://reldo.runescape.wiki/i/27963882|archivedate=20 December 2025}}
+
+Players may also receive both [[Soup]] and the [[heron]], which are rolled at different points whilst deep sea trawling; rod fishing shoals will also roll for pets at the same rate.
+
+{| class="wikitable lighttable align-center-3 align-center-4"
+! colspan="2" |Item
+! Rarity
+|-
+|{{Plinkt|Angler's paint}}
+| class="table-bg-red" | 1/18,000<ref name=":0" group="d">16,200 from mixed shoals.</ref>
+|-
+|{{Plinkt|Soup}}
+| class="table-bg-red" | 1/360,000<ref name=":1" group="d">Per "fishing attempt", i.e. per Sailing experience drop.</ref>
+|-
+|{{Plinkt|Heron}}
+| class="table-bg-red" | Varies<ref name=":2" group="d">Per fishing experience drop and dependent on the fish caught. [[Heron#Drop rate|See here]] for more detailed drop rates.</ref>
+|}
+<references group="d" />
+
+===Sailing experience===
+When the trawling net has been lowered into a shoal and is being operated, a token amount of Sailing XP is awarded at regular intervals, and a chatbox message indicates when the net is at the correct depth. When passively operated by the player, XP is awarded every 3 [[Game tick|ticks]]. If the player actively operates the trawling net, by rapidly using the "Operate" option (often called "spam-clicking"), Sailing XP is awarded every 2 ticks instead. When operated by a [[crewmate]], XP is awarded every 5 ticks. The amount of experience rewarded when the trawling net is operated by a crewmate scales with that crewmate's [[Deckhandiness]] level.
+
+Each time a small amount of Sailing XP is awarded indicates a skilling roll. If the roll is successful, an additional larger amount of Fishing XP is awarded, and at least one fish is caught, though no additional Fishing XP is awarded when a crewmate catches a fish. Multiple fish can be caught at a time, but no additional XP is awarded for the additional fish.
+
+The token experience drop on every skilling roll is halved when a net is positioned at an incorrect depth.
+
+{| class="wikitable"
+|+Sailing XP Breakdown (cotton nets)
+!rowspan=2 | Operator
+!colspan=2 | Incorrect depth
+!colspan=2 | Correct depth
+|-
+!{{SCP|Sailing}}XP
+!{{SCP|Sailing}}XP/hr
+!{{SCP|Sailing}}XP
+!{{SCP|Sailing}}XP/hr
+|-
+|Player (passive; 3 ticks)
+|7.5
+|15,000
+|15
+|30,000
+|-
+|Player (active; 2 ticks)
+|7.5
+|22,500
+|15
+|45,000
+|-
+! colspan="5" |Crewmates
+|-
+|4 Deckhandiness
+|5.2
+|6,240
+|10.5
+|12,600
+|}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 15 July 2026
+|update = The Blood Moon Rises & Bank Tags Tweaks
+|change =
+* Players who don't interact with the client for 5 minutes while operating a trawling net will now automatically disengage from it.
+* Baiting a shoal is now tracked on a per-player basis, instead of for the entire boat. Captains can still ask their NPC crew to bait shoals on their behalf.
+}}
+{{Subject changes
+|date = 20 May 2026
+|update = The Red Reef is Out Today!
+|change = 
+* The skilling roll for a successful catch, whilst passively operating a trawling net, is now performed every 3 ticks instead of 4.
+* The amount of Sailing experience granted when operating trawling nets have been increased.
+* Baited shoals now correctly increase your catch by 20%, allowing you to get more fish in your nets. <!-- (20 * number of fish)% chance for 1 more-->
+}}
+{{Subject changes footer}}
+
+==References==
+{{Reflist}}
+
+{{Deep sea trawling}}
+{{Sailing}}
+
+[[Category:Sailing]]

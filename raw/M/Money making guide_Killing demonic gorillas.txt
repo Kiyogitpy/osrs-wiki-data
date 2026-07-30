@@ -1,0 +1,230 @@
+{{Mmgtable
+|Activity = Killing [[demonic gorilla]]s
+|Image = [[File:Demonic gorilla.png|300px]]
+|Skill =
+
+* {{SCP|Attack|80+}}, {{SCP|Strength|85+}}, {{SCP|Defence|80+}}, {{SCP|Hitpoints|80+}}
+* {{SCP|Ranged|85+}}
+* {{SCP|Magic|70+}} 
+* {{SCP|Prayer|70+}}
+* {{SCP|Slayer|69}}
+
+|Item =
+* Weapons: [[Arclight]], [[Toxic Blowpipe]] for ranged switch
+* Armour: [[Barrows equipment]] or better
+* Food & Potions: [[Shark]]s, [[Divine super combat potion]]s, [[Prayer potion]]s, [[Divine ranging potion]]s
+|Quest = [[Monkey Madness II]]
+|Other = 
+* [[King's Ransom]] to use [[Piety]]
+* [[Shadow of the storm]] for [[Arclight]]
+* Black demon [[slayer]] task to enable usage of [[Slayer helm]] (recommended)
+|Experience1 = Combat
+|Experience1num = 380*1.075*4
+|Experience2 = Hitpoints
+|Experience2num = 380*1.075*4/3
+|Experience3 = Slayer
+|Experience3num = 380*1.075
+|isperkill = y
+|kph = 70
+|Input1 = Divine super combat potion(4)
+|Input1num = 3
+|Input1isph = y
+|Input2 = Divine ranging potion(4)
+|Input2num = 3
+|Input2isph = y
+|Input3 = Prayer potion(4)
+|Input3num = 16
+|Input3isph = y
+|Input4 = {{Cheap food}}
+|Input4num = 0.488
+|Input4isph = n
+|Input5 = Amethyst arrow
+|Input5num = 1.75
+|Input5isph = n
+|Output1 = Zenyte shard
+|Output1num = 1*(1/300)
+|Output2 = Ballista limbs
+|Output2num = 1*(1/500)
+|Output3 = Ballista spring
+|Output3num = 1*(1/500)
+|Output4 = Light frame
+|Output4num = 1*(1/750)
+|Output5 = Heavy frame
+|Output5num = 1*(1/1500)
+|Output6 = Monkey tail
+|Output6num = 1*(1/1500)
+|Output7 = Death rune
+|Output7num = 62.5*(35/500)
+|Output8 = Law rune
+|Output8num = 62.5*(35/500)
+|Output9 = Rune javelin tips
+|Output9num = 50*(25/500)
+|Output10 = Runite bolts
+|Output10num = 125*(25/500)
+|Output11 = Runite bar
+|Output11num = 3*(15/500)
+|Output12 = Adamantite bar
+|Output12num = 6*(20/500)
+|Output13 = Ranarr seed
+|Output13num = 2*(1/20)*(30/250)
+|Output14 = Snapdragon seed
+|Output14num = 2*(1/20)*(28/250)
+|Output15 = Torstol seed
+|Output15num = 2*(1/20)*(22/250)
+|Output16 = Watermelon seed
+|Output16num = 30*(1/20)*(21/250)
+|Output17 = Willow seed
+|Output17num = 2*(1/250)
+|Output18 = Mahogany seed
+|Output18num = 2*(1/20)*(18/250)
+|Output19 = Maple seed
+|Output19num = 2*(1/20)*(18/250)
+|Output20 = Teak seed
+|Output20num = 8*(1/20)*(18/250)
+|Output21 = Yew seed
+|Output21num = 2*(1/20)*(18/250)
+|Output22 = Papaya tree seed
+|Output22num = 2*(1/20)*(14/250)
+|Output23 = Magic seed
+|Output23num = 2*(1/20)*(11/250)
+|Output24 = Palm tree seed
+|Output24num = 2*(1/500)
+|Output25 = Dragonfruit tree seed
+|Output25num = 2*(1/20)*(6/250)
+|Output26 = Celastrus seed
+|Output26num = 2*(1/1250)
+|Output27 = Redwood tree seed
+|Output27num = 2*(1/1250)
+|Output28 = Spirit seed
+|Output28num = 2*(1/625)
+|Output28value = {{SeedPackValue|5|spiritseed=Yes|hespori=No}}
+|Output29 = Grimy cadantine
+|Output29num = 10*(18/500)*(32/128)
+|Output30 = Grimy kwuarm
+|Output30num = 10*(18/500)*(40/128)
+|Output31 = Grimy dwarf weed
+|Output31num = 10*(18/500)*(32/128)
+|Output32 = Grimy lantadyme
+|Output32num = 10*(18/500)*(24/128)
+|Output33 = Saradomin brew(2)
+|Output33num = 1*(1/20)
+|Output34 = Prayer potion(3)
+|Output34num = 2*(1/12.5)
+|Output35 = Diamond
+|Output35num = 5*(17/500)
+|Output36 = Javelin shaft
+|Output36num = 1000*(25/500)
+|Output37 = Dragon scimitar
+|Output37num = 1*(10/500)
+|Output38 = Rune chainbody
+|Output38num = 1*(20/500)
+|Output39 = Rune platelegs
+|Output39num = 1*(35/500)
+|Output40 = Rune plateskirt
+|Output40num = 1*(35/500)
+|Output41 = Dragon javelin tips
+|Output41num = 30*(25/500)
+|Output42 = Malicious ashes
+|Output42num = 1
+|Output43 = Rare drop table
+|Output43num = 1*(5/500)
+|Output43value = {{RDTValue}}
+|Output44 = Coins
+|Output44num = 7500*(25/500)
+|Output44value = 1
+|Location = [[Crash Site Cavern]]
+|Category = Combat/High
+|Intensity = High
+|Members = Yes
+|Details = '''The profit rate assumes {{#var:kph}} kills per hour. Your actual profits may be higher or lower depending on your speed and luck.'''
+<!--vardefine-->
+{{#vardefine:oneDemonLoot|{{#expr:
+
+1/300*{{GEP|Zenyte shard}} +
+
+{{#vardefineecho:demonUniq|{{#expr:
+1/500*{{GEP|Ballista limbs}} +
+1/500*{{GEP|Ballista spring}} +
+1/750*{{GEP|Light frame}} +
+1/1500*{{GEP|Heavy frame}} +
+1/1500*{{GEP|Monkey tail}}
+}}}} +
+
+{{#vardefineecho:demonReg|{{#expr:
+(25/500) * 7500 +
+(35/500) * 62.5 * 1 * {{GEP|Death rune}} +
+(35/500) * 62.5 * 1 * {{GEP|Law rune}} +
+(25/500) * 30 * 1 * {{GEP|Dragon javelin tips}} +
+(25/500) * 50 * 1 * {{GEP|Rune javelin tips}} +
+(25/500) * 125 * 1 * {{GEP|Runite bolts}} +
+(15/500) * 3 * 1 * {{GEP|Runite bar}} +
+(20/500) * 6 * 1 * {{GEP|Adamantite bar}} +
+(1/20)*(21/250) * 30 * 1 * {{GEP|Watermelon seed}} +
+(1/20)*(22/250) * 2 * 1 * {{GEP|Torstol seed}} +
+(1/20)*(18/250) * 2 * 1 * {{GEP|Teak seed}} +
+(1/20)*(30/250) * 2 * 1 * {{GEP|Ranarr seed}} +
+(1/250) * 2 * 1 * {{GEP|Willow seed}} +
+2*(1/20)*(14/250) * 2 * 1 * {{GEP|Papaya tree seed}} +
+(1/500) * 2 * 1 * {{GEP|Palm tree seed}} +
+(1/20)*(28/250) * 2 * 1 * {{GEP|Snapdragon seed}} +
+(1/20)*(18/250) * 2 * 1 * {{GEP|Yew seed}} +
+(1/20)*(18/250) * 2 * 1 * {{GEP|Mahogany seed}} +
+(1/20)*(18/250) * 2 * 1 * {{GEP|Maple seed}} +
+(1/20)*(11/250) * 2 * 1 * {{GEP|Magic seed}} +
+(18/500)*(32/128) * 10 * 1 * {{GEP|Grimy cadantine}} +
+(18/500)*(40/128) * 10 * 1 * {{GEP|Grimy kwuarm}} +
+(18/500)*(32/128) * 10 * 1 * {{GEP|Grimy dwarf weed}} +
+(18/500)*(24/128) * 10 * 1 * {{GEP|Grimy lantadyme}} +
+(25/500) * 1 * 1 * {{GEP|Saradomin brew(2)}} +
+(17/500) * 5 * 1 * {{GEP|Diamond}} +
+(25/500) * 1000 * 1 * {{GEP|Javelin shaft}} +
+(10/500) * 1 * 1 * {{GEP|Dragon scimitar}} +
+(20/500) * 1 * 1 * {{GEP|Rune chainbody}} +
+(35/500) * 1 * 1 * {{GEP|Rune platelegs}} +
+(35/500) * 1 * 1 * {{GEP|Rune plateskirt}} +
+(1/20)*(6/250) * 2 * 1 * {{GEP|Dragonfruit tree seed}} +
+(1/1250) * 2 * 1 * {{GEP|Celastrus seed}} +
+(1/1250) * 2 * 1 * {{GEP|Redwood tree seed}} +
+(1/625) * 2 * 1 * {{SeedPackValue|5|spiritseed=Yes|hespori=No}} +
+(1/12.5) * 2 * 1 * {{GEP|Prayer potion(3)}} +
+(35/500) * 2.5 * 1 * {{GEP|Shark}} +
+(1) * 1 * 1 * {{GEP|Malicious ashes}}
+}}}}
+}}}}<!--
+
+-->{{#vardefine:costs|{{#expr:
+3*{{GEP|Divine super combat potion(4)}} +
+3*{{GEP|Divine ranging potion(4)}} +
+16*{{GEP|Prayer potion(4)}} +
+30*{{GEP|Shark}} +
+800*{{GEP|Zulrah's scales}} +
+150*{{GEP|Amethyst dart}}
+}}}}<!--
+
+-->{{ToC|align=right}}
+[[Demonic Gorilla]]s drop [[zenyte shard]]s, required to create powerful [[zenyte#Crafted_and_enchanted_goods|zenyte jewellery]]. Zenyte shards are the large majority of profit from demonic gorillas. With the shards dropping at a rate of 1/300, demonic gorillas are an inconsistent money maker, despite the shards being valued at {{Nocoins|{{GEP|Zenyte shard}} round 0|c}}.
+
+The average demonic gorilla kill is worth {{Nocoins|{{#var:oneDemonLoot}} round 0|c}}. While average profit per hour may be high, actual profit per hour depends greatly on whether zenyte shards are received. If the player does not receive a shard, the average kill is worth only {{Nocoins|{{#var:demonUniq}}+{{#var:demonReg}} round 0|c}} and the baseline profit is much lower at about {{Nocoins|{{#var:default_kph}}*({{#var:demonUniq}}+{{#var:demonReg}})-{{#var:costs}} round 0|c}} per hour. These rates assume decent gear and recommended stats. However, it is possible to achieve 80+ kill per hour when on a [[Slayer task]] with [[demonbane weapons]]. As zenyte drops are rare and optimal rates require a Slayer task, players seeking consistent profit often prefer to kill bosses such as [[Money making guide/Killing Zulrah|Zulrah]] or [[Money making guide/Killing Vorkath|Vorkath]].
+
+For strategies, see [[Demonic gorilla/Strategies]].
+}}
+
+=== Estimated Kills Per Hour ===
+{| class="wikitable"
+|+
+!Gear
+!KPH
+!KPH ([[Slayer task]])
+|-
+|{{SCP|Combat|85}} Combat stats
+{{Plink|Arclight}} + {{Plink|Toxic blowpipe}}
+|60
+|70
+|-
+|{{SCP|Combat|99}} Combat stats
+{{Plink|Emberlight}} + {{Plink|Scorching bow}}
+|75
+|90
+|}
+{{Money making}}
+[[Category:MMG/Combat]]

@@ -1,0 +1,179 @@
+{{External|rs|dw=Dragonfire Shield}}
+{{Infobox Item
+|defver = 2
+|version1 = Uncharged
+|version2 = Charged
+|name = Dragonfire shield
+|image1 = [[File:Dragonfire shield (uncharged).png]]
+|image2 = [[File:Dragonfire shield.png]]
+|release = [[18 June]] [[2007]]
+|update = The Dragonfire Shield
+|members = Yes
+|quest = No
+|tradeable1 = Yes
+|tradeable2 = No
+|equipable = Yes
+|stackable = No
+|noteable1 = Yes
+|noteable2 = No
+|options1 = Wield, Inspect, Drop
+|options2 = Wield, Inspect, Empty, Drop
+|wornoptions1 = Check
+|wornoptions2 = Activate, Check
+|examine = A heavy shield with a snarling, draconic visage.
+|value = 2000000
+|weight = 7.257
+|exchange1 = Yes
+|exchange2 = No
+|id1 = 11284
+|id2 = 11283
+|leagueRegion = Asgarnia,Fremennik,Kandarin,Karamja,Kourend,Misthalin,Tirannwn,Varlamore,Wilderness
+}}
+{{Synced switch
+|version1 = [[File:Dragonfire shield (uncharged) detail.png|left|125px]]
+|version2 = [[File:Dragonfire shield detail.png|left|125px]]
+}}
+A '''dragonfire shield''' is an upgraded [[anti-dragon shield]], and one of the best shields in the game behind the [[elysian spirit shield]] and [[Dinh's bulwark]]. Equipping it requires 75 [[Defence]] and having started [[Dragon Slayer I]]. It retains the same [[dragonfire]] protection as the anti-dragon shield and it also provides partial protection against the [[icy breath]] of [[wyvern]]s, like the [[dragonfire ward]], [[elemental shield]], and [[mind shield]].
+
+When uncharged, it is tradeable and offers slightly more defensive bonuses than a [[mithril sq shield]], however, each charge it gains increases melee defensive bonuses and the range defensive bonus by 1 for a total of +50 at maximum for those four defensive stats. To charge the shield, [[dragonfire]] needs to be absorbed from dragonfire or icy breath attacks while it is equipped. [[Bottled dragonbreath]] can also be used to charge the shield.
+
+==Combat stats==
+{{Infobox Bonuses
+|version1 = Uncharged
+|version2 = Charged
+|astab = 0
+|aslash = 0
+|acrush = 0
+|amagic = -10
+|arange = -5
+|dstab1 = +20
+|dstab2 = +70
+|dslash1 = +25
+|dslash2 = +75
+|dcrush1 = +22
+|dcrush2 = +72
+|dmagic = +10
+|drange1 = +22
+|drange2 = +72
+|str = +7
+|rstr = 0
+|mdmg = 0
+|prayer = 0
+|slot = shield
+|image1 = [[File:Dragonfire shield (uncharged) equipped male.png|150px]]
+|image2 = [[File:Dragonfire shield equipped male.png|150px]]
+|altimage1 = [[File:Dragonfire shield (uncharged) equipped female.png|150px]]
+|altimage2 = [[File:Dragonfire shield equipped female.png|150px]]
+}}
+
+==Creation==
+<tabber>
+|-| Smithing =
+{{Recipe
+|skill1 = Smithing
+|skill1lvl = 90
+|skill1boostable = Yes
+|skill1exp = 2000
+|members = Yes
+|ticks = 9
+|tools = Hammer
+|facilities = Anvil
+|mat1 = Anti-dragon shield
+|mat2 = Draconic visage
+|output1 = Dragonfire shield
+|output1subtxt = Smithing
+}}
+|-| Oziach = 
+{{Recipe
+|notes = {{SCP|Quest}} Completion of [[Dragon Slayer I]]
+|members = Yes
+|ticks = 0
+|facilities = Oziach
+|mat1 = Anti-dragon shield
+|mat2 = Draconic visage
+|mat3 = Coins
+|mat3quantity = 1250000
+|mat3cost = 1
+|output1 = Dragonfire shield
+|output1subtxt = Oziach
+}}
+</tabber>
+
+==Charging==
+[[File:Charging dragonfire shield.gif|frame|250px|A player charging the dragonfire shield.]]
+[[File:Charging dragonfire ward in Catacombs of Kourend.png|left|thumb|A player charging a shield in the Catacombs of Kourend.]]
+
+Up to a maximum of 50 charges, the shield will absorb one charge per adult dragon [[dragonfire]] attack and [[icy breath]] attack from [[wyvern]]s, although it will still discharge dragonfire. Alternatively, the shield can be fully charged by using one [[bottled dragonbreath]] on it. Each charge increases its [[melee]] and [[Ranged]] defensive bonuses by 1, giving a maximum total bonus of +50 to melee and Ranged defensive bonuses on top of the shield's base defensive bonuses. Prior to getting all 50 charges, any [[dragonfire]] attack will cause the player to brace behind the shield, stalling the player from doing other actions, but not affecting attacks.
+
+Quickly gaining charges requires a [[multi-combat]] zone with multiple [[metal dragons]] as they will always use dragonfire when at a distance. The best location for this is the [[Iron dragon|iron]] and [[bronze dragon]]s area in the [[Catacombs of Kourend]]. Avoid being in melee range and drink an [[antifire potion]] to avoid all damage from the dragons. Charging to full with this method will take less than a minute. [[Elvarg]] in a practice run of [[Nightmare Zone]] may also be used as a free and completely safe alternative.
+
+Clicking the ''Inspect'' option, while the shield is in the inventory, can be used to check its current number of charges. For example, using ''Inspect'' on a fully charged shield would display the message {{Mes|The shield has 50 charges.}}. 
+
+When blocking a dragonfire attack while the shield is fully charged, the message {{Mes|Your dragonfire shield is already fully charged.}} is displayed.
+
+{{Clear|left}}
+
+==Discharging==
+[[File:Operating dragonfire shield.gif|thumb|200px|left|A player operating a charged dragonfire shield.]]
+During [[Combat]], right-click "activate" on the equipped dragonfire shield to expend one charge and unleash a blast of [[dragonfire]] at a target, hitting up to 25 damage. This attack has a cooldown of about 1 minute and 56 seconds, has a range of 10 tiles including over obstacles, after which the player will initiate a normal attack if possible.{{CiteTwitter|author=Mod Ash|url=https://twitter.com/JagexAsh/status/1161987121709821953|date=15 August 2019|archiveurl=https://reldo.runescape.wiki/i/107469|archivedate=5 September 2021|quote=192 ticks, I think. It starts when the animation begins; the attack lands a bit later based on the distance to the target.}} The accuracy roll is based on the player's [[Defence]] level, which is rolled against an opponent's [[Magic defence]].{{CiteTwitter|author=Mod Ash|url=https://twitter.com/JagexAsh/status/1343523251851579403|date=28 December 2020|archiveurl=https://reldo.runescape.wiki/i/97431|archivedate=23 December 2022|quote=[How is the accuracy check from the Dragonfire Shield calculated?] From the attacker's Defence stat. I'm afraid I'm not offering the formula.}}{{CiteTwitter|author=Mod Ash|url=https://twitter.com/JagexAsh/status/1336395444348465157|date=8 December 2020|archiveurl=https://reldo.runescape.wiki/i/102421|archivedate=23 December 2022|quote=Actually, in PvP the dragonfire shield would do an accuracy roll against the target's magic defence first, and hit 0 if that fails.}}
+
+Each charge expended reduces the shield's [[melee]] and [[Ranged]] defensive bonuses by 1. The dragonfire attack mostly follows the standard rules for dragonfire; it will be less effective against a target that has [[dragonfire]] protection, such as a player that used an [[antifire potion]] and/or an [[anti-dragon shield]]. If the target has an anti-dragon shield equipped, the max hit of the dragonfire blast will be reduced to 3 points of damage, and can be reduced even further when combined with a dose of an antifire potion.{{CiteTwitter|author=Mod Ash|url=https://twitter.com/JagexAsh/status/1404354388957798402|date=14 June 2021|archiveurl=https://reldo.runescape.wiki/i/108275|archivedate=23 December 2022|quote=I think it'd be able to do 3, though an antifire potion can reduce that further.}} The use of [[Protect from Magic]] does not help mitigate the damage of a dragonfire shield's discharge however.{{CiteTwitter|author=Mod Ash|url=https://twitter.com/Lone_Identity/status/1297787741640331264|date=24 August 2020|archiveurl=https://reldo.runescape.wiki/i/27964041|archivedate=17 May 2026|quote=[Does Protect From Magic offer any protection against enchanted Dragonstone bolts, or any of the Dragonfire/Wyvern shields' special attacks?] (...) I don't see any prayer checks in the shields' attacks.}}
+
+Furthermore, the dragonfire attack will not work against [[chromatic dragons]], [[metal dragons]], [[wyvern]]s, [[frost dragon]]s, and some [[boss]] monsters.
+[[File:Emptying dragonfire shield.gif|right|frame|A player emptying all charges.]]
+A dragonfire shield can be drained of all charges at once by right-clicking the shield in the inventory and selecting ''Empty'', releasing it all in a harmless burst. This is useful when selling or trading the shield, as it can only be traded when completely uncharged.
+{{Clear|left}}
+
+==Used in recommended equipment==
+{{Used in recommended equipment|Dragonfire shield}}
+
+==Transcript==
+{{hastranscript|item}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 7 February 2024
+|update = Poll 80 Wilderness Changes & More
+|poll = The Hunter Guild and Misc
+|change = Discharged attacks from draconic shields will now only give [[Defence]] experience instead of [[Magic]] and [[Hitpoints]].
+}}
+{{Subject changes
+|date = 5 July 2018
+|update = Game Integrity Changes: Dragonfire
+|change = Players are now required to have started [[Dragon Slayer 1]] in order to use Anti-fire protection.
+}}
+{{Subject changes
+|date = 9 November 2017
+|update = The Queen of Thieves & The Depths of Despair
+|change = The uncharged version was made darker to distinguish it from charged versions.
+}}
+{{Subject changes
+|date = 5 February 2015
+|update = The Dragon Defender
+|change = The Dragonfire shield no longer has stats on free worlds.
+}}
+{{Subject changes
+|date = 3 October 2013
+|update = Patch Notes (3 October 2013)
+|change = Players with uncharged dragonfire shields should no longer be warned that their dragonfire shield will lose its charges if dropped.
+}}
+{{Subject changes footer}}
+
+===Gallery (historical)===
+{| style="text-align: center" cellpadding="15"
+|[[File:Dragonfire shield (v1) detail.png|center|300x150px]]
+|[[File:Dragonfire shield (uncharged) detail.png|center|300x150px]]
+|-
+|[[File:Dragonfire shield v1.png|center]]
+|[[File:Dragonfire shield (uncharged).png|center]]
+|-
+|18 June 2007 –<br />9 November 2017 
+|9 November 2017 –<br />present
+|}
+
+==References==
+{{Reflist}}
+
+{{Visage}}
+{{Square shield}}

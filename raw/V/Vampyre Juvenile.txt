@@ -1,0 +1,167 @@
+{{External|rs}}
+{{HasTask|Vampyres}}
+{{Infobox Monster
+|version1 = Burgh de Rott and Crombwick Manor
+|version2 = Meiyerditch
+|version3 = Darkmeyer
+|name = Vampyre Juvenile
+|image1 = [[File:Vampyre Juvenile.png|100px]]
+|image2 = [[File:Vampyre Juvenile (Meiyerditch, male).png|60px]][[File:Vampyre Juvenile (Meiyerditch, female).png|100px]]
+|image3 = [[File:Vampyre Juvenile (Darkmeyer, male).png|60px]][[File:Vampyre Juvenile (Darkmeyer, female).png|100px]]
+|release1 = [[22 March]] [[2006]]
+|release2 = [[4 September]] [[2006]]
+|release3 = [[4 June]] [[2020]]
+|update1 = In Aid of the Myreque
+|update2 = Myreque Pt III - Darkness of Hallowvale
+|update3 = Darkmeyer
+|members = Yes
+|combat = 45
+|size = 1
+|examine1 = A juvenile vampyre. It looks really hungry!<br/>'''When bound by [[Retainer]]:''' A juvenile vampyre, held in a powerful spell.
+|examine2 = A juvenile vampyre.<br/>'''When bound by [[Retainer]]:''' A juvenile vampyre, held in a powerful spell.
+|examine3 = A juvenile vampyre.<br/>'''When bound by [[Retainer]]:''' A juvenile vampyre, held in a powerful spell.
+|attributes = vampyre1
+|xpbonus = 0
+|max hit = 4
+|aggressive = No
+|poisonous = No
+|attack style = [[Crush]]
+|attack speed = 4
+|respawn1 = 51
+|respawn2 = 26
+|respawn3 = 51
+|slayxp = 60
+|cat = Vampyres
+|assignedby = mazchna,vannaka,chaeldar,konar,nieve,duradel
+|hitpoints = 60
+|att = 40
+|str = 30
+|def = 30
+|mage = 1
+|range = 1
+|attbns = 0
+|strbns = 0
+|amagic = 0
+|mbns = 0
+|arange = 0
+|rngbns = 0
+|dstab = 0
+|dslash = 0
+|dcrush = 0
+|dmagic = 0
+|dlight = 0
+|dstandard = 0
+|dheavy = 0
+|poisonresistance = 100
+|venomresistance = 100
+|immunecannon = No
+|immunethrall = Yes
+|id1 = 4436,4437,4438,4439
+|id2 = 3692,3693,3696,3697
+|id3 = 9731,9732,9733,9734
+}}
+{{Synced switch
+|version1 = [[File:Vampyre Juvenile chathead.png|left]]
+|version2 = [[File:Vampyre Juvenile (Meiyerditch, male) chathead.png|left]]
+[[File:Vampyre Juvenile (Meiyerditch, female) chathead.png|left]]
+|version3 = [[File:Vampyre Juvenile (Darkmeyer, male) chathead.png|left]]
+[[File:Vampyre Juvenile (Darkmeyer, female) chathead.png|left]]
+}}
+'''Vampyre Juveniles''' are the lowest rank of [[vampyres]]{{CiteNPC|npc=Meiyerditch citizen|quote=I know that the juveniles are the lowest form of the vampyres|loc=|notes=|name=}} and former humans. They can be found in the woods east of [[Burgh de Rott]], in [[Meiyerditch]], in the lower areas of [[Darkmeyer]] and inside the [[Crombwick Manor]]. 
+
+They can be harmed by any weapon, but become [[mist]] and retreat at 25% or lower health unless they are held with the [[special attack]] of the [[Rod of ivandis]], [[Ivandis flail]], or [[Blisterwood flail]]. They can then be given a dose of [[Guthix balance]], at which point they may die instantly (16% chance, rewards 100 [[Prayer]] experience and drops [[vampyre dust]]), become a stronger [[feral vampyre]] (16% chance), or return to their human form (68% chance){{CiteDiscord|author=Mod Ash|url=https://discord.com/channels/324132423636090880/431834766325841920/1483061226853503017|date=2026-03-16|quote=Aside from the ones that always die like you noted, it's 16% instant die, 68% turn human, 16% get angry, with no chance modifiers.|image=|ctximage=|ctxquote=|notes=|name=}} and give the player a reward.
+
+If a juvenile turns to mist, they will say "Ha, ha, ha, time to disappear and rejuvenate!" before disappearing. Juveniles cannot be killed by any means other than with a Guthix balance; even if they are reduced to 0 hitpoints, they will still turn to mist instead of dying.
+
+Vampyre juveniles in the Burgh de Rott and Slepe areas will turn into [[Benjamin]], [[Liam]], [[Miala]], or [[Verak]] if cured, while juveniles in Meiyerditch will turn into [[Former Vampyre]]s instead. Juveniles in Darkmeyer cannot be cured or turn into feral vampyres, but rather always die instantly.
+
+==Prayer info==
+{{Prayer info
+|name = Vampyre Juvenile
+|level = 1
+|xp = 100
+|xpnote = Only upon killing the Juvenile with the use of a [[Guthix balance]]
+|type = Other
+}}
+[[File:Vampyre Juvenile Obliterate.gif|thumb|right|A vampyre dying from using Guthix balance, rewarding Prayer xp and dropping vampyre dust.]]
+==Locations==
+{{LocTableHead}}
+{{LocLine
+|name = Vampyre Juvenile
+|location = East of [[Burgh de Rott]]
+|levels = 45
+|members = Yes
+|mapID = 0
+|plane = 0
+|x:3546,y:3249|x:3550,y:3200|x:3556,y:3216|x:3559,y:3200|x:3561,y:3246|x:3562,y:3229|x:3564,y:3201|x:3564,y:3206|x:3564,y:3218|x:3564,y:3253|x:3565,y:3241|x:3567,y:3236|x:3582,y:3216|x:3583,y:3200
+|mtype = pin
+|leagueRegion = Morytania
+}}
+{{LocLine
+|name = Vampyre Juvenile
+|location = [[Crombwick Manor]]
+|levels = 45
+|members = Yes
+|mapID = 0
+|plane = 0
+|x:3731,y:3358|x:3732,y:3356|x:3734,y:3360
+|mtype = pin
+|leagueRegion = Morytania
+}}
+{{LocLine
+|name = Vampyre Juvenile
+|location = Southern [[Meiyerditch]]
+|levels = 45
+|members = Yes
+|mapID = 0
+|plane = 0
+|x:3638,y:3196|x:3639,y:3193|x:3603,y:3189|x:3618,y:3187|x:3630,y:3220|x:3634,y:3228
+|mtype = pin
+|leagueRegion = Morytania
+}}
+{{LocLine
+|name = Vampyre Juvenile
+|location = [[Darkmeyer]]
+|levels = 45
+|members = Yes
+|mapID = 0
+|plane = 0
+|x:3624,y:3340|x:3624,y:3346|x:3648,y:3368|x:3649,y:3337|x:3650,y:3345|x:3656,y:3346|x:3661,y:3341|x:3664,y:3369|x:3646,y:3354|x:3647,y:3363
+|mtype = pin
+|leagueRegion = Morytania
+}}
+{{LocTableBottom}}
+
+==Drops==
+{{Average drop value|mob=Vampyre Juvenile}}
+
+The average Vampyre Juvenile kill while on a Konar task is worth {{Coins|floor({{Average drop value|mob=Vampyre Juvenile|raw=y}} + {{Brimstone rarity|45}} * {{Average drop value|Brimstone chest|raw=yes}})}}
+
+{{DropsTableHead}}
+{{DropsLine|name=Vampyre dust|quantity=1|rarity=Always}}
+{{DropsTableBottom}}
+
+===Tertiary===
+{{DropsTableHead}}
+{{DropsLine|name=Brimstone key|quantity=1|rarity={{Brimstone rarity|45}}|raritynotes=<ref group=d>Brimstone keys are only dropped if killed on a [[Slayer task]] given by [[Konar quo Maten]].</ref>|gemw=No|leagueRegion=Morytania&Kourend}}
+{{DropsTableBottom}}
+{{Reflist|group=d}}
+
+==Dialogue==
+{{hastranscript|npc}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|daterange = 7 August –<br/>30 October 2006
+|change = The held version was renamed from "Vampyre Juvenile" to "Held Vampyre Juvenile".
+}}
+{{Subject changes footer}}
+
+==References==
+{{Reflist}}
+
+{{Vampyres}}
+{{Darkmeyer}}
+{{Slepe}}
+{{Meiyerditch}}

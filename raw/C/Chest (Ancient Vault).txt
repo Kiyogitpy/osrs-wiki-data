@@ -1,0 +1,68 @@
+{{Infobox Scenery
+|version1 = Closed
+|version2 = Opened
+|name = Chest
+|image1 = [[File:Chest (Ancient Vault).png|250px]]
+|image2 = [[File:Chest (Ancient Vault, open).png|250px]]
+|release = [[9 August]] [[2023]]
+|update = Desert Treasure II - Further Changes
+|members = Yes
+|quest = No
+|location = [[Ancient Vault]]
+|options1 = Unlock
+|options2 = None
+|examine = Looks like a gem could fit inside the lock...
+|map = {{Map|3289,6404|mapID=-1|mtype=pin}}
+|dropversion = Smoke quartz,Shadow quartz,Blood quartz,Ice quartz
+|id1 = 49558,49559
+|id2 = 49560
+|leagueRegion = desert
+}}
+The '''chest''' is found inside the [[Ancient Vault]] in the south-west corner. It can be opened by using [[Quartz|quartzes]] obtained from [[the Forgotten Four]].
+
+==Loot==
+The loot depends on which type of quartz is used to unlock the chest.
+
+===Smoke quartz===
+The average chest opening with a [[smoke quartz]], dropped by the [[The Leviathan|Leviathan]], is worth {{Coins|{{#expr:({{GEP|Smoke rune|500}}+{{GEP|Raw manta ray|100}}+{{GEP|Dragon bolts (unf)|100}}+{{GEP|Gold ore|400}}+{{GEP|Dragon javelin tips|100}})/5 round 0}}}}.
+
+{{DropsTableHead|leagueRegion=Desert&Misthalin|dropversion=Smoke quartz}}
+{{DropsLineReward|name=Smoke rune|quantity=500|rarity=1/5}}
+{{DropsLineReward|name=Raw manta ray|quantity=100 (noted)|rarity=1/5}}
+{{DropsLineReward|name=Dragon bolts (unf)|quantity=100|rarity=1/5}}
+{{DropsLineReward|name=Gold ore|quantity=400 (noted)|rarity=1/5}}
+{{DropsLineReward|name=Dragon javelin tips|quantity=100|rarity=1/5}}
+{{DropsTableBottom}}
+
+===Shadow quartz===
+The average chest opening with a [[shadow quartz]], dropped by the [[The Whisperer|Whisperer]], is worth {{Coins|{{#expr:({{GEP|Raw monkfish|100}}+{{GEP|Soul rune|500}}+{{GEP|Dragon plateskirt|1}}+{{GEP|Steam rune|500}}+{{GEP|Runite ore|20}})/5 round 0}}}}.
+
+{{DropsTableHead|leagueRegion=Desert&Asgarnia|dropversion=Shadow quartz}}
+{{DropsLineReward|name=Raw monkfish|quantity=100 (noted)|rarity=1/5}}
+{{DropsLineReward|name=Soul rune|quantity=500|rarity=1/5}}
+{{DropsLineReward|name=Dragon plateskirt|quantity=1|rarity=1/5}}
+{{DropsLineReward|name=Steam rune|quantity=500|rarity=1/5}}
+{{DropsLineReward|name=Runite ore|quantity=20 (noted)|rarity=1/5}}
+{{DropsTableBottom}}
+
+===Blood quartz===
+The average chest opening with a [[blood quartz]], dropped by [[Vardorvis]], is worth {{Coins|{{#expr:({{GEP|Dragon platelegs|1}}+{{GEP|Dragon dart tip|100}}+{{GEP|Blood rune|500}}+{{GEP|Tuna potato|100}}+{{GEP|Runite ore|20}})/5 round 0}}}}.
+{{DropsTableHead|leagueRegion=Desert&Varlamore|dropversion=Blood quartz}}
+{{DropsLineReward|name=Dragon platelegs|quantity=1|rarity=1/5}}
+{{DropsLineReward|name=Dragon dart tip|quantity=100|rarity=1/5}}
+{{DropsLineReward|name=Blood rune|quantity=500|rarity=1/5}}
+{{DropsLineReward|name=Tuna potato|quantity=100 (noted)|rarity=1/5}}
+{{DropsLineReward|name=Runite ore|quantity=20 (noted)|rarity=1/5}}
+{{DropsTableBottom}}
+
+===Ice quartz===
+The average chest opening with an [[ice quartz]], dropped by [[Duke Sucellus]], is worth {{Coins|{{#expr:({{GEP|Mist rune|500}}+{{GEP|Raw sea turtle|100}}+{{GEP|Dragon arrowtips|100}}+{{GEP|Dragon platelegs|1}}+{{GEP|Runite ore|20}})/5 round 0}}}}.
+{{DropsTableHead|leagueRegion=Desert&Fremennik|dropversion=Ice quartz}}
+{{DropsLineReward|name=Mist rune|quantity=500|rarity=1/5}}
+{{DropsLineReward|name=Raw sea turtle|quantity=100 (noted)|rarity=1/5}}
+{{DropsLineReward|name=Dragon arrowtips|quantity=100|rarity=1/5}}
+{{DropsLineReward|name=Dragon platelegs|quantity=1|rarity=1/5}}
+{{DropsLineReward|name=Runite ore|quantity=20 (noted)|rarity=1/5}}
+{{DropsTableBottom}}
+
+{{Chests}}

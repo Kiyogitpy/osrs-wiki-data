@@ -1,0 +1,98 @@
+{{External|rs}}
+{{Infobox Item
+|name = Super kebab
+|image = [[File:Super kebab.png]]
+|release = [[4 April]] [[2005]]
+|update = Ali Morrisane and Pollnivneach
+|members = Yes
+|quest = No
+|tradeable = Yes
+|equipable = No
+|stackable = No
+|noteable = Yes
+|edible = Yes
+|options = Eat, Drop
+|examine = A meaty and very hot kebab.
+|value = 3
+|weight = 0.250
+|exchange = Yes
+|id = 4608
+}}
+[[File:Super kebab detail.png|left|190px]]
+A '''super kebab''' is a [[kebab]] that has had [[red hot sauce]] added to make it spicy. They are sold by [[Ali the Kebab seller]] for 5 [[coins]]. Much like the normal [[kebab]], the super kebab has a 5/8 chance to restore [[Hitpoints]] by 3 + 7% of the player's Hitpoints level.{{CiteTwitter|author=Mod Ash|url=https://twitter.com/JagexAsh/status/1163124144902496256|date=18 August 2019|archiveurl=https://reldo.runescape.wiki/i/99308|archivedate=30 May 2020|quote=5/8 chance of it buffing HP by 3-plus-7%.
+1/32 chance of it reducing any stat except HP, with equal chances.}} It also has a 1/32 chance of reducing any stats except [[Hitpoints]].
+
+To make a super kebab, the player must use [[red hot sauce]] (obtained from [[Ali the Kebab seller]]) on either a normal [[kebab]] or [[ugthanki kebab]]. A [[Ugthanki kebab (bad)|strange-smelling ugthanki kebab]] will also work.
+
+==Creation==
+===Kebab===
+{{Recipe
+|members = Yes
+|ticks = 
+|mat1 = Kebab
+|mat2 = Red hot sauce
+|mat2cost = No
+|output1 = Super kebab
+}}
+
+===Ugthanki kebab===
+{{Recipe
+|members = Yes
+|ticks = 
+|mat1 = Ugthanki kebab
+|mat2 = Red hot sauce
+|mat2cost = No
+|output1 = Super kebab
+}}
+
+===Ugthanki kebab (bad)===
+{{Recipe
+|members = Yes
+|ticks = 
+|mat1 = Ugthanki kebab (bad)
+|mat1cost = No
+|mat2 = Red hot sauce
+|mat2cost = No
+|output1 = Super kebab
+}}
+
+==Effects==
+{| class="wikitable align-center-2"
+|-
+!Outcome
+!Chance
+|-
+|The player is healed by 3 + 7% of Hitpoints level.
+:{{mes|You eat the extra-hot kebab.}}
+:{{mes|It heals some health.}}
+| class="table-bg-green" |20/32
+|-
+|There is no effect from eating the kebab.
+:{{mes|You eat the extra-hot kebab.}}
+| class="table-bg-yellow" |11/32
+|-
+|A random skill (except Hitpoints) is drained by 3.
+:{{mes|You eat the extra-hot kebab.}}
+:{{mes|That tasted a bit dodgy. You feel a bit ill.}}
+:{{mes|Eating the kebab has damaged your [skill] stat.}}
+| class="table-bg-red" |1/32
+|}
+
+==Shop locations==
+{{Store locations list|Super kebab}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 11 April 2005
+|update = The Golem
+|change = The item was made members-only.
+}}
+{{Subject changes footer}}
+
+==References==
+{{Reflist}}
+
+{{Kebabs}}
+{{The Feud}}
+[[Category:Food]]

@@ -1,0 +1,81 @@
+{{External|rs|rsc|dw=Weapon Poison}}
+{{Otheruses|def=no}}
+{{Infobox Item
+|name = Weapon poison
+|image = [[File:Weapon poison.png]]
+|release = [[27 February]] [[2002]]
+|update = Latest RuneScape News (27 February 2002)
+|members = Yes
+|quest = No
+|tradeable = Yes
+|equipable = No
+|stackable = No
+|noteable = Yes
+|options = Empty, Drop
+|examine = For use on daggers and projectiles.
+|value = 144
+|weight = 0.025
+|exchange = Yes
+|id = 187
+}}
+[[File:Weapon poison detail.png|left|130x200px]]
+'''Weapon poison''' is a [[Herblore#Potions|potion]] made by using [[dragon scale dust]] on a [[kwuarm potion (unf)]], requiring 60 [[Herblore]], yielding a weapon poison and 137.5 Herblore [[experience]]. It can be applied to all metal [[arrows]] (including [[amethyst arrow|amethyst]]), normal metal [[bolts]], [[javelin]]s, [[dart]]s, and [[throwing knife|throwing knives]], most [[dagger]]s, [[spear]]s and [[hasta]]e as well. Weapon poison can be removed from a weapon with a [[cleaning cloth]].
+
+A single vial of weapon poison can poison only 5 [[arrows]], [[bolts]], [[dart]]s, or [[throwing knife|throwing knives]]. This makes poisoning a substantial amount of ammo quite costly.
+
+Melee attacks apply [[poison]] at 25% chance, where Ranged attacks apply poison at 12.5% chance. This chance only applies if the hit was successful (non-zero). Weapon poison initially deals 4 damage when applied using [[melee]] attacks, or 2 damage with [[Ranged]] attacks. The poison hits every 18 seconds, and if not reapplied to the target, the poison damage will deal 1 less damage every 5 hits until the target is no longer poisoned. Ranged weapons with Weapon poison applied, however, will only hit 2 once before starting to hit 1s. For melee weapons this means a total of 50 damage will be dealt from the poison, whilst for ranged weapons this will only be 7. 
+
+It is a possible reward from the [[Observatory Quest]] if the player identifies the Scorpio constellation.
+
+==Total poison damage==
+Total Poison damage (Melee: D<sub>M</sub> and Ranged: D<sub>R</sub>) is calculated by the sum of all numbers (n) up to the max hit (M), times the amount of hits per number (H=5).
+
+<math>\begin{align}
+D_M(M) &= H\cdot\sum_{n=1}^{M}n = H\cdot\frac{1}{2}M(M+1) = 2.5 \cdot 4(4+1) = 50 \\
+D_R(M) &= H\cdot\sum_{n=1}^{M-1}n + M = H\cdot\frac{1}{2}M(M-1) + M = 2.5 \cdot 2(2-1) + 2 = 7
+\end{align}</math>
+
+==Creation==
+{{Recipe
+|skill1 = Herblore
+|skill1lvl = 60
+|skill1boostable = Yes
+|skill1exp = 137.5
+|members = Yes
+|ticks = 2
+|mat1 = Kwuarm potion (unf)
+|mat2 = Dragon scale dust
+|output1 = Weapon poison
+}}
+
+==Products==
+{{Uses material list|Weapon poison}}
+
+==Item sources==
+{{Drop sources|Weapon poison}}
+
+==Money making==
+{{Mmgsection|Poisoning ammunition}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 26 October 2004
+|update = Treasure Trails and Changes
+|change = An "Empty" option was added.
+}}
+{{Subject changes footer}}
+===Gallery (historical)===
+{|style="text-align: center" cellpadding="15"
+|[[File:Weapon poison detail (beta).png|center|300x150px]]
+|[[File:Weapon poison detail.png|center|300x150px]]
+|-
+|[[File:Weapon poison (beta).png|center]]
+|[[File:Weapon poison.png|center]]
+|-
+|RuneScape 2<br/>Beta
+|29 March 2004 –<br/>present
+|}
+
+{{Potions}}
+[[Category:Items storable in the potion storage]]

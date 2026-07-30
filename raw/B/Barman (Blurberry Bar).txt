@@ -1,0 +1,66 @@
+{{External|rs=Barman (Grand Tree)|rsc=Blurberry barman}}
+{{Infobox NPC
+|name = Barman
+|image = [[File:Barman (Blurberry Bar).png|120px]]
+|release = [[12 December]] [[2002]]
+|update = Agility skill online
+|members = Yes
+|race = [[Gnome]]
+|location = {{*}} The {{FloorNumber|uk=1}} of the [[Grand Tree]]. <br/> {{*}} East of the [[Gnomeball Field]]
+|shop = [[Blurberry Bar]]
+|gender = Male
+|options = Talk-to, Trade
+|examine = He serves cocktails.
+|map = No
+|id = 6532
+|leagueRegion = Kandarin
+}}
+[[File:Barman (Blurberry Bar) chathead.png|left]]
+A '''barman''' is a [[gnome]] in the employment of [[Blurberry]]. They sell premade versions of Blurberry's cocktails.
+
+Two can be found in [[Blurberry's Bar]] in the [[Grand Tree]], and one can be found in the bar slightly east of the [[Gnome Ball]] field.
+
+==Locations==
+{{ObjectTableHead}}
+{{ObjectLocLine
+|name = Barman (Blurberry Bar)
+|location = {{Floor|uk=1}} of the [[Grand Tree]]
+|members = Yes
+|plane = 1
+|2482,3487|2482,3489
+|leagueRegion = Kandarin
+}}
+{{ObjectLocLine
+|name = Barman (Blurberry Bar)
+|location = {{Floor|uk=1}} in the bar east of the [[Gnomeball Field]]
+|members = Yes
+|plane = 1
+|2417,3498
+|leagueRegion = Kandarin
+}}
+{{ObjectTableBottom}}
+
+==Stock==
+{{StoreTableHead|sellmultiplier=1000|buymultiplier=250|delta=10|bucket=No}}
+{{StoreLine|name=Premade blurb' sp.|stock=10|restock=100}}
+{{StoreLine|name=Premade choc s'dy|stock=10|restock=100}}
+{{StoreLine|name=Premade dr' dragon|stock=10|restock=100}}
+{{StoreLine|name=Premade fr' blast|stock=10|restock=100}}
+{{StoreLine|name=Premade p' punch|stock=10|restock=100}}
+{{StoreLine|name=Premade sgg|stock=10|restock=100}}
+{{StoreLine|name=Premade wiz blz'd|stock=10|restock=100}}
+{{StoreTableBottom}}
+
+===Dialogue===
+Through dialogue, the barmen will also sell [[lemon]]s, [[orange]]s, and [[cocktail shaker]]s.
+{{StoreTableHead|hidebuy=y|hidestock=y|hiderestock=y|hidecaption=y}}
+{{StoreLine|name=Lemon|stock=inf|restock=N/A|sell=20|buy=N/A}}
+{{StoreLine|name=Orange|stock=inf|restock=N/A|sell=20|buy=N/A}}
+{{StoreLine|name=Cocktail shaker|stock=inf|restock=N/A|sell=20|buy=N/A}}
+{{StoreTableBottom}}
+
+==Dialogue==
+{{Hastranscript|npc}}
+
+{{Tree Gnome Stronghold}}
+[[Category:Gnomes]]

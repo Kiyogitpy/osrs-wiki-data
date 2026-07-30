@@ -1,0 +1,38 @@
+{{Otheruses|the doors that have to be picked|the doors to exit|Tomb Door (exit)}}
+{{Infobox Scenery
+|version1 = Closed
+|version2 = Opened
+|name = Tomb Door
+|image = [[File:Tomb Door (Closed).png|250x250px]]
+|release = [[17 July]] [[2006]]
+|update = Pyramid Plunder
+|members = Yes
+|quest = None
+|location = [[Jalsavrah Pyramid]]
+|options1 = Pick-lock
+|options2 = Enter
+|examine = Looks like some sort of door.
+|map = {{Map|mapID=10129|mtype=pin|x:1924,y:4472|x:1931,y:4472|x:1923,y:4466|x:1932,y:4466|x:1937,y:4459|x:1941,y:4456|x:1932,y:4450|x:1937,y:4448|x:1925,y:4440|x:1929,y:4440|x:1923,y:4432|x:1931,y:4432|x:1946,y:4433|x:1955,y:4430|x:1954,y:4424|x:1949,y:4422|x:1969,y:4427|x:1979,y:4430|x:1973,y:4437|x:1967,y:4432|x:1969,y:4460|x:1980,y:4458|x:1976,y:4453|x:1974,y:4453|x:1962,y:4448|x:1957,y:4444|x:1953,y:4445|x:1952,y:4447|x:1949,y:4465|x:1957,y:4472|x:1960,y:4468|x:1959,y:4465}}
+|id1 = 20948
+|id2 = 20949
+}}
+
+Four '''Tomb Doors''' can be found on each floor in the [[Jalsavrah Pyramid]] during the [[Pyramid Plunder]] [[minigame]]. One of these doors leads to the next room, and three are dead ends.
+
+They can be picked, which gives [[Thieving]] [[experience]]. The amount of experience received increases depending on how far inside the pyramid the doors are.
+
+==Mechanics==
+The correct doors in each room are the same for every player. However, the doors in each room change whenever a new player starts a round by entering room 1 (a player entering the lobby or a subsequent room has no effect upon the correct door). It is possible for the doors to change so that a previously opened incorrect door is now correct - upon trying this door again players can simply pass through it.
+
+Since a hidden update, if the player has attempted three doors and all were incorrect, the fourth door will always let the player through. This is the case even if a new player joined and the door has changed - in this case, both the fourth door and the new correct door will take the player to the next room. However, the fourth door will not work for any subsequent players who joined - therefore players should be aware that doors that others disappear through are not necessarily correct.
+
+If a player tries to pick the doors in the final room, they will instead cause the player to exit the minigame, akin to the [[Tomb Door (exit)|exit doors]].
+
+==Success rates==
+The chance of successfully opening the doors decreases by 1/256 every room. The following are the rates in the first room:
+{{Skilling success chart|label=Tomb Door success rate|showbefore=no
+|label1=Normal|low1=130|high1=220|req1=21|color1=gray|image1=Thieving icon.png
+|label2=Lockpick|low2=160|high2=250|req2=21|color2=dimgray|image2=Lockpick.png
+}}
+
+{{Pyramid Plunder}}

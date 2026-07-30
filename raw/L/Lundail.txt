@@ -1,0 +1,139 @@
+{{External|rs|rsc}}
+{{Infobox NPC
+|name = Lundail
+|image = [[File:Lundail.png|120px]]
+|release = [[22 September]] [[2003]]
+|update = Mage Arena
+|members = Yes
+|race = [[Human]]
+|location = [[Mage Arena bank]]
+|shop = [[Lundail's Arena-side Rune Shop.]]
+|gender = Male
+|options = Talk-to, Trade, Claim-runes
+|examine = He sells runes.
+|map = {{Map|name=Lundail|mapID=26|x=3109|y=10357|r=4|mtype=square}}
+|dropversion = Easy Wilderness diary,Medium Wilderness diary,Hard Wilderness diary,Elite Wilderness diary
+|id = 1601
+|leagueRegion = Wilderness
+}}
+[[File:Lundail chathead.png|left]]
+'''Lundail''' sells [[runes]] in his store [[Lundail's Arena-side Rune Shop]] in the [[Mage Arena bank]], beneath the [[Mage Arena]] in a safe area of the [[Wilderness]]. He sells air, water, fire, earth, body, mind, nature, chaos, law, cosmic, and death runes.
+
+After completing the easy [[Wilderness Diary]], players can claim-runes from him to receive one type of [[catalytic rune]], selected randomly from the seven kinds he sells. The number of runes increases according to the tier of [[Wilderness Diary]] completed:
+
+{| class="wikitable {{#vardefine:avgrune|{{#expr:({{GEP|Body rune}}+{{GEP|Mind rune}}+{{GEP|Nature rune}}+{{GEP|Chaos rune}}+{{GEP|Law rune}}+{{GEP|Cosmic rune}}+{{GEP|Death rune}})/7}}}}
+! Diary !! Amount!! Average [[Grand Exchange|GE price]] !! Runes
+|-
+| [[Wilderness Diary#Easy|Easy]] || 40 || {{Coins|{{#var:avgrune}}*40}}
+| rowspan="4" style="text-align:center" | {{plinkp|Mind rune}}{{plinkp|Body rune}}<br>{{plinkp|Cosmic rune}}{{plinkp|Nature rune}}{{plinkp|Law rune}}<br>{{plinkp|Chaos rune}}{{plinkp|Death rune}}
+|-
+| [[Wilderness Diary#Medium|Medium]] || 80 || {{Coins|{{#var:avgrune}}*80}}
+|-
+| [[Wilderness Diary#Hard|Hard]] || 120 || {{Coins|{{#var:avgrune}}*120}}
+|-
+| [[Wilderness Diary#Elite|Elite]] || 200 || {{Coins|{{#var:avgrune}}*200}}
+|}
+
+Visiting Lundail requires the player to traverse deep [[Wilderness]]; the closest teleport is to start in [[Edgeville]], then pull the [[Lever (Edgeville)|Wilderness lever]] to the [[Deserted Keep]]. A [[slash weapon]] such as the [[Wilderness sword]], a [[knife]], or [[Aranea boots]] are required to cut the [[web]]s along the way to the [[Mage Arena]].
+
+<!--this is mad cringe but I want this to show up in item sources but these tables would be a complete mess for no reason-->
+<div style="display:none">
+{{DropsTableHead|dropversion=Easy Wilderness diary}}
+{{DropsLineReward|name=Mind rune|quantity=40|rarity=1/7}}
+{{DropsLineReward|name=Body rune|quantity=40|rarity=1/7}}
+{{DropsLineReward|name=Cosmic rune|quantity=40|rarity=1/7}}
+{{DropsLineReward|name=Chaos rune|quantity=40|rarity=1/7}}
+{{DropsLineReward|name=Nature rune|quantity=40|rarity=1/7}}
+{{DropsLineReward|name=Law rune|quantity=40|rarity=1/7}}
+{{DropsLineReward|name=Death rune|quantity=40|rarity=1/7}}
+{{DropsTableBottom}}
+
+{{DropsTableHead|dropversion=Medium Wilderness diary}}
+{{DropsLineReward|name=Mind rune|quantity=80|rarity=1/7}}
+{{DropsLineReward|name=Body rune|quantity=80|rarity=1/7}}
+{{DropsLineReward|name=Cosmic rune|quantity=80|rarity=1/7}}
+{{DropsLineReward|name=Chaos rune|quantity=80|rarity=1/7}}
+{{DropsLineReward|name=Nature rune|quantity=80|rarity=1/7}}
+{{DropsLineReward|name=Law rune|quantity=80|rarity=1/7}}
+{{DropsLineReward|name=Death rune|quantity=80|rarity=1/7}}
+{{DropsTableBottom}}
+
+{{DropsTableHead|dropversion=Hard Wilderness diary}}
+{{DropsLineReward|name=Mind rune|quantity=120|rarity=1/7}}
+{{DropsLineReward|name=Body rune|quantity=120|rarity=1/7}}
+{{DropsLineReward|name=Cosmic rune|quantity=120|rarity=1/7}}
+{{DropsLineReward|name=Chaos rune|quantity=120|rarity=1/7}}
+{{DropsLineReward|name=Nature rune|quantity=120|rarity=1/7}}
+{{DropsLineReward|name=Law rune|quantity=120|rarity=1/7}}
+{{DropsLineReward|name=Death rune|quantity=120|rarity=1/7}}
+{{DropsTableBottom}}
+
+{{DropsTableHead|dropversion=Elite Wilderness diary}}
+{{DropsLineReward|name=Mind rune|quantity=200|rarity=1/7}}
+{{DropsLineReward|name=Body rune|quantity=200|rarity=1/7}}
+{{DropsLineReward|name=Cosmic rune|quantity=200|rarity=1/7}}
+{{DropsLineReward|name=Chaos rune|quantity=200|rarity=1/7}}
+{{DropsLineReward|name=Nature rune|quantity=200|rarity=1/7}}
+{{DropsLineReward|name=Law rune|quantity=200|rarity=1/7}}
+{{DropsLineReward|name=Death rune|quantity=200|rarity=1/7}}
+{{DropsTableBottom}}
+</div>
+
+==Stock==
+{{StoreTableHead|sellmultiplier=1000|buymultiplier=600|delta=1|bucket=No}}
+{{StoreLine|name=Fire rune|stock=200|restock=50}}
+{{StoreLine|name=Water rune|stock=200|restock=50}}
+{{StoreLine|name=Air rune|stock=200|restock=50}}
+{{StoreLine|name=Earth rune|stock=200|restock=50}}
+{{StoreLine|name=Mind rune|stock=140|restock=50}}
+{{StoreLine|name=Body rune|stock=140|restock=50}}
+{{StoreLine|name=Nature rune|stock=250|restock=30}}
+{{StoreLine|name=Chaos rune|stock=250|restock=10}}
+{{StoreLine|name=Law rune|stock=250|restock=30}}
+{{StoreLine|name=Cosmic rune|stock=20|restock=100}}
+{{StoreLine|name=Death rune|stock=250|restock=15}}
+{{StoreLine|name=Fire rune pack|stock=5|restock=40|gemw=no}}
+{{StoreLine|name=Water rune pack|stock=5|restock=40|gemw=no}}
+{{StoreLine|name=Air rune pack|stock=5|restock=40|gemw=no}}
+{{StoreLine|name=Earth rune pack|stock=5|restock=40|gemw=no}}
+{{StoreLine|name=Mind rune pack|stock=4|restock=40|gemw=no}}
+{{StoreLine|name=Chaos rune pack|stock=3|restock=40|gemw=no}}
+{{StoreTableBottom}}
+
+==Dialogue==
+{{hastranscript|npc}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 30 August 2023
+|update = Poll 80 ToA Changes & DMM Tweaks
+|poll =
+|change = The random, free runes given by Lundail once per day for the completion of [[Wilderness Diary|Wilderness Diaries]] have been increased:
+
+*The [[Wilderness Easy|easy diary]] has increased from 10 to 40 runes.
+*The [[Wilderness Medium|medium diary]] has increased from 20 to 80 runes.
+*The [[Wilderness Hard|hard diary]] has increased from 30 to 120 runes.
+*The [[Wilderness Elite|elite diary]] has increased from 50 to 200 runes.
+
+In addition, he no longer gives air, earth, fire, or water runes, and now gives death runes.
+}}
+{{Subject changes
+|date = 23 March 2022
+|update = Guardians of the Rift Launch
+|change = The NPC's examine text was changed; previously, it was "He sells rune stones."
+}}
+{{Subject changes
+|date = 5 March 2015
+|update = Achievement Diaries
+|poll = Old School Achievement Diary Rewards Poll
+|change = Lundail now gives free random runes once per day for the completion of [[Wilderness Diary|Wilderness Diaries]]:
+
+*10 runes for the Wilderness easy diary.
+*20 runes for the Wilderness medium diary.
+*30 runes for the Wilderness hard diary.
+*50 runes for the Wilderness elite diary.
+}}
+{{Subject changes footer}}
+
+{{Mage Arena}}

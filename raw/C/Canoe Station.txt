@@ -1,0 +1,194 @@
+{{External|rs=Canoe station}}
+{{Switch infobox
+|text1 = River Lum
+|item1 = {{Infobox Scenery
+|name = Canoe Station
+|image = [[File:Canoe Station.png|250x250px]]
+|release = [[7 March]] [[2006]]
+|update = Canoeing, Zygomites and a Mole!
+|members = No
+|location = Along the [[River Lum]]
+|options = Chop-down
+|examine = You can create a canoe here.
+|map = No
+|id = 12144,12145,12146,12147,12148,12149,12150,12151,12152,12153,12154,12155,12156,12157,12158
+}}
+|text2 = River Dougne
+|item2 = {{Infobox Scenery
+|name = Canoe Station
+|image = [[File:Canoe Station.png|250x250px]]
+|release = [[1 April]] [[2026]]
+|update = Remaining Getting Around Changes
+|members = Yes
+|location = Along the [[River Dougne]]
+|options = Chop-down
+|examine = You can create a canoe here.
+|map = No
+|id = 
+}}
+}}
+'''Canoe stations''' are transportation shortcuts that form the basis of the [[Canoe|canoe system]]. Players can chop down a tree and shape it to create one of four types of canoes.
+
+There are two canoe station networks that do not connect to each other. One travels along the [[River Lum]] and one travels along the [[River Dougne]].
+
+An [[axe]] or [[felling axe]] can be stored and withdrawn at any canoe station. Stored axes do not need to be withdrawn to be used at the canoe station.
+
+==Locations==
+===River Lum===
+{{Map|3241,3235|3200,3341|3110,3409|3130,3508|3155,3628|mtype=pin-line|align=right|caption=The canoe stations along the [[River Lum]].}}
+{{ObjectTableHead}}
+{{ObjectLocLine
+|name = Canoe Station
+|location = [[Lumbridge]]
+|members = No
+|mapID = 0
+|plane = 0
+|x:3241,y:3235
+|mtype = pin
+|leagueRegion = misthalin
+}}
+{{ObjectLocLine
+|name = Canoe Station
+|location = [[Champions' Guild]]
+|members = No
+|mapID = 0
+|plane = 0
+|x:3200,y:3341
+|mtype = pin
+|leagueRegion = misthalin
+}}
+{{ObjectLocLine
+|name = Canoe Station
+|location = [[Barbarian Village]]
+|members = No
+|mapID = 0
+|plane = 0
+|x:3110,y:3409
+|mtype = pin
+|leagueRegion = misthalin
+}}
+{{ObjectLocLine
+|name = Canoe Station
+|location = [[Edgeville]]
+|members = No
+|mapID = 0
+|plane = 0
+|x:3130,y:3508
+|mtype = pin
+|leagueRegion = misthalin
+}}
+{{ObjectLocLine
+|name = Canoe Station
+|location = [[Ferox Enclave]]
+|members = No
+|mapID = 0
+|plane = 0
+|x:3155,y:3628
+|mtype = pin
+|leagueRegion = wilderness
+}}
+{{ObjectTableBottom}}
+
+===River Dougne===
+{{Map|2441,3134|2484,3190|2579,3259|2573,3359|2525,3409|mtype=pin-line|align=right|caption=The canoe stations along the [[River Dougne]].}}
+{{ObjectTableHead}}
+{{ObjectLocLine
+|name = Canoe Station
+|location = [[Castle Wars]]
+|members = Yes
+|mapID = 0
+|plane = 0
+|x:2441,y:3134
+|mtype = pin
+|leagueRegion = kandarin
+}}
+{{ObjectLocLine
+|name = Canoe Station
+|location = [[Tree Gnome Village (location)|Tree Gnome Village]]
+|members = Yes
+|mapID = 0
+|plane = 0
+|x:2484,y:3190
+|mtype = pin
+|leagueRegion = kandarin
+}}
+{{ObjectLocLine
+|name = Canoe Station
+|location = [[The Clocktower]]
+|members = Yes
+|mapID = 0
+|plane = 0
+|x:2579,y:3259
+|mtype = pin
+|leagueRegion = kandarin
+}}
+{{ObjectLocLine
+|name = Canoe Station
+|location = [[Chaos Druid Tower]]
+|members = Yes
+|mapID = 0
+|plane = 0
+|x:2573,y:3359
+|mtype = pin
+|leagueRegion = kandarin
+}}
+{{ObjectLocLine
+|name = Canoe Station
+|location = [[Tree Gnome Stronghold]]
+|members = Yes
+|mapID = 0
+|plane = 0
+|x:2525,y:3409
+|mtype = pin
+|leagueRegion = kandarin
+}}
+{{ObjectTableBottom}}
+
+==Success chance==
+The chance of successfully chopping down the canoe station tree depends on a player's Woodcutting level coupled with the tier of axe. Consecutive attempts are automatically made until a roll succeeds.
+{{Skilling success chart|label=Canoe station tree chopping chance|xlabel=Woodcutting level|showbefore=yes
+|label1=Bronze|low1=70|high1=200|req1=12|color1=saddlebrown|image1=Bronze axe.png
+|label2=Iron|low2=96|high2=296|req2=12|color2=dimgray|image2=Iron axe.png
+|label3=Steel|low3=144|high3=360|req3=12|color3=lightgray|image3=Steel axe.png
+|label4=Black|low4=128|high4=496|req4=12|color4=black|image4=Black axe.png
+}}
+
+==Transcript==
+{{hastranscript|scenery}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 1 April 2026
+|update = Remaining Getting Around Changes
+|change = 
+* Added a new canoe route along the River Dougne, with 5 new canoe stations.
+* Players can now store and withdraw an axe at any canoe station.
+}}
+{{Subject changes
+|date = 29 June 2022
+|update = Unranked Group Iron Changes and More!
+|change = Players will now be warned when taking a waka canoe into the Wilderness.
+}}
+{{Subject changes
+|date = 16 July 2020
+|update = Ferox Enclave
+|change = Added another canoe station, located in [[Ferox Enclave]].
+}}
+{{Subject changes
+|date = 31 May 2013
+|update = Patch Notes (31 May 2013)
+|poll = Old School feature poll 4 – May 2013
+|change = Canoes are now usable on worlds with free-to-play restrictions.
+}}
+{{Subject changes footer}}
+
+{{Lumbridge}}
+{{Edgeville}}
+{{Ferox Enclave}}
+{{Varrock}}
+{{Champions' Guild}}
+{{Barbarian Village}}
+{{Castle Wars}}
+{{Tree Gnome Village (location)}}
+{{Tree Gnome Stronghold}}

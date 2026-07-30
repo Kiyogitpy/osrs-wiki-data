@@ -1,0 +1,198 @@
+{{External|rs}}
+{{Infobox Item
+|version1 = Unpoisoned
+|version2 = Poison
+|version3 = Poison+
+|version4 = Poison++
+|version5 = Karambwan poison
+|bucketname1 = (unp)
+|bucketname2 = (p)
+|bucketname3 = (p+)
+|bucketname4 = (p++)
+|bucketname5 = (kp)
+|name1 = Mithril hasta
+|name2 = Mithril hasta(p)
+|name3 = Mithril hasta(p+)
+|name4 = Mithril hasta(p++)
+|name5 = Mithril hasta(kp)
+|image1 = [[File:Mithril hasta.png]]
+|image2 = [[File:Mithril hasta(p).png]]
+|image3 = [[File:Mithril hasta(p+).png]]
+|image4 = [[File:Mithril hasta(p++).png]]
+|image5 = [[File:Mithril hasta(kp).png]]
+|release = [[3 July]] [[2007]]
+|update = Barbarian Training
+|members = Yes
+|quest = No
+|tradeable1 = Yes
+|tradeable2 = Yes
+|tradeable3 = Yes
+|tradeable4 = Yes
+|tradeable5 = No
+|equipable = Yes
+|stackable = No
+|noteable1 = Yes
+|noteable2 = Yes
+|noteable3 = Yes
+|noteable4 = Yes
+|noteable5 = No
+|options = Wield, Drop
+|examine1 = A mithril-tipped, one-handed hasta.
+|examine2 = A poison-tipped, one-handed mithril hasta.
+|examine3 = A poison-tipped, one-handed mithril hasta.
+|examine4 = A poison-tipped, one-handed mithril hasta.
+|examine5 = A karambwan poison-tipped, one-handed mithril hasta.
+|value = 845
+|weight = 1.814
+|exchange1 = Yes
+|exchange2 = Yes
+|exchange3 = Yes
+|exchange4 = Yes
+|exchange5 = No
+|id1 = 11373
+|id2 = 11400
+|id3 = 11403
+|id4 = 11405
+|id5 = 11402
+}}
+{{Synced switch
+|version1 = [[File:Mithril hasta detail.png|left|120px]]
+|version2 = [[File:Mithril hasta(p) detail.png|left|120px]]
+|version3 = [[File:Mithril hasta(p+) detail.png|left|120px]]
+|version4 = [[File:Mithril hasta(p++) detail.png|left|120px]]
+|version5 = [[File:Mithril hasta(kp) detail.png|left|120px]]
+}}
+The '''mithril hasta''' is a one-handed [[melee]] [[members]] [[weapon]], similar to the [[spear]]. To wield this weapon the player needs at least 20 [[Attack]] and the Smithing section of the [[Barbarian Training]] [[miniquest]]. To obtain a mithril hasta the player can either create one using the [[Smithing]] skill or trade with another player. It can be [[Poison#Weapon poisoning|poisoned]].
+
+==Combat stats==
+{{Infobox Bonuses
+|version1 = Unpoisoned
+|version2 = Poison
+|version3 = Poison+
+|version4 = Poison++
+|version5 = Karambwan poison
+|bucketname1 = (unp)
+|bucketname2 = (p)
+|bucketname3 = (p+)
+|bucketname4 = (p++)
+|bucketname5 = (kp)
+|astab = +17
+|aslash = +17
+|acrush = +17
+|amagic = 0
+|arange = 0
+|dstab = -5
+|dslash = -5
+|dcrush = -4
+|dmagic = 0
+|drange = -5
+|str = +18
+|rstr = 0
+|mdmg = 0
+|prayer = 0
+|slot = weapon
+|speed = 4
+|attackrange = 1
+|combatstyle = Spear
+|image1 = [[File:Mithril hasta equipped male.png|130px]]
+|image2 = [[File:Mithril hasta(p) equipped male.png|130px]]
+|image3 = [[File:Mithril hasta(p+) equipped male.png|130px]]
+|image4 = [[File:Mithril hasta(p++) equipped male.png|130px]]
+|image5 = [[File:Mithril hasta(kp) equipped male.png|130px]]
+|altimage1 = [[File:Mithril hasta equipped female.png|120px]]
+|altimage2 = [[File:Mithril hasta(p) equipped female.png|120px]]
+|altimage3 = [[File:Mithril hasta(p+) equipped female.png|120px]]
+|altimage4 = [[File:Mithril hasta(p++) equipped female.png|120px]]
+|altimage5 = [[File:Mithril hasta(kp) equipped female.png|120px]]
+}}
+
+{{CombatStyles|Spear|speed=4|attackrange=1}}
+
+==Creation==
+{{Switch infobox
+|text1 = Unpoisoned
+|item1 = {{Recipe
+|skill1 = Smithing
+|skill1lvl = 55
+|skill1boostable = Yes
+|skill1exp = 100
+|notes = {{SCP|Quest}} Learn [[Barbarian Training#Smithing|Barbarian Smithing]]
+|members = Yes
+|ticks = 4
+|tools = Hammer
+|facilities = Barbarian anvil
+|mat1 = Mithril bar
+|mat2 = Maple logs
+|output1 = Mithril hasta
+}}
+|text2 = Poison
+|item2 = {{Recipe
+|members = Yes
+|ticks = 0
+|mat1 = Mithril hasta
+|mat1quantity = 1
+|mat2 = Weapon poison
+|mat2quantity = 1
+|output1 = Mithril hasta(p)
+|output1quantity = 1
+}}
+|text3 = Poison+
+|item3 = {{Recipe
+|members = Yes
+|ticks = 0
+|mat1 = Mithril hasta
+|mat1quantity = 1
+|mat2 = Weapon poison(+)
+|mat2quantity = 1
+|output1 = Mithril hasta(p+)
+|output1quantity = 1
+}}
+|text4 = Poison++
+|item4 = {{Recipe
+|members = Yes
+|ticks = 0
+|mat1 = Mithril hasta
+|mat1quantity = 1
+|mat2 = Weapon poison(++)
+|mat2quantity = 1
+|output1 = Mithril hasta(p++)
+|output1quantity = 1
+}}
+|text5 = Karambwan poison
+|item5 = {{Recipe
+|members = Yes
+|ticks = 0
+|mat1 = Mithril hasta
+|mat1quantity = 1
+|mat2 = Karambwan paste (poison)
+|mat2txt = Karambwan paste
+|mat2quantity = 1
+|mat2cost = No
+|output1 = Mithril hasta(kp)
+|output1quantity = 1
+|output1cost = No
+}}
+}}
+
+==Item sources==
+{{Drop sources|Mithril hasta}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 7 July 2021
+|update = Small Changes & Tweaks
+|poll =
+|change = The position of the weapon and its variants on female players has been adjusted so that they appear to be equipped properly.
+}}
+{{Subject changes
+|date = 21 April 2021
+|update = Fishing Trawler Improvements and Equipment Rebalance: Part One
+|change = The hasta's [[attack speed]] has been decreased from 5 (every 3.0 seconds) to 4 (every 2.4 seconds).
+}}
+{{Subject changes footer}}
+
+{{Stab weapons}}
+{{Mithril equipment}}
+
+[[Category:Weapons that inflict poison]]

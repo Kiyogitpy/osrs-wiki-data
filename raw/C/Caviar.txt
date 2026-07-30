@@ -1,0 +1,69 @@
+{{External|rs}}
+{{Infobox Item
+|name = Caviar
+|image = [[File:Caviar.png]]
+|release = [[3 July]] [[2007]]
+|update = Barbarian Training
+|members = Yes
+|quest = No
+|tradeable = Yes
+|equipable = No
+|stackable = No
+|noteable = Yes
+|edible = Yes
+|options = Eat, Drop
+|examine = Caviar, or expensive fishy eggs.
+|value = 50
+|weight = 0.050
+|exchange = Yes
+|id = 11326
+}}
+[[File:Caviar detail.png|left|100px]]
+'''Caviar''' is a food and enhancing ingredient used in the Barbarian Herblore to make [[Barbarian Training#Barbarian_potions|Barbarian mixes]]. Caviar can be used to mix with all potions, as opposed to [[roe]], which cannot be used with potions from [[Energy potion|Energy]] and up. It can also be eaten on its own to heal 5 [[Hitpoints]]. It can be obtained when players cut open the [[leaping sturgeon]], obtained through [[Barbarian Training#Barbarian Fishing|Barbarian Fishing]], with a knife, granting 15 [[Cooking]] experience. The chance of receiving caviar from leaping sturgeon scales with Cooking level, with a 1/80 chance at level 1 Cooking, and a 100% chance at level 80.
+
+Caviar can be used as bait while fishing at [[Baxtorian Falls]] and [[Mount Quidamortem]], along with [[fish offcuts]] and roe, but only when there is no other usable bait in your inventory. Caviar cannot be mixed with any other ingredients with the [[Cooking]] skill to create a new type of food.
+
+Mixing caviar with a [[ranging potion(2)]] is a [[Clue scroll (master)|master clue]] skill challenge from [[Sherlock]].
+==Creation==
+{{Recipe
+|skill1 = Cooking
+|skill1lvl = 1
+|skill1exp = 15
+|members = Yes
+|ticks = 0
+|ticksnote = Auto-cutting leaping fish is 3 ticks
+|tools = Knife
+|mat1 = Leaping sturgeon
+|output1 = Caviar
+|output1quantitynote = Expected quantity scales with the player's [[Cooking]] level, with 0.0125 (1/80) at level 1 and 1.0 (80/80) at level 80.
+|output2 = Fish offcuts
+|output2quantity = {{#expr:5/6 round 2}}
+|output2quantitynote = There is a 83.3% (5/6) chance of receiving offcuts after successfully cutting a leaping sturgeon into caviar.
+}}
+===Creation chance===
+{{Skilling success chart|label=Caviar creation chance|xlabel=Cooking Level|showbefore=no
+|label1=Leaping sturgeon|caviar=yes|denom1=80|req1=1|color1=green|image1=Leaping sturgeon.png
+}}
+
+==Products==
+{{Uses material list|Caviar}}
+==Item sources==
+{{Drop sources|Caviar}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 16 October 2024
+|update = Halloween 2024
+|change = 
+* Caviar can now be added to a [[reagent pouch]].
+* Wearing [[prescription goggles]] will now save caviar when making [[barbarian potion]]s.
+}}
+{{Subject changes
+|date = 16 November 2022
+|update = Poll 77 Changes & More
+|change = Cutting leaping fish is now automatic upon using a knife on one, though manually cutting them remains faster.
+}}
+{{Subject changes footer}}
+
+{{Barbarian Training}}

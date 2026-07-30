@@ -1,0 +1,70 @@
+{{Infobox Item
+|name = Molch pearl
+|image = [[File:Molch pearl 1.png]] [[File:Molch pearl 2.png]] [[File:Molch pearl 3.png]] [[File:Molch pearl 4.png]] [[File:Molch pearl 5.png]]
+|release = [[10 January]] [[2019]]
+|update = The Kebos Lowlands
+|members = Yes
+|quest = No
+|tradeable = No
+|equipable = No
+|stackable = Yes
+|noteable = No
+|options = Drop
+|examine = Alry might be interested in trading for this.
+|value = 50
+|weight = 0.000
+|id = 22820
+}}
+[[File:Molch pearl detail.png|left|130px]]
+'''Molch pearls''' are a stackable item which can be obtained while [[Aerial fishing]]. Each catch has a 1/100 to 1/75 chance of giving Molch pearls in addition to the player's catch, which scales based on the player's [[Fishing]] and [[Hunter]] levels. Players can also exchange a [[golden tench]] with [[Alry the Angler]] for 100 Molch pearls. They can be stored in a [[tackle box]].
+
+Molch pearls can be traded to Alry in his shop, [[Alry the Angler's Angling Accessories]] on [[Molch Island]] for equipable versions of fishing rods, pieces of the [[Angler's outfit]], as well as for the [[fish sack]].
+
+==Drop chance==
+The chance of receiving a pearl is <math> \frac{ 1 }{ 100 - (X - 40) \times 25/59}</math>, where <math>X= \frac {Fishing \ level \times 2 + Hunter \ level}{3}</math>.{{CiteTwitter|author=Mod Ash|url=https://twitter.com/JagexAsh/status/1178621254405885953|date=30 September 2019|archiveurl=https://reldo.runescape.wiki/i/100795|archivedate=25 May 2020|quote=For pearls, take the X from above (https://twitter.com/JagexAsh/status/1139091986865111041) and:
+Subtract 40.
+Divide by 59 and multiply by 25 in *one step*, NOT rounding between them.
+Subtract the result from 100; that's your pearl chance.
+If X were 80, (100 - (((80-40) / 59) * 25)) = 84, i.e. 1/84 chance.}} [[Rada's blessing|Rada's Blessing]] does not affect the chances of receiving a Molch pearl.{{CiteTwitter|author=Mod Ash|url=https://twitter.com/JagexAsh/status/1346056989768622080|date=4 January 2021|archiveurl=https://reldo.runescape.wiki/i/97929|archivedate=10 January 2021|quote=I don't see any checks for the blessing in that code, so I think not.}} It also appears that [[spirit flakes]] do not affect the chances to receive this item either.
+{{Calculator:Fishing/Molch pearls}}
+
+== Item sources ==
+=== Drops ===
+
+{{Drop sources|Molch pearl}}
+
+=== Trading golden tench ===
+{{Recipe
+|ticks = 1
+|facilities = Alry the Angler
+|mat1 = Golden tench
+|mat1cost = 0
+|output1 = Molch pearl
+|output1quantity = 100
+|output1cost = 0
+}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 31 January 2019
+|update = Chambers of Xeric, Kebos, and Collection Log Changes
+|poll = Old School Content Poll 63: Kebos - Post Launch Changes
+|change = Molch pearls rates are now scaled based on Fishing and Hunter levels, ranging from 1/100 to 1/75.
+}}
+{{Subject changes footer}}
+
+==Gallery==
+<gallery captionalign="center" widths="120">
+File:Molch pearl 1 detail.png|One molch pearl
+File:Molch pearl 2 detail.png|Two molch pearls
+File:Molch pearl 3 detail.png|Three molch pearls
+File:Molch pearl 4 detail.png|Four molch pearls
+File:Molch pearl detail.png|Five or more molch pearls
+</gallery>
+
+==References==
+{{Reflist}}
+
+{{Currencies}}
+{{Lake Molch}}

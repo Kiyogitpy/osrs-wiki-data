@@ -1,0 +1,649 @@
+{{Dangerous}}
+{{Infobox Scenery
+|name = Sealed crate
+|image = [[File:Sealed crate.png|250x250px]]
+|release = [[19 November]] [[2025]]
+|update = Sailing is OUT TODAY!
+|members = Yes
+|quest = [[Prying Times]]
+|location = Throughout the [[ocean]]
+|options = Pry-open
+|examine = I wonder what's inside?
+|map = No
+|id = 59283
+}}
+[[File:Drinking sealed crate bottle.gif|thumb|left|150px|A player drinking a bottle from a sealed crate.]]
+'''Sealed crates''' are encountered while [[Sailing]], as part of the [[sea charting]] activity, and can be pried open with a [[crowbar]] after completion of [[Prying Times]]. There are currently a total of 65 sealed crates.
+
+These crates contain a variety of forgotten drinks, some of which are capable of harming the player or deleting all [[Courier tasks|courier task]] cargo when sampled. Regular cargo, such as [[cannonball]]s, will not be lost with the direct effects of these bottles. In order to sample these bottles, players must be anywhere aboard a boat, including in the [[Shipyard]], and cannot be navigating the boat.
+
+Most bottles can only be sampled once, and doing so grants the player 75 [[Sailing]] experience. A select number of drinks can be resampled, but will not award XP on subsequent sips. 
+
+==Crate locations==
+{|class="wikitable sortable lighttable align-center-1 align-center-2 align-center-3 sticky-header" style=width:1000px
+!style="width:160px"|Drink
+!|Level
+!|Player safe{{efn|name=Player safe|Whether the drink is safe for the player.}}
+!|Cargo safe{{efn|name=Cargo safe|Whether the drink is safe for the player's [[Courier tasks|courier task]] cargo. Other cargo, such as stored [[repair kits]], remains unaffected by these drinks.}}
+!|Effects
+!|Repeatable
+!|Location
+!style="width:80px"|Map
+|-
+|[[Bottle of fish bladder stout]]
+|12
+|{{No}}
+|{{Yes}}
+|Drains the player's [[Attack]], [[Strength]], [[Ranged]], and [[Magic]] by 2 and spawns an aggressive level 14 [[drink troll]].
+|{{No}}
+|North-West [[Pandemonium]]
+|{{Map|width=200|height=200|3013,2998|mtype=pin}}
+|-
+|[[Bottle of sorodamin's bru]]
+|12
+|{{No}}
+|{{Yes}}
+|Drains the player's [[Defence]] by 2 + 20% of their current level and drains the player's [[Attack]], [[Strength]], [[Ranged]], and [[Magic]] by 2 + 10% of their current level, and deals 5 damage.
+|{{no}}
+|Near the [[Shantay Pass]] in [[The Firth of Lum]] (raft required)
+|{{Map|width=200|height=200|3277,3135|mtype=pin}}
+|-
+|[[Bottle of almost smuggled rum]]
+|12
+|{{Yes}}
+|{{Yes}}
+|Increases [[Strength]] by ~1-5 and decreases [[Attack]] by ~1-5. 
+|{{No}}
+|By [[Mudskipper Point]] in the [[Mudskipper Sound]]
+|{{Map|width=200|height=200|2994,3134|mtype=pin}}
+|-
+|[[Bottle of potterington's marrow wine]]
+|12
+|{{Yes}}
+|{{Yes}}
+|Boosts [[Farming]] by 5 and drains [[Agility]] by ~26%.
+|{{No}}
+|On the Eastern edge of [[Entrana]], just north of the dock
+|{{Map|width=200|height=200|2869,3378|mtype=pin}}
+|-
+|[[Bottle of banker's draught]]
+|12
+|{{Maybe}}{{efn|name=UIM|This drink will only damage [[Ironman_Mode#Ultimate|Ultimate Ironmen]].}}
+|{{Yes}}
+|Opening it makes your character black out and seems to remove all the items you're carrying, including worn items. All items removed by this crate event can be found in your bank. Ultimate ironmen will instead be damaged for 10% of their maximum Hitpoints.
+|{{No}}
+|South of [[Port Piscarilius]]
+|{{Map|width=200|height=200|1887,3556|mtype=pin}}
+|-
+|[[Bottle of slug's mind balm]]
+|12
+|{{Yes}}
+|{{No}}
+|Drinking teleports the player to [[Witchaven]] and the boat to the [[Witchaven]] dock or [[Port Sarim]] dock based on the player's [[Sailing]] level (task cargo is destroyed). Also drains your [[Strength]] and [[Magic]] by 20% of your current level.
+|{{No}}
+|In the [[Yanille Chain]]
+|{{Map|width=200|height=200|2674,3103|mtype=pin}}
+|-
+|[[Bottle of ogre prayer potion]]
+|12
+|{{No}}
+|{{Yes}}
+| Drinking damages the player for half their maximum [[Hitpoints]] and acts as a standard [[Prayer Potion]].
+|{{No}}
+| South East of Yanille in [[Gu'tanoth Bay]]
+| {{Map|width=200|height=200|2624,3069|mtype=pin}}
+|-
+|[[Bottle of myths mighty mixer]]
+|12
+|{{No}}
+|{{Yes}}
+| Damages the player for 25% of their maximum Hitpoints.
+|{{No}}
+| West of the [[Void Knights Outpost]]
+| {{Map|width=200|height=200|2556,2664|mtype=pin}}
+|-
+|[[Bottle of possible albumen]]
+|12
+|{{No}}
+|{{Yes}}
+| Summons an aggressive level 81 [[angry tortugan]].
+|{{No}}
+| South-west of [[the Little Pearl]]
+| {{Map|width=200|height=200|3301,2146|mtype=pin}}
+|-
+|[[Bottle of creator's cocktail]]
+|12
+|{{No}}
+|{{Yes}}
+| Drinking this deals damage to the player equal to a third of their Hitpoints level rounded down (unless wearing a blue [[soul cape]]).
+|{{No}}
+| West of the [[Isle of Souls]]
+| {{Map|width=200|height=200|2086,2882|mtype=pin}}
+|-
+|[[Bottle of dognose draught]]
+|12
+|{{Yes}}
+|{{Yes}}
+| Raises [[Cooking]] by up to +3, and lowers [[Farming]] by the same amount
+|{{No}}
+| North of [[Dognose Island]]
+| {{Map|width=200|height=200|3046,2665|mtype=pin}}
+|-
+|[[Bottle of headless unicornman's heady beer]]
+|12
+|{{Yes}}
+|{{Yes}}
+| Fills your inventory with a selection of ensouled heads from the following:
+* [[Ensouled chaos druid head]]
+* [[Ensouled dog head]]
+* [[Ensouled elf head]]
+* [[Ensouled giant head]]
+* [[Ensouled hellhound head]]
+|{{No}}
+| Middle of [[Gulf of Kourend]]
+| {{Map|width=200|height=200|1934,3742|mtype=pin}}
+|-
+|[[Bottle of elidinis's life water]]
+|12
+|{{Yes}}
+|{{Yes}}
+| Drinking it fully restores [[Hitpoints]], 50% of [[Prayer]] points, cures [[Disease]], and applies 6 minutes of [[Antipoison]].
+|{{No}}
+| South of [[Menaphos]]
+| {{Map|width=200|height=200|3239,2598|mtype=pin}}
+|-
+|[[Bottle of captain clop's mango gin]]
+|12
+|{{Yes}}
+|{{Yes}}
+| Drinking it causes the player to move in a random direction 5 times over the next few seconds.
+|{{No}}
+| [[Western Gate]] in [[Shrouded Ocean]]
+| {{Map|width=200|height=200|1993,2972|mtype=pin}}
+|-
+|[[Bottle of robert's port]]
+|12
+|{{No}}
+|{{Yes}}
+| Drinking it hits for 10% of their total [[Hitpoints]] in damage, five times. Having cooked [[Fish]] in your inventory will consume one for each tick of damage it would cause. Having a [[kebab]] in your inventory will consume it and negates all of the damage it would cause.
+|{{No}}
+| [[Pilgrims' Passage]]
+| {{Map|width=200|height=200|1926,3394|mtype=pin}}
+|-
+|[[Bottle of kharazi cooler]]
+|12
+|{{Yes}}
+|{{Yes}}
+|Drains run energy to 0.
+|{{No}}
+| North of [[Rock Island Prison]]
+|{{Map|width=200|height=200|2888,2857|mtype=pin}}
+|-
+|[[Bottle of get to the point punch]]
+|12
+|{{No}}
+|{{Yes}}
+| Causes the player to 'cough up something sharp' 5 times. Each cough adds 5 random [[arrowtips]] of the same type to the inventory and deals 1 damage.
+|{{No}}
+| Middle of [[Feldip Gulf]]
+| {{Map|width=200|height=200|2691,2940|mtype=pin}}
+|-
+|[[Bottle of waterbirth blue lagoon]]
+|12
+|{{No}}
+|{{Yes}}
+| Summons an aggressive level 100 [[blue dagannoth]].
+|{{No}}
+| Middle of [[V's Belt]]
+| {{Map|width=200|height=200|2474,3798|mtype=pin}}
+|-
+|[[Bottle of oo'glug]]
+|12
+|{{Yes}}
+|{{Yes}}
+| Gives the player the [[Stamina potion|stamina]] effect.
+|{{No}}
+| South of [[Corsair Cove]]
+| {{Map|width=200|height=200|2595,2787|mtype=pin}}
+|-
+|[[Bottle of monkfish bladder stout]]
+|12
+|{{No}}
+|{{Yes}}
+|Summons an aggressive level 194 [[Drink troll queen]].
+|{{No}}
+|North-west of [[Piscatoris Fishing Colony]]
+| {{Map|width=200|height=200|2248,3744|mtype=pin}}
+|-
+|[[Bottle of fishtongue tonic]]
+|12
+|{{Yes}}
+|{{Yes}}
+|Causes the player to say 'Glub.' or 'Blub.' several times. Players also cannot give commands to their crewmates until the tonic wears off.
+|{{No}}
+|North-west of Piscatoris Fishing Colony
+| {{Map|width=200|height=200|2273,3745|mtype=pin}}
+|-
+|[[Bottle of banana daiquiri]]
+|12
+|{{Yes}}
+|{{Yes}}
+|Drinking it turns the player into a [[banana]].
+|{{No}}
+|Off the eastern coast of [[Ape Atoll]]
+|{{Map|width=200|height=200|2816,2733|mtype=pin}}
+|-
+|[[Bottle of lunarshine]]
+|12
+|{{Yes}}
+|{{Yes}}
+|Drinking it changes the player's hairstyle to an afro.
+|{{No}}
+|South West of [[Lunar Isle]]
+| {{Map|width=200|height=200|2030,3829|mtype=pin}}
+|-
+|[[Bottle of sea spray]]
+|12
+|{{Yes}}
+|{{Yes}}
+|Drinking it causes the camera to rock back and forth for 20 seconds. 
+|{{No}}
+|Near [[Buccaneers' Haven]]
+| {{Map|width=200|height=200|2079,3655|mtype=pin}}
+|-
+|[[Bottle of the way home]]
+|12
+|{{Yes}}
+|{{No}}
+|Drinking it teleports to outside your player owned house. Teleports your ship to [[Port Sarim]] (task cargo is destroyed).
+|{{No}}
+|West of [[The Great Conch]]
+|{{Map|width=200|height=200|3098,2458|mtype=pin}}
+|-
+|[[Bottle of wild wood whisky]]
+|12
+|{{Yes}}
+|{{Yes}}
+|Summons uninteractable NPCs: [[Squirrel friend]], [[Chinchompa chum]], and [[Racoon buddy]].
+
+Can be sampled multiple times.
+|{{Yes}}
+|West of [[Land's End]]
+|{{Map|width=200|height=200|1437,3430|mtype=pin}}
+|-
+| [[Bottle of alco-sol]] 
+|12
+|{{No}}{{efn|name=Extended trip|This drink will incapacitate the player, leaving the boat unattended during that time. It may be damaged or capsized if it is in, or actively moving directly towards, a dangerous area or hazard. Players may die if the boat navigates to waters with player-damaging effects.}}
+|{{Maybe}}{{efn|name=Extended trip}}
+| Causes a "flashbang"-like effect, as the screen goes completely white for several seconds. If the "[[Settings#Visual Effects|Disable colourful fade effects]]" setting is enabled, the screen will fade to black instead.
+|{{No}}
+| East of [[Stonecutter Outpost]] 
+| {{Map|width=200|height=200|1826,2957|mtype=pin}}
+|-
+| [[Bottle of alone at sea]] 
+|12
+|{{No}} {{efn|name=Extended trip}}
+|{{Maybe}}{{efn|name=Extended trip}}
+| Plays an unskippable 75 second cutscene of a black screen, with the chatbox providing calming words.
+
+The player's ship will continue to move. Be careful about hull damage from drifting into hazardous waters.
+|{{No}}
+| Centre of [[The Lonely Sea]]
+| {{Map|width=200|height=200|2522,2248|mtype=pin}}
+|-
+| [[Bottle of barracuda brew]]
+|12
+|{{No}}
+|{{Yes}}
+| Knocks the player backwards and stuns them briefly.
+
+If sampled aboard a raft, the player can be knocked overboard and dealt rapid and eventually fatal damage.
+|{{No}}
+| South of the [[bank boat]] in the [[Barracuda Belt]] 
+| {{Map|width=200|height=200|2282,2506|mtype=pin}}
+|-
+| [[Bottle of black lobster ale]] 
+|12
+|{{Yes}}
+|{{Yes}}
+| Drains Cooking and Fishing to level 0. Puts a [[rare black lobster]] in your inventory.
+
+Can be sampled multiple times.
+|{{Yes}}
+| North-eastern Fremennik Isles cove (raft required)
+| {{Map|width=200|height=200|2359,3878|mtype=pin}}
+|-
+| [[Bottle of captain cat's black rum]]
+|12
+|{{Yes}}
+|{{Yes}}
+| Summons [[Sailing cat]] onto your ship.
+
+Can be sampled multiple times.
+|{{Yes}}
+| Western Edge of [[Dusk's Maw]], North-west of [[Laguna Aurorae]]
+| {{Map|width=200|height=200|1050,2886|mtype=pin}}
+|-
+| [[Bottle of crocodile tears]]
+|12
+|{{No}}
+|{{Yes}}
+| Dehydrates you and damages you if you do not have a [[Waterskin]].
+|{{No}}
+| Cove south of [[Menaphos]]
+| {{Map|width=200|height=200|3190,2706|mtype=pin}}
+|-
+| [[Bottle of crystal clear vodka]]
+|12
+|{{No}}
+|{{Yes}}
+| Drinking causes a loud ringing sound and damages the player for approximately 20% of their maximum [[Hitpoints]].
+|{{No}}
+| West of Deepfin Point
+| {{Map|width=200|height=200|1854,2771|mtype=pin}}
+|-
+| [[Bottle of crystal clear water]]
+|66
+|{{Yes}}
+|{{Yes}}
+| Provides immunity to [[poison]] for 6 minutes.
+|{{No}}
+| South-west of [[Iorwerth Camp]] 
+| {{Map|width=200|height=200|2161,3203|mtype=pin}}
+|-
+| [[Bottle of delicate elven wine]]
+|66
+|{{Yes}}
+|{{No}}
+| Black out and appear in Isafdar, east of Tyras Camp, with your boat docked at [[Port Tyras]].
+|{{No}}
+|West of [[Mynydd]]
+| {{Map|width=200|height=200|2120,3418|mtype=pin}}
+|-
+| [[Bottle of destructor's cocktail]]
+|40
+|{{No}}
+|{{Yes}}
+| Deals 33% of max health as damage, rounded down (unless wearing a red [[soul cape]]).
+|{{No}}
+| North-east of [[Isle of Souls]]
+| {{Map|width=200|height=200|2318,2966|mtype=pin}}
+|-
+| [[Bottle of dwarvern wizard's stout bomb]]
+|78
+|{{Yes}}
+|{{Yes}}
+| Boosts [[Magic]] by 4, and boosts [[Mining]] and [[Smithing]] by 2. Drains the player's [[Attack]], [[Strength]], and [[Defence]] levels to 0.
+|{{No}}
+| North of [[Trollweiss Mountain]]
+| {{Map|width=200|height=200|2775,3935|mtype=pin}}
+|-
+| [[Bottle of exile's welcome]]
+|12
+|{{Yes}}
+|{{No}}
+| Teleports the player to a random teleport location from the [[lunar spellbook]]. Moves your boat to [[Lunar Isle]]. If the player does not have 76 Sailing or has not completed [[Lunar Diplomacy]], the boat will be moved to Port Sarim instead. Can be aquired on a skiff by reversing and getting the player tile as close as possible to the crate.
+|{{No}}
+|Dock of Lunar Isle
+| {{Map|width=200|height=200|2142,3874|mtype=pin}}
+|-
+| [[Bottle of fish bladder stoutier]]
+|12
+|{{No}}
+|{{Yes}}
+| Summons [[Dinky the drink troll]], who is capable of hitting high damage.
+|{{No}}
+| Middle of [[the Skullhorde]]
+|{{Map|width=200|height=200|2387,2477|mtype=pin}}
+|-
+| [[Bottle of fishier bladderier stout]]
+|12
+|{{No}}
+|{{No}}
+| The player is teleported to the [[troll arena]] and have to fight [[The rocks]], [[Chuck up]], and [[Daddy's special water]]. Moves the boat to [[Rellekka]]. If the player does not have 62 Sailing, the boat will be moved to Port Sarim instead.
+|{{Yes}}{{efn|name=trolls|Experience for drinking each troll's eponymous brew is only given once.}}
+| North of Rellekka rockcrabs
+| {{Map|width=200|height=200|2689,3732|mtype=pin}}
+|-
+|[[Bottle of goldless asgoldian ale]] 
+|40
+|{{Yes}}
+|{{Yes}}
+|Causes 100 [[coins]] to disappear from the player's inventory. It does not remove gold from the player's bank.
+|{{No}}
+|Just north of [[Tear of the Soul]]. Watch out for Fetid water! 
+|{{Map|width=200|height=200|2334,2781|mtype=pin}}
+|-
+| [[Bottle of graveyard corpse reviver]]
+|78
+|{{No}}
+|{{Yes}}
+| Summons [[A corpse]], a level 103 monster that revives up to nine times before being defeated.
+|{{No}}
+| Between [[Grimstone]] and [[Iceberg]]. North-west of [[Weiss]]
+| {{Map|width=200|height=200|2785,4046|mtype=pin}}
+|-
+| [[Bottle of impling surprise]]
+|12
+|{{Yes}}
+|{{Yes}}
+| Gives the player a random [[impling jar]].
+|{{No}}
+| In the cove east of [[Mistrock]]
+| {{Map|width=200|height=200|1426,2865|mtype=pin}}
+|-
+| [[Bottle of kgp standard issue martini]]
+|78
+|{{Yes}}
+|{{No}}
+| Teleports the player to the [[Rellekka Hunter area]], docks player's boat at Rellekka.
+|{{No}}
+| North-west of [[Iceberg]]
+| {{Map|width=200|height=200|2612,4146|mtype=pin}}
+|-
+| [[Bottle of light in the dark]]
+|12
+|{{No}}
+|{{Yes}}
+| Deals 5 damage and causes the screen to briefly shake.
+|{{No}}
+| South of [[Last Light]] 
+| {{Map|width=200|height=200|2840,2280|mtype=pin}}
+|-
+| [[Bottle of mystery fruit cider]]
+|12
+|{{Yes}}
+|{{Yes}}
+| Gives the chat message "You feel you have learnt something about the nature of the mystery fruit by drinking this."
+|{{No}}
+| South of the Salvaging Spot south of Shimmering Atoll
+| {{Map|width=200|height=200|1561,2655|mtype=pin}}
+|-
+| [[Bottle of ol' random's reddest rum]]
+|12
+|{{Yes}}
+|{{Yes}}
+| Morphs the player into one of the following:
+* Pile of coins
+* Bush
+* Snowman
+* Rocks
+* Random piece of third age equipment
+|{{No}}
+| Near [[Red Rock]]
+| {{Map|width=200|height=200|2778,2523|mtype=pin}}
+|-
+| [[Bottle of platinum rum]]
+|72
+|{{Yes}}
+|{{Yes}}
+| Seven [[Drunken Dwarf|drunken dwarves]] appear and gives the player 7 total items worth of [[beer]]s and [[kebab]]s.
+|{{No}}
+| South cost of [[Sunbleak Island]]
+| {{Map|width=200|height=200|2205,2303|mtype=pin}}
+|-
+| [[Bottle of portal nexus perry]]
+|12
+|{{Yes}}
+|{{No}}
+| Teleports the player to the [[Abyss]] (near the dark mage). Your boat will dock at [[Port Sarim]].
+|{{No}}
+| [[Aureum Coast]]
+| {{Map|width=200|height=200|1762,2854|mtype=pin}}
+|-
+| [[Bottle of puzzlers poteen]]
+|72
+|{{Yes}}
+|{{Yes}}
+|Summons the [[Quiz Master]], who will give the player five [[mystery box]]es upon correctly answering his five questions.<br/>''Answers: The things there are. / Yes. / Go west. / No it isn't. / Oh, I'm sorry, that's incorrect...''
+|{{Yes}}{{efn|name=quiz|No additional rewards given}}
+| [[Southern Expanse]]
+| {{Map|width=200|height=200|1821,2439|mtype=pin}}
+|-
+| [[Bottle of sea shandy 2]]
+|12
+|{{Yes}}
+|{{No}}
+| Teleports the player, along with their boat, to the [[Port Sarim]] dock.
+|{{No}}
+| [[Litus Lucis]]
+| {{Map|width=200|height=200|1783,3252|mtype=pin}}
+|-
+| [[Bottle of self-congratulation wine]]
+|12
+|{{Yes}}
+|{{Yes}}
+| Causes a fireworks effect on the player, identical to the ones shown when reaching [[level 99]] in a skill.
+|{{No}}
+| North of [[Shimmering Atoll]]
+| {{Map|width=200|height=200|1570,2808|mtype=pin}}
+|-
+| [[Bottle of slippery snake skins in possibly gravy]] 
+|12
+|{{No}}
+|{{Yes}}
+| Spawns an agressive level 90 [[Snakeling (Sea charting)|snakeling]] with 1 hp. This snakeling can inflict venom on you instantly.
+|{{No}}
+| Middle of the [[Crystal Sea]]
+| {{Map|width=200|height=200|2008,3261|mtype=pin}}
+|-
+| [[Bottle of soul]]
+|12
+|{{No}}
+|{{Yes}}
+| Paired with the [[Bottle of soul juice]]. The first one consumed starts a dialogue with Death, the second one deals 90% of the player's maximum HP, which {{Colour|Red|can be fatal}}.
+|{{No}}
+| Near southern coast of the [[Isle of Souls]]
+| {{Map|width=200|height=200|2221,2765|mtype=pin}}
+|-
+| [[Bottle of soul juice]]
+|78
+|{{No}}
+|{{Yes}}
+| Paired with the [[Bottle of soul]]. The first one consumed starts a dialogue with Death, the second one deals 90% of the player's maximum HP, which {{Colour|Red|can be fatal}}.
+|{{No}} 
+| West of the [[Brittle Isle]]
+| {{Map|width=200|height=200|1915,4073|mtype=pin}}
+|-
+| [[Bottle of spinner's last gasp]]
+|12
+|{{No}}
+|{{Yes}}
+| Poisons you for 4 minutes
+|{{No}}
+| East of [[Void Knights' Outpost]]
+| {{Map|width=200|height=200|2677,2654|mtype=pin}}
+|-
+| [[Bottle of spinning comp-kvass]]
+|12
+|{{Yes}}
+|{{Yes}}
+| Drinking it gives the player a [[Clue scroll (medium)|medium clue scroll]] or [[Scroll box (medium)|medium scroll box]].
+
+If the player already has the maximum number of stored medium clue scroll boxes, they will receive the standard message {{Mes|You have a sneaking suspicion that you would have received a medium scroll box.}}
+|{{No}}
+| South-west of [[The Crown Jewel]]
+| {{Map|width=200|height=200|1675,2478|mtype=pin}}
+|-
+| [[Bottle of suqah-free cola]]
+|78
+|{{Yes}}
+|{{Yes}}
+| Fully heals the player and boosts all skills by 1.
+|{{No}}
+| North-west of [[Ungael]]
+| {{Map|width=200|height=200|2113,4142|mtype=pin}}
+|-
+| [[Bottle of tangled toad's legs cider]]
+|12
+|{{Yes}}
+|{{Yes}}
+| Makes the player say "Ribbit" and spawns a [[Swamp toad (item)|swamp toad]] on the ground, repeating a total of fifteen times. The toads can be picked up if desired.
+|{{No}}
+| North-west of [[Barbarian Outpost]]
+| {{Map|width=200|height=200|2453,3597|mtype=pin}}
+|-
+| [[Bottle of the endless night]]
+|12
+|{{Yes}}
+|{{Yes}}
+| Fades the screen to black for a few seconds then back to normal. Tells a short story in the chatbox. Removes some favour from [[Managing Miscellania]], or if it's low enough, adds some, as well as coins to the coffer.{{fact|The removal of favour is well enough documented, but there is at least one report of it increasing from 0% to 25%.}}
+|{{No}}
+| South-east of [[Etceteria]]
+| {{Map|width=200|height=200|2651,3811|mtype=pin}}
+|-
+| [[Bottle of underground passteurised milk]]
+|66
+|{{No}}
+|{{Yes}}
+| Deals 66% of the player's maximum hitpoints in damage.
+|{{No}}
+| West of [[Ynysdail]]
+| {{Map|width=200|height=200|2206,3484|mtype=pin}}
+|-
+| [[Bottle of weiss meltwater]]
+|78
+|{{No}}
+|{{Yes}}
+| Deals 33% of the player's maximum hitpoints in damage, unless they wear 4 or more pieces of [[warm clothing]].
+|{{No}}
+| North of [[Grimstone]]
+| {{Map|width=200|height=200|2912,4154|mtype=pin}}
+|-
+| [[Bottle of winter sun]]
+|78
+|{{Yes}}
+|{{No}}
+| Teleports the player on top of the sand dune west of [[Pollnivneach]] and moves their boat to [[Ruins of Unkah]].
+|{{No}}
+| North-east of [[Wintertodt]]
+| {{Map|width=200|height=200|1757,4150|mtype=pin}}
+|-
+| [[Bottle of zogre's sloppy kisses]]
+|40
+|{{No}}
+|{{Yes}}
+| Gives the player [[poison]] and [[disease]].
+|{{No}}
+| Western Coast of [[Feldip Hills]]
+| {{Map|width=200|height=200|2476,2969|mtype=pin}}
+|-
+| [[Bottle of zul-rye beer]]
+|40
+|{{No}}
+|{{Yes}}
+| [[Venom|Envenoms]] the player.
+|{{No}}
+| On the coast south east of the [[Poison Waste]]
+| {{Map|width=200|height=200|2279,3036|mtype=pin}}
+|}
+{{Notelist}}
+
+==Transcript==
+{{Hastranscript|scenery}}
+
+==Trivia==
+* Crate drinks summoning pink NPCs is likely a reference to the phrase "{{WP|seeing pink elephants}}", which is used as a euphemism for drunken hallucinations.
+
+{{The Pandemonium}}
+{{Sea charting}}

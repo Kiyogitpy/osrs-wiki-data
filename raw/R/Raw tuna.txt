@@ -1,0 +1,98 @@
+{{External|rs|rsc=Raw Tuna}}
+{{Otheruses|raw tuna|the cooked version|Tuna}}
+{{Infobox Item
+|name = Raw tuna
+|image = [[File:Raw tuna.png]]
+|release = [[11 June]] [[2001]]
+|update = New fishing skill and more cooking
+|members = No
+|quest = No
+|tradeable = Yes
+|equipable = No
+|stackable = No
+|noteable = Yes
+|options = Drop
+|examine = I should try cooking this.
+|value = 40
+|weight = 0.450
+|respawn = 100
+|exchange = Yes
+|id = 359
+}}
+[[File:Raw tuna detail.png|left|100px]]
+'''Raw tuna''' is a type of [[fish]], obtained by [[harpoon]] fishing at a [[Fishing spot (cage, harpoon)|cage/harpoon fishing spot]]. Raw tuna require 35 [[Fishing]] to catch and award the player 80 [[experience]] when caught. They can be sold, or cooked with a [[Cooking]] level of 30 to produce [[tuna]], granting 100 experience in Cooking and will no longer be burned after level 63. The cooked version is often used by mid-levelled players when training [[combat]].
+
+Raw tuna can also be bought from [[Flosi Dalksson]] in [[Jatizso]] or thieved from the [[Fish stall]]s in [[The Warrens]], [[Rellekka]], [[Miscellania]], and [[Etceteria]], requiring a [[Thieving]] level of 42.
+
+==Fishing==
+{{Fishing info
+|version1 = Harpoon
+|version2 = Bare-handed
+|name = Raw tuna
+|skill2name2 = Strength
+|skill1lvl1 = 35
+|skill1lvl2 = 55
+|skill2lvl2 = 35
+|skill1exp = 80
+|skill2exp1 = -1 <!-- this hides the experience from version 1 but shows it for version 2 -->
+|skill2exp2 = 8
+|skill1note2 = Requires [[Barbarian Fishing]] training.
+|spot = [[Fishing spot (cage, harpoon)]]
+|tool1 = Harpoon
+|tool2 = None
+|bait = None
+}}
+
+===Fishing chance===
+<tabber>
+Harpoon=
+{{Skilling success chart|label=Swordfish + tuna fishing chance|cascade=yes|showbefore=no
+|label1=Swordfish|low1=4|high1=48|req1=50|color1=mediumorchid|image1=Raw swordfish.png
+|label2=Tuna|low2=8|high2=64|req2=35|color2=grey|image2=Raw tuna.png
+}}
+|-|
+Dragon harpoon=
+{{Skilling success chart|label=Swordfish + tuna fishing chance|cascade=yes|showbefore=no
+|label1=Swordfish|low1=4|high1=57|req1=50|color1=mediumorchid|image1=Raw swordfish.png
+|label2=Tuna|low2=9|high2=76|req2=35|color2=grey|image2=Raw tuna.png
+}}
+|-|
+Crystal harpoon=
+{{Skilling success chart|label=Swordfish + tuna fishing chance|cascade=yes|showbefore=no
+|label1=Swordfish|low1=5|high1=64|req1=50|color1=mediumorchid|image1=Raw swordfish.png
+|label2=Tuna|low2=10|high2=86|req2=35|color2=grey|image2=Raw tuna.png
+}}
+</tabber>
+
+==Products==
+{{Uses material list|Raw tuna}}
+
+==Item sources==
+{{Drop sources|Raw tuna}}
+
+===Spawns===
+{{ItemSpawnTableHead}}
+{{ItemSpawnLine|name=Raw tuna|location=[[Corsair Cove Dungeon]]|members=No|mapID=31
+|2037,8978|leagueRegion=Kandarin}}
+{{ItemSpawnTableBottom}}
+
+===Shop locations===
+{{Store locations list|Raw tuna}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 27 November 2024
+|update = Leagues V: Raging Echoes OUT NOW!
+|poll =
+|change = The [[game message]] when catching a raw tuna changed from {{Mes|You catch a tuna.}} to {{Mes|You catch a raw tuna.}}
+}}
+{{Subject changes
+|date = 20 September 2018
+|update = Deadman Experience Cap Increase and Quality of Life Changes
+|poll =
+|change = The [[value]] was changed from 100 to 40.
+}}
+{{Subject changes footer}}
+
+{{Fish}}

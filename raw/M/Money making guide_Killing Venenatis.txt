@@ -1,0 +1,136 @@
+{{MMGWarning|Venenatis is located in the Wilderness, do not bring items you are not willing to lose}}{{Mmgtable
+|Activity = Killing [[Venenatis]]
+|Image = [[File:Venenatis.png|300px]]
+|Skill = {{SCP|Strength|80+}}<br/>{{SCP|Attack|80+}}<br/>{{SCP|Prayer|70+}} recommended for [[Piety]]
+|Item =
+* Weapons: [[Ursine chainmace]], [[Mithril dart]]
+* Armour: [[Black d'hide chaps]], [[Inquisitor's hauberk]], [[Amulet of strength]], [[Helm of Neitiznot]], [[Mythical cape]], [[Avernic defender (l)]], [[Ultor ring]], [[Dragon boots]], [[Barrows gloves]]
+* Food & Potions: [[Monkfish]] or better, [[Divine super combat potion]]s, [[Blighted super restore]]s, [[Sanfew serum]]s, [[Stamina potion]]s
+|Quest = None
+|Other = If you can get a spider [[slayer]] task from [[Turael]], [[Spria]], or the wilderness Slayer master [[Krystilia]], wear the [[slayer helmet]].
+|Experience1 = Combat
+|Experience1num = 1555.5
+|Experience2 = Hitpoints
+|Experience2num = 518.5
+|isperkill = y
+|kph = 26
+|Input1 = Divine super combat potion(4)
+|Input1num = 3
+|Input1isph = y
+|Input2 = Antidote++(4)
+|Input2num = 2
+|Input2isph = y
+|Input3 = Blighted super restore(4)
+|Input3num = 15
+|Input3isph = y
+|Input4 = Blighted manta ray
+|Input4num = 70
+|Input4isph = y
+|Input5 = Revenant ether
+|Input5isph = y
+|Input5num = 1000
+|Input6 = Stamina potion(4)
+|Input6isph = y
+|Input6num = 2
+|Input7 = Mithril dart
+|Input7isph = y
+|Input7num = 200
+|Output1 = Dragon pickaxe
+|Output1num = {{#expr:1*(1/256)}}
+|Output2 = Dragon 2h sword
+|Output2num = {{#expr:1*(1/256)}}
+|Output3 = Treasonous ring
+|Output3num = {{#expr:1*(1/512)}}
+|Output4 = Voidwaker gem
+|Output4num = {{#expr:1*(1/360)}}
+|Output5 = Rune pickaxe
+|Output5num = {{#expr:5*(8/126)}}
+|Output6 = Diamond bolts (e)
+|Output6num = {{#expr:300*(5/126)}}
+|Output7 = Rune knife
+|Output7num = {{#expr:150*(5/126)}}
+|Output8 = Death rune
+|Output8num = {{#expr:700*(1/18)}}
+|Output9 = Blood rune
+|Output9num = {{#expr:900*(1/18)}}
+|Output10 = Uncut ruby
+|Output10num = {{#expr:50*(1/126)}}
+|Output11 = Uncut diamond
+|Output11num = {{#expr:25*(8/126)}}
+|Output12 = Gold ore
+|Output12num = {{#expr:675*(1/21)}}
+|Output13 = Supercompost
+|Output13num = {{#expr:225*(4/126)}}
+|Output14 = Magic logs
+|Output14num = {{#expr:225*(5/126)}}
+|Output15 = Limpwurt root
+|Output15num = {{#expr:100*(5/126)}}
+|Output16 = Steel cannonball
+|Output16num = {{#expr:600*(4/126)}}
+|Output17 = Red spiders' eggs
+|Output17num = {{#expr:500*(1/42)}}
+|Output18 = Unicorn horn
+|Output18num = {{#expr:225*(1/126)}}
+|Output19 = Uncut dragonstone
+|Output19num = {{#expr:5*(1/64)}}
+|Output20 = Grimy snapdragon
+|Output20num = {{#expr:100*(1/126)}}
+|Output21 = Dark crab
+|Output21num = {{#expr:50*(5/126)}}
+|Output22 = Super restore(4)
+|Output22num = {{#expr:10*(5/126)}}
+|Output23 = Antidote++(4)
+|Output23num = {{#expr:20*(1/42)}}
+|Output24 = Coins
+|Output24num = {{#expr:50000*(10/126)}}
+|Output24value = 1
+|Output25 = Onyx bolt tips
+|Output25num = {{#expr:150*(5/126)}}
+|Output26 = Fangs of venenatis
+|Output26num = {{#expr:1*(1/196)}}
+|Output27 = Grimy toadflax
+|Output27num = {{#expr:45*(1/126)}}
+|Output28 = Grimy ranarr weed
+|Output28num = {{#expr:45*(1/126)}}
+|Output29 = Chaos rune
+|Output29num = {{#expr:500*(1/18)}}
+|Output30 = Rune dart
+|Output30num = {{#expr:150*(1/42)}}
+|Output31 = Mystic air staff
+|Output31num = {{#expr:4*(1/63)}}
+|Output32 = Rune platelegs
+|Output32num = {{#expr:4*(1/63)}}
+|Output33 = Rune sq shield
+|Output33num = {{#expr:4*(1/63)}}
+|Output34 = Dragon dagger
+|Output34num = {{#expr:6*(1/63)}}
+|Output35 = Wilderness crabs teleport
+|Output35num = {{#expr:4*(1/42)}}
+|Output36 = Blighted anglerfish
+|Output36num = {{#expr:100*(1/126)+(5+(6-5)/2)*(1/18)}}
+|Output37 = Battlestaff
+|Output37num = {{#expr:12*(1/63)}}
+|Output38 = Strange fruit
+|Output38num = {{#expr:1*(1/5)}}
+|Output39 = Super combat potion(2)
+|Output39num = {{#expr:(2+(3-2)/2)*(1/18)}}
+|Output40 = Blighted super restore(4)
+|Output40num = {{#expr:(3+(4-3)/2)*(1/18)}}
+|Output41 = Ranging potion(2)
+|Output41num = {{#expr:(2+(3-2)/2)*(1/18)}}
+|Output42 = Blighted karambwan
+|Output42num = {{#expr:(5+(6-5)/2)*(1/18)}}
+
+|Location = [[Boneyard]]
+|Category = Combat/High
+|Intensity = High
+|Members = Yes
+|Details = '''The profit rate assumes you are soloing [[Venenatis]] with melee and averaging {{#var:kph}} kills per hour. This calculator's default estimate of 26 kills per hour assumes the player is using excellent [[items kept on death|4-item]] equipment, has maximum combat stats, and experiences minimal interruptions from PKers. Your actual profits will likely vary depending on your speed, luck, how often PKers interrupt you, and how often you die to them.'''
+
+[[Venenatis]]' most valuable drops include the [[dragon pickaxe]], [[treasonous ring]], [[Voidwaker gem]], [[fangs of Venenatis]], and [[onyx bolt tips]].
+
+===Strategy===
+See the [[Venenatis]] article and the [[Venenatis/Strategies|strategy guide]] for additional information.
+}}
+{{Money making}}
+[[Category:MMG/Combat]]

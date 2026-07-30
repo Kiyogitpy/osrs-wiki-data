@@ -1,0 +1,178 @@
+{{Confuse|Ticket dispenser}}
+{{Infobox Scenery
+|name = Agility dispenser
+|image = [[File:Agility dispenser.png|130px]]
+|release = [[10 April]] [[2024]]
+|update = Undead Pirates, Colosseum Changes & more!
+|members = Yes
+|location = [[Wilderness Agility Course]]
+|options = Tag, Pay, Redeem
+|examine = Dispenses a reward after each lap, if you've put enough gold in it.
+|map = {{Map|x=3005|y=3936|mapID=-1|mtype=pin}}
+|dropversion = All Laps,Laps 1-15,Laps 16-30,Laps 31-60,Laps 61+
+|id = 53224
+|leagueRegion = Wilderness
+}}
+The '''Agility dispenser''' can be found within the [[Wilderness Agility Course]]. Players will earn a [[Wilderness agility ticket]] after each completion of the course, which can be exchanged at the dispenser for additional [[Agility]] [[experience]]. Players can also deposit {{Coins|150,000}} into the dispenser in order to earn loot from completing the course. This deposit cannot be withdrawn directly from the player's bank. With the deposit paid, players can redeem the loot from the dispenser after each lap.
+
+Each completed lap increases the rewards streak, giving access to progressively more valuable loot. The streak only starts counting from the moment the 150,000 GP are paid. Logging out or hopping worlds reduces the streak by 10, whereas leaving the course or starting a lap without tagging the dispenser resets it completely. The deposit will be lost if the player leaves the course area, but it will not be lost on logout within the course area.
+
+On [[Bounty Hunter#Official worlds|Bounty Hunter worlds]], the 150,000gp fee must be paid before entering the course. It can be paid at the gate, or at the dispenser on another world before hopping.
+
+==Experience==
+Redeeming multiple tickets will grant additional XP modifiers, as follows:
+* 1-10 ticket(s) grant 200 experience per ticket.
+* 11-50 tickets grant an additional 5% experience, or 210 XP per ticket.
+* 51 - 100 tickets grant an additional 10% experience, or 220 XP per ticket.
+* 101+ tickets grant an additional 15% experience, or 230 XP per ticket.
+
+This modifier applies to ''all'' tickets redeemed. For example: redeeming 100 tickets will grant <math>100\times220=\text{22,000}</math> Agility experience, while redeeming 101 tickets will grant <math>101\times230=\text{23,230}</math> Agility experience.
+
+==Rewards==
+{{Has calculator|Calculator:Wilderness agility loot}}
+If a player has deposited 150,000 [[coins]] into the dispenser then each lap they will receive one roll for noted resources, one roll for noted armour, and if the player has an empty inventory space they will receive one additional roll for one random unnoted blighted food or one [[blighted super restore]]. The player may also receive a [[medium clue scroll]]; if the player only has one available inventory space, then this will take the place of an unnoted supply drop, or if the player's inventory is full then the clue will instead drop to the ground.
+
+When the 150,000 coin fee has been paid, the dispenser will also provide the player with a [[looting bag]], provided they do not already have one in their inventory or bank.
+
+The amount of loot offered per lap increases at discrete intervals:
+* 1-15 laps, 1x value
+* 16 - 30 laps, 2x value
+* 31 - 60 laps, 3x value
+* 61+ laps, 4x value
+
+===All Laps===
+{{DropLogProject|kills=71691}}
+{{DropsTableHead|dropversion=All Laps}}
+{{DropsLineReward|name=Wilderness agility ticket|quantity=1|rarity=Always|gemw=no}}
+{{DropsLineReward|name=Looting bag|quantity=1|rarity=Always|raritynotes=<ref group=d>A looting bag is given when paying the fee if not already owned.</ref>|gemw=no}}
+{{DropsLineReward|name=Blighted anglerfish|quantity=1|rarity=5/16|raritynotes=<ref name=extras group=d>Extra supplies are only dropped if the player has an empty inventory space.</ref>}}
+{{DropsLineReward|name=Blighted manta ray|quantity=1|rarity=5/16|raritynotes=<ref name=extras group=d />}}
+{{DropsLineReward|name=Blighted karambwan|quantity=1|rarity=5/16|raritynotes=<ref name=extras group=d />}}
+{{DropsLineReward|name=Blighted super restore(4)|quantity=1|rarity=1/16|raritynotes=<ref name=extras group=d />}}
+{{DropsLineClue|type=medium|rarity=1/40|altrarity=1/20|raritynotes=<ref group=d>The medium clue scroll drop rate increases to 1/20 if a [[ring of wealth (i)]] is worn.</ref>|gemw=no}}
+{{DropsTableBottom}}
+{{Reflist|group=d}}
+
+===Laps 1-15===
+The average GE value of all noted items is {{Coins|{{Average drop value|Agility dispenser#Laps 1-15|raw=yes}}}}.
+
+The average high alch value of all noted items is {{Coins|{{Average drop value|Agility dispenser#Laps 1-15|raw=yes|alch=yes}}}}.
+
+====Resources====
+{{DropsTableHead|dropversion=Laps 1-15}}
+{{DropsLineReward|name=Blighted anglerfish|quantity=3-6 (noted)|rarity=8/31}}
+{{DropsLineReward|name=Blighted manta ray|quantity=3-6 (noted)|rarity=8/31}}
+{{DropsLineReward|name=Blighted karambwan|quantity=3-6 (noted)|rarity=8/31}}
+{{DropsLineReward|name=Blighted super restore(4)|quantity=1-2 (noted)|rarity=7/31}}
+{{DropsTableBottom}}
+
+====Armour====
+{{DropsTableHead|dropversion=Laps 1-15}}
+{{DropsLineReward|name=Adamant full helm|quantity=1 (noted)|rarity=1/10}}
+{{DropsLineReward|name=Adamant platebody|quantity=1 (noted)|rarity=2/10}}
+{{DropsLineReward|name=Adamant platelegs|quantity=1 (noted)|rarity=1/10}}
+{{DropsLineReward|name=Mithril chainbody|quantity=1 (noted)|rarity=1/10}}
+{{DropsLineReward|name=Mithril platelegs|quantity=1 (noted)|rarity=1/10}}
+{{DropsLineReward|name=Mithril plateskirt|quantity=1 (noted)|rarity=1/10}}
+{{DropsLineReward|name=Rune med helm|quantity=1 (noted)|rarity=2/10}}
+{{DropsLineReward|name=Steel platebody|quantity=1 (noted)|rarity=1/10}}
+{{DropsTableBottom}}
+
+===Laps 16-30===
+The average GE value of all noted items is {{Coins|{{Average drop value|Agility dispenser#Laps 16-30|raw=yes}}}}.
+
+The average high alch value of all noted items is {{Coins|{{Average drop value|Agility dispenser#Laps 16-30|raw=yes|alch=yes}}}}.
+
+====Resources====
+{{DropsTableHead|dropversion=Laps 16-30}}
+{{DropsLineReward|name=Blighted anglerfish|quantity=6-11 (noted)|rarity=8/31}}
+{{DropsLineReward|name=Blighted manta ray|quantity=6-11 (noted)|rarity=8/31}}
+{{DropsLineReward|name=Blighted karambwan|quantity=6-11 (noted)|rarity=8/31}}
+{{DropsLineReward|name=Blighted super restore(4)|quantity=2-4 (noted)|rarity=7/31}}
+{{DropsTableBottom}}
+
+====Armour====
+{{DropsTableHead|dropversion=Laps 16-30}}
+{{DropsLineReward|name=Adamant full helm|quantity=1 (noted)|rarity=1/9}}
+{{DropsLineReward|name=Adamant platebody|quantity=1 (noted)|rarity=1/9}}
+{{DropsLineReward|name=Adamant platelegs|quantity=1 (noted)|rarity=1/9}}
+{{DropsLineReward|name=Mithril chainbody|quantity=1 (noted)|rarity=1/9}}
+{{DropsLineReward|name=Mithril platelegs|quantity=1 (noted)|rarity=1/9}}
+{{DropsLineReward|name=Mithril plateskirt|quantity=1 (noted)|rarity=1/9}}
+{{DropsLineReward|name=Rune chainbody|quantity=1 (noted)|rarity=1/9}}
+{{DropsLineReward|name=Rune kiteshield|quantity=1 (noted)|rarity=1/9}}
+{{DropsLineReward|name=Rune med helm|quantity=1 (noted)|rarity=1/9}}
+{{DropsTableBottom}}
+
+===Laps 31-60===
+The average GE value of all noted items is {{Coins|{{Average drop value|Agility dispenser#Laps 31-60|raw=yes}}}}.
+
+The average high alch value of all noted items is {{Coins|{{Average drop value|Agility dispenser#Laps 31-60|raw=yes|alch=yes}}}}.
+
+====Resources====
+{{DropsTableHead|dropversion=Laps 31-60}}
+{{DropsLineReward|name=Blighted anglerfish|quantity=10-16 (noted)|rarity=8/31}}
+{{DropsLineReward|name=Blighted manta ray|quantity=10-16 (noted)|rarity=8/31}}
+{{DropsLineReward|name=Blighted karambwan|quantity=10-16 (noted)|rarity=8/31}}
+{{DropsLineReward|name=Blighted super restore(4)|quantity=3-6 (noted)|rarity=7/31}}
+{{DropsTableBottom}}
+
+====Armour====
+{{DropsTableHead|dropversion=Laps 31-60}}
+{{DropsLineReward|name=Adamant full helm|quantity=1 (noted)|rarity=1/10}}
+{{DropsLineReward|name=Adamant platebody|quantity=1 (noted)|rarity=1/10}}
+{{DropsLineReward|name=Adamant platelegs|quantity=1 (noted)|rarity=1/10}}
+{{DropsLineReward|name=Mithril platelegs|quantity=1 (noted)|rarity=1/10}}
+{{DropsLineReward|name=Mithril plateskirt|quantity=1 (noted)|rarity=1/10}}
+{{DropsLineReward|name=Rune chainbody|quantity=1 (noted)|rarity=2/10}}
+{{DropsLineReward|name=Rune kiteshield|quantity=1 (noted)|rarity=2/10}}
+{{DropsLineReward|name=Rune med helm|quantity=1 (noted)|rarity=1/10}}
+{{DropsTableBottom}}
+
+===Laps 61+===
+The average GE value of all noted items is {{Coins|{{Average drop value|Agility dispenser#Laps 61+|raw=yes}}}}.
+
+The average high alch value of all noted items is {{Coins|{{Average drop value|Agility dispenser#Laps 61+|raw=yes|alch=yes}}}}.
+
+====Resources====
+{{DropsTableHead|dropversion=Laps 61+}}
+{{DropsLineReward|name=Blighted anglerfish|quantity=14-20 (noted)|rarity=8/31}}
+{{DropsLineReward|name=Blighted manta ray|quantity=14-20 (noted)|rarity=8/31}}
+{{DropsLineReward|name=Blighted karambwan|quantity=14-20 (noted)|rarity=8/31}}
+{{DropsLineReward|name=Blighted super restore(4)|quantity=4-8 (noted)|rarity=7/31}}
+{{DropsTableBottom}}
+
+====Armour====
+{{DropsTableHead|dropversion=Laps 61+}}
+{{DropsLineReward|name=Adamant full helm|quantity=1 (noted)|rarity=1/20}}
+{{DropsLineReward|name=Adamant platebody|quantity=1 (noted)|rarity=2/20}}
+{{DropsLineReward|name=Adamant platelegs|quantity=1 (noted)|rarity=1/20}}
+{{DropsLineReward|name=Mithril platelegs|quantity=1 (noted)|rarity=1/20}}
+{{DropsLineReward|name=Mithril plateskirt|quantity=1 (noted)|rarity=1/20}}
+{{DropsLineReward|name=Rune chainbody|quantity=1 (noted)|rarity=6/20}}
+{{DropsLineReward|name=Rune kiteshield|quantity=1 (noted)|rarity=6/20}}
+{{DropsLineReward|name=Rune med helm|quantity=1 (noted)|rarity=2/20}}
+{{DropsTableBottom}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|change = On [[Bounty Hunter#Official worlds|Bounty Hunter worlds]], the 150,000gp fee must be paid before entering the course. It can be paid at the gate, or at the dispenser on another world before hopping.
+|update = The Blood Moon Rises & Bank Tags Tweaks
+|date = 15 July 2026
+}}
+{{Subject changes
+|date = 17 April 2024
+|update = Undead Pirates Tweaks, Varlamore CAs & More
+|change = * The ring of wealth(i) now interacts properly with Medium Clue Scrolls at the Wilderness Agility Course.
+* When paying the 150,000 GP fee to use the Agility Course, you'll now receive a looting bag if you don't currently own one.
+}}
+{{Subject changes footer}}
+
+==Trivia==
+*The Agility dispenser can generate very long [[Chat Interface|chat messages]], though only the first 200 characters can be displayed. For example:
+:{{mes|You have been awarded a clue scroll, {{colour|#ef1020|1 x Blighted super restore(4)}} and {{colour|#ef1020|1 x Adamant platebody}}, and an extra {{colour|#ef1020|Blighted super restore(4)}} from the Agility dispenser.}}
+:gets truncated to:
+:{{mes|You have been awarded a clue scroll, {{colour|#ef1020|1 x Blighted super restore(4)}} and {{colour|#ef1020|1 x Adamant platebody}}, and an extra {{colour|#ef1020|Blighted super restore(4)}} from the Agil}}
+
+{{Wilderness}}

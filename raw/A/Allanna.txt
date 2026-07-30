@@ -1,0 +1,45 @@
+{{Infobox NPC
+|name = Allanna
+|image = [[File:Allanna.png|120px]]
+|release = [[10 January]] [[2019]]
+|update = The Kebos Lowlands
+|members = Yes
+|race = [[Human]]
+|location = [[Farming Guild]]
+|shop = [[Allanna's Farming Shop]]
+|gender = Female
+|options = Talk-to, Trade
+|examine = She sells farming supplies.
+|map = {{Map|name=Allanna|x=1251|y=3734|plane=0|r=2|mtype=square}}
+|id = 8531
+|leagueRegion = Kourend
+}}
+[[File:Allanna chathead.png|left]]
+'''Allanna''' is the owner of [[Allanna's Farming Shop]], found in the [[Farming Guild]]. Her shop sells the usual assortment of farming supplies, such as [[compost]], [[plant pot]]s, and [[plant cure]].
+
+==Stock==
+{{StoreTableHead|sellmultiplier=1000|buymultiplier=600|delta=20|bucket=No}}
+{{StoreLine|name=Rake|stock=5|restock=10}}
+{{StoreLine|name=Seed dibber|stock=5|restock=10}}
+{{StoreLine|name=Secateurs|stock=5|restock=10}}
+{{StoreLine|name=Spade|stock=5|restock=10}}
+{{StoreLine|name=Gardening trowel|stock=3|restock=20}}
+{{StoreLine|name=Watering can|stock=30|restock=5}}
+{{StoreLine|name=Empty plant pot|stock=100|restock=10}}
+{{StoreLine|name=Filled plant pot|stock=100|restock=10}}
+{{StoreLine|name=Plant pot pack|stock=10|gemw=no|restock=5}}
+{{StoreLine|name=Compost|stock=100|restock=10}}
+{{StoreLine|name=Compost pack|stock=10|gemw=no|restock=50}}
+{{StoreLine|name=Bucket|stock=100|restock=10}}
+{{StoreLine|name=Empty bucket pack|stock=15|restock=10|gemw=no}}
+{{StoreLine|name=Empty sack|stock=100|restock=2}}
+{{StoreLine|name=Sack pack|stock=30|gemw=no|restock=2}}
+{{StoreLine|name=Basket|stock=100|restock=2}}
+{{StoreLine|name=Basket pack|stock=30|gemw=no|restock=2}}
+{{StoreLine|name=Plant cure|stock=40|restock=5}}
+{{StoreTableBottom}}
+
+==Dialogue==
+{{hastranscript|NPC}}
+
+{{Farming Guild}}

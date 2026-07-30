@@ -1,0 +1,57 @@
+<noinclude>This page lists all [[quests]] in ''Old School RuneScape'' that do not grant Defence experience and do not require quests that grant Defence experience.
+{{Sync}}</noinclude>
+
+<dpl>
+category = Quests
+uses = Template:Infobox Quest
+notcategory = Future content
+notcategory = Defence experience quests
+nottitlematch = A Soul's Bane
+nottitlematch = In Search of the Myreque
+nottitlematch = In Aid of the Myreque
+nottitlematch = Nature Spirit
+nottitlematch = What Lies Below
+nottitlematch = The Fremennik Trials
+nottitlematch = Heroes' Quest
+nottitlematch = Between a Rock...
+nottitlematch = Olaf's Quest
+nottitlematch = Holy Grail
+nottitlematch = Dragon Slayer I
+nottitlematch = King's Ransom
+nottitlematch = Rag and Bone Man II
+nottitlematch = Lunar Diplomacy
+nottitlematch = King's Ransom
+nottitlematch = Dream Mentor
+nottitlematch = The Fremennik Exiles
+nottitlematch = Dragon Slayer II
+nottitlematch = While Guthix Sleeps
+nottitlematch = Observatory Quest
+nottitlematch = Darkness of Hallowvale
+nottitlematch = A Taste of Hope
+nottitlematch = A Night at the Theatre
+nottitlematch = Sins of the Father
+nottitlematch = The Blood Moon Rises
+nottitlematch = Fairytale I - Growing Pains
+nottitlematch = What Lies Below
+nottitlematch = Defender of Varrock
+nottitlematch = The Curse of Arrav
+nottitlematch = The Fremennik Isles
+nottitlematch = Olaf's Quest
+nottitlematch = Throne of Miscellania
+nottitlematch = Royal Trouble
+nottitlematch = Legends' Quest
+nottitlematch = Recipe for Disaster/Full guide
+nottitlematch = Recipe for Disaster/Freeing Sir Amik Varze
+nottitlematch = Recipe for Disaster/Defeating the Culinaromancer
+nottitlematch = Recipe for Disaster/Freeing the Lumbridge Guide
+nottitlematch = Recipe for Disaster
+nottitlematch = Fairytale I - Growing Pains
+nottitlematch = Fairytale II - Cure a Queen
+namespace =
+ordermethod = sortkey
+mode = userformat
+include = {Infobox Quest}:number,%PAGE%,{Quest details}:difficulty:length,{Quest rewards}:qp,{Infobox Quest}:series:release,{Quest rewards}:rewards
+format = {| class="wikitable lighttable sortable qc-active oqg-table sticky-header align-center-1 align-center-5 align-center-6 autosort=1{{comma}}a"\n! # !! Name !! Difficulty !! Length !! {{SCP|Quest}} !! Series !! Release date !! Rewards,\n|- data-rowid="%PAGE%"\n| ,,\n|}
+tablerow = data-sort-value="{{#dplreplace:%%|\.([1-9])$|.0\1}}" | %%,\n| data-sort-value="{{#dplreplace:{{#dplreplace:%PAGE%|^A\s|}}|^The\s|}}" | [[%PAGE%]],\n| data-sort-value="{{#switch:%%|Novice=1|Intermediate=2|Experienced=3|Master=4|Grandmaster=5|Special=6}}" | %%, data-sort-value="{{#switch:%%|Very Short=1|Short=2|Short – Medium=3|Short – Long=4|Medium=5|Medium – Long=6|Long=7|Long – Very Long=8|Very Long=9}}" | %%,\n| %%,\n| {{#ifeq:%%|None|{{NA}}|%%}}, %%,\n|\n%%
+noresultsheader = No quests meet this criterion.
+</dpl>

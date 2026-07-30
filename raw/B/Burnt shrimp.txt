@@ -1,0 +1,57 @@
+{{External|rs}}
+{{Infobox Item
+|name = Burnt shrimp
+|image = [[File:Burnt shrimp.png]]
+|release = [[2 May]] [[2006]]
+|update = Return of the Wise Old Man!
+|members = No
+|quest = No
+|tradeable = Yes
+|equipable = No
+|stackable = No
+|noteable = Yes
+|options = Drop
+|examine = Oops!
+|value = 1
+|weight = 0.080
+|respawn = 100
+|id = 7954
+}}
+[[File:Burnt shrimp detail.png|left|130px]]
+'''Burnt shrimp''' is the result of accidentally [[burnt food|burning]] a [[raw shrimp]] while attempting to make a [[shrimp]]. The [[burn rate]] while cooking these will decrease as players reach higher Cooking levels, stopping entirely at level 34.
+
+The burnt shrimp has no use whatsoever. Like most other burnt food, it is tradeable to other players but not on the [[Grand Exchange]].
+
+==Creation==
+===Facility===
+{{Recipe
+|skill1 = Cooking
+|skill1lvl = 1
+|skill1exp = 0
+|members = No
+|ticks = 4
+|facilities = Cooking range
+|mat1 = Raw shrimps
+|output1 = Burnt shrimp
+|output1cost = No
+}}
+
+===Cooking chance===
+{{Skilling success chart|label=Shrimps cooking chance|xlabel=Cooking level
+|label1=Fire or Range|low1=128|high1=512|req1=1|color1=gray|image1=Shrimps.png
+|label2=Lumbridge range|low2=138|high2=532|req2=1|color2=green|image2=Lumbridge Teleport.png
+|label3=Hosidius +5%|low3=140|high3=524|req3=1|color3=red|image3=Shrimps.png
+|label4=Hosidius +10%|low4=153|high4=537|req4=84|color4=blue|image4=Shrimps.png
+}}
+
+==Spawns==
+{{ItemSpawnTableHead}}
+{{ItemSpawnLine|name=Burnt shrimp|location=[[Slepe]] - north-east of [[Crombwick Manor]]|members=Yes|3767,3383,qty:1|leagueRegion=Morytania}}
+{{ItemSpawnLine|name=Burnt shrimp|location=[[Corsair Cove Dungeon]]|members=No|mapID=31
+|2034,8984|leagueRegion=Kandarin}}
+{{ItemSpawnTableBottom}}
+
+==Trivia==
+*Burning [[Raw shrimps (Tutorial Island)|raw shrimps]] on [[Tutorial Island]] produces the message {{Mes|You accidently{{sic}} burn the shrimp.}} whereas everywhere else the message reads {{Mes|You accidentally burn the shrimps.}}
+
+{{Burnt food}}

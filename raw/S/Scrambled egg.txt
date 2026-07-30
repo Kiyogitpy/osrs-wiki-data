@@ -1,0 +1,52 @@
+{{External|rs}}
+{{Infobox Item
+|name = Scrambled egg
+|image = [[File:Scrambled egg.png]]
+|release = [[30 January]] [[2006]]
+|update = Runesquares, Harpie Bugs and new potato recipes!
+|members = Yes
+|quest = No
+|tradeable = Yes
+|equipable = No
+|stackable = No
+|noteable = Yes
+|edible = Yes
+|options = Eat, Drop
+|examine = A bowl of scrambled egg.
+|value = 8
+|weight = 0.500
+|exchange = Yes
+|id = 7078
+}}
+[[File:Scrambled egg detail.png|left|130px]]
+'''Scrambled eggs''' are a type of [[food]] that restores 5 [[Hitpoints]] when eaten. It can be obtained by cooking an [[uncooked egg]] on [[cooking range]] or [[fire]], requiring level 13 [[Cooking]] and granting 50 experience when successful. Players may burn the egg while cooking one, resulting in a [[burnt egg]]; the [[burn rate]] while cooking these will decrease as players reach higher Cooking levels. It will stop burning entirely at [[Cooking]] level 48 on both ranges and fires.
+
+At level 23 [[Cooking]], it can also be combined with a [[tomato]] to make [[egg and tomato]] topping, which provides no [[experience]] but does provide one of the two final ingredients for an [[egg potato]].
+
+Due to all the ingredients being available in a [[player-owned house|player-owned house]] [[kitchen]], it can be made by the player that owns the house ([[POH]]) (not by a [[Butler]]) when battling others in a [[combat ring]].
+==Creation==
+{{Recipe
+|skill1 = Cooking
+|skill1lvl = 13
+|skill1boostable = Yes
+|skill1exp = 50
+|members = Yes
+|ticks = 0
+|ticksnote = Auto-cooking scrambled eggs is 0, then 3, then 4 ticks.
+|facilities = Cooking range
+|mat1 = Uncooked egg
+|output1 = Scrambled egg
+}}
+
+===Cooking chance===
+{{Skilling success chart|label=Scrambled egg cooking chance
+|label1=Range|low1=90|high1=438|req1=13|color1=gray|image1=Scrambled egg.png
+|label2=Hosidius +5%|low2=102|high2=450|req2=13|color2=red|image2=Scrambled egg.png
+|label3=Hosidius +10%|low3=115|high3=463|req3=79|color3=blue|image3=Scrambled egg.png
+}}
+
+==Products==
+{{Uses material list|Scrambled egg}}
+
+{{Potatoes}}
+{{Bowls}}

@@ -1,0 +1,145 @@
+{{Infobox Scenery
+|name = Giant krill shoal
+|image = [[File:Giant krill shoal.png|290px]]
+|release = [[19 November]] [[2025]]
+|update = Sailing is OUT TODAY!
+|members = Yes
+|location = Varies
+|options = Rod-fish
+|examine = A shoal of giant krill.
+|map = No
+|id = 59734
+|leagueRegion = No
+}}
+'''Giant krill shoals''' are a type of fish shoal found out at sea. They can be fished for [[raw giant krill]] via [[deep sea trawling]], requiring level 69 [[Fishing]] and granting 112.5 experience per successful catch with a [[trawling net]], or 22.5 if caught with a [[fishing rod]].
+
+Unlike coastal fishing spots, players must use a [[boat]] to reach fish shoals and operate a trawling net within range of it, whilst matching the depth the shoal is currently swimming in. Giant krill shoals will only swim at a shallow depth, and as such can be caught with a [[rope trawling net]].
+
+Operating a trawling net is always preferred over rod fishing, as the latter requires the use of one [[fish offcut]] or [[fine fish offcut]] per fish, while the former uses it as optional bait to grant a 20% chance of catching an extra fish during a stop.
+
+Regardless of the route chosen, Giant krill shoals always stop for {{ticks|150}} at specific points along their path.
+
+==Locations==
+{{ObjectTableHead}}
+{{ObjectLocLine
+|location = [[Great Sound]]
+|members = Yes
+|1564, 3364
+|leagueRegion = N/A
+}}
+{{ObjectLocLine
+|location = [[The Simian Sea]]
+|members = Yes
+|2784,2633
+|leagueRegion = N/A
+}}
+{{ObjectLocLine
+|location = [[Sunset Bay]]
+|members = Yes
+|1493,2924
+|leagueRegion = N/A
+}}
+{{ObjectLocLine
+|location = [[Turtle Belt]]
+|members = Yes
+|3021, 2510
+|leagueRegion = N/A
+}}
+{{LocTableBottom}}
+
+==Fishing info==
+{{Fishing info
+|version1 = Deep sea trawling
+|version2 = Fishing rod
+|name = Raw giant krill
+|level = 69
+|skill1exp = 112.5
+|skill1exp2 = 22.5
+|tool1 = None
+|tool2 = {{plink|Fishing rod}}
+|bait1 = None, but using {{plink|Fish offcuts}} or {{plink|Fine fish offcuts}} can increase catch yield.
+|bait2 = {{plink|Fish offcuts}} or {{plink|Fine fish offcuts}}
+|bucket = No
+}}
+{{DropsTableHead}}
+{{DropsLineSkill|name=Raw giant krill|quantity=1|rarity=Always|skill=Fishing|level=69}}
+{{DropsLineSkill|name=Giant blue krill|quantity=1|rarity=1/2000|skill=Fishing|level=69}}
+{{DropsLineSkill|name=Angler's paint|quantity=1|rarity=1/18000|raritynotes=<ref group=d>Only when using trawling nets.</ref>|skill=Fishing|level=69}}
+{{DropsTableBottom}}
+
+===Catch chance===
+A roll for a successful catch is performed every 3 ticks (1.8s), indicated by the small amount of [[Sailing]] experience granted whenever this occurs. This can be increased to every 2 ticks (1.2s) by clicking the trawling net every tick. For [[crewmates]], a roll is performed every 5 ticks (3s), giving a flat 4% chance of a successful catch.
+
+If rod fishing, a roll is performed every 5 ticks (3s) - the same as regular fishing.
+
+{{DropLogProject|jagex=yes|success=yes}}
+{{Skilling success chart|label=Giant krill catch chance|showbefore=no|xlabel=Fishing Level
+|label1=Trawling net|low1=15|high1=30|req1=69|color1=cyan|image1=Rope trawling net icon.png
+|label2=Fishing rod|low2=10|high2=25|req2=69|color2=saddlebrown|image2=Fishing rod.png
+}}
+
+==Routes==
+===Great Sound===
+One lap of the Great Sound route takes 1,234 ticks (12 minutes and 20 seconds).
+{{Tile markers box|Module:Tile markers/Giant krill great sound.json|showpreview=false}}
+{{Map|mtype=dot|align=left|group=GreatSound|1574:3338,1580:3379,1560:3370,1580:3365,1616:3379,1580:3387,1561:3364|group=routes
+|mtype:line,1561:3364,1561:3347,1567:3339,1574:3338,1591:3348,1580:3379,1567:3381,1565:3373,1560:3370,1556:3376,1562:3380,1580:3365,1591:3345,1612:3337,1621:3345,1628:3359,1622:3373,1616:3379,1595:3391,1587:3391,1580:3387,1563:3372,1561:3364}}
+{{clear}}
+
+===The Simian Sea===
+One lap of the Simian Sea route takes 1,196 ticks (11 minutes and 58 seconds).
+{{Tile markers box|Module:Tile markers/Giant krill simian sea.json|showpreview=false}}
+{{Map|mtype=dot|align=left|group=SimianSea|2781,2629|2806,2608|2839,2591|2830,2572|2795,2559|2787,2588|2764,2608|2781,2629|group=routes
+|mtype:line,2839:2591,2845:2585,2846:2579,2829:2572,2817:2566,2803:2566,2795:2559,2791:2558,2787:2562,2787:2588,2787:2601,2783:2605,2765:2609,2766:2619,2782:2629,2801:2623,2806:2608,2815:2597,2831:2605,2835:2604,2839:2591}}
+{{clear}}
+
+===Sunset Bay===
+One lap of the Sunset Bay route takes 1,250 ticks (12 minutes and 30 seconds). The [[Sunset Bay]] route passes near [[tiger shark]]s.
+{{Tile markers box|Module:Tile markers/Giant krill sunset bay.json|showpreview=false}}
+{{Map|mtype=dot|align=left|group=SunsetBay|1497,2921|1503,2949|1568,2936|1576,2904|1589,2873|1522,2895|1494,2887|1497,2921|group=routes
+|mtype:line,1497:2921,1497:2943,1504:2949,1510:2945,1523:2922,1530:2924,1545:2938,1569:2936,1578:2929,1574:2919,1576:2905,1594:2884,1590:2872,1565:2870,1533:2885,1518:2899,1508:2895,1500:2880,1495:2881,1494:2888,1487:2901,1495:2911,1497:2921}}
+{{clear}}
+
+===Turtle Belt===
+One lap of the Turtle Belt route takes 1,410 ticks (14 minutes and 6 seconds).
+{{Tile markers box|Module:Tile markers/Giant krill turtle belt.json|showpreview=false}}
+{{Map|mtype=dot|align=left|group=TurtleBelt|3017,2512|2985,2502|2968,2477|2941,2505|2963,2524|2944,2544|2971,2566|2993,2531|3017,2512|group=routes
+|mtype:line,2941:2506,2942:2518,2953:2518,2964:2525,2971:2533,2968:2540,2946:2540,2944:2545,2953:2558,2971:2566,2979:2566,2988:2558,2993:2547,2993:2531,2986:2519,2988:2514,3000:2513,3014:2519,3017:2512,3016:2503,3013:2501,2985:2502,2974:2498,2968:2486,2968:2478,2967:2475,2962:2475,2956:2483,2938:2477,2933:2479,2932:2485,2943:2496,2941:2506}}
+{{clear}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 19 November 2025
+|update = Sailing is OUT TODAY!
+|change = The content was released.
+}}
+{{Subject changes
+|prerelease = yes
+|date = 5 November 2025
+|update = Sailing Technical Pre-Release
+|change = The content was added to the game but inaccessible.
+}}
+{{Subject changes
+|date = 3 July 2025
+|update = Introducing a New Renderer for the Official Client!
+|change = Removed from the beta cache with the end of the [[June 2025 Sailing Alpha|Sailing Beta]].
+}}
+{{Subject changes
+|date = 26 June 2025
+|update = Sailing Beta - Available Now On Desktop or Mobile
+|change = Added to the beta cache during the Sailing Beta. The name was updated from ''Giant krill Shoal'' to ''Giant krill shoal''.
+}}
+{{Subject changes
+|date = 26 March 2025
+|update = Poll 83 QoL Changes
+|change = Removed from the beta cache with the end of the [[March 2025 Sailing Alpha|Sailing Alpha]].
+}}
+{{Subject changes
+|date = 20 March 2025
+|update = Sailing Alpha Live Now!
+|change = Added to the beta cache during the Sailing Alpha with the name ''Giant krill Shoal''.
+}}
+{{Subject changes footer}}
+
+{{Deep sea fishing}}

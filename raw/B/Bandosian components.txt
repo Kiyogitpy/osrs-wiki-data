@@ -1,0 +1,75 @@
+{{Infobox Item
+|name = Bandosian components
+|image = [[File:Bandosian components.png]]
+|release = [[5 January]] [[2022]]
+|update = Nex: The Fifth General
+|members = Yes
+|quest = No
+|tradeable = Yes
+|equipable = No
+|stackable = No
+|noteable = Yes
+|options = Drop
+|examine = High grade material.
+|value = 100000
+|weight = 0.095
+|exchange = Yes
+|id = 26394
+}}
+[[File:Bandosian components detail.png|left|140px]]
+'''Bandosian components''' are an item used to restore damaged [[Torva armour]] dropped by [[Nex]]. They are made by breaking down a [[Bandos chestplate]] or [[Bandos tassets]] at the [[ancient forge]] in the [[God Wars Dungeon#Ancient Prison|Ancient Prison]]. Breaking down a chestplate gives three components whereas the tassets give two.
+
+==Creation==
+{{Tabber
+|tab1=Bandos chestplate
+|tab1content={{Recipe
+|members = Yes
+|ticks = 4
+|tools = Hammer
+|facilities = Ancient Forge
+|mat1 = Bandos chestplate
+|mat1quantity = 1
+|output1 = Bandosian components
+|output1quantity = 3
+}}
+|tab2=Bandos tassets
+|tab2content={{Recipe
+|members = Yes
+|ticks = 4
+|tools = Hammer
+|facilities = Ancient Forge
+|mat1 = Bandos tassets
+|mat1quantity = 1
+|output1 = Bandosian components
+|output1quantity = 2
+}}
+}}
+
+Note that the profit shown in the table above does not take into account the [[Grand_Exchange#Convenience_fee_and_item_sink|Grand Exchange tax]] on selling the components. At the current GE prices, buying a [[Bandos chestplate]], breaking it down into components, and selling the obtained components on the Grand Exchange would yield a profit of {{Coins|{{GEPT|Bandosian components|3}}-{{GEP|Bandos chestplate}}}}. Doing the same with a pair of [[Bandos tassets]] would yield a profit of {{Coins|{{GEPT|Bandosian components|2}}-{{GEP|Bandos tassets}}}}. However, their extremely low trade volume make them an unreliable moneymaking method.
+
+==Products==
+{{Uses material list|Bandosian components}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 24 August 2022
+|update = Tombs of Amascut
+|change = The item's [[value]] was increased from 1 to 100,000.
+}}
+{{Subject changes
+|date = 5 January 2022
+|update = Nex: The Fifth General
+|poll = Nex and Old School's Economy Poll
+|change = The item is now obtainable.
+}}
+{{Subject changes
+|date = 16 December 2021
+|update = Christmas 2021
+|change = The item was added to the game, but was unobtainable.
+}}
+{{Subject changes footer}}
+
+{{Upgraded equipment}}
+{{God Wars Dungeon}}
+[[Category:Upgrade items]]

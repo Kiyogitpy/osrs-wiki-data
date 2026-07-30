@@ -1,0 +1,87 @@
+{{External|rs}}
+{{Otheruses|the jarred impling|the creature|Crystal impling}}
+{{Infobox Item
+|name = Crystal impling jar
+|image = [[File:Crystal impling jar.png]]
+|release = [[25 July]] [[2019]]
+|update = Song of the Elves
+|members = Yes
+|quest = No
+|tradeable = No
+|equipable = No
+|stackable = No
+|noteable = No
+|options = Loot, Destroy
+|destroy = If you drop this it will disappear. Are you sure you want to do this?
+|examine = Crystal impling in a jar.
+|value = 50
+|weight = 2.267
+|id = 23768
+|leagueRegion = Tirannwn
+}}
+[[File:Crystal impling jar detail.png|left|130px]]
+The '''crystal impling jar''' is the result of successfully catching a [[crystal impling]], while also having an empty [[impling jar]]. Level 80 [[Hunter]] is required to catch them.
+
+==Loot==
+{{#vardefine:LootWithShards|{{#expr:
+({{GEP|Divine super combat potion(4)}}*2.5 - {{GEP|Super combat potion(4)}}*2.5 - {{GEP|Ultracompost|1/30}}) * (30*1)/18 +
+({{GEP|Divine super combat potion(4)}}*2.5 - {{GEP|Super combat potion(4)}}*2.5) * (35*1)/18 +
+{{ImpValue|crystal|jar=yes}}
+}}}}
+At current [[Grand Exchange]] prices, opening a crystal impling jar gives {{Coins|{{ImpValue|crystal|jar=yes}} round 0}} worth of loot on average. If you grow any [[crystal acorn]]s received into crystal trees with ultracompost and use all [[crystal shard]]s to create [[divine super combat potion]]s, this increases the value to {{Coins|floor({{#var:LootWithShards}})}}.
+
+{{DropLogProject|jagex=yes}}
+===Impling jar===
+An empty impling jar is returned when removing the loot, with a 10% chance of it breaking.{{CiteTwitter|author=Mod Ash|url=https://twitter.com/JagexAsh/status/1059259735675932672|date=4 November 2018|archiveurl=https://reldo.runescape.wiki/i/98982|archivedate=23 July 2019|quote=[What are the chances of an impling jar breaking when opening it?] 10% flat rate, I think.}}
+{{DropsTableHead|leagueRegion=Tirannwn}}
+{{DropsLineReward|name=Impling jar|quantity=1|rarity=9/10}}
+{{DropsTableBottom}}
+
+===Main drops===
+{{DropsTableHead|leagueRegion=Tirannwn}}
+{{DropsLineReward|name=Amulet of power|quantity=5-7 (noted)|rarity=1/18}}
+{{DropsLineReward|name=Crystal acorn|quantity=1|rarity=1/18}}
+{{DropsLineReward|name=Crystal shard|quantity=30-40|rarity=1/18}}
+{{DropsLineReward|name=Dragonstone amulet|quantity=1|rarity=1/18}}
+{{DropsLineReward|name=Dragonstone|quantity=2 (noted)|rarity=1/18}}
+{{DropsLineReward|name=Ruby bolt tips|quantity=50-125|rarity=1/18}}
+{{DropsLineReward|name=Onyx bolt tips|quantity=6-10|rarity=1/18}}
+{{DropsLineReward|name=Rune arrowtips|quantity=150-250|rarity=1/18}}
+{{DropsLineReward|name=Rune arrow|quantity=400-750|rarity=1/18}}
+{{DropsLineReward|name=Rune javelin tips|quantity=20-60|rarity=1/18}}
+{{DropsLineReward|name=Rune dart tip|quantity=25-75|rarity=1/18}}
+{{DropsLineReward|name=Rune dart|quantity=50-100|rarity=1/18}}
+{{DropsLineReward|name=Dragon dart tip|quantity=10-15|rarity=1/18}}
+{{DropsLineReward|name=Dragon dagger|quantity=2 (noted)|rarity=1/18}}
+{{DropsLineReward|name=Rune scimitar|quantity=3-6 (noted)|rarity=1/18}}
+{{DropsLineReward|name=Babydragon bones|quantity=75-125 (noted)|rarity=1/18}}
+{{DropsLineReward|name=Ranarr seed|quantity=3-8|rarity=1/18}}
+{{DropsLineReward|name=Yew seed|quantity=1|rarity=1/18}}
+{{DropsTableBottom}}
+
+===Tertiary===
+{{DropsTableHead|leagueRegion=Tirannwn}}
+{{DropsLineReward|name=Clue scroll (elite)|quantity=1|rarity=1/50}}
+{{DropsLineReward|name=Elven signet|quantity=1|rarity=1/128}}
+{{DropsTableBottom}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 11 September 2024
+|update = Araxxor CAs, Poll 82 Updates & More!
+|change = The amount of [[crystal shard]]s looted from crystal implings have been increased from 5-10 to 30-40.
+}}
+{{Subject changes
+|date = 26 March 2020
+|update = Game Improvements (26 March 2020)
+|poll = Old School Content Poll 70: Game Improvements
+|change = The loot table of crystal implings now includes [[crystal shard]]s and [[crystal acorn|acorns]].
+}}
+{{Subject changes footer}}
+
+==References==
+{{reflist}}
+
+{{Impling}}
+{{Crystal items}}

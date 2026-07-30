@@ -1,0 +1,65 @@
+{{External|rs|rsc=Burnt Oomlie Meat parcel}}
+{{Infobox Item
+|name = Burnt oomlie wrap
+|image = [[File:Burnt oomlie wrap.png]]
+|release = [[20 August]] [[2003]]
+|update = New - Legends Quest!
+|members = Yes
+|quest = No
+|tradeable = Yes
+|equipable = No
+|stackable = No
+|noteable = Yes
+|options = Drop
+|examine = Burnt oomlie meat in a palm leaf pouch.
+|value = 1
+|weight = 0.275
+|id = 2345
+}}
+[[File:Burnt oomlie wrap detail.png|left|130px]]
+'''Burnt oomlie wrap''' is the result of accidentally [[burnt food|burning]] a [[wrapped oomlie]] while attempting to make a [[cooked oomlie wrap]]. The [[burn rate]] while cooking these will decrease as players reach higher Cooking levels, stopping entirely at level 40 when cooking on a [[range]] and level 44 when cooking on a [[fire]].{{CiteTwitter|author=Mod Ash|url=https://twitter.com/JagexAsh/status/1288903285051719680|date=30 July 2020|archiveurl=https://reldo.runescape.wiki/i/106275|archivedate=2 August 2020|quote=44% success chance at level 1, 187% chance at level 99. That's what you'd be interpolating between. Is that what you needed for it?}}
+
+==Obtaining==
+Since wrapped oomlies cannot be cooked until level 50 Cooking, burnt oomlie wraps cannot be obtained via normal means. However, one method is known through which it is possible: by making use of the [[chill]]ing effect which provides a [[temporary skill drain]].
+
+# Go to the entrance of [[God Wars Dungeon]] or the [[Ice Path]] north of it.
+# Drain [[Cooking]] to 50, or slightly above.
+# Reduce [[Hitpoints]] to 1 (for example, by use of a [[dwarven rock cake]] or [[locator orb]]).
+# Light a [[fire]]. Logs coloured with [[gnomish firelighters]] (e.g. [[green logs]]) are preferable, due to these logs always lighting on the first attempt.
+# Flick [[Rapid Heal]] to reset the regeneration timer.
+# Cook a full inventory of [[wrapped oomlie]]s to give the Cooking skill some time to drain below 44.
+# The Cooking level continues to drop below 44 while cooking continues. All successive cooking attempts below 44 Cooking give some nonzero chance of burning.
+
+This method relies on the player being at 1 hitpoint for the duration of the cooking process, as the cold will not cause damage with only 1 hitpoint remaining. Should hitpoint regeneration occur, damage will be taken, and the action will be interrupted.   
+
+Draining from 50 to 43 cooking takes 70 ticks, or 42 seconds. Since cooking takes 4 ticks, you are guaranteed to successfully cook the first 18 wraps. After one minute you regenerate one hitpoint and the next cold tick will interrupt the cooking. This gives you at most 40 ticks of cooking with a burn chance, or at most 10 wraps per attempt.   
+
+In order to carry 27 wraps and also light a fire, drop your logs on the ground, bank, and finally use the "light" option on the logs. Alternatively, you can bring logs, equip a bow, drop the logs, unequip the bow and use it to light the logs when you have completed [[Barbarian Firemaking]]. A [[log basket]] can be used alongside a bow if wishing to carry 28 wraps, though this will prevent the player from bringing coloured logs.
+
+As a fire can start burning out after one minute, light the fire as late as possible. Coloured logs are helpful in this regard, as they can be reliably lit on the first attempt even at level 1 Firemaking.
+
+==Creation==
+{{Recipe
+|skill1 = Cooking
+|skill1lvl = 50
+|skill1boostable = Yes
+|skill1exp = 0
+|members = Yes
+|ticks = 4
+|facilities = Fire
+|mat1 = Wrapped oomlie
+|output1 = Burnt oomlie wrap
+}}
+
+==Cooking chance==
+{{Skilling success chart|label=Burnt oomlie wrap cooking chance|failure=y
+|label1=Fire|low1=106|high1=450|req1=50|color1=orange|image1=Firemaking icon.png
+|label2=Range|low2=112|high2=476|req2=50|color2=saddlebrown|image2=Cooking range icon.png
+|label3=Hosidius +5%|low3=124|high3=488|req3=50|color3=red|image3=Cooking range icon.png
+|label4=Hosidius +10%|low4=137|high4=501|req4=79|color4=blue|image4=Cooking range icon.png
+}}
+
+==References==
+{{Reflist}}
+
+{{Burnt food}}

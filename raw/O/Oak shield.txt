@@ -1,0 +1,79 @@
+{{Infobox Item
+|name = Oak shield
+|image = [[File:Oak shield.png]]
+|release = [[1 February]] [[2018]]
+|update = Leather Shields and Tournament Worlds
+|members = Yes
+|quest = No
+|tradeable = Yes
+|equipable = Yes
+|stackable = No
+|noteable = Yes
+|options = Wield, Drop
+|examine = A solid oaken shield.
+|value = 80
+|weight = 3.175
+|respawn = 100
+|exchange = Yes
+|id = 22251
+}}
+[[File:Oak shield detail.png|left|140px]]
+An '''oak shield''' is a shield that requires at least level 10 [[Defence]] to be worn. It is created by using a [[knife]] on two [[oak logs]]. Creating the shield requires level 27 in [[Fletching]], and grants the player 50 experience.
+
+It is used as the base for creating a [[hard leather shield]].
+
+An oak shield spawns on a table in the [[Ranging Guild]].
+
+==Combat stats==
+{{Infobox Bonuses
+|astab = 0
+|aslash = 0
+|acrush = 0
+|amagic = 0
+|arange = 0
+|dstab = +5
+|dslash = +6
+|dcrush = +4
+|dmagic = +1
+|drange = +5
+|str = 0
+|rstr = 0
+|mdmg = 0
+|prayer = 0
+|slot = shield
+|image = [[File:Oak shield equipped.png|150px]]
+|altimage = [[File:Oak shield equipped female.png|150px]]
+}}
+
+==Creation==
+{{Recipe
+|skill1 = Fletching
+|skill1lvl = 27
+|skill1boostable = Yes
+|skill1exp = 50
+|members = Yes
+|ticks = 7
+|tools = Knife
+|mat1 = Oak logs
+|mat1quantity = 2
+|output1 = Oak shield
+}}
+
+==Products==
+{{Uses material list|Oak shield}}
+
+==Spawns==
+{{ItemSpawnTableHead}}
+{{ItemSpawnLine|name=Oak shield|location=[[Ranging Guild]] - table by [[shield master]]|members=Yes|2656,3424,qty:1|leagueRegion=Kandarin}}
+{{ItemSpawnTableBottom}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 30 July 2025
+|update = Varlamore: Bug Fixes & More
+|change = The item's [[Grand Exchange]] buy limit was increased from 125 to 18,000.
+}}
+{{Subject changes footer}}
+
+{{Fletching}}

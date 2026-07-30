@@ -1,0 +1,162 @@
+[[File:Ship combat firing with both cannons.png|alt=A hammerhead shark positioned on the bow of a Sloop being fired upon by both cannons|thumb|A hammerhead shark (positioned on the bow of a Sloop) being fired upon by cannons from both sides of the ship|right|259x392px]]
+A '''cannon''' is a boat [[Facilities|facility]] that can be built and is involved in [[boat combat]]. Cannons have a 7 tick attack speed and can only fire [[Cannonball (disambiguation)|cannonballs]] up to their own tier (e.g.  an [[iron cannon]] can fire [[Bronze cannonball|bronze]] and [[iron cannonball]]s, but not [[steel cannonball]]s). Cannons must be positioned on the same side of the boat as the target to attack. It is possible to attack with both cannons simultaneously by building both cannons on the same side of the boat, or if the target is positioned directly in front of or behind the boat with a cannon on either side.
+
+When a player operates a cannon, both [[Sailing]] and [[Ranged]] experience is gained. When a crewmate operates a cannon, only [[Sailing]] experience is gained. 
+
+A visible [[Sailing]] boost can be used to build a higher tier cannon. Visible boosts for [[Sailing]] and [[Ranged]] levels can also be used to fire from cannons.
+
+While an [[Anchor (facility)|anchor]] is dropped and either the player or a [[Crewmates|crewmate]] is manning the [[helm]], the boat can be turned on the spot while another character mans a cannon to allow the ship to quickly face new targets. Cannonballs can be recovered with the use of a [[ballistic attractor]], which automatically recovers 60% of cannonballs fired.
+
+When a player mounts a cannon, the damage of the cannonballs are affected by the type of cannon used, the type of cannonballs used, Ranged-boosting prayers such as [[Rigour]], and the player's visible [[Ranged]] level.
+
+Preferred cannonballs can be set by using them on a cannon to avoid automatically using the highest tier you are carrying.
+
+==Cannons==
+{| class="wikitable align-left-1" style="text-align:center;
+! Cannon
+! [[Privateering]]
+! {{SCP|Sailing}} Level
+! {{SCP|Ranged}} Level
+! {{SCP|Construction}} Level
+! Shipwright fee{{efn|name=shipwrightFee|The Construction level requirement can be bypassed by paying a gold fee to a [[Shipbuilding#Shipwright assistance|Shipwright]].}}
+! Materials
+! {{SCP|Construction}} XP
+! Cost
+!Ranged Strength
+!Base Accuracy
+!Accuracy w/ Player{{efn|A player manning a cannon increases its accuracy to this amount. This type of accuracy is considered Heavy Ranged.}}
+|- 
+|[[File:Bronze cannon icon.png]] [[Bronze cannon]]
+|1
+|28
+|1
+|21
+|{{Coins|3400}}
+|{{Plink|Plank}} x4<br />
+{{Plink|Bronze nails}} x16<br />
+{{Plink|Bronze bar}} x8
+|157
+|{{Coins|{{GEP|Plank|4}} + {{GEP|Bronze nails|16}} + {{GEP|Bronze bar|8}}}}
+|8
+|30
+|60
+|- 
+|[[File:Iron_cannon_icon.png]] [[Iron cannon]]
+|2
+|35
+|1
+|28
+|{{Coins|7200}}
+|{{Plink|Oak plank}} x4<br />
+{{Plink|Iron nails}} x16<br />
+{{Plink|Iron bar}} x8
+|328
+|{{Coins|{{GEP|Oak plank|4}} + {{GEP|Iron nails|16}} + {{GEP|Iron bar|8}}}}
+|10
+|42
+|82
+|-
+|[[File:Steel_cannon_icon.png]] [[Steel cannon]]
+|2
+|47
+|5
+|39
+|{{Coins|22000}}
+|{{Plink|Teak plank}} x4<br />
+{{Plink|Steel nails}} x16<br />
+{{Plink|Steel bar}} x8
+|526
+|{{Coins|{{GEP|Teak plank|4}} + {{GEP|Steel nails|16}} + {{GEP|Steel bar|8}}}}
+|12
+|60
+|120
+|-
+|[[File:Mithril_cannon_icon.png]] [[Mithril cannon]]
+|3
+|57
+|20
+|50
+|{{Coins|68000}}
+|{{Plink|Mahogany plank}} x4<br />
+{{Plink|Mithril nails}} x16<br />
+{{Plink|Mithril bar}} x8
+|816
+|{{Coins|{{GEP|Mahogany plank|4}} + {{GEP|Mithril nails|16}} + {{GEP|Mithril bar|8}}}}
+|15
+|78
+|148
+|-
+|[[File:Adamant_cannon_icon.png]] [[Adamant cannon]]
+|3
+|69
+|30
+|61
+|{{NA}}
+|{{Plink|Camphor plank}} x4<br />
+{{Plink|Adamantite nails}} x16<br />
+{{Plink|Adamantite bar}} x8
+|986
+|{{Coins|{{GEP|Camphor plank|4}} + {{GEP|Adamantite nails|16}} + {{GEP|Adamantite bar|8}}}}
+|23
+|98
+|194
+|-
+|[[File:Rune_cannon_icon.png]] [[Rune cannon]]
+|4
+|80
+|40
+|76
+|{{NA}}
+|{{Plink|Ironwood plank}} x4<br />
+{{Plink|Rune nails}} x16<br />
+{{Plink|Runite bar}} x8
+|1,359
+|{{Coins|{{GEP|Ironwood plank|4}} + {{GEP|Rune nails|16}} + {{GEP|Runite bar|8}}}}
+|26
+|163
+|273
+|-
+|[[File:Dragon_cannon_icon.png]] [[Dragon cannon]]
+|4
+|92
+|60
+|84
+|{{NA}}
+|{{Plink|Rosewood plank}} x4<br />
+{{Plink|Dragon nails}} x16<br />
+{{Plink|Dragon metal sheet}} x8<br />
+{{Plink|Dragon cannon barrel}} x1
+|1,857
+|{{Coins|{{GEP|Rosewood plank|4}} + {{GEP|Dragon nails|16}} + {{GEP|Dragon metal sheet|8}} + {{GEP|Dragon cannon barrel|1}} }}
+|32
+|194
+|344
+|}
+{{notelist}}
+
+==Cannon Max Hit Calculator==
+{{Calculator:Sailing/Cannon max hit}}
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 1 April 2026
+|update = Remaining Getting Around Changes
+|change =
+* Applied a buff to cannons when they are actively manned by a player, ensuring that a player using a cannon is on par to the DPS of traditional combat +2 Crew members using cannons.
+* Enabled ranged modifiers such as the Void Armour effect and Ranged Prayers to work in cannon combat, meaning your worn ranged gear will now correctly apply its stats to the overall damage.
+}}
+{{Subject changes
+|date = 18 March 2026
+|update = Boat Combat Fixes
+|change =
+* The attack speed of all cannons was decreased from 5 ticks (3s) to 7 ticks (4.2s). To compensate, their accuracy and strength were increased.
+* You can now build two cannons on the same side of your Sloop.
+}}
+{{Subject changes
+|date = 10 December 2025
+|update = Christmas Event 2025
+|change = Cannons can now be used with a temporary sailing boost.
+}}
+{{Subject changes footer}}
+
+{{Shipbuilding}}

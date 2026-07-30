@@ -1,0 +1,45 @@
+{{Mmgtable
+|Activity = Pickpocketing [[paladin]]s
+|Image = [[File:Paladin.png|170px]]
+|Skill =
+* {{SCP|Thieving|70+}} (99 recommended)
+* {{SCP|Agility|50}} for [[Rogue equipment]]
+* Decent {{SCP|Hitpoints}}
+|Item =
+* [[Rogue equipment]] for guaranteed double loot
+* [[Thieving cape]] to maximise pickpocket success rate
+* [[Dodgy necklace]]s for a chance at avoiding getting stunned
+|Quest = None
+|Other = Completion of the [[Ardougne Diary#Medium|Ardougne Diary (Medium)]]
+|isperkill = y
+|kph = 1145
+|kph name = Pickpockets per hour
+|Experience1 = Thieving
+|Experience1num = 151.8
+|Input1 = Coins
+|Input1num = 5000
+|Input1value = 1
+|Input1isph = y
+|Input1note = Food at baker stall
+|Input2 = Dodgy necklace
+|Input2num = 1/10 * .25 * (1 - .7109)
+|Output1 = Coins
+|Output1num = 80 * 2
+|Output1value = 1
+|Output2 = Chaos rune
+|Output2num = 2 * 2
+|Location = [[Ardougne Market]]
+|Category = Skilling
+|SkillCategory = Thieving
+|Intensity = Moderate
+|Members = Yes
+|Details = '''IMPORTANT: The listed profit rate is calculated at {{SCP|Thieving|99}} while wearing full [[Rogue equipment]] and the [[Thieving cape]]. At {{SCP|Thieving|70}} with [[Ardougne Diary|Ardougne Diary (Medium)]] and full rogue equipment you can expect to make {{Coins|{{#expr:trunc (638.15 * 2 * {{#expr:(80 + 2*{{GEP|Chaos rune}})}} - 5000 - 12*{{GEP|Dodgy necklace}}) }}}} and {{Formatexpr|floor(151.8* 638.15)}} {{SCP|Thieving}} per hour.'''
+
+[[Pickpocketing]] [[paladin]]s yields large amounts of [[Chaos rune]]s and raw coins. [[Chaos rune]]s have very stable valuation so the expected profit from this method is almost constant throughout time. [[Paladin]]s can be trapped in multiple places around the [[Ardougne Market]], most notably in the house direct north of the silver stall. If one is trapped in there then he will be trapped in a two-tile space allowing for easy pickpocketing. As paladins will hit you frequently even at {{SCP|Thieving|99}}, it is strongly recommended to wear dodgy necklaces. Food may be bought for a low price from the [[Ardougne Baker's Stall.]], and banking is not required as all the pickpocketing loot stacks.
+
+The calculations in this guide were based off of a pickpocketing success rate of 50/255 at level 1 and 150/255 at level 99 (The latter of which has been determined with high accuracy from trial runs and the former extrapolated from data obtained at level 70).
+
+Occasionally, pickpocketing from paladins will yield a [[hard clue scroll]] which can be completed for additional profit. As the drop rate is very low and clue rewards can be inconsistent, it is currently omitted from this guide.
+
+}}
+{{Money making}}

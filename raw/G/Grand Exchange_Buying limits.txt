@@ -1,0 +1,31 @@
+<includeonly>{{Main|Grand Exchange/Buying limits}}</includeonly>
+<noinclude>{{ToC}}</noinclude>
+
+== Known Limit ==
+
+The '''buying limit''' of [[Grand Exchange]] items is restricted to a certain quantity every 4 hours. This timer is based on the first item bought in the 4-hour slot. Regardless of the spread in time at which more items are bought after the initial item, 4 hours after the first item is bought, the buying limit is completely reset.
+
+Some items have a connected limit, meaning that you can only buy a certain amount of either item, or a mix of the two up to a particular point. For example, if the player has reached the limit on 4-dose Prayer potions, they cannot buy Prayer potions of fewer doses.
+
+The following is a list of all buying limits for items purchasable from the Grand Exchange:
+
+{{#invoke:GELimits|table_nosections}}
+
+== No Known Limit ==
+
+The following items have no known GE limit. One may exist but simply hasn't been found or documented yet on the item's ''exchange'' module.
+{{#dpl:
+category = Exchange items missing limit
+|format  = ,\n* [[%PAGE%|%TITLE%]] ([[Module:Exchange/%TITLE%|add limit]])
+}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 27 February 2015
+|update = Grand Exchange Tweaks
+|change = Many items' buy limits have been increased; they will be increased further in future updates as the system stabilises.
+}}
+{{Subject changes footer}}
+
+[[Category:Grand Exchange]]

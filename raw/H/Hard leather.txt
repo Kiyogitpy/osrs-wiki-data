@@ -1,0 +1,189 @@
+{{External|rs|dw=Hard Leather}}
+{{Infobox Item
+|name = Hard leather
+|image = [[File:Hard leather.png]]
+|release = [[29 March]] [[2004]]
+|update = RS2 Launched!
+|members = No
+|quest = No
+|tradeable = Yes
+|equipable = No
+|stackable = No
+|noteable = Yes
+|options = Drop
+|examine = It's a piece of hard leather.
+|value = 1
+|weight = 3.175
+|exchange = Yes
+|id = 1743
+}}
+[[File:Hard leather detail.png|120px|left]]
+'''Hard leather''' is made by taking [[cowhide]]s to a [[tanner]]. The [[lunar spell]] [[Tan Leather]] can also be used at level 78 [[Magic]], and tans up to 5 cowhides at once into hard leather.
+
+Combined with [[thread]] and a [[needle]], it can be used to make [[Hardleather body|hardleather bodies]] at level 28 [[Crafting]], granting 35 crafting experience.
+With a [[hammer]] and 15 [[bronze nails]], [[members]] can attach two hard leathers onto an [[oak shield]] to create a [[hard leather shield]]. Doing so requires level 41 Crafting and grants 70 experience.
+
+Hard leather can also be obtained as rare loot from [[baby impling]]s.
+
+One piece of hard leather is required for [[Animal Magnetism]].
+
+==Creation==
+===Tanners===
+<tabber>
+Standard=
+{{Recipe
+|members = No
+|ticks = 1
+|ticksnote = A full inventory is processed in 1 tick.
+|facilities = Tannery
+|mat1 = Cowhide
+|mat2 = Coins
+|mat2quantity = 3
+|mat2cost = 1
+|output1 = Hard leather
+|output1subtxt = Normal tanner
+}}
+|-|
+Sbott=
+{{Recipe
+|members = Yes
+|ticks = 1
+|ticksnote = A full inventory is processed in 1 tick.
+|facilities = Sbott
+|mat1 = Cowhide
+|mat2 = Coins
+|mat2quantity = 5
+|mat2cost = 1
+|output1 = Hard leather
+|output1subtxt = Sbott
+}}
+|-|
+Eodan=
+{{Switch infobox
+|text1 = No Diary
+|item1 = {{Recipe
+|members = Yes
+|ticks = 1
+|ticksnote = A full inventory is processed in 1 tick.
+|facilities = Eodan
+|mat1 = Cowhide
+|mat2 = Coins
+|mat2quantity = 30
+|mat2cost = 1
+|mat2itemnote = Each tier of [[Kourend & Kebos Diary]] completed reduces price by 20%
+|output1 = Hard leather
+|output1subtxt = Eodan
+|bucket = No
+}}
+|text2 = Easy
+|item2 = {{Recipe
+|notes = {{SCP|Diary}} Completion of [[Kourend & Kebos Diary#Easy|Easy Kourend & Kebos Diary]]
+|members = Yes
+|ticks = 1
+|ticksnote = A full inventory is processed in 1 tick.
+|facilities = Eodan
+|mat1 = Cowhide
+|mat2 = Coins
+|mat2quantity = 24
+|mat2cost = 1
+|mat2itemnote = Each tier of [[Kourend & Kebos Diary]] completed reduces price by 20%
+|output1 = Hard leather
+|output1subtxt = Eodan
+|bucket = No
+}}
+|text3 = Medium
+|item3 = {{Recipe
+|notes = {{SCP|Diary}} Completion of [[Kourend & Kebos Diary#Medium|Medium Kourend & Kebos Diary]]
+|members = Yes
+|ticks = 1
+|ticksnote = A full inventory is processed in 1 tick.
+|facilities = Eodan
+|mat1 = Cowhide
+|mat2 = Coins
+|mat2quantity = 18
+|mat2cost = 1
+|mat2itemnote = Each tier of [[Kourend & Kebos Diary]] completed reduces price by 20%
+|output1 = Hard leather
+|output1subtxt = Eodan
+|bucket = No
+}}
+|text4 = Hard
+|item4 = {{Recipe
+|notes = {{SCP|Diary}} Completion of [[Kourend & Kebos Diary#Hard|Hard Kourend & Kebos Diary]]
+|members = Yes
+|ticks = 1
+|ticksnote = A full inventory is processed in 1 tick.
+|facilities = Eodan
+|mat1 = Cowhide
+|mat2 = Coins
+|mat2quantity = 12
+|mat2cost = 1
+|mat2itemnote = Each tier of [[Kourend & Kebos Diary]] completed reduces price by 20%
+|output1 = Hard leather
+|output1subtxt = Eodan
+|bucket = No
+}}
+|text5 = Elite
+|item5 = {{Recipe
+|notes = {{SCP|Diary}} Completion of [[Kourend & Kebos Diary#Elite|Elite Kourend & Kebos Diary]]
+|members = Yes
+|ticks = 1
+|ticksnote = A full inventory is processed in 1 tick.
+|facilities = Eodan
+|mat1 = Cowhide
+|mat2 = Coins
+|mat2quantity = 6
+|mat2cost = 1
+|mat2itemnote = Each tier of [[Kourend & Kebos Diary]] completed reduces price by 20%
+|output1 = Hard leather
+|output1subtxt = Eodan
+|bucket = No
+}}
+}}
+</tabber>
+
+===Tan Leather Spell===
+{{Recipe
+|skill1 = Magic
+|skill1lvl = 78
+|skill1boostable = Yes
+|skill1exp = 81
+|notes = {{SCP|Diary}} Completion of [[Fremennik Diary#Hard|Hard Fremennik Diary]]
+|members = Yes
+|ticks = 3
+|mat1 = Cowhide
+|mat1quantity = 5
+|mat2 = Nature rune
+|mat3 = Astral rune
+|mat3quantity = 2
+|mat4 = Fire rune
+|mat4quantity = 5
+|output1 = Hard leather
+|output1quantity = 5
+|output1subtxt = Tan Leather spell
+}}
+
+==Money making==
+{{Mmgsection|Tanning cowhide}}
+
+==Products==
+{{Uses material list|Hard leather}}
+
+==Item sources==
+{{Drop sources|Hard leather}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 29 March 2004
+|update = RS2 Launched!
+|change = The item became permanently available with the launch of ''RuneScape 2''.
+}}
+{{Subject changes
+|date = 1 December 2003
+|update = RuneScape 2 Beta is Here!
+|change = The item was added to the ''RuneScape 2'' Beta.
+}}
+{{Subject changes footer}}
+
+{{Leather}}

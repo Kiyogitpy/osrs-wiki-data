@@ -1,0 +1,69 @@
+{{Infobox Scenery
+|version1 = Normal
+|version2 = Burning
+|version3 = Burnt
+|name = Hopper
+|image1 = [[File:Hopper (Trouble Brewing).png|250x250px]]
+|image2 = [[File:Hopper (Trouble Brewing, Burning).png|250x250px]]
+|image3 = [[File:Hopper (Trouble Brewing, Burnt).png|250x250px]]
+|release = [[4 July]] [[2006]]
+|update = Trouble Brewing
+|members = Yes
+|quest = None
+|location = [[Trouble Brewing]]
+|options = None
+|examine1 = The ingredients for the rum go in here.
+|examine2 = It's a hopper filled with fire!
+|examine3 = That won't work until it has been repaired.
+|map = {{Map|mtype=dot|plane=2|zoom=2|3811:3000,desc:[[Bucket of water]],fill:#0000ff|3811:3003,desc:[[Bowl of blue water]],fill:#0000ff|3813:3003,desc:[[Scrapey bark]],fill:#0000ff|3815:3003,desc:[[Sweetgrubs]],fill:#0000ff|3817:3003,desc:[[Bitternut]],fill:#0000ff|3822:2951,desc:[[Bucket of water]],fill:#ff0000|3822:2948,desc:[[Bowl of red water]],fill:#ff0000|3820:2948,desc:[[Scrapey bark]],fill:#ff0000|3818:2948,desc:[[Sweetgrub]],fill:#ff0000|3816:2948,desc:[[Bitternut]],fill:#ff0000}}
+|id1 = 15847,15873
+|id2 = 15848,15849,15874,15875
+|id3 = 15850,15851,15852,15853,15854,15876,15877,15878,15879,15880
+}}
+
+'''Hoppers''' are part of the [[Trouble Brewing]] [[minigame]]. During the minigame, the correct ingredients have to be deposited in the correct hoppers to brew rum. Adding [[Bucket of water]], [[Scrapey bark]], and [[Sweetgrubs]] grants 100 [[Cooking]] experience, while adding [[Bitternut]] grants 200 Cooking experience. Each hopper has a sign above it indicating what ingredients go into each hopper.
+
+Players can also [[Trouble_Brewing#Sabotage|sabotage]] the hoppers of the other team. Successful sabotage will reward the player with 50 Firemaking experience. These have to be repaired with up to 3 [[lumber patch]]es before they can be used again.
+
+==Firemaking info==
+{{Firemaking info
+|name = Hopper (Trouble Brewing)
+|level = 1
+|xp = 50
+|tool = [[Lit torch]]
+|type = other
+}}
+
+The chance to successfully burn an object scales with your Firemaking level{{CiteTwitter|author=Mod Ash|url=https://twitter.com/JagexAsh/status/1478169243975929859|date=3 January 2022|archiveurl=https://reldo.runescape.wiki/i/108468|archivedate=4 January 2022|quote=Unrelated to the torch going out, the chance of burning something appears to scale from 5% at level 1 to 44% at level 99 Firemaking.}}:
+{{Skilling success chart
+|label=Torch burn chance
+|xlabel=Firemaking level
+|showbefore=no
+|label1=Successful burn|low1=12|high1=112|req1=1|color1=red|image1=Lit torch.png
+}}
+
+==Location of ingredients==
+These maps show where each ingredient has to be deposited.
+{{Multimap
+|title1 = Blue Side
+|map1 = {{Map|mtype=media|plane=2|zoom=4|group=group2
+|3811:3000,title:[[Bucket of water]],img:Bucket_of_water.png
+|3811:3003,title:[[Bowl of blue water]],img:Bowl_of_blue_water.png
+|3813:3003,title:[[Scrapey bark]],img:Scrapey_bark.png
+|3815:3003,title:[[Sweetgrubs]],img:Sweetgrubs.png
+|3817:3003,title:[[Bitternut]],img:Bitternut.png
+}}
+|title2 = Red Side
+|map2 = {{Map|mtype=media|plane=2|zoom=4|group=group2
+|3822:2951,title:[[Bucket of water]],img:Bucket_of_water.png
+|3822:2948,title:[[Bowl of red water]],img:Bowl_of_red_water.png
+|3820:2948,title:[[Scrapey bark]],img:Scrapey_bark.png
+|3818:2948,title:[[Sweetgrubs]],img:Sweetgrubs.png
+|3816:2948,title:[[Bitternut]],img:Bitternut.png
+}}
+}}
+
+==References==
+{{Reflist}}
+
+{{Trouble Brewing}}

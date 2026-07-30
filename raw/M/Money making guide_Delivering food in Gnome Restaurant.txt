@@ -1,0 +1,195 @@
+{{Mmgtable
+|Activity = [[Gnome Restaurant]]
+|Category = Collecting
+|Image = [[File:Gianne's Restaurant.png|300px]]
+|Skill =
+* {{SCP|Cooking|42}}
+* {{SCP|Magic|61}}
+|Quest = 
+* [[Troll Romance]] {{^|Brambickle}}
+* [[Eadgar's Ruse]] {{^|Brambickle}}
+* [[Fishing Contest]] {{^|Ninto}}
+* [[The Grand Tree]] {{^|Penwie}}
+* [[The Giant Dwarf]] {{^|Manglethorp}}
+* [[Monkey Madness II]] for the [[royal seed pod]] (optional)
+|Other = 
+* Completion of the [[Desert Diary#Elite|elite Desert Diary]] for the [[desert amulet 4]] (optional)
+* Completion of the [[Ardougne Diary#Medium|medium Ardougne Diary]] for the [[Ardougne cloak 2]] (optional)
+|Item =
+* A fully-filled [[Reward token (Gnome Restaurant)|reward token]]
+* [[Weight-reducing clothing]]
+* [[Teleportation]] items of choice (see table below)
+|Experience1 = Cooking
+|Experience1num = 150
+|isperkill = y
+|kph = 30
+|kph name = Deliveries per hour
+|Input1 = Toad crunchies
+|Input1num = 1 * (1/20)
+|Input2 = Spicy crunchies
+|Input2num = 1 * (1/20)
+|Input3 = Worm crunchies
+|Input3num = 1 * (1/20)
+|Input4 = Chocchip crunchies
+|Input4num = 1 * (1/20)
+|Input5 = Fruit batta
+|Input5num = 1 * (1/20)
+|Input6 = Toad batta
+|Input6num = 1 * (1/20)
+|Input7 = Worm batta
+|Input7num = 1 * (1/20)
+|Input8 = Vegetable batta
+|Input8num = 1 * (1/20)
+|Input9 = Cheese+tom batta
+|Input9num = 1 * (1/20)
+|Input10 = Worm hole
+|Input10num = 1 * (1/20)
+|Input11 = Veg ball
+|Input11num = 1 * (1/20)
+|Input12 = Tangled toad's legs
+|Input12num = 1 * (1/20)
+|Input13 = Chocolate bomb
+|Input13num = 1 * (1/20)
+|Input14 = Fruit blast
+|Input14num = 1 * (1/20)
+|Input15 = Pineapple punch
+|Input15num = 1 * (1/20)
+|Input16 = Wizard blizzard
+|Input16num = 1 * (1/20)
+|Input17 = Short green guy
+|Input17num = 1 * (1/20)
+|Input18 = Drunk dragon
+|Input18num = 1 * (1/20)
+|Input19 = Choc saturday
+|Input19num = 1 * (1/20)
+|Input20 = Blurberry special
+|Input20num = 1 * (1/20)
+|Input21 = Ring of dueling(8)
+|Input21num = (1/8) * (1/6)
+|Input22 = Games necklace(8)
+|Input22num = (1/8) * (1/6)
+|Input23 = Stamina potion(4)
+|Input23num = 4
+|Input23isph = y
+|Output1 = Grand seed pod
+|Output1num = 5 * (23/512) * (4/6)
+|Output2 = Gnome scarf
+|Output2num = 1 * (23/384) * (2/6)
+|Output3 = Gnome goggles
+|Output3num = 1 * (23/384) * (2/6)
+|Output4 = Gnomeball
+|Output4num = 1 * (10/128) * (6/6)
+|Output5 = Mint cake
+|Output5num = 1 * (23/512) * (3/6)
+|Output6 = Tooth half of key
+|Output6num = 1 * ( ((23/768) * (2/6)) + ((23/1024) * (4/6)) )
+|Output7 = Loop half of key
+|Output7num = 1 * ( ((23/768) * (2/6)) + ((23/1024) * (4/6)) )
+|Output8 = Toadflax
+|Output8num = 3 * (10/128) * (6/6)
+|Output9 = Snapdragon
+|Output9num = 1 * (10/128) * (6/6)
+|Output10 = Uncut opal
+|Output10num = ((2+3) / 2) * (10/128) * (6/6)
+|Output11 = Uncut jade
+|Output11num = ((2+7) / 2) * (10/128) * (6/6)
+|Output12 = Uncut red topaz
+|Output12num = 1 * (10/128) * (6/6)
+|Output13 = Uncut sapphire
+|Output13num = ((7+10) / 2) * (10/128) * (6/6)
+|Output14 = Uncut emerald
+|Output14num = ((3+7) / 2) * (10/128) * (6/6)
+|Output15 = Uncut ruby
+|Output15num = ((2+5) / 2) * (10/128) * (6/6)
+|Output16 = Uncut diamond
+|Output16num = 1 * (10/128) * (6/6)
+|Output17 = Bird nest (seeds)
+|Output17num = 1 * (5/128) * (6/6)
+|Output17value = {{Average drop value|mob=Bird nest (seeds)|raw=y}}
+|Output18 = Raw oomlie
+|Output18num = 1 * (23/512) * (1/6)
+|Output19 = Gold ore
+|Output19num = ((6+11) / 2) * (23/512) * (1/6)
+|Output20 = Coal
+|Output20num = ((12+22) / 2) * (23/512) * (1/6)
+|Location = [[Grand Tree]]
+|Members = Yes
+|Intensity = High
+|Details = 
+__NOTOC__
+'''The profit rate assumes 30 orders are delivered every hour by default. Other assumptions include that the player has already earned enough credits to fully fill up their [[Reward token (Gnome Restaurant)|reward token]], and that all orders are rejected except if the customer is [[Captain Ninto]], [[Captain Daerkin]], [[Wingstone]], [[Penwie]], [[Brambickle]], or [[Professor Manglethorp]].'''
+
+To start [[Gnome Restaurant]], talk to [[Gianne jnr.]] on the {{FloorNumber|uk=1}} of the [[Grand Tree]]. Only accept delivery requests sent in by Captain Ninto, Captain Daerkin, Wingstone, Penwie, Brambickle, or Professor Manglethorp. If another customer is mentioned, do not progress the dialogue any further, but simply talk to Gianne jnr. again and select the hard delivery option (option 2). This is only possible if enough deliveries have been made beforehand to fully fill up a [[Reward token (Gnome Restaurant)|reward token]], meaning it would award 10 items of gnome food on activation.
+
+====Making the food====
+{{Main|Gnome cooking}}
+To achieve maximum number of deliveries per hour, it is advisable to stock up on gnome food before accepting deliveries, either by lovingly preparing them oneself or by purchasing them at the Grand Exchange. Note that supply might be low if using the latter option, so orders may have to be placed well in advance. If the drinks and dishes are homecooked, the number of deliveries per hour can be adjusted downwards accordingly. In this case, the cost of the various gnome food items used in this calculation can still be considered adequate, as they represent the opportunity cost of not listing the items for sale, and ingredient costs are negligible.
+
+Preparing the food culinaries on the fly is viable option, as players have to factor in the banking time compared to the small run into [[Hudo]]s kitchen and preparing dishes there, although one must have [[Toad's legs|toad legs]] and [[King worm|worms]] in their inventory for the occasional order that can't be cooked just by the stock provided by Hudo. Extra toad legs and king worms should also be stocked up to avoid the long run to collect them during deliveries.
+
+Although preparing food items on the fly is viable, players should consider preparing bulk of drinks beforehand as the run up to [[Heckel Funch]] takes a long time even with the royal seed pod. Iron players who want to prepare drinks in bulk can obtain the alcoholic drinks easily at [[Sunlight's Sanctum]] in [[Aldarin]] as it's very close to a bank.
+
+====Delivering the food====
+{{(}}{{!}} class="wikitable" style="vertical-align:top;"
+![[Captain Ninto]]
+![[Captain Daerkin]]
+![[Wingstone]]
+{{!}}-
+{{!}}{{Map|name=Captain Ninto|2869,9877|mapID=20|r=3|mtype=square}}
+{{!}}{{Map|name=Captain Daerkin|3354,3222|r=5|mtype=square}}
+{{!}}{{Map|name=Wingstone|3381,2891|rectX=86|rectY=67|zoom=1|mtype=rectangle}}
+{{!}}-
+!Tunnel beneath [[White Wolf Mountain]]
+!Stands of the [[Emir's Arena]]
+!Between [[Nardah]] and the [[Agility Pyramid]]
+{{!}}-
+{{!}} style="max-width:300px; vertical-align:top;" {{!}}
+*[[Taverley teleport]]
+*[[Games necklace]] to [[Burthorpe Games Room]], then run south-west
+*[[Varrock teleport]], then enter the [[Keldagrim minecart system|minecart system]] through the trapdoor and take minecart to White Wolf Mountain
+*[[Mythical cape]] teleport, then run to the third floor and teleport to Hero's Guild, then run south-west
+{{!}} style="max-width:300px; vertical-align:top;" {{!}}
+*[[Ring of dueling]]
+*[[Gnome glider]] to Al Kharid
+{{!}} style="max-width:300px; vertical-align:top;" {{!}}
+*[[Desert amulet 4]]
+*[[Nardah teleport]]
+*[[Pharaoh's sceptre]]
+*[[Fairy ring]] {{Fairycode|DLQ}}
+*[[Pollnivneach teleport]] (with 71 Agility)
+{{!}}-
+{{!}}{{)}}
+
+{{(}}{{!}} class="wikitable"
+![[Penwie]]
+![[Brambickle]]
+![[Professor Manglethorp]]
+{{!}}-
+{{!}}{{Map|name=Penwie|2937,2970|r=17|mtype=square}}
+{{!}} {{Map|name=Brambickle|2782,3865|r=5|mtype=square}}
+{{!}} {{Map|name=Professor Manglethorp|2868,10198|r=6|mapID=10|mtype=square}}
+{{!}}-
+!West of the [[gnome glider]] on [[Karamja]]
+!Atop [[Trollweiss Mountain]]
+!Western wing of the [[Keldagrim Palace]]
+{{!}}-
+{{!}} style="max-width:300px; vertical-align:top;" {{!}}
+*[[Gnome glider]] to Karamja
+{{!}} style="max-width:300px; vertical-align:top;" {{!}}
+*[[Trollheim teleport]], then head north and pass through the [[Trollweiss Dungeon]]
+*[[Ghommal's hilt]] teleport to the [[God Wars Dungeon]]
+{{!}} style="max-width:300px; vertical-align:top;" {{!}}
+*[[Varrock teleport]], then enter the [[Keldagrim minecart system|minecart system]] through the trapdoor
+*[[Minigame Teleport]] to [[Blast Furnace]] 
+{{!}}-
+{{!}}{{)}}
+
+====Returning to Gianne jnr.====
+{{Map|2580,3240|width=280|2555:3260,desc:[[Spirit tree]]|2606:3219,icon:bluePin,desc:[[Ardougne Monastery]]|mtype=pin|align=right|caption=From the monastery, head north-west to the spirit tree.}}
+After the order has been delivered, head back to the Grand Tree through one of the following methods:
+#The fastest way is to use a [[royal seed pod]], which is a reward from [[Monkey Madness II]] and has unlimited charges.
+#Another way is to access the [[spirit tree]] network, which can be done at the [[Grand Exchange]] in [[Varrock]].
+#Alternatively, teleport to the [[Ardougne Monastery]] with an [[Ardougne cloak]], then run north-west past the [[Clock Tower (building)|Clock Tower]] to reach the spirit tree.
+#Teleport to [[Castle Wars]] with a ring of dueling, then take a [[balloon transport system|balloon]] to the [[Tree Gnome Stronghold]] at the cost of one [[Magic logs|magic log]] per flight.
+}}
+{{Money making}}

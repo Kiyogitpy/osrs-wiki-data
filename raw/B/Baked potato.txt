@@ -1,0 +1,107 @@
+{{External|rs|dw=Baked Potato}}
+{{Infobox Item
+|name = Baked potato
+|image = [[File:Baked potato.png]]
+|release = [[24 October]] [[2005]]
+|update = Mogres, Lizards, Pet Fish, Potions and Potatoes!
+|members = Yes
+|quest = No
+|tradeable = Yes
+|equipable = No
+|stackable = No
+|noteable = Yes
+|edible = Yes
+|options = Eat, Drop
+|examine = It'd taste even better with some toppings.
+|value = 4
+|weight = 0.500
+|exchange = Yes
+|id = 6701
+}}
+[[File:Baked potato detail.png|left|130px]]
+A '''baked potato''' is a type of [[food]] that heals 4 [[Hitpoints]] when eaten. It can be obtained by baking a [[potato]] on a [[cooking range]], requiring level 7 [[Cooking]] and granting 15 experience when successful. Potatoes '''cannot''' be cooked on [[fires]].
+
+Players may burn the potato, resulting in a [[burnt potato]]. Players burn potatoes less at higher levels, and will stop burning them entirely at Cooking level 41.
+
+=== Types of baked potatoes ===
+To add toppings to a baked potato, a [[pat of butter]] must first be added to make a [[potato with butter]]. After that, further toppings can be added.
+{| class="wikitable"
+|+Types of potatoes
+!Type
+!Level
+!Heals
+|-
+|{{Plink|Burnt potato}}
+|{{SCP|Cooking|7}}
+|0
+|-
+|{{Plink|Baked potato}}
+|{{SCP|Cooking|7}}
+|4
+|-
+|{{Plink|Potato with butter|txt=Buttered potato}}
+|{{SCP|Cooking|39}}
+|14
+|-
+|{{Plink|Chilli potato}}
+|{{SCP|Cooking|41}}
+|14
+|-
+|{{Plink|Potato with cheese|txt=Cheese potato}}
+|{{SCP|Cooking|47}}
+|16
+|-
+|{{Plink|Egg potato}}
+|{{SCP|Cooking|51}}
+|16
+|-
+|{{Plink|Mushroom potato}}
+|{{SCP|Cooking|64}}
+|20
+|-
+|{{Plink|Tuna potato}}
+|{{SCP|Cooking|68}}
+|22
+|}
+Due to players wanting to add toppings to potatoes, it can be lucrative to bake and sell potatoes. A guide for making money with this method can be found here: [[Money making guide/Baking potatoes|Baking potatoes]].
+
+The field north of [[Ardougne]] is good option to make baked potatoes in bulk, since it's close to a bank and a [[range]]. The potatoes can be picked and cooked directly before banking, saving the trouble of cooking them later.
+
+==Creation==
+{{Recipe
+|skill1 = Cooking
+|skill1lvl = 7
+|skill1boostable = Yes
+|skill1exp = 15
+|members = Yes
+|ticks = 1
+|ticksnote = Make-all is 1, then 3, then 4 ticks.
+|facilities = Cooking range
+|mat1 = Potato
+|output1 = Baked potato
+}}
+
+===Cooking chance===
+{{Skilling success chart|label=Potato cooking chance
+|label1=Range|low1=108|high1=472|req1=7|color1=gray|image1=Baked potato.png
+|label2=Hosidius +5%|low2=120|high2=484|req2=7|color2=red|image2=Baked potato.png
+|label3=Hosidius +10%|low3=133|high3=497|req3=79|color3=blue|image3=Baked potato.png
+}}
+
+==Money making==
+{{Mmgsection|Baking potatoes}}
+
+==Products==
+{{Uses material list|Baked potato}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 30 January 2006
+|update = Runesquares, Harpie Bugs and new potato recipes!
+|change = The item's value was increased from 0 to 4.
+}}
+{{Subject changes footer}}
+
+{{Potatoes}}
+[[Category:Food]]

@@ -1,0 +1,106 @@
+{{Confuse|Saradomin brew}}
+{{Infobox Item
+|defver = 4
+|version1 = 1 dose
+|version2 = 2 dose
+|version3 = 3 dose
+|version4 = 4 dose
+|bucketname1 = (1)
+|bucketname2 = (2)
+|bucketname3 = (3)
+|bucketname4 = (4)
+|name1 = Saradomin brew(1)
+|name2 = Saradomin brew(2)
+|name3 = Saradomin brew(3)
+|name4 = Saradomin brew(4)
+|image1 = [[File:Saradomin brew(1) (Last Man Standing).png]]
+|image2 = [[File:Saradomin brew(2) (Last Man Standing).png]]
+|image3 = [[File:Saradomin brew(3) (Last Man Standing).png]]
+|image4 = [[File:Saradomin brew(4) (Last Man Standing).png]]
+|release = [[11 July]] [[2019]]
+|update = Last Man Standing Beta and Splashing Restrictions
+|members = No
+|quest = No
+|tradeable = Yes
+|equipable = No
+|stackable = No
+|noteable = Yes
+|options = Drink, Drop
+|examine1 = 1 dose of Saradomin brew.
+|examine2 = 2 doses of Saradomin brew.
+|examine3 = 3 doses of Saradomin brew.
+|examine4 = 4 doses of Saradomin brew.
+|value1 = 40
+|value2 = 80
+|value3 = 120
+|value4 = 160
+|weight1 = 0.020
+|weight2 = 0.025
+|weight3 = 0.030
+|weight4 = 0.035
+|id1 = 23581
+|id2 = 23579
+|id3 = 23577
+|id4 = 23575
+}}
+{{Synced switch
+|version1 = [[File:Saradomin brew(1) (Last Man Standing) detail.png|left|120px]]
+|version2 = [[File:Saradomin brew(2) (Last Man Standing) detail.png|left|120px]]
+|version3 = [[File:Saradomin brew(3) (Last Man Standing) detail.png|left|120px]]
+|version4 = [[File:Saradomin brew(4) (Last Man Standing) detail.png|left|120px|class=pageimage]]
+}}
+
+A '''Saradomin brew''' is a potion found in the [[Last Man Standing]] [[minigame]].
+
+Each dose of a Saradomin brew temporarily raises [[Hitpoints]] by 15% + 2 and Defence by 20% + 2, both rounded down, and can boost a player's Hitpoints above their maximum Hitpoints level by up to the amount healed. It also temporarily lowers [[Strength]], [[Attack]], [[Magic]] and [[Ranged]] by 10% + 2. Players typically use [[super restore]] potions along with Saradomin brews to offset their stat reduction effect, as one dose of super restore is enough to restore lost stats from three doses of Saradomin brew, or up to four doses of brew if the player's stats were boosted beforehand (as with a [[super combat potion]]). Unlike normal [[Saradomin brew]]s, these lack an "Empty" option.
+
+==Hitpoints per dose==
+The amount of Hitpoints healed is based on a player's base Hitpoints level. The formula is <math>\left\lfloor \text{Hitpoints} \cdot \frac{15}{100}\right\rfloor + 2</math>.
+{| class="wikitable" style="text-align:center;"
+!{{SCP|Hitpoints}} Level
+!Boost
+!{{SCP|Hitpoints}} Level
+!Boost
+!{{SCP|Hitpoints}} Level
+!Boost
+|-
+|'''10-13'''||+3||'''40-46'''||+8||'''74-79'''||+13
+|-
+|'''14-19'''||+4||'''47-53'''||+9||'''80-86'''||+14
+|-
+|'''20-26'''||+5||'''54-59'''||+10||'''87-93'''||+15
+|-
+|'''27-33'''||+6||'''60-66'''||+11||'''94-99'''||+16
+|-
+|'''34-39'''||+7||'''67-73'''||+12|| ||
+|}
+
+==Defence boost by level==
+Defence boost is calculated with: <math>\left\lfloor\text{(Defence Level)} \cdot \frac{1}{5}\right\rfloor + 2</math>.
+
+{| class="wikitable" style="text-align:center;"
+!{{SCP|Defence}} Level
+!Boost
+!{{SCP|Defence}} Level
+!Boost
+!{{SCP|Defence}} Level
+!Boost
+|-
+|'''1-4'''||+2||'''35-39'''||+9||'''70-74'''||+16
+|-
+|'''5-9'''||+3||'''40-44'''||+10||'''75-79'''||+17
+|-
+|'''10-14'''||+4||'''45-49'''||+11||'''80-84'''||+18
+|-
+|'''15-19'''||+5||'''50-54'''||+12||'''85-89'''||+19
+|-
+|'''20-24'''||+6||'''55-59'''||+13||'''90-94'''||+20
+|-
+|'''25-29'''||+7||'''60-64'''||+14||'''95-99'''||+21
+|-
+|'''30-34'''||+8||'''65-69'''||+15
+|}
+
+{{Last Man Standing}}
+
+[[Category:Last Man Standing in-game items]]

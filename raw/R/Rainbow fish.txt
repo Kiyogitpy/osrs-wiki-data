@@ -1,0 +1,53 @@
+{{External|rs}}
+{{Otheruses|cooked rainbow fish|the raw version|raw rainbow fish}}
+{{Infobox Item
+|name = Rainbow fish
+|image = [[File:Rainbow fish.png]]
+|release = [[21 November]] [[2006]]
+|update = HUNTER SKILL!
+|members = Yes
+|quest = No
+|tradeable = Yes
+|equipable = No
+|stackable = No
+|noteable = Yes
+|edible = Yes
+|options = Eat, Drop
+|examine = Well, this would certainly add some colour to a meal.
+|value = 120
+|weight = 0.400
+|exchange = Yes
+|id = 10136
+}}
+[[File:Rainbow fish detail.png|left|180px]]
+'''Rainbow fish''' is a type of [[fish]] that restores 11 [[Hitpoints]] when eaten. It can be obtained by cooking [[raw rainbow fish]] on a [[fire]] or [[cooking range]], requiring level 35 [[Cooking]] and granting 110 [[experience]] when successful. When cooking there is a chance to fail, resulting in a [[burnt rainbow fish]]. The [[burn rate]] decreases as the player's Cooking level increases, and it will stop burning entirely at Cooking level 63.
+
+==Creation==
+{{Recipe
+|skill1 = Cooking
+|skill1lvl = 35
+|skill1boostable = Yes
+|skill1exp = 110
+|members = Yes
+|ticks = 1
+|ticksnote = Auto-cooking is 1, then 3, then 4 ticks
+|facilities = Cooking range
+|mat1 = Raw rainbow fish
+|output1 = Rainbow fish
+}}
+
+===Cooking chance===
+{{Skilling success chart|label=Rainbow fish cooking chance
+|label1=Fire or Range|low1=56|high1=370|req1=35|color1=gray|image1=Rainbow fish.png
+|label2=Hosidius +5%|low2=68|high2=382|req2=35|color2=red|image2=Rainbow fish.png
+|label3=Hosidius +10%|low3=81|high3=395|req3=79|color3=blue|image3=Rainbow fish.png
+}}
+
+==Item sources==
+{{Drop sources|Rainbow fish}}
+
+==Trivia==
+* Despite being called rainbow fish, they only have four colours (yellow, turquoise, dark blue, and grey).
+
+{{Fish}}
+[[Category:Food]]

@@ -1,0 +1,84 @@
+{{Infobox Scenery
+|version1 = Shipwreck
+|version2 = Sunken
+|name = Small shipwreck
+|image1 = [[File:Small shipwreck.png|250x250px]]
+|image2 = [[File:Small shipwreck (sunken).png|250x250px]]
+|release = [[19 November]] [[2025]]
+|update = Sailing is OUT TODAY!
+|members = Yes
+|location = Varies
+|options1 = Inspect
+|options2 = None
+|icon = [[File:Salvaging spot icon.png]]
+|examine1 = A simple boat abandoned at sea.
+|examine2 = A simple boat abandoned at sea, sinking beneath the waves.
+|map = No
+|id1 = 60464
+|id2 = 60465
+|leagueRegion = No
+}}
+'''Small shipwrecks''' are a type of [[Shipwreck salvaging|salvageable shipwreck]] found at sea, requiring level 15 [[Sailing]] to salvage from with a [[salvaging hook]]. Small shipwrecks will yield [[small salvage]], granting 10 Sailing experience; these can then be sorted at a [[salvaging station]] (or the [[Salvaging station (facility)|boat facility]]), granting loot and an additional 5.5 Sailing experience.
+
+When it is salvaged by a player ship, it will remain salvageable for 2 minutes and 30 seconds, after which it reverts into a [[sunken shipwreck#Small|sunken shipwreck]]. After sinking, another sunken shipwreck in the area will revert back to a small shipwreck and become salvageable again. 
+
+==Locations==
+{{ObjectTableHead}}
+{{ObjectLocLine
+|name = Small shipwreck
+|location = [[Kharidian Sea]]
+|members = Yes
+|3095,2928|3096,2934|3085,2955|3090,2959|3120,2989|3125,2984|3126,2957|3132,2951
+|mtype = pin
+|leagueRegion = N/A
+}}
+{{ObjectLocLine
+|name = Small shipwreck
+|location = [[Shipwreck Cove]]
+|members = Yes
+|1574,3326|1592,3303|1599,3299|1599,3313|1568,3330|1590,3339|1596,3334|1604,3318
+|mtype = pin
+|leagueRegion = N/A
+}}
+{{ObjectTableBottom}}
+
+==Sailing info==
+{{Sailing info
+|level = 15
+|xp = 10
+|tool = [[Salvaging hook]]
+}}
+{{map|1597:3308|mtype=pin|zoom=3|align=right|icon=magentaPin}}
+[[File:Small shipwreck salvage triple.png|thumb|Triple salvage spot for small shipwrecks]]
+The chance to successfully salvage is affected by the salvaging hook used and Sailing level: better salvaging hooks and a higher Sailing level increases the likelihood of successfully receiving salvage. At Level 15 Sailing, with [[Bronze salvaging hook]], you get approximately 1600 xp/hr salvaging small shipwrecks depending on attentiveness.
+
+At [[Shipwreck cove]], and using a [[Sloop]], with just the correct positioning (shown to the right) one can have two crewmates on the salvaging hooks and reach all three shipwrecks without needing to move. If wanting to reach them with yourself on one of the hooks as well, you will need to move between the tile shown and two tiles north of it. To get into position, line up the centre of your [[helm]] with the tile as shown in the image, and the port side of your boat with the glowing spyglass charting location, your salvaging hook should be slightly south of it.
+
+{{DropLogProject|jagex=yes|success=yes}}
+
+{{Skilling success chart|label=Salvaging chance|showbefore=no
+|low1=50|high1=100|req1=15|label1=Bronze|image1=Bronze salvaging hook icon.png|color1=saddlebrown
+|low2=52|high2=105|req2=21|label2=Iron|image2=Iron salvaging hook icon.png|color2=dimgray
+|low3=55|high3=110|req3=27|label3=Steel|image3=Steel salvaging hook icon.png|color3=lightgray
+|low4=57|high4=115|req4=44|label4=Mithril|image4=Mithril salvaging hook icon.png|color4=slateblue
+|low5=60|high5=120|req5=59|label5=Adamant|image5=Adamant salvaging hook icon.png|color5=seagreen
+|low6=62|high6=125|req6=74|label6=Rune|image6=Rune salvaging hook icon.png|color6=steelblue
+|low7=67|high7=135|req7=86|label7=Dragon|image7=Dragon salvaging hook icon.png|color7=firebrick
+}}
+== Money making ==
+{{Mmgsection|Salvaging small shipwrecks}}
+
+===Drops===
+{{DropsTableHead}}
+{{DropsLineSkill|name=Small salvage|quantity=1|rarity=Always|skill=sailing|gemw=no}}
+{{DropsLineReward|name=Soup|quantity=1|rarity=1/800,000|raritynotes={{refn|Only rolled for the player, not crewmates.}}|gemw=no}}
+{{DropsTableBottom}}
+{{Reflist}}
+
+==Gallery==
+<gallery widths=300 heights=200>
+Small shipwreck in game.png|A small shipwreck as seen in-game.
+Small shipwreck (sunken) in game.png|A small sunken shipwreck.
+</gallery>
+
+{{Shipwreck salvaging}}

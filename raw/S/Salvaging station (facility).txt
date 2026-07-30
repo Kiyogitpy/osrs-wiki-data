@@ -1,0 +1,56 @@
+{{otheruses|the facility for [[boat]]s|permanent objects found on docks|Salvaging station}}
+{{Infobox Ship Part
+|name = Salvaging station
+|image = [[File:Salvaging station (facility).png|250px]]
+|icon = [[File:Salvaging station icon.png]]
+|release = [[19 November]] [[2025]]
+|update = Sailing is OUT TODAY!
+|members = Yes
+|hotspot = [[Facility hotspot|Facility]]
+|options = Sort-salvage
+|examine = A place to sort through salvage found at sea.
+|id = 59699,59700,59701
+|itemid = 32224
+}}
+The '''salvaging station''' is a [[boat facility]] which enables the player to sort through [[salvage]] obtained from [[shipwreck salvaging]] whilst at sea. It can be built at specific [[facility hotspot]]s on [[skiff]]s and [[sloop]]s after reading the [[salvaging station schematic]], requiring level 42 [[Sailing]] and 34 [[Construction]], granting 372 Construction experience.
+
+==Creation==
+{{Recipe
+|skill1 = Sailing
+|skill1lvl = 42
+|skill1boostable = No
+|skill1exp = 0
+|skill2 = Construction
+|skill2lvl = 34
+|skill2boostable = Yes
+|skill2exp = 372
+|notes = Have read {{plink|Salvaging station schematic}}
+|members = Yes
+|ticks = 5
+|tools = Saw, Hammer
+|mat1 = Teak plank
+|mat1quantity = 4
+|mat2 = Steel nails
+|mat2quantity = 16
+|output1 = Salvaging station (facility)
+|output1txt = Salvaging station
+|output1pic = Salvaging station icon
+}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 19 November 2025
+|update = Sailing is OUT TODAY!
+|change = The content was released.
+}}
+{{Subject changes
+|prerelease = yes
+|date = 5 November 2025
+|update = Sailing Technical Pre-Release
+|change = The content was added to the game but unobtainable.
+}}
+{{Subject changes footer}}
+
+{{Shipbuilding}}
+{{Shipwreck salvaging}}

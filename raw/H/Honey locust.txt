@@ -1,0 +1,95 @@
+{{Infobox Item
+|name = Honey locust
+|image = [[File:Honey locust.png]]
+|release = [[24 August]] [[2022]]
+|update = Tombs of Amascut
+|members = Yes
+|quest = No
+|tradeable = No
+|equipable = No
+|stackable = Yes
+|noteable = No
+|options = Eat, Drop
+|examine = Just close your eyes and pretend it's beef jerky.
+|value = 30
+|alchable = No
+|weight = 0.000
+|id = 27351
+}}
+[[File:Honey locust detail.png|left|140px]]
+'''Honey locust''' is a stackable food given to players who have failed a challenge or boss room in the [[Tombs of Amascut]]. The player can consume it to heal 20 [[Hitpoints]], with [[Hitpoints#Temporary boosts|overhealing]]. It will also restore [[prayer points]] equal to a dose of [[prayer potion]] (7 + 25% of the player's current Prayer level, rounded down), and restore depleted combat stats equal to a dose of [[super restore]] (8 + 25% of the player's base level rounded down).
+
+Honey locusts are a catch-up mechanic to ensure that enough supplies are available for subsequent attempts, unless the "On a Diet" invocation is enabled. The quantity given seems to vary according to the room failed; failing the final encounter typically provides more food than the previous paths. 
+
+In Expert Mode, if the player has a number of locusts greater than the amount given upon dying (e.g. more than 2 locusts at 300 Raid Level), upon consuming a honey locust their stack size will be reset to 1 with the message {{mes|Some of your honey locusts fly away under the immense pressure of the tomb.}}
+
+==Effects==
+Honey locusts always heal 20 [[Hitpoints]] and can overheal, much like [[anglerfish]] and [[Saradomin brew]]s do.
+
+Prayer restoration is calculated with: <math>\lfloor PrayerLevel \times \frac{1}{4} \rfloor + 7</math>
+{| class="wikitable" style="text-align:center"
+!{{SCP|Prayer}} Level!!Boost!!{{SCP|Prayer}} Level!!Boost!!{{SCP|Prayer}} Level!!Boost
+|-
+|'''1-3'''||+7||'''36-39'''||+16||'''72-75'''||+25
+|-
+|'''4-7'''||+8||'''40-43'''||+17||'''76-79'''||+26
+|-
+|'''8-11'''||+9||'''44-47'''||+18||'''80-83'''||+27
+|-
+|'''12-15'''||+10||'''48-51'''||+19||'''84-87'''||+28
+|-
+|'''16-19'''||+11||'''52-55'''||+20||'''88-91'''||+29
+|-
+|'''20-23'''||+12||'''56-59'''||+21||'''92-95'''||+30
+|-
+|'''24-27'''||+13||'''60-63'''||+22||'''96-99'''||+31
+|-
+|'''28-31'''||+14||'''64-67'''||+23
+|-
+|'''32-35'''||+15||'''68-71'''||+24
+|}
+
+Combat stat restoration is calculated with: <math display="inline">\lfloor SkillLevel \times \frac{1}{4} \rfloor + 8</math>
+{| class="wikitable" style="text-align:center;"
+!{{SCP}} Level
+!Boost
+!{{SCP}} Level
+!Boost
+!{{SCP}} Level
+!Boost
+|-
+|'''1-3'''||+8||'''36-39'''||+17||'''72-75'''||+26
+|-
+|'''4-7'''||+9||'''40-43'''||+18||'''76-79'''||+27
+|-
+|'''8-11'''||+10||'''44-47'''||+19||'''80-83'''||+28
+|-
+|'''12-15'''||+11||'''48-51'''||+20||'''84-87'''||+29
+|-
+|'''16-19'''||+12||'''52-55'''||+21||'''88-91'''||+30
+|-
+|'''20-23'''||+13||'''56-59'''||+22||'''92-95'''||+31
+|-
+|'''24-27'''||+14||'''60-63'''||+23||'''96-99'''||+32
+|-
+|'''28-31'''||+15||'''64-67'''||+24
+|-
+|'''32-35'''||+16||'''68-71'''||+25
+|}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 8 September 2022
+|update = Tombs of Amascut: Ornament Kits & More!
+|change = The word "its" in the item's examine text is now corrected to "it's".
+}}
+{{Subject changes footer}}
+
+==Trivia==
+* The honey locust may be a reference to Matthew 3:4 in the Bible, with the King James Version quoting "And the same John [the Baptist] had his raiment of camel's hair, and a leathern girdle about his loins; and his meat was locusts and wild honey."
+* It may also be a reference to the character Strong Belwas in {{Wp|A Song of Ice and Fire}} eating honey locusts, saving Daenerys Targaryen from a death by poison.
+
+{{Tombs of Amascut}}
+[[Category:Temporary skill boost]]
+[[Category:Hitpoints boosting items]]

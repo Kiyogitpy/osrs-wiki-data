@@ -1,0 +1,51 @@
+{{Infobox Item
+|name = Oak hull parts
+|image = [[File:Oak hull parts.png]]
+|release = [[19 November]] [[2025]]
+|update = Sailing is OUT TODAY!
+|members = Yes
+|quest = No
+|tradeable = Yes
+|equipable = No
+|stackable = No
+|noteable = Yes
+|options = Drop
+|examine = Parts for creating an oak hull for a boat.
+|value = 625
+|weight = 4.000
+|exchange = Yes
+|id = 32044
+}}
+[[File:Oak hull parts detail.png|140px|left]]
+'''Oak hull parts''' are an item used to build an [[oak hull]] on a [[skiff]]. They are created at level 8 [[Construction]] by using 5 [[oak plank]]s at a [[shipwrights' workbench]], granting 150 experience.
+
+For [[sloop]]s, players must instead use [[large oak hull parts]], which require 5 regular hull parts each for a total of 400 oak planks.
+
+==Creation==
+{{Recipe
+|skill1 = Construction
+|skill1lvl = 8
+|skill1boostable = Yes
+|skill1exp = 150
+|members = Yes
+|ticks = 4
+|tools = Saw, Hammer
+|facilities = Shipwrights' Workbench
+|mat1 = Oak plank
+|mat1quantity = 5
+|output1 = Oak hull parts
+}}
+
+==Products==
+{{Uses material list|Oak hull parts}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|change = Halved the amount of Construction experience gained from shipwrights' workbenches.
+|date = 19 November 2025
+|update = Sailing - Known Issues & Fixes
+|type = Hotfix
+}}
+{{Subject changes footer}}
+{{Shipbuilding}}

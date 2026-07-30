@@ -1,0 +1,85 @@
+{{#ifeq:{{PAGENAME}}|Temporary skill boost|===Hitpoints===|}}
+{| class="wikitable align-center-1"
+! colspan="2" |Boost
+!Level<br/>increase
+!Visibility
+!Other info
+|-
+|{{plinkt|Hitpoints cape}}
+|1
+|Visible
+|When the Hitpoints cape is equipped, the player's natural Hitpoints regeneration rate is doubled to 2 Hitpoints per minute instead of the natural rate of 1 Hitpoint per minute.
+|-
+|{{plinkp|Bloody bracer}}
+|[[Bloody bracer]]
+|2
+|Visible
+|{{SCP|Prayer|link=yes}} - (CurrentLevel * 0.04) - 2
+|-
+|{{plinkp|Guthix rest}}
+|[[Guthix rest]]
+|5
+|Visible
+|Also restores 5% of [[run energy]] and reduces [[venom]] to [[poison]] or reduces poison damage by 1.
+|-
+|{{plinkp|Statuette (Spirits of the Elid)}}
+|[[Elidinis Statuette]]
+|7
+|Visible
+|Requires completion of [[Spirits of the Elid]].<br/>Any lost [[Hitpoints]] are restored prior to the boost.<br/>Fully restores prayer points and [[special attack]].
+|-
+|{{plinkt|Haddock}}
+|2-10
+|Visible
+|{{SCP|Hitpoints|link=yes}} 18<br/>Can boost Hitpoints above the base level by floor(min(StaticLevel * 0.2, 10))<br/>Does not overheal if the player is in combat in a PvP area.
+|-
+|{{plinkt|Amulet of the damned}}
+|10
+|Visible
+|When wearing the amulet with the [[Guthan the Infested's equipment|Guthan's set]], the player is able to heal for up to 10 points above their maximum health.
+|-
+|{{plinkt|Armadyl brew}}
+|2-11
+|Visible
+|{{SCP|Ranged|link=yes}} 4 + floor(CurrentLevel * 0.1)<br/>{{SCP|Hitpoints|link=yes}} 2 + floor(StaticLevel * 0.1)<br/>{{SCP|Attack|link=yes}} - floor(CurrentLevel * 0.1) - 2<br/>{{SCP|Strength|link=yes}} - floor(CurrentLevel * 0.1) - 2<br/>{{SCP|Defence|link=yes}} - floor(CurrentLevel * 0.1) - 2<br/>{{SCP|Magic|link=yes}} - floor(CurrentLevel * 0.1) - 2<br/>[[Hitpoints]] can rise above base level with this boost.
+|-
+|{{chatlp|Abidor Crank}}
+|[[Abidor Crank]]
+|15
+|Visible
+|Only found in the [[Temple Trekking]] minigame.
+|-
+|{{plinkt|Saradomin brew}}
+|3-16
+|Visible
+|{{SCP|Defence|link=yes}} 2 + floor(StaticLevel * 0.2)<br/>{{SCP|Hitpoints|link=yes}} 2 + floor(StaticLevel * 0.15)<br/>{{SCP|Attack|link=yes}} - floor(CurrentLevel * 0.1) - 2<br/>{{SCP|Strength|link=yes}} - floor(CurrentLevel * 0.1) - 2<br/>{{SCP|Magic|link=yes}} - floor(CurrentLevel * 0.1) - 2<br/>{{SCP|Ranged|link=yes}} - floor(CurrentLevel * 0.1) - 2<br/>[[Hitpoints]] can rise above base level with this boost.
+|-
+|{{plinkp|Nectar (4)}}
+|[[Nectar]]
+|4-17
+|Visible
+|{{SCP|Hitpoints|link=yes}} 3 + floor(StaticLevel * 0.15)<br/>{{SCP|Attack|link=yes}} - floor(CurrentLevel * 0.05) - 5<br/>{{SCP|Defence|link=yes}} - floor(CurrentLevel * 0.05) - 5<br/>{{SCP|Magic|link=yes}} - floor(CurrentLevel * 0.05) - 5<br/>{{SCP|Ranged|link=yes}} - floor(CurrentLevel * 0.05) - 5<br/>{{SCP|Strength|link=yes}} - floor(CurrentLevel * 0.05) - 5<br/>''Only usable within the [[Tombs of Amascut]]''
+|-
+|{{plinkt|Smouldering pile of flesh}}
+|?-18
+|Visible
+|[[Hitpoints]] can rise above base level with this boost. This stat boost scales at an unknown rate with level and the listed one is the boost received at level 99.
+|-
+|{{plinkt|Honey locust}}
+|20
+|Visible
+|{{SCP|Prayer|link=yes}} 7 + (StaticLevel * 0.25)<br/>''Only usable within the [[Tombs of Amascut]]''
+|-
+|{{plinkt|Anglerfish}}
+|3-22
+|Visible
+|For details see [[Anglerfish#Formula_for_healing|Anglerfish]]. Does not overheal if the player is in combat in a PvP area.
+|-
+|{{plinkp|Ambrosia (2)}}
+|[[Ambrosia]]
+|4-26
+|Visible
+|{{SCP|Hitpoints|link=yes}} 2 + floor(StaticLevel * 0.25)<br>{{SCP|Prayer|link=yes}} 5 + floor(StaticLevel * 0.2)<br/>Any lost Hitpoints or prayer points are fully restored prior to the boosts.<br/>''Only usable within the [[Tombs of Amascut]]''
+|}{{#ifeq:{{PAGENAME}}|Hitpoints||[[Category:Hitpoints]]
+[[Category:Temporary skill boost]]
+}}<!-- categorisation is done by [[Template:Infobox Skill]] -->

@@ -1,0 +1,45 @@
+{{Infobox NPC
+|name = Shipwright Seb
+|image = [[File:Shipwright Seb.png|250x250px]]
+|release = [[19 November]] [[2025]]
+|update = Sailing is OUT TODAY!
+|members = Yes
+|race = [[Human]]
+|location = [[Shipyard]]
+|shop = [[Seb's Shipyard Supplies]]
+|options = Talk-to, Trade, Repair-boat
+|examine = Knows a thing or two about boats.
+|map = {{Map|x=2082|y=2722|mtype=pin}}
+|id = 15352
+|leagueRegion = No
+}}
+[[File:Shipwright Seb chathead.png|left]]
+'''Shipwright Seb''' is a [[shipwright]] found at the [[Shipyard]], who can help the player bypass the construction level requirements for lower level ship upgrades. He also runs [[Seb's Shipyard Supplies]]. He does not appear until after partial completion of [[Pandemodium]].
+
+He can repair your boat for 50 coins per hitpoint, which costs ~25% more than buying [[repair kit]]s from his store. The repair fee can be taken directly from a players bank if a player is not carrying enough coins for the repair. 
+
+Unlike other Shipwrights, he cannot be used to buy new boats or destroy existing ones.
+
+==Stock==
+{{StoreTableHead|sellmultiplier=1300|buymultiplier=500|delta=0|bucket=n}}
+{{StoreLine|name=Bronze nails|stock=1000|restock=1}}
+{{StoreLine|name=Iron nails|stock=1000|restock=1}}
+{{StoreLine|name=Swamp paste|stock=2500|restock=1}}
+{{StoreLine|name=Repair kit|stock=500|restock=1}}
+{{StoreLine|name=Facility bottle (empty)|stock=100|restock=1|buy=28846|sell=75000}}
+{{StoreTableBottom}}
+
+==Dialogue==
+{{hastranscript|NPC}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 3 December 2025
+|update = Sailing XP Review & Further Fixes
+|change = Shipwright Seb can now repair your boat at the cost of 50 coins per hitpoint.
+}}
+{{Subject changes footer}}
+
+{{Shipbuilding}}
+{{Shipyard}}

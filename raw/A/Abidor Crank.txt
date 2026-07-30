@@ -1,0 +1,52 @@
+{{External|rs}}
+{{Infobox NPC
+|version1 = Temple Trekking
+|version2 = Morytania guardian
+|name = Abidor Crank
+|image = [[File:Abidor Crank.png|130px]]
+|release1 = [[28 March]] [[2006]]
+|release2 = [[2 October]] [[2006]]
+|update1 = Temple Trekking
+|update2 = Elemental Workshop II
+|members = Yes
+|race = [[Human]]
+|location1 = [[Temple Trekking]]
+|location2 = [[Morytania]]
+|gender = Male
+|options1 = Talk-to
+|options2 = None
+|examine = The good samaritan.
+|map = No
+|id1 = 1568
+|id2 = 8679
+|leagueRegion = Morytania
+}}
+[[File:Abidor Crank chathead.png|left]]
+'''Abidor Crank''' is a helpful man that may be encountered while [[Temple Trekking]]. If spoken to, he will raise the player's [[Hitpoints]] by 15 (up to 15 levels above base level) and boost their [[Defence]] as well. Any [[rotten food]] in the player's inventory will also be transformed into [[stew]]s.
+
+If a player enters [[Morytania]] without completing [[Priest in Peril]] (via the use of glitches), he will appear and say "Well, this is no good at all! You'll never survive in Morytania, you'll have to go back.", then proceed to teleport them out.
+
+==Defence Boost==
+Defence boost is calculated with: <math>\lfloor DefenceLevel \times \frac{1}{10} \rfloor + 3</math>
+{| class="wikitable" style="text-align:center;"
+!{{SCP|Defence}} Level!!Boost!!{{SCP|Defence}} Level!!Boost
+|-
+|'''1-9'''||+3||'''50-59'''||+8
+|-
+|'''10-19'''||+4||'''60-69'''||+9
+|-
+|'''20-29'''||+5||'''70-79'''||+10
+|-
+|'''30-39'''||+6||'''80-89'''||+11
+|-
+|'''40-49'''||+7||'''90-99'''||+12
+|}
+
+==Dialogue==
+{{hastranscript|npc}}
+
+==Trivia==
+*Abidor Crank's name is a play on Ichabod Crane, the protagonist of Washington Irving's ''The'' ''Legend of Sleepy Hollow''.
+
+{{Temple Trekking}}
+[[Category:Temporary skill boost]]

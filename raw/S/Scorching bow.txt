@@ -1,0 +1,166 @@
+{{Infobox Item
+|name = Scorching bow
+|image = [[File:Scorching bow.png]]
+|release = [[10 July]] [[2024]]
+|update = While Guthix Sleeps
+|members = Yes
+|quest = No
+|tradeable = No
+|equipable = Yes
+|stackable = No
+|noteable = No
+|options = Wield, Revert, Drop
+|examine = The ashen wood is warm to the touch.
+|value = 800000
+|weight = 1.814
+|id = 29591
+|leagueRegion = Misthalin
+}}
+[[File:Scorching bow detail.png|left|140px]]
+The '''scorching bow''' is a [[demonbane weapon]] requiring level 77 [[Ranged]] to wield. It is made by using a [[tormented synapse]] on a [[magic longbow (u)]]. This requires level 74 [[Fletching]] (boostable) and having read [[Duradel's notes]] after completion of [[While Guthix Sleeps]].
+
+The bow, able to fire arrows up to [[dragon arrows]], has a 30% accuracy and damage bonus against [[Demon (attribute)|demonic]] creatures. Similar to the [[dragon hunter crossbow]], the damage bonus is applied additively with the 15% damage boost from a [[Slayer helmet (i)]] or [[black mask (i)]], resulting in a total damage boost of 45%.
+
+The process to create the scorching bow can be reversed via the 'Revert' option, returning only the tormented synapse as a result. A [[player killer]] will receive the synapse from their opponent if it is not one of their protected items.
+
+The scorching bow cannot be used to light a fire with [[Barbarian Training#Firemaking|Barbarian Firemaking]].
+
+==Combat stats==
+{{Infobox Bonuses
+|astab = 0
+|aslash = 0
+|acrush = 0
+|amagic = 0
+|arange = +124
+|dstab = 0
+|dslash = 0
+|dcrush = 0
+|dmagic = 0
+|drange = 0
+|str = 0
+|rstr = +40
+|mdmg = 0
+|prayer = 0
+|slot = 2h
+|speed = 5
+|attackrange = 10
+|combatstyle = Bow
+|image = [[File:Scorching bow equipped male.png|190px]]
+|altimage = [[File:Scorching bow equipped female.png|190px]]
+}}
+
+{{CombatStyles|Bow|speed=5|attackrange=10}}
+
+==Special attack==
+[[File:Scorching shackles.gif|thumb|300px|A player performing the scorching bow's special attack, ''Scorching shackles''.]]
+The scorching bow has a [[special attack]], ''Scorching shackles'', which drains 25% of the player's special attack energy.
+
+''Scorching shackles'', regardless of whether it is a [[successful hit]] or not, will bind [[Demon (attribute)|demons]] for 20 ticks (12 seconds) and deal 1 [[burn]] damage in the process. It will deal an additional 1 burn damage every 4 ticks (2.4 seconds), for a total of 5 burn damage.<!--The in-game tooltip mentions it having "30% bonus accuracy" as well, though this appears to be referring to the bow's native 30% demonbane bonus since the special attack only affects demons.-->
+
+Against non-demonic creatures, attempting to use the special attack results in the message {{mes|Scorching shackles won't work against a non-demon enemy.}}
+
+==Creation==
+Below the required level, a message will appear stating ''"You attempt to string the bow, but burn yourself in the process. You'll need a Fletching level of 74 to craft a scorching bow."'' This will deal 4 damage to the player, but cannot kill them; attempting to make the bow without the Fletching level and having less than 6 hitpoints will prompt the character to state ''"I'm not sure I want to try that when I'm this injured."''
+
+The first scorching bow created on an [[account]] grants 730 Fletching experience, whilst subsequent ones grant 73 experience afterwards.
+
+===First time===
+{{Recipe
+|skill1 = Fletching
+|skill1lvl = 74
+|skill1boostable = Yes
+|skill1exp = 730
+|notes = Have read {{plink|Duradel's notes}}
+|ticks = 6
+|members = Yes
+|mat1 = Tormented synapse
+|mat2 = Magic longbow (u)
+|output1 = Scorching bow
+|output1subtxt = Scorching bow (first time)
+}}
+
+===Subsequent times===
+{{Recipe
+|skill1 = Fletching
+|skill1lvl = 74
+|skill1boostable = Yes
+|skill1exp = 73
+|notes = Have read {{plink|Duradel's notes}}
+|ticks = 6
+|members = Yes
+|mat1 = Tormented synapse
+|mat2 = Magic longbow (u)
+|output1 = Scorching bow
+|output1subtxt = Scorching bow (subsequent times)
+}}
+
+==Sound effects==
+{{SFXTableHead}}
+{{SFXLine|file=Equip ranged.wav|desc=Wielding}}
+{{SFXLine|file=Longbow attack.wav|desc=Attacking}}
+{{SFXLine|file=Scorching bow special attack draw back.wav|desc=Special attack bow string pull}}
+{{SFXLine|file=Scorching bow special attack let go.wav|desc=Special attack arrow fire}}
+{{SFXLine|file=Scorching bow special attack impact.wav|desc=Special attack arrow impact}}
+{{SFXLine|file=Scorching bow special attack entangle.wav|desc=Special attack entangle}}
+{{SFXTableBottom}}
+
+==Used in recommended equipment==
+{{Used in recommended equipment|Scorching bow}}
+
+==Transcript==
+{{Hastranscript|item}}
+
+==Gallery==
+<gallery mode="packed" heights="200" style="text-align:left">
+Tormented demon weapon concept art.png|Concept arts for the weapons created from items dropped by tormented demons, by [[Mod Grub]].
+</gallery>
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 12 March 2025
+|update = Permanent Deadman: World 345 Improvements
+|change = The Fletching experience gained for creating the first scorching bow on an account was increased from 73 to 730.<!-- 😂😂😂👌🔥🔥🔥-->
+}}
+{{Subject changes
+|date = 26 February 2025
+|update = Game Jam: POH Improvements
+|type = hotfix
+|change = The Fletching experience gained for creating scorching bows was decreased from 730 to 73.<!-- 😂😂😂👌🔥🔥🔥-->
+}}
+{{Subject changes
+|date = 26 February 2025
+|update = Game Jam: POH Improvements
+|change = The bow's creation process can now be reversed, returning only the tormented synapse back.
+}}
+{{Subject changes
+|date = 8 January 2025
+|update = Run Energy Changes
+|change = The scorching bow now works for a range of [[demonbane]]-themed [[Combat Achievements]].
+}}
+{{Subject changes
+|date = 24 July 2024
+|update = Deadman: Armageddon & While Guthix Sleeps Tweaks
+|change = The item's model has been adjusted slightly.
+}}
+{{Subject changes
+|date = 17 July 2024
+|update = Deadman: Armageddon & While Guthix Sleeps Updates
+|change = The item's [[value]] has been increased from 1 to 800,000.
+}}
+{{Subject changes
+|date = 15 July 2024
+|type = hotfix
+|change = The scorching bow now correctly applies its 30% damage bonus against [[tormented demon]]s.
+}}
+{{Subject changes
+|date = 10 July 2024
+|type = hotfix
+|change = The bow's [[Ranged Strength]] has been increased from 0 to +40.
+}}
+{{Subject changes footer}}
+
+{{Tormented Demons}}
+{{Ranged weapons}}
+{{Attribute_affinities}}
+[[Category:Weapons with Special attacks]]

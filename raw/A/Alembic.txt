@@ -1,0 +1,51 @@
+{{Infobox Scenery
+|version1 = Empty
+|version2 = Mammoth-might mix
+|version3 = Mystic mana amalgam
+|version4 = Marley's moonlight
+|version5 = Alco-augmentator
+|version6 = Aqualux amalgam
+|version7 = Azure aura mix
+|version8 = Liplack liquor
+|version9 = Anti-leech lotion
+|version10 = Megalite liquid
+|version11 = Mixalot
+|name = Alembic
+|image1 = [[File:Alembic (empty).png|250x250px]]
+|image2 = [[File:Alembic (Mammoth-might mix).png|250x250px]]
+|image3 = [[File:Alembic (Mystic mana amalgam).png|250x250px]]
+|image4 = [[File:Alembic (Marley's moonlight).png|250x250px]]
+|image5 = [[File:Alembic (Alco-augmentator).png|250x250px]]
+|image6 = [[File:Alembic (Aqualux amalgam).png|250x250px]]
+|image7 = [[File:Alembic (Azure aura mix).png|250x250px]]
+|image8 = [[File:Alembic (Liplack liquor).png|250x250px]]
+|image9 = [[File:Alembic (Anti-leech lotion).png|250x250px]]
+|image10 = [[File:Alembic (Megalite liquid).png|250x250px]]
+|image11 = [[File:Alembic (Mixalot).png|250x250px]]
+|release = [[25 September]] [[2024]]
+|update = Varlamore: The Rising Darkness is OUT NOW
+|members = Yes
+|location = [[Mastering Mixology]]
+|options = Crystalise-potion, Check
+|examine = A workstation used for crystalising mixtures.
+|map = {{Map|1391,9325|mapID=-1|mtype=pin}}
+|id1 = 54892
+|id2 = 54893
+|id3 = 54894
+|id4 = 54895
+|id5 = 54896
+|id6 = 54897
+|id7 = 54898
+|id8 = 54899
+|id9 = 54900
+|id10 = 54901
+|id11 = 54902
+}}
+The '''Alembic''' is used to crystallise potions in [[Mastering Mixology]]. It should be clicked once to begin. After the player has visually pumped 5 times, or 4 pumping sound effects have played, it should be clicked again to speed up the process, granting 14 bonus [[Herblore]] experience per potion. If the player clicks too early or too late, the bonus can still be obtained by clicking again after 7 pumps, regardless of using audio or visual cues. The pump count resets if the player leaves the alembic and starts pumping again.
+
+It is represented by the [[File:Crystalise.png|frameless]] '''flask'''-shaped icon in the potion orders interface.
+
+{{Bug|If the player finishes the potion via clicking on the machine precisely and steps away immediately, the potion can sometimes be withdrawn from the alembic as unfinished, and the next time the player uses the alembic they will not receive an opportunity to progress it faster until after a potion is completed normally. Due to the consistent timing for the alembic however, this can only occur if the player had misclicked at least once. When this occurs, the message {{mes|You collect the finished (potion).}} is displayed instead of {{mes|You finish crystallising the (potion).}} upon first collecting the potion.}}
+
+[[File:Alembic crystalising.webp|thumb|left|The alembic in action.]]
+{{Mastering Mixology}}

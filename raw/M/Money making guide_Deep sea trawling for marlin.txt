@@ -1,0 +1,65 @@
+{{Mmgtable
+|Activity = Deep sea trawling [[Marlin shoal]]s
+|Image = [[File:Deep sea trawling.png|300px]]
+|Skill = 
+* {{SCP|Sailing|78}}
+* {{SCP|Fishing|91}}{{boostable|yes}}
+* {{SCP|Construction|72}}
+* {{SCP|Crafting|62}} (Ironmen only)
+* {{SCP|Woodcutting|66}} (Ironmen only)
+|Item =
+* [[Camphor crate]]s which are not consumed
+* [[Sloop]] with Camphor or better hull and 2 [[Cotton trawling net]]s
+* [[Eternal brazier]]
+* [[Super_fishing_potion#4_dose|Super fishing potions]] (if boosting)
+|Quest =
+* {{SCP|Quest}} [[Pandemonium]]
+* {{SCP|Quest}} [[Making Friends with My Arm]] (Ironmen only)
+|Intensity = Moderate
+|Other = 
+* Jolly Jim ({{SCP|Sailing|85}}) or Cabin Boy Jenkins ({{SCP|Quest}} Dragon Slayer 1)
+* Crewmate with Helmsmanship 3 or higher
+|Experience1 = Fishing
+|Experience1num = .25 * (265.5 * 0.95 + 220.5 * 0.05)
+|Experience2 = Sailing
+|Experience2num = 62.5
+|isperkill = y
+|kph = 460
+|kph name = Fish per hour
+|Input1 = Ice cooler
+|Input1num = 1/10
+|Input1value = 1
+|Input2 = Ironwood repair kit
+|Input2num = 8
+|Input2isph = y
+|Input3 = Fine fish offcuts
+|Input3num = 65
+|Input3isph = y
+|Output1 = Angler's paint
+|Output1num = 1/(17744*3)
+|Output2 = Raw marlin
+|Output2num = 95/100
+|Output3 = Raw bluefin
+|Output3num = 5/100
+|Location = [[Weissmere]]
+|Category = Skilling
+|SkillCategory = Sailing
+|Members = Yes
+|Details = 
+[[Marlin shoal]]s are located in [[Weissmere]] and [[Brittle Isle]], with the former being more preferable to [[Deep_sea_trawling|trawl]] at, despite one stop being filled with [[armoured kraken]]s and necessitating a few repair kits per hour.
+
+The listed profit assumes {{#var:kph}} fish caught per hour, which assumes the following:
+* Players are not using the one-tick click method to increase catch rates.
+* Players are not interacting with any ocean encounters.
+* The player and a crewmate are using [[cotton trawling net]]s on a [[sloop]] with a [[camphor hull]].
+* The player has a crewmate baiting the shoal with [[fine fish offcuts]].
+* The player has a [[keg of trawler's trust]].
+* The player brings [[Fish crate (empty)|empty fish crates]].
+
+By using the one-tick click method (clicking the net every tick when in range of the shoal), players should expect their yield of marlin to increase by ~33%, depending on the player's luck with the shoal's [[skilling success rate]]. Additionally, the marlin shoal has a 10% chance to be replaced with a [[vibrant shoal]], which yields slightly higher catch rates, but lasts for only two stops and also yields raw bluefin. As such, players should expect their overall haul in an hour to comprise of 5-10% bluefin.
+
+[[Fish crate (empty)|Empty fish crates]] in the cargo hold will automatically be packed with fish that are deposited in the cargo hold. Each crate requires one space in the cargo hold. One should bring 10–15 fewer fish crates than spaces in the cargo hold to account for depositing the fish and a few repair kits. When emptied in the bank [[camphor crate]]s are returned, which can be recharged with an [[ice cooler]].
+
+With a [[rosewood hull]], players are able to constantly stay in range of the marlin shoal when accompanied with wind boosts at the required times. Alongside one-tick clicking, the best setup possible, and skillful movement, players can expect to receive 700-900 raw marlin and 100-150 raw bluefin per hour.
+}}
+{{Money making}}

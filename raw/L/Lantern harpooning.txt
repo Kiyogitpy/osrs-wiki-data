@@ -1,0 +1,186 @@
+'''Lantern harpooning''' is a [[Fishing]] activity released with [[Sailing]], requiring at least 47 Sailing and 52 Fishing. Players can use any [[Fishing#Harpoon|harpoon]] ([[Barbarian_Training#Barehanded_fishing|barehanded fishing]] does not work) and any lit [[lantern]] to catch squids at specific [[fishing spot (lantern)|fishing spots]]. These spots are located at [[The Onyx Crest]], [[Laguna Aurorae]], [[Wintumber Island]] and [[Buccaneers' Haven]], which require certain Sailing levels to access. An equipable harpoon and lantern may be used to save inventory space.
+
+Players with 52 Fishing can catch [[raw swordtip squid|swordtip squid]], while players with 69 Fishing can catch [[raw jumbo squid|jumbo squid]] as well.
+
+Squids can be cooked into [[food]], crushed into [[squid paste]], or cut into [[fish offcuts]]. Cutting squid may also rarely produce a [[squid beak]]. Squid paste can be used to make [[haemostatic dressing]]s, fish offcuts can be used as bait while [[deep sea trawling]], and squid beaks can be used to make [[blowpipe]]s.
+
+==Strategy==
+[[File:Lantern harpooning 4-tick.mp4|loop|300px|thumb|right|Four-tick lantern harpooning.]]
+[[File:Lantern harpooning 3-tick.mp4|loop|300px|thumb|right|Three-tick lantern harpooning.]]
+
+If going for squid paste, players can bring a [[fish barrel]], a [[pestle and mortar]], and an empty [[reagent pouch]] for longer trips. Fishing at [[the Onyx Crest]] or [[Buccaneers' Haven]] is suggested, as a [[bank]] can be built at these locations.
+
+If going for the squid beak, players can bring a [[knife]] or [[fletching knife]] to cut the squid into stackable [[fish offcuts]] to avoid needing to bank.
+
+When lantern harpooning at level 86 Fishing on The Onyx Crest with the [[Angler's outfit]], [[Crystal harpoon]], [[Lightbearer]], [[Fish barrel]], and when banking all fish, players can expect ~30k Fishing xp/hr and to catch ~400 fish/hr. At 78 Fishing on The Onyx Crest (afk banking), same setup as before, players can expect ~20k Fishing xp/hr and ~305 squid/hr. In-game testing resulted in 39% Raw Jumbo Squids, and 61% Raw Swordtips.
+
+[[Tick manipulation]] methods are possible to speed up lantern harpooning from a six-tick action (with a regular harpoon) to two, three, or four ticks: 
+*4 ticks: auto-retaliate a [[praying mantis]] with a shortbow equipped, set to rapid with no ammo. Click the fishing spot immediately after the hitsplat appears. This requires one click every 2.4 seconds and no mouse movement.
+*3 ticks: use a knife on a teak log or create herb tar; see [[Tick manipulation#3-tick Fishing|3-tick fishing]]. This requires one click every 0.6 seconds, frequent mouse movement, and high focus. Repeat the following cycle to roll for fish every three ticks:
+::Tick 1. Use knife on log
+::Tick 2. Idle
+::Tick 3. Click fishing spot
+*2 ticks: there are no fishing spots in [[multicombat]] areas, but players can use an [[alt]] to attack them with darts on a [[PvP world]]. This requires one click every 1.2 seconds and no mouse movement.
+{{Clear}}
+
+==Equipment==
+{| class="wikitable sortable"
+!colspan="2"|Harpoons
+!Level
+!Equipable
+|-
+|{{Plinkt|Harpoon}}
+|{{SCP|Fishing|35}}
+|No
+|-
+|{{Plinkt|Barb-tail harpoon}}
+|{{SCP|Hunter|33}}
+|Yes
+|-
+|{{Plinkt|Dragon harpoon}}
+|{{SCP|Fishing|61}}
+|Yes ({{SCP|Attack|60}})
+|-
+|{{Plinkt|Infernal harpoon}}
+|{{SCP|Fishing|75}} {{SCP|Cooking|85}}
+|Yes ({{SCP|Attack|60}})
+|-
+|{{Plinkt|Crystal harpoon}}
+|{{SCP|Fishing|71}}
+|Yes ({{SCP|Attack|70}})
+|-
+|}
+
+{| class="wikitable sortable"
+!colspan="2"|Lanterns
+!Level
+!Equipable
+|-
+|{{Plinkt|Candle lantern|pic=Candle lantern (lit white)}}
+|{{SCP|Firemaking|4}}
+|No
+|-
+|{{Plinkt|Oil lantern|pic=Oil lantern (lit)}}
+|{{SCP|Firemaking|26}}
+|No
+|-
+|{{Plinkt|Bug lantern|pic=Lit bug lantern}}
+|{{SCP|Firemaking|33}}
+|Yes ({{SCP|Slayer|33}})
+|-
+|{{Plinkt|Bullseye lantern|pic=Bullseye lantern (lit)}}
+|{{SCP|Firemaking|49}}
+|No
+|-
+|{{Plinkt|Sapphire lantern|pic=Sapphire lantern (lit)}}
+|{{SCP|Firemaking|49}}
+|No
+|-
+|{{Plinkt|Emerald lantern|pic=Emerald lantern (lit)}}
+|{{SCP|Firemaking|49}}
+|No
+|-
+|{{Plinkt|Abyssal lantern|pic=Abyssal lantern (normal logs)}}
+|{{SCP|Runecraft|10}}
+|Yes
+|-
+|}
+
+==Squids==
+The following squids may be caught using the lantern harpooning technique.
+{| class="wikitable sortable align-center-1 align-center-2 align-center-4"
+!{{SCP|Fishing}}
+! colspan="2" |Squid
+!Exp.
+|-
+|52 ||{{plinkt|Raw swordtip squid}}||55
+|-
+|69 ||{{plinkt|Raw jumbo squid}}||75
+|}
+
+==Locations==
+{{ObjectTableHead}}
+{{ObjectLocLine
+|name = Fishing spot (lantern)
+|location = [[The Onyx Crest]] - {{SCP|Sailing|47}}
+|members = Yes
+|mapID = 0
+|plane = 0
+|x:3002,y:2271|x:3003,y:2274|x:3003,y:2275|x:3004,y:2279|x:3004,y:2280
+|mtype = pin
+|leagueRegion = N/A
+}}
+{{ObjectLocLine
+|name = Fishing spot (lantern)
+|location = [[Laguna Aurorae]] - {{SCP|Sailing|58}}
+|members = Yes
+|mapID = 0
+|plane = 0
+|x:1176,y:2717|x:1179,y:2717|x:1183,y:2719|x:1184,y:2723|x:1173,y:2724|x:1178,y:2717
+|mtype = pin
+|leagueRegion = N/A
+}}
+{{ObjectLocLine
+|name = Fishing spot (lantern)
+|location = [[Wintumber Island]] - {{SCP|Sailing|63}}
+|members = Yes
+|mapID = 0
+|plane = 0
+|x:2074,y:2601|x:2074,y:2604|x:2076,y:2608|x:2074,y:2602|x:2071,y:2596
+|mtype = pin
+|leagueRegion = N/A
+}}
+{{ObjectLocLine
+|name = Fishing spot (lantern)
+|location = [[Buccaneers' Haven]] - {{SCP|Sailing|76}}
+|members = Yes
+|mapID = 0
+|plane = 0
+|x:2075,y:3675|x:2078,y:3672
+|mtype = pin
+|leagueRegion = N/A
+}}
+{{ObjectTableBottom}}
+
+==Rewards==
+{|class=wikitable
+!Squid
+!Process
+!Product(s)
+!Use
+|-
+|rowspan=4|{{plink|Raw swordtip squid}}
+|Cook (requires 56 {{SCP|Cooking}})
+|{{plink|Swordtip squid}}
+|Heals 15 [[Hitpoints]]
+|-
+|Crush with {{plink|Pestle and mortar}}
+|{{plink|Squid paste}}
+|Make {{plink|haemostatic dressing|pic=Haemostatic dressing (4)}}s  (requires 56 {{SCP|Herblore}})
+|-
+|rowspan=2|Cut with {{plink|Knife}}
+|{{plink|Fish offcuts}}
+|Bait some [[trawling shoal|shoal]]s while [[deep sea trawling]] or [[Crab trapping|trap]] [[Red crab (Hunter)|Red]] or [[Blue crab (Hunter)|Blue crabs]]
+|-
+|{{plink|Squid beak}} (1/1,024)
+|Make {{plink|blowpipe|pic=Camphor blowpipe}}s (requires 58+ {{SCP|Fletching}})
+|-
+|rowspan=4|{{plink|Raw jumbo squid}}
+|Cook (requires 71 {{SCP|Cooking}})
+|{{plink|Jumbo squid}}
+|Heals 17 [[Hitpoints]]
+|-
+|Crush with {{plink|Pestle and mortar}}
+|{{plink|Squid paste}}
+|Make {{plink|haemostatic dressing|pic=Haemostatic dressing (4)}}s (requires 56 {{SCP|Herblore}})
+|-
+|rowspan=2|Cut with {{plink|Knife}}
+|{{plink|Fine fish offcuts}}
+|Bait all [[trawling shoal|shoal]]s while [[deep sea trawling]] or [[Crab trapping|trap]] [[Rainbow crab (Hunter)|Rainbow crabs]]
+|-
+|{{plink|Squid beak}} (1/512)
+|Make {{plink|blowpipe|pic=Camphor blowpipe}}s (requires 58+ {{SCP|Fletching}})
+|-
+|}
+
+{{Sailing}}

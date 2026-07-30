@@ -1,0 +1,121 @@
+{{Mmgtable
+
+<!-- What produces the best profit per unit? For dynamic updating. -->
+{{#vardefine:sapphire_profit|{{#expr:{{GEP|Sapphire_amulet}}-({{GEP|Sapphire_amulet_(u)}}+{{GEP|Ball_of_wool}})}}}}
+{{#vardefine:emerald_profit|{{#expr:{{GEP|Emerald_amulet}}-({{GEP|Emerald_amulet_(u)}}+{{GEP|Ball_of_wool}})}}}}
+{{#vardefine:ruby_profit|{{#expr:{{GEP|Ruby_amulet}}-({{GEP|Ruby_amulet_(u)}}+{{GEP|Ball_of_wool}})}}}}
+{{#vardefine:diamond_profit|{{#expr:{{GEP|Diamond_amulet}}-({{GEP|Diamond_amulet_(u)}}+{{GEP|Ball_of_wool}})}}}}
+
+<!-- Enumerators for best choice, used throughout in switch statements.-->
+{{#vardefine:enum_sapphire|1}}
+{{#vardefine:enum_emerald|2}}
+{{#vardefine:enum_ruby|3}}
+{{#vardefine:enum_diamond|4}}
+
+<!-- Set enum_best to the enum of highest profit.  This makes future switch statements real clean.-->
+{{#vardefine:enum_best|{{#switch:{{max|{{#var:sapphire_profit}}|{{#var:emerald_profit}}|{{#var:ruby_profit}}|{{#var:diamond_profit}}}}
+|{{#var:sapphire_profit}}={{#var:enum_sapphire}}
+|{{#var:emerald_profit}}={{#var:enum_emerald}}
+|{{#var:ruby_profit}}={{#var:enum_ruby}}
+|{{#var:diamond_profit}}={{#var:enum_diamond}}}}
+}}
+
+<!-- Setting other dynamic properties, upfront, based on optimal choice -->
+{{#vardefine:item_input|{{#switch:{{#var:enum_best}}
+|{{#var:enum_sapphire}}=Sapphire amulet (u)
+|{{#var:enum_emerald}}=Emerald amulet (u)
+|{{#var:enum_ruby}}=Ruby amulet (u)
+|{{#var:enum_diamond}}=Diamond amulet (u)}}
+}}
+
+{{#vardefine:item_output|{{#switch:{{#var:enum_best}}
+|{{#var:enum_sapphire}}=Sapphire amulet
+|{{#var:enum_emerald}}=Emerald amulet
+|{{#var:enum_ruby}}=Ruby amulet
+|{{#var:enum_diamond}}=Diamond amulet}}
+}}
+
+{{#vardefine:image_input|[[File:{{#var:item_input}}.png]]}}
+{{#vardefine:image_output|[[File:{{#var:item_output}}.png]]}}
+
+{{#vardefine:suggested_bankroll|{{GEP|{{#var:item_input}}|1000}}}}
+
+|Activity = Stringing amulets
+|Image = [[File:Ball_of_wool.png]] + {{#var:image_input}} = {{#var:image_output}}
+|Skill = {{SCP|Crafting|1}}
+|Item = {{Coins|{{#var:suggested_bankroll}}}} (recommended)
+|Quest = None
+|Intensity = Low
+|Other = None
+|Experience1 = Crafting
+|Experience1num = 4
+|isperkill = y
+|kph = 2520
+|kph name = Amulets strung per hour
+|Input1 = Ball of wool
+|Input1num = 1
+|Input2 = {{#var:item_input}}
+|Input2num = 1
+|Output1 = {{#var:item_output}}
+|Output1num = 1
+|Location = [[Grand exchange]]
+|Category = Skilling
+|SkillCategory = Crafting
+|Members = No
+|Details =[[Ball of wool|Balls of wool]] can be used to string various amulets, granting 4 [[Crafting]] XP per wool, regardless of what is strung with it. This can be done at level {{SCP|Crafting|1}} for all tiers of amulets.  Most unstrung jewellery is more valuable on the [[Grand Exchange]] after being strung, though before purchasing materials please consult the table below.
+
+Withdraw 14 Balls of wool and 14 of your chosen amulet from the bank and use one on the other. A menu will open, and click or press space to '''Make All'''.  When all 14 amulets are strung, bank them and repeat.  
+
+Stringing an unstrung amulet is an action that takes  [[RuneScape_clock#Crafting|two ticks]] (1.2 seconds).  A full inventory of 14 can be made in 16.8 seconds.  Assuming 3.2 seconds per inventory for banking, this allows for 3 full inventories of amulets to be completed per minute, or 2520 completed amulets per hour.
+
+It is worth noting that balls of wool are significantly more expensive on the Grand Exchange ({{Coins|{{GEP|Ball_of_wool}}}}) than elsewhere, and can be bought in reasonable quantities from multiple NPC [[Ball_of_wool#Shop_locations|shops]] (members-only).  
+
+Currently, it is optimal to make {{plink|{{#var:item_output}}}}, for a per-item profit of {{Coins|{{GEP|{{#var:item_output}}}}-{{GEP|{{#var:item_input}}}}-{{GEP|Ball_of_wool}}}}.<small>{{Purge}}</small>
+
+}}
+<hr/>
+===Amulet Price Guide===
+
+'''Note:''' All prices are calculated using current [[Grand Exchange]] market prices, meaning the actual profit per hour may vary greatly from what is stated here. If you notice a discrepancy between profits listed here and profits listed on guide pages, it is possibly a caching issue. You can force this page to update by clicking {{Purge|here|tag=span|noinplace=true}}.
+
+Also, be aware that profits listed above do not include [[Grand_Exchange#Convenience_fee_and_item_sink|tax]].  Because this method involves buying and selling a large quantity of items, taxes will reduce profits.
+
+{| class="wikitable sortable"
+|+ Stringing Amulets Profitability
+|-
+! {{Members|Yes}}
+! Inputs
+! Output
+! Input Cost 
+! Output Cost
+! Profit Per Item
+! ROI %
+! Taxed Profit Per Item
+! Taxed Profit Per Hour
+|-
+| {{Members|No}} || {{plink|Unstrung symbol}}<br/>{{plink|Ball of wool}} || {{plink|Unblessed symbol}} || {{Coins|{{GEP|Unstrung_symbol}}+{{GEP|Ball_of_wool}}}} || {{Coins|{{GEP|Unblessed_symbol}}}} || {{Coins|{{GEP|Unblessed_symbol}}-({{GEP|Unstrung_symbol}}+{{GEP|Ball_of_wool}})}} || {{NoCoins|100*{{GEP|Unblessed_symbol}}/({{GEP|Unstrung_symbol}}+{{GEP|Ball_of_wool}})-100}}% || {{Coins|{{GEP|Unblessed_symbol|.98}}-({{GEP|Unstrung_symbol}}+{{GEP|Ball_of_wool}})}} || {{Coins|2520*({{GEP|Unblessed_symbol|.98}}-({{GEP|Unstrung_symbol}}+{{GEP|Ball_of_wool}}))}}
+|-
+| {{Members|Yes}} || {{plink|Unstrung emblem}}<br/>{{plink|Ball of wool}} || {{plink|Unpowered symbol}} || {{Coins|{{GEP|Unstrung_emblem}}+{{GEP|Ball_of_wool}}}} || {{Coins|{{GEP|Unpowered_symbol}}}} || {{Coins|{{GEP|Unpowered_symbol}}-({{GEP|Unstrung_emblem}}+{{GEP|Ball_of_wool}})}} || {{NoCoins|100*{{GEP|Unpowered_symbol}}/({{GEP|Unstrung_emblem}}+{{GEP|Ball_of_wool}})-100}}% || {{Coins|{{GEP|Unpowered_symbol|.98}}-({{GEP|Unstrung_emblem}}+{{GEP|Ball_of_wool}})}} || {{Coins|2520*({{GEP|Unpowered_symbol|.98}}-({{GEP|Unstrung_emblem}}+{{GEP|Ball_of_wool}}))}}
+|-
+| {{Members|No}} || {{plink|Gold amulet (u)}}<br/>{{plink|Ball of wool}} || {{plink|Gold amulet}} || {{Coins|{{GEP|Gold_amulet_(u)}}+{{GEP|Ball_of_wool}}}} || {{Coins|{{GEP|Gold_amulet}}}} || {{Coins|{{GEP|Gold_amulet}}-({{GEP|Gold_amulet_(u)}}+{{GEP|Ball_of_wool}})}} || {{NoCoins|100*{{GEP|Gold_amulet}}/({{GEP|Gold_amulet_(u)}}+{{GEP|Ball_of_wool}})-100}}% || {{Coins|{{GEP|Gold_amulet|.98}}-({{GEP|Gold_amulet_(u)}}+{{GEP|Ball_of_wool}})}} || {{Coins|2520*({{GEP|Gold_amulet|.98}}-({{GEP|Gold_amulet_(u)}}+{{GEP|Ball_of_wool}}))}}
+|-
+| {{Members|No}} || {{plink|Sapphire amulet (u)}}<br/>{{plink|Ball of wool}} || {{plink|Sapphire amulet}} || {{Coins|{{GEP|Sapphire_amulet_(u)}}+{{GEP|Ball_of_wool}}}} || {{Coins|{{GEP|Sapphire_amulet}}}} || {{Coins|{{GEP|Sapphire_amulet}}-({{GEP|Sapphire_amulet_(u)}}+{{GEP|Ball_of_wool}})}} || {{NoCoins|100*{{GEP|Sapphire_amulet}}/({{GEP|Sapphire_amulet_(u)}}+{{GEP|Ball_of_wool}})-100}}% || {{Coins|{{GEP|Sapphire_amulet|.98}}-({{GEP|Sapphire_amulet_(u)}}+{{GEP|Ball_of_wool}})}} || {{Coins|2520*({{GEP|Sapphire_amulet|.98}}-({{GEP|Sapphire_amulet_(u)}}+{{GEP|Ball_of_wool}}))}} 
+|-
+| {{Members|No}} || {{plink|Emerald amulet (u)}}<br/>{{plink|Ball of wool}} || {{plink|Emerald amulet}} || {{Coins|{{GEP|Emerald_amulet_(u)}}+{{GEP|Ball_of_wool}}}} || {{Coins|{{GEP|Emerald_amulet}}}} || {{Coins|{{GEP|Emerald_amulet}}-({{GEP|Emerald_amulet_(u)}}+{{GEP|Ball_of_wool}})}} || {{NoCoins|100*{{GEP|Emerald_amulet}}/({{GEP|Emerald_amulet_(u)}}+{{GEP|Ball_of_wool}})-100}}% || {{Coins|{{GEP|Emerald_amulet|.98}}-({{GEP|Emerald_amulet_(u)}}+{{GEP|Ball_of_wool}})}} || {{Coins|2520*({{GEP|Emerald_amulet|.98}}-({{GEP|Emerald_amulet_(u)}}+{{GEP|Ball_of_wool}}))}} 
+|-
+| {{Members|No}} || {{plink|Ruby amulet (u)}}<br/>{{plink|Ball of wool}} || {{plink|Ruby amulet}} || {{Coins|{{GEP|Ruby_amulet_(u)}}+{{GEP|Ball_of_wool}}}} || {{Coins|{{GEP|Ruby_amulet}}}} || {{Coins|{{GEP|Ruby_amulet}}-({{GEP|Ruby_amulet_(u)}}+{{GEP|Ball_of_wool}})}} || {{NoCoins|100*{{GEP|Ruby_amulet}}/({{GEP|Ruby_amulet_(u)}}+{{GEP|Ball_of_wool}})-100}}% || {{Coins|{{GEP|Ruby_amulet|.98}}-({{GEP|Ruby_amulet_(u)}}+{{GEP|Ball_of_wool}})}} || {{Coins|2520*({{GEP|Ruby_amulet|.98}}-({{GEP|Ruby_amulet_(u)}}+{{GEP|Ball_of_wool}}))}} 
+|-
+| {{Members|No}} || {{plink|Diamond amulet (u)}}<br/>{{plink|Ball of wool}} || {{plink|Diamond amulet}} || {{Coins|{{GEP|Diamond_amulet_(u)}}+{{GEP|Ball_of_wool}}}} || {{Coins|{{GEP|Diamond_amulet}}}} || {{Coins|{{GEP|Diamond_amulet}}-({{GEP|Diamond_amulet_(u)}}+{{GEP|Ball_of_wool}})}} || {{NoCoins|100*{{GEP|Diamond_amulet}}/({{GEP|Diamond_amulet_(u)}}+{{GEP|Ball_of_wool}})-100}}% || {{Coins|{{GEP|Diamond_amulet|.98}}-({{GEP|Diamond_amulet_(u)}}+{{GEP|Ball_of_wool}})}} || {{Coins|2520*({{GEP|Diamond_amulet|.98}}-({{GEP|Diamond_amulet_(u)}}+{{GEP|Ball_of_wool}}))}} 
+|-
+| {{Members|Yes}} || {{plink|Dragonstone amulet (u)}}<br/>{{plink|Ball of wool}} || {{plink|Dragonstone amulet}} || {{Coins|{{GEP|Dragonstone_amulet_(u)}}+{{GEP|Ball_of_wool}}}} || {{Coins|{{GEP|Dragonstone_amulet}}}} || {{Coins|{{GEP|Dragonstone_amulet}}-({{GEP|Dragonstone_amulet_(u)}}+{{GEP|Ball_of_wool}})}} || {{NoCoins|100*{{GEP|Dragonstone_amulet}}/({{GEP|Dragonstone_amulet_(u)}}+{{GEP|Ball_of_wool}})-100}}% || {{Coins|{{GEP|Dragonstone_amulet|.98}}-({{GEP|Dragonstone_amulet_(u)}}+{{GEP|Ball_of_wool}})}} || {{Coins|2520*({{GEP|Dragonstone_amulet|.98}}-({{GEP|Dragonstone_amulet_(u)}}+{{GEP|Ball_of_wool}}))}} 
+|-
+| {{Members|Yes}} || {{plink|Opal amulet (u)}}<br/>{{plink|Ball of wool}} || {{plink|Opal amulet}} || {{Coins|{{GEP|Opal_amulet_(u)}}+{{GEP|Ball_of_wool}}}} || {{Coins|{{GEP|Opal_amulet}}}} || {{Coins|{{GEP|Opal_amulet}}-({{GEP|Opal_amulet_(u)}}+{{GEP|Ball_of_wool}})}} || {{NoCoins|100*{{GEP|Opal_amulet}}/({{GEP|Opal_amulet_(u)}}+{{GEP|Ball_of_wool}})-100}}% || {{Coins|{{GEP|Opal_amulet|.98}}-({{GEP|Opal_amulet_(u)}}+{{GEP|Ball_of_wool}})}} || {{Coins|2520*({{GEP|Opal_amulet|.98}}-({{GEP|Opal_amulet_(u)}}+{{GEP|Ball_of_wool}}))}} 
+|-
+| {{Members|Yes}} || {{plink|Jade amulet (u)}}<br/>{{plink|Ball of wool}} || {{plink|Jade amulet}} || {{Coins|{{GEP|Jade_amulet_(u)}}+{{GEP|Ball_of_wool}}}} || {{Coins|{{GEP|Jade_amulet}}}} || {{Coins|{{GEP|Jade_amulet}}-({{GEP|Jade_amulet_(u)}}+{{GEP|Ball_of_wool}})}} || {{NoCoins|100*{{GEP|Jade_amulet}}/({{GEP|Jade_amulet_(u)}}+{{GEP|Ball_of_wool}})-100}}% || {{Coins|{{GEP|Jade_amulet|.98}}-({{GEP|Jade_amulet_(u)}}+{{GEP|Ball_of_wool}})}} || {{Coins|2520*({{GEP|Jade_amulet|.98}}-({{GEP|Jade_amulet_(u)}}+{{GEP|Ball_of_wool}}))}} 
+|-
+| {{Members|Yes}} || {{plink|Topaz amulet (u)}}<br/>{{plink|Ball of wool}} || {{plink|Topaz amulet}} || {{Coins|{{GEP|Topaz_amulet_(u)}}+{{GEP|Ball_of_wool}}}} || {{Coins|{{GEP|Topaz_amulet}}}} || {{Coins|{{GEP|Topaz_amulet}}-({{GEP|Topaz_amulet_(u)}}+{{GEP|Ball_of_wool}})}} || {{NoCoins|100*{{GEP|Topaz_amulet}}/({{GEP|Topaz_amulet_(u)}}+{{GEP|Ball_of_wool}})-100}}% || {{Coins|{{GEP|Topaz_amulet|.98}}-({{GEP|Topaz_amulet_(u)}}+{{GEP|Ball_of_wool}})}} || {{Coins|2520*({{GEP|Topaz_amulet|.98}}-({{GEP|Topaz_amulet_(u)}}+{{GEP|Ball_of_wool}}))}} 
+|}
+Profit per hour in this table assumes 2520 amulets are strung per hour.
+
+{{Money making}}
+[[Category:MMG/F2P]]

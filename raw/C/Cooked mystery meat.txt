@@ -1,0 +1,58 @@
+{{Confuse|Mysterious meat}}
+{{Infobox Item
+|name = Cooked mystery meat
+|image = [[File:Cooked mystery meat.png]]
+|release = [[4 June]] [[2020]]
+|update = Darkmeyer
+|members = Yes
+|quest = No
+|tradeable = Yes
+|equipable = No
+|stackable = No
+|noteable = Yes
+|edible = Yes
+|options = Eat, Drop
+|examine = I don't want to think about what kind of meat it is.
+|value = 4
+|weight = 0.340
+|exchange = Yes
+|id = 24785
+}}
+[[File:Cooked mystery meat detail.png|120px|left]]
+'''Cooked mystery meat''' can be obtained by cooking [[raw mystery meat]] or obtained when pickpocketing [[vyre]]s in [[Darkmeyer]]. It heals 5 hitpoints. When eaten, a message will appear in the chatbox: "It heals some health, and tastes concerningly nice."
+
+The mystery meat can be given to [[Frank (Bloodveld)|Frank]], the little [[Bloodveld]] roaming [[Darkmeyer]]. Doing so gives the message "You let the bloodveld eat the mystery meat. He seems to enjoy it quite a lot."
+
+==Creation==
+{{Recipe
+|skill1 = Cooking
+|skill1lvl = 1
+|skill1exp = 30
+|members = Yes
+|ticks = 1
+|ticksnote = Make-X is 1, then 3, then 4 ticks.
+|facilities = Cooking range
+|mat1 = Raw mystery meat
+|output1 = Cooked mystery meat
+}}
+
+===Cooking chance===
+{{Skilling success chart|label=Mystery meat cooking chance
+|label1=Fire or Range|low1=128|high1=512|req1=1|color1=gray|image1=Cooked mystery meat.png
+|label2=Lumbridge range|low2=138|high2=532|req2=1|color2=green|image2=Lumbridge Teleport.png
+|label3=Hosidius +5%|low3=140|high3=524|req3=1|color3=red|image3=Cooked mystery meat.png
+|label4=Hosidius +10%|low4=153|high4=537|req4=84|color4=blue|image4=Cooked mystery meat.png
+}}
+
+==Products==
+{{Uses material list|Cooked mystery meat}}
+
+==Item sources==
+{{Drop sources|Cooked mystery meat}}
+
+==Trivia==
+* Based on the examine text and the message when eaten, it is possible that mystery meat is in fact human meat.
+
+{{Meat}}
+{{Darkmeyer}}
+[[Category:Meat]]

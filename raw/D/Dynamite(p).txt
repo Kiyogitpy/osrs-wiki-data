@@ -1,0 +1,110 @@
+{{Infobox Item
+|name = Dynamite(p)
+|image = [[File:Dynamite(p).png]]
+|release = [[30 November]] [[2022]]
+|update = The Garden of Death & More
+|members = Yes
+|quest = No
+|tradeable = No
+|equipable = No
+|stackable = No
+|noteable = No
+|options = Empty, Drop
+|examine = A pot of Poison dynamite, with a fuse ready to light.
+|value = 100
+|weight = 1.360
+|id = 27426
+}}
+[[File:Dynamite(p) detail.png|left|150px]]
+[[File:Poison dynamite.gif|thumb|left|200px|A player using poison dynamite.]]
+'''Dynamite(p)''' is an item made by using three [[cave nightshade]] or [[nightshade]] on a pot of [[dynamite]], which requires level 50 [[Firemaking]] to do. It is primarily used to kill NPCs without gaining combat experience.
+
+When lit with a [[tinderbox]], whether the dynamite is on the floor or in the player's inventory, it will detonate and hit an attackable NPC in a 3x3 area after 5 ticks (3 seconds) for 1-4 damage, with a 25% chance of inflicting [[poison]] starting at 6 damage if the target took damage (providing they aren't immune). The poison will deal a total of 105 damage. Only one poison dynamite can be lit at a time, and it will only hit one target, even in a [[multicombat area]]. Players can also directly use the poison dynamite on a target, which will then explode after a short delay. This method allows for multiple poison dynamite hits to be stacked on a target before the initial poison dynamite hits. When one of the poison dynamites hits the queued dynamites will not hit. Both methods require the target to be at '''full health'''. 
+
+The damage type via poison dynamite is the same as the player's equipped weapon, and monster immunities will apply; for example, players must equip a [[leaf-bladed weapons|leaf-bladed weapon]] to damage [[turoth]] and [[kurask]] via poison dynamite. This also applies for the dynamite's accuracy roll, which is based on the effective accuracy of the weapon that is equipped, and is hence influenced by the corresponding [[Equipment Stats#Attack bonuses|attack bonuses]] and skill level.{{CiteTwitter|author=Mod Ash|url=https://twitter.com/JagexAsh/status/1630577853975732225|date=28 February 2023|archiveurl=https://reldo.runescape.wiki/i/99032|archivedate=28 February 2023|quote=Stats, visible boosts, equipment bonuses - yes, those would all be included.}} The maximum hit of the initial detonation scales with the player's Firemaking level.{{CiteTwitter|author=Mod Ash|url=https://twitter.com/JagexAsh/status/1600155798897758208|date=6 December 2022|archiveurl=https://reldo.runescape.wiki/i/109100|archivedate=6 December 2022|quote=[How does firemaking level play into the the calculation then?] Determines the max hit - level 90 gives 4, level 70 gives 3, other levels give 2.}} 
+{| class="wikitable"
+!Firemaking
+!Max Hit
+|-
+|90+
+|4
+|-
+|70–89
+|3
+|-
+|50–69
+|2
+|}
+
+Poison dynamite cannot be used inside the [[TzHaar Fight Cave]]s through 2 of the 3 methods of lighting it. Attempting to do so through using it on an NPC or lighting it from the inventory will result in the game chat message {{mes|It's probably dangerous to set dynamite in so much heat and fire.}} However, if the dynamite is dropped on the floor and then lit with a tinderbox, it can still be used. It is also not possible to envenom monsters through the passive effect of a charged [[serpentine helm]] when using poison dynamite. Players can attempt to light poison dynamite on free to play worlds, however it will never light. Additionally, players may not use poison dynamite in the [[Basement of Doom]], or any 1x1 area such as the cabin of [[The Adventurous]].
+
+Lastly, if the target dies due to '''poison damage alone''', the player may not always receive kill credit and might not receive item drops from the target. This is possible if the target regenerates their HP back to full before the first instance of poison damage is applied. 
+
+==Creation==
+{{Tabber
+|tab1 = Cave nightshade
+|tab1content = {{Recipe
+|members = Yes
+|skill1 = Firemaking
+|skill1boostable = Yes
+|skill1lvl = 50
+|skill1exp = 0
+|ticks = 2
+|mat1 = Dynamite
+|mat2 = Cave nightshade
+|mat2cost = No
+|mat2quantity = 3
+|output1 = Dynamite(p)
+|output1cost = No
+}}
+|tab2 = Nightshade
+|tab2content = {{Recipe
+|members = Yes
+|skill1 = Firemaking
+|skill1lvl = 50
+|skill1boostable = Yes
+|skill1exp = 0
+|ticks = 2
+|mat1 = Dynamite
+|mat2 = Nightshade
+|mat2cost = No
+|mat2quantity = 3
+|output1 = Dynamite(p)
+|output1cost = No
+}}
+}}
+
+==Firemaking info==
+{{Firemaking info
+|name = Dynamite(p)
+|level = 50
+|xp = 10
+|type = other
+}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 12 June 2024
+|update = Miscellaneous Changes
+|change = Fixed a bug where players would hit a 0 with a successful accuracy roll.
+}}
+{{Subject changes
+|date = 13 December 2022
+|update = Christmas Event 2022
+|change = 
+* A single-placed poison dynamite should now explode correctly.
+* Poison dynamite will now work on the [[temple guardian]].
+}}
+{{Subject changes
+|prerelease = yes
+|daterange =  14 September - 19 October 2022
+|beta = Wildy & Dynamite Beta
+|change = First present in the Wildy & Dynamite Beta.
+}}
+{{Subject changes footer}}
+
+==References==
+{{Reflist}}
+
+{{Blast mine}}

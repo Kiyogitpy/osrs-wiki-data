@@ -1,0 +1,152 @@
+[[File:Hat of the eye chathead.png|left]]
+[[File:Raiments of the eye equipped male.png|thumb|120px|Raiments of the Eye on body type A.]]
+[[File:Raiments of the eye equipped female.png|thumb|120px|Raiments of the Eye on body type B.]]
+The '''Raiments of the Eye''' are a set of [[robes]] that grant additional [[runes]] when worn while [[Runecraft|Runecrafting]]. The robes are a reward from [[Guardians of the Rift]]. Each piece of the outfit grants a 10% bonus, and an additional 20% bonus is provided when wearing the full set for a maximum bonus of 60%. Bonus runes do '''not''' provide additional experience. The [[Hat of the eye|hat]], [[Robe top of the eye|robe top]], and [[Robe bottoms of the eye|robe bottoms]] can also be recoloured with [[abyssal dyes]] that are obtained as a rare reward from the [[Rewards Guardian]]. 
+
+Pieces of the outfit are purchased from the Guardians of the Rift [[Temple Supplies|reward shop]] for a total of 1,350 [[abyssal pearls]]. At an average of 2.14 pearls per search, this equates to roughly 180 games of Guardians of the Rift, and 630 searches, to obtain the full set.<ref>With abyssal pearls dropping an average of 15 at a time at a 1/7 drop rate, it would take an average of 630 searches of the Rewards Guardian to obtain enough for one complete set.</ref> 
+
+The [[Hat of the eye|hat]] can also be attuned to an [[Tiara (disambiguation)#Runecraft|imbued tiara]] to allow it to function as one, and doing so will cause all additional hats to share the same attunement. Only one tiara can be attuned at a time, and attuning does not consume the tiara.
+
+The entire set, and its coloured variants, can be stored in a [[magic wardrobe]] in a [[costume room]].
+
+==Extra rune mechanics==
+The outfit multiplier works using the following formula:
+
+<math>\mathrm{BonusRunes} = \left\lfloor\frac{\mathrm{RunesCrafted}}{10}\right\rfloor * \mathrm{OutfitMultiplier}</math>
+
+or if 10 does not divide <math>\mathrm{RunesCrafted}</math> evenly there is a chance to get extra runes based on the remainder of 10 and <math>\mathrm{RunesCrafted}</math>:
+
+<math>\mathrm{BonusRunes} = \left\lfloor\frac{\mathrm{RunesCrafted}}{10} + 1\right\rfloor * \mathrm{OutfitMultiplier}</math>
+
+where the <math>\mathrm{OutfitMultiplier}</math> is 1, 2, 3 or 6 depending on the number of pieces of the outfit the player has equipped while making the runes and <math>\mathrm{RunesCrafted}</math> is the number of runes made before the outfit bonus is applied. For example, when making one death rune per essence with one piece of the outfit, only 2 or 3 bonus runes would be crafted, while two pieces would give 4 or 6 bonus runes, three pieces would give 6 or 9 bonus runes, and the full set would give 12 or 18 bonus runes. To contrast, at level 99 Runecraft, two death runes would be made per essence, so crafting 28 essence into runes with the full outfit would give 30 or 36 bonus runes. <!-- The chance is most likely linear based on testing crafting a single rune at a time and getting roughly 10% proc rate --> 
+
+The bonus runes granted stacks additively with other multipliers, such as [[runic extract]]s. This means that all rune multipliers act on the base amount of runes crafted where the bonus 60 runes per extract doesn't get the % bonus from the outfit.
+
+=== Impact on Achievement Diary tasks ===
+With this information, a formula can be developed to determine what [[Runecraft#Multiple_runes|rune multiplier]] is required for certain Achievement Diary tasks while wearing the full outfit. Let <math>X</math> represent the number of runes needed to be crafted for a task. The task can be completed if <math>Y = \left\lceil \frac{X}{1.6} \right\rceil</math> runes of that type can be made without the outfit, or if at least <math> \left\lceil \frac{Y}{28} \right\rceil </math> runes of that type can be made per essence by default (as a consequence of a player's Runecraft level).{{CiteTwitter|author=Mod Husky|url=https://twitter.com/JagexHusky/status/1506629106942812169|date=23 March 2022|archiveurl=https://reldo.runescape.wiki/i/103981|archivedate=23 March 2022|quote=That would be correct yes}}
+
+{| class="wikitable lighttable"
+!Diary
+!Task
+!Level normally
+!With raiments
+|-
+|[[Hard Falador]]
+|Craft 140 {{plink|mind rune}}s
+|56
+|42 (With three outfit pieces, guaranteed)
+|-
+|[[Elite Lumbridge & Draynor]]
+|Craft 140 {{plink|water rune}}s
+|76
+|38 (With four outfit pieces, must get random chance to round up)<br>57 (With three outfit pieces, guaranteed) 
+|-
+|[[Elite Varrock]]
+|Craft 100 {{plink|earth rune}}s
+|78
+|52 (With two outfit pieces, guaranteed)
+|-
+|[[Elite Falador]]
+|Craft 252 {{plink|air rune}}s
+|88
+|55 (With four outfit pieces, guaranteed)<br />66 (With three outfit pieces, guaranteed)<br />77 (With two outfit pieces, guaranteed)
+|}
+
+Because the outfit can only give 60% more bonus runes at best, the outfit cannot reduce the level requirement for the [[Hard Lumbridge & Draynor]] diary ([[Cosmic rune]]s), [[Elite Karamja]] diary ([[Nature rune]]s), or [[Elite Fremennik]] diary ([[Astral rune|Astral runes]]), as an effective 100% bonus would be required, exceeding the 60% bonus of the outfit.
+However, the outfit ''does'' reduce the amount of essence needed for finishing double rune tasks, making them more convenient for completing the task with boosts, as the player can simply bring the boost with them straight to the altar.
+Without the outfit, boosting would require either juggling more than one inventory of items or logging out every 15 seconds to dodge the boost's decay timer.
+
+{| class="wikitable"
+! rowspan=2 | Diary
+! rowspan=2 | Task
+! colspan=4 | Number of outfit pieces
+|-
+!One outfit piece
+!Two outfit pieces
+!Three outfit pieces
+!Full raiments set
+|-
+|[[Hard Lumbridge & Draynor]]
+|Craft 56 {{plink|cosmic rune}}s
+| rowspan=3 colspan=1 style="text-align: center;" | 26 {{plink|pure essence}}
+| rowspan=3 colspan=1 style="text-align: center;" | 24 {{plink|pure essence}}
+| rowspan=3 colspan=1 style="text-align: center;" | 22 {{plink|pure essence}}
+| rowspan=3 colspan=1 style="text-align: center;" | 19 {{plink|pure essence}}
+|-
+|[[Fremennik Elite|Elite Fremennik]] 
+|Craft 56 {{plink|astral rune}}s
+|-
+|[[Elite Karamja]]
+|Craft 56 {{plink|nature rune}}s
+|}
+The diaries can be done with [25,23,22,16] essence respectively but you must get the random chance to round up.
+
+==Components==
+Since individual outfit pieces provide the same bonus, it is recommended to purchase them in order of increasing cost, in order to get the bonus as soon as possible. Players that have [[Varrock armour]] unlocked may want to unlock the Robe top last due to the armour's passive effect being beneficial in Guardians of the Rift.
+{| class="wikitable lighttable individual align-left-1" style="text-align:center;max-width:750px;"
+|-
+! colspan="1" | Component
+! colspan="1" | Cost
+! colspan="1" | Normal
+! colspan="1" | Red
+! colspan="1" | Green
+! colspan="1" | Blue
+|-
+| [[Hat of the eye]] 
+| class="nohighlight" | {{plink|Abyssal pearls|txt=400}} 
+| {{plinkp|Hat of the eye}} 
+| {{plinkp|Hat of the eye#Red|pic=Hat of the eye (red)}}
+| {{plinkp|Hat of the eye#Green|pic=Hat of the eye (green)}}
+| {{plinkp|Hat of the eye#Blue|pic=Hat of the eye (blue)}}
+|-
+| [[Robe top of the eye]]
+| class="nohighlight" | {{plink|Abyssal pearls|txt=350}}
+| {{plinkp|Robe top of the eye}}
+| {{plinkp|Robe top of the eye#Red|pic=Robe top of the eye (red)}}
+| {{plinkp|Robe top of the eye#Green|pic=Robe top of the eye (green)}} 
+| {{plinkp|Robe top of the eye#Blue|pic=Robe top of the eye (blue)}}
+|-
+| [[Robe bottoms of the eye]]
+| class="nohighlight" | {{plink|Abyssal pearls|txt=350}}
+| {{plinkp|Robe bottoms of the eye}}
+| {{plinkp|Robe bottoms of the eye#Red|pic=Robe bottoms of the eye (red)}}
+| {{plinkp|Robe bottoms of the eye#Green|pic=Robe bottoms of the eye (green)}} 
+| {{plinkp|Robe bottoms of the eye#Blue|pic=Robe bottoms of the eye (blue)}}
+|-
+| [[Boots of the eye]]
+| class="nohighlight" | {{plink|Abyssal pearls|txt=250}}
+| {{plinkp|Boots of the eye}}
+| {{NA|colspan=3}}
+|-
+| [[Abyssal dye]]
+| {{NA}}
+| {{NA}}
+| {{plinkp|Abyssal red dye}} 
+| {{plinkp|Abyssal green dye}}
+| {{plinkp|Abyssal blue dye}}
+|-
+|Total:
+|{{plink|Abyssal pearls|txt=1350}}
+| {{NA|colspan=4}}
+|}
+
+==Gallery==
+<gallery mode="packed" heights="200" style="text-align:center">
+File:Raiments of the eye equipped male.png|Raiments' default colours on body type A.
+File:Raiments of the eye equipped female.png|Raiments' default colours on body type B.
+File:Raiments of the eye (red) equipped male.png|Red Raiments on body type A.
+File:Raiments of the eye (red) equipped female.png|Red Raiments on body type B.
+File:Raiments of the eye (green) equipped male.png|Green Raiments on body type A.
+File:Raiments of the eye (green) equipped female.png|Green Raiments on body type B.
+File:Raiments of the eye (blue) equipped male.png|Blue Raiments on body type A.
+File:Raiments of the eye (blue) equipped female.png|Blue Raiments on body type B.
+File:Guardians of the Rift (7).png|Concept art for the Raiments of the Eye, by [[Mod Jerv]].
+File:Guardians of the Rift (8).png|Concept art for coloured versions of the Raiments, by [[Mod Jerv]].
+</gallery>
+
+==References==
+{{Reflist}}
+
+{{Guardians of the Rift}}
+{{Skilling outfits}}
+[[Category:Clothing sets]]

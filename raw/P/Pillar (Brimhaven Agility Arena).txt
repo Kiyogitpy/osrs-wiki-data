@@ -1,0 +1,40 @@
+{{External|rs}}
+{{Infobox Scenery
+|name = Pillar
+|image = [[File:Pillar (Brimhaven Agility Arena).png|125px]]
+|release = [[27 July]] [[2004]]
+|update = Agility, Potions and Parties!
+|members = Yes
+|location = [[Brimhaven Agility Arena]]
+|options = Jump-on
+|examine = It's a small step for a player, a giant leap for player kind.
+|map = {{Map|2761,9549|2761,9554|2786,9568|2791,9568|2805,9571|2805,9576|2761,9550|2761,9551|2761,9552|2761,9553|2787,9568|2788,9568|2789,9568|2790,9568|2805,9572|2805,9573|2805,9574|2805,9575|plane=0|mapID=-1|mtype=pin}}
+|id = 3578,3579
+}}
+The '''pillar''' is an [[Agility]] obstacle found within the [[Brimhaven Agility Arena]]. Failing to cross will cause the player to fall and take damage; they will need to go up a nearby climbing rope to get back onto the course.
+
+The amount of damage dealt by the fall is based on the player's current health, according to the formula below:{{CiteTwitter|author=Mod Ash|url=https://twitter.com/JagexAsh/status/707860724291411969|date=10 March 2016|archiveurl=https://web.archive.org/web/20200430184728/https://twitter.com/JagexAsh/status/707860724291411969|archivedate=30 April 2020|quote=[(...) while on the subject whats the math behind the damage the obstacles deal? it seems to decrease w/ hp] ((HP * 5) / 100) + 2}}
+
+<math>\left\lfloor \frac{ \text{Hitpoints} \cdot 5}{100} \right\rfloor + 2</math>
+
+==Agility info==
+{{Agility info
+|name = Pillar
+|version1 = Standard
+|version2 = Karamja gloves
+|level = 1
+|xp1 = 18
+|xp2 = 19.8
+|course = [[Brimhaven Agility Arena]]
+|type = Obstacle
+}}
+
+==Trivia==
+* The examine text is a reference to the famous phrase ''"That's one small step for man; one giant leap for mankind"'' uttered by {{WP|Neil Armstrong}} when he first stepped on the surface of the {{WP|Moon}}.
+
+==References==
+{{Reflist}}
+
+{{Brimhaven Agility Arena}}
+{{Agility course obstacles}}
+[[Category:Needs skilling success chart]]

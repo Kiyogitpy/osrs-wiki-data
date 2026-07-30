@@ -1,0 +1,48 @@
+{{External|rs}}
+{{Infobox Scenery
+|version1 = Medium
+|version2 = Advanced
+|name = Jutting wall
+|image1 = [[File:Jutting wall (Zanaris medium).png]]
+|image2 = [[File:Jutting wall (Zanaris advanced).png]]
+|release = [[6 September]] [[2005]]
+|update = New shortcuts and prayers
+|members = Yes
+|quest = [[Lost City]]
+|location = [[Zanaris]]
+|options = Squeeze-past
+|examine = A wall jutting out into the path.
+|map1 = {{Map|name=Jutting wall|x=2400|y=4403|r=3|zoom=2|mapID=28|mtype=square}}
+|map2 = {{Map|name=Jutting wall|x=2409|y=4402|r=3|zoom=2|mapID=28|mtype=square}}
+|id = 17002
+}}
+The '''jutting wall''' is an [[Agility]] [[shortcut]] found to the south of [[Zanaris]]. The shortcut is primarily used for faster access to the [[Cosmic Altar]], as it allows players to save time by avoiding the winding path. It is found in medium and advanced difficulties, requiring an Agility level of 46 and 66 respectively to access the shortcuts.
+
+It is possible for a player to take damage from the opposing damaged wall while traversing the jutting wall, making it an unsuccessful attempt, and will be given 6 Agility [[experience]]. If damage is not taken, it is considered a successful attempt, and they are awarded 10 Agility experience.
+
+==Agility info==
+{{Agility info
+|version1 = Medium
+|version2 = Advanced
+|name = Jutting wall
+|level1 = 46
+|xp1 = 10
+|failxp1 = 6
+|level2 = 66
+|xp2 = 10
+|failxp2 = 6
+|type = Shortcut
+}}
+
+====Success chance====
+{{DropLogProject|success=yes|jagex=yes}}
+
+Both levels of jutting wall have the same success chance graph.
+{{Skilling success chart|xlabel=Agility level|ylabel=Success chance|showbefore=no
+|label1=Passing the jutting wall|low1=50|high1=254|req1=46|image1=Agility icon.png
+}}
+
+==Trivia==
+*Both instances of the shortcut are the same object, despite their different Agility level requirements. This means that the game likely checks the player's location when determining the level requirement for the shortcut, rather than having different objects with separate requirements.
+
+{{Agility shortcuts}}

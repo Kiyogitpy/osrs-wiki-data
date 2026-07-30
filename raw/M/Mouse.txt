@@ -1,0 +1,121 @@
+{{External|rs}}
+{{Infobox Monster
+|version1 = Light
+|version2 = Dark
+|name = Mouse
+|image1 = [[File:Mouse.png|280px]]
+|image2 = [[File:Mouse (2).png|280px]]
+|release = [[4 June]] [[2007]]
+|update = Grim Tales
+|members = Yes
+|combat = 95
+|size = 4
+|examine = A huge mouse. It looks hungry...
+|xpbonus = 0
+|max hit = 9
+|aggressive = Yes
+|poisonous = No
+|attack style = [[Crush]]
+|attack speed = 4
+|respawn = 35
+|hitpoints = 70
+|att = 95
+|str = 80
+|def = 86
+|mage = 1
+|range = 1
+|attbns = 0
+|strbns = 0
+|amagic = 0
+|mbns = 0
+|arange = 0
+|rngbns = 0
+|dstab = 30
+|dslash = 55
+|dcrush = 65
+|dmagic = 50
+|dlight = 60
+|dstandard = 60
+|dheavy = 60
+|poisonresistance = 0
+|venomresistance = 0
+|immunecannon = No
+|immunethrall = No
+|id1 = 5127
+|id2 = 5128
+}}
+'''Mice''' are encountered during the [[Grim Tales]] [[Quests|quest]] while the player is shrunk. The mouse's drops ([[Bones (mouse hole)|bones]], [[Coins (mouse hole)|coins]], and [[Cheese (mouse hole)|cheese]]) look relatively large on the floor, but return to normal size when picked up along with the message {{Mes|The object shrinks to your size as you touch it.}} and stay normal-sized if dropped again.
+[[File:Grim tales mouse size comparison.png|thumb|left|250px|The mouse's drops compared to the player.]]
+Unusually, the large drops do not stack on the floor; if a new drop would appear on the same tile as a previous drop, the new drop will fully replace the previous drop (this does not affect normal-sized drops).
+
+Presumably the mouse is only about as large as a [[rat]] in absolute terms, but has a high [[combat level]] because the player is smaller.
+
+These mice cannot be chased as vermin by a [[cat]]. The [[bones]] dropped by these mice can also not be crushed using a [[bonecrusher]], due to their unique mechanic of dropping as a large version that shrinks when picked up.
+
+==Locations==
+{{LocTableHead}}
+{{LocLine
+|name = Mouse
+|location = [[Mouse hole]] ({{FloorNumber|uk=0|caps=y}})
+|levels = 95
+|members = Yes
+|mapID = 10114
+|plane = 0
+|x:2278,y:5533|x:2278,y:5549|x:2267,y:5516
+|mtype = pin
+|leagueRegion = Asgarnia
+}}
+
+{{LocLine
+|name = Mouse
+|location = [[Mouse hole]] ({{FloorNumber|uk=1|nohelp=y}})
+|levels = 95
+|members = Yes
+|mapID = 10114
+|plane = 1
+|x:2278,y:5545|x:2267,y:5516|x:2277,y:5525
+|mtype = pin
+|leagueRegion = Asgarnia
+}}
+
+{{LocLine
+|name = Mouse
+|location = [[Mouse hole]] ({{FloorNumber|uk=2|nohelp=y}})
+|levels = 95
+|members = Yes
+|mapID = 10114
+|plane = 2
+|x:2270,y:5516|x:2277,y:5526|x:2279,y:5541|x:2279,y:5554
+|mtype = pin
+|leagueRegion = Asgarnia
+}}
+
+{{LocLine
+|name = Mouse
+|location = [[Mouse hole]] ({{FloorNumber|uk=3|nohelp=y}})
+|levels = 95
+|members = Yes
+|mapID = 10114
+|plane = 3
+|x:2264,y:5516|x:2278,y:5544|x:2278,y:5523
+|mtype = pin
+|leagueRegion = Asgarnia
+}}
+
+{{LocTableBottom}}
+
+==Drops==
+{{DropLogProject|kills=863}}
+
+===100%===
+{{DropsTableHead}}
+{{DropsLine|name=Bones|quantity=1|rarity=Always}}
+{{DropsTableBottom}}
+
+===Other===
+{{DropsTableHead}}
+{{DropsLine|name=Cheese|quantity=1|rarity=1/4}}
+{{DropsLine|name=Coins|quantity=12-131|rarity=3/4|gemw=No}}
+{{DropsTableBottom}}
+
+{{Grim Tales}}

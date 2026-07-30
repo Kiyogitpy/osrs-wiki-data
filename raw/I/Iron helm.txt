@@ -1,0 +1,133 @@
+{{Otheruses|the ship part|the med helm|Iron med helm|the full helm|Iron full helm}}
+{{Infobox Ship Part
+|defver = 2
+|version1 = Raft
+|version2 = Skiff
+|version3 = Sloop
+|name = Helm
+|image1 = [[File:Iron helm (raft).png|120px]]
+|image2 = [[File:Iron helm (skiff).png|200px]]
+|image3 = [[File:Iron helm (sloop).png|230px]]
+|icon = [[File:Iron helm icon.png]]
+|type = [[Helm]]
+|release = [[19 November]] [[2025]]
+|update = Sailing is OUT TODAY!
+|members = Yes
+|options = Navigate, Escape
+|examine = I should hold onto this when sailing.
+|id1 = 59557, 59558, 59559
+|id2 = 59579, 59580, 59581
+|id3 = 59601, 59602, 59603
+|itemid1 = 32142
+|itemid2 = 32143
+|itemid3 = 32144
+}}
+An '''iron helm''' is a [[core boat part]] used to navigate the ocean. It is built via the [[boat schematics]] board at the [[Shipyard]], requiring level 17 [[Sailing]] and 14 [[Construction]], granting a variable amount of Construction experience depending on the type of [[boat]].
+
+An iron helm or better is required to resist [[gentle rapids]].
+
+==Comparison==
+===Required materials===
+{| class="wikitable"
+!colspan=2| Raft
+!
+!colspan=2| Skiff
+!
+!colspan=2| Sloop
+|-
+|{{plinkt|Oak plank}} x 2
+!
+|{{plinkt|Oak plank}} x 3
+!
+|{{plinkt|Oak plank}} x 4
+|-
+|{{plinkt|Iron bar}} x 4
+!
+|{{plinkt|Iron bar}} x 6
+!
+|{{plinkt|Iron bar}} x 8
+|}
+
+===Helm stats===
+{{Boat Helm Stats}}
+
+==Creation==
+'''Ingredients and requirements are different for each of the three types of boats. Select the type below for accurate information.'''
+{{Switch infobox
+|text1 = Raft
+|item1 = 
+{{Recipe
+|skill1 = Sailing
+|skill1lvl = 17
+|skill1boostable = Yes
+|skill1exp = 0
+|skill2 = Construction
+|skill2lvl = 14
+|skill2boostable = Yes
+|skill2exp = 160
+|members = Yes
+|ticks = 5
+|facilities = Boat schematics
+|mat1 = Oak plank
+|mat1quantity = 2
+|mat2 = Iron bar
+|mat2quantity = 4
+|output1= Iron helm
+|output1subtxt = Raft
+|output1pic = Iron helm icon
+}}
+|text2 = Skiff
+|item2 = 
+{{Recipe
+|skill1 = Sailing
+|skill1lvl = 17
+|skill1boostable = Yes
+|skill1exp = 0
+|skill2 = Construction
+|skill2lvl = 14
+|skill2boostable = Yes
+|skill2exp = 240
+|members = Yes
+|ticks = 5
+|facilities = Boat schematics
+|mat1 = Oak plank
+|mat1quantity = 3
+|mat2 = Iron bar
+|mat2quantity = 6
+|output1= Iron helm
+|output1subtxt = Skiff
+|output1pic = Iron helm icon
+}}
+|text3 = Sloop
+|item3 = 
+{{Recipe
+|skill1 = Sailing
+|skill1lvl = 50
+|skill1boostable = No
+|skill1exp = 0
+|skill2 = Construction
+|skill2lvl = 14
+|skill2boostable = Yes
+|skill2exp = 320
+|members = Yes
+|ticks = 5
+|facilities = Boat schematics
+|mat1 = Oak plank
+|mat1quantity = 4
+|mat2 = Iron bar
+|mat2quantity = 8
+|output1= Iron helm
+|output1subtxt = Sloop
+|output1pic = Iron helm icon
+}}}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 5 November 2025
+|update = Sailing Technical Pre-Release
+|change = The object was added to the game but unobtainable.
+}}
+{{Subject changes footer}}
+
+{{Shipbuilding}}

@@ -1,0 +1,45 @@
+{{#ifeq:{{PAGENAME}}|Temporary skill boost|===Thieving===|}}
+{| class="wikitable align-center-1"
+! colspan="2" |Boost
+!Level<br/>increase
+!Visibility
+!Other info
+|-
+|{{plinkt|Thieving cape}}
+|1
+|Visible
+|Activating the cape's effect will increase the corresponding skill by 1.
+|-
+|{{plinkt|Poison chalice}}
+|1
+|Visible
+|~28% chance of a boost, has a variety of beneficial and disastrous effects.
+|-
+|{{plinkt|Bandit's brew}}
+|1
+|Visible
+|{{SCP|Hitpoints|link=yes}} 1<br/>{{SCP|Attack|link=yes}} 1
+{{SCP|Defence|link=yes}} - floor(CurrentLevel * 0.06) - 3<br/>{{SCP|Strength|link=yes}} - floor(CurrentLevel * 0.06) - 3
+|-
+|{{plinkt|Spring sq'irkjuice}}
+|1
+|Visible
+|10% [[run energy]] boost.
+|-
+|{{plinkt|Autumn sq'irkjuice}}
+|2
+|Visible
+|15% [[run energy]] boost.
+|-
+|{{plinkt|Summer sq'irkjuice}}
+|3
+|Visible
+|20% [[run energy]] boost.
+|-
+|{{plinkt|Spicy stew}}<br/>([[yellow spice]])
+|±0-5
+|Visible
+|{{SCP|Hitpoints|link=yes}} 11<br/>Depending on type of stew, any skill except [[Hitpoints]] can be boosted or reduced by 0 to 5 levels randomly.
+|}{{#ifeq:{{PAGENAME}}|Thieving||[[Category:Thieving]]
+[[Category:Temporary skill boost]]
+}}<!-- categorisation is done by [[Template:Infobox Skill]] -->

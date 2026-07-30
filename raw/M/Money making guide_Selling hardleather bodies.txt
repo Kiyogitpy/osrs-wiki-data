@@ -1,0 +1,34 @@
+{{Mmgtable recurring
+|Activity = Selling [[Hardleather body|hardleather bodies]] to the [[Al Kharid General Store]]s
+|Image = [[File:Hardleather body detail.png|200px]]
+|Activity Time = 1
+|Recurrence Time = 20 hours
+|Skill = None
+|Item = [[Hardleather body|Hardleather bodies]].
+|Quest = None
+|Other = None
+|Other Benefits = None
+
+|Input1 = Hardleather body
+|Input1num = 625
+|Output1 = Coins
+|Output1num = 10625
+|Output1value = 1
+|Category = Collecting
+|Members = No
+|Intensity = Medium
+|Details =
+The price of one [[hardleather body]] at [[Aaron's Archery Appendages.]] is {{Coins|170}}. General stores pay a minimum of 10% of the item's value when you sell an item to it, meaning they pay {{Coins|17}} at the least. If you have a stack of noted hardleather bodies available, you're able to sell them to the general store for a profit of {{Coins|{{Formatexpr|17-{{GEP|Hardleather body}}}}}} each, considering a GEP of {{Coins|{{GEP|Hardleather body}}}}.
+
+The time it takes to withdraw a noted stack of items is effectively negligible when considering the potentially limitless amount you can sell to a store.
+
+Assuming you shift-jitterclick to sell items to stores, even if assuming '''extremely''' conservatively that you only sell 150 per game tick, this would effectively be a profit of {{Coins|{{Formatexpr|150*(17-{{GEP|Hardleather body}})}}}} per tick, or {{Coins|{{Formatexpr|900000*(17-{{GEP|Hardleather body}})}}}} per hour.
+
+The buy limit of [[hardleather body|hardleather bodies]] (which is the limiting factor) is 125 every 4 hours. As a result, you will need to make an order and allow for it to fill (e.g. over night) in order to be able to do this for long periods of time. Due to this, the theoretical amount of hardleather bodies you can sell is severely limited; 1 hour of efficient body selling would take around 19,200 hours of waiting in order to fill the order.
+
+Due to this - assuming it takes around 1 minute to stop what you're doing to go to the [[Grand Exchange]] (and to later return to your previous activity), withdraw your bodies, get to the [[Al Kharid General Store]] and start selling them (you only need 1 free inventory slot) - also assuming you only do 20 hours worth of buy orders per batch (as to account for timezone/scheduling differences), your maximum bodies sold per hour is effectively only 36,000. Despite this, per day you should expect to only do a maximum of 625.
+
+Also, the first 10 items sold will sell for 40%, 37% ... 13% respectively - selling for a total of {{Coins|276}} extra across those 10. This means you will have a slight increase in GP/hr by virtue of the EHP rate of selling to the store.
+
+}}
+{{Money making}}

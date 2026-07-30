@@ -1,0 +1,167 @@
+{{otheruses|the Slayer monster|the [[Grim Tales]] NPC|Grimgnash|the superior variant|Dire gryphon|the boss|Shellbane gryphon}}
+{{HasTask|Gryphons}}
+{{Infobox Monster
+|name = Gryphon
+|image = [[File:Gryphon.png|250px]]
+|release = [[19 November]] [[2025]]
+|update = Sailing is OUT TODAY!
+|members = Yes
+|combat = 95
+|size = 2
+|examine = A vicious predatory bird-like monster.
+|attributes = <!-- if no monster attributes apply, remove this parameter -->
+|xpbonus = 0
+|max hit = 8, 20+ (special)
+|aggressive = No
+|poisonous = No
+|attack style = [[Crush]]
+|attack speed = 5
+|slaylvl = 51
+|slayxp = 110
+|cat = Gryphons
+|assignedby = Vannaka, Chaeldar, Nieve, Duradel
+|hitpoints = 110
+|att = 65
+|str = 75
+|def = 50
+|mage = 50
+|range = 0
+|attbns = 0
+|strbns = 0
+|amagic = 0
+|mbns = 0
+|arange = 0
+|rngbns = 0
+|dstab = 10
+|dslash = 20
+|dcrush = 40
+|dmagic = 100
+|dlight = 60
+|dstandard = 60
+|dheavy = 60
+|elementalweaknesstype = air
+|elementalweaknesspercent = 50
+|poisonresistance = 0
+|venomresistance = 0
+|immunecannon = no
+|immunethrall = no
+|immuneburn = Not immune
+|id = 14857,14858
+|leagueRegion = N/A
+}}
+[[File:Gryphon icon.png|left]]
+[[File:Gryphon Safespot West Cave .png|thumb|Gryphon safe spot on the Great Conch island.  It is the cave on the west side. Avoids all attacks.]]
+'''Gryphons''' are [[Slayer monster]]s requiring 51 [[Slayer]] to kill. They inhabit the [[Great Conch]] and require completion of the [[Troubled Tortugans]] quest and 45 [[Sailing]] to access. [[Wings Spread]] must be unlocked at a slayer master for 80 points to be given as a task by [[Nieve]]/[[Steve]] or [[Duradel]]. You can also get this task from [[Chaeldar]] or [[Vannaka]] without unlocking them with points as long as the quest is completed. They commonly attack [[Tortugan]]s.
+
+Gryphons attack with [[melee]] and have a special attack allowing them to knock back players with too low of an '''equipped''' [[weight]] with a threshold around 30kg. If the player's equipped weight meets this threshold, a gryphon using the special attack will be stunned instead; additionally, the player may click the Gryphon within 2 ticks of it being stunned to knock it back one tile and perform one additional attack free of attack delay. Unlike the boss and superior variants, the player will not be punished for missing this counter-attack. Despite its use in the prerequisite quest, a [[tortugan shield]] does '''not''' have to be equipped while fighting normal gryphons. It is, however, required for both the superior and boss variants and is generally recommended due to its considerable weight. Gryphons have an elemental weakness to [[air spells]], but melee is typically a stronger option, especially considering that melee armour is typically heavier.
+
+With the Slayer reward ''Bigger and Badder'' unlocked for 50 [[Slayer reward point]]s, there is a chance for their [[Superior slayer monster|superior]] version, the [[dire gryphon]], to spawn. It has the same mechanics as regular gryphons, except the players will take guaranteed damage after every hit if a [[tortugan shield]] is not equipped. The Slayer reward ''Wings Spread'' allows Nieve and Duradel to assign gryphon tasks.
+
+A boss variant, the [[shellbane gryphon]], can be fought while on task.
+
+==Locations==
+Gryphons can be found in two dungeons: a task-only [[Gryphons (dungeon)|eastern cave]] and a western cave in which they may be fought off-task. Both caves have a mix of [[Single-way combat|single-way]] areas and [[multicombat area]]s that are cannonable. The multicombat areas are limited to a single southern room in each cave.
+{{LocTableHead}}
+{{LocLine
+|name = Gryphon
+|location = [[Gryphons (dungeon)]]
+|levels = 95
+|members = Yes
+|mapID = -1
+|x:3084,y:8868|x:3088,y:8864|x:3089,y:8870|x:3089,y:8878|x:3092,y:8874|x:3093,y:8865|x:3103,y:8856|x:3105,y:8851|x:3106,y:8875|x:3108,y:8847|x:3111,y:8870|x:3112,y:8852|x:3112,y:8857|x:3113,y:8875|x:3116,y:8869|x:3118,y:8855|x:3119,y:8877|x:3123,y:8865
+|zoom = 3
+|mtype = pin
+|leagueRegion = N/A
+}}
+{{LocLine
+|name = Gryphon
+|location = [[Gryphons (dungeon)#Task-only|Gryphons (task-only dungeon)]]
+|levels = 95
+|members = Yes
+|mapID = -1
+|x:3210,y:8844|x:3213,y:8871|x:3214,y:8851|x:3215,y:8846|x:3215,y:8865|x:3219,y:8841|x:3219,y:8854|x:3219,y:8870|x:3220,y:8847|x:3222,y:8875|x:3226,y:8871|x:3227,y:8877|x:3233,y:8859|x:3235,y:8865|x:3237,y:8854|x:3240,y:8861|x:3245,y:8857|x:3245,y:8865
+|zoom = 3
+|mtype = pin
+|leagueRegion = N/A
+}}
+{{LocTableBottom}}
+
+==Drops==
+{{DropLogProject|kills=976917}}
+
+When on a slayer task, the average gryphon kill is worth {{Coins|floor(({{Average drop value|Gryphon|mobname=gryphon|raw=y}}-{{GEP|Horn of plenty (empty)}}*1*(1/2500))+({{GEP|Horn of plenty (empty)}}*1*(1/1000)))}}.
+
+When not on a slayer task, the average gryphon kill is worth {{Coins|floor({{Average drop value|Gryphon|mobname=gryphon|raw=y}})}}
+
+===100%===
+{{DropsTableHead}}
+{{DropsLine|name=Bones|quantity=1|rarity=Always}}
+{{DropsLine|name=Gryphon feather|quantity=1-3|rarity=Always}}
+{{DropsTableBottom}}
+
+===Foods===
+{{DropsTableHead}}
+{{DropsLine|name=Onion|quantity=1|rarity=10/128}}
+{{DropsLine|name=Strawberry|quantity=1|rarity=10/128}}
+{{DropsLine|name=Watermelon|quantity=1|rarity=10/128}}
+{{DropsLine|name=Raw lobster|quantity=1|rarity=10/128}}
+{{DropsLine|name=Raw swordfish|quantity=1|rarity=10/128}}
+{{DropsLine|name=Raw shark|quantity=1|rarity=8/128}}
+{{DropsLine|name=Potato|quantity=1|rarity=8/128}}
+{{DropsLine|name=Cabbage|quantity=1|rarity=1/128}}
+{{DropsLine|name=Tomato|quantity=1|rarity=1/128}}
+{{DropsLine|name=Sweetcorn|quantity=1|rarity=1/128}}
+{{DropsTableBottom}}
+
+===Seeds and frags===
+{{AllotmentSeedDropTableInfo|12/128}}
+{{DropsTableHead}}
+{{AllotmentSeedDropLines|12/128}}
+{{DropsLine|name=Elkhorn frag|quantity=1|rarity=1/128}}
+{{DropsLine|name=Pillar frag|quantity=1|rarity=1/128}}
+{{DropsTableBottom}}
+
+===Herbs===
+{{HerbDropTableInfo|11/128}}
+{{DropsTableHead}}
+{{HerbDropLines|11/128}}
+{{DropsTableBottom}}
+
+===Other===
+{{DropsTableHead}}
+{{DropsLine|name=Gryphon feather|quantity=10-25|rarity=17/128}}
+{{DropsLine|name=Mithril cannonball|quantity=8-12|rarity=6/128}}
+{{DropsLine|name=Basket|quantity=1|rarity=4/128}}
+{{DropsLine|name=Empty sack|quantity=1|rarity=4/128}}
+{{DropsLine|name=Adamant cannonball|quantity=5-9|rarity=2/128}}
+{{DropsTableBottom}}
+
+===Gem drop table===
+{{GemDropTable|1/128|naturetalisman=yes}}
+
+===Tertiary===
+{{DropsTableHead}}
+{{DropsLineClue|type=hard|quantity=1|rarity=1/100}}
+{{DropsLine|name=Horn of plenty (empty)|quantity=1|rarity=1/2500|altrarity=1/1000 |raritynotes=<ref>The rarity changes to 1/1,000 while on a Gryphon [[Slayer task]].</ref>}}
+{{DropsTableBottom}}
+{{Reflist}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 4 February 2026
+|update = Deadman: Annihilation Tweaks, Shellbane Gryphon CAs & More!
+|change = 
+* Gryphon [[slayer task]]s are now more common:
+** [[Vannaka]]'s weighting has increased from 7 to 10.
+** [[Chaeldar]]'s weighting has increased from 5 to 10.
+* A new Slayer extension, "Gryphon and on", has been added to extend gryphon tasks by 80 kills, costing 50 [[Slayer reward point]]s.
+}}
+{{Subject changes footer}}
+
+==Trivia==
+*{{WP|Griffin|Gryphons}} are mythical creatures said to have the body, tail, and back legs of a lion, and the head and wings of an eagle - though rather than an eagle, this gryphon appears to be based on a {{WP|European herring gull|herring gull}}.
+* A gryphon NPC was present in the [[RuneScape:Cache|cache]] of the [[August 2025 Sailing Stress Test]], but was not accessible and had the same model as a [[sandcrab]].
+* [[Grimgnash]], an NPC encountered during the [[Grim Tales]] quest, is a griffin. It is unknown what connection there may be between griffins like Grimgnash and gryphons like those found on the Great Conch.
+
+{{Slayer monsters}}

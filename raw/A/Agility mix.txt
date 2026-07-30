@@ -1,0 +1,65 @@
+{{External|rs}}
+{{Infobox Item
+|defver = 2
+|version1 = 1 dose
+|version2 = 2 dose
+|bucketname1 = (1)
+|bucketname2 = (2)
+|name1 = Agility mix(1)
+|name2 = Agility mix(2)
+|image1 = [[File:Agility mix(1).png]]
+|image2 = [[File:Agility mix(2).png]]
+|release = [[3 July]] [[2007]]
+|update = Barbarian Training
+|members = Yes
+|quest = No
+|tradeable = Yes
+|equipable = No
+|stackable = No
+|noteable = Yes
+|options = Drink, Empty, Drop
+|examine1 = One dose of fishy Agility potion.
+|examine2 = Two doses of fishy Agility potion.
+|value1 = 50
+|value2 = 100
+|weight1 = 0.045
+|weight2 = 0.075
+|exchange = Yes
+|id1 = 11463
+|id2 = 11461
+}}
+{{Synced switch
+|version1 = [[File:Agility mix(1) detail.png|left|130px]]
+|version2 = [[File:Agility mix(2) detail.png|left|130px|class=pageimage]]
+}}
+'''Agility mix''' is a [[barbarian potion]] that [[boosts]] a player's [[Agility]] level by 3 and heals 6 [[Hitpoints]]. It is made by adding [[caviar]] to an [[agility potion(2)]], requiring level 37 [[Herblore]] and giving 27 [[experience]]. This mix can only be created after completing the [[Herblore]] part of [[Barbarian training]] with [[Otto Godblessed]].
+
+Drinking a sip of the potion gives the message ''"You drink the lumpy potion"''. If the player drinks all doses or empties the potion, it will become a regular empty [[vial]].
+
+==Creation==
+{{Recipe
+|skill1 = Herblore
+|skill1lvl = 37
+|skill1boostable = Yes
+|skill1exp = 27
+|notes = {{SCP|Quest}} Learn [[Barbarian_Training#Barbarian_Herblore| Barbarian Herblore]]
+|members = Yes
+|ticks = 1
+|mat1 = Agility potion(2)
+|mat2 = Caviar
+|output1 = Agility mix(2)
+}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 15 April 2016
+|update = Bank Placeholder Feedback Changes
+|change = Half full potions could now be turned into bank placeholders.
+}}
+{{Subject changes footer}}
+
+{{Potions}}
+[[Category:Items storable in the potion storage]]
+[[Category:Temporary skill boost]]
+[[Category:Agility boosting items]]

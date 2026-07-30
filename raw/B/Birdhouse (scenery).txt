@@ -1,0 +1,121 @@
+{{Otheruses|def=no|bird houses in general|Bird house trapping|the item|Bird house (item)}}
+{{Infobox Scenery
+|version1 = Empty
+|version2 = Seeded
+|version3 = Full
+|name1 = Birdhouse (empty)
+|name2 = Birdhouse
+|name3 = Birdhouse
+|image1 = [[File:Birdhouse (empty).png|150px]]
+|image2 = [[File:Birdhouse (empty).png|150px]]
+|image3 = [[File:Birdhouse (full).png|150px]]
+|release = [[7 September]] [[2017]]
+|update = Fossil Island
+|members = Yes
+|quest = No
+|location = [[Fossil Island]]
+|options1 = Seeds
+|options2 = Seeds, Dismantle
+|options3 = Interact, Seeds, Empty, Reset
+|examine1 = A simple device for catching birds - needs to be filled with seeds.
+|examine2 = A simple device for catching birds. Full of seed.
+|examine3 = There's something caught in it.
+|map = {{Map|3677,3882|3678,3815|3763,3755|3768,3761|mtype=pin}}
+|id1 = 30553
+|id2 = 30554
+|id3 = 30555
+|leagueRegion = Misthalin
+}}
+A '''birdhouse''' is a trap setup for [[bird house trapping]] on [[Fossil Island]]. A birdhouse is created by placing a [[bird house (item)|regular bird house]] item on a [[bird house space]], which requires level 5 [[Hunter]]. 
+
+The birdhouse can be filled with 10 low level [[hop seeds]] or [[herb seeds]], or 5 high level herb seeds. When filled with seeds, the birdhouse will passively fill with birds. After about 50 minutes, the birdhouse will be full and can be collected for [[bird nests]], [[raw bird meat]], and [[feathers]], as well as the [[clockwork]] used when crafting the item. Collecting the birdhouse awards 280 Hunter experience.
+
+==Hunter info==
+{{Hunter info
+|name = Birdhouse
+|level = 5
+|xp = 280
+|retaliation = No
+|trap = {{plink|Bird house}}
+}}
+
+==Loot==
+Once a birdhouse is full, it can be collected for loot, which includes [[raw bird meat]], [[feather]]s, and the [[clockwork]] that was used to build the birdhouse.
+
+Birdhouses will also give varying numbers of [[bird nest]]s, dependent on the tier of birdhouse and [[Hunter]] level.{{CiteNews|author=The Old School Team|url=https://secure.runescape.com/m=news/bird-nest-balancing-and-pvp-changes?oldschool=1|title=Bird Nest Balancing and PvP Changes|newsdate=22 November 2018|name=BirdNestBalancing}} Each birdhouse will give at most 1 seed nest, followed by 10 chances to get nests off the nest table. The nest table drops regular empty nests, ring nests, egg nests, and rarely also [[clue nest]]s.
+
+In addition, wearing a [[strung rabbit foot]] will replace about 5% of the empty nest drops with ring nests or egg nests.{{CiteNews|author=The Old School Team|url=https://secure.runescape.com/m=news/collection-log-improvements-and-the-last-of-poll-74?oldschool=1|title=Collection Log Improvements and The Last of Poll 74|newsdate=7 April 2021}} This is different from the bird nest mechanic while [[Woodcutting]], which reduces the number of seed nests.
+
+The seeds used do '''not''' affect amount of nests received.{{CiteTwitter|author=Mod Ash|url=https://twitter.com/JagexAsh/status/1019209471015387138|date=17 July 2018|archiveurl=https://reldo.runescape.wiki/i/105153|archivedate=27 May 2020|quote=[Do the seeds you place in birdhouses have an effect on the amount of nests you get?] No.|name=ashseedstweet}} Disassembling a birdhouse does not have a Hunter level requirement, meaning boosts only need to be used when placing birdhouses and not when disassembling them.
+
+Using regular birdhouses, the expected number of bird nests per run is 2.1408 at level 5 and 7.1408 at level 99.
+
+===Guaranteed drops===
+{{DropsTableHead}}
+{{DropsLineSkill|name=Clockwork|quantity=1|rarity=Always|skill=Hunter}}
+{{DropsLineSkill|name=Raw bird meat|quantity=10|rarity=Always|quantitynotes={{Refn|Always dropped to the ground, even if there is space in the inventory.|group=d}}|skill=Hunter}}
+{{DropsLineSkill|name=Feather|quantity=30,40,50,60|rarity=Always|skill=Hunter}}
+{{DropsTableBottom}}
+
+===Seed nest===
+At most one seed nest is given per birdhouse. Having a higher Hunter level will make it more likely to obtain a seed nest.
+{{DropsTableHead}}
+{{DropsLineSkill|name=Bird nest (seeds)|quantity=1|rarity=Varies|gemw=no|raritynotes={{Refn|The rate depends on Hunter level.|group=d}}|skill=Hunter}}
+{{DropsTableBottom}}
+{{reflist|group=d}}
+{{Skilling success chart
+|label=Seed nest chance
+|xlabel=Hunter level
+|label1=Seed nest|low1=0|high1=200|req1=5|color1=grey|image1=Bird nest (seeds).png
+}}
+
+===Other nests===
+The nest table will be rolled 10 times. The chance of a successful roll is based on Hunter level, with more nests provided with a higher Hunter level{{CiteTwitter|author=Mod Ash|url=https://twitter.com/JagexAsh/status/1136339797952389122|date=5 June 2019|archiveurl=https://reldo.runescape.wiki/i/105093|archivedate=10 June 2021|quote=You get 1 roll for a seed nest, with a chance of 0% at level 1 and 78.5% at level 99. Then you get 10 rolls for more nests. Their chances at level 99 are 10.0%, 12.5%, 12.8%, 13.0%, 14.0%, 15.0%, 16.0%, 17.0% and 17.5% for the wood tiers. These scale down by half at level 50.}}. The rate is constant at levels below 50.
+{{Skilling success chart
+|label=Other nests (10 rolls per birdhouse)
+|xlabel=Hunter level
+|birdhouse=yes
+|label1=Regular|high1=100|req1=5|color1=#4b0082|image1=Bird house.png
+}}
+====Pre-roll clue nests====
+{{Incomplete|Clue nest mechanics are not confirmed. The chance of receiving clues may also be based on [[Hunter]] level.}}
+After a successful roll for the other nest table, an additional series of rolls is performed for clue nests. It is possible to obtain multiple clues from the same birdhouse, but once at least one clue has been awarded, further rolls do not attempt to give clues. Completing tiers of [[Combat Achievements]] will increase the rate of receiving [[Clue nest (easy)|easy]], [[Clue nest (medium)|medium]], [[Clue nest (hard)|hard]], and [[Clue nest (elite)|elite]] clue nests. Clues are not awarded if the player already has a clue of that level.
+
+The following rarities assume the nest roll shown above was successful, and are attempted once on each roll until a clue has been given (up to 10 attempts).
+{{DropsTableHead|bucket=No}}
+{{DropsLineSkill|name=Clue nest (elite)|quantity=1|rarity=1/1500|gemw=no|raritynotes={{Refn|Not dropped if the player already has a clue of this level.|group=d|name=clue}}{{Refn|The rate is improved after completing the [[Elite Combat Achievements]].|group=d}}|skill=Hunter|approx=Yes}}
+{{DropsLineSkill|name=Clue nest (hard)|quantity=1|rarity=2/1500|gemw=no|raritynotes={{NamedRef|clue|group=d}}{{Refn|The rate is improved after completing the [[Hard Combat Achievements]].|group=d}}|skill=Hunter|approx=Yes}}
+{{DropsLineSkill|name=Clue nest (medium)|quantity=1|rarity=3/1500|gemw=no|raritynotes={{NamedRef|clue|group=d}}{{Refn|The rate is improved after completing the [[Medium Combat Achievements]].|group=d}}|skill=Hunter|approx=Yes}}
+{{DropsLineSkill|name=Clue nest (easy)|quantity=1|rarity=4/1500|gemw=no|raritynotes={{NamedRef|clue|group=d}}{{Refn|The rate is improved after completing the [[Easy Combat Achievements]].|group=d}}|skill=Hunter|approx=Yes}}
+{{DropsLineSkill|name=Clue nest (beginner)|quantity=1|rarity=30/1500|gemw=no|raritynotes={{NamedRef|clue|group=d}}|skill=Hunter|approx=Yes}}
+{{DropsTableBottom}}
+
+====Ring and egg nests====
+If no clue is given then a ring, egg, or empty nest will be awarded. Wearing a [[strung rabbit foot]] will replace some empty nest drops with ring and egg nests.
+{{DropsTableHead}}
+{{DropsLineSkill|name=Bird nest (ring)|quantity=1|rarity=32/100|altrarity=32/95|gemw=no|raritynotes={{Refn|The rate is increased while wearing a [[strung rabbit foot]].|group=d|name=inc}}|skill=Hunter}}
+{{DropsLineSkill|name=Bird nest (egg)#Red egg|image=Bird nest (red egg).png|alt=Bird nest (red egg)|quantity=1|rarity=1/100|altrarity=1/95|gemw=no|raritynotes={{NamedRef|inc|group=d}}|skill=Hunter}}
+{{DropsLineSkill|name=Bird nest (egg)#Green egg|image=Bird nest (green egg).png|alt=Bird nest (green egg)|quantity=1|rarity=1/100|altrarity=1/95|gemw=no|raritynotes={{NamedRef|inc|group=d}}|skill=Hunter}}
+{{DropsLineSkill|name=Bird nest (egg)#Blue egg|image=Bird nest (blue egg).png|alt=Bird nest (blue egg)|quantity=1|rarity=1/100|altrarity=1/95|gemw=no|raritynotes={{NamedRef|inc|group=d}}|skill=Hunter}}
+{{DropsLineSkill|name=Bird nest (empty)|quantity=1|rarity=65/100|altrarity=60/95|gemw=no|raritynotes={{Refn|The rate is decreased while wearing a [[strung rabbit foot]].|group=d|name=dec}}|skill=Hunter}}
+{{DropsTableBottom}}
+
+==Sound effects==
+{{SFXTableHead}}
+{{SFXLine|file=Filling plant pot.wav|desc=Emptying, building, or filling with seeds}}
+{{SFXTableBottom}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 12 February 2025
+|update = Royal Titans Feedback & 12th Birthday Celebrations
+|poll = Poll 83 - Castle Wars, New Player Changes & More
+|change = A "Reset" option has been added to full birdhouses, allowing players to dismantle an existing birdhouse and automatically build and place a new one reusing the [[clockwork]] mechanism from the previous birdhouse.
+}}
+{{Subject changes footer}}
+
+==References==
+{{Reflist}}
+
+{{Bird houses}}

@@ -1,0 +1,110 @@
+{{Infobox Item
+|name = Lovakite bar
+|image = [[File:Lovakite bar.png]]
+|release = [[7 January]] [[2016]]
+|update = Zeah: Great Kourend
+|members = Yes
+|quest = No
+|tradeable = No
+|equipable = No
+|stackable = No
+|noteable = No
+|options = Drop
+|examine = This metal is a popular material for military equipment in Great Kourend.
+|value = 100
+|weight = 1.360
+|id = 13354
+}}
+[[File:Lovakite bar detail.png|left|120px]]
+A '''lovakite bar''' is a bar of refined [[lovakite ore]] made by smelting one lovakite ore and two pieces of [[coal]] at the [[Lovakite furnace]] in the centre of [[Lovakengj]], granting 20 Smithing experience.
+
+It can be smelted with a [[Smithing]] level of 45.
+
+It cannot be smelted in a normal [[furnace]]. If players try, it'll say it's not the right temperature. Players must use the Lovakite furnace just south of the [[blast mine]] bank (accessible instantly by using [[Xeric's talisman]] to teleport to Xeric's Inferno). However, the [[Superheat Item]] [[spell]] will work as normal.
+
+==Creation==
+<tabber>
+Standard=
+{{Recipe
+|skill1 = Smithing
+|skill1lvl = 45
+|skill1boostable = Yes
+|skill1exp = 20
+|members = Yes
+|ticks = 4
+|facilities = Lovakite furnace
+|mat1 = Lovakite ore
+|mat1cost = No
+|mat2 = Coal
+|mat2quantity = 2
+|output1 = Lovakite bar
+|output1cost = No
+|output1subtxt = Lovakite furnace
+}}
+|-|
+Catalysed=
+{{Recipe
+|skill1 = Smithing
+|skill1lvl = 45
+|skill1boostable = Yes
+|skill1exp = 40
+|members = Yes
+|ticks = 4
+|facilities = Lovakite furnace
+|mat1 = Lovakite ore
+|mat1cost = No
+|mat2 = Coal
+|mat3 = Smithing catalyst
+|mat3cost = {{GEP|Kovac's grog}} * (15 / 300)
+|mat3costnote = Value based on the potential profit of using [[Foundry Reputation]] to instead purchase [[Kovac's grog]] from the [[Giants' Foundry Reward Shop]]
+|output1 = Lovakite bar
+|output1cost = No
+|output1subtxt = Catalysed
+}}
+|-|
+Superheat=
+{{Recipe
+|skill1 = Smithing
+|skill1lvl = 45
+|skill1boostable = Yes
+|skill1exp = 20
+|skill2 = Magic
+|skill2lvl = 43
+|skill2boostable = Yes
+|skill2exp = 53
+|members = Yes
+|ticks = 3
+|mat1 = Lovakite ore
+|mat1cost = No
+|mat2 = Coal
+|mat2quantity = 2
+|mat3 = Nature rune
+|mat4 = Fire rune
+|mat4quantity = 4
+|output1 = Lovakite bar
+|output1quantity = 1
+|output1cost = No
+|output1subtxt = Superheat
+}}
+</tabber>
+
+==Products==
+{{Uses material list|Lovakite bar}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 10 January 2024
+|update = Children of the Sun
+|poll = Varlamore Activities & Kourend Changes
+|change = As [[Kourend Favour]] has been removed, the amount of Smithing experience given from smithing lovakite items has been increased from 10 to 60 per bar.
+}}
+{{Subject changes
+|date = 10 January 2019
+|update = The Kebos Lowlands
+|change = The examine text was slightly modified, the old examine text was "This metal is a popular material for military equipment in Kourend."
+}}
+{{Subject changes footer}}
+
+{{Bar}}
+{{Shayzien armour}}

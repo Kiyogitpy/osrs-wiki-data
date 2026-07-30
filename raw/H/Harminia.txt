@@ -1,0 +1,53 @@
+{{Infobox NPC
+|name = Harminia
+|image = [[File:Harminia.png|110px]]
+|release = [[20 March]] [[2024]]
+|update = Varlamore: Part One
+|members = Yes
+|location = West of [[Civitas illa Fortis]]
+|options = Talk-to, Pay (north-west), Pay (south-east), Trade
+|examine = Perhaps this gardener might look after your crops for you.
+|map = {{Map|x=1584|y=3100|r=9|plane=0|mtype=square|mapID=-1}}
+|id = 12766
+|leagueRegion = Varlamore
+}}
+[[File:Harminia chathead.png|left]]
+'''Harminia''' is the [[Group of Advanced Gardeners|farmer]] of the [[Allotment patch|allotment patches]] west of [[Civitas illa Fortis]]. She will look after the north-west and south-east allotment patches for payment.
+
+==Shop==
+Harminia also sells basic farming tools via the [[Farming Supplies]] shop, which can be accessed by talking to her and asking ''Can you sell me something?'', or by the right-click '''Trade''' option.
+
+{{StoreTableHead|hidebuy=y|hidestock=y|hiderestock=y|hidecaption=y|}}
+{{StoreLine|name=Plant cure|stock=inf|sell=40|buy=N/A}}
+{{StoreLine|name=Compost|stock=inf|sell=20|buy=N/A}}
+{{StoreLine|name=Rake|stock=inf|sell=6|buy=N/A}}
+{{StoreLine|name=Empty plant pot|stock=inf|sell=1|buy=N/A}}
+{{StoreLine|name=Watering can|stock=inf|sell=8|buy=N/A}}
+{{StoreLine|name=Gardening trowel|stock=inf|sell=12|buy=N/A}}
+{{StoreLine|name=Seed dibber|stock=inf|sell=6|buy=N/A}}
+{{StoreTableBottom}}
+
+==Dialogue==
+{{Hastranscript|npc}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 16 April 2025
+|update = Easter Event
+|change = The 3-tile diameter wander range for Harminia has been reverted.
+}}
+{{Subject changes
+|date = 9 April 2025
+|update = Farming & Autocast QoL Improvements
+|change = The wander range for Harminia has been reduced to a 3-tile diameter.
+}}
+{{Subject changes
+|date = 25 September 2024
+|update = Varlamore: The Rising Darkness is OUT NOW
+|change = Harminia now has a standard trade interface for purchasing farming supplies, instead of a dialogue menu, alongside all farmers who protect a player's crops.
+}}
+{{Subject changes footer}}
+
+{{Group of Advanced Gardeners}}
+{{Ortus Farm}}

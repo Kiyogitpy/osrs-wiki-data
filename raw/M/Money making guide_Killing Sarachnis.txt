@@ -1,0 +1,137 @@
+{{Mmgtable
+|Activity = Killing [[Sarachnis]]
+|Image = [[File:Fighting Sarachnis.png|300px]]
+|Skill =
+* High (70+) [[melee]] stats
+* {{SCP|Prayer|70+}} for [[Piety]] recommended
+|Item =
+* '''For recommended equipment and recommended inventory, see this page:'''
+* [[Sarachnis/Strategies#Equipment|Sarachnis Strategies (Equipment)]]
+* [[Aranea boots]] recommended
+* A [[slash weapon]] or [[knife]] (Not needed if using Aranea boots)
+|Quest = None
+|Other = 
+* [[King's Ransom]] to use [[Piety]]
+* [[Xeric's talisman]], [[Book of the dead]] or [[Spirit tree]] to quickly access the [[Forthos Dungeon]]
+|Experience1 = Combat
+|Experience1num = 400 * 4 * 1.075 + 30*2 * 4<!--two mage spawns-->
+|Experience2 = Hitpoints
+|Experience2num = 400 * 4/3 * 1.075 + 30*2 * 4/3
+|isperkill = y
+|kph = 30<!--max stats+gear can reach ~48 kph solo-->
+|Input1 = Divine super combat potion(4)
+|Input1num = 3
+|Input1isph = y
+|Input2 = Prayer potion(4)
+|Input2num = 15
+|Input2isph = y<!--prayer usage doesn't really scale linearly with kph-->
+|Input3 = {{MinPrice|format=item|link=n|Manta ray|Tuna potato|Anglerfish|Dark crab}}
+|Input3num = 3
+|Output1 = Sarachnis cudgel
+|Output1num = 1 * (1/384)
+|Output2 = Dragon med helm
+|Output2num = 1 * (2/384)
+|Output3 = Battlestaff
+|Output3num = 9 * (2/100)
+|Output4 = Rune platebody
+|Output4num = 1 * (2/100)
+|Output5 = Rune med helm
+|Output5num = 1 * (2/100)
+|Output6 = Rune 2h sword
+|Output6num = 1 * (2/100)
+|Output7 = Blood rune
+|Output7num = 90 * (5/100)
+|Output8 = Chaos rune
+|Output8num = 187.5 * (5/100)
+|Output9 = Cosmic rune
+|Output9num = 137.5 * (5/100)
+|Output10 = Death rune
+|Output10num = 90 * (5/100)
+|Output11 = Soul rune
+|Output11num = 90 * (5/100)
+|Output12 = Mithril bolts
+|Output12num = 200 * (2/100)
+|Output13 = Mithril arrow
+|Output13num = 525 * (2/100)
+|Output14 = Maple seed
+|Output14num = 2 * (1/100)
+|Output15 = Papaya tree seed
+|Output15num = 2 * (1/100)
+|Output16 = Yew seed
+|Output16num = 1 * (1/100)
+|Output17 = Rare seed drop table
+|Output17num = 2 * (2/100)
+|Output17value = {{#expr:({{GEP|Toadflax seed|47}}+{{GEP|Irit seed|32}}+{{GEP|Belladonna seed|31}}+{{GEP|Poison ivy seed|22}}+{{GEP|Avantoe seed|22}}+{{GEP|Cactus seed|21}}+{{GEP|Potato cactus seed|15}}+{{GEP|Kwuarm seed|15}}+{{GEP|Snapdragon seed|10}}+{{GEP|Cadantine seed|7}}+{{GEP|Lantadyme seed|5}}+{{GEP|Snape grass seed|24}}+{{GEP|Dwarf weed seed|3}}+{{GEP|Torstol seed|2}})/236}}
+|Output18 = Grimy kwuarm
+|Output18num = 12.5 * (10/100) * (31/165)
+|Output19 = Grimy cadantine
+|Output19num = 12.5 * (10/100) * (27/165)
+|Output20 = Grimy dwarf weed
+|Output20num = 12.5 * (10/100) * (25/165)
+|Output21 = Grimy avantoe
+|Output21num = 7.5 * (10/100) * (22/165)
+|Output22 = Grimy lantadyme
+|Output22num = 12.5 * (10/100) * (17/165)
+|Output23 = Grimy ranarr weed
+|Output23num = 7.5 * (10/100) * (16/165)
+|Output24 = Grimy snapdragon
+|Output24num = 7.5 * (10/100) * (15/165)
+|Output25 = Grimy torstol
+|Output25num = 7.5 * (10/100) * (12/165)
+|Output26 = Mithril ore
+|Output26num = 75 * (6/100)
+|Output27 = Red dragonhide
+|Output27num = 20 * (5/100)
+|Output28 = Uncut sapphire
+|Output28num = 25 * (4/100)
+|Output29 = Adamantite ore
+|Output29num = 35 * (3/100)
+|Output30 = Uncut emerald
+|Output30num = 25 * (3/100)
+|Output31 = Onyx bolt tips
+|Output31num = 9 * (2/100)
+|Output32 = Uncut ruby
+|Output32num = 25 * (2/100)
+|Output33 = Runite ore
+|Output33num = 5 * (1/100)
+|Output34 = Uncut diamond
+|Output34num = 25 * (1/100)
+|Output35 = Coins
+|Output35num = 21000 * (6/100) + 1000 * (1/5)<!--tattered pages-->
+|Output35value = 1
+|Output36 = Dragon bones
+|Output36num = 12.5 * (5/100)
+|Output37 = Egg potato
+|Output37num = 6.5 * (5/100)
+|Output38 = Weapon poison(++)
+|Output38num = 5 * (2/100)
+|Output39 = Crystal key
+|Output39num = 1 * (1/100)
+|Output40 = Spider carcass
+|Output40num = 10 * (1/100)
+|Output41 = Gem drop table
+|Output41num = 1 * (1/100)
+|Output41value = {{GDTValue}}
+|Output42 = Grubby key
+|Output42num = 1 * (1/15)
+|Output43 = Giant egg sac(full)
+|Output43num = 1 * (1/20)
+|Output43value = {{GEP|Red spiders' eggs|100}}<!--Sac GE price lags a bit behind eggs due to trade volume. Actual price should be close to 100 eggs.-->
+|Output44 = Jar of eyes
+|Output44num = 1 * (1/2000)
+|Location = [[Forthos Dungeon]]
+|Category = Combat/Mid
+|Members = Yes
+|Intensity = Moderate
+|Details = 
+The profit rate assumes {{#var:kph}} kills per hour for lower level accounts. With higher end gear, you can reach upwards of 70 kills per hour. Your actual profits may be higher or lower depending on your speed and luck.
+
+Lower level players may want to consider flicking [[Protect from Melee]] and [[Piety]] while attacking Sarachnis. Since it's likely that the player and Sarachnis will be attacking on different game ticks, 1-tick flicking is recommended. Flicking like this will greatly save on prayer potions, allowing even lower leveled players to only need 1&ndash;2 sips per kill.
+
+Players that aren't using the [[abyssal bludgeon]] or [[Dragon Warhammer]] may want to bring a [[Dragon dagger]] for its special attack to help burst down the magic-using [[Spawn of Sarachnis]]. The type of attack does not matter, as the magic spawn does not share the crush weakness that the melee spawn or Sarachnis herself have.
+
+Melee users with access to [[Aranea boots]] will make kills quicker and significantly less intensive, ignoring the sticky web attack every time. When done with the right strategy, the magic spawns should be the only type of enemy being tanked, and players should focus on keeping health and prayer up while staying in melee range of Sarachnis.
+
+See the [[Sarachnis]] article and its [[Sarachnis/Strategies|strategies sub-page]] for information on killing Sarachnis.
+}}
+{{Money making}}

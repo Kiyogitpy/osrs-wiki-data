@@ -1,0 +1,62 @@
+{{External|rs}}
+{{Infobox Construction
+|version1 = Utensil
+|version2 = Dishware
+|name = Oak shelves 1
+|image1 = [[File:Oak shelves 1 (utensils) built.png|150px]]
+|image2 = [[File:Oak shelves 1 (dishware) built.png|150px]]
+|icon = [[File:Oak shelves 1 icon.png]]
+|furniturename = Shelves
+|release = [[31 May]] [[2006]]
+|update = PLAYER-OWNED HOUSES!
+|level = 34
+|experience = 240
+|room = [[Kitchen]]
+|hotspot = [[Shelf space]]
+|flatpack = No
+|examine1 = Shelves full of kitchen utensils.
+|examine2 = Shelves full of plates and tea cups.
+|id1 = 13548
+|id2 = 13555
+|itemid = 8226
+|leagueRegion = General
+}}
+The '''oak shelves 1''' can be built in the [[shelf space]] of the [[kitchen]] in a [[player-owned house]]. It requires 34 [[Construction]] to build and, when built, gives 240 [[experience]]. The player must have a [[hammer]] and a [[saw]] in their inventory to build it.
+
+These shelves provide an unlimited amount of [[kettle]]s, [[teapot (clay)|clay teapots]], [[Empty cup (clay)|clay cups]], [[empty beer glass]]es, [[cake tin]]s, and [[bowl]]s. There are three shelves along two adjacent walls to take from, but despite the different appearances and different examine text, they all offer the same items. Items can be taken from the shelves with building mode on or off.
+
+The [[Cup of tea (Player-owned house)|tea]] made using the cup from this shelf provides a construction boost of +1. For this reason, these shelves are not recommended if the POH has only one kitchen, as [[wooden shelves 3]] require only 23 construction and can provide cups that give a +2 construction boost.
+
+It should be noted that the tea and any materials used to make it cannot be taken out of the player's house.
+
+==Creation==
+{{Recipe
+|skill1 = Construction
+|skill1lvl = 34
+|skill1boostable = Yes
+|skill1exp = 240
+|members = Yes
+|ticks = 5
+|tools = Saw, Hammer
+|mat1 = Oak plank
+|mat1quantity = 3
+|mat2 = Soft clay
+|mat2quantity = 6
+|output1 = Oak shelves 1
+|output1pic = Oak shelves 1 icon
+|output1cost = 0
+}}
+
+==Loot==
+Each time the shelves are searched, the player may select any of the following:
+
+{{DropsTableHead|leagueRegion=General}}
+{{DropsLineSkill|name=Kettle|quantity=1|rarity=Always|skill=Construction|level=34|gemw=no}}
+{{DropsLineSkill|name=Teapot (clay)|quantity=1|rarity=Always|skill=Construction|level=34|gemw=no}}
+{{DropsLineSkill|name=Empty cup (clay)|quantity=1|rarity=Always|skill=Construction|level=34|gemw=no}}
+{{DropsLineSkill|name=Beer glass (Player-owned house)|quantity=1|rarity=Always|skill=Construction|level=34|gemw=no}}
+{{DropsLineSkill|name=Cake tin|quantity=1|rarity=Always|skill=Construction|level=34}}
+{{DropsLineSkill|name=Bowl|quantity=1|rarity=Always|skill=Construction|level=34}}
+{{DropsTableBottom}}
+
+{{Kitchen}}

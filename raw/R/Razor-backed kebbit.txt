@@ -1,0 +1,90 @@
+{{External|rs}}
+{{Infobox NPC
+|name = Razor-backed kebbit
+|image = [[File:Razor-backed kebbit.png|250px]]
+|release = [[21 November]] [[2006]]
+|update = HUNTER SKILL!
+|level = 49
+|members = Yes
+|location = [[Piscatoris hunter area]]
+|examine = It uses its tail to hunt and skewer fish.
+|map = No
+|id = No
+|leagueRegion = Kandarin
+}}
+[[File:Razor-backed kebbit icon.png]]
+The '''razor-backed kebbit''' is a kebbit that players can capture with the [[Hunter]] skill at level 49 or above, granting 348.5 Hunter [[experience]] when successfully caught. Razor-backed kebbits may be assigned as a [[Hunters' Rumours|hunters' rumour task]] by [[Huntmaster Gilman (Novice)|Huntmaster Gilman]] or [[Guild Hunter Cervus (Adept)|Guild Hunter Cervus]].
+
+When caught, they drop a [[long kebbit spike]]. A chisel can be used on the spikes to create 12 [[long kebbit bolts]] for each spike, requiring a [[Fletching]] level of 42.
+
+==Location==
+{{LocTableHead}}
+{{LocLine
+|Name = Razor-backed kebbit
+|location = [[Piscatoris hunter area]] ({{fairycode|AKQ}})
+|levels = N/A
+|members = Yes
+|mapID = 0
+|plane = 0
+|x:2353,y:3595|x:2360,y:3611|x:2357,y:3624
+|mtype = pin
+|leagueRegion = Kandarin
+}}
+{{LocTableBottom}}
+
+==Hunter info==
+{{Hunter info
+|name = Razor-backed kebbit
+|level = 49
+|xp = 348.5
+|trap = {{plink|Noose wand}}
+|retaliation = No
+}}
+
+{{DropsTableHead}}
+{{DropsLineSkill|name=Bones|quantity=1|rarity=Always|skill=Hunter}}
+{{DropsLineSkill|name=Long kebbit spike|quantity=1|rarity=Always|skill=Hunter}}
+{{DropsLineSkill|name=Raw beast meat|quantity=1|rarity=Always|skill=Hunter}}
+{{DropsLineSkill|name=Kebbity tuft|quantity=1|rarity=1/15|raritynotes=<ref group=d>Only dropped if investigating a [[Hunters' Rumours|Hunter's Rumour]]</ref><ref group=d>Guaranteed after 30 catches, or 28 while wearing the [[guild hunter outfit]]</ref>|skill=Hunter}}
+{{DropsTableBottom}}
+
+==Hunting technique==
+Razor-backed kebbits are caught using tracking, by inspecting scenery objects in the creature's habitat to uncover a creature's tracks. The player can unveil a kebbit's trail by searching a burrow, then plants nearby to the end of the revealed trail. The kebbits are always found in a bush and can be caught by "attacking" bushes while wielding a [[noose wand]].
+
+Inspect the burrow then, following the tracks, check plants for 3 track reveals and finally right-click "Attack" the bush nearest to the end of the tracks.
+
+Hunting Razor-backed kebbits with a [[Ring of pursuit]] equipped allows players to reveal the entire track at once. With stamina potions and quick banking players can expect rates over 100,000 experience per hour.
+
+{{Tile markers box|Module:Tile markers/Razor-backed kebbit.json}}
+
+===Theory (Without Ring of Pursuit)===
+A '''node''' is a general location where tracks can come to an end. A '''potential end node''' is a node that has a bush 'nearby'. A hunt will try to end once 4 nodes have been discovered and is guaranteed to end at the soonest potential end node encountered at or beyond this step. 
+
+A '''track segment''' is the section of tracks that links one node to an immediately connected node. A '''path''' is a connected series of track segments(visible or invisible). A path cannot use the same track segment more than once, but a node can be encountered more than once (up to 2 times). Each track segment that connects a node to another node has exactly one plant associated with it that can be searched to determine if the kebbit used this track segment. It should be noted that there are only 2 nodes that have 4 track segments: all other nodes only have 3. 
+
+What this all means is that for nodes that only have 3 track segments connecting them to other nodes, then there is a max of 2 searches that must be made to determine the path of the kebbit. Similarly, for nodes with 4 track segments, then there is a maximum of 3 searches necessary. If you end up at this same node again, then 3 track segments have already been used (2 inbound, 1 out bound), so there is exactly 1 plant left to search. 
+
+<gallery captionalign="center" widths="200">
+Razor-Back Kebbit Nodes and Transitions.png| Graph of nodes, track segments and transition triggers.
+Razor-Back Kebbit Strategy Tile Markers.png| Practical tile markers.
+</gallery>
+
+===Strategies===
+Given the theory above, a practical thing to do is mark nodes (usually a bush or a burrow) with a given colour and then mark bushes that cause a transition from that node with the same colour. Once you have seen all possible paths, this will allow you to quickly determine which plants need to be searched.
+
+A [[ring of pursuit]] may help with speeding up the process of levelling up, since there is a 100% chance to reveal the entire track at once when equipped.
+
+Bringing a [[chisel]] is highly recommended, since it allows to fletch the [[long kebbit spike]]s into stackable [[long kebbit bolts]].
+
+[[File:Razor-Backed Kebbit trails.png|thumb|A map of the trails encountered while tracking Razor-Backed Kebbits directly next to the Falconry area.]]
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 24 April 2024
+|update = Varlamore Tweaks, GameJam V Commences & More!
+|change = Razor-backed kebbit footprints have been made darker so that they don't blend in with the environment quite as much.
+}}
+{{Subject changes footer}}
+
+{{Hunter creatures}}

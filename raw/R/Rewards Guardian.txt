@@ -1,0 +1,152 @@
+{{otheruses|the guardian from [[Guardians of the Rift]]|the guardian from the [[Mage Training Arena]]|Rewards Guardian (Mage Training Arena)}}
+{{Infobox Scenery
+|name = Rewards Guardian
+|image = [[File:Rewards Guardian.png|280px]]
+|release = [[23 March]] [[2022]]
+|update = Guardians of the Rift Launch
+|members = Yes
+|quest = No
+|location = [[Temple of the Eye (location)|Temple of the Eye]]
+|options = Search, Check, Big-search
+|examine = Might be something good inside that rift...
+|map = {{Map|3610,9479|mapID=-1|zoom=2|mtype=pin}}
+|id = 43695
+|leagueRegion = Desert
+}}
+The '''Rewards Guardian''' is a rift guardian found outside the [[Barrier (Temple of the Eye)|barrier]] in the [[Temple of the Eye (location)|Temple of the Eye]]. Players can search the guardian's rift to receive their rewards after completing a round of [[Guardians of the Rift]].
+
+One elemental and catalytic point are needed to search the Rewards Guardian. Players will receive points after closing a rift provided they gained at least 300 total energy during that game. An elemental point will be given for every 100 elemental energy and a catalytic point will be given for every 100 catalytic energy, with a chance of rounding up (e.g. 73 catalytic energy will give a 73% chance of gaining one catalytic point). A game message will inform the player how many of each they have earned, as well as display their total points. The "Check" option on the Rewards Guardian will also show the total number of points the player has, as well as the total number of times they've searched them for rewards. The maximum number of searches that can be stored is 65,535.{{CiteTwitter|author=Mod Ash|url=https://twitter.com/JagexAsh/status/1701517354042073495|date=12 September 2023|archiveurl=https://archive.ph/XbyfR{{^|https://archive.ph/Lpx3S}}|archivedate=12 September 2023|quote=[how many reward pulls can someone save up at Gotr?] 65,535, I believe. You may be some time.}}
+
+Alternatively, 25 [[abyssal pearls]] can be consumed instead of points to search the guardian. Searches performed this way have access to the standard drop table, including uniques such as the pet.
+
+Rewards from the rift include runes, talismans, and various unique rewards. [[Abyssal pearls]] can only be obtained from this minigame and are used to purchase items from the [[Temple Supplies]] shop, which include the [[Raiments of the Eye]] and [[ring of the elements]]. Rewards are collected from the rift at a rate of 1 reward for every 3 ticks (1.8 seconds). Players can also collect their rewards in batches of 5 per click with the "Big-search" option.
+
+The average number of abyssal pearls received per search is 2.14,<ref>Based upon receiving an average of 15 pearls per successful roll, with a 1/7 chance.</ref> thus making 630 the average number of searches required to complete the full Raiments of the Eye set if no duplicate items or excess dyes are traded in.<ref>Based upon the full 1350 pearls required for the set, divided by an average of 2.14 pearls per search.</ref>
+
+==Rewards==
+{{DropLogProject|jagex=yes}}
+
+{{Average drop value|mob=Rewards Guardian|killname=search}}
+
+===Rare reward table===
+''The rare reward table is rolled separately from the main reward table.''
+
+{{DropsTableHead}}
+{{DropsLineReward|name=Atlax's diary|quantity=1|rarity=1/20|Raritynotes = {{efn|name=unique|Only rolled if the player hasn't received one before.}}}}
+{{DropsLineReward|name=Catalytic talisman|quantity=1|rarity=1/200}}
+{{DropsLineReward|name=Abyssal needle|quantity=1|rarity=1/300|Raritynotes = {{efn|name=unique}}}}
+{{DropsLineReward|name=Abyssal lantern|quantity=1|rarity=1/700}}
+{{DropsLineReward|name=Abyssal red dye|quantity=1|rarity=1/1200|Raritynotes = {{efn|name=dye|There is a 1/400 chance of receiving a dye, and each can be exchanged for other colours by speaking to [[Apprentice Felix]].}}}}
+{{DropsLineReward|name=Abyssal green dye|quantity=1|rarity=1/1200|Raritynotes = {{efn|name=dye}}}}
+{{DropsLineReward|name=Abyssal blue dye|quantity=1|rarity=1/1200|Raritynotes = {{efn|name=dye}}}}
+{{DropsTableBottom}}
+{{notelist}}
+
+===Essence pouches===
+''There is a 15/140 chance of receiving a pouch that the player does not own. If a player owns them all, the main reward table is rolled without the pouch in it. Pouches are prepacked with 2, 4, 6, or 8 [[pure essence]] in proportion to its size.''
+
+{{DropsTableHead}}
+{{DropsLineReward|name=Small pouch|quantity=1|rarity=15/140}}
+{{DropsLineReward|name=Medium pouch|quantity=1|rarity=15/140}}
+{{DropsLineReward|name=Large pouch|bucketname=Large pouch#New|quantity=1|rarity=15/140}}
+{{DropsLineReward|name=Giant pouch|quantity=1|rarity=15/140}}
+{{DropsTableBottom}}
+
+===Runes===
+''If the player does not have the Runecraft level to craft a given rune, the quantity is lowered if received.''
+<!--The formula for quantities tries to scale it exponentially.
+
+if rc lvl < required lvl:
+min = base amount / 10
+max = base amount
+amount = current level^4 / required level ^4 * amount -->
+{{DropsTableHead}}
+{{DropsLineReward|name=Air rune|quantity=400-500|rarity=4/140|altrarity=4/125|raritynotes={{Refn|The drop rates are increased if players own all [[essence pouch]]es or a [[colossal pouch]].|name=pouch|group=d}}}}
+{{DropsLineReward|name=Water rune|quantity=400-500|rarity=4/140|altrarity=4/125|raritynotes={{NamedRef|pouch|group=d}}}}
+{{DropsLineReward|name=Earth rune|quantity=400-500|rarity=4/140|altrarity=4/125|raritynotes={{NamedRef|pouch|group=d}}}}
+{{DropsLineReward|name=Fire rune|quantity=400-500|rarity=4/140|altrarity=4/125|raritynotes={{NamedRef|pouch|group=d}}}}
+{{DropsLineReward|name=Mind rune|quantity=250-400|rarity=4/140|altrarity=4/125|raritynotes={{NamedRef|pouch|group=d}}}}
+{{DropsLineReward|name=Body rune|quantity=80-150|rarity=4/140|altrarity=4/125|raritynotes={{NamedRef|pouch|group=d}}}}
+{{DropsLineReward|name=Chaos rune|quantity=61-150|rarity=10/140|altrarity=10/125|raritynotes={{NamedRef|pouch|group=d}}}}
+{{DropsLineReward|name=Cosmic rune|quantity=20-30|rarity=10/140|altrarity=10/125|raritynotes={{NamedRef|pouch|group=d}}}}
+{{DropsLineReward|name=Nature rune|quantity=28-150|rarity=10/140|altrarity=10/125|raritynotes={{NamedRef|pouch|group=d}}}}
+{{DropsLineReward|name=Law rune|quantity=5-120|rarity=10/140|altrarity=10/125|raritynotes={{NamedRef|pouch|group=d}}}}
+{{DropsLineReward|name=Death rune|quantity=5-120|rarity=10/140|altrarity=10/125|raritynotes={{NamedRef|pouch|group=d}}}}
+{{DropsLineReward|name=Blood rune|quantity=5-120|rarity=10/140|altrarity=10/125|raritynotes={{NamedRef|pouch|group=d}}}}
+{{DropsTableBottom}}
+{{Reflist|group=d}}
+
+===Talismans===
+''There is a 16/140 chance of rolling the talisman drop table, or 16/125 if players own all [[essence pouch]]es or a [[colossal pouch]].''
+<!--talisman table:
+1/35 law talisman (if completed troll stronghold)
+1/35 death talisman (if completed mourning's end p2)
+1/35 elemental talisman
+3/35 for each of air, water, earth, fire talismans
+4/35 for each of mind, body, chaos, cosmic and nature talismans-->
+{{DropsTableHead}}
+{{DropsLineReward|name=Air talisman|quantity=1 (noted)|rarity=48/4900|altrarity=48/4375|raritynotes={{Refn|The drop rates are increased if players own all [[essence pouch]]es or a [[colossal pouch]].|name=pouch|group=d}}}}
+{{DropsLineReward|name=Water talisman|quantity=1 (noted)|rarity=48/4900|altrarity=48/4375|raritynotes={{NamedRef|pouch|group=d}}}}
+{{DropsLineReward|name=Earth talisman|quantity=1 (noted)|rarity=48/4900|altrarity=48/4375|raritynotes={{NamedRef|pouch|group=d}}}}
+{{DropsLineReward|name=Fire talisman|quantity=1 (noted)|rarity=48/4900|altrarity=48/4375|raritynotes={{NamedRef|pouch|group=d}}}}
+{{DropsLineReward|name=Mind talisman|quantity=1 (noted)|rarity=64/4900|altrarity=64/4375|raritynotes={{NamedRef|pouch|group=d}}}}
+{{DropsLineReward|name=Body talisman|quantity=1 (noted)|rarity=64/4900|altrarity=64/4375|raritynotes={{NamedRef|pouch|group=d}}}}
+{{DropsLineReward|name=Chaos talisman|quantity=1 (noted)|rarity=64/4900|altrarity=64/4375|raritynotes={{NamedRef|pouch|group=d}}}}
+{{DropsLineReward|name=Cosmic talisman|quantity=1 (noted)|rarity=64/4900|altrarity=64/4375|raritynotes={{NamedRef|pouch|group=d}}}}
+{{DropsLineReward|name=Nature talisman|quantity=1 (noted)|rarity=64/4900|altrarity=64/4375|raritynotes={{NamedRef|pouch|group=d}}}}
+{{DropsLineReward|name=Elemental talisman|quantity=1|rarity=16/4900|altrarity=16/4375|raritynotes={{NamedRef|pouch|group=d}}}}
+{{DropsLineReward|name=Law talisman|quantity=1|rarity=16/4900|altrarity=16/4375|raritynotes={{NamedRef|pouch|group=d}}<ref group=d>If the player has not completed [[Troll Stronghold]], this drop will be replaced with an [[air talisman]].</ref>}}
+{{DropsLineReward|name=Death talisman|quantity=1 (noted)|rarity=16/4900|altrarity=16/4375|raritynotes={{NamedRef|pouch|group=d}}<ref group=d>If the player has not completed [[Mourning's End Part II]], this drop will be replaced with an [[air talisman]].</ref>}}
+{{DropsTableBottom}}
+{{Reflist|group=d}}
+
+===Other===
+{{DropsTableHead}}
+{{DropsLineReward|name=Abyssal pearls|quantity=14-16|rarity=18/140|altrarity=18/125|raritynotes={{Refn|The drop rates are increased if players own all [[essence pouch]]es or a [[colossal pouch]].|name=pouch|group=d}}}}
+{{DropsLineReward|name=Intricate pouch|quantity=1|rarity=5/140|altrarity=5/125|raritynotes={{NamedRef|pouch|group=d}}}}
+{{DropsLineReward|name=Abyssal ashes|quantity=1|rarity=1/140|altrarity=1/125|raritynotes={{NamedRef|pouch|group=d}}}}
+{{DropsLineReward|name=Needle|quantity=1|rarity=1/140|altrarity=1/125|raritynotes={{NamedRef|pouch|group=d}}}}
+{{DropsTableBottom}}
+{{Reflist|group=d}}
+
+===Tertiary===
+{{DropsTableHead}}
+{{DropsLineReward|name=Abyssal protector|quantity=1|rarity=1/4000}}
+{{DropsTableBottom}}
+
+==Products==
+{{Uses facility list|Rewards Guardian}}
+
+==Transcript==
+{{Hastranscript|scenery}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 13 November 2024
+|update = Guardians of the Rift Changes Out Now!
+|poll = Poll 82 - Minigame Changes
+|change = 
+* The rewards guardian has been given a "Big-Search" option to loot it five times in one go, as well as sacrifice 25 abyssal pearls for an additional loot roll.
+* The amount of abyssal pearls received when rolled has been changed from 10-20 to 14-16.
+* Most items from the talisman drop table are now obtained as bank notes.
+}}
+{{Subject changes
+|date = 11 January 2023
+|update = Secrets of the North & More!
+|change = Players looting the Rewards Guardian will no longer receive duplicate [[essence pouch]]es when looting with a degraded [[colossal pouch]].
+}}
+{{Subject changes
+|date = 7 December 2022
+|update = Quest Speedrunning: Batch 3 & More
+|poll = Old School Content Poll 77: Quality of Life
+|change = [[Essence pouch]]es have been added to the loot table.
+}}
+{{Subject changes footer}}
+
+==References==
+{{Reflist}}
+
+{{Guardians of the Rift}}
+
+[[Category:Bank PIN protection]]

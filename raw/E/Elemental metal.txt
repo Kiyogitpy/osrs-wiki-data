@@ -1,0 +1,81 @@
+{{external|rs=Elemental bar}}
+{{Infobox Item
+|name = Elemental metal
+|image = [[File:Elemental metal.png]]
+|release = [[2 June]] [[2004]]
+|update = Elemental Workshop Quest
+|members = Yes
+|quest = [[Elemental Workshop I]], [[Elemental Workshop II|II]]
+|tradeable = No
+|equipable = No
+|stackable = No
+|noteable = No
+|options = Drop
+|examine = It's a bar of refined elemental ore.
+|value = 8
+|weight = 1.814
+|id = 2893
+}}
+[[File:Elemental metal detail.png|150px|left]]
+'''Elemental metal''' is a [[metal]] bar that is used in the quests [[Elemental Workshop I]] and [[Elemental Workshop II]]. It is made by using one [[elemental ore]] and four [[coal]] on the furnace on the south side of the first floor of the [[Elemental Workshop (location)|Elemental Workshop]]. Each bar must be made individually.
+
+The elemental metal can be used to make an [[elemental shield]] or an [[elemental helmet]]. During Elemental Workshop II, it is also used to make an [[Crane claw|elemental claw]] and is processed into a [[primed bar]] in the second level of the Elemental Workshop.
+
+==Creation==
+<tabber>
+Standard=
+{{Recipe
+|skill1 = Smithing
+|skill1lvl = 20
+|skill1boostable = Yes
+|skill1exp = 8
+|notes = {{SCP|Quest}} Partial completion of [[Elemental Workshop I]]
+|members = Yes
+|ticks = 6
+|facilities = Furnace (Elemental Workshop)
+|mat1 = Elemental ore
+|mat1cost = 0
+|mat2 = Coal
+|mat2quantity = 4
+|output1 = Elemental metal
+|output1cost = 0
+|output1subtxt = Elemental furnace
+}}
+|-|
+Catalysed=
+{{Recipe
+|skill1 = Smithing
+|skill1lvl = 20
+|skill1boostable = Yes
+|skill1exp = 16
+|notes = {{SCP|Quest}} Partial completion of [[Elemental Workshop I]]
+|members = Yes
+|ticks = 6
+|facilities = Furnace (Elemental Workshop)
+|mat1 = Elemental ore
+|mat1cost = 0
+|mat2 = Coal
+|mat2quantity = 2
+|mat3 = Smithing catalyst
+|mat3cost = {{GEP|Kovac's grog}} * (15 / 300)
+|mat3costnote = Value based on the potential profit of using [[Foundry Reputation]] to instead purchase [[Kovac's grog]] from the [[Giants' Foundry Reward Shop]]
+|output1 = Elemental metal
+|output1cost = 0
+|output1subtxt = Catalysed
+}}
+</tabber>
+
+==Uses==
+===Quests===
+*[[Elemental Workshop I]]: 1 × elemental metal to make [[elemental shield]]
+*[[Elemental Workshop II]]: 1 × elemental metal to make [[crane claw]]
+
+==Products==
+{{Uses material list|Elemental metal}}
+
+==Trivia==
+* Elemental ore can only be smelted into bars at the Elemental Workshop. Attempting to use any [[Furnace|standard furnace]] produces the message: {{mes|This furnace is not hot enough to smelt elemental ore.}} Attempting to instead cast [[Superheat Item]] produces the message: {{mes|Even this spell is not hot enough to heat this item.}}
+** Oddly, attempting to smelt it at the [[Blast Furnace]] produces the message: {{mes|There would be no point in smelting that.}}
+
+{{Bar}}
+{{Elemental Workshop I}}

@@ -1,0 +1,152 @@
+{{Infobox Ship Part
+|defver = 2
+|version1 = Raft
+|version2 = Skiff
+|version3 = Sloop
+|name = Sails
+|image1 = [[File:Oak mast and linen sails (raft).png|x300px]]
+|image2 = [[File:Oak mast and linen sails (skiff).png|x300px]]
+|image3 = [[File:Oak mast and linen sails (sloop).png|x300px]]
+|icon = [[File:Oak mast and linen sails icon.png]]
+|type = [[Mast and sails]]
+|release = [[19 November]] [[2025]]
+|update = Sailing is OUT TODAY!
+|members = Yes
+|examine = Linen sails with an oak mast.
+|id1 = 59531
+|id2 = 59538
+|id3 = 59545
+|itemid1 = 32163
+|itemid2 = 32164
+|itemid3 = 32165
+}}
+An '''oak mast and linen sails''' are a [[core boat part]] used to control [[boat]] speed. It is built via the [[boat schematics]] board at the [[Shipyard]], requiring level 24 [[Sailing]] and 11 [[Construction]], granting a variable amount of Construction experience depending on the type of boat.
+
+An oak mast and linen sails, or better, is required to brave [[stormy seas]].
+
+==Sailing info==
+{{Sailing info
+|type = Trimming
+|typename = Action
+|level = 24
+|boostable = Yes
+|xp = 19.5
+}}
+
+==Comparison==
+===Required materials===
+{| class="wikitable"
+!colspan=2| Raft
+!
+!colspan=2| Skiff
+!
+!colspan=2| Sloop
+|-
+|{{plinkt|Oak logs}} x 5
+!
+|{{plinkt|Oak logs}} x 10
+!
+|{{plinkt|Oak logs}} x 15
+|-
+|{{plinkt|Iron nails}} x 20
+!
+|{{plinkt|Iron nails}} x 40
+!
+|{{plinkt|Iron nails}} x 60
+|-
+|{{plinkt|Bolt of linen}} x 5
+!
+|{{plinkt|Bolt of linen}} x 5
+!
+|{{plinkt|Bolt of linen}} x 10
+|}
+
+===Mast and sails===
+{{Boat Mast and sails Stats}}
+
+==Creation==
+'''Ingredients and requirements are different for each of the three types of boats. Select the type below for accurate information.'''
+{{Switch infobox
+|text1 = Raft
+|item1 = 
+{{Recipe
+|skill1 = Sailing
+|skill1lvl = 24
+|skill1boostable = Yes
+|skill1exp = 0
+|skill2 = Construction
+|skill2lvl = 11
+|skill2boostable = Yes
+|skill2exp = 28
+|members = Yes
+|ticks = 5
+|facilities = Boat schematics
+|mat1 = Oak logs
+|mat1quantity = 5
+|mat2 = Iron nails
+|mat2quantity = 20
+|mat3 = Bolt of linen
+|mat3quantity = 5
+|output1= Oak mast and linen sails
+|output1pic = Oak mast and linen sails icon
+|output1subtxt = Raft
+}}
+|text2 = Skiff
+|item2 = 
+{{Recipe
+|skill1 = Sailing
+|skill1lvl = 24
+|skill1boostable = Yes
+|skill1exp = 0
+|skill2 = Construction
+|skill2lvl = 11
+|skill2boostable = Yes
+|skill2exp = 36
+|members = Yes
+|ticks = 5
+|facilities = Boat schematics
+|mat1 = Oak logs
+|mat1quantity = 10
+|mat2 = Iron nails
+|mat2quantity = 40
+|mat3 = Bolt of linen
+|mat3quantity = 5
+|output1= Oak mast and linen sails
+|output1pic = Oak mast and linen sails icon
+|output1subtxt = Skiff
+}}
+|text3 = Sloop
+|item3 = 
+{{Recipe
+|skill1 = Sailing
+|skill1lvl = 50
+|skill1boostable = No
+|skill1exp = 0
+|skill2 = Construction
+|skill2lvl = 11
+|skill2boostable = Yes
+|skill2exp = 46
+|members = Yes
+|ticks = 5
+|facilities = Boat schematics
+|mat1 = Oak logs
+|mat1quantity = 15
+|mat2 = Iron nails
+|mat2quantity = 60
+|mat3 = Bolt of linen
+|mat3quantity = 10
+|output1= Oak mast and linen sails
+|output1pic = Oak mast and linen sails icon
+|output1subtxt = Sloop
+}}}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 5 November 2025
+|update = Sailing Technical Pre-Release
+|change = The object was added to the game but unobtainable.
+}}
+{{Subject changes footer}}
+
+{{Shipbuilding}}

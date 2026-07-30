@@ -1,0 +1,70 @@
+{{Infobox Activity
+|name = Poachers
+|image = [[File:Forestry - poachers.png|250px]]
+|release = [[25 October]] [[2023]]
+|update = Forestry: Part Two
+|type = Forestry
+|members = Yes
+|location = Various
+|skills = [[Woodcutting]], [[Hunter]]
+|currency = [[Anima-infused bark]]
+|map = No
+|leagueRegion = General
+}}
+'''Poachers''' is a group [[Forestry#Forestry events|Forestry event]] where players attempt to disarm [[fox trap]]s to prevent [[poacher]]s from capturing a [[frightened fox]].
+
+==Overview==
+The goal of this event is for players to disarm as many traps as possible to save the fox from being captured. Players earn both [[Woodcutting]] and [[Hunter]] experience as well as [[anima-infused bark]] whilst disarming these traps. However, not disarming the traps will damage the fox, and if more than two traps are left up, it will be captured and end the event. Players can prevent this by working together and disarming all of the traps to free the fox until the poachers give up and flee. If the players disarm all the traps within the given period and the fox survives, players can earn bonus Woodcutting experience and anima bark that scales with each player's contribution.
+
+==How to play==
+The length of this event is one minute and 50 seconds. During this event, a random poacher will lay down a trap every five seconds up to 15 traps. This gives players a chance to spot where each trap is to save the fox from walking over and dying from the traps. The fox has a starting 100 [[Hitpoints]], and each trap damages the fox by 33-34 Hitpoints if the trap is not disarmed in time. Thus, it is important not to miss more than two traps or the fox will die, the event will fail, and no bonus experience, anima-infused bark, or unique will be awarded. In this case, every player who attempted to disarm at least one trap will receive the message, {{mes|Unfortunately you weren't able to save the fox from the poachers...|colour=red}}
+
+A trap is considered disarmed if the player receives the message in the game chatbox saying, {{mes|You successfully disarm the fox trap.}}
+
+{{Skill info
+|name = Experience per disarmed fox trap
+|skill1name = Woodcutting
+|skill2name = Hunter
+|skill1lvl = 1
+|skill2lvl = 1
+|skill1exp = 1.5{{X}}Woodcutting Level
+|skill2exp = 0.5{{X}}Hunter Level
+}}
+
+==Rewards==
+{{DropLogProject|kills=2850739}}
+
+If the event is completed, all players who disarmed at least 1 of the 15 traps will receive rewards that scale with their contribution. These rewards include bonus Woodcutting experience, bonus anima-infused bark, and a chance of obtaining a [[fox whistle]]. Below are formulas for receiving both bonus Woodcutting experience and anima-infused bark:  
+
+'''Woodcutting:''' <math>Bonus \thickapprox {400 + 14.45 \times Woodcutting\, Level}</math>
+
+'''Anima bark:''' <math>Bonus = \begin{cases} 11 \times n, & \text{if }n\text{ is less than 15 traps} \\ 160, & \text{if }n\text{ is all 15 traps disarmed} \end{cases}</math>
+
+The maximum amount of bonus Woodcutting experience is 1,845 at Woodcutting Level 99, whilst the maximum amount of bonus anima bark is 160 with 15 disarmed traps, depending on the individual's contribution.   
+
+{{DropsTableHead|leagueRegion=General}}
+{{DropsLineReward|name=Anima-infused bark|quantity=11|rarity=4/5|raritynotes={{Refn|Bonus anima bark is determined by the individual number of traps disarmed per player.|group=d|name=bark}}|gemw=no}}
+{{DropsLineReward|name=Anima-infused bark|quantity=12|rarity=1/5|raritynotes={{Refn|group=d|name=bark}}|gemw=no}}
+{{DropsLineReward|name=Fox whistle|quantity=1|rarity=1/30|gemw=no}}
+{{DropsTableBottom}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 5 February 2025
+|update = Royal Titans
+|change = The drop rate for the fox whistle has been adjusted to 1 in 30 (previously 1 in 90 and 1 in 45).
+}}
+{{Subject changes
+|date = 1 November 2023
+|update = Forestry Tweaks, Security & More
+|change = NPCs that spawn as part of the Poacher event will no longer spawn indoors.
+}}
+{{Subject changes
+|date = 12 July 2023
+|update = Forestry: Part One - Further Changes
+|change = Box traps, fires, and flowers from mithril seeds are now removed if on a tile where forestry events can spawn.
+}}
+{{Subject changes footer}}
+
+{{Forestry}}

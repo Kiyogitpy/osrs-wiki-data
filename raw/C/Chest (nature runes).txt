@@ -1,0 +1,67 @@
+{{External|rs=Secure Chest (nature runes)|rsc=Chest (Nature-Rune)}}
+{{Infobox Scenery
+|name = Chest
+|image = [[File:Chest (object).png|250px]]
+|release = [[30 April]] [[2002]]
+|update = Latest RuneScape News (30 April 2002)
+|members = Yes
+|quest = No
+|location = Various
+|options = Open, Search for traps
+|examine = I wonder what's inside it.
+|map = No
+|id = 11736
+|leagueRegion = Kandarin, Fremennik, Wilderness
+}}
+'''Chests''' can be found in various locations requires 28 [[Thieving]], and each chest gives 25 [[experience]] upon looting. Once unlocked, these chests will lock themselves after 15 seconds. Players must right click and "Search for traps;" failure to do so results in the player taking <math>\lfloor CurrentHitpoints \times \frac{12}{100} \rfloor + 3</math> [[Hitpoints|damage]]. The chest will always yield one [[nature rune]] and 3 [[coins]] when successfully opened.
+
+==Locations==
+{{ObjectTableHead}}
+{{ObjectLocLine
+|name = Chest
+|location = [[East Ardougne]] {{FloorNumber|uk=1}}
+|members = Yes
+|mapID = 0
+|plane = 1
+|2614,3314|2671,3301
+|mtype = pin
+|leagueRegion = Kandarin
+}}
+{{ObjectLocLine
+|name = Chest
+|location = [[Skulgrimen's Battle Gear]] {{FloorNumber|uk=1}}
+|members = Yes
+|mapID = 0
+|plane = 1
+|2668,3693
+|mtype = pin
+|leagueRegion = Fremennik
+}}
+{{ObjectLocLine
+|name = Chest
+|location = [[Pirates' Hideout]]
+|members = Yes
+|mapID = 0
+|plane = 0
+|3042,3949
+|mtype = pin
+|leagueRegion = Wilderness
+}}
+{{ObjectTableBottom}}
+
+==Thieving info==
+{{Thieving info
+|name = Chest
+|level = 28
+|xp = 25
+|type = Chest
+}}
+
+{{DropsTableHead}}
+{{DropsLineSkill|name=Nature rune|quantity=1|rarity=Always|skill=Thieving}}
+{{DropsLineSkill|name=Coins|quantity=3|rarity=Always|skill=Thieving}}
+{{DropsTableBottom}}
+
+[[Category:Thieving]]
+[[Category:Wilderness]]
+{{chests}}

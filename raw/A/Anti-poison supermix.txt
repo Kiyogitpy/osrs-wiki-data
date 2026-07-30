@@ -1,0 +1,72 @@
+{{External|rs=Super antipoison mix}}
+{{Infobox Item
+|defver = 2
+|version1 = 1 dose
+|version2 = 2 dose
+|bucketname1 = (1)
+|bucketname2 = (2)
+|name1 = Anti-poison supermix(1)
+|name2 = Anti-poison supermix(2)
+|image1 = [[File:Anti-poison supermix(1).png]]
+|image2 = [[File:Anti-poison supermix(2).png]]
+|release = [[3 July]] [[2007]]
+|update = Barbarian Training
+|members = Yes
+|quest = No
+|tradeable = Yes
+|equipable = No
+|stackable = No
+|noteable = Yes
+|options = Drink, Empty, Drop
+|examine1 = One dose of fishy super antipoison potion.
+|examine2 = Two doses of fishy super antipoison potion.
+|value1 = 144
+|value2 = 216
+|weight1 = 0.045
+|weight2 = 0.075
+|exchange = Yes
+|id1 = 11475
+|id2 = 11473
+}}
+{{Synced switch
+|version1 = [[File:Anti-poison supermix(1) detail.png|left|130px]]
+|version2 = [[File:Anti-poison supermix(2) detail.png|left|130px|class=pageimage]]
+}}
+'''Anti-poison supermix''' is a [[barbarian potion]] that acts as an [[Antipoison]] and provides [[poison]] immunity for 6 minutes, while also healing 6 [[Hitpoints]]. It is made by adding [[caviar]] to a [[superantipoison(2)]], requiring level 51 [[Herblore]] and giving 35 [[experience]]. This mix can only be created after completing the [[Herblore]] part of [[Barbarian training]] with [[Otto Godblessed]].
+
+Drinking a sip of the potion gives the message ''"You drink the lumpy potion"''. If the player drinks all doses or empties the potion, it will become a regular empty [[vial]].
+
+==Creation==
+{{Recipe
+|skill1 = Herblore
+|skill1lvl = 51
+|skill1boostable = Yes
+|skill1exp = 35
+|notes = {{SCP|Quest}} Learn [[Barbarian_Training#Barbarian_Herblore| Barbarian Herblore]]
+|members = Yes
+|ticks = 2
+|mat1 = Superantipoison(2)
+|mat2 = Caviar
+|output1 = Anti-poison supermix(2)
+}}
+
+==Item sources==
+===Anti-poison supermix(2)===
+{{Drop sources|Anti-poison supermix(2)}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 15 April 2016
+|update = Bank Placeholder Feedback Changes
+|change = Half full potions could now be turned into bank placeholders.
+}}
+{{Subject changes
+|date = 26 February 2015
+|update = The Grand Exchange
+|change = The item was renamed from "Anti-p supermix" to "Anti-poison supermix".
+}}
+{{Subject changes footer}}
+
+{{Potions}}
+[[Category:Items storable in the potion storage]]

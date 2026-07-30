@@ -1,0 +1,72 @@
+{{#switch:{{Max|
+  {{#expr:107.78 * {{GEP|Elkhorn coral}} - 2 * {{GEP|Elkhorn frag}} - 10 * {{GEP|Giant seaweed}}}}|
+  {{#expr:107.78 * {{GEP|Pillar coral}} - 2 * {{GEP|Pillar frag}} - 10 * {{GEP|Elkhorn coral}}}}|
+  {{#expr:107.78 * {{GEP|Umbral coral}} - 2 * {{GEP|Umbral frag}} - 10 * {{GEP|Pillar coral}}}}
+}}<!--
+-->|{{#expr:107.78 * {{GEP|Elkhorn coral}} - 2 * {{GEP|Elkhorn frag}} - 10 * {{GEP|Giant seaweed}}}} =
+  {{#vardefine:coral|Elkhorn coral}}
+  {{#vardefine:frag|Elkhorn frag}}
+  {{#vardefine:protection|Giant seaweed}}<!--
+-->|{{#expr:107.78 * {{GEP|Pillar coral}} - 2 * {{GEP|Pillar frag}} - 10 * {{GEP|Elkhorn coral}}}} =
+  {{#vardefine:coral|Pillar coral}}
+  {{#vardefine:frag|Pillar frag}}
+  {{#vardefine:protection|Elkhorn coral}}<!--
+-->|{{#expr:107.78 * {{GEP|Umbral coral}} - 2 * {{GEP|Umbral frag}} - 10 * {{GEP|Pillar coral}}}} =
+  {{#vardefine:coral|Umbral coral}}
+  {{#vardefine:frag|Umbral frag}}
+  {{#vardefine:protection|Pillar coral}}<!--
+-->}}<!--
+-->
+{{Mmgtable recurring
+|Activity = Growing coral
+|Image = [[File:{{#var:coral}} detail.png|100px]]
+|Activity Time = 3
+|Recurrence Time = 160 minutes
+|Skill = {{SCP|Farming|28 or higher}}
+|Item = [[Medallion of the deep]], or [[fishbowl helmet]] and [[diving apparatus]]
+|Quest = [[Troubled Tortugans]]
+|Input1 = {{#var:frag}}
+|Input1num = 2
+|Input2 = {{#var:protection}}
+|Input2num = 10
+|Other Benefits = {{SCP|Farming|Varies}}
+|Output1 = {{#var:coral}}
+|Output1num = 107.78
+|Location = [[Coral Nurseries]]
+|Category = Farming
+|Details = 
+This money making guide assumes an average yield with 99 [[Farming]], an [[attas plant]], and [[magic secateurs]]. Yield scales greatly with an attas plant, thus it is highly recommended to have active for maximum profits.
+
+[[Frags]] can be grown in the [[coral nurseries]] after the completion of [[Troubled Tortugans]]. The fastest method to get to the coral nurseries is teleporting to [[Deepfin Point]], chartering a ship to the Summer Shore and taking the rowboat to the eastern coast; alternatively, [[fairy ring]] {{Fairycode|cjq}} is somewhat close. Diving underwater requires either a [[medallion of the deep]] or both [[fishbowl helmet]] and [[diving apparatus]].
+
+Coral cannot be composted so the use of protection is highly recommended. The table below shows the profit per instance for all three coral types, assuming 99 [[Farming]] and [[magic secateurs]], as well as the presence (or not) of an [[attas plant]].
+}}
+{| class="wikitable"
+! !!Coral !! Farming level !! Frag cost (2×) !! Protection cost (10×) !! Coral price!! Profit per instance<br>(with attas) !! Profit per instance<br>(without attas)
+|-
+| {{plinkt|Elkhorn coral}}
+| 28
+| {{Coins|{{#expr:2 * {{GEP|Elkhorn frag}}}}}}
+| {{Coins|{{#expr:10 * {{GEP|Giant seaweed}}}}}}
+| {{Coins|{{#expr:{{GEP|Elkhorn coral}}}}}}
+| {{Coins|{{#expr:107.78 * {{GEP|Elkhorn coral}} - 2 * {{GEP|Elkhorn frag}} - 10 * {{GEP|Giant seaweed}}}}}}
+| {{Coins|{{#expr:68.26 * {{GEP|Elkhorn coral}} - 2 * {{GEP|Elkhorn frag}} - 10 * {{GEP|Giant seaweed}}}}}}
+|-
+| {{plinkt|Pillar coral}}
+| 52
+| {{Coins|{{#expr:2 * {{GEP|Pillar frag}}}}}}
+| {{Coins|{{#expr:10 * {{GEP|Elkhorn coral}}}}}}
+| {{Coins|{{#expr:{{GEP|Pillar coral}}}}}}
+| {{Coins|{{#expr:107.78 * {{GEP|Pillar coral}} - 2 * {{GEP|Pillar frag}} - 10 * {{GEP|Elkhorn coral}}}}}}
+| {{Coins|{{#expr:68.26 * {{GEP|Pillar coral}} - 2 * {{GEP|Pillar frag}} - 10 * {{GEP|Elkhorn coral}}}}}}
+|-
+| {{plinkt|Umbral coral}}
+| 77
+| {{Coins|{{#expr:2 * {{GEP|Umbral frag}}}}}}
+| {{Coins|{{#expr:10 * {{GEP|Pillar coral}}}}}}
+| {{Coins|{{#expr:{{GEP|Umbral coral}}}}}}
+| {{Coins|{{#expr:107.78 * {{GEP|Umbral coral}} - 2 * {{GEP|Umbral frag}} - 10 * {{GEP|Pillar coral}}}}}}
+| {{Coins|{{#expr:68.26 * {{GEP|Umbral coral}} - 2 * {{GEP|Umbral frag}} - 10 * {{GEP|Pillar coral}}}}}}
+|}
+{{Money making}}
+[[Category:MMG/Recurring]]

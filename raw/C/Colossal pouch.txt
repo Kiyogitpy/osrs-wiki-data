@@ -1,0 +1,134 @@
+{{External|rs=Expansive pouch}}
+{{Infobox Item
+|version1 = New
+|version2 = Degraded
+|name = Colossal pouch
+|image1 = [[File:Colossal pouch.png]]
+|image2 = [[File:Colossal pouch (degraded).png]]
+|release = [[23 March]] [[2022]]
+|update = Guardians of the Rift Launch
+|members = Yes
+|quest = No
+|tradeable = No
+|equipable = No
+|stackable = No
+|noteable = No
+|options = Fill, Empty, Check, Drop
+|examine = A colossal-sized pouch used for storing essence.
+|value = 1200
+|alchable = No
+|weight = 1.000
+|id1 = 26784
+|id2 = 26786
+}}
+{{Synced switch
+|version1 = [[File:Colossal pouch detail.png|left|150px]]
+|version2 = [[File:Colossal pouch (degraded) detail.png|left|150px]]
+}}
+The '''colossal pouch''' is the largest of the five [[essence pouch]]es and can hold up to 40 [[rune essence|rune]], [[pure essence|pure]], [[daeyalt essence|daeyalt]], or [[guardian essence]] for use in the [[Runecraft]] [[skill]]. The pouch is made by using an [[abyssal needle]] to stitch together a [[Small pouch|small]], [[Medium pouch|medium]], [[Large pouch|large]], and [[giant pouch]], which requires the unboosted levels of 25 Runecraft and 56 [[Crafting]].{{CiteTwitter|author=Mod Ash|url=https://twitter.com/JagexAsh/status/1507054773408784392|date=24 March 2022|archiveurl=https://reldo.runescape.wiki/i/107468|archivedate=8 April 2022|quote=It checks this [base stats] when you're creating it [colossal pouch] too, and it looks to me like boosts wouldn't be accepted for either stat.}} The pouches must be in their non-degraded state to be used in crafting.
+
+Players cannot receive additional essence pouches if they own a colossal pouch. Should the player lose their colossal pouch, they must use a regular [[needle]] on the [[Rewards Guardian]] to obtain another abyssal needle, as well as reacquire the pouches.
+
+When players create a colossal pouch, the chatbox will state {{Mes|You attempt to stitch together all of the pouches. It's difficult, but you eventually craft a strange, kind of gross, fleshy container. It seems capable of storing up to X essence.}}, with X being the capacity depending on your Runecraft level. Attempting to make a colossal pouch without the required Crafting level will give the message {{Mes|You need level 56 Crafting to even attempt stitching these together.}}.
+
+During the [[Devious Minds]] [[quest]], a colossal pouch can be used to hold an [[Orb (Devious Minds)|orb]]. The pouch is '''not''' lost when used for the quest, stating "''The colossal pouch was so strong that it survived the blast from the glowing orb.''"
+
+==Capacity==
+The maximum essence held by the pouch scales with the player's Runecraft level.<ref>{{PlainCiteNews|url=https://secure.runescape.com/m=news/guardians-of-the-rift-changes-out-now?oldschool=1|title=Guardians of the Rift Changes Out Now!|newsdate=November 13, 2024}}</ref>
+
+{| class="wikitable" style="text-align:center"
+! colspan="1"|Runecraft level
+!Capacity
+!Full uses before decay
+|-
+|25
+|8
+|40
+|-
+|50
+|16
+|20
+|-
+|75
+|27
+|11
+|-
+|85
+|40
+|8
+|}
+
+==Degrading==
+The pouch [[Degradation|degrades]] based on essence stored rather than how often it is used. At 85 [[Runecraft]], 320 essence (8 fills) can be stored before it degrades, after which the pouch degrades and holds less essence, starting at 35. Every two to three uses after results in five fewer essence that the pouch can hold, and it will eventually '''disintegrate completely''' if not repaired, and must be reacquired thereafter.
+
+When the pouch degrades, a message will appear in the [[Chatbox]] stating {{Mes|Your pouch has decayed through use.}} and the item in the inventory will darken.
+
+It can be repaired by talking to [[Dark Mage (Abyss)|Dark mage]] (either in person in the Abyss or through the [[NPC Contact]] spell) or [[Apprentice Cordelia]] at a cost of one [[abyssal pearl]], though this service requires 25 abyssal pearls to unlock first. 
+
+Like other pouches, it does not degrade if the player is wearing a [[Runecraft cape]], an [[abyssal lantern]] with redwood logs (only within [[Guardians of the Rift]]), or a [[max cape]].
+
+==Creation==
+{{Recipe
+|skill1 = Runecraft
+|skill1lvl = 25
+|skill1boostable = No
+|skill1exp = 0
+|skill2 = Crafting
+|skill2lvl = 56
+|skill2boostable = No
+|skill2exp = 1000
+|members = yes
+|ticks = 3
+|mat1 = Abyssal needle
+|mat1cost = no
+|mat2 = Small pouch
+|mat2cost = no
+|mat3 = Medium pouch
+|mat3cost = no
+|mat4 = Large pouch
+|mat4cost = no
+|mat5 = Giant pouch
+|mat5cost = no
+|output1 = Colossal pouch
+|output1cost = no
+}}
+
+==Products==
+{{Uses material list|Colossal pouch}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 8 January 2025
+|update = Run Energy Changes
+|change = The left-click/tap option on Runecrafting Pouches will now dynamically swap between “Fill” and “Empty”, depending on their status and what you have in your Inventory.
+}}
+{{Subject changes
+|date = 13 November 2024
+|update = Guardians of the Rift Changes Out Now!
+|change = The colossal pouch can now be used from level 25 Runecraft and capacity now scales with the player's Runecraft level.
+}}
+{{Subject changes
+|date = 
+|update = 
+|change = The colossal pouch is no longer destroyed during the [[Devious Minds]] quest.
+}}
+{{Subject changes
+|date = 31 March 2022
+|update = None
+|type = hotfix
+|change = The small and medium pouches are no longer re-obtainable after creating the colossal pouch.
+}}
+{{Subject changes footer}}
+
+==Trivia==
+* If players attempt to use a normal needle, the game chat will state "''The needle doesn't seem to be able to work with this kind of... material.''"
+* Using an abyssal needle on a colossal pouch results in the game chat stating "''You don't want to poke the pouch with a needle again. It was bad enough the first time.''"
+* The colossal pouch is based on a [https://www.reddit.com/r/2007scape/comments/98ocba/i_just_hit_96_rc_and_had_this_cool_idea/ suggestion] by Reddit user ''xiburnx''. It was featured on the [https://www.youtube.com/watch?v=BkRnaV1A2RE OSRS Q&A livestream] on 29 August 2018.
+
+==References==
+{{Reflist}}
+
+{{Guardians of the Rift}}
+{{Runecraft}}
+{{Storage Items}}

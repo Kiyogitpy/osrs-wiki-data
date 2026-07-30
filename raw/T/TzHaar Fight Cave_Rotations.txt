@@ -1,0 +1,150 @@
+{{General user notice|This page uses Javascript to determine the current time of the user accessing this page. Please ensure your browser has enabled Javascript.}}
+
+In order to complete the TzHaar Fight Caves in a more predictable or efficient manner, one can predict the spawn location of future waves. There are only 15 possible rotations that describe the spawn locations of the monsters. The rotation may be predicted based on two different techniques:
+* By checking which monsters spawn in the first two waves, the rotation can be determined in all but two rotations (which require 4 waves to make the distinction). For example, if in Wave 1, the first monster spawns centre, and then on Wave 2, the two monsters spawn in the north-west and south-west corner, the [[TzHaar Fight Cave/Rotations/1|Rotation 1]] will be in effect.
+* The rotation is determined by the exact time when the player enters the caves. The rotation that the player will do changes exactly at every minute, except for [[TzHaar Fight Cave/Rotations/4|Rotation 4]], which lasts for two minutes before changing.
+
+[[TzTok-Jad]] will always spawn at the same location as the monster that spawns in Wave 3.
+
+If trying to do the Fight Caves in the fastest time possible, Rotation 5 is typically preferred. Rotation 2 is the second best, being only very slightly less optimal. Rotation 2 currently has the world record
+
+{{FightCaveWave|wave = Wave|nw = NW|c = C|se = SE|s = S|sw = SW}}
+
+<!-- See [[MediaWiki:Gadget-fightcaverotations-core.js]] -->
+The current time is <span id='rotation-time' style='font-weight:bold'></span>.
+{| id='rotation-table' class="wikitable sortable"
+|-
+! colspan="7" |Rotation Guide
+|-
+! colspan='2' |Predicted Times
+!Wave 1
+!Wave 2
+!Wave 3<ref>[[TzTok-Jad]] will spawn at the same location as the monster that spawns in Wave 3.</ref>
+!Wave 4
+!Link
+|- id='rotation-5'
+| class='rotation-time-first' |
+| class='rotation-time-second' |
+|C
+|NW SW
+|SW
+|
+|[[TzHaar Fight Cave/Rotations/1|Rotation 1]]
+|- id='rotation-1'
+| class='rotation-time-first' |
+| class='rotation-time-second' |
+|C
+|S SE
+|SE
+|
+|[[TzHaar Fight Cave/Rotations/2|Rotation 2]]
+|- id='rotation-11'
+| class='rotation-time-first' |
+| class='rotation-time-second' |
+|C
+|SE SW
+|SW
+|
+|[[TzHaar Fight Cave/Rotations/3|Rotation 3]]
+|- id='rotation-0'
+| class='rotation-time-first' |
+| class='rotation-time-second' |
+|NW
+|C S
+|S
+|
+|[[TzHaar Fight Cave/Rotations/4|Rotation 4]] (lasts 2 minutes)
+|- id='rotation-10'
+| class='rotation-time-first' |
+| class='rotation-time-second' |
+|NW
+|C SE
+|SE
+|
+|[[TzHaar Fight Cave/Rotations/5|Rotation 5]]
+|- id='rotation-6'
+| class='rotation-time-first' |
+| class='rotation-time-second' |
+|NW
+|SW SE
+|SE
+|
+|[[TzHaar Fight Cave/Rotations/6|Rotation 6]]
+|- id='rotation-14'
+| class='rotation-time-first' |
+| class='rotation-time-second' |
+|S
+|NW C
+|C
+|S SE
+|[[TzHaar Fight Cave/Rotations/7|Rotation 7]]
+|- id='rotation-9'
+| class='rotation-time-first' |
+| class='rotation-time-second' |
+|S
+|NW C
+|C
+|SE SW
+|[[TzHaar Fight Cave/Rotations/8|Rotation 8]]
+|- id='rotation-2'
+| class='rotation-time-first' |
+| class='rotation-time-second' |
+|S
+|SE SW
+|SW
+|
+|[[TzHaar Fight Cave/Rotations/9|Rotation 9]]
+|- id='rotation-8'
+| class='rotation-time-first' |
+| class='rotation-time-second' |
+|SE
+|S NW
+|NW
+|
+|[[TzHaar Fight Cave/Rotations/10|Rotation 10]]
+|- id='rotation-3'
+| class='rotation-time-first' |
+| class='rotation-time-second' |
+|SE
+|SW C
+|C
+|
+|[[TzHaar Fight Cave/Rotations/11|Rotation 11]]
+|- id='rotation-12'
+| class='rotation-time-first' |
+| class='rotation-time-second' |
+|SE
+|SW S
+|S
+|
+|[[TzHaar Fight Cave/Rotations/12|Rotation 12]]
+|- id='rotation-4'
+| class='rotation-time-first' |
+| class='rotation-time-second' |
+|SW
+|C NW
+|NW
+|
+|[[TzHaar Fight Cave/Rotations/13|Rotation 13]]
+|- id='rotation-13'
+| class='rotation-time-first' |
+| class='rotation-time-second' |
+|SW
+|S NW
+|NW
+|
+|[[TzHaar Fight Cave/Rotations/14|Rotation 14]]
+|- id='rotation-7'
+| class='rotation-time-first' |
+| class='rotation-time-second' |
+|SW
+|SE S
+|S
+|
+|[[TzHaar Fight Cave/Rotations/15|Rotation 15]]
+|-
+|}
+{{Reflist}}
+
+{{TzHaar Fight Cave}}
+[[Category:Strategies]]

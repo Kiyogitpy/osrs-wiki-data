@@ -1,0 +1,133 @@
+{{External|rs}}
+{{Infobox Item
+|name = Ava's attractor
+|image = [[File:Ava's attractor.png]]
+|release = [[12 December]] [[2006]]
+|update = Animal Magnetism
+|members = Yes
+|quest = [[Animal Magnetism]]
+|tradeable = No
+|equipable = Yes
+|stackable = No
+|noteable = No
+|options = Wear, Commune, Drop
+|wornoptions = Commune
+|examine = A bagged chicken ready to serve you, magnet in claw.
+|value = 769
+|alchable = No
+|weight = 4.535
+|id = 10498
+}}
+[[File:Ava's attractor detail.png|left|130px]]
+'''Ava's attractor''' is an item awarded to the player by completing the quest [[Animal Magnetism]] if the player is below level 50 [[Ranged]]. It is equipped in the [[cape slot]], can pick up a player's ranged ammunition after they fire it, and every 3.5 minutes, will attract an assortment of metal ammunition. 
+
+It also provides a ranged attack bonus. It can also generate [[iron arrows]] into the player's [[ammo slot]] if it's empty or there are iron arrows in it. Like all of [[Ava's device]]s, the attractor won't work when metal torso armour is worn, as this will cause 'interference'. A list of metal torso armour that does '''not''' interfere with Ava's attractor can be found [[Ava's device#Metallic interference|here]].
+
+[[Ava]] will upgrade it to [[Ava's accumulator]] after the [[Animal Magnetism]] quest, provided the player has 50 [[Ranged]]. 75 [[steel arrow]]s must also be paid to Ava.
+
+The breakdown of the ammo recovery rate is as follows:
+* Break on impact: 20%
+* Drop onto floor: 20%
+* Recovered automatically: 60%
+
+==Combat stats==
+{{Infobox Bonuses
+|astab = 0
+|aslash = 0
+|acrush = 0
+|amagic = 0
+|arange = +2
+|dstab = 0
+|dslash = 0
+|dcrush = 0
+|dmagic = +2
+|drange = 0
+|str = 0
+|rstr = 0
+|mdmg = 0
+|prayer = 0
+|slot = cape
+|image = [[File:Ava's attractor equipped.png|130px]]
+|altimage = [[File:Ava's attractor equipped female.png|130px]]
+}}
+
+==Metal attraction==
+Approximately every 3.5 minutes, Ava's attractor will attract an assortment of iron items, provided that the player has moved at least three tiles since the last pickup.{{CiteTwitter|author=Mod Ash|url=https://twitter.com/JagexAsh/status/1617812869038616580|date=24 January 2023|archiveurl=https://reldo.runescape.wiki/i/107753|archivedate=24 January 2023}}
+
+Players can commune with the attractor to stop it from gathering junk by right-clicking "Commune" on the item while it is worn or in the inventory.
+
+<!--Asgarnia and Morytania OR Asgarnia and Fremennik-->
+{{DropsTableHead|leagueRegion=Asgarnia,Morytania}}
+{{DropsLineReward|name=Iron arrow|quantity=1|rarity=1975/2000}}
+{{DropsLineReward|name=Iron dart|quantity=1|rarity=5/2000}}
+{{DropsLineReward|name=Iron knife|quantity=1|rarity=5/2000}}
+{{DropsLineReward|name=Iron ore|quantity=1|rarity=5/2000}}
+{{DropsLineReward|name=Iron nails|quantity=1|rarity=5/2000}}
+{{DropsLineReward|name=Steel arrow|quantity=1|rarity=1/2000}}
+{{DropsLineReward|name=Broken arrow|quantity=1|rarity=1/2000}}
+{{DropsLineReward|name=Iron arrowtips|quantity=1|rarity=1/2000}}
+{{DropsLineReward|name=Iron med helm|quantity=1|rarity=1/2000}}
+{{DropsLineReward|name=Iron bar|quantity=1|rarity=1/2000}}
+{{DropsTableBottom}}
+
+==Products==
+{{Uses material list|Ava's attractor}}
+
+==Item sources==
+{{Store locations list|Ava's attractor}}
+
+==Cost saving benefits==
+The ammo retention of the attractor is more significant than it may initially seem. Using an infinite series, we can calculate the average number of shots you will fire per each ammo that you purchase.
+
+<math display="">\sum_{n=1}^\infty0.60^{n-1} = 2.5</math>
+
+So for each ammo purchased, you get roughly 2.5 shots fired, assuming the player is not picking up ammunition that falls onto the ground. In effect, this means that ammunition costs two and a half times less. Comparatively, [[Ava's accumulator|Ava's accumulator]] has a 72% ammunition retention rate giving an effective [[Ava's_accumulator#Cost_saving_benefits|3.57 shots fired]] per ammunition purchased. Note that if the player elects to pick up ammunition that falls on the ground while using Ava's attractor they will achieve the same rate as using an [[Ava's assembler]] without picking up ammunition, thereby cutting costs at the expense of more interaction.
+
+==Used in recommended equipment==
+{{Used in recommended equipment|Ava's attractor}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 21 October 2020
+|update = Halloween 2020
+|change = The item now has a "Drop" option instead of "Destroy". Previously, the destroy text was "I can buy a replacement from Ava in Draynor Manor; she will charge me 999 gold coins for this service."
+}}
+{{Subject changes
+|date = 14 October 2020
+|update = Volcanic Mine and Ava's Devices Changes
+|poll = Old School Content Poll 73: The :Joy: of Polls
+|change = Ava's attractor is no longer destroyed upon a non-PvP death.
+}}
+{{Subject changes
+|change = You can now choose to buy-X devices at once when right-clicking Ava and selecting 'Devices'.
+|date = 9 April 2015
+|update = Motherlode Expansion & More
+}}
+{{Subject changes
+|date = 22 January 2015
+|update = Zulrah, Bank Space & More
+|poll = Old_School_Content_Poll_29:_Grand_Exchange
+|change = The device is now able to grab ammo whether or not an obstacle is in the way.
+}}
+{{Subject changes
+|date = 5 June 2014
+|update = Bugfix update
+|change = Ava device ammo conservation no longer takes effect on F2P Worlds.
+}}
+{{Subject changes
+|date = 20 February 2014
+|poll = Old School feature poll 16
+|update = Happy Birthday!
+|change = Players may now toggle the collection of random metal items by right-clicking the accumulator and selecting "Commune".
+}} 
+{{Subject changes footer}}
+
+==References==
+{{Reflist}}
+
+{{Animal Magnetism}}
+{{Ranged armour}}
+{{Cape}}
+
+[[Category:Ranged armour]]

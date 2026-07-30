@@ -1,0 +1,119 @@
+{{Infobox Item
+|name = Seeking broad arrows
+|image = [[File:Seeking broad arrows 1.png]] [[File:Seeking broad arrows 2.png]] [[File:Seeking broad arrows 3.png]] [[File:Seeking broad arrows 4.png]] [[File:Seeking broad arrows 5.png]]
+|release = [[30 June]] [[2026]]
+|update = The Blood Moon Rises - Out Today!
+|members = Yes
+|quest = No
+|tradeable = No
+|placeholder = Yes
+|equipable = Yes
+|stackable = Yes
+|noteable = No
+|options = Wield, Drop
+|examine = Bloodwood-treated arrows with a wider than normal tip.
+|value = 60
+|weight = 0.000
+|id = 33601
+}}
+[[File:Seeking broad arrows detail.png|150px|left]]
+'''Seeking broad arrows''' are [[seeker arrows|an improved variant]] of [[broad arrow]]s, boasting a +20 ranged attack bonus over their regular variants, as well as increasing the player's minimum hit from 1 to 3 upon a [[successful hit]].
+
+Seeking broad arrows can be made through several ways:
+* Attaching [[broad arrowheads]] to [[seeking headless arrow]]s, requiring level 52 [[Fletching]] and granting 150 experience per set of 15.
+* Using seeking headless arrows on broad arrows to create them in sets of 150. No experience is given for this.
+* Using a [[bucket of bloodwood sap]] directly on broad arrows to create them in sets of 15 per bucket. This is never recommended, as the sap can treat higher tier logs that yield higher quantities of [[seeking arrow shaft]]s per log.
+
+==Combat stats==
+{{Infobox Bonuses
+|astab = 0
+|aslash = 0
+|acrush = 0
+|amagic = 0
+|arange = +20
+|dstab = 0
+|dslash = 0
+|dcrush = 0
+|dmagic = 0
+|drange = 0
+|str = 0
+|rstr = +28
+|mdmg = 0
+|prayer = 0
+|slot = ammo
+}}
+
+==Creation==
+<tabber>
+Arrowtips=
+{{Recipe
+|skill1 = Fletching
+|skill1lvl = 52
+|skill1boostable = Yes
+|skill1exp = 150
+|notes = {{SCP|Slayer}} Unlocked [[Broader fletching]] at a [[Slayer master]]
+|members = Yes
+|ticks = 2
+|mat1 = Broad arrowheads
+|mat1quantity = 15
+|mat2 = Seeking headless arrow
+|mat2quantity = 15
+|output1 = Seeking broad arrows
+|output1quantity = 15
+}}
+|-|
+Broad arrows=
+{{Recipe
+|skill1 = Fletching
+|skill1lvl = 1
+|skill1exp = 0
+|members = Yes
+|ticks = 2
+|mat1 = Broad arrows
+|mat1quantity = 150
+|mat2 = Seeking headless arrow
+|mat2quantity = 150
+|output1 = Seeking broad arrows
+|output1quantity = 150
+}}
+|-|
+Bloodwood sap=
+{{Recipe
+|skill1 = Fletching
+|skill1lvl = 1
+|skill1exp = 0
+|members = Yes
+|ticks = 1
+|mat1 = Bucket of bloodwood sap
+|mat1quantity = 1
+|mat2 = Broad arrows
+|mat2quantity = 15
+|output1 = Seeking broad arrows
+|output1quantity = 15
+}}
+</tabber>
+
+==Gallery==
+<gallery captionalign="center", widths="120">
+Seeking broad arrows 1 detail.png|1 seeking broad arrow
+Seeking broad arrows 2 detail.png|2 seeking broad arrows
+Seeking broad arrows 3 detail.png|3 seeking broad arrows
+Seeking broad arrows 4 detail.png|4 seeking broad arrows
+Seeking broad arrows detail.png|5 seeking broad arrows
+</gallery>
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 15 July 2026
+|update = The Blood Moon Rises & Bank Tags Tweaks
+|change = Players can now use seeking headless arrows directly on fully-made arrows to "upgrade" them to their seeking variant.
+}}
+{{Subject changes
+|date = 8 July 2026
+|update = The Blood Moon Rises Tweaks & Fixes
+|change = Seeking arrows now only provide a +20 ranged attack bonus when using [[bow]]s.
+}}
+{{Subject changes footer}}
+
+{{Arrow}}

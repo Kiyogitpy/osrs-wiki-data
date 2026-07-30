@@ -1,0 +1,313 @@
+{{External|rs}}
+'''Barrows equipment''' refers to a number of sets of combat [[equipment]] found in the [[Barrows]] [[minigame]]. There are six sets of Barrows equipment: four for [[Combat classes#Warrior|warriors]], one for [[Combat classes#Ranger|rangers]], and one for [[Combat classes#Mage|mages]]. Each set has four pieces: a two-handed weapon (except for [[Ahrim's Staff]], which after an update was changed to be a one-handed weapon like other staves in an effort to buff the weapon), a helmet, a torso piece, and legwear. When all four pieces for a particular brother are equipped, a [[special set effect]] is granted, which is different for each set. Additionally, the [[amulet of the damned]] enhances the set effects while equipped. Barrows sets cannot be made using the [[Smithing]] [[skill]].
+
+The [[Barrows gloves]], which also resemble a piece of Barrows armour, are not obtained through the Barrows minigame and instead can be purchased after full completion of the [[Recipe for Disaster]] quest.
+
+The equipment was given to the [[Barrows brothers]] by [[Sliske]], who had collected it during his trips to many distant lands.{{CiteLore|title=The Fall of Six|quote=His long years had taken him to many distant lands where he had collected much arcane knowledge and many artefacts of value and strength, and it was those very weapons and armours he had given them, that they now wielded, which granted them their desire.}}
+
+{{ToC}}
+{{Clear}}
+
+==Degrading==
+Barrows equipment [[degrades]] as it is used and has a total lifespan of '''15 hours of''' '''in-combat''' use. Degrading occurs even if the player is using protection prayers and/or not taking damage. Once fully degraded, the equipment becomes unequipable and must be repaired to be used once again. Equipment received from the [[Barrows]] minigame is fully repaired. Barrows equipment does not suffer in performance as it degrades, but will lose all stat bonuses as well as its set bonus (if wearing a full set) when it becomes fully degraded. Fully repaired Barrows items start out with no numbers in their names and degrade in increments of 25%. The first time it's used in combat, it will immediately become <''item name> 100,'' then upon further use ''75'', ''50'', ''25'' and finally ''0'' at which point the armour will be unusable until repaired (armour that reaches 0 whilst being worn will stay worn until removed, but cannot be reequipped if removed). Additionally, Barrows equipment may only be traded if fully repaired or fully degraded.
+
+Each quarter consists of 250 degradable points, and cause the item to decay into the next named degradation state once they are fully depleted. A piece of barrows equipment will immediately degrade by 1 point when the player enters combat, and deduct one point for every 54 seconds  (90 ticks) whilst still in combat.{{CiteTwitter|author=Mod Ash|url=https://twitter.com/JagexAsh/status/1138189134110109696|date=10 June 2019|archiveurl=https://reldo.runescape.wiki/i/99781|archivedate=7 March 2023|quote=I couldn't remember the exact time earlier. Turns out it's 90 ticks. And the health of a Barrows piece is 0-250 for each quarter, yes.}}
+
+When dropped, any piece of Barrows equipment will '''automatically degrade to 0'''. Players who attempt to drop Barrows equipment will receive a warning message about this.
+
+Barrows equipment stacks in bank with the corresponding [[item degradation]], so if a [[Karil's crossbow]] has a degradation level of 100, it will stack with another Karil's crossbow if it also has a degradation level of 100. The item with the same degradation level will be taken out with the same amount of hits as before, so if a Karil's crossbow 100 has 180 ticks left before it will go to level 75 degradation, and that same one is in a stack with another crossbow that has 900 ticks before it will degrade further, the one you take out of the stack will be the one with 180 ticks left.
+
+== Repairing ==
+There are two ways for a player to repair Barrows armour: talking to any of the NPCs listed below or repairing the pieces themselves using an [[armour stand]] in any [[player-owned house]]. The equipment can be repaired at any stage, and the cost will be adjusted according to how much it has degraded. The base repair cost of an item is determined by its internal degradation state (out of 1,000), multiplied by 100 coins when repairing a weapon; 90 coins when repairing a body slot item; 80 coins for a leg slot item; and finally 60 coins for a helmet.{{CiteTwitter|author=Mod Ash|url=https://twitter.com/JagexAsh/status/1346729715323834370|date=6 January 2021|archiveurl=https://reldo.runescape.wiki/i/107547|archivedate=27 January 2023|quote=It's based on the notional degradation state multiplied by 60 coins for a helm, 100 coins for a weapon, 90 coins for the body armour and 80 coins for the leg armour.}}
+
+The following NPCs can repair the armour:
+
+* [[Bob]] - the axe seller in [[Lumbridge]]
+* [[Tindel Marchant]] - the weapon and armour repairman at [[Port Khazard]]
+* [[Dunstan]] - the smith in [[Burthorpe]]
+* [[Squire (Void Knights)|Squire]] - in the workshop area of the [[Void Knights' Outpost]]
+* [[Aneirin]] - the armour seller in [[Prifddinas]]
+* [[Blacksmith]] - the blacksmith of [[Civitas illa Fortis]]
+
+It costs less to repair Barrows equipment at an [[armour stand]] compared to paying an NPC. Stat boosts do affect the price of repair. The formula used to calculate the cost at a repair stand is:
+
+<math>\text{Cost}_{AS} = \text{Cost}_{NPC} \times \left(1-\frac{\text{Smithing Level}}{200}\right)</math>
+
+A player with a [[Smithing]] level of 60, for instance, would pay 70% of normal cost:
+
+<math>1-\frac{60}{200} = \frac{70}{100}</math>
+
+Simply put, every 2 Smithing levels reduces the repair cost by 1% when compared to an NPC vendor. At level 99 this equals roughly 50% in savings.
+
+{| class="wikitable" style="text-align:center"
+!rowspan="2"| <small>Costs to repair<br>barrows equipment</small>
+!rowspan="2"| NPC
+!colspan="2"| POH Armour Stand
+|-
+! Level 1 Smithing
+! Level 99 Smithing
+|-
+! Helm
+| 60,000
+| 59,700
+| 30,300
+|-
+! Body
+| 90,000
+| 89,550
+| 45,450
+|-
+! Legs
+| 80,000
+| 79,600
+| 40,400
+|-
+! Weapon
+| 100,000
+| 99,500
+| 50,500
+|-
+! Total
+| '''330,000'''
+| '''328,350'''
+| '''166,650'''
+|}
+
+==Barrows item repairs calculator==
+{{Main|Calculator:Barrows item repair}}
+
+==Ahrim the Blighted (Magic)==
+{{Main|Ahrim the Blighted's equipment}}
+[[File:Blighted Aura.gif|frame|A player activating Ahrim's set effect, ''Blighted Aura''.]]
+70 [[Defence]] and 70 [[Magic]] are required to wear the armour. Also, 70 [[Attack]] and 70 Magic are required to wield the weapon. Ahrim's is the [[Magic armour]].
+
+'''Blighted Aura:''' Successful magical attacks have a 25% chance of lowering the enemy's [[Strength]] by 5 levels.
+
+{{Infotable Bonuses|Ahrim's hood#Undamaged|Ahrim's robetop#Undamaged|Ahrim's robeskirt#Undamaged|Ahrim's staff#Undamaged}}
+
+==Dharok the Wretched (Melee)==
+{{Main|Dharok the Wretched's equipment}}
+[[File:Wretched Strength.gif|right|frame|A player activating Dharok's set effect, ''Wretched Strength''.]]
+70 [[Defence]] is required to wear the armour, and 70 [[Attack]] and [[Strength]] are required to wield the weapon. Dharok's helm has less defence than that of the other melee brothers'. [[Dharok's]] is the Strength armour.
+
+'''Wretched Strength:''' Attacks do more damage as the player's [[Hitpoints]] decrease. The damage bonus per hitpoint increases based on the player's maximum hitpoints. Dharok's maximum potential is unleashed at 99 HP whereof a player can deal up to '''98%''' extra damage when at 1 health point.
+
+{{Infotable Bonuses|Dharok's helm#Undamaged|Dharok's platebody#Undamaged|Dharok's platelegs#Undamaged|Dharok's greataxe#Undamaged}}
+
+==Guthan the Infested (Melee)==
+{{Main|Guthan the Infested's equipment}}
+[[File:Infestation.gif|frame|A player activating Guthan's set effect, ''Infestation''.]]
+70 [[Defence]] is required to wear the armour, and 70 [[Attack]] is required to wield the weapon. Guthan's chainskirt has less defence than that of the other melee brothers'. [[Guthan's]] is the [[Hitpoints]] armour.
+
+'''Infestation:''' Attacks have a 25% chance of replenishing the player's health equal to the damage dealt.
+
+{{Infotable Bonuses|Guthan's helm#Undamaged|Guthan's platebody#Undamaged|Guthan's chainskirt#Undamaged|Guthan's warspear#Undamaged}}
+
+==Karil the Tainted (Ranged)==
+{{Main|Karil the Tainted's equipment}}
+[[File:Tainted Shot.gif|frame|A player activating Karil's set effect, ''Tainted Shot''.]]
+70 [[Defence]] and 70 [[Ranged]] are required to wear the armour, and 70 Ranged is required to wield the weapon. [[Karil's]] is the [[Ranged armour]]. Note that Karil's has the highest [[Magic]] Defence of all the Barrows equipment. It has some of the best magical Defence available in the game, greater than [[Black d'hide armour|black d'hide]] and just behind [[Armadyl armour|Armadyl ranged gear]].
+
+'''Tainted Shot:''' Successful ranged attacks have a 25% chance of lowering the enemy's [[Agility]] level by 20%.
+
+{{Infotable Bonuses|Karil's coif#Undamaged|Karil's leathertop#Undamaged|Karil's leatherskirt#Undamaged|Karil's crossbow#Undamaged}}
+
+==Torag the Corrupted (Melee)==
+{{Main|Torag the Corrupted's equipment}}
+[[File:Corruption.gif|frame|A player activating Torag's set effect, ''Corruption''.]]
+70 [[Defence]] is required to wear the armour, and 70 [[Attack]] and 70 [[Strength]] is required to wield the weapon. [[Torag's]] is the Defence armour, as full Torag carries the highest overall Defence bonuses.
+
+'''Corruption:''' Successful [[melee]] attacks have a 25% chance of lowering the victim's [[run energy]] by 20%.
+
+{{Infotable Bonuses|Torag's helm#Undamaged|Torag's platebody#Undamaged|Torag's platelegs#Undamaged|Torag's hammers#Undamaged}}
+
+==Verac the Defiled (Melee)==
+{{Main|Verac the Defiled's equipment}}
+[[File:Defiler.gif|frame|A player activating Verac's set effect, ''Defiler''.]]
+70 [[Defence]] is required to wear the armour, and 70 [[Attack]] is required to wield the weapon. Verac's helm and plateskirt trade a small amount of Ranged defence for their prayer bonus, while the brassard is significantly weaker than the other brothers' platebodies. [[Verac's]] is the [[Prayer]] and Attack armour.
+
+'''Defiler:''' Attacks have a 25% chance of ignoring any armour, Defence, and [[protection prayers]].
+
+{{Infotable Bonuses|Verac's helm#Undamaged|Verac's brassard#Undamaged|Verac's plateskirt#Undamaged|Verac's flail#Undamaged}}
+
+==Prices==
+As barrows items have a "charges" mechanic that means they break when received as a drop from another player or when used until charges deplete, the price varies depending on whether they're [[Barrows equipment#Undamaged pieces|undamaged pieces]] or [[Barrows equipment#Broken pieces|broken pieces]]. The tables below show the prices of the individual items, the combined cost of the individual pieces in each set, and the cost of the [[item set]].
+
+===Undamaged pieces===
+Prices of fully repaired pieces on the Grand Exchange:
+{| class="wikitable sortable align-center-1 align-center-4"
+! colspan="2" | Set
+! Head
+! Body
+! Legs
+! Weapon
+! Total
+! [[Item set]]
+! Profit from combining<br/>into the set{{Refn|The price difference varies; check the prices before investing in this for profit|name=checkprice|group=t}}<br/>(Item set - Total)
+|-
+| {{plinkt|Dharok the Wretched's equipment|pic=Dharok's platebody}}
+| {{Coins|{{GEP|Dharok's helm}}}}
+| {{Coins|{{GEP|Dharok's platebody}}}}
+| {{Coins|{{GEP|Dharok's platelegs}}}}
+| {{Coins|{{GEP|Dharok's greataxe}}}}
+| {{Coins|{{GEP|Dharok's helm}} + {{GEP|Dharok's platebody}} + {{GEP|Dharok's platelegs}} + {{GEP|Dharok's greataxe}}}}
+| {{Coins|{{GEP|Dharok's armour set}}}}
+| {{Coins|{{GEP|Dharok's armour set}}-({{GEP|Dharok's helm}} + {{GEP|Dharok's platebody}} + {{GEP|Dharok's platelegs}} + {{GEP|Dharok's greataxe}})}}
+|-
+| {{plinkt|Guthan the Infested's equipment|pic=Guthan's platebody}}
+| {{Coins|{{GEP|Guthan's helm}}}}
+| {{Coins|{{GEP|Guthan's platebody}}}}
+| {{Coins|{{GEP|Guthan's chainskirt}}}}
+| {{Coins|{{GEP|Guthan's warspear}}}}
+| {{Coins|{{GEP|Guthan's helm}} + {{GEP|Guthan's platebody}} + {{GEP|Guthan's chainskirt}} + {{GEP|Guthan's warspear}}}}
+| {{Coins|{{GEP|Guthan's armour set}}}}
+| {{Coins|{{GEP|Guthan's armour set}}-({{GEP|Guthan's helm}} + {{GEP|Guthan's platebody}} + {{GEP|Guthan's chainskirt}} + {{GEP|Guthan's warspear}})}}
+|-
+| {{plinkt|Torag the Corrupted's equipment|pic=Torag's platebody}}
+| {{Coins|{{GEP|Torag's helm}}}}
+| {{Coins|{{GEP|Torag's platebody}}}}
+| {{Coins|{{GEP|Torag's platelegs}}}}
+| {{Coins|{{GEP|Torag's hammers}}}}
+| {{Coins|{{GEP|Torag's helm}} + {{GEP|Torag's platebody}} + {{GEP|Torag's platelegs}} + {{GEP|Torag's hammers}}}}
+| {{Coins|{{GEP|Torag's armour set}}}}
+| {{Coins|{{GEP|Torag's armour set}}-({{GEP|Torag's helm}} + {{GEP|Torag's platebody}} + {{GEP|Torag's platelegs}} + {{GEP|Torag's hammers}})}}
+|-
+| {{plinkt|Verac the Defiled's equipment|pic=Verac's brassard}}
+| {{Coins|{{GEP|Verac's helm}}}}
+| {{Coins|{{GEP|Verac's brassard}}}}
+| {{Coins|{{GEP|Verac's plateskirt}}}}
+| {{Coins|{{GEP|Verac's flail}}}}
+| {{Coins|{{GEP|Verac's helm}} + {{GEP|Verac's brassard}} + {{GEP|Verac's plateskirt}} + {{GEP|Verac's flail}}}}
+| {{Coins|{{GEP|Verac's armour set}}}}
+| {{Coins|{{GEP|Verac's armour set}}-({{GEP|Verac's helm}} + {{GEP|Verac's brassard}} + {{GEP|Verac's plateskirt}} + {{GEP|Verac's flail}})}}
+|-
+| {{plinkt|Ahrim the Blighted's equipment|pic=Ahrim's robetop}}
+| {{Coins|{{GEP|Ahrim's hood}}}}
+| {{Coins|{{GEP|Ahrim's robetop}}}}
+| {{Coins|{{GEP|Ahrim's robeskirt}}}}
+| {{Coins|{{GEP|Ahrim's staff}}}}
+| {{Coins|{{GEP|Ahrim's hood}} + {{GEP|Ahrim's robetop}} + {{GEP|Ahrim's robeskirt}} + {{GEP|Ahrim's staff}}}}
+| {{Coins|{{GEP|Ahrim's armour set}}}}
+| {{Coins|{{GEP|Ahrim's armour set}}-({{GEP|Ahrim's hood}} + {{GEP|Ahrim's robetop}} + {{GEP|Ahrim's robeskirt}} + {{GEP|Ahrim's staff}})}}
+|-
+| {{plinkt|Karil the Tainted's equipment|pic=Karil's leathertop}}
+| {{Coins|{{GEP|Karil's coif}}}}
+| {{Coins|{{GEP|Karil's leathertop}}}}
+| {{Coins|{{GEP|Karil's leatherskirt}}}}
+| {{Coins|{{GEP|Karil's crossbow}}}}
+| {{Coins|{{GEP|Karil's coif}} + {{GEP|Karil's leathertop}} + {{GEP|Karil's leatherskirt}} + {{GEP|Karil's crossbow}}}}
+| {{Coins|{{GEP|Karil's armour set}}}}
+| {{Coins|{{GEP|Karil's armour set}}-({{GEP|Karil's coif}} + {{GEP|Karil's leathertop}} + {{GEP|Karil's leatherskirt}} + {{GEP|Karil's crossbow}})}}
+|}
+{{Reflist|group=t}}
+
+===Broken pieces===
+The prices of broken pieces on the Grand Exchange can vary from the listed price due to low volume and people buying to repair and profit. It's recommended to check the price before investing large sums.
+{| class="wikitable sortable align-center-1 align-center-4"
+! colspan="2" | Set
+! Head
+! Body
+! Legs
+! Weapon
+! Fully degraded set total
+! [[Item set]]
+! Profit before repairs
+|-
+| {{plinkt|Dharok the Wretched's equipment|pic=Dharok's platebody 0}}
+| {{Coins|{{GEP|Dharok's helm 0}}}}
+| {{Coins|{{GEP|Dharok's platebody 0}}}}
+| {{Coins|{{GEP|Dharok's platelegs 0}}}}
+| {{Coins|{{GEP|Dharok's greataxe 0}}}}
+| {{Coins|{{GEP|Dharok's helm 0}} + {{GEP|Dharok's platebody 0}} + {{GEP|Dharok's platelegs 0}} + {{GEP|Dharok's greataxe 0}}}}
+| {{Coins|{{GEP|Dharok's armour set}}}}
+| {{Coins|{{GEP|Dharok's armour set}} - {{GEP|Dharok's helm 0}} - {{GEP|Dharok's platebody 0}} - {{GEP|Dharok's platelegs 0}} - {{GEP|Dharok's greataxe 0}}}}
+|-
+| {{plinkt|Guthan the Infested's equipment|pic=Guthan's platebody 0}}
+| {{Coins|{{GEP|Guthan's helm 0}}}}
+| {{Coins|{{GEP|Guthan's platebody 0}}}}
+| {{Coins|{{GEP|Guthan's chainskirt 0}}}}
+| {{Coins|{{GEP|Guthan's warspear 0}}}}
+| {{Coins|{{GEP|Guthan's helm 0}} + {{GEP|Guthan's platebody 0}} + {{GEP|Guthan's chainskirt 0}} + {{GEP|Guthan's warspear 0}}}}
+| {{Coins|{{GEP|Guthan's armour set}}}}
+| {{Coins|{{GEP|Guthan's armour set}} - {{GEP|Guthan's helm 0}} - {{GEP|Guthan's platebody 0}} - {{GEP|Guthan's chainskirt 0}} - {{GEP|Guthan's warspear 0}}}}
+|-
+| {{plinkt|Torag the Corrupted's equipment|pic=Torag's platebody 0}}
+| {{Coins|{{GEP|Torag's helm 0}}}}
+| {{Coins|{{GEP|Torag's platebody 0}}}}
+| {{Coins|{{GEP|Torag's platelegs 0}}}}
+| {{Coins|{{GEP|Torag's hammers 0}}}}
+| {{Coins|{{GEP|Torag's helm 0}} + {{GEP|Torag's platebody 0}} + {{GEP|Torag's platelegs 0}} + {{GEP|Torag's hammers 0}}}}
+| {{Coins|{{GEP|Torag's armour set}}}}
+| {{Coins|{{GEP|Torag's armour set}} - {{GEP|Torag's helm 0}} - {{GEP|Torag's platebody 0}} - {{GEP|Torag's platelegs 0}} - {{GEP|Torag's hammers 0}}}}
+|-
+| {{plinkt|Verac the Defiled's equipment|pic=Verac's brassard 0}}
+| {{Coins|{{GEP|Verac's helm 0}}}}
+| {{Coins|{{GEP|Verac's brassard 0}}}}
+| {{Coins|{{GEP|Verac's plateskirt 0}}}}
+| {{Coins|{{GEP|Verac's flail 0}}}}
+| {{Coins|{{GEP|Verac's helm 0}} + {{GEP|Verac's brassard 0}} + {{GEP|Verac's plateskirt 0}} + {{GEP|Verac's flail 0}}}}
+| {{Coins|{{GEP|Verac's armour set}}}}
+| {{Coins|{{GEP|Verac's armour set}} - {{GEP|Verac's helm 0}} - {{GEP|Verac's brassard 0}} - {{GEP|Verac's plateskirt 0}} - {{GEP|Verac's flail 0}}}}
+|-
+| {{plinkt|Ahrim the Blighted's equipment|pic=Ahrim's robetop 0}}
+| {{Coins|{{GEP|Ahrim's hood 0}}}}
+| {{Coins|{{GEP|Ahrim's robetop 0}}}}
+| {{Coins|{{GEP|Ahrim's robeskirt 0}}}}
+| {{Coins|{{GEP|Ahrim's staff 0}}}}
+| {{Coins|{{GEP|Ahrim's hood 0}} + {{GEP|Ahrim's robetop 0}} + {{GEP|Ahrim's robeskirt 0}} + {{GEP|Ahrim's staff 0}}}}
+| {{Coins|{{GEP|Ahrim's armour set}}}}
+| {{Coins|{{GEP|Ahrim's armour set}} - {{GEP|Ahrim's hood 0}} - {{GEP|Ahrim's robetop 0}} - {{GEP|Ahrim's robeskirt 0}} - {{GEP|Ahrim's staff 0}}}}
+|-
+| {{plinkt|Karil the Tainted's equipment|pic=Karil's leathertop 0}}
+| {{Coins|{{GEP|Karil's coif 0}}}}
+| {{Coins|{{GEP|Karil's leathertop 0}}}}
+| {{Coins|{{GEP|Karil's leatherskirt 0}}}}
+| {{Coins|{{GEP|Karil's crossbow 0}}}}
+| {{Coins|{{GEP|Karil's coif 0}} + {{GEP|Karil's leathertop 0}} + {{GEP|Karil's leatherskirt 0}} + {{GEP|Karil's crossbow 0}}}}
+| {{Coins|{{GEP|Karil's armour set}}}}
+| {{Coins|{{GEP|Karil's armour set}} - {{GEP|Karil's coif 0}} - {{GEP|Karil's leathertop 0}} - {{GEP|Karil's leatherskirt 0}} - {{GEP|Karil's crossbow 0}}}}
+|}
+
+==Gallery==
+<gallery style="text-align:left">
+File:Ahrim's robes equipped male.png|thumb|120px|Ahrim the Blighted's equipment on body type A.
+File:Ahrim's robes equipped female.png|thumb|120px|Ahrim the Blighted's equipment on body type B.
+File:Dharok's armour equipped male.png|thumb|120px|Dharok the Wretched's equipment on body type A.
+File:Dharok's armour equipped female.png|thumb|120px|Dharok the Wretched's equipment on body type B.
+File:Guthan's armour equipped male.png|thumb|120px|Guthan the Infested's equipment on body type A.
+File:Guthan's armour equipped female.png|thumb|120px|Guthan the Infested's equipment on body type B.
+File:Karil's armour equipped male.png|thumb|120px|Karil the Tainted's equipment on body type A.
+File:Karil's armour equipped female.png|thumb|120px|Karil the Tainted's equipment on body type B.
+File:Torag's armour equipped male.png|thumb|120px|Torag the Corrupted's equipment on body type A.
+File:Torag's armour equipped female.png|thumb|120px|Torag the Corrupted's equipment on body type B.
+File:Verac's armour equipped male.png|thumb|120px|Verac the Defiled's equipment on body type A.
+File:Verac's armour equipped female.png|thumb|120px|Verac the Defiled's equipment on body type B.
+</gallery>
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 8 January 2025
+|update = Run Energy Changes
+|change = Fixed an issue where pieces of Barrows kits would break prematurely when attempting to drop them with the 'valuable item' warning active.
+}}
+{{Subject changes
+|date = 18 June 2015
+|update = Multiple Clues & Midsummer
+|change = Degraded barrows equipment, mage arena capes and achievement diary reward items are now also protected on death, outside of PvP, in line with other untradeable items.
+}}
+{{Subject changes footer}}
+
+==Trivia==
+*Upon release, [[Barrows]] equipment did not [[degrade]]; it was changed about a week later in an [[Update:Barrows Changes and Other Tweaks|update]] due to outcry from players claiming it would devalue [[dragon equipment]].
+*Prior to an [[Update:General QoL!|update]], [[Guthan's chainskirt]] had transparent sections, similar to [[ghostly robes]].
+*[[Dharok's set]] is the only Barrows set that doesn't have an animation after activating its [[set effect]].
+*Despite being followers of Saradomin, Barrows equipment does not provide protection from Saradomin's followers in the [[God Wars Dungeon]] (and the [[Wilderness God Wars Dungeon|Wilderness variant]]).
+
+==References==
+{{Reflist}}
+
+{{Barrows equipment}}
+{{Equipment class}}
+[[Category:Armour]]
+[[Category:Equipment]]

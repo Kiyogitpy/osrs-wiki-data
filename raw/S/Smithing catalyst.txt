@@ -1,0 +1,199 @@
+{{Infobox Item
+|name = Smithing catalyst
+|image = [[File:Smithing catalyst.png]]
+|release = [[8 June]] [[2022]]
+|update = Giants' Foundry
+|members = Yes
+|quest = No
+|tradeable = No
+|equipable = No
+|stackable = No
+|noteable = 
+|options = Drop
+|examine = This makes smithing easier and more rewarding.
+|value = 100
+|weight = 0.028
+|id = 27017
+|leagueRegion = Desert
+}}
+[[File:Smithing catalyst detail.png|left|150px]]
+'''Smithing catalyst''' is a consumable item purchased from the [[Giants' Foundry]] [[Giants' Foundry Reward Shop|reward shop]] for 15 [[Foundry Reputation]]. 
+
+They are used when smelting [[bar]]s at a [[furnace]], or using the [[Superheat Item]] spell, to halve the amount of [[coal]] required per bar, whilst simultaneously providing double experience per bar consuming the catalyst in the process. The catalyst only works for bars that are produced using coal. The experience doubling effect works at the [[Blast Furnace]], but it does not reduce the amount of coal needed any further.
+
+Based on the opportunity cost of using Foundry Reputation to buy catalyst instead of [[Kovac's grog]] to sell on the [[Grand Exchange]], each Smithing catalyst costs {{NoCoins|{{#vardefineecho:catalystvalue|{{GEP|Kovac's grog}} * (15 / 300)}}|c}}.
+
+==Smelting experience==
+It should be noted that the catalyzed section only takes into account the opportunity cost of buying [[Kovac's grog]] instead. As acquiring the catalyst requires playing the [[Giants' Foundry]] instead of spending that time smelting metals, another opportunity cost applies not only to gold earnings, but to experience earnings as well.
+
+{| class="wikitable align-left-2 sortable" style="text-align:center;"
+! colspan="2" rowspan="2" | Bar
+! rowspan="2" | Level
+! colspan="3" | Regular Furnace
+! colspan="3" | [[Blast Furnace]]
+! colspan="3" | Catalyzed
+|-
+! XP
+! Profit/Loss
+! GP/XP
+! XP
+! Profit/Loss
+! GP/XP
+! XP
+! Profit/Loss
+! GP/XP
+|-
+| {{plinkt|Elemental metal|txt=Elemental}}
+| 20
+| 8 || {{Coins|{{#vardefineecho:elementalvalue|{{#expr: - {{GEP|Coal|4}}}}}}}} || {{Coins|{{#var:elementalvalue}} / 8}}
+| {{NA|colspan="3"}}
+| 16 || {{Coins|{{#var:elementalvalue}} - {{#var:catalystvalue}}}} || {{Coins|({{#var:elementalvalue}} - {{#var:catalystvalue}}) / 16}}
+|-
+| {{plinkt|Steel bar|txt=Steel}}
+| 30
+| 17.5 || {{Coins|{{#vardefineecho:steelvalue|{{#expr:{{GEP|Steel bar}} - {{GEP|Iron ore}} - {{GEP|Coal|2}}}}}}}} || {{Coins|{{#var:steelvalue}} / 17.5}}
+| 17.5 || {{Coins|{{#vardefineecho:steelbfvalue|{{#expr:{{GEP|Steel bar}} - {{GEP|Iron ore}} - {{GEP|Coal}}}}}}}} || {{Coins|{{#var:steelbfvalue}} / 17.5}}
+| 35 || {{Coins|{{#var:steelbfvalue}} - {{#var:catalystvalue}}}} || {{Coins|({{#var:steelbfvalue}} - {{#var:catalystvalue}}) / 35}}
+|-
+| {{plinkt|Lovakite bar|txt=Lovakite}}
+| 45
+| 20 || {{Coins|{{#vardefineecho:lovakitevalue|{{#expr: - {{GEP|Coal|2}}}}}}}} || {{Coins|{{#var:lovakitevalue}} / 20}}
+| {{NA|colspan="3"}}
+| 40 || {{Coins|{{#vardefineecho:lovakitecatvalue|{{#expr: - {{GEP|Coal}}}} - {{#var:catalystvalue}}}}}} || {{Coins|{{#var:lovakitecatvalue}} / 40}}
+|-
+| {{plinkt|Mithril bar|txt=Mithril}}
+| 50
+| 30 || {{Coins|{{#vardefineecho:mithrilvalue|{{#expr:{{GEP|Mithril bar}} - {{GEP|Mithril ore}} - {{GEP|Coal|4}}}}}}}} || {{Coins|{{#var:mithrilvalue}} / 30}}
+| 30 || {{Coins|{{#vardefineecho:mithrilbfvalue|{{#expr:{{GEP|Mithril bar}} - {{GEP|Mithril ore}} - {{GEP|Coal|2}}}}}}}} || {{Coins|{{#var:mithrilbfvalue}} / 30}}
+| 60 || {{Coins|{{#var:mithrilbfvalue}} - {{#var:catalystvalue}}}} || {{Coins|({{#var:mithrilbfvalue}} - {{#var:catalystvalue}}) / 60}}
+|-
+| {{plinkt|Adamantite bar|txt=Adamantite}}
+| 70
+| 37.5 || {{Coins|{{#vardefineecho:adamantitevalue|{{#expr:{{GEP|Adamantite bar}} - {{GEP|Adamantite ore}} - {{GEP|Coal|6}}}}}}}} || {{Coins|{{#var:adamantitevalue}} / 37.5}}
+| 37.5 || {{Coins|{{#vardefineecho:adamantitebfvalue|{{#expr:{{GEP|Adamantite bar}} - {{GEP|Adamantite ore}} - {{GEP|Coal|3}}}}}}}} || {{Coins|{{#var:adamantitebfvalue}} / 37.5}}
+| 75 || {{Coins|{{#var:adamantitebfvalue}} - {{#var:catalystvalue}}}} || {{Coins|({{#var:adamantitebfvalue}} - {{#var:catalystvalue}}) / 75}}
+|-
+| {{plinkt|Runite bar|txt=Runite}}
+| 85
+| 50 || {{Coins|{{#vardefineecho:runitevalue|{{#expr:{{GEP|Runite bar}} - {{GEP|Runite ore}} - {{GEP|Coal|8}}}}}}}} || {{Coins|{{#var:runitevalue}} / 50}}
+| 50 || {{Coins|{{#vardefineecho:runitebfvalue|{{#expr:{{GEP|Runite bar}} - {{GEP|Runite ore}} - {{GEP|Coal|4}}}}}}}} || {{Coins|{{#var:runitebfvalue}} / 50}}
+| 100 || {{Coins|{{#var:runitebfvalue}} - {{#var:catalystvalue}}}} || {{Coins|({{#var:runitebfvalue}} - {{#var:catalystvalue}}) / 100}}
+|}
+<references group="n" />
+
+==Optimal Inventory Setup==
+Smelting some of the higher ores leave several free inventory spaces. Due to the amount of inventory space taken up by smithing catalysts the number of bars produced is limited to 13, and smelting some bars may not require a full coal bag.
+
+{| class="wikitable align-left-1 align-left-3" style="text-align:center;"
+|+ Normal [[furnace]]s without a Coal Bag
+|-
+!colspan=2|Bar Type
+!Coal Needed
+!Primary Ore
+!Catalyst Needed
+! # of Free Inventory Spaces
+!Bar Yield
+!Smithing Experience
+|-
+|{{plinkt|Steel bar|txt=Steel}}
+|9
+|9 {{plink|Iron ore}}
+|9
+|1
+|9
+| 315 
+|-
+|{{plinkt|Lovakite bar|txt=Lovakite}}<ref name=":0">Can only be smelted in the [[Lovakite furnace]] in [[Lovakengj]].</ref>
+|9
+|9 {{plink|Lovakite ore}}
+|9
+| 1
+|9
+|360
+|-
+|{{plinkt|Mithril bar|txt=Mithril}}
+|14
+|7 {{plink|Mithril ore}}
+|7
+|0
+| 7
+|420
+|-
+|{{plinkt|Adamantite bar|txt=Adamantite}}
+|15
+|5 {{plink|Adamantite ore}}
+|5
+|3
+|5
+|375
+|-
+|{{plinkt|Runite bar|txt=Runite}}
+|16
+|4 {{plink|Runite ore}}
+|4
+|4
+|4
+|400
+|}
+
+{| class="wikitable align-left-1 align-left-3" style="text-align:center;"
+|+ Normal [[furnace]]s with a Coal Bag
+|-
+!colspan=2|Bar Type
+!Coal Needed (In Bag+In Inventory=Total)
+!Primary Ore
+!Catalyst Needed
+! # of Free Inventory Spaces
+!Bar Yield
+!Smithing Experience
+|-
+|{{plinkt|Steel bar|txt=Steel}}
+|13 + 0 = 13
+|13 {{plink|Iron ore}}
+|13
+|1
+|13
+| 455 
+|-
+|{{plinkt|Lovakite bar|txt=Lovakite}}<ref name=":0" />
+|13 + 0 = 13
+|13 {{plink|Lovakite ore}}
+|13
+| 1
+|13
+|520
+|-
+|{{plinkt|Mithril bar|txt=Mithril}}
+|26 + 0 = 26
+|13 {{plink|Mithril ore}}
+|13
+|1
+| 13
+|780
+|-
+|{{plinkt|Adamantite bar|txt=Adamantite}}
+|27 + 3 = 30
+|10 {{plink|Adamantite ore}}
+|10
+|4
+|10
+|750
+|-
+|{{plinkt|Runite bar|txt=Runite}}
+|27 + 9 = 36
+|9 {{plink|Runite ore}}
+|9
+|0
+|9
+|900
+|}
+<references responsive="1"></references>
+
+==Products==
+{{Uses material list|Smithing catalyst}}
+
+==Shop locations==
+{{Store locations list|Smithing catalyst}}
+
+{{Giants' Foundry}}
+[[Category:Collection log items]]

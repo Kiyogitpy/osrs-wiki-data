@@ -1,0 +1,99 @@
+{{Multi Infobox
+|text1 = Follower
+|item1 =
+{{Infobox NPC
+|name = Spooky chair
+|image = [[File:Spooky chair (follower).png|120px]]
+|release = [[15 October]] [[2025]]
+|update = Grid Master - Out Today!
+|members = No
+|location = [[Draynor Manor]]
+|options = Pick-up
+|examine = A spooky, portable chair.
+|map = No
+|id = 14815
+|leagueRegion = Misthalin
+}}
+|text2 = Item
+|item2 =
+{{Infobox Item
+|name = Spooky chair
+|image = [[File:Spooky chair.png]]
+|release = [[15 October]] [[2025]]
+|update = Grid Master - Out Today!
+|members = No
+|quest = No
+|tradeable = No
+|bankable = Yes
+|equipable = No
+|stackable = No
+|noteable = No
+|options = Drop, Spin, Destroy
+|destroy = '''Event:''' You can get a replacement from Draynor Manor.<br>'''Reward:''' You can get a replacement from Diango.
+|examine = It is indeed a very spooky chair.
+|value = 1
+|alchable = No
+|weight = 0.050
+|id = 31225
+|leagueRegion = Misthalin
+}}
+}}
+[[File:Spooky chair detail.png|100px|left]]
+The '''spooky chair''' is a reward from the [[2025 Halloween event]]. It acts as a [[pet]] when dropped and will return to the [[inventory]] after {{Ticks|20}}. It can be added to the [[menagerie]] in a [[player-owned house]]. As it is considered an extra rather than a pet, it counts towards the cap of 12 extras which can be stored in the menagerie at once.
+
+Upon returning to the inventory, a message shows: {{mes|The spooky chair makes its way back to you.}}. If the player has no inventory space, the chair will disappear, and instead a message shows: {{mes|The spooky chair doesn't feel wanted and returns to Diango in Draynor Village.}}. If the player enters an area where followers are not allowed, the chair will disappear and a message shows: {{mes|The spooky chair doesn't like this area and returns to Diango in Draynor Village.}}. Attempting to drop or spin the chair before completing the event gives this message: {{mes|You shouldn't play with the chair yet. Fred needs it!}}.
+
+{{Costume storage|toy box}}
+
+==Locations==
+{{LocTableHead}}
+{{LocLine
+|name = Spooky chair
+|location = [[Draynor Manor]]
+|levels = 1
+|members = No
+|mapID = 0
+|plane = 0
+|3116,3355|3111,3355|3106,3355|3124,3358|3107,3360|3102,3361|3095,3361|3110,3363|3118,3364|3115,3366|3106,3366|3110,3370|3114,3371|3105,3371
+|mtype = pin
+|version = Level 1
+|leagueRegion = Misthalin
+}}
+{{LocLine
+|name = Spooky chair
+|location = [[Groats' farm]]
+|levels = N/A
+|members = No
+|mapID = 0
+|plane = 0
+|mtype = pin
+|version = N/A
+|leagueRegion = Misthalin
+}}
+{{LocTableBottom}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 22 October 2025
+|update = Grid Master Rewards, Poll & New Player Improvements
+|change = 
+* The spooky chair can no longer be used to block [[Non-player character|NPCs]].
+* The spooky chair can now be placed in the [[menagerie]] of the [[player-owned house]].
+}}
+{{Subject changes
+|daterange = 15 - 17 October 2025
+|update = Grid Master - Out Today!
+|type = hotfix
+|change = Spooky chairs can no longer be drop-tricked. Players with more than one spooky chair in their inventory will lose all but one when it is dropped.
+}}
+{{Subject changes
+|date = 15 October 2025
+|update = Grid Master - Out Today!
+|type = hotfix
+|change = The spooky chair can no longer be taken into [[The Gauntlet|the Gauntlet]].
+}}
+{{Subject changes footer}}
+
+{{2025 Halloween event}}
+{{Halloween event rewards}}

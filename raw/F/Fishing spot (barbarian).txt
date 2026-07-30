@@ -1,0 +1,81 @@
+{{External|rs=Fishing spot (Otto's Grotto)}}
+{{Infobox NPC
+|name = Fishing spot
+|image = [[File:Fishing spot new.webp|300px]]
+|release = [[3 July]] [[2007]]
+|update = Barbarian Training
+|members = Yes
+|quest = [[Barbarian Training]]
+|location = '''See page'''
+|options = Use-rod
+|examine = I can see fish swimming in the water.
+|map = No
+|id = 1542,7323
+|leagueRegion = Kandarin, Kourend
+}}
+These '''fishing spots''' are used for [[Barbarian Fishing]], which requires completion of the fishing section of [[Barbarian Training]]. They can be found near [[Otto Godblessed]], south of the [[Barbarian Outpost]], and near the summit of [[Mount Quidamortem]]. Catching [[Leaping trout]], [[Leaping salmon]], and [[Leaping sturgeon]] here also grants [[Strength]] and [[Agility]] experience.
+
+==Location==
+{{ObjectTableHead}}
+{{ObjectLocLine
+|name = Fishing spot (barbarian)
+|location = [[Barbarian Outpost]]
+|members = Yes
+|mapID = 0
+|plane = 0
+|x:2504,y:3497|x:2520,y:3518|x:2506,y:3493|x:2500,y:3506|x:2500,y:3512
+|mtype = pin
+|leagueRegion = kandarin
+}}
+{{ObjectLocLine
+|name = Fishing spot (barbarian)
+|location = [[Mount Quidamortem]]
+|members = Yes
+|mapID = 0
+|plane = 0
+|x:1266,y:3541|x:1272,y:3546|x:1272,y:3547||x:1261,y:3542|x:1253,y:3542
+|mtype = pin
+|leagueRegion = kourend
+}}
+{{ObjectTableBottom}}
+
+==Bait==
+{{Fishing info
+|name = Fishing spot (barbarian)
+|skill2name = Strength
+|skill3name = Agility
+|skill1lvl = 48
+|skill2lvl = 15
+|skill3lvl = 15
+|skill1exp = Varies
+|skill2exp = Varies
+|tool = {{plink|Barbarian rod}}<br />OR<br />{{plink|Pearl barbarian rod}}
+|bait = {{plink|Fishing bait}}, {{plink|Feather}}, {{plink|roe}}, {{plink|caviar}}, {{plink|fish offcuts}}
+|bucket = No
+}}
+{{DropsTableHead}}
+{{DropsLineSkill|name=Leaping trout|quantity=1|rarity=common|skill=Fishing|level=48}}
+{{DropsLineSkill|name=Leaping salmon|quantity=1|rarity=common|skill=Fishing|level=58}}
+{{DropsLineSkill|name=Leaping sturgeon|quantity=1|rarity=common|skill=Fishing|level=70}}
+{{DropsLineSkill|name=Clue bottle (beginner)|quantity=1|rarity=Rare|skill=Fishing}}
+{{DropsLineSkill|name=Clue bottle (easy)|quantity=1|rarity=Rare|skill=Fishing}}
+{{DropsLineSkill|name=Clue bottle (medium)|quantity=1|rarity=Rare|skill=Fishing}}
+{{DropsLineSkill|name=Clue bottle (hard)|quantity=1|rarity=Very Rare|skill=Fishing}}
+{{DropsLineSkill|name=Clue bottle (elite)|quantity=1|rarity=Very Rare|skill=Fishing}}
+{{DropsTableBottom}}{{Skilling success chart|label=Barbarian rod fishing chance|cascade=yes|showbefore=no|label1=Leaping sturgeon|low1=8|high1=64|req1=70|color1=green|image1=Leaping sturgeon.png|label2=Leaping salmon|low2=16|high2=96|req2=58|color2=brown|image2=Leaping salmon.png|label3=Leaping trout|low3=32|high3=192|req3=48|color3=gray|image3=Leaping trout.png}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 21 October 2020
+|update = Halloween 2020
+|change = These fishing spots can no longer overlap each other.
+}}
+{{Subject changes
+|date = 17 July 2007
+|update = Game Improvements (July 2007)
+|change = The "Use Rod" option was renamed to "Use-rod".
+}}
+{{Subject changes footer}}
+
+{{Fishing spots}}

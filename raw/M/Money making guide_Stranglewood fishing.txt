@@ -1,0 +1,56 @@
+{{Mmgtable
+|Activity = Fishing at the [[Fishing spot (Stranglewood)]]
+|kph = 100
+|kph name = Fishes per hour
+|isperkill = yes
+|Image = [[File:Chromium ingot discovery.png|310px]]
+|Skill = {{SCP|Fishing|63}}+
+|Item = [[Fishing rod]]
+|Quest = [[Desert Treasure II]] (partial, but full completion needed for teleport)
+|Other = [[Fish barrel]] for increased AFK time, {{SCP|Fishing|99}} for faster catching, [[Rada's blessing 4]] for chance to double loot (but less afk). [[Elite Combat Achievements]] for increased clue scrolls. [[Strangled tablet]] teleport unlocked on a [[Ring of shadows]] and a [[Crafting cape]] for efficient banking.
+|Experience1 = Fishing
+|Experience1num = 7.5
+|Input1 = Fishing bait
+|Input1num = 1
+|Output1 = Raw pike
+|Output1num = 0.2
+|Output2 = Lobster pot
+|Output2num = 0.2
+|Output3 = Casket
+|Output3num = 0.1
+|Output4 = Acorn
+|Output4num = 0.002
+|Output5 = Red topaz
+|Output5num = 0.0002
+|Output6 = Chromium ingot
+|Output6num = 0.000002
+|Output7 = Clue scroll (beginner)
+|Output7num = (1/(90*0.2))
+|Output7value = {{BeginnerClueValue}}
+|Output8 = Clue scroll (easy)
+|Output8num = (1/(90*1.7))
+|Output8value = {{EasyClueValue}}
+|Output9 = Clue scroll (medium)
+|Output9num = (1/(90*2))
+|Output9value = {{MediumClueValue}}
+|Output10 = Clue scroll (hard)
+|Output10num = (1/(90*3.3))
+|Output10value = {{HardClueValue}}
+|Output11 = Clue scroll (elite)
+|Output11num = (1/(90*10))
+|Output11value = {{EliteClueValue}}
+|Output12 = Clue scroll (master)
+|Output12num = (((1/(90*10)))*(1/5))+(((1/(90*3.3)))*(1/15))+(((1/(90*2)))*(1/30))+(((1/(90*1.7)))*(1/50)) <!--the combined drops of masters from every other tier of clue scroll, converting them was slightly less profit-->
+|Output12value = {{MasterClueValue}}
+|Output13 = Loop half of key (moon key)
+|Output13num = 1/660
+|Output13value = {{Average drop value|Chest (moon key)|raw=yes}} * 213/212
+|Location = [[The Stranglewood]]
+|Category = Skilling
+|SkillCategory = Fishing
+|Members = Yes
+|Intensity = Low
+|Details = This [[Fishing spot (Stranglewood)|fishing spot]] can be fished for a variety of items, albeit very slowly. It can sometimes yield [[Chromium ingot]]s, which are worth a decent amount of [[coins]]. The output assumes the loop half of moon key is worth half of a [[Moon key]] when used to open the [[Chest (moon key)]].
+}}
+
+{{Money making}}

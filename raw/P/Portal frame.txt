@@ -1,0 +1,181 @@
+{{Otheruses|portal frames within Hallowed Sepulchre|the POH furniture of the same name|Portal chamber}}
+{{Infobox Scenery
+|version1 = Inactive
+|version2 = Broken
+|version3 = Active
+|name1 = Portal frame
+|name2 = Portal frame
+|name3 = Portal
+|image1 = [[File:Portal frame.png|x300px]]
+|image2 = [[File:Portal frame (broken).png|x300px]]
+|image3 = [[File:Portal frame (active).png|x300px]]
+|release = [[4 June]] [[2020]]
+|update = Darkmeyer
+|members = Yes
+|quest = [[Sins of the Father]]
+|location = [[Hallowed Sepulchre]]
+|options1 = Conjure
+|options2 = None
+|options3 = Pass-through
+|examine1 = A portal leading to treasure... Hopefully.
+|examine2 = A portal leading to treasure... Hopefully.
+|examine3 = A portal leading to treasure... hopefully.
+|map = No
+|id1 = 38828
+|id2 = 38827
+|id3 = 38829
+}}
+'''Portal Frames''' can be found inside of the [[Hallowed Sepulchre]]. The player can use runes to conjure the portal, and step through to reach the other side and loot the [[Coffin (Hallowed Sepulchre)|coffin]]. Conjuring the portal will reward 200 [[Magic]] experience. Crossing through the portal will reward the player 75 to 80 [[Agility]] experience, depending on the floor, with experience given for crossing both ways. The portal can be crossed again, but experience is only awarded for the first crossing and return. After the timer runs out the portal can no longer be conjured, but can continue to be crossed for experience.
+
+Failing to conjure the portal twice in a row will cause the portal frame to break, which prevents additional attempts at conjuring it (and accessing the coffin on the other side).
+
+By default, players will cast their highest level available enchantment spell, however players can select which enchantment spell to use by manually casting the spell on the Portal frame while adjacent to it. This can be useful to avoid wasting looted blood and soul runes prior to obtaining the [[Hallowed focus]]. If the player is not on the [[standard spellbook]] and they attempt to conjure the portal, they will instead receive the [[chatbox]] message "You're on the wrong spellbook to cast enchantment spells!"
+
+When equipped, the [[Hallowed focus]] will remove the possibility of failure when conjuring a portal, and causes the player to use the lowest level enchantment spell available instead of the highest.
+
+==Agility info==
+===Conjure===
+{{Skill info
+|version1 = Level 1
+|version2 = Level 2
+|version3 = Level 3
+|version4 = Level 4
+|version5 = Level 5
+|version6 = Level 6
+|version7 = Level 7
+|skill1name = Magic
+|skill1exp = 200
+|skill1lvl1 = 7
+|skill1lvl2 = 27
+|skill1lvl3 = 49
+|skill1lvl4 = 57
+|skill1lvl5 = 68
+|skill1lvl6 = 87
+|skill1lvl7 = 93
+|toolname = Tool
+|tool = {{plink|Hallowed focus}} (optional)
+|itemname = [[Spell]]
+|item1 = {{plink|Lvl-1 Enchant}}
+|item2 = {{plink|Lvl-2 Enchant}}
+|item3 = {{plink|Lvl-3 Enchant}}
+|item4 = {{plink|Lvl-4 Enchant}}
+|item5 = {{plink|Lvl-5 Enchant}}
+|item6 = {{plink|Lvl-6 Enchant}}
+|item7 = {{plink|Lvl-7 Enchant}}
+}}
+
+===Pass===
+{{Agility info
+|version1 = Floor 3
+|version2 = Floor 4
+|version3 = Floor 5
+|name = Portal Frame
+|level = 72
+|xp1 = 75
+|xp2 = 75
+|xp3 = 80
+|course = [[Hallowed Sepulchre]]
+|type = Obstacle
+}}
+
+{| class="wikitable align-center-2" style="width: 30%;"
+|-
+! width=0% |Name
+! width=0% |Magic Level
+! width=0% |Runes
+! width=0% |Success Rate
+|-
+| [[Lvl-1 Enchant]]
+| 7
+| 1 [[Cosmic rune]], 1 [[Water rune]]
+| Unknown
+|-
+| [[Lvl-2 Enchant]]
+| 27
+| 1 [[Cosmic rune]], 3 [[Air runes]]
+| Unknown
+|-
+| [[Lvl-3 Enchant]]
+| 49
+| 1 [[Cosmic rune]], 5 [[Fire runes]]
+| Unknown
+|-
+| [[Lvl-4 Enchant]]
+| 57
+| 1 [[Cosmic rune]], 10 [[Earth runes]]
+| Unknown
+|-
+| [[Lvl-5 Enchant]]
+| 68
+| 1 [[Cosmic rune]], 15 [[Water runes]], 15 [[Earth runes]]
+| Unknown
+|-
+| [[Lvl-6 Enchant]]
+| 87
+| 1 [[Cosmic rune]], 20 [[Earth runes]], 20 [[Fire runes]]
+| Unknown
+|-
+| [[Lvl-7 Enchant]]
+| 93
+| 1 [[Cosmic rune]], 20 [[Blood runes]], 20 [[Soul runes]]
+| Unknown
+|}
+
+==Locations==
+{{ObjectTableHead}}
+{{ObjectLocLine
+|name = Portal frame
+|location = [[Hallowed Sepulchre]] Floor 5, Middle level
+|members = Yes
+|mapID = -1
+|plane = 1
+|x:2258,y:5833
+|mtype = pin
+|version = 38829
+|leagueRegion = morytania
+}}
+{{ObjectLocLine
+|name = Portal frame
+|location = [[Hallowed Sepulchre]] Floor 4, Upper level
+|members = 001
+|mapID = -1
+|plane = 1
+|x:2549,y:5857
+|mtype = pin
+|version = 38829
+|leagueRegion = morytania
+}}
+{{ObjectLocLine
+|name = Portal frame
+|location = [[Hallowed Sepulchre]] Floor 3, Upper level
+|members = Yes
+|mapID = -1
+|plane = 1
+|x:2384,y:5841
+|mtype = pin
+|version = 38829
+|leagueRegion = morytania
+}}
+{{ObjectTableBottom}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 2 July 2020
+|update = Poll 71 and Death Feedback Changes
+|change = The Agility XP gained from treasure encounters on Floor 5 of the Hallowed Sepulchre has been reduced from 100XP to 80XP.
+}}
+{{Subject changes
+|date = 24 June 2020
+|update = Death Changes
+|change = The XP rates for completing a treasure encounter have been adjusted. Floors 3 and 4 changed from 50 to 75, and floor 5 changed from 50 to 100.
+}}
+{{Subject changes
+|date = 18 June 2020
+|update = Poll 71 and Darkmeyer Updates
+|change = The portals should now be slightly more helpful by attempting to put you in-range of them instead of saying "You can't reach that from here."
+}}
+{{Subject changes footer}}
+
+{{Hallowed Sepulchre}}
+{{Agility course obstacles}}

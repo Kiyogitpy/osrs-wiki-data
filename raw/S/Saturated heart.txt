@@ -1,0 +1,79 @@
+{{Infobox Item
+|name = Saturated heart
+|image = [[File:Saturated heart.png]]
+|release = [[11 January]] [[2023]]
+|update = Secrets of the North & More!
+|members = Yes
+|quest = No
+|tradeable = Yes
+|equipable = No
+|stackable = No
+|noteable = Yes
+|options = Invigorate, Drop
+|examine = This heart holds an ancient magical power within.
+|value = 600000
+|weight = 0.450
+|exchange = Yes
+|id = 27641
+|leagueRegion = Fremennik
+}}
+[[File:Saturated heart detail.png|left|150px]]
+The '''saturated heart''' is an upgraded version of the [[imbued heart]], created by combining it with 150,000 [[ancient essence]]. This process is non-reversible.
+
+The heart grants a 5-minute temporary boost that increases the player's [[Magic]] level by 4 + 10% of their level, rounded down (compared to the imbued heart's 1 + 10% boost). In addition, the player's Magic level will not drain below the maximum boost of the heart when used, though it can still be decreased by the use of certain potions or by attacks from an opponent. After five minutes, the player's Magic level will return to normal.
+
+The saturated heart has a five minute cooldown, 2 minutes shorter than the [[imbued heart]]; however players cannot use both simultaneously.
+
+==Magic boost by level==
+Magic boost is calculated with: <math display="inline">\left \lfloor \text{Magic Level} \times \frac{1}{10} \right \rfloor + 4</math>
+{| class="wikitable" style="text-align:center;"
+!{{SCP|Magic}} Level
+!Boost
+!{{SCP|Magic}} Level
+!Boost
+|-
+|'''1–9'''||+4||'''50–59'''||+9
+|-
+|'''10–19'''||+5||'''60–69'''||+10
+|-
+|'''20–29'''||+6||'''70–79'''||+11
+|-
+|'''30–39'''||+7||'''80–89'''||+12
+|-
+|'''40–49'''||+8||'''90–99'''||+13
+|}
+
+==Creation==
+{{Recipe
+|members = Yes
+|ticks = 0
+|skill1 = Magic
+|skill1lvl = 1
+|skill1exp = 500
+|mat1 = Imbued heart
+|mat2 = Ancient essence
+|mat2quantity = 150000
+|output1 = Saturated heart
+}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 18 January 2023
+|update = Secrets of the North Improvements
+|change = 
+* The item is now tradeable.
+* The item can now be used within [[Castle Wars]].
+* The item's [[value]] has been increased from 500,000 to 600,000.
+}}
+{{Subject changes footer}}
+
+==Gallery==
+<gallery heights="250" style="text-align:left">
+Saturating imbued heart.gif|A player saturates the imbued heart with ancient essence.
+Saturated heart.gif|A player uses the ''Invigorate'' option on the saturated heart.
+</gallery>
+
+{{Phantom Muspah}}
+[[Category:Temporary skill boost]]
+[[Category:Magic boosting items]]

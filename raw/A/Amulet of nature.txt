@@ -1,0 +1,102 @@
+{{External|rs}}
+{{Infobox Item
+|name = Amulet of nature
+|image = [[File:Amulet of nature.png]]
+|release = [[11 July]] [[2005]]
+|update = Farming
+|members = Yes
+|quest = No
+|tradeable = No
+|equipable = Yes
+|stackable = No
+|noteable = No
+|options = Rub, Wear, Drop
+|wornoptions = Rub
+|examine = An Amulet of Nature.
+|value = 1
+|weight = 0.007
+|id = 6040
+}}
+{{Listen
+|title = [[Audience of Nature]]
+|align = right
+|filename = Audience of Nature.ogg
+|desc = The jingle that plays when the amulet alerts you about a farming patch.}}
+[[File:Amulet of nature detail.png|left|100px]]
+An '''amulet of nature''' is used to monitor the state of a [[Farming]] [[farming patch|patch]]. It is created by stringing an [[emerald amulet (u)]] with [[magic string]] to make a [[pre-nature amulet]]. Casting [[Lvl-2 Enchant]] on it will result in an amulet of nature. You can only have one amulet of nature at a time and, once enchanted, it is untradeable. 
+
+It can only be bound to one patch at a time, and will remain bound until the amulet is used on a different patch. To bind the amulet to a particular farming patch, use the amulet on the desired patch (with exception to [[coral nursery (patch)|coral nursery patches]], as it cannot be bound to one). While the amulet is worn or in the inventory, if the crop becomes diseased, dies, or becomes fully grown, it will vibrate and display a message in the chat interface only '''once''' while the player is online or upon logging in.
+
+The player can also rub the amulet to get more information on the patch, whether it's healthy, diseased, dead, fully grown, or empty. This can be useful when growing important crops as the player can track the crop status and immediately react when the status changes. There is no limit to how many times you can rub the amulet.
+
+Despite sharing similar mechanics with farming patches, the birdhouses created via [[birdhouse trapping]] cannot be monitored with the amulet.
+
+==Combat stats==
+{{Infobox Bonuses
+|astab = 0
+|aslash = 0
+|acrush = 0
+|amagic = 0
+|arange = 0
+|dstab = 0
+|dslash = 0
+|dcrush = 0
+|dmagic = 0
+|drange = 0
+|str = 0
+|rstr = 0
+|mdmg = 0
+|prayer = 0
+|slot = neck
+|image = [[File:Amulet of nature equipped.png|110px]]
+|altimage = [[File:Amulet of nature equipped female.png|110px]]
+}}
+
+==Creation==
+{{Recipe
+|skill1 = Magic
+|skill1lvl = 27
+|skill1boostable = Yes
+|skill1exp = 37
+|members = Yes
+|ticks = 1
+|mat1 = Pre-nature amulet
+|mat1cost = No
+|mat2 = Cosmic rune
+|mat3 = Air rune
+|mat3quantity = 3
+|output1 = Amulet of nature
+|output1cost = No
+}}
+
+==Transcript==
+{{hastranscript|transclude=yes}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 1 June 2023
+|update = Bounty Hunter Changes & Forestry Beta
+|change = The amulet of nature can now notify you about fully grown or diseased patches from your inventory, rather than having to be worn.
+}}
+{{Subject changes
+|date = 16 May 2019
+|update = Farming Improvements and Rebalancing Existing Content
+|poll = Old School Content Poll 67: Small Old Content Changes
+|change = The amulet shows the growth state upon checking the patch. Additionally, a bug where the amulet did not bind to one of the twelve grape vine patches has been fixed.
+}}
+{{Subject changes
+|date = 17 January 2019
+|update = Kebos Graphical Changes and Other Fixes
+|change = The amulet of nature gives its information in fewer chat boxes.
+}}
+{{Subject changes
+|date = 4 January 2018
+|update = Dragon Slayer II
+|change = Corrected grammar when checking a Nature Amulet that is tied to a Fossil Island hardwood patch.
+}}
+{{Subject changes footer}}
+
+{{Amulets}}
+{{Emerald}}
+[[Category:Farming]]

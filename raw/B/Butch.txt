@@ -1,0 +1,78 @@
+{{Multi Infobox
+|text1 = Follower
+|item1 =
+{{Infobox NPC
+|name = Butch
+|image = [[File:Butch (follower).png|180px]]
+|release = [[26 July]] [[2023]]
+|update = Desert Treasure II - The Fallen Empire
+|members = Yes
+|race = [[Vampyre]]
+|location = [[Vardorvis]]
+|options = Talk-to, Pick-up, Emote
+|examine = A tiny headless executioner.
+|map = No
+|id = 12154,12158
+|leagueRegion = Varlamore
+}}
+|text2 = Item
+|item2 =
+{{Infobox Item
+|name = Butch
+|image = [[File:Butch.png]]
+|release = [[26 July]] [[2023]]
+|update = Desert Treasure II - The Fallen Empire
+|members = Yes
+|quest = No
+|tradeable = No
+|equipable = No
+|stackable = No
+|noteable = 
+|options = Drop
+|examine = A tiny headless executioner.
+|value = 1
+|alchable = No
+|weight = 0.015
+|id = 28248
+|leagueRegion = Varlamore
+}}
+}}
+{{Synced switch
+|version1 = [[File:Butch chathead.png|left]]
+|version2 = [[File:Butch detail.png|left|120px]]
+}}
+'''Butch''' is a [[pet]] dropped by [[Vardorvis]]. It is a much smaller version of him.
+
+When a player receives the pet, it will automatically try to appear as their follower. At the same time, a message in the [[Chat Interface|chatbox]] will state {{mes|You have a funny feeling like you're being followed.|color=red}} However, if a player receives a pet while having a follower out (for example, a [[cat]]), it will be placed into their [[inventory]]. When this occurs, the message in the chatbox will instead state {{mes|You feel something weird sneaking into your backpack.|color=red}}
+
+If a player's inventory is full '''and''' they have a follower already, they '''will not''' receive the pet; it must instead be claimed from [[Probita]] in [[East Ardougne]].
+
+On [[death]], if a player loses their pet (as a follower or in your inventory) it will wander around the area for 30 seconds before despawning. Even if the player returns in time, the pet cannot be picked up, and can be reclaimed from Probita.
+
+==Item sources==
+{{Drop sources|Butch}}
+
+==Dialogue==
+{{Hastranscript|npc}}
+
+==Emotes==
+Unlike most pets, Butch has an "Emote" option. When clicked, he will perform one of Vardorvis' animations in the following order seen below.  Upon killing the awakened variant, Butch will unlock a death emote.
+
+There is a short cooldown of several seconds between emotes. If players attempt to have Butch perform an emote again too soon, a game message will state {{mes|You must wait a moment before your pet can do another emote.|color=#ff0000}}
+
+<gallery mode="packed" heights="150" style="text-align:left">
+Butch - attack emote.gif|Butch's attack emote.
+Butch - respawn emote.gif|Butch's respawn emote.
+Butch - strangle emote.gif|Butch's strangle emote.
+Butch - dash emote.gif|Butch's dash emote.
+Butch - death emote.gif|Butch's death emote.
+</gallery>
+
+==Trivia==
+* Butch's name is a play on "butcher", as Vardorvis' title Carnifex Maximus translates to "supreme butcher".
+* Butch uses routefinding when following the player; as such, he will path around obstacles to reach the player rather than getting stuck like most other pets.
+
+{{Pets}}
+{{The Forgotten Four}}
+
+[[Category:Collection log items]]

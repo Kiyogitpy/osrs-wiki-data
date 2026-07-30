@@ -1,0 +1,60 @@
+{{External|rs|rsc=Rocks (climbable)}}
+{{Otheruses|def=no|other uses|Rockslide}}
+{{Infobox Scenery
+|name = Rockslide
+|image = [[File:Rockslide (Underground Pass).png|250x250px]]
+|release = [[3 March]] [[2003]]
+|update = New Quest Online - Part Three
+|members = Yes
+|quest = [[Underground Pass]]
+|location = [[Underground Pass (dungeon)]], [[Kruk's Dungeon]]
+|options = Climb-over
+|examine = A deposit of rocks.
+|map = No
+|id = 3309
+|leagueRegion = Tirannwn,Kandarin
+}}
+'''Rockslides''' serve as minor obstacles within the [[Underground Pass|Underground Pass (dungeon)]], blocking the way until the player climbs over them. They were also reused in one section of [[Kruk's Dungeon]], as decoration underneath a set of [[Monkeybars (Kruk's Dungeon)|monkeybars]].
+
+==Locations==
+{{ObjectTableHead}}
+{{ObjectLocLine
+|name = Rockslide (Underground Pass)
+|location = [[Underground Pass|Underground Pass (dungeon)]] - first level
+|members = Yes
+|mapID = 10163
+|plane = 0
+|2458,9712|2460,9720|2467,9723|2471,9706|2478,9721|2478,9724|2480,9713|2482,9679|2485,9721|2491,9691
+|mtype = pin
+|leagueRegion = Tirannwn
+}}
+{{ObjectLocLine
+|name = Rockslide (Underground Pass)
+|location = [[Underground Pass|Underground Pass (dungeon)]] - swamp fail and final area
+|members = Yes
+|mapID = 10167
+|plane = 0
+|2448,9650|2455,9647|2456,9633|2467,9646|2479,9629
+|mtype = pin
+|leagueRegion = Tirannwn
+}}
+{{ObjectLocLine
+|name = Rockslide (Underground Pass)
+|location = [[Kruk's Dungeon]]
+|members = Yes
+|mapID = 10093
+|plane = 0
+|2502,9192|2502,9199|2503,9197|2505,9194|2505,9195|2506,9197
+|mtype = pin
+|leagueRegion = Kandarin
+}}
+{{ObjectTableBottom}}
+
+==Success chance==
+{{DropLogProject|jagex=yes|success=yes}}
+The chance of successfully climbing over the rocks depends on your Agility level. If you fail to climb over the rock, you take 3 hitpoints of damage and have to try again.
+{{Skilling success chart|xlabel=Agility level|showbefore=no
+|label1=Climbing over the rocks|low1=160|high1=300|req1=1|image1=Agility icon.png
+}}
+
+{{Underground Pass}}

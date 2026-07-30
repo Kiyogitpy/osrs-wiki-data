@@ -1,0 +1,323 @@
+The '''hull''' is a core boat part, used in [[shipbuilding]] to make boats for [[Sailing]]. The level of hull affects the ship's hitpoints, speed and defence, with higher-tier woods giving more health, faster movement and less chance to be hit.
+
+They are built at the [[Shipyard]] by interacting with the [[boat schematics]] board.
+
+==Comparison between boat types==
+=== Materials ===
+Rafts, skiffs, and sloops all have slightly different materials used for their hulls, but each tier follows the same basic formula. Across all shipbuilding, each kind of log always corresponds to a particular kind of nail. Regular [[logs]] correspond to [[bronze nails]], up to [[rosewood logs]] with [[dragon nails]].
+{| class="wikitable"
+!colspan=2| Raft
+!
+!colspan=2| Skiff
+!
+!colspan=2| Sloop
+|-
+|{{plinkt|Logs|txt=Tier of logs}} x 10
+!
+|{{plinkt|Wooden hull parts|txt=Same tier of hull parts}} x 10{{refn|Equivalent to 50 planks of the same tier}} 
+!
+|{{plinkt|Large wooden hull parts|txt=Same tier of large hull parts}} x 16{{refn|Equivalent to 400 planks of the same tier}} 
+|-
+|{{plinkt|Rope}} x 6
+!
+|{{plinkt|Bronze nails|txt=Equivalent tier of nails}} x 300
+!
+|{{plinkt|Bronze nails|txt=Equivalent tier of nails}} x 600
+|-
+|{{plinkt|Swamp tar}} x 10
+!
+|{{plinkt|Swamp tar}} x 20
+!
+|{{plinkt|Swamp tar}} x 25
+|-
+|{{plinkt|Lead bar|txt=Lead or cupronickel bar}} x 5{{refn|Lead for teak, mahogany and camphor, cupronickel for ironwood and rosewood|name=a}}
+!
+|{{plinkt|Lead bar|txt=Lead or cupronickel bar}} x 5{{refn|name=a}}
+!
+|{{plinkt|Lead bar|txt=Lead or cupronickel bar}} x 5{{refn|name=a}}
+|-
+|}
+{{reflist}}
+
+=== Stats ===
+Stat wise, the defence bonuses provided by the hull at a specific tier is the '''same''' for both skiff and sloop, however the sloop has a baseline +5 defence. The raft has its own values for defence and defence bonuses. The health the hull provides '''varies''' between boat types. The base speed the hull provide is the '''same''' for all boat types at each specific tier.
+{{Boat Hull Stats}}
+
+==Hulls==
+===Raft bases===
+{|class="wikitable align-left-4" style="text-align:center;"
+!{{SCP|Sailing}} Level
+!{{SCP|Construction}} Level
+!colspan=2|Hull
+!Materials
+!{{SCP|Construction}} Experience
+!Boat Speed
+!Boat Hitpoints
+!Defence
+!Cost
+!Shipwright fee
+|-
+|1
+|1
+|{{plinkt|Wooden hull#Raft|txt=Wooden raft|pic=Wooden hull and hull parts icon}}
+|{{plink|Logs}} x10<br/>{{plink|Rope}} x6<br/>{{plink|Swamp tar}} x10
+|19
+|1.5
+| +20
+|1
+|{{Coins|{{GEP|Logs|10}} + {{GEP|Rope|6}} + {{GEP|Swamp tar|10}}}}
+|{{NA}}
+|-
+|20
+|8
+|{{plinkt|Oak hull#Raft|txt=Oak raft|pic=Oak hull and hull parts icon}}
+|{{plink|Oak logs}} x10<br/>{{plink|Rope}} x6<br/>{{plink|Swamp tar}} x10
+|27
+|1.5
+| +30
+|5
+|{{Coins|{{GEP|Oak logs|10}} + {{GEP|Rope|6}} + {{GEP|Swamp tar|10}}}}
+|{{Coins|560}}
+|-
+|31
+|23
+|{{plinkt|Teak hull#Raft|txt=Teak raft|pic=Teak hull and hull parts icon}}
+|{{plink|Teak logs}} x10
+{{plink|Rope}} x6<br />{{plink|Swamp tar}} x10<br />{{plink|Lead bar}} x5
+|41
+|2.0
+| +40
+|10
+|{{Coins|{{GEP|Teak logs|10}} + {{GEP|Rope|6}} + {{GEP|Swamp tar|10}} + {{GEP|Lead bar|5}}}}
+|{{Coins|4200}}
+|-
+|48
+|41
+|{{plinkt|Mahogany hull#Raft|txt=Mahogany raft|pic=Mahogany hull and hull parts icon}}
+|{{plink|Mahogany logs}} x10
+{{plink|Rope}} x6<br />{{plink|Swamp tar}} x10<br />{{plink|Lead bar}} x5
+|46
+|2.0
+| +50
+| 15
+|{{Coins|{{GEP|Mahogany logs|10}} + {{GEP|Rope|6}} + {{GEP|Swamp tar|10}} + {{GEP|Lead bar|5}}}}
+|{{Coins|27000}}
+|-
+|67
+|59
+|{{plinkt|Camphor hull#Raft|txt=Camphor raft|pic=Camphor hull and hull parts icon}}
+|{{plink|Camphor logs}} x10<br/>{{plink|Rope}} x6<br/>{{plink|Swamp tar}} x10<br />{{plink|Lead bar}} x5
+|70
+|2.5
+| +80
+| 20
+|{{Coins|{{GEP|Camphor logs|10}} + {{GEP|Rope|6}} + {{GEP|Swamp tar|10}} + {{GEP|Lead bar|5}}}}
+|{{NA}}
+|-
+|81
+|75
+|{{plinkt|Ironwood hull#Raft|txt=Ironwood raft|pic=Ironwood hull and hull parts icon}}
+|{{plink|Ironwood logs}} x10<br/>{{plink|Rope}} x6<br/>{{plink|Swamp tar}} x10<br />{{plink|Cupronickel bar}} x5
+|84
+|2.5
+| +100
+|25
+|{{Coins|{{GEP|Ironwood logs|10}} + {{GEP|Rope|6}} + {{GEP|Swamp tar|10}} + {{GEP|Cupronickel bar|5}}}}
+|{{NA}}
+|-
+|93
+|84
+|{{plinkt|Rosewood hull#Raft|txt=Rosewood raft|pic=Rosewood hull and hull parts icon}}
+|{{plink|Rosewood logs}} x10<br/>{{plink|Rope}} x6<br/>{{plink|Swamp tar}} x10<br />{{plink|Cupronickel bar}} x5
+|93
+|3.0
+| +120
+|30
+|{{Coins|{{GEP|Rosewood logs|10}} + {{GEP|Rope|6}} + {{GEP|Swamp tar|10}} + {{GEP|Cupronickel bar|5}}}}
+|{{NA}}
+|}
+
+===Skiff hulls===
+{|class="wikitable align-left-4" style="text-align:center;"
+!{{SCP|Sailing}} Level
+!{{SCP|Construction}} Level
+!colspan=2|Hull and hull parts
+!Materials
+!{{SCP|Construction}} Experience
+!Boat Speed
+!Boat Hitpoints
+!Defence
+!Cost
+!Shipwright fee
+|-
+|15
+|1
+|{{plinkt|Wooden hull#Skiff|txt=Wooden skiff|pic=Wooden hull and hull parts icon}}
+|{{plink|Wooden hull parts}} x10<br/>{{plink|Bronze nails}} x300<br/>{{plink|Swamp tar}} x20
+|128
+|1.5
+| +30
+|10
+|{{Coins|{{GEP|Wooden hull parts|10}} + {{GEP|Bronze nails|300}} + {{GEP|Swamp tar|20}}}}
+|{{NA}}
+|-
+|20
+|8
+|{{plinkt|Oak hull#Skiff|txt=Oak skiff|pic=Oak hull and hull parts icon}}
+|{{plink|Oak hull parts}} x10<br/>{{plink|Iron nails}} x300<br/>{{plink|Swamp tar}} x20
+|238
+|1.5
+| +45
+|20
+|{{Coins|{{GEP|Oak hull parts|10}} + {{GEP|Iron nails|300}} + {{GEP|Swamp tar|20}}}}
+|{{Coins|560}}
+|-
+|31
+|23
+|{{plinkt|Teak hull#Skiff|txt=Teak skiff|pic=Teak hull and hull parts icon}}
+|{{plink|Teak hull parts}} x10<br/>{{plink|Steel nails}} x300<br/>{{plink|Swamp tar}} x20
+{{plink|Lead bar}} x5
+|345
+|2.0
+| +60
+| 30
+|{{Coins|{{GEP|Teak hull parts|10}} + {{GEP|Steel nails|300}} + {{GEP|Swamp tar|20}}}}
+|{{Coins|4200}}
+|-
+|48
+|41
+|{{plinkt|Mahogany hull#Skiff|txt=Mahogany skiff|pic=Mahogany hull and hull parts icon}}
+|{{plink|Mahogany hull parts}} x10<br/>{{plink|Mithril nails}} x300<br/>{{plink|Swamp tar}} x20<br />{{plink|Lead bar}} x5
+|588
+|2.0
+| +75
+|40
+|{{Coins|{{GEP|Mahogany hull parts|10}} + {{GEP|Mithril nails|300}} + {{GEP|Swamp tar|20}} + {{GEP|Lead bar|5}}}}
+|{{Coins|27000}}
+|-
+|67
+|59
+|{{plinkt|Camphor hull#Skiff|txt=Camphor skiff|pic=Camphor hull and hull parts icon}}
+|{{plink|Camphor hull parts}} x10<br/>{{plink|Adamantite nails}} x300<br/>{{plink|Swamp tar}} x20<br />{{plink|Lead bar}} x5
+|881
+|2.5
+| +120
+| 50
+|{{Coins|{{GEP|Camphor hull parts|10}} + {{GEP|Adamantite nails|300}} + {{GEP|Swamp tar|20}} + {{GEP|Lead bar|5}}}}
+|{{NA}}
+|-
+|81
+|75
+|{{plinkt|Ironwood hull#Skiff|txt=Ironwood skiff|pic=Ironwood hull and hull parts icon}}
+|{{plink|Ironwood hull parts}} x10<br/>{{plink|Rune nails}} x300<br/>{{plink|Swamp tar}} x20<br />{{plink|Cupronickel bar}} x5
+|1,771
+|2.5
+| +150
+|60
+|{{Coins|{{GEP|Ironwood hull parts|10}} + {{GEP|Rune nails|300}} + {{GEP|Swamp tar|20}} + {{GEP|Cupronickel bar|5}}}}
+|{{NA}}
+|-
+|93
+|84
+|{{plinkt|Rosewood hull#Skiff|txt=Rosewood skiff|pic=Rosewood hull and hull parts icon}}
+|{{plink|Rosewood hull parts}} x10<br/>{{plink|Dragon nails}} x300<br/>{{plink|Swamp tar}} x20<br />{{plink|Cupronickel bar}} x5
+|2,839
+|3.0
+| +180
+|70
+|{{Coins|{{GEP|Rosewood hull parts|10}} + {{GEP|Dragon nails|300}} + {{GEP|Swamp tar|20}} + {{GEP|Cupronickel bar|5}}}}
+|{{NA}}
+|}
+
+===Sloop hulls===
+{|class="wikitable align-left-4" style="text-align:center;"
+!{{SCP|Sailing}} Level
+!{{SCP|Construction}} Level
+!colspan=2|Hull and hull parts
+!Materials
+!{{SCP|Construction}} Experience
+!Boat Speed
+!Boat Hitpoints
+!Defence
+!Cost
+!Shipwright fee
+|-
+|50
+|1
+|{{plinkt|Wooden hull#Sloop|txt=Wooden sloop|pic=Wooden hull and hull parts icon}}
+|{{plink|Large wooden hull parts}} x16<br/>{{plink|Bronze nails}} x600<br/>{{plink|Swamp tar}} x25
+|199
+|1.5
+| +40
+|15
+|{{Coins|{{GEP|Large wooden hull parts|16}} + {{GEP|Bronze nails|600}} + {{GEP|Swamp tar|25}}}}
+|{{NA}}
+|-
+|50
+|8
+|{{plinkt|Oak hull#Sloop|txt=Oak sloop|pic=Oak hull and hull parts icon}}
+|{{plink|Large oak hull parts}} x16<br/>{{plink|Iron nails}} x600<br/>{{plink|Swamp tar}} x25
+|373
+|1.5
+| +60
+| 25
+|{{Coins|{{GEP|Large oak hull parts|16}} + {{GEP|Iron nails|600}} + {{GEP|Swamp tar|25}}}}
+|{{Coins|560}}
+|-
+|50
+|23
+|{{plinkt|Teak hull#Sloop|txt=Teak sloop|pic=Teak hull and hull parts icon}}
+|{{plink|Large teak hull parts}} x16<br/>{{plink|Steel nails}} x600<br/>{{plink|Swamp tar}} x25<br />{{plink|Lead bar}} x5
+|538
+|2.0
+| +80
+| 35
+|{{Coins|{{GEP|Large teak hull parts|16}} + {{GEP|Steel nails|600}} + {{GEP|Swamp tar|25}}}}
+|{{Coins|4200}}
+|-
+|50
+|41
+|{{plinkt|Mahogany hull#Sloop|txt=Mahogany sloop|pic=Mahogany hull and hull parts icon}}
+|{{plink|Large mahogany hull parts}} x16<br/>{{plink|Mithril nails}} x600<br/>{{plink|Swamp tar}} x25<br />{{plink|Lead bar}} x5
+|919
+|2.0
+| +100
+|45
+|{{Coins|{{GEP|Large mahogany hull parts|16}} + {{GEP|Mithril nails|600}} + {{GEP|Swamp tar|25}} + {{GEP|Lead bar|5}}}}
+|{{Coins|27000}}
+|-
+|67
+|59
+|{{plinkt|Camphor hull#Sloop|txt=Camphor sloop|pic=Camphor hull and hull parts icon}}
+|{{plink|Large camphor hull parts}} x16<br/>{{plink|Adamantite nails}} x600<br/>{{plink|Swamp tar}} x25<br />{{plink|Lead bar}} x5
+|1,380
+|2.5
+| +160
+| 55
+|{{Coins|{{GEP|Large camphor hull parts|16}} + {{GEP|Adamantite nails|600}} + {{GEP|Swamp tar|25}} + {{GEP|Lead bar|5}}}}
+|{{NA}}
+|-
+|81
+|75
+|{{plinkt|Ironwood hull#Sloop|txt=Ironwood sloop|pic=Ironwood hull and hull parts icon}}
+|{{plink|Large ironwood hull parts}} x16<br/>{{plink|Rune nails}} x600<br/>{{plink|Swamp tar}} x25<br />{{plink|Cupronickel bar}} x5
+|2,779
+|2.5
+| +200
+|65
+|{{Coins|{{GEP|Large ironwood hull parts|16}} + {{GEP|Rune nails|600}} + {{GEP|Swamp tar|25}} + {{GEP|Cupronickel bar|5}}}}
+|{{NA}}
+|-
+|93
+|84
+|{{plinkt|Rosewood hull#Sloop|txt=Rosewood sloop|pic=Rosewood hull and hull parts icon}}
+|{{plink|Large rosewood hull parts}} x16<br/>{{plink|Dragon nails}} x600<br/>{{plink|Swamp tar}} x25<br />{{plink|Cupronickel bar}} x5
+|4,474
+|3.0
+| +240
+|75
+|{{Coins|{{GEP|Large rosewood hull parts|16}} + {{GEP|Dragon nails|600}} + {{GEP|Swamp tar|25}} + {{GEP|Cupronickel bar|5}}}}
+|{{NA}}
+|}
+
+{{Shipbuilding}}

@@ -1,0 +1,110 @@
+{{External|rs}}
+{{Infobox Item
+|name = Chewed bones
+|image = [[File:Chewed bones.png]]
+|release = [[3 July]] [[2007]]
+|update = Barbarian Training
+|members = Yes
+|quest = No
+|tradeable = No
+|equipable = No
+|stackable = No
+|noteable = No
+|options = Destroy
+|destroy = I can gather more from the caverns below the Baxtorian Lake.
+|examine = The bones of a barbarian warrior, slain by vile dragons.
+|value = 3500
+|weight = 12.000
+|id = 11338
+|leagueRegion = Kandarin
+}}
+[[File:Chewed bones detail.png|left|150px]]
+'''Chewed bones''' are obtained exclusively as a drop from [[mithril dragon]]s in the [[Ancient Cavern]] at a rate of 3/128. No other monsters in the Ancient Cavern will drop chewed bones, and looting the [[Skeleton (Ancient Cavern)|skeletons]] won't give chewed bones either (only [[mangled bones]]). The bones can be burnt on a [[Funeral pyre (Barbarian)|pyre ship]] for rewards, including the [[dragon full helm]].
+
+Burning chewed bones on a pyre ship constructed with [[magic logs]] is a requirement for the [[Kandarin Diary#Elite|elite Kandarin Diary]]; using another type of log will not complete the task.
+
+==Mechanics==
+When these bones are put on a [[Funeral pyre (Barbarian)|pyre ship]] and burnt (requires a [[tinderbox]], [[axe]], and any type of [[log (disambiguation)|log]] excluding blisterwood, jatoba, and pyre logs), they will summon a [[peaceful barbarian spirit]], who will reward the player with various items. These items include the [[dragon full helmet|dragon full helm]], various [[potions]], [[runes]], or projectile ammunition. Players may kill [[mithril dragon]]s in the hopes of obtaining a dragon full helm drop; if unsuccessful, they can take any gained chewed bones to be burned in a [[Funeral pyre (Barbarian)|pyre ship]] for another chance at gaining a dragon full helm. Note that using higher-level logs does '''not''' increase chances of receiving a dragon full helm.
+
+[[File:Pyre Ship chewed bones.gif|thumb|left|An ancient barbarian spirit being laid to rest.]]
+Burning chewed bones via a pyre ship provides a 3x experience bonus to the next few bones buried, including those buried by the [[bonecrusher]], with the amount varying by which logs are burnt. The player will receive a message saying, {{mes|You gain extra prayer experience as the ancestral barbarian spirits watch over you.}} This bonus accumulates and is not lost upon death. A player can have a maximum of 200 stored instances of 3x experience from burning chewed bones before they won't receive any more.<ref>{{PlainCiteTwitter|author=Mod Ash|url=https://twitter.com/JagexAsh/status/1627655006617739267|date=20 February 2023|archiveurl=https://reldo.runescape.wiki/i/102566|archivedate=20 February 2023}}</ref> The bonus does not apply when burying the bones from the [[Hopespear's Will]] miniquest, nor does it apply to [[giant bones]] and [[bull bones]].
+
+{| class="wikitable"
+|+Bonus experience instances gained
+!Type of log burnt
+!Amount added
+|-
+|Plain, Achey
+|1
+|-
+|Oak, Willow
+|2
+|-
+|Teak, Arctic pine, Maple
+|3
+|-
+|Mahogany, Yew, Camphor
+|4
+|-
+|Magic, Ironwood, Redwood, Rosewood
+|5
+|}
+
+The [[bonecrusher]] does '''NOT''' automatically crush chewed bone drops.
+
+==Rewards==
+{{DropLogProject|jagex=yes}}
+
+{{Average drop value|mobname=reward from a|killname=chewed bones [[Funeral pyre (Barbarian)|funeral pyre]]|round=yes}}
+
+The average reward excluding the rare [[dragon full helm]] is worth {{Coins|{{#expr: {{Average drop value|raw=yes}} - ({{GEP|Dragon full helm}} / 256) round 0}}}}.
+
+===Pre-roll===
+{{DropsTableHead|leagueRegion=Kandarin}}
+{{DropsLineReward|name=Dragon full helm|quantity=1|rarity=1/256}}
+{{DropsTableBottom}}
+
+===Potions===
+{{DropsTableHead|leagueRegion=Kandarin}}
+{{DropsLineReward|name=Ranarr potion (unf)|quantity=2 (noted)|rarity=8/128}}
+{{DropsLineReward|name=Anti-poison supermix(2)|quantity=1|rarity=4/128}}
+{{DropsLineReward|name=Antifire mix(1)|quantity=1|rarity=4/128}}
+{{DropsLineReward|name=Antifire mix(2)|quantity=1|rarity=4/128}}
+{{DropsLineReward|name=Fishing mix(2)|quantity=1|rarity=4/128}}
+{{DropsLineReward|name=Prayer mix(1)|quantity=1|rarity=4/128}}
+{{DropsLineReward|name=Prayer mix(2)|quantity=1|rarity=4/128}}
+{{DropsLineReward|name=Superattack mix(1)|quantity=1|rarity=4/128}}
+{{DropsLineReward|name=Superattack mix(2)|quantity=1|rarity=4/128}}
+{{DropsLineReward|name=Super str. mix(1)|quantity=1|rarity=4/128}}
+{{DropsLineReward|name=Super str. mix(2)|quantity=1|rarity=4/128}}
+{{DropsLineReward|name=Super def. mix(1)|quantity=1|rarity=4/128}}
+{{DropsLineReward|name=Super def. mix(2)|quantity=1|rarity=4/128}}
+{{DropsTableBottom}}
+
+===Ammunition===
+{{DropsTableHead|leagueRegion=Kandarin}}
+{{DropsLineReward|name=Death rune|quantity=8-15|rarity=18/128}}
+{{DropsLineReward|name=Blood rune|quantity=4-7|rarity=10/128}}
+{{DropsLineReward|name=Silver bolts|quantity=5|rarity=6/128}}
+{{DropsLineReward|name=Rune arrow|quantity=10|rarity=6/128}}
+{{DropsLineReward|name=Runite bolts|quantity=10|rarity=6/128}}
+{{DropsTableBottom}}
+
+===Other===
+{{DropsTableHead|leagueRegion=Kandarin}}
+{{DropsLineReward|name=Diamond|quantity=2 (noted)|rarity=8/128}}
+{{DropsLineReward|name=Mith grapple|quantity=2|rarity=6/128}}
+{{DropsLineReward|name=Adamant dart(p)|quantity=20|rarity=6/128}}
+{{DropsLineReward|name=Adamant knife|quantity=20|rarity=6/128}}
+{{DropsTableBottom}}
+
+==Item sources==
+{{Drop sources|Chewed bones}}
+
+==References==
+{{Reflist}}
+
+{{Bones}}
+{{Ancient Cavern}}
+{{Barbarian Training}}
+[[Category:Collection log items]]

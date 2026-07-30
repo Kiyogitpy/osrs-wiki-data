@@ -1,0 +1,71 @@
+{{Infobox Item
+|version1 = Unwatered
+|version2 = Watered
+|name1 = Redwood seedling
+|name2 = Redwood seedling (w)
+|image1 = [[File:Redwood seedling.png]]
+|image2 = [[File:Redwood seedling (w).png]]
+|release = [[10 January]] [[2019]]
+|update = The Kebos Lowlands
+|members = Yes
+|quest = No
+|tradeable = No
+|equipable = No
+|stackable = No
+|noteable = No
+|options = Drop
+|examine1 = A redwood tree seed has been sown in this plant pot.
+|examine2 = A redwood tree seed has been sown and watered in this plant pot.
+|value = 1
+|weight = 0.907
+|id1 = 22850
+|id2 = 22854
+}}
+{{Synced switch
+|version1 = [[File:Redwood seedling detail.png|left|120px]]
+|version2 = [[File:Redwood seedling (w) detail.png|left|120px]]
+}}
+'''Redwood seedlings''' are the result of planting a [[redwood seed]] in a [[plant pot]] with a [[gardening trowel]]. Once watered, these seedlings can take up to 5 minutes to grow into a [[redwood sapling]]. 90 [[Farming]] is needed to plant the seed. When it has grown, players may place it in a redwood tree patch to grow a [[Redwood tree (Farming)|redwood tree]]. Players can pay 6 [[dragonfruit]] for the farmer to look after it.
+
+==Farming info==
+{{Farming page|Redwood tree (Farming)}}
+
+==Creation==
+===Planting===
+{{Recipe
+|skill1 = Farming
+|skill1lvl = 90
+|skill1boostable = Yes
+|skill1exp = 0
+|members = Yes
+|ticks = 0
+|tools = Gardening trowel
+|mat1 = Filled plant pot
+|mat2 = Redwood tree seed
+|output1 = Redwood seedling
+|output1cost = No
+}}
+
+===Watering===
+{{Recipe
+|skill1 = Farming
+|skill1lvl = 90
+|skill1boostable = Yes
+|skill1exp = 0
+|members = Yes
+|ticks = 0
+|tools = Watering can
+|mat1 = Redwood seedling
+|mat1cost = No
+|output1 = Redwood seedling
+|output1pic = Redwood seedling (w)
+|output1cost = No
+}}
+
+==Products==
+===Planted===
+{{Uses material list|Redwood seedling}}
+===Watered===
+{{Uses material list|Redwood seedling (w)}}
+
+{{Seedling}}

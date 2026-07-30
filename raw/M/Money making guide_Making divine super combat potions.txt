@@ -1,0 +1,79 @@
+{{Mmgtable
+|Activity = Making [[divine super combat potion]]s
+|Image = [[File:Divine super combat potion(4) detail.png|200px]]
+|Skill = {{SCP|Herblore|97}}
+|Item = [[Alchemist's amulet]] strongly recommended
+|Quest = [[Druidic Ritual]], [[Song of the Elves]]
+|Other = None
+|Other Benefits = {{SCP|Herblore|3750}}
+|isperkill = y
+|kph = 2500
+|kph name = Potions per hour
+|Input1 = Super combat potion(4)
+|Input2 = Enhanced crystal teleport seed
+|Input1num = 3/4
+|Input2num = 3/1500
+|Input3 = Alchemist's amulet (charged)
+|Input3num = 15/100
+|Input3value = {{GEP|Amulet of chemistry|1/10}}
+|Input3note = (Charges)
+|Output1 = Divine super combat potion(4)
+|Output1num = 0.7875
+|Location = [[Grand Exchange]]
+|Category = Skilling
+|SkillCategory = Herblore
+|Members = Yes
+|Intensity = Low
+|Details = Trade in enhanced crystal teleport seeds to [[Amrod]], crush the shards into dust and combine them with super combat potions.
+
+Profit per hour can be greatly improved by equipping a charged [[Alchemist's amulet]] and decanting the potions into 1, 2 or 3-dose versions first, as this will yield more divine doses per crystal dust. [[Bob barter (herbs)]] at the Grand Exchange can quickly decant your potions at no cost. Make sure to decant all your final divine potions into 4-dose versions again before selling them, as they have higher trade volume.
+
+This guide's calculator assumes you are doing the above with 3-dose potions. If not using the amulet and instead only using 4-dose potions, the expected hourly profit is {{Coins|{{GEPT|Divine super combat potion(4)|2500}}-{{GEP|Super combat potion(4)|2500}}-{{GEP|Enhanced crystal teleport seed|20/3}}}}, after tax.
+
+Using crystal shards saved up from performing Prifddinas activities instead of indirectly buying them allows you to factor out the cost of enhanced crystal teleport seeds, resulting in an hourly profit of {{Coins|{{GEP|Divine super combat potion(4)|2500}}-{{GEP|Super combat potion(4)|2500}}}} instead, or {{Coins|{{GEPT|Divine super combat potion(4)|2500}}-{{GEP|Super combat potion(4)|2500}}}} after tax.
+
+You may eat a [[Botanical pie]] and use [[Preserve]] to make these potions starting from {{SCP|Herblore|93}}. However, this requires additional effort and will lower hourly profits, and is therefore not advised for large quantities.
+
+Depending on the current price of inputs and outputs, sometimes it may instead be more profitable to make 1-dose potions instead of 3-dose potions. Lower seed prices favour 3-doses, while higher seed prices favour 1-doses. Higher margins between regular and divine super combat potions favour 3-doses, while lower margins favour 1-doses. 2-dose potions are generally not efficient to make directly.
+
+}}
+<!--
+TODO: Atm this guide assumes 3-doses by default. It should be updated so that it automatically detects if 1-dose or 3-doses are currently more profitable.
+-->
+Below is a table that may help illustrate this, assuming you are wearing an Alchemist's amulet. It includes the cost of the amulet's charges in the profit calculation.
+
+{| class="wikitable sortable align-center-1 align-right-2"
+! Doses
+! Input Potion (decanted)
+! Output Potion (decanted)
+! Input Potion Cost
+! Crystal Dust Cost
+! Profit per Action
+! GP/h
+|-
+| 3
+| 0.75 x {{plink|Super combat potion(4)}}
+| 0.7875 x {{plink|Divine super combat potion(4)}}
+| {{Coins|{{GEP|Super combat potion(4)|3/4}}}}
+| {{Coins|{{GEP|Enhanced crystal teleport seed|3/1500}}}}
+| {{Coins| {{GEPT|Divine super combat potion(4)|0.7875}} - {{GEP|Super combat potion(4)|3/4}} - {{GEP|Enhanced crystal teleport seed|3/1500}} - {{GEP|Amulet of chemistry|(15/100)*(1/10)}} }}
+| {{Coins| 2500 * ({{GEPT|Divine super combat potion(4)|0.7875}} - {{GEP|Super combat potion(4)|3/4}} - {{GEP|Enhanced crystal teleport seed|3/1500}} - {{GEP|Amulet of chemistry|(15/100)*(1/10)}}) }}
+|-
+| 2
+| 0.5 x {{plink|Super combat potion(4)}}
+| 0.5375 x {{plink|Divine super combat potion(4)}}
+| {{Coins|{{GEP|Super combat potion(4)|2/4}}}}
+| {{Coins|{{GEP|Enhanced crystal teleport seed|2/1500}}}}
+| {{Coins| {{GEPT|Divine super combat potion(4)|0.5375}} - {{GEP|Super combat potion(4)|2/4}} - {{GEP|Enhanced crystal teleport seed|2/1500}} - {{GEP|Amulet of chemistry|(15/100)*(1/10)}} }}
+| {{Coins| 2500 * ({{GEPT|Divine super combat potion(4)|0.5375}} - {{GEP|Super combat potion(4)|2/4}} - {{GEP|Enhanced crystal teleport seed|2/1500}} - {{GEP|Amulet of chemistry|(15/100)*(1/10)}}) }}
+|-
+| 1
+| 0.25 x {{plink|Super combat potion(4)}}
+| 0.2875 x {{plink|Divine super combat potion(4)}}
+| {{Coins|{{GEP|Super combat potion(4)|1/4}}}}
+| {{Coins|{{GEP|Enhanced crystal teleport seed|1/1500}}}}
+| {{Coins| {{GEPT|Divine super combat potion(4)|0.2875}} - {{GEP|Super combat potion(4)|1/4}} - {{GEP|Enhanced crystal teleport seed|1/1500}} - {{GEP|Amulet of chemistry|(15/100)*(1/10)}} }}
+| {{Coins| 2500 * ({{GEPT|Divine super combat potion(4)|0.2875}} - {{GEP|Super combat potion(4)|1/4}} - {{GEP|Enhanced crystal teleport seed|1/1500}} - {{GEP|Amulet of chemistry|(15/100)*(1/10)}}) }}
+|}
+
+{{Money making}}

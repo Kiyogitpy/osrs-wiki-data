@@ -1,0 +1,49 @@
+{{External|rs}}
+{{Otheruses|cooked cave eel|the raw version|Raw cave eel}}
+{{Infobox Item
+|name = Cave eel
+|image = [[File:Cave eel.png]]
+|release = [[31 May]] [[2005]]
+|update = New Appointment in Lumbridge
+|members = Yes
+|quest = No
+|tradeable = Yes
+|equipable = No
+|stackable = No
+|noteable = Yes
+|edible = Yes
+|options = Eat, Drop
+|examine = It's a bit slimy.
+|value = 15
+|weight = 0.500
+|exchange = Yes
+|id = 5003
+}}
+[[File:Cave eel detail.png|left|160px]]
+'''Cave eel''' is a type of  [[fish]] that restores 8 to 12 [[Hitpoints]] when eaten. It can be obtained by cooking [[raw cave eel]] on a [[fire]] or [[cooking range]], requiring level 38 [[Cooking]] and granting 115 [[experience]] when successful. When cooking there is a chance to fail, resulting in a [[burnt cave eel]]. The [[burn rate]] decreases as the player's Cooking level increases, and it will stop burning entirely at Cooking level 74.
+
+==Creation==
+{{Recipe
+|skill1 = Cooking
+|skill1lvl = 38
+|skill1boostable = Yes
+|skill1exp = 115
+|members = Yes
+|ticks = 1
+|ticksnote = Increases to 4 when using the Make-X functionality.
+|facilities = Cooking range
+|mat1 = Raw cave eel
+|output1 = Cave eel
+}}
+
+===Cooking chance===
+{{Skilling success chart|label=Cave eel cooking chance
+|label1=Fire or Range|low1=38|high1=332|req1=38|color1=gray|image1=Cave eel.png
+|label2=Hosidius +5%|low2=50|high2=344|req2=38|color2=red|image2=Cave eel.png
+|label3=Hosidius +10%|low3=63|high3=357|req3=79|color3=blue|image3=Cave eel.png
+}}
+
+{{Fish}}
+{{Dorgesh-Kaan}}
+
+[[Category:Food]]

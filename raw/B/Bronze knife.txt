@@ -1,0 +1,176 @@
+{{External|rs|rsc=Bronze throwing knife}}
+{{Infobox Item
+|version1 = Unpoisoned
+|version2 = Poison
+|version3 = Poison+
+|version4 = Poison++
+|bucketname1 = (unp)
+|bucketname2 = (p)
+|bucketname3 = (p+)
+|bucketname4 = (p++)
+|name1 = Bronze knife
+|name2 = Bronze knife(p)
+|name3 = Bronze knife(p+)
+|name4 = Bronze knife(p++)
+|image1 = [[File:Bronze knife.png]]
+|image2 = [[File:Bronze knife(p).png]]
+|image3 = [[File:Bronze knife(p+).png]]
+|image4 = [[File:Bronze knife(p++).png]]
+|release1 = [[14 April]] [[2003]]
+|release2 = [[14 April]] [[2003]]
+|release3 = [[11 July]] [[2005]]
+|release4 = [[11 July]] [[2005]]
+|update1 = New Throwing Weapons!
+|update2 = New Throwing Weapons!
+|update3 = Farming
+|update4 = Farming
+|members = Yes
+|quest = No
+|tradeable = Yes
+|equipable = Yes
+|stackable = Yes
+|noteable = No
+|options = Wield, Drop
+|examine = A finely balanced throwing knife.
+|value = 1
+|weight = 0.000
+|exchange = Yes
+|id1 = 864
+|id2 = 870
+|id3 = 5654
+|id4 = 5661
+}}
+{{Synced switch
+|version1 = [[File:Bronze knife detail.png|left|100px]]
+|version2 = [[File:Bronze knife(p) detail.png|left|100px]]
+|version3 = [[File:Bronze knife(p+) detail.png|left|100px]]
+|version4 = [[File:Bronze knife(p++) detail.png|left|100px]]
+}}
+'''Bronze knives''' are the lowest level [[throwing knife|throwing knives]] available, and do not require a [[Ranged]] level to wield. They can be [[Poison#Weapon poisoning|poisoned]], and due to being one-handed, can be wielded alongside a [[shield]].
+
+Bronze knives can be created from a [[bronze bar]] at level {{SCP|smithing|7|link=yes}}. Each bar makes 5 knives, and grants the player 12.5 Smithing experience. The knives can also be purchased from [[Martin Thwait's Lost and Found]] shop in the [[Rogues' Den]], requiring {{SCP|Thieving|50|link=yes}} and {{SCP|Agility|50|link=yes}}.
+
+Throwing knives are among the fastest weapons in the game (along with [[dart]]s), and are commonly used for [[Player killing|player-killing]], training Ranged, or tagging enemies for barraging.
+
+==Combat stats==
+{{Infobox Bonuses
+|version1 = Unpoisoned
+|version2 = Poison
+|version3 = Poison+
+|version4 = Poison++
+|bucketname1 = (unp)
+|bucketname2 = (p)
+|bucketname3 = (p+)
+|bucketname4 = (p++)
+|astab = 0
+|aslash = 0
+|acrush = 0
+|amagic = 0
+|arange = +4
+|dstab = 0
+|dslash = 0
+|dcrush = 0
+|dmagic = 0
+|drange = 0
+|str = 0
+|rstr = +3
+|mdmg = 0
+|prayer = 0
+|slot = weapon
+|speed = 3
+|attackrange = 4
+|combatstyle = Thrown
+|image1 = [[File:Bronze knife equipped.png|100px]]
+|image2 = [[File:Bronze knife(p) equipped.png|100px]]
+|image3 = [[File:Bronze knife(p) equipped.png|100px]]
+|image4 = [[File:Bronze knife(p) equipped.png|100px]]
+|altimage1 = [[File:Bronze knife equipped female.png|80px]]
+|altimage2 = [[File:Bronze knife(p) equipped female.png|80px]]
+|altimage3 = [[File:Bronze knife(p) equipped female.png|80px]]
+|altimage4 = [[File:Bronze knife(p) equipped female.png|80px]]
+}}
+
+{{CombatStyles|Thrown|speed=3|attackrange=4}}
+
+==Creation==
+{{Switch infobox
+|text1 = Unpoisoned
+|item1 = {{Recipe
+|skill1 = Smithing
+|skill1lvl = 7
+|skill1boostable = Yes
+|skill1exp = 12.5
+|members = Yes
+|ticks = 5
+|tools = Hammer
+|facilities = Anvil
+|mat1 = Bronze bar
+|output1 = Bronze knife
+|output1quantity = 5
+}}
+|text2 = Poison
+|item2 = {{Recipe
+|members = Yes
+|ticks = 0
+|mat1 = Bronze knife
+|mat1quantity = 5
+|mat2 = Weapon poison
+|mat2quantity = 1
+|output1 = Bronze knife(p)
+|output1quantity = 5
+}}
+|text3 = Poison+
+|item3 = {{Recipe
+|members = Yes
+|ticks = 0
+|mat1 = Bronze knife
+|mat1quantity = 5
+|mat2 = Weapon poison(+)
+|mat2quantity = 1
+|output1 = Bronze knife(p+)
+|output1quantity = 5
+}}
+|text4 = Poison++
+|item4 = {{Recipe
+|members = Yes
+|ticks = 0
+|mat1 = Bronze knife
+|mat1quantity = 5
+|mat2 = Weapon poison(++)
+|mat2quantity = 1
+|output1 = Bronze knife(p++)
+|output1quantity = 5
+}}
+}}
+
+==Item sources==
+===Bronze knife===
+{{Drop sources|Bronze knife}}
+
+====Shop locations====
+{{Store locations list|Bronze knife}}
+
+===Bronze knife(p)===
+{{Drop sources|Bronze knife(p)}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 7 July 2021
+|update = Small Changes & Tweaks
+|poll =
+|change = The position of the weapon and its variants on female players has been adjusted so that they appear to be equipped properly.
+}}
+{{Subject changes
+|date = 20 September 2006
+|update = Slug Menace
+|change =
+*The extra strong poisoned variant was renamed from "Bronze knife(+)" to "Bronze knife(p+)".
+*The super strong poisoned variant was renamed from "Bronze knife(s)" to "Bronze knife(p++)".
+}}
+{{Subject changes footer}}
+
+{{Ranged weapons}}
+{{Bronze equipment}}
+[[Category:Throwing knives]]
+[[Category:Weapons that inflict poison]]

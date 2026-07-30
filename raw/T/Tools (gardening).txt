@@ -1,0 +1,128 @@
+{{Infobox Scenery
+|version1 = Takeable
+|version2 = Untakeable
+|name = Tools
+|image = [[File:Tools (gardening).png|250x250px]]
+|release = 
+|update = 
+|members = No
+|quest = No
+|location1 = [[Lumbridge Swamp]], [[Prifddinas]]
+|location2 = Various
+|options1 = Take
+|options2 = None
+|examine1 = Someone's been storing assorted tools in here.
+|examine2 = A farmer's spade and rake.
+|map = No
+|id1 = 10375
+|id2 = 7516
+}}
+'''Tools''' are decorative scenery found in various locations around [[Gielinor]]. A variant of the scenery exists in which a player is given an option take a [[spade]] or a [[rake]], provided they do not currently have one in their inventory. If a player already has one of the tools in their inventory, the other tool will be automatically taken. The takeable variant can be found in the [[shed (Lumbridge Swamp)|small shed]] located within [[Lumbridge Swamp]], and within the [[Branwen's Farming Shop|Farming shop]] in [[Prifddinas]]. Despite being visible, [[free-to-play]] players are not able to open the shed door and can not reach the tools.
+
+==Locations==
+===Takeable===
+{{ObjectTableHead}}
+{{ObjectLocLine
+|name = Tools (gardening)
+|location = [[Lumbridge Swamp]] - [[shed (Lumbridge Swamp)|Lumbridge Swamp shed]]
+|leagueRegion = Misthalin
+|members = No
+|mapID = -1
+|plane = 0
+|3203,3170
+|mtype = pin
+}}
+{{ObjectLocLine
+|name = Tools (gardening)
+|location = [[Prifddinas]] - [[Branwen's Farming Shop]]
+|leagueRegion = Tirannwn
+|members = Yes
+|mapID = -1
+|plane = 0
+|3297,6089
+|mtype = pin
+}}
+{{ObjectTableBottom}}
+
+===Untakeable===
+{{ObjectTableHead}}
+{{ObjectLocLine
+|name = Tools (gardening)
+|location = [[Farming Guild]]
+|leagueRegion = Kourend
+|members = Yes
+|mapID = -1
+|plane = 0
+|1243,3739
+|mtype = pin
+}}
+{{ObjectLocLine
+|name = Tools (gardening)
+|location = [[Ortus Farm]]
+|leagueRegion = Varlamore
+|members = Yes
+|mapID = -1
+|plane = 0
+|1593,3100
+|mtype = pin
+}}
+{{ObjectLocLine
+|name = Tools (gardening)
+|location = [[Hosidius]]
+|leagueRegion = Kourend
+|members = Yes
+|mapID = -1
+|plane = 0
+|1700,3534|1807,3505|1820,3502|1829,3486|1834,3486|1835,3508
+|mtype = pin
+}}
+{{ObjectLocLine
+|name = Tools (gardening)
+|location = [[Hosidius]] - {{FloorNumber|uk=1}}
+|leagueRegion = Kourend
+|members = Yes
+|mapID = -1
+|plane = 1
+|1785,3590
+|mtype = pin
+}}
+{{ObjectLocLine
+|name = Tools (gardening)
+|location = [[Catherby]]
+|leagueRegion = Kandarin
+|members = Yes
+|mapID = -1
+|plane = 0
+|2821,3459
+|mtype = pin
+}}
+{{ObjectLocLine
+|name = Tools (gardening)
+|location = [[South Falador Farm]]
+|leagueRegion = Asgarnia
+|members = No
+|mapID = -1
+|plane = 0
+|3025,3296|3038,3296
+|mtype = pin
+}}
+{{ObjectLocLine
+|name = Tools (gardening)
+|location = [[Slepe]]
+|leagueRegion = Morytania
+|members = Yes
+|mapID = -1
+|plane = 0
+|3708,3302
+|mtype = pin
+}}
+{{ObjectTableBottom}}
+
+==Loot==
+{{DropsTableHead|leagueRegion=Misthalin,Tirannwn}}
+{{DropsLineReward|name=Rake|quantity=1|rarity=Always|gemw=yes|alch=no|Raritynotes=<ref name=condition>Only if the player does not currently have one in their inventory.</ref>}}
+{{DropsLineReward|name=Spade|quantity=1|rarity=Always|gemw=yes|alch=no|Raritynotes=<ref name=condition/>}}
+{{DropsTableBottom}}
+{{Reflist}}
+
+{{Tools}}

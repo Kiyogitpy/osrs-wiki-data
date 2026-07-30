@@ -1,0 +1,48 @@
+{{MMGWarning|The most valuable flowers trade at low volumes.}}
+{{Mmgtable
+|Activity = Planting flower seeds
+|Image = [[File:Planting mithril seeds.gif]]
+|Skill = None
+|Item = {{Coins|200000}}+ recommended
+|Other Benefits = None
+|isperkill = y
+|kph = 2002
+|kph name = Seeds planted per hour
+|Input1 = <!--
+-->{{#vardefineecho:bestseed|<!--
+-->{{#vardefine:mithrilcost|{{GEP|Mithril seeds}}}}<!--
+-->{{#vardefine:adamantcost|{{GEP|Adamant seeds}}}}<!--
+-->{{#switch:{{min|{{#var:mithrilcost}}|{{#var:adamantcost}}}}<!--
+-->|{{#var:mithrilcost}}=Mithril seeds<!--
+-->|{{#var:adamantcost}}=Adamant seeds}}}} 
+|Input1num = 1
+|Input1isph = No
+|Output1 = Red flowers
+|Output1num = 150/1001
+|Output2 = Blue flowers
+|Output2num = 150/1001
+|Output3 = Yellow flowers
+|Output3num = 150/1001
+|Output4 = Purple flowers
+|Output4num = 148/1001
+|Output5 = Orange flowers
+|Output5num = 150/1001
+|Output6 = Mixed flowers
+|Output6num = 150/1001
+|Output7 = Assorted flowers
+|Output7num = 100/1001
+|Output8 = Black flowers
+|Output8num = 2/1001
+|Output9 = White flowers
+|Output9num = 1/1001
+|Category = Collecting
+|Members = Yes
+|Intensity = Low
+|Details = The best place to plant flower seeds is near a [[bank]] where there are walls 2 tiles from each other in the east-to-west direction. This allows you to stay relatively near the bank, meaning faster banking and more profit per hour. A good example of this is the top floor of [[Lumbridge Castle]].
+
+Clicking seeds and while holding "1" is the fastest way to plant then pick up the flowers, allowing players to harvest 2000+ flowers per hour. As soon as the chat message appears for picking up the flowers, you can click the next seed in your inventory. The character will quickly pick up the flower and also plant the next seed.
+
+Both [[mithril seeds]] and [[adamant seeds]] give the same flowers as drops, so it is recommended to plant whichever seeds are cheapest. {{#var:bestseed}} are currently cheaper to buy on the [[Grand Exchange]]. [[Black flowers]] and [[white flowers]] are very uncommon, if those do not drop, the average profit per seed planted is about {{Coins|{{#expr: ({{GEP|Red flowers}} * 150/1001 + {{GEP|Blue flowers}} * 150/1001 + {{GEP|Yellow flowers}} * 150/1001 + {{GEP|Purple flowers}} * 148/1001 + {{GEP|Orange flowers}} * 150/1001 + {{GEP|Mixed flowers}} * 150/1001 + {{GEP|Assorted flowers}} * 100/1001) - ({{min|{{#var:mithrilcost}}|{{#var:adamantcost}}}})}}}}.
+}}
+
+{{Money making}}

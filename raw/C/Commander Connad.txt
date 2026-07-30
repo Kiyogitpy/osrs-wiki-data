@@ -1,0 +1,63 @@
+{{External|rs}}
+{{Infobox NPC
+|name = Commander Connad
+|image = [[File:Commander Connad.png|130px]]
+|release = [[4 January]] [[2007]]
+|update = Barbarian Assault
+|members = Yes
+|race = [[Human]]
+|location = [[Barbarian Assault]]
+|shop = [[Barbarian Assault Reward Shop]]
+|gender = Male
+|options = Talk-to, Get-rewards
+|examine = A slightly more approachable barbarian.
+|map = {{Map|name=Commander Connad|x=2534|y=3574|r=7|mtype=square}}
+|id = 1656
+|leagueRegion = Kandarin
+}}
+[[File:Commander Connad chathead.png|left]]
+'''Commander Connad''' is a barbarian located on the main floor of the [[Barbarian Outpost]]. He runs the [[Barbarian Assault Reward Shop]] for the [[Barbarian Assault]] [[minigame]]: players who have earned [[honour points]] while playing the [[minigame]] can talk to him to access the [[Barbarian Assault#Rewards|Reward Shop]]. There, players can spend points on levelling up their roles, buying penance gear, or gambling for items. 
+
+Players can also talk to him to get their wave in the minigame reset to 1, or use penance gear on him to receive a point refund equal to 80% of the purchase price. He will not refund [[(broken)]] items, however he will refund [[(l)|locked]] items, consuming the [[trouver parchment]] in the process, so it is recommended to unlock any locked items before refunding them.
+
+==Dialogue==
+{{Hastranscript|NPC}}
+
+==Reward Shop==
+{{Main|Barbarian Assault#Rewards}}
+
+{{StoreTableHead|hidecaption=yes|hidestock=yes|hiderestock=yes|hidege=yes|currency=Honour points|column1=Queen|column2=Value|bucket=No}}
+{{StoreLine|image=Attacker icon.png|name=Barbarian Assault#Level Upgrades|displayname=Level up Attacker (2)|sell=200 Attacker points|buy=N/A|column1=No|column2=N/A}}
+{{StoreLine|image=Attacker icon.png|name=Barbarian Assault#Level Upgrades|displayname=Level up Attacker (3)|sell=300 Attacker points|buy=N/A|column1=No|column2=N/A}}
+{{StoreLine|image=Attacker icon.png|name=Barbarian Assault#Level Upgrades|displayname=Level up Attacker (4)|sell=400 Attacker points|buy=N/A|column1=No|column2=N/A}}
+{{StoreLine|image=Attacker icon.png|name=Barbarian Assault#Level Upgrades|displayname=Level up Attacker (5)|sell=500 Attacker points|buy=N/A|column1=No|column2=N/A}}
+{{StoreLine|image=Collector icon.png|name=Barbarian Assault#Level Upgrades|displayname=Level up Collector (2)|sell=200 Collector points|buy=N/A|column1=No|column2=N/A}}
+{{StoreLine|image=Collector icon.png|name=Barbarian Assault#Level Upgrades|displayname=Level up Collector (3)|sell=300 Collector points|buy=N/A|column1=No|column2=N/A}}
+{{StoreLine|image=Collector icon.png|name=Barbarian Assault#Level Upgrades|displayname=Level up Collector (4)|sell=400 Collector points|buy=N/A|column1=No|column2=N/A}}
+{{StoreLine|image=Collector icon.png|name=Barbarian Assault#Level Upgrades|displayname=Level up Collector (5)|sell=500 Collector points|buy=N/A|column1=No|column2=N/A}}
+{{StoreLine|image=Defender icon.png|name=Barbarian Assault#Level Upgrades|displayname=Level up Defender (2)|sell=200 Defender points|buy=N/A|column1=No|column2=N/A}}
+{{StoreLine|image=Defender icon.png|name=Barbarian Assault#Level Upgrades|displayname=Level up Defender (3)|sell=300 Defender points|buy=N/A|column1=No|column2=N/A}}
+{{StoreLine|image=Defender icon.png|name=Barbarian Assault#Level Upgrades|displayname=Level up Defender (4)|sell=400 Defender points|buy=N/A|column1=No|column2=N/A}}
+{{StoreLine|image=Defender icon.png|name=Barbarian Assault#Level Upgrades|displayname=Level up Defender (5)|sell=500 Defender points|buy=N/A|column1=No|column2=N/A}}
+{{StoreLine|image=Healer icon.png|name=Barbarian Assault#Level Upgrades|displayname=Level up Healer (2)|sell=200 Healer points|buy=N/A|column1=No|column2=N/A}}
+{{StoreLine|image=Healer icon.png|name=Barbarian Assault#Level Upgrades|displayname=Level up Healer (3)|sell=300 Healer points|buy=N/A|column1=No|column2=N/A}}
+{{StoreLine|image=Healer icon.png|name=Barbarian Assault#Level Upgrades|displayname=Level up Healer (4)|sell=400 Healer points|buy=N/A|column1=No|column2=N/A}}
+{{StoreLine|image=Healer icon.png|name=Barbarian Assault#Level Upgrades|displayname=Level up Healer (5)|sell=500 Healer points|buy=N/A|column1=No|column2=N/A}}
+{{StoreLine|name=Fighter hat|sell=275 each role|buy=220 each role|column1=Yes|column2=N/A}}
+{{StoreLine|name=Ranger hat|sell=275 each role|buy=220 each role|column1=Yes|column2=N/A}}
+{{StoreLine|name=Healer hat|sell=275 each role|buy=220 each role|column1=Yes|column2=N/A}}
+{{StoreLine|name=Runner hat|sell=275 each role|buy=220 each role|column1=Yes|column2=N/A}}
+{{StoreLine|name=Fighter torso|sell=375 each role|buy=300 each role|column1=Yes|column2=N/A}}
+{{StoreLine|name=Penance skirt|sell=375 each role|buy=300 each role|column1=Yes|column2=N/A}}
+{{StoreLine|name=Runner boots|sell=100 each role|buy=80 each role|column1=No|column2=N/A}}
+{{StoreLine|name=Penance gloves|sell=150 each role|buy=120 each role|column1=No|column2=N/A}}
+{{StoreLine|name=Granite body|sell={{Coins|95000}}|buy=N/A|column1=Yes|column2={{Coins|{{GEP|Granite body}}-95000}}}}
+{{StoreLine|image=Rune axe.png|name=Barbarian Assault/Gambles#Low_gambles|displayname=Low Gamble|sell=200 any role<br>(must be on Wave 3+)|buy=N/A|column1=No|column2={{Coins|{{Average drop value|Barbarian Assault/Gambles|mob=Barbarian Assault/Gambles#Low|raw=y}}/200}} per point}}
+{{StoreLine|image=Teak plank.png|name=Barbarian Assault/Gambles#Medium_gambles|displayname=Medium Gamble|sell=400 any role<br>(must be on Wave 6+)|buy=N/A|column1=No|column2={{Coins|{{Average drop value|Barbarian Assault/Gambles|mob=Barbarian Assault/Gambles#Medium|raw=y}}/400}} per point}}
+{{StoreLine|image=Pet penance queen.png|name=Barbarian Assault/Gambles#High_gambles|displayname=High Gamble|sell=500 any role|buy=N/A|column1=Yes|column2={{Coins|{{Average drop value|Barbarian Assault/Gambles|mob=Barbarian Assault/Gambles#High|raw=y}}/500}} per point}}
+{{StoreTableBottom}}
+
+
+
+{{Barbarian Assault}}
+[[Category:Shops]]

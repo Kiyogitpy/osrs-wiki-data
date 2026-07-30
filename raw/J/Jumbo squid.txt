@@ -1,0 +1,49 @@
+{{Otheruses|cooked jumbo squid|the raw form|Raw jumbo squid}}
+{{Infobox Item
+|name = Jumbo squid
+|image = [[File:Jumbo squid.png]]
+|release = [[19 November]] [[2025]]
+|update = Sailing is OUT TODAY!
+|members = Yes
+|quest = No
+|tradeable = Yes
+|equipable = No
+|stackable = No
+|noteable = Yes
+|options = Eat, Drop
+|examine = Doesn't look too appetising, but looks can be deceiving.
+|value = 160
+|weight = 0.450
+|exchange = Yes
+|id = 31564
+}}
+[[File:Jumbo squid detail.png|130px|left]]
+'''Jumbo squid''' is a type of [[fish]] that restores 17 [[Hitpoints]] when eaten. It can be obtained by cooking [[raw jumbo squid]] on a [[fire]] or [[cooking range]], requiring level 71 [[Cooking]] and granting 180 experience when successful.
+
+When cooking there is a chance to fail, resulting in [[burnt jumbo squid]]. The [[burn rate]] decreases as the player's Cooking level increases, and it will only stop burning at level 98 (96 if the elite [[Kourend & Kebos Diary]] has been completed) when cooking at the [[Hosidius Kitchen]].
+
+==Creation==
+{{Recipe
+|skill1 = Cooking
+|skill1lvl = 71
+|skill1boostable = Yes
+|skill1exp = 180
+|members = Yes
+|ticks = 4
+|facilities = Cooking range
+|mat1 = Raw jumbo squid
+|output1 = Jumbo squid
+}}
+
+===Cooking chance===
+{{DropLogProject|jagex=yes|success=yes}}
+
+{{Skilling success chart|label=Jumbo squid cooking chance|showbefore=no
+|label1=Fire|low1=-260|high1=230|req1=71|color1=orange|image1=Firemaking icon.png
+|label2=Range|low2=-260|high2=250|req2=71|color2=saddlebrown|image2=Cooking range icon.png
+|label3=Hosidius +5%|low3=-248|high3=262|req3=71|color3=red|image3=Cooking range icon.png
+|label4=Hosidius +10%|low4=-235|high4=275|req4=71|color4=blue|image4=Cooking range icon.png
+}}
+
+{{Fish}}
+{{Sailing resources}}

@@ -1,0 +1,29 @@
+{{Infobox NPC
+|name = Baker
+|image = [[File:Baker (Civitas illa Fortis).png|250x250px]]
+|release = [[20 March]] [[2024]]
+|update = Varlamore: Part One
+|members = Yes
+|race = Human
+|location = [[Bazaar]]
+|shop = [[Fortis Baker's Stall]]
+|options = Talk-to, Trade
+|examine = Who doesn't like a good loaf of bread?
+|map = {{Map|name=Baker (Civitas illa Fortis)|x=1688|y=3110|r=3|mtype=square}}
+|id = 13338
+|leagueRegion = Varlamore
+}}
+[[File:Baker (Civitas illa Fortis) chathead.png|left]]
+'''Baker''' is the owner of [[Fortis Baker's Stall]], found in the north-east corner of the [[bazaar]] in [[Civitas illa Fortis]].
+
+==Stock==
+{{StoreTableHead|sellmultiplier=1000|buymultiplier=800|delta=20|bucket=No}}
+{{StoreLine|name=Bread|stock=15|restock=100}}
+{{StoreLine|name=Cake|stock=5|restock=800}}
+{{StoreLine|name=Chocolate slice|bucketname=Chocolate cake#Slice|stock=5|restock=200}}
+{{StoreTableBottom}}
+
+==Dialogue==
+{{hastranscript|npc}}
+
+{{Civitas illa Fortis}}

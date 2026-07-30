@@ -1,0 +1,82 @@
+{{External|rs|rsc=Unholy Symbol of Zamorak|dw=Unholy Symbol}}
+{{Otheruses|the Zamorak symbol|quest item used in Icthlarin's Little Helper|Unholy symbol (Icthlarin's Little Helper)}}
+{{Infobox Item
+|name = Unholy symbol
+|image = [[File:Unholy symbol.png]]
+|release = [[17 March]] [[2003]]
+|update = Observatory Quest online!
+|members = Yes
+|quest = No
+|tradeable = Yes
+|equipable = Yes
+|stackable = No
+|noteable = Yes
+|options = Wear, Drop
+|examine = An unholy symbol of Zamorak.
+|value = 200
+|weight = 0.007
+|exchange = Yes
+|id = 1724
+}}
+[[File:Unholy symbol detail.png|left|150px]]
+An '''unholy symbol''' is a silver symbol blessed to imbue it with the unholy power of [[Zamorak]]. Players can make unholy symbols by using the [[Crafting]] skill, with a Crafting level of 17. First, a player must use a [[silver bar]] with a [[Smithing#Furnaces|furnace]] while they have an [[unholy mould]] in their inventory and must have one free inventory space. This will give the player an [[unstrung emblem]] and they will receive 50 Crafting [[experience]]. Next, the player must string the symbol with a [[ball of wool]], giving the player 4 Crafting experience and making the item into an [[unpowered symbol]].
+
+Finally, the symbol must be blessed either by the [[Spirit of Scorpius]] at the [[Grave of Scorpius]], north of the [[Observatory]], or by using an [[unholy book]] or [[book of balance]] with it. To bless the symbol using one of the books, a player must have a [[Prayer]] level of 50 or higher, and blessing the symbol makes the player expend <math>(\frac{1}{10} * CurrentPrayerPoints) + 2</math> amount of [[Prayer]] points. Once blessed, the unpowered symbol becomes an unholy symbol and gains stat bonuses.
+
+This item can be obtained when the player is chasing [[Solus]] during the [[Wanted!]] quest.
+
+==Combat stats==
+{{Infobox Bonuses
+|astab = +2
+|aslash = +2
+|acrush = +2
+|amagic = +2
+|arange = +2
+|dstab = 0
+|dslash = 0
+|dcrush = 0
+|dmagic = 0
+|drange = 0
+|str = 0
+|rstr = 0
+|mdmg = 0
+|prayer = +8
+|slot = neck
+|image = [[File:Unholy symbol equipped.png]]
+|altimage = [[File:Unholy symbol equipped female.png|150px]]
+}}
+==Creation==
+<tabber>
+|-| God Book =
+{{Recipe
+|skill1 = Prayer
+|skill1lvl = 50
+|skill1boostable = No
+|skill1exp = 0
+|notes = {{SCP|Quest}} Completion of [[Horror from the Deep]]
+|members = Yes
+|ticks = 4
+|tools = Unholy book, Book of balance
+|mat1 = Unpowered symbol
+|output1 = Unholy symbol
+|output1subtxt = God book blessing
+}}
+|-| Spirit of Scorpius =
+{{Recipe
+|members = Yes
+|ticks = 1
+|facilities = Spirit of Scorpius
+|mat1 = Unpowered symbol
+|output1 = Unholy symbol
+|output1subtxt = Spirit of Scorpius
+}}
+</tabber>
+
+==Item sources==
+{{Drop sources|Unholy symbol}}
+
+==Used in recommended equipment==
+{{Used in recommended equipment|Unholy symbol}}
+
+{{Prayer items}}
+{{Silver}}

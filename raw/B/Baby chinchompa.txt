@@ -1,0 +1,129 @@
+{{External|rs=Ace}}
+{{Multi Infobox
+|text1 = Follower
+|item1 =
+{{Infobox NPC
+|version1 = Grey
+|version2 = Red
+|version3 = Black
+|version4 = Gold
+|name = Baby Chinchompa
+|image1 = [[File:Baby Chinchompa (grey).png|280px]]
+|image2 = [[File:Baby Chinchompa (red).png|280px]]
+|image3 = [[File:Baby Chinchompa (black).png|280px]]
+|image4 = [[File:Baby Chinchompa (gold).png|280px]]
+|release = [[5 November]] [[2015]]
+|update = Skilling Pets & Deadman Tweaks
+|members = Yes
+|race = [[Chinchompa]]
+|location = [[Hunting]] chinchompas
+|options = Talk-to, Pick-up, Metamorphosis
+|examine = Fluffy and cute, keep away from fire!
+|map = No
+|id1 = 6719,6757
+|id2 = 6718,6756
+|id3 = 6720,6758
+|id4 = 6721,6759
+|leagueRegion = Misthalin,Kandarin,Tirannwn,Varlamore,Kourend,Wilderness
+}}
+|text2 = Item
+|item2 =
+{{Infobox Item
+|version1 = Grey
+|version2 = Red
+|version3 = Black
+|version4 = Gold
+|name = Baby chinchompa
+|image1 = [[File:Baby chinchompa (grey).png]]
+|image2 = [[File:Baby chinchompa (red).png]]
+|image3 = [[File:Baby chinchompa (black).png]]
+|image4 = [[File:Baby chinchompa (gold).png]]
+|release = [[5 November]] [[2015]]
+|update = Skilling Pets & Deadman Tweaks
+|members = Yes
+|quest = No
+|tradeable = No
+|equipable = No
+|stackable = No
+|noteable = 
+|options = Drop
+|examine = Fluffy and cute, keep away from fire!
+|value = 1
+|alchable = No
+|weight = 0.015
+|id1 = 13324
+|id2 = 13323
+|id3 = 13325
+|id4 = 13326
+|leagueRegion = Misthalin,Kandarin,Tirannwn,Varlamore,Kourend,Wilderness
+}}
+}}
+{{Synced switch
+|version1 = [[File:Baby chinchompa (grey) chathead.png|left]]
+|version2 = [[File:Baby chinchompa (red) chathead.png|left]]
+|version3 = [[File:Baby chinchompa (black) chathead.png|left]]
+|version4 = [[File:Baby chinchompa (gold) chathead.png|left]]
+|version5 = [[File:Baby chinchompa (grey) detail.png|left|140px]]
+|version6 = [[File:Baby chinchompa (red) detail.png|left|140px]]
+|version7 = [[File:Baby chinchompa (black) detail.png|left|140px]]
+|version8 = [[File:Baby chinchompa (gold) detail.png|left|140px]]
+}}
+The '''baby chinchompa''' is a skilling [[pet]] that can be obtained while catching any kind of [[Chinchompa (race)|chinchompa]]. The chances of getting it are dependent on the player's [[Hunter]] level.
+
+When a player receives the pet, it will automatically try to appear as their follower. At the same time, a message in the [[Chat Interface|chatbox]] will state {{mes|You have a funny feeling like you're being followed.|color=red}} However, if a player receives a pet while having a follower out (for example, a [[cat]]), it will be placed into their [[inventory]]. When this occurs, the message in the chatbox will instead state {{mes|You feel something weird sneaking into your backpack.|color=red}}
+
+If a player's inventory is full '''and''' they have a follower already, they '''will not''' receive the pet; it must instead be claimed from [[Probita]] in [[East Ardougne]].
+
+On [[death]], if a player loses their pet (as a follower or in your inventory) it will wander around the area for 30 seconds before despawning. Even if the player returns in time, the pet cannot be picked up, and can be reclaimed from Probita.
+
+==Drop rates==
+Shown below are the base chances of receiving a baby chinchompa.{{CiteTwitter|author=Mod John C|url=https://twitter.com/JagexJohnC/status/686552508777525249|date=11 January 2016|archiveurl=https://reldo.runescape.wiki/i/99563|archivedate=25 May 2020|quote=Skill Pet Drop Rates final part - Baby Chinchompa! [https://pbs.twimg.com/media/CYcf3kLWMAEN_v9.png]}}
+
+A player's actual chances of receiving it is <math>\frac{1}{B-(Lvl*25)}</math>, where <math display="inline">B</math> is the base chance and <math display="inline">Lvl</math> is the player's Hunter level.
+
+To find the pet chance for a method at a given level, refer to the [[Calculator:Skill pet chance|skill pet chance calculator]].
+
+{| class=wikitable
+|-
+!Chinchompa
+!Base chance
+!Chance at 99
+|-
+|[[Chinchompa (Hunter)|Grey]]
+|131,395
+|128,920
+|-
+|[[Red chinchompa (Hunter)|Red]]
+|98,373
+|95,898
+|-
+|[[Black chinchompa (Hunter)|Black]]
+|82,758
+|80,283
+|}
+
+==Colours==
+Players can right-click "''[[Metamorphosis]]"'' to change the baby chinchompa's colour between grey, black, and red. When changing colours, there is a 1/10,000 chance that it will change into a gold colour. When attempting to metamorphose a golden baby chinchompa, a warning is displayed with a yes or no option. The chinchompa will retain its gold colour if the player logs out or adds it to or retrieves it from a [[menagerie]]. '''However, should a player die with a golden chinchompa, the pet will no longer be golden when claimed from insurance.'''
+
+==Dialogue==
+{{Hastranscript|npc}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 30 June 2016
+|update = Item Incinerator
+|change = The pet item could no longer be turned into a bank placeholder.
+}}
+{{Subject changes footer}}
+
+==Trivia==
+*The dialogue of the golden baby chinchompa is a reference to {{wp|Pikachu}}, from the popular franchise ''{{wp|Pokémon}}''.
+
+==References==
+{{Reflist}}
+
+{{Pets}}
+{{Chinchompas}}
+[[Category:Collection log items]]
+[[Category:Chinchompas]]

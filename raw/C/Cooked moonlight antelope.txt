@@ -1,0 +1,77 @@
+{{Infobox Item
+|name = Cooked moonlight antelope
+|image = [[File:Cooked moonlight antelope.png]]
+|release = [[20 March]] [[2024]]
+|update = Varlamore: Part One
+|members = Yes
+|quest = No
+|tradeable = Yes
+|equipable = No
+|stackable = No
+|noteable = Yes
+|edible = Yes
+|options = Eat, Drop
+|examine = Mmm, this looks tasty.
+|value = 4
+|weight = 0.283
+|exchange = Yes
+|id = 29143
+}}
+[[File:Cooked moonlight antelope detail.png|150px|left]]
+'''Cooked moonlight antelope''' is a type of [[hunter meat]] that restores a total of 26 [[Hitpoints]] when eaten, 14 are restored immediately, 12 are restored after a delay of {{Ticks|7}}. The secondary heal also cures [[poison]] and reduces [[venom]] to poison. Eating another hunter meat too quickly will waste any pending healing, as the most recent delayed heal will replace older effects that have not completed yet. Standard foods and potions do not interrupt this pending heal.
+
+It can be obtained by cooking [[raw moonlight antelope]] on a [[fire]] or [[cooking range]], requiring level 92 [[Cooking]] and granting 220 [[experience]] when successful. 50 [[Hunters' Rumours]] must be completed before they may be cooked. When cooking there is a chance to fail, resulting in [[burnt antelope]]. The [[burn rate]] decreases as the player's [[Cooking]] level increases. Moonlight antelope will never stop burning altogether even at level 99, unless the player is wearing a [[Cooking cape]].
+
+Moonlight antelope is the highest-healing single-consumption food, surpassing the [[marlin]] and [[cooked dashing kebbit]]. Moonlight antelope heals 26 health, but part of the healing is delayed, making it sometimes impractical. Dashing kebbit also has delayed healing, but heals only 23, and restores 10 run energy when eaten. Marlin heals 24 instantly, while others such as [[manta ray]]s heal 22 instantly.
+
+==Creation==
+{{Recipe
+|skill1 = Cooking
+|skill1lvl = 92
+|skill1boostable = Yes
+|skill1exp = 220
+|members = Yes
+|ticks = 4
+|facilities = Cooking range
+|mat1 = Raw moonlight antelope
+|output1 = Cooked moonlight antelope
+}}
+
+===Cooking chance===
+{{DropLogProject|jagex=yes|success=yes}}
+
+{{Skilling success chart|label=Cooked moonlight antelope cooking chance|showbefore=no
+|label1=Fire|low1=1|high1=185|req1=92|color1=orange|image1=Firemaking icon.png
+|label2=Range|low2=1|high2=200|req2=92|color2=saddlebrown|image2=Cooking range icon.png
+|label3=Hosidius +5%|low3=13|high3=212|req3=92|color3=red|image3=Cooking range icon.png
+|label4=Hosidius +10%|low4=26|high4=225|req4=92|color4=blue|image4=Cooking range icon.png
+}}
+
+==Money making==
+{{Mmgsection|Cooking raw moonlight antelope}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 13 May 2026
+|update = Sailing Changes and Gem Bag Expansion
+|change = The item was graphically updated to be more vibrant.
+}}
+{{Subject changes footer}}
+
+===Gallery (historical)===
+{|style="text-align: center" cellpadding="15"
+|[[File:Cooked moonlight antelope v1 detail.png|center|300x150px]]
+|[[File:Cooked moonlight antelope detail.png|center|300x150px]]
+|-
+|[[File:Cooked moonlight antelope v1.png|center]]
+|[[File:Cooked moonlight antelope.png|center]]
+|-
+|20 March 2024 –<br/>13 May 2026
+|13 May 2026 –<br/>Present
+|}
+
+{{Meat}}
+[[Category:Food]]
+[[Category:Cooking]]
+[[Category:Meat]]

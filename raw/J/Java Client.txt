@@ -1,0 +1,172 @@
+{{External|rs=Java Client}}
+{{Otheruses|def=no|the mobile client|Old School RuneScape Mobile|the C++ client|Official Client}} 
+{{Switch infobox
+|text1 = Windows
+|item1 =
+{{Infobox Game
+|name = Old School RuneScape
+|image = [[File:Old School RuneScape client icon (Windows).png]]
+|developer = [[Jagex|Jagex Ltd.]]
+|publisher = Jagex
+|engine = [[RuneTek]]
+|released = [[22 February]] [[2013]]
+|discontinuation = [[28 January]] [[2026]]
+|genre = Fantasy MMORPG
+|platforms = Windows
+|specs =<ul><li>1.5 GHz Processor</li>
+<li>256 MB RAM</li>
+<li>128 MB 3D Graphics Card</li></ul>
+|input = Keyboard<br/>Mouse
+|website = {{PL|https://oldschool.runescape.com}}
+}}
+|text2 = Mac
+|item2 =
+{{Infobox Game
+|name = Old School RuneScape
+|released = [[22 February]] [[2013]]
+|discontinuation = [[28 January]] [[2026]]
+|image = [[File:Old School RuneScape client icon (macOS).png|64px]]
+|developer = [[Jagex|Jagex Ltd.]]
+|engine = [[RuneTek]]
+|publisher = Jagex
+|genre = Fantasy MMORPG
+|platforms = Mac
+|specs = <ul><li>CPU: Intel i3 or AMD (2.4GHz)</li>
+<li>RAM: 4GB</li></ul>
+|input = Keyboard<br/>Mouse
+|website = {{PL|https://oldschool.runescape.com}}
+}}
+}}
+The '''Java Client''' or '''Legacy Java Client''' was an ''[[Old School RuneScape]]'' client built by [[Jagex]] for desktop platforms. In the past, the client was an alternative to playing the game in a browser. However, due to multiple browsers discontinuing support for {{WP|Java applet}}s, Jagex was forced to drop support for browser play. The client does not support {{WP|hardware acceleration}}, and is limited to 1 processor core and 50 frames per second.
+
+The Legacy Java Client was no longer the default client on [[20 July]] [[2023]] and was announced to be fully deprecated since [[24 July]] [[2024]] despite getting updates up until [[1 October]] [[2025]]. As of [[28 January]] [[2026]], the Legacy Java Client can no longer be used{{CiteNews|url=https://secure.runescape.com/m=news/holy-moleys-and-the-hooded-slayer-helm-are-here?oldschool=1|title=Holy Moleys and the Hooded Slayer Helm are Here!|newsdate=21 January 2026|quote=As part of our ongoing efforts to reduce illicit activity such as botting, the Legacy Java Client will be discontinued as a stand-alone option, starting next Wednesday, January 28th.}}, although it is still available for download from the ''Old School RuneScape'' website for Windows and macOS.{{CiteGeneral|url=https://oldschool.runescape.com/download?force_test=control|title=Download Old School RuneScape|accessdate=2026-01-28}} It was possible to run the Java client on Linux, although not officially supported.
+
+[[File:Login screen discontinued.png|thumb|The message displayed when accessing the game via the Java client as of 28 January 2026.]]
+
+Historically, it was possible to modify the client to launch ''[[RuneScape Classic]]'', ''{{RSL|RuneScape 3}}'', ''{{RSL|DarkScape}}'', and ''[[Jagex#FunOrb|FunOrb]]'' games.
+
+==Editing the client's configuration==
+===Windows===
+On Windows, the configuration is stored in the file <code>%USERPROFILE%\jagexcache\jagexlauncher\oldschool\oldschool.prm</code>
+
+To edit this file, type <code>%USERPROFILE%\jagexcache\jagexlauncher\oldschool</code> into {{WP|File Explorer}}'s address bar and open <code><nowiki>oldschool.prm</nowiki></code> with {{WP|Notepad}}. If you can't save, make sure the game is closed and try again.
+
+===macOS===
+On macOS, the configuration is stored in the file <code><nowiki>Runescape.app/Contents/Info.plist</nowiki></code>
+
+To edit this file open Terminal and type the following:
+<pre>
+open -a TextEdit /Applications/Old\ School\ RuneScape.app/Contents/Info.plist
+</pre>
+
+==Configuration options==
+===Default configuration===
+<pre>
+-Djava.class.path=jagexappletviewer.jar
+-Dsun.java2d.noddraw=true
+-Dcom.jagex.config=http://oldschool.runescape.com/k=3/l=$(Language:0)/jav_config.ws
+-Xmx384m
+-Xss2m
+-XX:CompileThreshold=1500
+-Xincgc
+-XX:+UseConcMarkSweepGC
+-XX:+UseParNewGC
+jagexappletviewer
+</pre>
+
+===Decreasing minimum heap usage===
+The initial release of the Java client did not include the <code>-Xmx384m</code> Java parameter. If you delete it, the client will default to the minimum which is the equivalent of <code>-Xmx256m</code>.
+
+'''Warning:''' Lowering the amount of memory used by the Java client can cause game instability and increase [[lag]].
+
+===Increasing maximum heap usage===
+You can increase the amount of maximum heap the ''Old School RuneScape'' client uses. This can help decrease [[lag]].
+
+To do this, change <code>-Xmx384m</code> to a higher value; <code>-Xmx512m</code> is recommended.
+
+'''Warning:''' Allocating too much memory to the heap can cause game instability.
+If your client begins to {{Wp|Crash_(computing)#Crash_to_desktop|crash to desktop}} after increasing the amount of maximum heap, decrease the maximum heap size and try again. 
+
+===Using a different garbage collector===
+You can choose a different garbage collector for the ''Old School RuneScape'' client to use. This can improve map loading times and decrease lag caused by {{Wp|Garbage collection (computer science)|garbage collection}}.
+
+To do this, make the following changes to the client's configuration file:
+*Remove the following flags
+<pre>
+-XX:CompileThreshold=1500
+-Xincgc
+-XX:+UseConcMarkSweepGC
+-XX:+UseParNewGC
+</pre>
+*Add the following flags:
+<pre>
+-XX:+DisableExplicitGC
+-XX:+AggressiveOpts
+-XX:+UseAdaptiveGCBoundary
+-XX:MaxGCPauseMillis=500
+-XX:SurvivorRatio=16
+-XX:+UseParallelGC
+</pre>
+
+===Changing the world the client connects to===
+Edit the flag adding the world you wish to connect to: <code><nowiki>-Dcom.jagex.config=http://oldschool.runescape.com/jav_config.ws</nowiki></code>
+
+For example:
+* '''Old School (world 330):''' <code><nowiki>-Dcom.jagex.config=http://oldschool30.runescape.com/jav_config.ws</nowiki></code>
+
+'''Note:''' The world server number for some ''Old School RuneScape'' worlds does not match the actual world number. Hover over the world server links on [http://oldschool.runescape.com/slu World Servers List] to find the correct number for the world you wish to connect to.
+
+===SSL connectivity===
+Enabling SSL connectivity can help decrease lag you if you're connecting via a mobile network, restrictive network, proxy, or firewall.
+
+To do this, add one of the following flags to the configuration file:
+<pre>-Dhttps.protocols=SSLv3</pre> or <pre>-Dhttps.protocols=TLSv1,TLSv1.1,TLSv1.2</pre>
+
+'''Note:''' TLS 1.1 and 1.2 protocols are not available without the [https://support.microsoft.com/en-us/help/3140245/update-to-enable-tls-1-1-and-tls-1-2-as-default-secure-protocols-in-wi KB 314025] update on Windows 7.
+The use of SSLv3, TLSv1 and TLSv1.1 is not recommended unless your device does not support TLSv1.2 or you are experiencing connection issues.
+
+===Recommended configuration===
+<pre>
+-Djava.class.path=jagexappletviewer.jar
+-Dsun.java2d.noddraw=false
+-Dcom.jagex.config=http://oldschool.runescape.com/k=3/l=$(Language:0)/jav_config.ws
+-Dhttps.protocols=TLSv1.2
+-Xmx512m
+-Xms512m
+-Xss2m
+-XX:+DisableExplicitGC
+-XX:+AggressiveOpts
+-XX:+UseAdaptiveGCBoundary
+-XX:MaxGCPauseMillis=500
+-XX:SurvivorRatio=16
+-XX:+UseParallelGC
+-XX:+UnlockExperimentalVMOptions
+-XX:+TieredCompilation
+jagexappletviewer
+</pre>
+
+===Enable Dark Mode on macOS===
+On macOS Mojave and later, you can enable the system dark appearance by editing the Info.plist configuration file using Terminal. Close the game client, then copy and paste the following to a new Terminal Shell:
+
+<pre>plutil -insert NSRequiresAquaSystemAppearance -bool NO /Applications/Old\ School\ RuneScape.app/Contents/Info.plist</pre>
+
+This will append the '''NSRequiresAquaSystemAppearance''' key to the configuration file with a boolean value of '''NO'''. To revert changes, simply change the boolean value to '''YES'''.
+
+==Official changelog==
+*'''1.0.0''' - Initial release.
+*'''1.0.1''' - Fixed bug where Vista and 7 users need to disable UAC to be able to install client, added an options bar with a language setting on top.
+*'''1.0.2''' - Uses its own interface instead of the default Windows style for the language setting. Client automatically removes the languages menu and copyright notification upon log in.
+*'''1.0.4''' - Client scrollbar changed.
+*'''1.1.0''' - Client update on 17 October.
+*'''1.2.0''' - Possibly unsuccessful attempt to remedy lag problems after the bot nuke event.
+*'''1.2.3''' - Fixed the removal of the languages menu and copyright notifications when logging in on Linux and Mac, plus providing a direct link for the jagexappletviewer.jar for use by custom clients like the RSU-Client and other Linux Clients.
+*'''1.2.4''' - The client may now be launched directly from the website.{{CiteGeneral |url=https://www.reddit.com/r/runescape/comments/30smat/psa_google_chrome_will_no_longer_support_java/cpvf24t |title=PSA: Google Chrome will no longer support Java meaning no Runescape. |accessdate=2015-04-08 |author=Mod Rascasse |date=30 March 2015 |publisher=reddit}}
+*'''1.2.5''' - Added support for the ''Local timestamps in chat box'' [[Interface]] setting.
+*'''1.2.6''' - Fixed an issue that prevented use on mobile networks.
+*'''1.2.7''' - Fixed scrollbars in adverts.
+
+==References==
+{{reflist}}
+{{Mechanics}}
+
+[[Category:Game info]]

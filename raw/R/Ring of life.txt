@@ -1,0 +1,148 @@
+{{External|rs|dw=Ring of Life}}
+{{Infobox Item
+|name = Ring of life
+|image = [[File:Ring of life.png]]
+|release = [[20 April]] [[2004]]
+|update = Enchanting Rings
+|members = Yes
+|quest = No
+|tradeable = Yes
+|equipable = Yes
+|stackable = No
+|noteable = Yes
+|options = Wear, Toggle-respawn, Drop
+|examine = An enchanted ring.
+|value = 3525
+|weight = 0.006
+|exchange = Yes
+|id = 2570
+}}
+[[File:Ring of life detail.png|left|140px]]
+The '''ring of life''' is a [[diamond ring]] that has been enchanted with [[Lvl-4 Enchant]]. While worn, if the wearer is attacked and has 10% or less of their [[Hitpoints]] remaining, the ring automatically [[Teleportation|teleports]] the wearer to their [[respawn point]]. The ring crumbles to dust after one use. A [[Defence cape]] can be worn for the same effect, which does not destroy itself on activation. An [[Escape crystal]] can be configured to provide the same effect and more.
+
+The ring does not guarantee total safety, as a player wearing one will still die if they are hit from above 10% of their maximum Hitpoints to zero (for example, being hit 15 while at 15 hitpoints), and it '''will not''' cure [[poison]]. Self-inflicted damage, such as guzzling a [[dwarven rock cake]] or using a [[locator orb]], can also activate the effect. If it is worn along with a [[phoenix necklace]], the necklace effect will trigger first. In [[Player killing|PvP]], the [[Tele Block]] spell will prevent a player's ring of life from activating. 
+
+It is one the [[Wilderness#Member_teleportation_up_to_level_30_Wilderness|few items]] whose teleports will work up to level 30 Wilderness, while most other means of teleportation will not work above level 20 Wilderness.
+
+In [[Wintertodt]], the ring will activate if warmth drops below 10%.
+
+Upon the completion of [[medium Ardougne Diary]], the teleport destination can be toggled to [[Spawning#Ardougne|East Ardougne]].
+
+A ring of life is a reward from the [[The Lost Tribe]] [[Quests|quest]].
+
+When the ring of life effect procs, a player wearing the ring of life will be teleported and the following chat message will appear: {{mes|Your Ring of Life saves you and is destroyed in the process.}}
+
+==Combat stats==
+{{Infobox Bonuses
+|astab = 0
+|aslash = 0
+|acrush = 0
+|amagic = 0
+|arange = 0
+|dstab = 0
+|dslash = 0
+|dcrush = 0
+|dmagic = 0
+|drange = 0
+|str = 0
+|rstr = 0
+|mdmg = 0
+|prayer = 0
+|slot = ring
+}}
+
+==Creation==
+{{Recipe
+|skill1 = Magic
+|skill1lvl = 57
+|skill1boostable = Yes
+|skill1exp = 67
+|members = Yes
+|ticks = 1
+|ticksnote = Manual casting is 3 ticks, auto-casting is 7 ticks
+|mat1 = Diamond ring
+|mat2 = Cosmic rune
+|mat3 = Earth rune
+|mat3quantity = 10
+|output1 = Ring of life
+}}
+
+==Treasure Trails==
+{{EmoteClueHeader}}
+{{EmoteClue|tier=medium|emote=Clap|emote2=Spin|location={{StashLocation|x=1304|y=3838
+|text=North of [[Mount Karuulm]]
+}}|item1=Ring of life|item2=adamant warhammer|item3=mithril boots}}
+{{EmoteClue|tier=hard|emote=Dance|location={{StashLocation|x=3292|y=2780
+|text=Outside the cat-doored pyramid in [[Sophanem]]
+}}|item1=Ring of life|item2=amulet of glory|item3=adamant 2h sword}}
+{{EmoteClue|tier=hard|emote=Panic|location={{StashLocation|x=2851|y=3496
+|text=[[White Wolf Mountain]] [[Gnome Glider]] (near [[Captain Bleemadge]])
+}}|item1=Ring of life|item2=mithril platelegs|item3=rune axe}}
+{{EmoteClueBottom}}
+
+==Item sources==
+{{Drop sources|Ring of life}}
+
+==Used in recommended equipment==
+{{Used in recommended equipment|Ring of life}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 30 August 2023
+|type = hotfix
+|update = Poll 80 ToA Changes & DMM Tweaks
+|change = The ring of life effect was disabled in [[Deadman Mode]] to resolve an issue in [[Deadman: Apocalypse]] in which players could teleport away from situations they would not otherwise be able to.
+}}
+{{Subject changes
+|date = 2 March 2022
+|update = Group Ironman Improvements
+|change = The ring of life's effect now works in the following areas for [[Hardcore Group Ironman]] players:
+*[[Fight Caves]]
+*[[Fragment of Seren]] ([[Memoriam Device]] replay only)
+*[[Galvek]] ([[Pool of Dreams]] replay only)
+*[[Glough]] ([[Burning brazier]] replay only)
+*[[Inferno]]
+*[[Knight Waves]]
+*[[Mage Training Arena]]
+*[[Nightmare Zone]]
+*[[Pest Control]]
+}}
+{{Subject changes 
+|date = 6 December 2018
+|update = The Collection Log and Deadman Permadeath Beta
+|change = The item's inventory sprite was adjusted slightly.
+}}
+{{Subject changes
+|date = 5 March 2015
+|update = Achievement Diaries
+|change = A "Toggle-respawn" option was added.
+}}
+{{Subject changes
+|date = 30 April 2007
+|update = 24 Carat Update
+|change = The item was graphically updated.
+}}
+{{Subject changes footer}}
+
+===Gallery (historical)===
+{|style="text-align: center" cellpadding="15"
+|[[File:Ring of life detail (historical).png|center|300x150px]]
+|[[File:Ring of life (v1) detail.png|center|300x150px]]
+|[[File:Ring of life detail.png|center|300x150px]]
+|-
+|[[File:Ring of life (historical).png|center]]
+|[[File:Ring of life v1.png|center]]
+|[[File:Ring of life.png|center]]
+|-
+|29 March 2004 –<br/>30 April 2007
+|30 April 2007 –<br/>6 December 2018
+|6 December 2018 –<br/>present
+|}
+
+==Trivia==
+*During the quest [[Another Slice of H.A.M.]], the player character suggests that [[Sigmund]] may have been wearing a ring of life.
+
+{{Rings}}
+{{Diamond}}
+{{Teleportation items}}

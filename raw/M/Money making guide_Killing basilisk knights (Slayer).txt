@@ -1,0 +1,100 @@
+{{Mmgtable
+|Activity = Killing [[basilisk knight]]s (Slayer)
+|Image = [[File:Basilisk Knight.png|250px]]
+|Skill =
+* {{SCP|Slayer|60}}
+* {{SCP|Hitpoints|80+}}, {{SCP|Attack}}, {{SCP|Strength}}, {{SCP|Defence}} recommended
+* {{SCP|Ranged|80+}} recommended for [[Ranged]]
+* {{SCP|Magic|55}} recommended for [[High Level Alchemy]]
+* {{SCP|Prayer|37}} recommended for [[Protect from Magic]]
+|Item =
+* Decent combat equipment
+* [[Runes]] to cast [[High Level Alchemy]]
+* [[Mirror shield]] or [[V's shield]]
+* [[Slayer helmet (i)]]
+* [[Herb sack]] (optional)
+* [[Rune Pouch]] (optional)
+|Quest =
+* [[The Fremennik Exiles]]
+|Other =
+*None
+|Experience1 = Combat
+|Experience1num = 1200
+|Experience2 = Hitpoints
+|Experience2num = 300
+|Experience3 = Slayer
+|Experience3num = 300
+|isperkill = y
+|kph = 85
+|Input1 = Prayer potion(4)
+|Input1num = 14
+|Input1isph = y
+|Input2 = Shark
+|Input2num = 50
+|Input2isph = y
+|Input3 = Super combat potion(4)
+|Input3num = 1.25
+|Input3isph = y
+|Output1 = Basilisk jaw
+|Output1num = {{#expr:1*(1/1000)}}
+|Output2 = Rune axe
+|Output2num = {{#expr:1*(2/52)}}
+|Output3 = Adamant platelegs
+|Output3num = {{#expr:1*(1/52)}}
+|Output4 = Adamant kiteshield
+|Output4num = {{#expr:1*(1/52)}}
+|Output5 = Rune battleaxe
+|Output5num = {{#expr:1*(1/52)}}
+|Output6 = Rune dagger
+|Output6num = {{#expr:1*(1/52)}}
+|Output7 = Rune scimitar
+|Output7num = {{#expr:1*(1/52)}}
+|Output8 = Rune spear
+|Output8num = {{#expr:1*(1/52)}}
+|Output9 = Rune med helm
+|Output9num = {{#expr:1*(1/52)}}
+|Output10 = Mystic hat (light)
+|Output10num = {{#expr:1*(1/256)}}
+|Output11 = Astral rune
+|Output11num = {{#expr:25*(6/52)}}
+|Output12 = Nature rune
+|Output12num = {{#expr:22.5*(6/52)}}
+|Output13 = Law rune
+|Output13num = {{#expr:25*(6/52)}}
+|Output14 = Death rune
+|Output14num = {{#expr:17.5*(3/52)}}
+|Output15 = Blood rune
+|Output15num = {{#expr:14*(3/52)}}
+|Output16 = Grimy avantoe
+|Output16num = {{#expr:1*(3/52)*(5/16)}}
+|Output17 = Grimy ranarr weed
+|Output17num = {{#expr:1*(3/52)*(4/16)}}
+|Output18 = Grimy snapdragon
+|Output18num = {{#expr:1*(3/52)*(4/16)}}
+|Output19 = Grimy torstol
+|Output19num = {{#expr:1*(3/52)*(3/16)}}
+|Output20 = Adamantite ore
+|Output20num = {{#expr:1.5*(1/52)}}
+|Output21 = Coins
+|Output21num = {{#expr:1500*(7/52)}}
+|Output21value = 1
+|Output22 = Gem drop table
+|Output22num = {{#expr:1*(8/52)}}
+|Output22value = {{GDTValue}}
+|Location = [[Jormungand's Prison]]
+|Category = Combat/High
+|Members = Yes
+|Intensity = High
+|Details = '''The profit rate assumes {{#var:kph}} kills per hour. Your actual profits may be higher or lower depending on your speed and luck.'''
+
+Killing [[basilisk knight]]s is a low effort activity to train Slayer and combat stats. They are located in [[Jormungand's Prison]] beneath the [[Island of Stone]], and players are required to use a [[mirror shield]] or [[V's shield]] to avoid extra damage and heavy stat drains. They are killed for their rare [[Basilisk jaw]], which contributes to a majority of the value in killing basilisk knights. Without that drop, killing basilisk knights brings in about {{Coins|(({{Average drop value|mob=Basilisk Knight|raw=y}}-{{GEP|Basilisk jaw}}*1*(1/5000)))*85-14*{{GEP|Prayer potion(4)}}-50*{{GEP|Shark}}-1.25*{{GEP|Super combat potion(4)}}}} GP/hr.
+
+When meleeing, it is recommended to use [[Protect from Magic]] at all times and tank their melee hits. Bring plenty of [[Prayer potion|Prayer potions]] along with high-healing food such as [[Shark|Sharks]], runes for [[High Level Alchemy]], and [[Super combat potion|super combat potions]]. An [[Amulet of blood fury|Amulet of Blood Fury]] may be worn in place of an [[Amulet of torture|Amulet of Torture]], (or brought as a swap) to allow longer trips at the cost of reduced profit.
+
+With better gear and higher stats, it is possible to achieve close to '''100 kills/hour'''.
+
+If you are on a Slayer task with [[Superior slayer monster|Bigger and badder]] enabled, you can expect approximately {{Coins|{{Average drop value|mob=Basilisk Sentinel|raw=y}}*85*(1/200)}} additional GP/h from [[Basilisk sentinel]] spawns. If you have reached the [[Combat Achievements|elite combat achievements]] tier, you can expect approximately {{Coins|{{Average drop value|mob=Basilisk Sentinel|raw=y}}*85*(1/150)}} additional GP/h.
+
+}}
+
+{{Money making}}

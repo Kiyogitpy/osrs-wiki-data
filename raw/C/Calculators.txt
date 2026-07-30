@@ -1,0 +1,700 @@
+{{External|rs|rsc=Calculator:Skill calculators}}
+
+'''Calculators''' are used to determine things like [[experience]] points, profit, and hourly rates using data such as real-time prices in the [[Grand Exchange Market Watch]]. Even if a player gathers their own materials, using the real-time market prices to measure value is best practice due to [[Efficiency|opportunity costs]].
+
+Below is a curated list of most calculators. A full list of calculators can be seen [[:Category:Calculators|here]].
+
+{{ToC|align=right}}
+
+==Skills==
+{| class="wikitable sortable"
+!Calculator
+!Format
+!Description
+|-
+|[[Calculator:Efficiency method comparison|Efficiency method comparison calculator]]
+|JavaScript
+|Calculates which of two methods is more [[Efficiency|efficient]] to train a single skill, taking into account what else the player could do using the time saved.
+|-
+|[[Calculator:Efficiency ratio|Efficiency ratio calculator]]
+|JavaScript
+|Calculates an [[Efficiency#Finding_the_better_method_for_a_known_value_of_time|efficiency ratio]] <math>E = \frac{V - P}{X}</math> used to compare multiple training methods.
+|-
+|[[Calculator:Genie lamps and Books of knowledge|Genie lamps and books of knowledge]]
+|JavaScript
+|Calculates how many [[lamp]]s or [[Book of knowledge|books of knowledge]] are needed to get to the target level or target XP.
+|}
+
+===Agility===
+{| class="wikitable sortable"
+!Calculator
+!Format
+!Description
+|-
+|[[Calculator:Agility|Agility]]
+|JavaScript
+|Calculates the number of laps that must be completed to get from a given level or amount of experience to your selected goal.
+|-
+|[[Calculator:Agility/Agility arena tickets|Agility Arena Tickets]]
+|JavaScript
+|Calculates the experience from spending [[Brimhaven Agility Arena]] tickets.
+|-
+|[[Calculator:Underwater Thieving|Underwater Thieving]]
+|JavaScript
+|Calculates how long it takes to reach a target level via Underwater Thieving and Agility and compares it to other methods for those skills in terms of EHP.
+|-
+|[[Calculator:Wilderness agility loot|Wilderness Agility Course rewards]]
+|JavaScript
+|Calculates the loot value and experience from the [[Wilderness Agility Course]].
+|}
+
+===Construction===
+{| class="wikitable sortable"
+!Calculator
+!Format
+!Description
+|-
+|[[Calculator:Construction|Construction]]
+|JavaScript
+|Calculates the number of construction items needed to be built from a given level or amount of experience to your selected goal.
+|-
+|[[Calculator:Construction/Materials|Material Cost per XP]]
+|GEMW
+|Calculates the cost per experience gained from each material used in Construction.
+|-
+|[[Calculator:Construction/Flatpacks|Making Flatpacks]]
+|GEMW
+|Calculates the profit/losses and cost per experience from making [[flatpack]]s.
+|}
+
+===Cooking===
+{| class="wikitable sortable"
+!Calculator
+!Format
+!Description
+|-
+|[[Calculator:Cooking|Cooking]]
+|JavaScript
+|Calculates the number of food items needed to be cooked from a given level or amount of experience to your selected goal.
+|-
+|[[Calculator:Cooking/Brewing|Brewing]]
+|GEMW
+|Calculates the profit/loss from brewing [[ale]]s, based on the assumption that all ingredients are bought.
+|-
+|[[Calculator:Cooking/Fish|Cooking fish]]
+|GEMW
+|Calculates the profit/loss from [[cooking]] fish, based on the assumption that the raw fish are bought.
+|-
+|[[Calculator:Cooking/Pies|Cooking pies]]
+|GEMW
+|Calculates the profit/loss from preparing and cooking pies based on the assumption that all ingredients are bought.
+|-
+|[[Calculator:Cooking/Pizza|Cooking pizzas]]
+|GEMW
+|Calculates the profit/loss from buying pizza ingredients and putting them together and cooking the pizza.
+|-
+|[[Calculator:Cooking/Potatoes|Cooking potatoes]]
+|GEMW
+|Calculates the profit/loss from preparing potatoes, assuming all ingredients are bought.
+|-
+|[[Calculator:Cooking/Hunter meats|Cooking hunter meats]]
+|GEMW
+|Calculates the profit/loss from cooking hunter meats,  based on the assumption that the hunter meats are bought.
+|}
+
+===Crafting===
+{| class="wikitable sortable"
+!Calculator
+!Format
+!Description
+|-
+|[[Calculator:Crafting|Crafting]]
+|JavaScript
+|Calculates how many crafted items are needed from a given level or amount of experience to your selected goal.
+|-
+|[[Calculator:Crafting/Untanned hides|Crafting ranged armour from untanned hides]]
+|GEMW
+|Calculates the cost of using various hides to craft ranging armour using the [[tanner]] and [[Tan Leather]] spell.
+|-
+|[[Calculator:Crafting/Tanned hides|Crafting ranged armour from tanned hides]]
+|GEMW
+|Calculates the cost of crafting ranging armour from multiple types of tanned or prepared materials.
+|-
+|[[Calculator:Crafting/Jewellery|Crafting jewellery]]
+|GEMW
+|Calculates the cost of using [[gold bar|gold]] and [[silver bar]]s, and [[gem]]s to craft different types of [[jewellery]].
+|-
+|[[Calculator:Crafting/Gem cutting|Gem cutting]]
+|GEMW
+|Calculates the wealth difference from successfully cutting gems.
+|-
+|[[Calculator:Crafting/Battlestaves|Crafting battlestaves]]
+|GEMW
+|Calculates the profit of making battlestaves from [[unpowered orb]]s.
+|-
+|[[Calculator:Crafting/Glass|Glassblowing]]
+|GEMW
+|Calculates the profit/loss per XP for blowing [[molten glass]] into various items.
+|-
+|[[Calculator:Crafting/Magic armour|Crafting xerician armour]]
+|GEMW
+|Calculates the cost of using [[Xerician fabric]] to craft magic armour.
+|-
+|[[Calculator:Crafting/Crushed gems|Crushed gems]]
+|JavaScript
+|Calculates the chance of crushing semi-precious gems while crafting.
+|-
+|[[Calculator:Crafting/Tanning hides|Tanning hides]]
+|GEMW
+|Calculates the profit/loss per hide tanned.
+|}
+
+===Farming===
+{| class="wikitable sortable"
+!Calculator
+!Format
+!Description
+|-
+|[[Calculator:Farming|Farming]]
+|JavaScript
+|Calculates the number of farming crops required from a given level or amount of experience to your selected goal.
+|-
+|[[Calculator:Farming/Herbs|Herbs]]
+|JavaScript
+|Calculates the profit and exp/gold for growing herbs
+|-
+|[[Calculator:Farming/Supercompost profit|Supercompost profit]]
+|JavaScript
+|Calculates the profit/loss from creating supercompost in both regular compost bins and the big compost bin.
+|-
+|[[Calculator:Farming/Trees|Trees]]
+|GEMW
+|Calculates the exp/gp cost/profit for growing trees
+|-
+|[[Calculator:Farming/Saplings|Saplings]]
+|GEMW
+|Calculates the gp cost/profit for making saplings
+|}
+
+===Firemaking===
+{| class="wikitable sortable"
+!Calculator
+!Format
+!Description
+|-
+|[[Calculator:Firemaking|Firemaking]]
+|JavaScript
+|Calculates the number of logs to be burnt from a given level or amount of experience to your selected goal.
+|-
+|[[Calculator:Firemaking/Logs|Burning Logs]]
+|GEMW
+|Calculates the cost per XP for burning logs.
+|-
+|[[Calculator:Firemaking/Wintertodt|Wintertodt attacks]]
+|JavaScript
+|Calculates the standard, brazier and area attacks values
+|}
+
+===Fishing===
+{| class="wikitable sortable"
+!Calculator
+!Format
+!Description
+|-
+|[[Calculator:Fishing|Fishing]]
+|JavaScript
+|Calculates the number of fish needed from a given level or amount of experience to your selected goal.
+|-
+|[[Calculator:Fishing/Aerial fishing|Aerial fishing]]
+|JavaScript
+|Estimates the XP/Hour of the Aerial fishing Hunter/Fishing training method.
+|-
+|[[Calculator:Fishing/Barbarian fishing|Barbarian Fishing]]
+|JavaScript
+|Estimated the XP/Hour and success rate of Barbarian Fishing training method.
+|-
+|[[Calculator:Fishing/Molch pearls|Molch pearls]]
+|JavaScript
+|A small calculator for the [[molch pearl]] page that gives the pearl chance per fish at given Hunter and Fishing levels.
+|-
+|[[Calculator:Fishing/Clue bottles|Clue bottles]]
+|JavaScript
+|Calculate the chance of receiving any given tier of [[clue bottle]] from different types of fish.
+|}
+
+===Fletching===
+{| class="wikitable sortable"
+!Calculator
+!Format
+!Description
+|-
+|[[Calculator:Fletching|Fletching]]
+|JavaScript
+|Calculates the number of fletched items needed from a given level or amount of experience to your selected goal.
+|-
+|[[Calculator:Fletching/Weapons|Fletching ranged weapons]]
+|GEMW
+|Calculates the profit/loss from fletching and stringing bows, crossbows, and ballistae.
+|-
+|[[Calculator:Fletching/Ammo|Fletching ammo]]
+|GEMW
+|Calculates the profit/loss from fletching ammo.
+|-
+|[[Calculator:Vale totems|Vale Totems]]
+|JavaScript
+|Calculates the number of carved totems needed from a given level or amount of experience to your selected goal.
+|-
+|}
+
+===Herblore===
+{| class="wikitable sortable"
+!Calculator
+!Format
+!Description
+|-
+|[[Calculator:Herblore|Herblore]]
+|JavaScript
+|Calculates the number of materials needed from a given level or amount of experience to your selected goal.
+|-
+|[[Calculator:Herblore_cost|Herblore cost]]
+|JavaScript
+|Calculates the cost/profit of making potions starting from grimy, clean and unfinished potions using all combinations of necklaces and goggles.
+|-
+|[[Herblore training|Herblore training]]
+|GEMW
+|Calculates the cost/profit of training Herblore for each method and each ingredient.
+|-
+|[[Calculator:Herblore/Herbs|Herb cleaning]]
+|GEMW
+|Calculates the (potential) profit of cleaning [[herb]]s.
+|-
+|[[Calculator:Herblore/Decanting|Decanting]]
+|GEMW
+|Calculates the profit of decanting potions.
+|-
+|[[Calculator:Herblore/Unfinished potions|Unfinished potions]]
+|GEMW
+|Calculates the costs of making unfinished potions.
+|-
+|[[Calculator:Herblore/Potions|Potions]]
+|GEMW
+|Calculates the costs of making standard potions.
+|}
+
+===Hunter===
+{| class="wikitable sortable"
+!Calculator
+!Format
+!Description
+|-
+|[[Calculator:Hunter|Hunter]]
+|JavaScript
+|Calculates the number of hunted creatures needed from a given level or amount of experience to your selected goal.
+|-
+|[[Calculator:Hunter/Herbiboar|Herbiboar]]
+|JavaScript
+|Calculates the loot from catching herbiboars and how many to catch to reach a certain level.
+|-
+|[[Calculator:Hunter/Rumours|Hunters' Rumours]]
+|JavaScript
+|Calculates the weight of assigned rumours.
+|}
+
+===Magic===
+{| class="wikitable sortable"
+!Calculator
+!Format
+!Description
+|-
+|[[Calculator:Magic|Magic]]
+|JavaScript
+|Calculates the number of spells needed from a given level or amount of experience to your selected goal.
+|-
+|[[Calculator:Arceuus library book|Arceuus Library Books]]
+|JavaScript
+|Calculates how many [[Book of arcane knowledge|books of arcane knowledge]] from the [[Arceuus Library]] are needed to reach a target level or target XP.
+|-
+|[[Calculator:Enchantment|Enchantment]]
+|GEMW
+|Calculates the profit of enchanting jewellery, bolts and orbs, while wielding the most efficient [[elemental staff]].
+|-
+|[[Calculator:Magic/Enchant bolts|Enchanting bolts]]
+|GEMW
+|Calculates the profit of enchanting bolts.
+|-
+|[[Calculator:Magic/Enchant jewellery|Enchanting jewellery]]
+|GEMW
+|Calculates the profit of enchanting jewellery.
+|-
+|[[RuneScape:Grand_Exchange_Market_Watch/Alchemy|High and low alchemy]]
+|GEMW
+|Calculates the profit of casting high and low level alchemy on various items.
+|-
+|[[Calculator:Magic/Magic Dart|Magic Dart]]
+|JavaScript
+|Calculates the max hit of the [[Magic Dart]] spell.
+|-
+|[[Calculator:Magic/Making tablets|Making tablets]]
+|GEMW
+|Calculates the profit of making [[magic tablet]]s at a [[lectern]] in a [[player-owned house]].
+|-
+|[[Calculator:Magic/Powered staves|Powered staves]]
+|JavaScript
+|Calculates the max hit of [[Powered staff|powered staves]].
+|}
+
+===Mining===
+{| class="wikitable sortable"
+!Calculator
+!Format
+!Description
+|-
+|[[Calculator:Mining|Mining]]
+|JavaScript
+|Calculates the number of ores mined from a given level or amount of experience to your selected goal.
+|-
+|[[Calculator:Mining/Clue geodes|Clue geodes]]
+|JavaScript
+|Calculate the chance of receiving any given tier of [[clue geode]] from different types of rocks.
+|}
+
+===Prayer===
+{| class="wikitable sortable"
+!Calculator
+!Format
+!Description
+|-
+|[[Calculator:Prayer|Prayer]]
+|JavaScript
+|Calculates the number of bones or ensouled heads required from a given level or amount of experience to your selected goal.
+|-
+|[[Calculator:Prayer/Prayer drain|Prayer drain]]
+|JavaScript
+||Calculates the rate of [[Prayer#How prayer bonus affects prayer drain|prayer drain]] given a prayer bonus and selected prayers.
+|-
+|[[Calculator:Prayer/Prayer point cost|Prayer point cost]]
+|JavaScript
+||Calculates the cost per prayer point restored for each consumable used in Prayer based on both the player's Prayer level and the current Grand Exchange prices.
+|-
+|[[Calculator:Prayer/Bones|Bone use]]
+|GEMW
+|Calculates the costs of buying and using various [[bones]].
+|-
+|[[Calculator:Prayer/Ensouled heads|Ensouled head]]
+|GEMW
+||Calculates the costs of buying and using various [[ensouled head]]s.
+|-
+|[[Calculator:Prayer/Blessed Bone Shards|Blessed bone shards]]
+|JavaScript
+||Calculates the costs of creating and using [[blessed bone shards]] on the [[libation bowl]].
+|-
+|[[Calculator:Prayer/Holy wrench|Holy Wrench]]
+|JavaScript
+|Calculates whether bringing a [[holy wrench]] or additional potion restores more prayer points.
+|}
+
+===Runecraft===
+{| class="wikitable sortable"
+!Calculator
+!Format
+!Description
+|-
+|[[Calculator:Runecraft|Runecraft]]
+|JavaScript
+|Calculates the number of runecrafted items from a given level or amount of experience to your selected goal.
+|-
+|[[Calculator:Abyssal pearls|Abyssal pearls]]
+|JavaScript
+|Calculates the number of [[Rewards guardian]] searches to reach a specific number of pearls
+|-
+|[[Calculator:Arceuus library book|Arceuus Library Books]]
+|JavaScript
+|Calculates how many [[Book of arcane knowledge|books of arcane knowledge]] from the [[Arceuus Library]] are needed to reach a target level or target XP.
+|-
+|[[Calculator:ZMI|ZMI]]
+|JavaScript
+|Calculates the expected time and essence required from a given level or amount of experience to your selected goal at the [[Ourania Altar]].
+|}
+
+===Sailing===
+{| class="wikitable sortable"
+!Calculator
+!format
+!Description
+|-
+|[[Calculator:Sailing|Sailing]]
+|Javascript
+|Calculates the number of actions required from a given level or amount of experience to your selected goal.
+|-
+|[[Calculator:Sailing/Cannon max hit|Cannon max hit]]
+|Javascript
+|Calculates the max hit of [[Cannon (facility)|cannons]].
+|-
+|[[Calculator:Sailing/Giant clam rewards|Giant clam rewards]]
+|Javascript
+|Generates a list of items that rewards a certain tier of pearl from the [[Giant clam]].
+|-
+|[[Calculator:Sailing/Repair Kits|Repair kits]]
+|GEMW
+|Calculates the profit or loss from creating Repair kits.
+|}
+
+===Slayer===
+{| class="wikitable sortable"
+!Calculator
+!Format
+!Description
+|-
+|[[Calculator:Slayer/Slayer task weight| Slayer Assignment Percentages]]
+|JavaScript
+|Gives percentages for tasks from Slayer masters based on stats and quests.
+|-
+|[[Calculator:Slayer/Master comparison|Slayer Master Comparison]]
+|JavaScript
+|Calculates the likelihood of getting a specific Slayer task from each master.
+|-
+|[[Calculator:Slayer/Imbued heart|Imbued Heart]]
+|JavaScript
+|Calculates the expected number of imbued heart drops from superior slayer creatures.
+|}
+
+===Smithing===
+{| class="wikitable sortable"
+!Calculator
+!Format
+!Description
+|-
+|[[Calculator:Smithing|Smithing]]
+|JavaScript
+|Calculates the number of ores and bars smithed from a given level or amount of experience to your selected goal.
+|-
+|[[Calculator:Smithing/Giants' Foundry|Giants' Foundry]]
+|JavaScript
+|Calculates the number of swords and their materials needed to reach a level, experience or reputation goal.
+|-
+|[[Calculator:Giants Foundry experience calculator|Giants' Foundry quality experience]]
+|JavaScript
+|Calculates the experience earned from turning in different quality swords in [[Giants' Foundry]].
+|-
+|[[Calculator:Smithing/Bars|Smithing metal bars]]
+|GEMW
+|Calculates the cost of smithing metal bars.
+|-
+|[[Calculator:Smithing/Smelting|Smelting metal bars]]
+|GEMW
+|Calculates the cost of smelting metal bars.
+|-
+|[[Calculator:Smithing & High Alchemy Calculator|Smithing & High Alchemy]]
+|GEMW
+|Calculates the profit of casting [[High Level Alchemy]] on the smithed items.
+|}
+
+===Strength===
+{| class="wikitable sortable"
+!Calculator
+!Format
+!Description
+|-
+|[[Calculator:Shot put|Shot put]]
+|JavaScript
+|Calculates the success rate, distance, token reward, run energy cost and experience reward for the [[Warriors' Guild]] [[Shot put]] range.
+|}
+
+===Thieving===
+{| class="wikitable sortable"
+!Calculator
+!Format
+!Description
+|-
+|[[Calculator:Thieving|Thieving]]
+|JavaScript
+|Calculates the number of stolen goods from a given level or amount of experience to your selected goal.
+|-
+|[[Calculator:Thieving/Dungeon door success|Dungeon door success]]
+|JavaScript
+|Calculates the success rate of lockpicking [[Door_space|dungeon doors]].
+|-
+|[[Calculator:Thieving/Master farmer success|Master farmer success]]
+|JavaScript
+|Calculates the success rate of master farmer pickpocketing.
+|-
+|[[Calculator:Underwater Thieving|Underwater Thieving]]
+|JavaScript
+|Calculates how long it takes to reach a target level via Underwater Thieving and Agility and compares it to other methods for those skills in terms of EHP.
+|}
+
+===Woodcutting===
+{| class="wikitable sortable"
+!Calculator
+!Format
+!Description
+|-
+|[[Calculator:Woodcutting|Woodcutting]]
+|JavaScript
+|Calculates the number of cut logs required from a given level or amount of experience to your selected goal.
+|-
+|[[Calculator:Woodcutting/Clue nests|Clue nests]]
+|JavaScript
+|Calculates the chance of receiving any given tier of [[clue nest]] from different types of trees.
+|-
+|[[Calculator:Woodcutting/Making Forester's rations|Making Forester's rations]]
+|GEMW
+|Calculates the profit and cost of [[Forester's ration]] with different types of cooked fish and meat along with different types of leaves.
+|}
+
+==Others==
+===Bosses and minigames===
+{| class="wikitable sortable"
+!Calculator
+!Format
+!Description
+|-
+|[[Calculator:Barrows|Barrows loot]]
+|JavaScript
+|Calculates the expected rewards of [[Barrows]] minigame.
+|-
+|[[Calculator:Chambers of Xeric loot|Chambers of Xeric loot]]
+|JavaScript
+|Calculates the expected rewards of doing the [[Chambers of Xeric]].
+|-
+|-
+|[[Calculator:Doom of Mokhaiotl loot|Doom of Mokhaiotl loot]]
+|JavaScript
+|Calculates the expected rewards from fighting the [[Doom of Mokhaiotl]] up to a certain delve level.
+|-
+|[[Calculator:Doom of Mokhaiotl Completions Calculator|Doom of Mokhaiotl Completions Calculator]]
+|JavaScript
+|Calculates the expected rewards from all of the player's completed delves at the [[Doom of Mokhaiotl]].
+|-
+|[[Calculator:Gauntlet resources|Gauntlet resources calculator]]
+|JavaScript
+|Calculates the resources required to prepare a given loadout inside [[The Gauntlet]].
+|-
+|[[Calculator:Soul_Wars_rewards|Soul Wars Rewards]]
+|GEMW
+|Calculates GP/zeal earnings if you buy blighted items with your [[Zeal Tokens]] and resell them on the [[Grand Exchange]].
+|-
+|[[Calculator:Tempoross_experience_calculator|Tempoross experience]]
+|JavaScript
+|Calculates experience per action from [[Tempoross]] based on current levels.
+|-
+|[[Calculator:Tempoross_reward_pool|Tempoross reward pool]]
+|GEMW
+|Calculates the drop table of a single [[Tempoross]] reward pool permit.
+|-
+|[[Calculator:Theatre of Blood loot|Theatre of Blood loot]]
+|JavaScript
+|Calculates the expected rewards of doing the [[Theatre of Blood]].
+|-
+|[[Calculator:Tombs of Amascut loot|Tombs of Amascut loot]]
+|JavaScript
+|Calculates the expected rewards of doing the [[Tombs of Amascut]].
+|-
+|[[Calculator:Wintertodt Reward Cart|Wintertodt Reward Cart]]
+|JavaScript
+|Calculates the expected rewards from the Wintertodt [[Reward Cart]] or an [[Extra supply crate]].
+|-
+|[[Calculator:Yama rewards|Yama rewards]]
+|JavaScript
+|Calculates the expected rewards from [[Yama]] based on contribution.
+|}
+
+===Combat===
+{| class="wikitable sortable"
+!Calculator
+!Format
+!Description
+|-
+|[[Calculator:Ammo cost efficiency|Ammo cost efficiency]]
+|JavaScript
+|Calculates how cost efficient upgrading your ammo is.
+|-
+|[[Calculator:Barrows item repair|Barrows item repair]]
+|JavaScript
+|Calculates the cost to repair [[Barrows equipment]].
+|-
+|[[Calculator:Smithing/BarrowsRepair|Barrows item repair (static)]]
+|GEMW
+|Calculates the cost to repair all [[Barrows equipment]].
+|-
+|[[Calculator:Blackjack stun|Blackjack stun calculator]]
+|JavaScript
+|Calculates the stun chance against monsters when using a [[blackjack]].
+|-
+|[[Calculator:Combat level|Combat level]]
+|JavaScript
+|Calculates [[combat level]] based on combat skills.
+|-
+|[https://tools.runescape.wiki/osrs-dps/ DPS Calculator]
+|JavaScript
+|Calculates the player's [[damage per second]] based on various inputs.
+|-
+|[[Calculator:Moonlight potion|Moonlight potion boosts]]
+|Javascript
+|Calculates boosts a player will receive from [[moonlight potions]].
+|-
+|[[Calculator:Phoenix necklace|Phoenix necklace activation]]
+|Javascript
+|Calculates the HP to camp if using Nightshade to proc a Phoenix necklace.
+|-
+|[[Calculator:Training manuals|Training manuals]]
+|JavaScript
+|Calculates how many [[training manual]]s from [[Intelligence Gathering|tackling organised crime]] are needed to reach a target level.
+|-
+|[[Calculator:Twisted bow|Twisted bow boosts]]
+|JavaScript
+|Calculates damage boosts for the [[twisted bow]] based on enemy magic level.
+|}
+
+===Profit and loss===
+{{see also|Money making guide}}
+{| class="wikitable sortable"
+!Calculator
+!Format
+!Description
+|-
+|[[Calculator:Bank standing money makers|Bank standing money makers list]]
+|GEMW
+|Calculates the profit/loss of multiple options that can be done while standing at a bank.
+|-
+|[[Calculator:Flipping|Flipping calculator]]
+|JavaScript
+|Calculates the profit/loss made with flipping.
+|-
+|[[Calculator:Miscellania loot|Kingdom Profit]]
+|JavaScript
+|Calculates the profit or loss from managing the Kingdom of [[Miscellania]].
+|-
+|[[Calculator:Plank making|Plank making]]
+|GEMW
+|Calculates the profit or loss from turning logs into planks at the [[sawmill]].
+|-
+|[[Calculator:Shop calculator|Shop calculator]]
+|Javascript
+|Calculates profit or cost of buying or selling from [[shops]].
+|-
+|[[Calculator:Teleportation jewellery|Teleportation jewellery]]
+|GEMW
+|Calculates the cost-per-teleport of using jewellery.
+|}
+
+===Random chance===
+{| class="wikitable sortable"
+!Calculator
+!Format
+!Description
+|-
+|[[Calculator:Dry calc|Dry calculator]]
+|JavaScript
+|Calculates the chance of obtaining a drop based on how many kills are entered compared to a drop rate entered in.
+|-
+|[[Calculator:Skill pet chance|Skill pet chance]]
+|JavaScript
+|Calculates the base chance for each method for a [[pet]] chosen. Takes in an actions per hour input to adjust the chance in an hour.
+|-
+|[[Calculator:Title generator|Title generator]]
+|JavaScript
+|Randomly generates a [[boat name]], [[Fremennik name]], or [[Vampyric name]].
+|}
+
+[[Category:Calculators| ]]

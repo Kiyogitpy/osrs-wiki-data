@@ -1,0 +1,52 @@
+{{External|rs|rsc}}
+{{Otheruses|cooked sardines|the raw version|Raw sardine}}
+{{Infobox Item
+|name = Sardine
+|image = [[File:Sardine.png]]
+|release = [[11 June]] [[2001]]
+|update = New fishing skill and more cooking
+|members = No
+|quest = No
+|tradeable = Yes
+|equipable = No
+|stackable = No
+|noteable = Yes
+|edible = Yes
+|options = Eat, Drop
+|examine = Some nicely cooked sardines.
+|value = 10
+|weight = 0.120
+|exchange = Yes
+|id = 325
+}}
+[[File:Sardine detail.png|left|100px]]
+'''Sardine''' is a type of fish that restores 4 [[Hitpoints]] when eaten. It can be obtained by cooking [[raw sardine]] on a [[fire]] or [[cooking range]], granting 40 [[experience]] when successful. When cooking there is a chance to fail, resulting in a [[Burnt fish (sardine)|burnt sardine]]. The [[burn rate]] decreases as the player's [[Cooking]] level increases. Sardine is one of a number of foods with a reduced burn rate while using the [[Cooking range (Lumbridge Castle)|Lumbridge Castle range]] with [[Cook's Assistant]] completed. It will stop burning entirely at Cooking level 38, or 34 when using the Lumbridge range.
+
+==Creation==
+===Facility===
+{{Recipe
+|skill1 = Cooking
+|skill1lvl = 1
+|skill1boostable = Yes
+|skill1exp = 40
+|members = No
+|ticks = 1
+|ticksnote = Make-All is 4 ticks
+|facilities = Cooking range
+|mat1 = Raw sardine
+|output1 = Sardine
+}}
+
+===Cooking chance===
+{{Skilling success chart|label=Sardine cooking chance
+|label1=Fire or Range|low1=118|high1=492|req1=1|color1=gray|image1=Sardine.png
+|label2=Lumbridge range|low2=128|high2=512|req2=1|color2=green|image2=Lumbridge Teleport.png
+|label3=Hosidius +5%|low3=130|high3=504|req3=1|color3=red|image3=Sardine.png
+|label4=Hosidius +10%|low4=143|high4=517|req4=79|color4=blue|image4=Sardine.png
+}}
+
+==Item sources==
+{{Drop sources|Sardine}}
+
+{{Fish}}
+[[Category:Food]]

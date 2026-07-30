@@ -1,0 +1,272 @@
+{{External|rs|rsc|dw}}
+{{Infobox Item
+|name = Opal
+|image = [[File:Opal.png]]
+|release = [[27 January]] [[2003]]
+|update = Shilo Village Quest online
+|members = Yes
+|quest = No
+|tradeable = Yes
+|equipable = No
+|stackable = No
+|noteable = Yes
+|options = Drop
+|examine = A semi precious stone.
+|value = 100
+|weight = 0.002
+|exchange = Yes
+|id = 1609
+}}
+[[File:Opal detail.png|left|130px]]
+'''Opals''' are semi-precious [[gems]] used mainly in [[Crafting]]. They can be cut from [[uncut opal]]s with a [[chisel]], yielding 15 [[experience]]. There is a chance to unsuccessfully cut the opal, resulting in a [[crushed gem]] and 3.8 experience. 
+
+Opals are the lowest level gemstone.
+
+One opal is required for [[The Dig Site]], either cut or uncut, and one for [[Legends' Quest]].
+
+==Creation==
+{{Recipe
+|skill1 = Crafting
+|skill1lvl = 1
+|skill1exp = 15
+|members = Yes
+|ticks = 2
+|tools = Chisel
+|mat1 = Uncut opal
+|output1 = Opal
+}}
+
+===Cutting chance===
+The chance to successfully cut an opal is: <math>\frac{(\text{level}-1)*122/98+129}{256}</math>{{CiteTwitter|author=Mod Ash|url=https://twitter.com/JagexAsh/status/1084600993038389248|date=13 January 2019|archiveurl=https://archive.fo/HYHsC|archivedate=14 June 2019}}
+
+{{Skilling success chart|label=Gem cutting rates
+|label1=Opal|low1=128|high1=250|req1=1|color1=gray|image1=Opal.png
+|label2=Jade|low2=100|high2=245|req2=13|color2=green|image2=Jade.png
+|label3=Red topaz|low3=90|high3=240|req3=16|color3=red|image3=Red topaz.png
+}}
+{{Var|Breakeven|{{GemBreakeven
+| uncut = {{GEP|Uncut opal}}
+| cut = {{GEP|Opal}}
+| r = 1.2448979592
+| beta = 129
+| gamma = 256}}}}
+Based on this probability formula, the price of uncut opal {{Coins|{{GEP|Uncut opal}}}} and the price of opal {{Coins|{{GEP|Opal}}}}, the minimum Crafting level to break even or better when cutting opals is {{#if: Breakeven < 2|1|Breakeven}}.
+
+==Products==
+{{Uses material list|Opal}}
+
+==Training==
+===Crafting===
+Opals can be [[Crafting|crafted]] into jewellery at a [[furnace]] by using a [[silver bar]] and the appropriate crafting [[mould]].
+{|class="wikitable sortable" style="text-align: center;"
+|-
+!{{SCP|Crafting}} Level
+!Input
+!Material Cost<ref group="t">Cost calculated assuming all inputs are purchased from the [[Grand Exchange]].</ref>
+!Output
+!Sell Price
+!Profit / loss
+!{{SCP|Crafting}} XP/Craft
+!XP/Hour
+!Coins/XP
+!High Alch
+|-
+|1
+|{{plink|Opal}} {{plink|Silver bar}}
+|{{Coins|{{GEP|Opal}}+{{GEP|Silver bar}}}}
+|{{plink|Opal ring}}
+|{{Coins|{{GEP|Opal ring}}}}
+|{{Coins|{{GEP|Opal ring}}-{{GEP|Silver bar}}-{{GEP|Opal}}}}
+|10
+|<span title="XP rates based on an assumed 650 crafted items per hour" style="cursor:help; border-bottom:1px dotted;">6,500</span>
+|{{Coins|({{GEP|Opal ring}}-{{GEP|Silver bar}}-{{GEP|Opal}})/10}}
+|{{Coins|{{Alch|Opal ring}}}}
+|-
+|16
+|{{plink|Opal}} {{plink|Silver bar}}
+|{{Coins|{{GEP|Opal}}+{{GEP|Silver bar}}}}
+|{{plink|Opal necklace}}
+|{{Coins|{{GEP|Opal necklace}}}}
+|{{Coins|{{GEP|Opal necklace}}-{{GEP|Silver bar}}-{{GEP|Opal}}}}
+|35
+|<span title="XP rates based on an assumed 650 crafted items per hour" style="cursor:help; border-bottom:1px dotted;">22,750</span>
+|{{Coins|({{GEP|Opal necklace}}-{{GEP|Silver bar}}-{{GEP|Opal}})/35}}
+|{{Coins|{{Alch|Opal necklace}}}}
+|-
+|22
+|{{plink|Opal}} {{plink|Silver bar}}
+|{{Coins|{{GEP|Opal}}+{{GEP|Silver bar}}}}
+|{{plink|Opal bracelet}}
+|{{Coins|{{GEP|Opal bracelet}}}}
+|{{Coins|{{GEP|Opal bracelet}}-{{GEP|Silver bar}}-{{GEP|Opal}}}}
+|45
+|<span title="XP rates based on an assumed 650 crafted items per hour" style="cursor:help; border-bottom:1px dotted;">29,250</span>
+|{{Coins|({{GEP|Opal bracelet}}-{{GEP|Silver bar}}-{{GEP|Opal}})/45}}
+|{{Coins|{{Alch|Opal bracelet}}}}
+|-
+|27
+|{{plink|Opal}} {{plink|Silver bar}}
+|{{Coins|{{GEP|Opal}}+{{GEP|Silver bar}}}}
+|{{plink|Opal amulet (u)}}
+|{{Coins|{{GEP|Opal amulet (u)}}}}
+|{{Coins|{{GEP|Opal amulet (u)}}-{{GEP|Silver bar}}-{{GEP|Opal}}}}
+|55
+|<span title="XP rates based on an assumed 650 crafted items per hour" style="cursor:help; border-bottom:1px dotted;">35,750</span>
+|{{Coins|({{GEP|Opal amulet (u)}} - {{GEP|Silver bar}} -{{GEP|Opal}})/55}}
+|{{Coins|{{Alch|Opal amulet (u)}}}}
+|-
+|27
+|{{plink|Opal amulet (u)}} {{plink|Ball of wool}}
+|{{Coins|{{GEP|Opal amulet (u)}}+{{GEP|Ball of wool}}}}
+|{{plink|Opal amulet}}
+|{{Coins|{{GEP|Opal amulet}}}}
+|{{Coins|{{GEP|Opal amulet}}-{{GEP|Ball of wool}}-{{GEP|Opal amulet (u)}}}}
+|4
+|<span title="XP rates based on an assumed 2000 strung amulets per hour" style="cursor:help; border-bottom:1px dotted;">8,000</span>
+|{{Coins|({{GEP|Opal amulet}}-{{GEP|Ball of wool}}-{{GEP|Opal amulet (u)}})/4}}
+|{{Coins|{{Alch|Opal amulet}}}}
+|}
+{{Reflist|group=t}}
+
+===Fletching===
+{|class="wikitable sortable" style="text-align: center;"
+|-
+!{{SCP|Fletching}} Level
+!Input
+!Material Cost<ref>Cost calculated assuming all inputs are purchased from the [[Grand Exchange]].</ref>
+!Output
+!Sell Price
+!Profit/Loss
+!{{SCP|Fletching}} XP/Fletch
+!XP/Hour
+!Coins/XP
+|-
+|11
+|{{plink|Opal}}
+|{{Coins|{{GEP|Opal}}}}
+|{{plink|Opal bolt tips}} x12
+|{{Coins|{{GEP|Opal bolt tips|12}}}}
+|{{Coins|{{GEP|Opal bolt tips|12}}-{{GEP|Opal}}}}
+|1.5
+|N/A
+|{{Coins|({{GEP|Opal bolt tips|12}}-{{GEP|Opal}})/1.5}}
+|-
+|}
+{{Reflist|group="c"}}
+
+===Magic===
+Opal jewellery can be enchanted using [[Lvl-1 Enchant]], requiring level 7 [[Magic]]. The spell requires 1 [[cosmic rune]], 1 [[water rune]] and the piece of opal [[jewellery]] that is to be enchanted.
+{|class="wikitable sortable" style="text-align: center;"
+|-
+!Unenchanted
+!Cost of Unenchanted Jewellery
+!Material Cost<ref group="t">Cost calculated using a [[staff of water]] (provides unlimited [[water rune]]s) and includes costs of [[cosmic runes]].</ref>
+!Enchanted
+!Sell price
+!Profit/Loss
+!{{SCP|Magic}} XP/Cast
+!XP/Hour
+!Coins/XP
+|-
+|{{plink|Opal ring}}
+|{{Coins|{{GEP|Opal ring}}}}
+|{{Coins|{{GEP|Cosmic rune}}+{{GEP|Opal ring}}}}
+|{{plink|Ring of pursuit}}
+|{{Coins|{{GEP|Ring of pursuit}}}}
+|{{Coins|{{GEP|Ring of pursuit}}-{{GEP|Cosmic rune}}-{{GEP|Opal ring}}}}
+|17.5
+|<span title="XP rates based on an assumed 1600 casts per hour" style="cursor:help; border-bottom:1px dotted;">28,000</span>
+|{{Coins|({{GEP|Ring of pursuit}}-{{GEP|Cosmic rune}}-{{GEP|Opal ring}})/17.5}}
+|-
+|{{plink|Opal necklace}}
+|{{Coins|{{GEP|Opal necklace}}}}
+|{{Coins|{{GEP|Cosmic rune}}+{{GEP|Opal necklace}}}}
+|{{plink|Dodgy necklace}}
+|{{Coins|{{GEP|Dodgy necklace}}}}
+|{{Coins|{{GEP|Dodgy necklace}}-{{GEP|Cosmic rune}}-{{GEP|Opal necklace}}}}
+|17.5
+|<span title="XP rates based on an assumed 1600 casts per hour" style="cursor:help; border-bottom:1px dotted;">28,000</span>
+|{{Coins|({{GEP|Dodgy necklace}}-{{GEP|Cosmic rune}}-{{GEP|Opal necklace}})/17.5}}
+|-
+|{{plink|Opal bracelet}}
+|{{Coins|{{GEP|Opal bracelet}}}}
+|{{Coins|{{GEP|Cosmic rune}}+{{GEP|Opal bracelet}}}}
+|{{plink|Expeditious bracelet}}
+|{{Coins|{{GEP|Expeditious bracelet}}}}
+|{{Coins|{{GEP|Expeditious bracelet}}-{{GEP|Opal bracelet}}-{{GEP|Cosmic rune}}}}
+|17.5
+|<span title="XP rates based on an assumed 1600 casts per hour" style="cursor:help; border-bottom:1px dotted;">28,000</span>
+|{{Coins|({{GEP|Expeditious bracelet}}-{{GEP|Opal bracelet}}-{{GEP|Cosmic rune}})/17.5}}
+|-
+|{{plink|Opal amulet}}
+|{{Coins|{{GEP|Opal amulet}}}}
+|{{Coins|{{GEP|Cosmic rune}}+{{GEP|Opal amulet}}}}
+|{{plink|Amulet of bounty}}
+|{{Coins|{{GEP|Amulet of bounty}}}}
+|{{Coins|{{GEP|Amulet of bounty}}-{{GEP|Opal amulet}}-{{GEP|Cosmic rune}}}}
+|17.5
+|<span title="XP rates based on an assumed 1600 casts per hour" style="cursor:help; border-bottom:1px dotted;">28,000</span>
+|{{Coins|({{GEP|Amulet of bounty}}-{{GEP|Opal amulet}}-{{GEP|Cosmic rune}})/17.5}}
+|}
+{{Reflist|group=t}}
+
+===Combined===
+Requires 7 Magic; for experience rates and Crafting requirements, see above tables. Assumes a [[staff of water]] is wielded for enchantment and a [[staff of fire]] is wielded for alchemy. [[High Alchemy]] profits account for the price of a [[nature rune]].
+{|class="wikitable sortable" style="text-align: center;"
+! Materials
+! Material cost
+! Product
+! Product value
+! Profit
+! Product value (HA)
+! Profit (HA)
+|-
+|{{plink|Opal}} {{plink|Silver bar}} {{plink|Cosmic rune}}
+|{{Coins|{{GEP|Opal}}+{{GEP|Silver bar}}+{{GEP|Cosmic rune}}}}
+|{{plink|Ring of pursuit}}
+|{{Coins|{{GEP|Ring of pursuit}}}}
+|{{Coins|{{GEP|Ring of pursuit}}-{{GEP|Opal}}-{{GEP|Gold bar}}-{{GEP|Cosmic rune}}}}
+|{{Coins|{{HA|Ring of pursuit}}}}
+|{{Coins|{{HA|Ring of pursuit}}-{{GEP|Opal}}-{{GEP|Gold bar}}-{{GEP|Nature rune}}-{{GEP|Cosmic rune}}}}
+|-
+|{{plink|Opal}} {{plink|Silver bar}} {{plink|Cosmic rune}}
+|{{Coins|{{GEP|Opal}}+{{GEP|Silver bar}}+{{GEP|Cosmic rune}}}}
+|{{plink|Dodgy necklace}}
+|{{Coins|{{GEP|Dodgy necklace}}}}
+|{{Coins|{{GEP|Dodgy necklace}}-{{GEP|Opal}}-{{GEP|Gold bar}}-{{GEP|Cosmic rune}}}}
+|{{Coins|{{HA|Dodgy necklace}}}}
+|{{Coins|{{HA|Dodgy necklace}}-{{GEP|Opal}}-{{GEP|Gold bar}}-{{GEP|Nature rune}}-{{GEP|Cosmic rune}}}}
+|-
+|{{plink|Opal}} {{plink|Silver bar}} {{plink|Cosmic rune}}
+|{{Coins|{{GEP|Opal}}+{{GEP|Silver bar}}+{{GEP|Cosmic rune}}}}
+|{{plink|Expeditious bracelet}}
+|{{Coins|{{GEP|Expeditious bracelet}}}}
+|{{Coins|{{GEP|Expeditious bracelet}}-{{GEP|Opal}}-{{GEP|Gold bar}}-{{GEP|Cosmic rune}}}}
+|{{Coins|{{HA|Expeditious bracelet}}}}
+|{{Coins|{{HA|Expeditious bracelet}}-{{GEP|Opal}}-{{GEP|Gold bar}}-{{GEP|Nature rune}}-{{GEP|Cosmic rune}}}}
+|-
+|{{plink|Opal}} {{plink|Silver bar}} {{plink|Cosmic rune}} {{plink|Ball of wool}}
+|{{Coins|{{GEP|Opal}}+{{GEP|Silver bar}}+{{GEP|Cosmic rune}}+{{GEP|Ball of wool}}}}
+|{{plink|Amulet of bounty}}
+|{{Coins|{{GEP|Amulet of bounty}}}}
+|{{Coins|{{GEP|Amulet of bounty}}-{{GEP|Opal}}-{{GEP|Gold bar}}-{{GEP|Cosmic rune}}-{{GEP|Ball of wool}}}}
+|{{Coins|{{HA|Amulet of bounty}}}}
+|{{Coins|{{HA|Amulet of bounty}}-{{GEP|Opal}}-{{GEP|Gold bar}}-{{GEP|Ball of wool}}-{{GEP|Nature rune}}-{{GEP|Cosmic rune}}}}
+|}
+
+==Item sources==
+{{Drop sources|Opal}}
+
+===Shop locations===
+{{Store locations list|Opal}}
+
+==Trivia==
+* Opal was used as one of the tiers of post count badges on the [[RuneScape Forums|official Runescape Forums]]. Players needed to have made 10,000 posts to be given the opal badge.
+
+==References==
+{{Reflist}}
+
+{{Opal}}
+{{Gems}}
+{{The Dig Site}}
+[[Category:Crafting items]]

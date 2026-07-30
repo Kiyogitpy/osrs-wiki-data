@@ -1,0 +1,251 @@
+'''Mining enhancers''' are equippable items that aid the player in [[Mining]]. Their benefits range from invisible [[mining boost]]s, to giving a chance to mining an extra ore from a rock. The effects of mining enhancers stack with each other when worn.
+
+==List of mining enhancers==
+{| class="wikitable align-center-1" style=width:660px;
+! colspan="2" |Item
+!Effect
+|-
+|{{plinkt|Celestial ring}}
+| rowspan="2" |Gives an invisible +4 boost to Mining; stacks with both visible and invisible boosts, though visible boosts are capped to level 99. When charged, gives a bonus identical to the [[Varrock armour 3]]'s mining effect; these effects can stack.
+|-
+|{{plinkt|Celestial signet}}
+|-
+|{{plinkt|Mining gloves}}
+|Saves [[Copper rocks|copper]], [[Tin rocks|tin]], [[Iron rocks|iron]], [[Silver rocks|silver]], [[Coal rocks|coal]], and [[gold rocks]] from becoming depleted one time. The player will continue mining until the rock depletes.
+|-
+|{{plinkt|Superior mining gloves}}
+|Saves ores affected by mining gloves from becoming depleted two times and saves [[Mithril rocks|mithril]] and [[Adamantite rocks|adamantite rocks]] once. The player will continue mining until the rock depletes.
+|-
+|{{plinkt|Expert mining gloves}}
+|Saves ores affected by mining gloves from becoming depleted three times, ores affected by superior mining gloves two times, and [[sandstone rocks]], [[runite rocks|runite rocks,]] and [[amethyst crystals]] once. The player will continue mining until the rock depletes.
+|-
+|{{plinkt|Varrock armour 1}}
+|Gives a 10% chance to mine an extra ore in standard rocks up to [[Gold rocks|gold]], as well as [[Rock Formation|tephra rock formations]] and [[Guardian fragments]].
+|-
+|{{plinkt|Varrock armour 2}}
+|Gives a 10% chance to mine an extra ore in standard rocks up to [[Mithril rocks|mithril]], as well as [[Lovakite rocks]], [[sandstone rocks]], and [[granite rocks]].
+|-
+|{{plinkt|Varrock armour 3}}
+|Gives a 10% chance to mine an extra ore in standard rocks up to [[Adamantite rocks|adamantite]], as well as [[soft clay rocks]].
+|-
+|{{plinkt|Varrock armour 4}}
+|Gives a 10% chance to mine an extra ore from any standard rock. Includes [[amethyst crystals]].{{CiteTwitter|author=Mod Ed|url=https://twitter.com/JagexEd/status/878291992421081088|date=23 June 2017|archiveurl=https://reldo.runescape.wiki/i/103608|archivedate=9 May 2020|quote=The Varrock armour does but the cape doesn't.}}
+|-
+|{{plinkt|Mining cape}}
+|Gives a 5% chance to mine an extra ore in the same rocks as Varrock armour 3.
+|-
+|{{plinkt|Amulet of glory|txt=Amulet of glory (charged)|pic=Amulet of glory(4)}}
+|Increases chance of receiving gems from 1/256 to 1/86, and increases success rate of mining [[gem rocks]].
+|}
+
+==List of affected rocks==
+The following is a list of all rocks and sources that can benefit from mining enhancers' extra resources.
+{| class="wikitable sortable"
+|+
+!Rock Type
+!Level
+!Mining gloves
+!Varrock armour
+!Celestial ring / signet
+!Mining cape
+|-
+|[[Clay rocks|Clay]]
+|{{SCP|Mining|1}}
+|{{NA}}
+|1
+|{{Yes}}
+|{{Yes}}
+|-
+|[[Copper rocks|Copper]]
+|{{SCP|Mining|1}}
+|[[Mining gloves|Standard]]
+|1
+|{{Yes}}
+|{{Yes}}
+|-
+|[[Tin rocks|Tin]]
+|{{SCP|Mining|1}}
+|[[Mining gloves|Standard]]
+|1
+|{{Yes}}
+|{{Yes}}
+|-
+|[[Guardian remains]]<ref group="n">Including [[guardian parts]], [[large guardian remains]], [[huge guardian remains]], and [[fallen guardian]]s</ref>
+|{{SCP|Mining|1}}
+|{{NA}}
+|1
+|{{Yes}}
+|{{Yes}}
+|-
+|[[Rock Formation|Tephra]]
+|{{SCP|Mining|1}}
+|{{NA}}
+|1
+|{{Yes}}
+|{{Yes}}
+|-
+|[[Blurite rocks|Blurite]]
+|{{SCP|Mining|10}}
+|{{NA}}
+|1
+|{{Yes}}
+|{{Yes}}
+|-
+|[[Limestone rock]]
+|{{SCP|Mining|10}}
+|{{NA}}
+|1
+|{{Yes}}
+|{{Yes}}
+|-
+|[[Iron rocks|Iron]]
+|{{SCP|Mining|15}}
+|[[Mining gloves|Standard]]
+|1
+|{{Yes}}
+|{{Yes}}
+|-
+|[[Silver rocks|Silver]]
+|{{SCP|Mining|20}}
+|[[Mining gloves|Standard]]
+|1
+|{{Yes}}
+|{{Yes}}
+|-
+|[[Lead rocks|Lead]]
+|{{SCP|Mining|25}}
+|[[Mining gloves|Standard]]
+|1
+|{{Yes}}
+|{{Yes}}
+|-
+|[[Coal rocks|Coal]]
+|{{SCP|Mining|30}}
+|[[Mining gloves|Standard]]
+|1
+|{{Yes}}
+|{{Yes}}
+|-
+|[[Sandstone rocks|Sandstone]]
+|{{SCP|Mining|35}}
+|[[Expert mining gloves|Expert]]
+|2
+|{{Yes}}
+|{{Yes}}
+|-
+|[[Gold rocks|Gold]]
+|{{SCP|Mining|40}}
+|[[Mining gloves|Standard]]
+|1
+|{{Yes}}
+|{{Yes}}
+|-
+|[[Volcanic sulphur (rock)|Volcanic sulphur]]{{CiteTwitter|author=Mod Ash|url=https://twitter.com/JagexAsh/status/1721460391828480107|date=6 November 2023|archiveurl=https://archive.ph/l7QAp|archivedate=6 November 2023|quote=Yes, the ring would apply. Also visible stat-boosts, and the cape can give an extra one.}}
+|{{SCP|Mining|42}}
+|{{NA}}
+|{{NA}}
+|{{Yes}}
+|{{Yes}}
+|-
+|[[Granite rocks|Granite]]
+|{{SCP|Mining|45}}
+|{{NA}}
+|2
+|{{Yes}}
+|{{Yes}}
+|-
+|[[Rubium rocks|Rubium]]
+|{{SCP|Mining|48}}
+|{{NA}}
+|2{{Fact|(possibly 1; testing needed)}}
+|{{Yes}}
+|{{Yes}}
+|-
+|[[Mithril rocks|Mithril]]
+|{{SCP|Mining|55}}
+|[[Superior mining gloves|Superior]]
+|2
+|{{Yes}}
+|{{Yes}}
+|-
+|[[Amalgamation]]{{CiteTwitter|author=Mod Ash|url=https://twitter.com/JagexAsh/status/1708074112743043142|date=30 September 2023|archiveurl=https://archive.ph/SSVZr{{^|https://archive.ph/6KgcO}}|archivedate=30 September 2023|quote=[Also, do you know if mining enhancers (celestial ring dust, varrock body, mining/max cape) work when mining for tainted essence chunks?] The ring, cape and Varrock perk can apply.}}
+|{{SCP|Mining|64}}
+|{{NA}}
+|3{{Fact|(possibly 2; testing needed)}}
+|{{Yes}}
+|{{Yes}}
+|-
+|[[Lovakite rocks|Lovakite]]
+|{{SCP|Mining|65}}
+|{{NA}}
+|2
+|{{Yes}}
+|{{Yes}}
+|-
+|[[Adamantite rocks|Adamantite]]
+|{{SCP|Mining|70}}
+|[[Superior mining gloves|Superior]]
+|3
+|{{Yes}}
+|{{Yes}}
+|-
+|[[Soft clay rocks]]
+|{{SCP|Mining|70}}
+|{{NA}}
+|2
+|{{Yes}}
+|{{Yes}}
+|-
+|[[Nickel]]
+|{{SCP|Mining|74}}
+|{{NA}}
+|4
+|{{No}}
+|{{No}}
+|-
+|[[Runite rocks|Runite]]
+|{{SCP|Mining|85}}
+|[[Expert mining gloves|Expert]]
+|4
+|{{No}}
+|{{No}}
+|-
+|[[Amethyst crystals|Amethyst]]
+|{{SCP|Mining|92}}
+|[[Expert mining gloves|Expert]]
+|4
+|{{No}}
+|{{No}}
+|}
+
+<references group="n"/>
+
+==Exceptions==
+Some rocks are not affected by mining enhancers that provide extra resources.
+
+*[[Ancient essence]]
+*[[Ash pile]]s{{CiteTwitter|author=Mod Ash|url=https://twitter.com/JagexAsh/status/906484443271061504|date=9 September 2017|archiveurl=https://reldo.runescape.wiki/i/107714|archivedate=25 May 2020|quote=[Do Varrock armor, mining cape and mining gloves affect mining volcanic ash?] No.}}
+*[[Barronite rocks]]
+*[[Basalt rocks (mining)|Basalt rocks]], [[efh salt rocks]], [[te salt rocks]], and [[urt salt rocks]] in the [[Salt Mine]]{{CiteTwitter|author=Mod Ash|url=https://twitter.com/JagexAsh/status/1037985475607371776|date=7 September 2018|archiveurl=https://reldo.runescape.wiki/i/100842|archivedate=9 May 2020|quote=No, but a higher Mining level does.}}
+*[[Blast Mine]]
+*[[Calcified rocks]]
+*[[Daeyalt Essence (rock)|Daeyalt essence]]
+*[[Dense runestone]]
+*[[Gem rocks]]
+*[[Infernal shale deposit]]
+*[[Infernal shale rocks]]
+*[[Motherlode Mine]] ([[pay-dirt]])
+*[[Pile of Rock]]
+*[[Pure essence]]
+*[[Rune Essence (rock)|Rune essence]]
+*[[Stalagmites (Lunar Isle)|Stalagmites]]
+*[[Saltpetre (deposit)|Saltpetre]]
+*[[Stardust]]
+*[[Unidentified minerals]]
+*[[Volcanic Mine]]
+
+==References==
+{{Reflist}}
+
+{{Mining}}
+{{Skilling outfits}}

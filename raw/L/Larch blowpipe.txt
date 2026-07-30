@@ -1,0 +1,111 @@
+{{Sailing Beta Content|alpha}}
+{{Infobox Item
+|version1 = Empty
+|version2 = Charged
+|name1 = Larch blowpipe (empty)
+|name2 = Larch blowpipe
+|image1 = [[File:Larch blowpipe (empty).png]]
+|image2 = [[File:Larch blowpipe.png]]
+|release = [[20 March]] [[2025]]
+|update = Sailing Alpha Live Now!
+|members = Yes
+|quest = No
+|tradeable1 = Yes
+|tradeable2 = No
+|bankable = Yes
+|equipable = Yes
+|stackable = No
+|noteable1 = Yes
+|noteable2 = No
+|options1 = Drop
+|options2 = Wield, Check, Unload
+|wornoptions1 = None
+|wornoptions2 = Check
+|examine = Breath powered dart delivering system with a hint of larch.
+|value = 1500
+|weight1 = 0.300
+|weight2 = 0.500
+|id1 = beta30739
+|id2 = beta30737
+}}
+[[File:Larch blowpipe detail.png|130px|left]]
+'''Larch blowpipe''' is an item in the [[March 2025 Sailing Alpha|Sailing alpha]]. It is a two-handed [[dart]] [[ranged weapons|weapon]] that requires 45 [[Ranged]] to wield. It can be created with the [[Fletching]] skill at level 70 by using a [[knife]] on two [[larch logs]]. It can fire darts up to [[Adamant dart|adamant]]. Unlike the [[toxic blowpipe]] it requires only darts and does '''not''' require charges.
+
+==Combat stats==
+{{Infobox Bonuses
+|version1 = Empty
+|version2 = Charged
+|astab = 0
+|aslash = 0
+|acrush = 0
+|amagic = 0
+|arange = +30
+|dstab = 0
+|dslash = 0
+|dcrush = 0
+|dmagic = 0
+|drange = 0
+|str = 0
+|rstr = +20
+|mdmg = 0
+|prayer = 0
+|slot = 2h
+|speed = 3
+|attackrange = 5
+|combatstyle = Thrown
+|image1 = [[File:Larch blowpipe (empty) equipped male.png]]
+|image2 = [[File:Larch blowpipe equipped male.png]]
+|altimage1 = [[File:Larch blowpipe (empty) equipped female.png]]
+|altimage2 = [[File:Larch blowpipe equipped female.png]]
+}}
+
+{{CombatStyles|Thrown|speed=3|attackrange=5}}
+
+==Creation==
+{{Recipe
+|skill1 = Fletching
+|skill1lvl = 70
+|skill1boostable = 
+|skill1exp = 0
+|members = Yes
+|ticks = 
+|tools = Knife
+|mat1 = Larch logs
+|mat1quantity = 2
+|output1 = Larch blowpipe
+|bucket = no
+}}
+
+==Stats with ammunition==
+The following table shows the stats of the larch blowpipie with various darts:
+{| class="wikitable sortable align-center-1 align-left-2 align-center-3" style="text-align:right;"
+! colspan="2" | Dart
+! {{plinkp|Ranged Attack|pic=Ranged icon}} Ranged Attack
+! {{plinkp|Ranged Strength|pic=Ranged Strength icon}} Ranged Strength
+|-
+|{{plinkt|Bronze dart}}
+| +30
+| +21
+|-
+|{{plinkt|Iron dart}}
+| +30
+| +22
+|-
+|{{plinkt|Steel dart}}
+| +30
+| +23
+|-
+|{{plinkt|Black dart}}
+| +30
+| +26
+|-
+|{{plinkt|Mithril dart}}
+| +30
+| +29
+|-
+|{{plinkt|Adamant dart}}
+| +30
+| +37
+|}
+
+{{Sailing pre-release content}}

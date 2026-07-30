@@ -1,0 +1,191 @@
+{{mmgtable
+|Activity = Killing the [[Corporeal Beast]]
+|Image = [[File:Corporeal Beast.png|300px]]
+|Skill =
+* High melee stats
+* {{SCP|Prayer|37+}} ([[Protect from Magic]])
+|Item =
+* For solos: [[Elder maul]]/[[dragon warhammer]], [[Osmumten's fang]], [[Voidwaker]], and other high strength/crush bonus equipment
+|Other = 
+* [[King's Ransom]] to use [[Piety]] (strongly recommended)
+* Completion of the elite [[Desert diary]] for access to Nardah's shrine for health, prayer and special attack energy restore
+|Intensity = High
+|Other Benefits = Varied {{SCP|Combat}}
+
+|isperkill = y
+|kph = 10
+|Input1 = Games necklace(8)
+|Input1num = 2
+|Input2 = Divine super combat potion(4)
+|Input2num = 0.3
+|Input3 = Resurrect Greater Ghost
+|Input3num = 5
+|Input3value = {{GEP|Blood rune|5}} + {{GEP|Cosmic rune|1}} + {{GEP|Fire rune|10}}
+|Input4 = Cooked karambwan
+|Input4num = 5
+
+|Output1 = Elysian sigil
+|Output1num = {{#expr:1*(1/585)*(1/7)}}
+|Output2 = Arcane sigil
+|Output2num = {{#expr:1*(1/585)*(3/7)}}
+|Output3 = Spectral sigil
+|Output3num = {{#expr:1*(1/585)*(3/7)}}
+|Output4 = Jar of spirits
+|Output4num = {{#expr:1*(1/1000)}}
+|Output5 = Mystic robe top
+|Output5num = {{#expr:1*(18/512)}}
+|Output6 = Mystic robe bottom
+|Output6num = {{#expr:1*(18/512)}}
+|Output7 = Mystic air staff
+|Output7num = {{#expr:1*(12/512)}}
+|Output8 = Mystic water staff
+|Output8num = {{#expr:1*(12/512)}}
+|Output9 = Mystic earth staff
+|Output9num = {{#expr:1*(12/512)}}
+|Output10 = Mystic fire staff
+|Output10num = {{#expr:1*(12/512)}}
+|Output11 = Soul rune
+|Output11num = {{#expr:250*(1/16)}}
+|Output12 = Runite bolts
+|Output12num = {{#expr:250*(24/512)}}
+|Output13 = Death rune
+|Output13num = {{#expr:300*(22/512)}}
+|Output14 = Onyx bolts (e)
+|Output14num = {{#expr:175*(20/512)}}
+|Output15 = Steel cannonball
+|Output15num = {{#expr:2000*(17/512)}}
+|Output16 = Adamant arrow
+|Output16num = {{#expr:750*(17/512)}}
+|Output17 = Law rune
+|Output17num = {{#expr:250*(17/512)}}
+|Output18 = Cosmic rune
+|Output18num = {{#expr:500*(17/512)}}
+|Output19 = Raw shark
+|Output19num = {{#expr:70*(21/512)}}
+|Output20 = Pure essence
+|Output20num = {{#expr:2500*(21/512)}}
+|Output21 = Adamantite bar
+|Output21num = {{#expr:35*(18/512)}}
+|Output22 = Green dragonhide
+|Output22num = {{#expr:100*(18/512)}}
+|Output23 = Adamantite ore
+|Output23num = {{#expr:125*(17/512)}}
+|Output24 = Runite ore
+|Output24num = {{#expr:20*(12/512)}}
+|Output25 = Teak plank
+|Output25num = {{#expr:100*(12/512)}}
+|Output26 = Mahogany logs
+|Output26num = {{#expr:150*(12/512)}}
+|Output27 = Magic logs
+|Output27num = {{#expr:75*(12/512)}}
+|Output28 = Tuna potato
+|Output28num = {{#expr:30*(20/512)}}
+|Output29 = White berries
+|Output29num = {{#expr:120*(17/512)}}
+|Output30 = Desert goat horn
+|Output30num = {{#expr:120*(17/512)}}
+|Output31 = Watermelon seed
+|Output31num = {{#expr:24*(15/512)}}
+|Output32 = Coins
+|Output32num = 12/512
+|Output32value = 35000
+|Output33 = Antidote++(4)
+|Output33num = {{#expr:40*(10/512)}}
+|Output34 = Spirit shield
+|Output34num = {{#expr:1*(1/64)}}
+|Output35 = Ranarr seed
+|Output35num = {{#expr:10*(5/512)}}
+|Output36 = Holy elixir
+|Output36num = {{#expr:1*(3/512)}}
+|Output37 = Gem drop table
+|Output37num = {{#expr:10*12/512}}
+|Output37value = {{GDTValue}}
+
+|Location = Corporeal Beast's lair (east of the Graveyard of Shadows or games necklace teleport)
+|Category = Combat/High
+|Members = Yes
+|Details = 
+'''The listed profit rate assumes {{#var:kph}} kills per hour, but more are possible with maxed stats and gear. Your expected profit will vary depending on your kills per hour and luck at hitting the sigil drop table (1/585).'''
+
+The average Corporeal Beast kill, including its unique drops, is estimated to be worth around {{Coins|floor{{#expr:
+1/585 *
+  ( 3/7 * {{GEP|Spectral sigil}} +
+    3/7 * {{GEP|Arcane sigil}} +
+    1/7 * {{GEP|Elysian sigil}} ) 
++
+1/512 * 584/585 *
+  ( 32 * {{GEP|Soul rune|250}} +
+    24 * {{GEP|Runite bolts|250}} +
+    22 * {{GEP|Death rune|300}} +
+    21 * {{GEP|Raw shark|70}} +
+    21 * {{GEP|Pure essence|2500}} +
+    20 * {{GEP|Onyx bolts (e)|175}} +
+    18 * {{GEP|Adamantite bar|35}} +
+    20 * {{GEP|Tuna potato|30}} +
+    18 * {{GEP|Green dragonhide|100}} +
+    18 * {{GEP|Mystic robe top|1}} +
+    17 * {{GEP|White berries|120}} +
+    17 * {{GEP|Adamant arrow|750}} +
+    17 * {{GEP|Desert goat horn|120}} +
+    17 * {{GEP|Cosmic rune|500}} +
+    17 * {{GEP|Law rune|250}} +
+    17 * {{GEP|Steel cannonball|2000}} +
+    18 * {{GEP|Mystic robe bottom|1}} +
+    17 * {{GEP|Adamantite ore|125}} +
+    15 * {{GEP|Watermelon seed|24}} +
+    12 * {{GEP|Magic logs|75}} +
+    12 * 35000 +
+    12 * {{GEP|Mahogany logs|150}} +
+    12 * {{GEP|Runite ore|20}} +
+    12 * {{GEP|Teak plank|100}} +
+    12 * {{GEP|Mystic water staff|1}} +
+    12 * {{GEP|Mystic earth staff|1}} +
+    12 * {{GEP|Mystic fire staff|1}} +
+    12 * {{GEP|Mystic air staff|1}} +
+    12 * {{GDTValue}} * 10 +
+    10 * {{GEP|Antidote++(4)|40}} +
+    8 * {{GEP|Spirit shield|1}} +
+    5 * {{GEP|Ranarr seed|10}} +
+    3 * {{GEP|Holy elixir|1}} )
+}}}}. Without the sigils, this value is estimated to be {{Coins|floor{{#expr:
+1/512 * 584/585 *
+  ( 32 * {{GEP|Soul rune|250}} +
+    24 * {{GEP|Runite bolts|250}} +
+    22 * {{GEP|Death rune|300}} +
+    21 * {{GEP|Raw shark|70}} +
+    21 * {{GEP|Pure essence|2500}} +
+    20 * {{GEP|Onyx bolts (e)|175}} +
+    18 * {{GEP|Adamantite bar|35}} +
+    20 * {{GEP|Tuna potato|30}} +
+    18 * {{GEP|Green dragonhide|100}} +
+    18 * {{GEP|Mystic robe top|1}} +
+    17 * {{GEP|White berries|120}} +
+    17 * {{GEP|Adamant arrow|750}} +
+    17 * {{GEP|Desert goat horn|120}} +
+    17 * {{GEP|Cosmic rune|500}} +
+    17 * {{GEP|Law rune|250}} +
+    17 * {{GEP|Steel cannonball|2000}} +
+    18 * {{GEP|Mystic robe bottom|1}} +
+    17 * {{GEP|Adamantite ore|125}} +
+    15 * {{GEP|Watermelon seed|24}} +
+    12 * {{GEP|Magic logs|75}} +
+    12 * 35000 +
+    12 * {{GEP|Mahogany logs|150}} +
+    12 * {{GEP|Runite ore|20}} +
+    12 * {{GEP|Teak plank|100}} +
+    12 * {{GEP|Mystic water staff|1}} +
+    12 * {{GEP|Mystic earth staff|1}} +
+    12 * {{GEP|Mystic fire staff|1}} +
+    12 * {{GEP|Mystic air staff|1}} +
+    12 * {{GDTValue}} * 10 +
+    10 * {{GEP|Antidote++(4)|40}} +
+    8 * {{GEP|Spirit shield|1}} +
+    5 * {{GEP|Ranarr seed|10}} +
+    3 * {{GEP|Holy elixir|1}} )
+}}}}.
+
+See the [[Corporeal Beast]] article and the [[Corporeal Beast/Strategies|strategy guide]] for additional information.
+
+It is also possible to kill this monster with larger teams, which may have different requirements and expected kills per hour.
+}}
+{{Money making}}

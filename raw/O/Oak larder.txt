@@ -1,0 +1,48 @@
+{{External|rs}}
+{{Infobox Construction
+|name = Oak larder
+|image = [[File:Oak larder built.png|250px]]
+|icon = [[File:Oak larder icon.png]]
+|furniturename = Larder
+|release = [[31 May]] [[2006]]
+|update = PLAYER-OWNED HOUSES!
+|level = 33
+|experience = 480
+|room = [[Kitchen]]
+|hotspot = [[Larder space]]
+|flatpack = No
+|examine = An oak larder to keep food cool.
+|id = 13566
+|itemid = 8234
+|leagueRegion = General
+}}
+
+An '''oak larder''' can be built in the [[larder space]] of a [[kitchen]] in a [[player-owned house]], requiring 33 [[Construction]] and granting 480 [[experience]]. The player must have a [[hammer]] and a [[saw]] in their inventory to build it.
+
+Players can withdraw infinite amounts of [[Bucket of milk|milk]], [[egg]]s, and [[Pot of flour|flour]] from the larder, as well as [[tea leaves]] to make [[Cup of tea (Player-owned house)|tea]].
+
+==Creation==
+{{Recipe
+|skill1 = Construction
+|skill1lvl = 33
+|skill1boostable = Yes
+|skill1exp = 480
+|members = Yes
+|ticks = 5
+|tools = Saw, Hammer
+|mat1 = Oak plank
+|mat1quantity = 8
+|output1 = Oak larder
+|output1pic = Oak larder icon
+|output1cost = 0
+}}
+
+==Ingredients==
+{{DropsTableHead|leagueRegion=General}}
+{{DropsLineSkill|name=Bucket of milk|quantity=1|rarity=Always|skill=Construction|level=33}}
+{{DropsLineSkill|name=Egg|quantity=1|rarity=Always|skill=Construction|level=33}}
+{{DropsLineSkill|name=Pot of flour|quantity=1|rarity=Always|skill=Construction|level=33}}
+{{DropsLineSkill|name=Tea leaves|quantity=1|rarity=Always|skill=Construction|level=33}}
+{{DropsTableBottom}}
+
+{{Kitchen}}

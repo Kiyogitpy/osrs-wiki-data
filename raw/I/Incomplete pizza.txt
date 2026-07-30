@@ -1,0 +1,51 @@
+{{External|rs|rsc=Incomplete Pizza}}
+{{Infobox Item
+|name = Incomplete pizza
+|image = [[File:Incomplete pizza.png]]
+|release = [[11 June]] [[2001]]
+|update = New fishing skill and more cooking
+|members = No
+|quest = No
+|tradeable = Yes
+|equipable = No
+|stackable = No
+|noteable = Yes
+|options = Drop
+|examine = I need to add some cheese next.
+|value = 10
+|weight = 0.600
+|id = 2285
+}}
+[[File:Incomplete pizza detail.png|left|130px]]
+An '''Incomplete pizza''' is an item that players will usually make only intermittently whilst making a [[plain pizza]]. It is made by using a [[tomato]] with a [[pizza base]].
+
+As the examine text implies, players will usually use this with [[cheese]] to make an [[uncooked pizza]], which they will then cook on a [[range]] to make a plain pizza. This requires level 35 [[Cooking]], and is open to [[members]] and [[Free-to-play|non-members]].
+
+Incomplete pizza cannot be made by adding cheese to a pizza base, as the tomato has to be put on first.
+==Creation==
+{{Recipe
+|skill1 = Cooking
+|skill1lvl = 35
+|skill1boostable = Yes
+|skill1exp = 0
+|members = No
+|ticks = 2
+|mat1 = Pizza base
+|mat2 = Tomato
+|output1 = Incomplete pizza
+|output1cost = {{#expr:{{GEP|Pizza base}}+{{GEP|Tomato}}}}
+}}
+
+==Products==
+{{Uses material list|Incomplete pizza}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 26 February 2015
+|update = The Grand Exchange
+|change = The item was made untradeable on the [[Trading Post]]/[[Grand Exchange]].
+}}
+{{Subject changes footer}}
+
+{{Pizza}}

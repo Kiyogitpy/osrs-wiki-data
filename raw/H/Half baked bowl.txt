@@ -1,0 +1,56 @@
+{{External|rs|rsc=Gnomebowl}}
+{{Infobox Item
+|name = Half baked bowl
+|image = [[File:Half baked bowl.png]]
+|release = [[12 December]] [[2002]]
+|update = Agility skill online
+|members = Yes
+|quest = No
+|tradeable = No
+|equipable = No
+|stackable = No
+|noteable = No
+|options = Prepare, Drop
+|examine = This gnome bowl is in the early stages of preparation.
+|value = 2
+|weight = 0.275
+|id = 2177
+}}
+[[File:Half baked bowl detail.png|left|130px]]
+The '''half baked bowl''' is an item used in [[gnome cooking]] and is obtained by using [[gianne dough]] with a [[gnomebowl mould]], then using the resulting [[raw gnomebowl]] on a [[range]]. The raw ingredients can be added by selecting prepare and choosing a gnomebowl type. This creates a [[half made bowl]].
+[[File:Gnome bowl preparing interface.png|thumb|left|400px|The interface for preparing a gnomebowl.]]
+{{Clear|left}}
+==Creation==
+{{Recipe
+|skill1 = Cooking
+|skill1lvl = 1
+|skill1exp = 30
+|members = Yes
+|ticks = 4
+|facilities = Cooking range
+|mat1 = Raw gnomebowl
+|mat1cost = No
+|output1 = Half baked bowl
+|output1cost = No
+}}
+
+===Cooking chance===
+{{Skilling success chart|label=Half baked bowl cooking chance
+|label1=Range|low1=118|high1=492|req1=1|color1=saddlebrown|image1=Half baked bowl.png
+|label2=Hosidius +5%|low2=130|high2=504|req2=1|color2=red|image2=Half baked bowl.png
+|label3=Hosidius +10%|low3=143|high3=517|req3=79|color3=blue|image3=Half baked bowl.png
+}}
+
+==Products==
+{{Uses material list|Half baked bowl}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 7 August 2006
+|update = Gnome Cuisine
+|change = The "Inspect" option was removed, and replaced with the "Prepare" option.
+}}
+{{Subject changes footer}}
+
+{{Gnome cooking}}

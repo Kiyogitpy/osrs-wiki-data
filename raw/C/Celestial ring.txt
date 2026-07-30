@@ -1,0 +1,105 @@
+{{Infobox Item
+|version1 = Uncharged
+|version2 = Charged
+|name1 = Celestial ring (uncharged)
+|name2 = Celestial ring
+|image1 = [[File:Celestial ring (uncharged).png]]
+|image2 = [[File:Celestial ring.png]]
+|release = [[17 March]] [[2021]]
+|update = Shooting Stars
+|members = Yes
+|quest = No
+|tradeable = No
+|equipable = Yes
+|stackable = No
+|noteable = No
+|options1 = Wear, Charge, Drop
+|options2 = Wear, Check, Charge, Uncharge
+|wornoptions1 = None
+|wornoptions2 = Check
+|examine = A ring forged in the heart of a shooting star. It provides some useful mining boosts.
+|value = 2000
+|alchable = No
+|weight = 0.006
+|id1 = 25539
+|id2 = 25541
+|leagueRegion = Asgarnia
+}}
+{{Synced switch
+|version1 = [[File:Celestial ring (uncharged) detail.png|left|170px]]
+|version2 = [[File:Celestial ring detail.png|left|170px]]
+}}
+The '''celestial ring''' is a [[mining enhancer]] from the [[Shooting Stars]] activity, purchased from [[Dusuri's Star Shop]] for 2,000 [[stardust]].
+
+Whether or not the ring is charged, it provides players an invisible +4 boost to [[Mining]]; this stacks with both visible and invisible boosts. This bonus does not allow the player to receive ores higher than their level range or deal more damage within the [[Path of Het]] puzzle room.
+
+The ring can be combined with an [[elven signet]] at a [[singing bowl]], alongside 100 [[crystal shard]]s and 1,000 [[stardust]], to create the [[celestial signet]], which combines the effects of both. Doing so requires level 70 [[Smithing]] and [[Crafting]]; if the player does not meet the Smithing and Crafting requirements, they can have [[Conwenna]] or [[Reese]] sing the crystal for them for an extra 50 crystal shards, for a total of 150.
+
+==Combat stats==
+{{Infobox Bonuses
+|version1 = Uncharged
+|version2 = Charged
+|astab = 0
+|aslash = 0
+|acrush = 0
+|amagic = 0
+|arange = 0
+|dstab = 0
+|dslash = 0
+|dcrush = 0
+|dmagic = 0
+|drange = 0
+|str = 0
+|rstr = 0
+|mdmg = 0
+|prayer = 0
+|slot = ring
+}}
+
+== Charging ==
+Players can charge the ring with stardust, with each one added giving one charge (up to a maximum of 10,000). Players can configure the charges while the ring is in their bank by right-clicking on Configure-Charges, as long as players have the required materials.
+
+When charged, the ring has 1/10 chance of giving an extra resource when mining rocks up to [[Adamantite rocks|adamantite]], with [[Mining enhancers#Exceptions|some exceptions]], granting experience for both mined resources. If the player has only one inventory slot remaining and the ring's passive effect activates, the player will lose out on both the extra resource '''and''' the extra experience.{{CiteTwitter|author=Mod Ash|url=https://twitter.com/JagexAsh/status/1522252813958533127|date=5 May 2022|archiveurl=https://reldo.runescape.wiki/i/107396|archivedate=5 May 2022|quote=It would proc, fail to generate a second ore because you lack space, and NOT give the XP.}} This effect can trigger independently of other [[mining enhancers]].
+
+Uncharging the ring will remove all charges with the remaining stardust '''returned''' to the player.
+
+== Degradation ==
+Every time an ore is mined from a suitable rock, a charge will be lost from the ring whether or not a second ore is mined. Mining rocks that do not benefit from the multiplicative effect do not consume charges. For example, mining shooting stars does not degrade the ring, however the player is still affected by the invisible +4 [[Mining]] boost.
+
+==Products==
+{{Uses material list|Celestial ring}}
+
+==Shop locations==
+{{Store locations list|Celestial ring (uncharged)}}
+
+==Used in recommended equipment==
+{{Used in recommended equipment|Celestial ring}}
+
+==Transcript==
+{{hastranscript|item}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 12 March 2025
+|update = Permanent Deadman: World 345 Improvements
+|change = The celestial ring now properly accesses charges information.
+}}
+{{Subject changes
+|date = 5 March 2025
+|update = Game Jam: Charges QoL
+|change = The Celestial ring supports a bank item option for changing charges.
+}}
+{{Subject changes footer}}
+
+==References==
+{{Reflist}}
+
+{{Shooting Stars}}
+{{Mining}}
+{{Skilling outfits}}
+{{Rings}}
+[[Category:Collection log items]]
+[[Category:Items with charges]]
+[[Category:Temporary skill boost]]
+[[Category:Mining boosting items]]

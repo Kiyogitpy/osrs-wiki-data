@@ -1,0 +1,144 @@
+{{Infobox Ship Part
+|defver = 2
+|version1 = Raft
+|version2 = Skiff
+|version3 = Sloop
+|name1 = Oak base
+|name2 = Oak hull
+|name3 = Oak hull
+|image1 = [[File:Oak base (raft).png|280px]]
+|image2 = [[File:Oak hull (skiff).png|280px]]
+|image3 = [[File:Oak hull (sloop).png|280px]]
+|icon = [[File:Oak hull and hull parts icon.png]]
+|type = [[Hull]]
+|release = [[19 November]] [[2025]]
+|update = Sailing is OUT TODAY!
+|members = Yes
+|examine1 = A base for a raft made from oak logs.
+|examine2 = A sturdy hull made from oak hull parts.
+|examine3 = A sturdy hull made from oak hull parts.
+|id1 = 59495
+|id2 = 59502
+|id3 = 59509
+|itemid1 = 32121
+|itemid2 = 32122
+|itemid3 = 32123
+}}
+An '''oak hull''' is a [[core boat part]] that affects the hitpoints, defences, and speed of a [[boat]]. It is built via the [[boat schematics]] board at the [[Shipyard]], requiring level 20 [[Sailing]] and 8 [[Construction]], granting a variable amount of Construction experience depending on the type of boat.
+
+==Comparison==
+===Required materials===
+{| class="wikitable"
+!colspan=2| Raft
+!
+!colspan=2| Skiff
+!
+!colspan=2| Sloop
+|-
+|{{plinkt|Oak logs}} x 10
+!
+|{{plinkt|Oak hull parts}} x 10
+!
+|{{plinkt|Large oak hull parts}} x 16
+|-
+|{{plinkt|Rope}} x 6
+!
+|{{plinkt|Iron nails}} x 300
+!
+|{{plinkt|Iron nails}} x 600
+|-
+|{{plinkt|Swamp tar}} x 10
+!
+|{{plinkt|Swamp tar}} x 20
+!
+|{{plinkt|Swamp tar}} x 25
+|}
+
+===Hull stats===
+{{Boat Hull Stats}}
+
+==Creation==
+'''Ingredients and requirements are different for each of the three types of boats. Select the type below for accurate information.'''
+{{Switch infobox
+|text1 = Raft
+|item1 =
+{{Recipe
+|skill1 = Sailing
+|skill1lvl = 20
+|skill1boostable = Yes
+|skill1exp = 0
+|skill2 = Construction
+|skill2lvl = 8
+|skill2boostable = Yes
+|skill2exp = 27
+|members = Yes
+|ticks = 5
+|facilities = Boat schematics
+|mat1 = Oak logs
+|mat1quantity = 10
+|mat2 = Rope
+|mat2quantity = 6
+|mat3 =  Swamp tar
+|mat3quantity = 10
+|output1 = Oak hull
+|output1pic = Oak hull icon
+|output1subtxt = Raft
+}}
+|text2 = Skiff
+|item2 =
+{{Recipe
+|skill1 = Sailing
+|skill1lvl = 20
+|skill1exp = 0
+|skill1boostable = Yes
+|skill2 = Construction
+|skill2lvl = 8
+|skill2boostable = Yes
+|skill2exp = 238
+|members = Yes
+|ticks = 5
+|facilities = Boat schematics
+|mat1 = Oak hull parts
+|mat1quantity = 10
+|mat2 = Iron nails
+|mat2quantity = 300
+|mat3 =  Swamp tar
+|mat3quantity = 20
+|output1 = Oak hull
+|output1pic = Oak hull and hull parts icon
+|output1subtxt = Skiff
+}}
+|text3 = Sloop
+|item3 =
+{{Recipe
+|skill1 = Sailing
+|skill1lvl = 50
+|skill1exp = 0
+|skill1boostable = No
+|skill2 = Construction
+|skill2lvl = 8
+|skill2boostable = Yes
+|skill2exp = 373
+|members = Yes
+|ticks = 5
+|facilities = Boat schematics
+|mat1 = Large oak hull parts
+|mat1quantity = 16
+|mat2 = Iron nails
+|mat2quantity = 600
+|mat3 =  Swamp tar
+|mat3quantity = 25
+|output1 = Oak hull
+|output1pic = Oak hull and hull parts icon
+|output1subtxt = Sloop
+}}}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 5 November 2025
+|update = Sailing Technical Pre-Release
+|change = The object was added to the game but unobtainable.
+}}
+{{Subject changes footer}}
+{{Shipbuilding}}

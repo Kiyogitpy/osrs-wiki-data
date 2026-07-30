@@ -1,0 +1,80 @@
+{{External|rs}}
+{{Otheruses|the stranger encountered during [[Desert Treasure I]]|the stranger encountered after [[In Search of the Myreque]]|Stranger (In Search of the Myreque)}}
+{{Confuse|Masked stranger}}
+{{Infobox Monster
+|name = Stranger
+|image = [[File:Stranger.png|120px]]
+|release = [[18 April]] [[2005]]
+|update = Desert Treasure
+|members = Yes
+|combat = 95
+|size = 1
+|examine = Very mysterious looking...
+|xpbonus = 5
+|max hit = 115% of targeted player's max hit{{CiteNews|url=https://oldschool.runescape.wiki/w/Update:Q%26A_Summary_06/01/22#Question_#23|title=Q&A Summary 06/01/2022|newsdate=11 January 2022|quote=The team has been joking about The Stranger in Desert Treasure - if that thing can path find and sprint at you; it would be petrifying! Haha! Players know this but the Strangers' max hit is your max hit, Scary!}}
+|aggressive = Yes
+|poisonous = Yes
+|attack style = [[Slash]]
+|attack speed = 4
+|hitpoints = 80
+|att = 90
+|str = 80
+|def = 80
+|mage = 1
+|range = 1
+|attbns = 0
+|strbns = 40
+|amagic = 1
+|mbns = 0
+|arange = 0
+|rngbns = 0
+|dstab = 81
+|dslash = 93
+|dcrush = 98
+|dmagic = 1
+|dlight = 82
+|dstandard = 82
+|dheavy = 82
+|poisonresistance = 0
+|venomresistance = 0
+|immunecannon = No
+|immunethrall = No
+|id = 685
+}}
+[[File:Stranger chathead.png|left]]
+The '''stranger''' is a mysterious assassin who sometimes appears and attacks players when they have one or more [[diamonds of Azzanadra]] in their inventory. He wields a poisoned [[dragon dagger]].
+
+Notably, the stranger is capable of using the dragon dagger's [[special attacks|special attack]] repeatedly, and more often than a player can. He may potentially land two special attacks in successive ticks - players unable to use [[Protect from Melee]] should avoid him at all costs. He does not seem to be limited to a special attack bar like a player is, and his attack speed varies throughout the fight. The maximum hit of the stranger is equal to 115% of the player's own maximum hit.{{CiteTwitter|author=Mod Ash|url=https://twitter.com/JagexAsh/status/1480949294387666945|date=11 January 2022|archiveurl=https://reldo.runescape.wiki/i/109148|archivedate=23 April 2023|quote=It's 115% of your basic max hit, taking into account prayers, potions and equipment stats, but it wouldn't respect Dharok's, nor Slayer/undead bonuses. [https://pbs.twimg.com/media/FI1jU_pXEAcjtSu?format=png]}} The mirrored value is the player's [[Maximum melee hit#Step two: Calculate the base damage|base damage]], meaning that Strength bonuses from Prayers, potions, and equipment stats are taken into account, but not any special bonuses provided by items like the [[salve amulet]] or the [[Dharok the Wretched's equipment|Dharok's set]].
+
+He has an unusual behaviour in which he will follow (but not attack) the player closest to him if he has lost sight of his target; this may also happen while he is in combat with the target player.{{CiteTwitter|author=Mod Ash|url=https://twitter.com/JagexAsh/status/1409423435529437184|date=28 June 2021|archiveurl=https://reldo.runescape.wiki/i/108232|archivedate=29 June 2021|quote=After you get a diamond, the game has a chance of spawning one of those to attack you. The stranger can then lose sight of his target, and just follow random people, harmlessly staring at them. It'd be easy to prevent, though so far we'd felt it's kinda amusing as it is.}} However, he cannot be attacked by players not doing the [[Desert Treasure I]] quest. Attempting to do so will yield a message, stating: "''He has no interest in fighting you.''" Casting any form of magic on him will lead to a similar message to appear, which says: "''He's not after you...''".
+
+When a stranger appears, he will reproach the player with a specific line depending on the diamond they are holding, accusing them of theft or of being unworthy. After being killed, a dialogue box will pop up with the player asking themselves: "''I wonder what that was all about?''".
+
+==Spawn mechanics==
+A timer with a randomised delay is set at various points during Desert Treasure I, which determines when the stranger can appear. These predefined moments are tied to the four diamonds of Azzanadra, and the range of the randomised delay also varies between them: an attempt is made to spawn the stranger between 1.5 and 2 minutes after killing [[Dessous]], and likewise for [[Fareed]]; 5 to 10 minutes after either receiving an [[ice diamond]] from the [[troll child]], reobtaining a lost [[blood diamond]] from [[Malak]], or using one of the mystical mirrors near [[Eblis]]; and finally 10 to 15 minutes after killing [[Kamil]].{{CiteTwitter|author=Mod Ash|url=https://twitter.com/JagexAsh/status/1225115956516659201|date=5 February 2020|archiveurl=https://web.archive.org/web/20200430041305/https://twitter.com/JagexAsh/status/1225115956516659201|archivedate=30 April 2020|quote=1.5 - 2.0 mins after killing the fire warrior or blood warrior. 5-10 mins after the troll child or Malak returns a lost one, or after using the mirrors. 10-15 mins after killing the ice warrior. Won't spawn in underground areas, nor in the quest boss areas, nor upstairs.}}
+
+An effort to spawn the stranger is made for each of the four diamonds, unless some conditions are met that prevent the assassin from striking. The stranger will not appear if the player has already killed him, has no diamonds in their inventory, or is in a location where the stranger is restricted from spawning (such as the boss areas of the Desert Treasure I quest; underground areas; or areas elevated above the ground level).{{CiteTwitter|author=Mod Ash|url=https://twitter.com/JagexAsh/status/1217091130564792327|date=14 Jan 2020|archiveurl=https://reldo.runescape.wiki/i/99341|archivedate=29 June 2021|quote=When you first receive each diamond, the game waits 5-10 mins and then considers spawning him. If it chooses not to on that occasion, it will not retry for that diamond: - You're in a place where he shouldn't appear, e.g. the boss areas of the quest - No diamond. - You killed him}} If the stranger is prevented from spawning due to any of the above conditions, he will not spawn at all for that diamond at any point in the future.
+
+Note that spawn timers will continue ticking down if duplicate diamonds are kept after placing the four of them into the obelisks around the [[Ancient Pyramid]], as reobtained diamonds will also attempt to spawn a stranger, provided he has not been killed at a prior point in time.{{CiteTwitter|author=Mod Ash|url=https://twitter.com/JagexAsh/status/1057248976003612672|date=30 October 2018|archiveurl=https://reldo.runescape.wiki/i/107021|archivedate=23 May 2023|quote=[(...) Can he trigger even after retrieving a 2nd diamond if you lost the 1st?] Yes, unless you actually killed him.}}
+
+As the player can be assaulted by the stranger soon after receiving one of the diamonds, it is recommended to bank the diamonds immediately.
+
+==Dialogue==
+{{Hastranscript|npc}}
+
+==Gallery==
+<gallery mode="packed" heights="180" style="text-align:left">
+Stranger.gif|The stranger attacking a player using the dragon dagger's special attack.
+Stranger and stranger.png|A second stranger spawning whilst the first is still around.
+</gallery>
+
+==Trivia==
+* During a Reddit AMA, the original developer for Desert Treasure I claimed that the stranger was meant to foreshadow future things that he never got around to exploring and that the stranger was actually an assassin sent by [[Sir Tiffy Cashien|Sir Tiffy]] to prevent the release of [[Azzanadra]].{{CiteReddit|author=Mod James|url=https://www.reddit.com/r/2007scape/comments/4hha91/i_used_to_work_on_rs_ask_me_selected_things/d2pos0v/?context=10|title=I used to work on RS, Ask Me Selected Things?|quote=This falls squarely into the "foreshadowing future stuff I never got round to" category XD. He's a Temple Knight assassin dispatched personally by Sir Tiffy to prevent Azzanadras release - what WHAT??? [http://i.imgur.com/2JrU4f6.gif <nowiki>http://i.imgur.com/2JrU4f6.gif</nowiki>]|date=2 May 2016|archiveurl=https://reldo.runescape.wiki/i/96698|archivedate=October 6 2018|notes=|name=}} Whether or not he was serious is unknown, as Sir Tiffy was not added to the game until over two months after Desert Treasure I's release.
+* A comment left by the developer in the game's source files explains the intention of the stranger's addition to be "so players will be randomly attacked by a ninja NPC foreshadowing future quests I was thinking of".{{CiteTwitter|author=Mod Ash|url=https://twitter.com/JagexAsh/status/1221713085100105728|date=27 January 2020|archiveurl=https://reldo.runescape.wiki/i/105619|archivedate=27 February 2023}}
+
+==References==
+{{Reflist}}
+
+{{Desert Treasure I}}
+
+[[Category:Quest monsters]]

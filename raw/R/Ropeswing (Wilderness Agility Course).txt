@@ -1,0 +1,45 @@
+{{External|rs|rsc}}
+{{Infobox Scenery
+|name = Ropeswing
+|image = [[File:Wilderness Agility Course (2).png]]
+|release = [[28 January]] [[2003]]
+|update = Dangerous Agility
+|members = Yes
+|location = [[Wilderness Agility Course]]
+|options = Swing-on
+|examine = Use this to swing over crevices.
+|map = {{Map|x=3005|y=3952|plane=0|r=4|mapID=-1|mtype=square}}
+|id = 23132
+}}
+The '''ropeswing''' is an [[Agility]] obstacle found within the [[Wilderness Agility Course]]. Passing the obstacle grants 20 Agility [[experience]], and failing it causes the player to fall into the [[Wilderness Agility Course Dungeon|dungeon]] below and take damage based on their current health, according to the expression below.
+
+<math>\left\lfloor\text{Hitpoints}\times\frac{3}{20}\right\rfloor + 1</math>
+
+==Agility info==
+{{Agility info
+|name = Ropeswing
+|level = 1
+|xp = 20
+|course = [[Wilderness Agility Course]]
+|type = Obstacle
+}}
+===Success chance===
+The chance to successfully swing over the crevice ranges from around 88.7% at level 52 Agility, up to a 98% success rate at level 99.
+{{CiteTwitter|author=Mod Ash|url=https://twitter.com/JagexAsh/status/1746232440815784164|date=13 January 2024|archiveurl=https://reldo.runescape.wiki/i/27963999|archivedate=12 May 2026|quote=Had a bit more time this afternoon, so...
+Chances are for levels 1 & 99 respectively, even though 1 is not permitted. Interpolate linearly between them. Rope swing: 78% - 98% Stepping stones: 71% - 98% Log balance: 78% - 98%}}
+{{Skilling success chart |label=Ropeswing|label1=Swing-on success rate|xlabel=Agility level|low1=200|high1=250|req1=1|color1=#151111|image1=Agility icon.png}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 18 February 2016
+|update = Dragon Claws & 3rd Birthday
+|poll = Quality of Life - Top 10 Skilling Suggestions
+|change = The click-zone has been made larger on the ropeswing.
+}}
+{{Subject changes footer}}
+
+==References==
+{{Reflist}}
+
+{{Agility course obstacles}}

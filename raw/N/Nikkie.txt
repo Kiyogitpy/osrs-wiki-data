@@ -1,0 +1,55 @@
+{{Infobox NPC
+|name = Nikkie
+|image = [[File:Nikkie.png|120px]]
+|release = [[10 January]] [[2019]]
+|update = The Kebos Lowlands
+|members = Yes
+|race = [[Human]]
+|location = [[Farming Guild]]
+|gender = Female
+|options = Talk-to, Pay (Fruit tree), Trade
+|examine = Perhaps this gardener and her companion might look after your crops for you.
+|map = {{Map|name=Nikkie|x=1242|y=3757|plane=0|r=2|mtype=square}}
+|id = 8533
+|leagueRegion = Kourend
+}}
+[[File:Nikkie chathead.png|left]]
+'''Nikkie''' is a gardener found in the north wing of the [[Farming Guild]], near the [[fruit tree patch]]. She can be paid to look over any fruit tree planted in the patch, with the payment depending on the type of tree.
+
+==Shop==
+Nikkie also sells basic farming tools via the [[Farming Supplies]] shop, which can be accessed by talking to her and asking ''Can you sell me something?'', or by the right-click '''Trade''' option.
+
+{{StoreTableHead|hidebuy=y|hidestock=y|hiderestock=y|hidecaption=y|}}
+{{StoreLine|name=Plant cure|stock=inf|sell=40|buy=N/A}}
+{{StoreLine|name=Compost|stock=inf|sell=20|buy=N/A}}
+{{StoreLine|name=Rake|stock=inf|sell=6|buy=N/A}}
+{{StoreLine|name=Empty plant pot|stock=inf|sell=1|buy=N/A}}
+{{StoreLine|name=Watering can|stock=inf|sell=8|buy=N/A}}
+{{StoreLine|name=Gardening trowel|stock=inf|sell=12|buy=N/A}}
+{{StoreLine|name=Seed dibber|stock=inf|sell=6|buy=N/A}}
+{{StoreTableBottom}}
+
+==Dialogue==
+{{Hastranscript|npc}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 16 April 2025
+|update = Easter Event
+|change = The 3-tile diameter wander range for Nikkie has been reverted.
+}}
+{{Subject changes
+|date = 9 April 2025
+|update = Farming & Autocast QoL Improvements
+|change = The wander range for Nikkie has been reduced to a 3-tile diameter.
+}}
+{{Subject changes
+|date = 25 September 2024
+|update = Varlamore: The Rising Darkness is OUT NOW
+|change = Nikkie now has a standard trade interface for purchasing farming supplies, instead of a dialogue menu, alongside all farmers who protect a player's crops.
+}}
+{{Subject changes footer}}
+
+{{Group of Advanced Gardeners}}
+{{Farming Guild}}

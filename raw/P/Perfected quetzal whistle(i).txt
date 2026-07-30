@@ -1,0 +1,97 @@
+{{Infobox Item
+|name = Perfected quetzal whistle(i)
+|image = [[File:Perfected quetzal whistle(i).png]]
+|release = [[25 February]] [[2026]]
+|update = Cow Boss is Out Today!
+|members = Yes
+|quest = No
+|tradeable = No
+|equipable = No
+|stackable = No
+|noteable = No
+|options = Signal, Rumour, Last-destination, Drop
+|examine = A perfected quetzal whistle with unlimited charges crafted from redwood logs.
+|value = 10
+|weight = 0.004
+|id = 33120
+|leagueRegion = Varlamore&Kourend, Varlamore&Morytania
+}}
+[[File:Perfected quetzal whistle(i) detail.png|130px|left]]
+[[File:Quetzal whistle signal.gif|thumb|220px|A player uses the "Signal" option on the whistle, calling over a quetzal to fly them.]]
+A '''perfected quetzal whistle(i)''' is a teleportation item that takes players to any built [[Quetzal Transport System]] landing site. When the teleport function is clicked, it will open the transport interface. It cannot be used beyond level 20 [[Wilderness]]. As the imbued form of the [[perfected quetzal whistle]], it has unlimited charges.
+
+The whistle can be obtained by [[Soar Leader Pitri#Charging quetzal whistles|giving]] a total of 10,000 charges worth of raw [[hunter meat]]s (noted or unnoted) or [[quetzal feed]] to [[Soar Leader Pitri]] who can be found up the climbable rope at the [[Hunters' Guild]]. Speak to them and select "More Options" then "I have more food for the birds", while in possession of a [[perfected quetzal whistle]]. 
+
+All 10,000 charges do not need to be given at once, and Pitri will inform the player of how many charges worth of items they've given so far with each contribution. Charging '''any''' quetzal whistle contributes towards the total charges needed for the imbued version. Once obtained, subsequent imbued whistles can be purchased from Pitri for {{NoCoins|50000|c}} each.
+
+The "Rumour" option on the whistle will remind players of their active rumour, e.g. {{Mes|Your current rumour target is a grey chinchompa. You'll need to bring back some of its fur. Cervus was the source of the rumour.}}.
+
+Quetzal whistles may be used to teleport to any built landing site in the Quetzal Transport System without needing to unlock [[Renu]] during [[Twilight's Promise]]. There is an option in the game [[Settings#Options|settings]] to configure whether to open a map or directly teleport you to the guild. The tickbox for this can be found under the Gameplay section.
+
+Ironman Warning: If you do not have enough noted food to give Pitri for the full ten thousand, and only give a portion, you will lose that food and potential future charges, until you fully add in the rest of the ten thousand charges.
+
+==Creation==
+{{Recipe
+|facilities = Soar Leader Pitri
+|members = Yes
+|ticks= 0
+|notes=
+Talk to [[Soar Leader Pitri]] with 10,000 [[Soar Leader Pitri#Charging quetzal whistles|whistle charges]] worth of raw hunter meats.
+|mat1 = Perfected quetzal whistle
+|mat1cost = No
+|output1 = Perfected quetzal whistle(i)
+|output1cost = No
+}}
+
+The amount of charges provided are dependent on the type of meat given:
+{{Quetzal Whistle Charges}}
+
+==Destination (Whistle set to Hunter guild in [[Settings]])==
+{{Map|1585,3053|mtype=pin|align=left}}{{clear|left}}
+
+==Destination (Whistle set to open world map in [[Settings]])==
+{| class="wikitable sortable lighttable sticky-header"
+!Location
+! class="unsortable" |Map
+!Default status
+|-
+|[[Aldarin]]||{{Map|ptype=object|name=Aldarin|x:1389,y:2899|mtype=pin|width=250|height=250}}||Built
+|-
+|[[Auburnvale]]||{{Map|ptype=object|name=Auburnvale|x:1410,y:3363|mtype=pin|width=250|height=250}}||Built
+|-
+|[[Civitas illa Fortis]]||{{Map|ptype=object|name=Civitas illa Fortis|x:1696,y:3141|mtype=pin|width=250|height=250}}||Built
+|-
+|[[Hunter Guild]]||{{Map|ptype=object|name=Hunter Guild|x:1584,y:3055|mtype=pin|width=250|height=200}}||Built
+|-
+|[[Quetzacalli Gorge]]||{{Map|ptype=object|name=Quetzacalli Gorge|x:1512,y:3222|mtype=pin|width=250|height=250}}||Built
+|-
+|[[Sunset Coast]]||{{Map|ptype=object|name=Sunset Coast|x:1548,y:2997|mtype=pin|width=250|height=200}}||Built
+|-
+|[[Tal Teklan]]||{{Map|ptype=object|name=Tal Teklan|x:1225,y:3089|mtype=pin|width=250|height=200}}||Built
+|-
+|[[The Teomat]]||{{Map|ptype=object|name=The Teomat|x:1437,y:3169|mtype=pin|width=250|height=200}}||Built
+|-
+|[[Cam Torum]] entrance||{{Map|ptype=object|name=Cam Torum|x:1448,y:3108|mtype=pin|icon=redPin|width=250|height=200}}||Unbuilt
+|-
+|[[Colossal Wyrm Remains]]||{{Map|ptype=object|name=Colossal Wyrm Remains|x:1672,y:2933|icon=redPin|mtype=pin|width=250|height=200}}||Unbuilt
+|-
+|[[Fortis Colosseum]]||{{Map|ptype=object|name=Fortis Colosseum|x:1776,y:3111|mtype=pin|icon=redPin|width=250|height=200}}||Unbuilt
+|-
+|[[Kastori]]||{{Map|ptype=object|name=Kastori|x:1343,y:3020|mtype=pin|icon=redPin|width=250|height=200}}||Unbuilt
+|-
+|[[Outer Fortis]]||{{Map|ptype=object|name=Outer Fortis|x:1703,y:3037|mtype=pin|icon=redPin|width=250|height=200}}||Unbuilt
+|-
+|[[Salvager Overlook]]||{{Map|ptype=object|name=Salvager Overlook|x:1613,y:3302|mtype=pin|icon=redPin|width=250|height=200}}||Unbuilt
+|}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 1 April 2026
+|update = Remaining Getting Around Changes
+|change = Charging any quetzal whistle will now contribute toward the 10,000 teleport charge requirement for the imbued perfected quetzal whistle. 
+}}
+{{Subject changes footer}}
+
+{{Hunter Guild}}
+{{Teleportation items}}

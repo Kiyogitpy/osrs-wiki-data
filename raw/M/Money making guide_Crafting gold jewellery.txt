@@ -1,0 +1,54 @@
+{{Mmgtable
+|Activity = Crafting gold jewellery
+|Image = {{#switch:{{MaxPrice|Gold ring|Gold necklace|Gold amulet (u)|format=item|link=n}}
+|Gold ring = [[File:Gold ring detail.png|250px]]
+|Gold necklace = [[File:Gold necklace detail.png|250px]]
+|Gold amulet (u) = [[File:Gold amulet (u) detail.png|250px]]
+}}
+|Skill = {{#switch:{{MaxPrice|Gold ring|Gold necklace|Gold amulet (u)|format=item|link=n}}
+|Gold ring = {{SCP|Crafting|5}}
+|Gold necklace = {{SCP|Crafting|6}}
+|Gold amulet (u) = {{SCP|Crafting|7}}
+}}
+|Item = {{#switch:{{MaxPrice|Gold ring|Gold necklace|Gold amulet (u)|format=item|link=n}}
+|Gold ring = [[Ring mould]]
+|Gold necklace = [[Necklace mould]]
+|Gold amulet (u) = [[Amulet mould]]
+}}<br/>{{Coins|{{#expr:ceil(1400*{{GEP|Gold bar}}/10000)}}*10000}}+
+|Quest = None
+|Other = None
+|Experience1 = Crafting
+|Experience1num = {{#switch:{{MaxPrice|Gold ring|Gold necklace|Gold amulet (u)|format=item|link=n}}
+|Gold ring = 15
+|Gold necklace = 20
+|Gold amulet (u) = 30
+}}
+|isperkill = y
+|kph = 1400
+|kph name = {{#switch:{{MaxPrice|Gold ring|Gold necklace|Gold amulet (u)|format=item|link=n}}
+|Gold ring = Rings
+|Gold necklace = Necklaces
+|Gold amulet (u) = Unstrung amulets
+}} per hour
+|Input1 = Gold bar
+|Output1 = {{MaxPrice|var=item|Gold ring|Gold necklace|Gold amulet (u)|format=item|link=n}}
+|Location = [[Edgeville]]
+|Category = Skilling
+|SkillCategory = Crafting
+|Members = No
+|Intensity = Low
+|Details =
+This guide assumes {{#var:kph}} pieces crafted each hour. It is recommended to use the [[Edgeville furnace]], as it is the closest one to a bank without requirements.
+
+Each inventory takes approximately 65 seconds to complete, for an hourly rate of around 55–60 trips. Ideally one should only turn sprint on when returning to the bank to save up on stamina, as the outputs are noticeably lighter than the inputs.
+}}
+{| class="wikitable"
+!colspan=2|Item!!{{SCP|Crafting}} Level!!Profit
+|-
+|{{plinkt|Gold ring}}||5||{{Coins|{{GEP|Gold ring}}-{{GEP|Gold bar}}}}
+|-
+|{{plinkt|Gold necklace}}||6||{{Coins|{{GEP|Gold necklace}}-{{GEP|Gold bar}}}}
+|-
+|{{plinkt|Gold amulet (u)}}||8||{{Coins|{{GEP|Gold amulet (u)}}-{{GEP|Gold bar}}}}
+|}
+{{Money making}}

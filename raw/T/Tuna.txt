@@ -1,0 +1,85 @@
+{{External|rs|rsc}}
+{{Otheruses|cooked tuna|the raw version|Raw tuna}}
+{{Infobox Item
+|name = Tuna
+|image = [[File:Tuna.png]]
+|release = [[11 June]] [[2001]]
+|update = New fishing skill and more cooking
+|members = No
+|quest = No
+|tradeable = Yes
+|equipable = No
+|stackable = No
+|noteable = Yes
+|edible = Yes
+|options = Eat, Drop
+|examine = Wow, this is a big fish.
+|value = 40
+|weight = 0.400
+|exchange = Yes
+|id = 361
+}}
+[[File:Tuna detail.png|left|100px]]
+'''Tuna''' is a type of [[fish]] that restores 10 [[Hitpoints]] when eaten. It can be obtained by cooking [[raw tuna]] on a [[fire]] or [[cooking range]], requiring level 30 [[Cooking]] and granting 100 [[experience]] when successful. When cooking there is a chance to fail, resulting in a [[burnt tuna]]. The [[burn rate]] decreases as the player's Cooking level increases, and it will stop burning entirely at Cooking level 63 on both ranges and fires.
+
+Tuna is one of the fish required by [[Caleb]] in the quest [[Family Crest]].
+
+Tuna is used with [[sweetcorn]] to make [[tuna and corn]] which requires Cooking level 67 to make and restores 13 hitpoints when eaten. [[Potato with butter]] can also be added to tuna and corn to create a [[tuna potato]] which requires Cooking level 68 to make, restoring 22 Hitpoints when eaten.
+
+When eaten, the message {{Mes|You eat the tuna.}} is displayed. 
+
+==Creation==
+{{Recipe
+|skill1 = Cooking
+|skill1lvl = 30
+|skill1boostable = Yes
+|skill1exp = 100
+|members = No
+|ticks = 4
+|facilities = Cooking range
+|mat1 = Raw tuna
+|output1 = Tuna
+}}
+
+===Cooking chance===
+{{Skilling success chart|label=Tuna cooking chance
+|label1=Fire or Range|low1=58|high1=372|req1=30|color1=gray|image1=Tuna.png
+|label2=Hosidius +5%|low2=70|high2=384|req2=30|color2=red|image2=Tuna.png
+|label3=Hosidius +10%|low3=83|high3=397|req3=79|color3=blue|image3=Tuna.png
+}}
+
+==Products==
+{{Uses material list|Tuna}}
+
+==Item sources==
+Tuna can also be obtained by trading [[Fremennik armour]] materials to [[Askeladden]] on [[Waterbirth Island]] before completion of [[The Fremennik Trials]].
+{{Drop sources|Tuna}}
+
+===Shop locations===
+{{Store locations list|Tuna}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 29 May 2025
+|update = Yama CAs & More!
+|change = Tunas have been exempted from the [[Grand Exchange#Convenience fee and item sink|Grand Exchange convenience fee]].
+}}
+{{Subject changes
+|date = 20 September 2018
+|update = Deadman Experience Cap Increase and Quality of Life Changes
+|poll =
+|change = The [[value]] was changed from 100 to 40 so that it would appear below more valuable items when on the ground.
+}}
+{{Subject changes footer}}
+
+==Trivia==
+* Until [[24 December]] [[2001]], the examine text of tuna was simply "Wow".<ref>[https://web.archive.org/web/20021022154144/http://www.tip.it/runescape/index.php3?page=rudevchat1.htm  Tip.it IRC chat log from 2002-01-02], Andrew talks about the "Wow" examine text bug.</ref> This was unintentional, arising from the fact that values in the game data were separated by commas at the time, making it impossible to include a comma in an examine text.
+
+==References==
+{{Reflist}}
+
+{{Fish}}
+{{Pies}}
+[[Category:Food]]
+[[Category:Items exempt from Grand Exchange tax]]

@@ -1,0 +1,107 @@
+{{Infobox Item
+|defver = 2
+|version1 = Empty
+|version2 = Charged
+|name1 = Tome of earth (empty)
+|name2 = Tome of earth
+|image1 = [[File:Tome of earth (empty).png]]
+|image2 = [[File:Tome of earth.png]]
+|release = [[25 September]] [[2024]]
+|update = Varlamore: The Rising Darkness is OUT NOW
+|members = Yes
+|quest = No
+|tradeable1 = Yes
+|tradeable2 = No
+|equipable = Yes
+|stackable = No
+|noteable1 = Yes
+|noteable2 = No
+|options1 = Wield, Pages, Drop
+|options2 = Wield, Check, Pages, Drop
+|wornoptions1 = Pages
+|wornoptions2 = Check, Pages
+|examine = An ancient tome containing the secrets of earth magic.
+|value = 20000
+|weight = 1.000
+|exchange1 = Yes
+|exchange2 = No
+|id1 = 30066
+|id2 = 30064
+|leagueRegion = Varlamore
+}}
+{{Synced switch
+|version1 = [[File:Tome of earth (empty) detail.png|left|160px]]
+|version2 = [[File:Tome of earth detail.png|left|160px]]
+}}
+The '''tome of earth''' is a book held in place of a [[shield]] that is a possible reward from [[the Hueycoatl]]. The tome of earth requires level 50 in [[Magic]] to wield.
+
+The tome is only tradeable when empty. When it is empty, its only function is its magic attack and magic defence equipment bonuses.
+
+Empty tomes can be traded in for 250 [[soiled page]]s per tome (value of {{Coins|{{GEP|Soiled page|250}}}}) by speaking to the [[Seer (The Darkfrost)|seer]] at [[the Darkfrost]].
+
+==Combat stats==
+{{Infobox Bonuses
+|version1 = Empty
+|version2 = Charged
+|astab = 0
+|aslash = 0
+|acrush = 0
+|amagic = +8
+|arange = 0
+|dstab = 0
+|dslash = 0
+|dcrush = 0
+|dmagic = +8
+|drange = 0
+|str = 0
+|rstr = 0
+|mdmg = 0
+|prayer = 0
+|slot = shield
+|image1 = [[File:Tome of earth (empty) equipped male.png|130px]]
+|image2 = [[File:Tome of earth equipped male.png|130px]]
+|altimage1 = [[File:Tome of earth (empty) equipped female.png|140px]]
+|altimage2 = [[File:Tome of earth equipped female.png|140px]]
+}}
+==Charging==
+The tome can be charged with [[soiled page]]s. Each page provides 20 charges, and the tome can hold up to 1,000 pages. Players can configure the amount of charges on withdrawal by right-clicking the tome while the tome is in the bank and selecting Configure-Charges.
+
+Charging the tome with [[soiled page]]s costs {{Coins|{{GEP|Soiled page|1000}}}} to fully charge, for an effective cost of {{Coins|{{GEP|Soiled page|0.05}}}} per charge.
+
+Pages can be removed from the tome, but if one or more charges are used from a page, '''the page will be entirely consumed upon removal.'''
+
+==Effects==
+A charged tome of earth provides the following benefits:
+
+* Casting an offensive [[earth spell]] from the [[standard spellbook]] with a charged tome equipped will increase the spell's accuracy and damage by 10% against NPCs (stacking multiplicatively with Magic damage bonuses ), and consumes one charge per cast.
+* Casting any other spell that requires earth runes does not consume a charge. In other words, using a water staff with a Tome of earth that is charged with at least one [[soiled page]] will provide unlimited water and earth runes when casting spells such as [[bones to peaches]] or [[Lvl-5 enchant]] (e.g. for training Magic at the [[Mage Training Arena]]) without the need for recharging the tome, functioning as an alternative to using a [[mud battlestaff]].
+==Item sources==
+{{Drop sources|Tome of earth (empty)}}
+
+==Used in recommended equipment==
+{{Used in recommended equipment|Tome of earth}}
+
+==Gallery==
+<gallery mode="packed" heights="200" style="text-align:left">
+The Hueycoatl rewards concept art.png|Concept art of [[the Hueycoatl]]'s rewards, by [[Mod Jerv]]. 
+</gallery>
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 5 March 2025
+|update = Game Jam: Charges QoL
+|change = The Tome of earth supports a bank item option for changing charges.
+}}
+{{Subject changes
+|date = 9 October 2024
+|update = Wintertodt Updates & Varlamore Drop Rates
+|change = Empty and charged tomes of earth now share a placeholder in the bank interface, like other tomes do.
+}}
+{{Subject changes footer}}
+
+{{Hueycoatl}}
+{{Magic armour}}
+[[Category:Magic armour]]
+[[Category:Collection log items]]
+[[Category:Items with charges]]

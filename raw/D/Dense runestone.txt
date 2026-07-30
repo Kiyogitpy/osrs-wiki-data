@@ -1,0 +1,120 @@
+{{Infobox Scenery
+|version1 = Dense runestone
+|version2 = Depleted runestone
+|name1 = Dense runestone
+|name2 = Depleted runestone
+|image1 = [[File:Dense runestone.png|250x250px]]
+|image2 = [[File:Depleted runestone.png|250x250px]]
+|release1 = [[7 January]] [[2016]]
+|release2 = [[21 January]] [[2016]]
+|update1 = Zeah: Great Kourend
+|update2 = The Dragon Warhammer
+|members = Yes
+|quest = No
+|location = [[Dense essence mine]] east of [[Dark Altar]]
+|options1 = Chip
+|options2 = Check
+|examine1 = The magical pressures of this place have warped the runestone into an incredibly dense material.
+|examine2 = The runestone has been mined to depletion.
+|map = No
+|id1 = 8975,8977,8979
+|id2 = 8976,8978,8980
+}}
+Two pillars of '''dense runestone''' are found in the [[dense essence mine]] east of the [[Dark Altar]] in [[Arceuus]]. These pillars can be mined with a [[pickaxe]] and [[chisel]] to obtain [[dense essence block]]s. These blocks can then be used on the Dark Altar to transform them into [[dark essence block]]s. Players need both level 38 [[Mining]] and level 38 [[Crafting]] in order to mine the dense runestone.
+
+The tier of pickaxe used has no influence on the speed at which dense essence blocks are mined. As such the [[crystal pickaxe]] will not consume any charges when used in this manner.{{CiteTwitter|author=Mod Ash|url=https://twitter.com/JagexAsh/status/1268638743608659971|date=4 June 2020|archiveurl=https://reldo.runescape.wiki/i/108699|archivedate=25 December 2022}} Additionally, because it has the lowest weight of any pickaxe, the [[Black pickaxe]] could be useful for players with low [[Agility]] levels who struggle with run energy.
+
+While only 38 Mining is required to mine the essence, a higher Mining level is slightly helpful, as the essence stone depletes less frequently with a higher Mining level. If the player leaves the mine, the dense runestones will randomise their depletion state upon re-entry. There is a 1/3 chance for both to remain active, otherwise one of the two is inactive.{{CiteTwitter|author=Mod Ash|url=https://twitter.com/JagexAsh/status/1689917927527518209|date=11 AUgust 2023|archiveurl=https://reldo.runescape.wiki/i/109786|archivedate=11 August 2023|quote=1/3 chance of both being active, otherwise a random one of the two is active.}}
+
+In addition, a higher Mining level will slightly speed up the quarrying process, as there is a chance the 3 tick long skilling delay is randomly shortened to a 2 tick delay that scales with Mining level.{{CiteTwitter|author=Mod Ash|url=https://twitter.com/JagexAsh/status/1434659277889851395|date=6 September 2021|archiveurl=https://reldo.runescape.wiki/i/96370|archivedate=25 December 2022|quote=[I assume you mean it lowers the chance of it depleting slightly, so you have to move to the other rock less often?] It does do that, though there's a 3-tick delay during the mining process that's randomly shortened to 2-ticks if you pass a skill roll, and it can help with that skill roll too.}}{{Better source|It is unclear if an inconsistent delay after mining a dark essence block actually exists – the process appears always to take 9 ticks, even before the 7 December 2022 Mining delay removals.}}
+
+After completion of the medium tasks in the [[Kourend & Kebos Diary]], players have a chance to mine two dense essence blocks at once. No additional experience is awarded for the extra block. Neither the perk offered by the [[Mining cape]] nor the benefits provided by pieces of [[Varrock armour]] apply when mining dense runestone however.{{CiteTwitter|author=Mod Ash|url=https://twitter.com/JagexAsh/status/1122828197610041345|date=29 April 2019|archiveurl=https://archive.ph/vDaH0|archivedate=25 December 2022|quote=[Does mining cape work with dense essence?  and would it stack with the Med Kourend Diary for double essence?] The diary can give a double one, but the skillcape does not.}}{{CiteTwitter|author=Mod Ash|url=https://twitter.com/JagexAsh/status/1183655438266634241|date=14 October 2019|archiveurl=https://archive.ph/gJbtW|archivedate=25 December 2022|quote=[Does Varrock Armor 4's double ore effects work on Dense essence blocks?] No.}}
+
+==Locations==
+{{ObjectTableHead}}
+{{ObjectLocLine
+|name = Rocks
+|location = [[Dense essence mine]]
+|members = Yes
+|x:1762,y:3856|x:1762,y:3844
+|mtype = pin
+|mapID = 0
+|leagueRegion = kourend
+}}
+{{ObjectTableBottom}}
+
+==Skilling info==
+{{Skill info
+|name = Dense runestone
+|skill1name = Mining
+|skill2name = Crafting
+|skill1lvl = 38
+|skill2lvl = 38
+|skill1exp = 12
+|skill2exp = 8
+|tool = [[Pickaxe]], [[chisel]]
+|toolname = Required tools
+}}
+
+===Main drops===
+The [[rock golem]] pet is not rolled when mining a block of dense essence.{{CiteTwitter|author=Mod Ash|url=https://twitter.com/JagexAsh/status/761138207593533440|date=4 August 2016|archiveurl=https://reldo.runescape.wiki/i/97794|archivedate=13 April 2020|quote=[Is it possible to get mining pet from Dense runestone mining?] Nope.}}
+{{DropsTableHead}}
+{{DropsLineSkill|name=Dense essence block|quantity=1|rarity=Always|skill=Mining|gemw=no}}
+{{DropsTableBottom}}
+
+===Depletion===
+Each player has a unique instance of dense runestone. This means that players can share a location without affecting each others' depletion rate. The chance for a runestone not to deplete after mining a dense essence block depends on your mining level and scales from around 85% at level 38 to 90% at level 99.{{CiteTwitter|author=Mod Ash|url=https://twitter.com/JagexAsh/status/1057703180816080896|date=12 March 2018|archiveurl=https://reldo.runescape.wiki/i/106193|archivedate=25 May 2020|quote=82% -> 90% from 1 to 99 - I suggest just going for it now.}} 
+{{Skilling success chart|label=Dense runestone persistence chance|showbefore=no|xlabel=Mining level
+|label1=Dense runestone|low1=210|high1=230|req1=38|color1=#6e6666|image1=Dense essence block.png
+}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 10 January 2024
+|update = Children of the Sun
+|poll = Varlamore Activities & Kourend Changes
+|change = As [[Kourend Favour]] has been removed, mining dense runestone no longer requires it.
+}}
+{{Subject changes
+|date = 18 October 2018
+|update = Mobile Changes, Various Bugfixes and new Merch!
+|change = The click box for mining dense runestone has been improved when the camera position is as high as it can be.
+}}
+{{Subject changes
+|date = 16 August 2018
+|update = Duel Arena Changes and iOS Beta News
+|change = Dense runestones now appear darker when depleted.
+}}
+{{Subject changes
+|date = 21 January 2016
+|update = The Dragon Warhammer
+|change = The dense runestones can now deplete and has been graphically changed.
+}}
+{{Subject changes footer}}
+
+===Gallery (historical)===
+<tabber>
+Dense=
+{|style="text-align: center" cellpadding="15"
+|[[File:Dense runestone (historical).png|center|300x150px]]
+|[[File:Dense runestone.png|center|300x150px]]
+|-
+|7 January 2016 –<br/>21 January 2016
+|21 January 2016 –<br/>present
+|}
+|-|
+Depleted=
+{|style="text-align: center" cellpadding="15"
+|[[File:Depleted runestone (historical).png|center|300x150px]]
+|[[File:Depleted runestone.png|center|300x150px]]
+|-
+|21 January 2016–<br/>16 August 2018
+|16 August 2018 –<br/>present
+|}
+</tabber>
+
+==References==
+{{Reflist}}
+
+{{mining}}

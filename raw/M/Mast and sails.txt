@@ -1,0 +1,355 @@
+{{Redirect|Mast|other uses|Mast (disambiguation)}}
+{{Redirect|Sails|other uses|Sails (disambiguation)}}
+
+The '''mast and sails''' are a combined core boat part used in [[shipbuilding]] to make boats for [[Sailing]]. While sailing, they can be trimmed every 30 seconds for a short speed boost and some Sailing experience, depending on the tier of the equipment. 
+
+Higher-tier equipment make the ship accelerate more quickly, along with providing storm resistance; partial resistance allows navigation of [[The Storm Tempor]] without taking passive boat damage, while full resistance additionally negates damage dealt by [[lightning cloud]]s in that area.
+
+They are built at the [[Shipyard]] by interacting with the [[boat schematics]] board. Additionally, players can customize the look of their sails to one of various [[sail patterns]] via the boat schematics board.
+
+==Comparison between boat types==
+
+=== Materials ===
+Rafts, skiffs, and sloops all have slightly different quantities of materials used for their mast and sails, but each tier follows the same basic formula. Across all shipbuilding, each kind of log always corresponds to a particular kind of nail. Regular [[logs]] correspond to [[bronze nails]], up to [[rosewood logs]] with [[dragon nails]].
+{| class="wikitable"
+!colspan=2| Raft
+!
+!colspan=2| Skiff
+!
+!colspan=2| Sloop
+|-
+|{{plinkt|Logs|txt=Tier of logs}} x 5
+!
+|{{plinkt|Logs|txt=Tier of logs}} x 10
+!
+|{{plinkt|Logs|txt=Tier of logs}} x 15
+|-
+|{{plinkt|Bronze nails|txt=Equivalent tier of nails}} x 20
+!
+|{{plinkt|Bronze nails|txt=Equivalent tier of nails}} x 40
+!
+|{{plinkt|Bronze nails|txt=Equivalent tier of nails}} x 60
+|-
+|{{plinkt|Bolt of linen|txt=Bolt of fabric}} x 5{{refn|Linen for wooden and oak, canvas for teak, mahogany, and camphor, and cotton for ironwood and rosewood|name=bolttype|group=a}}
+!
+|{{plinkt|Bolt of linen|txt=Bolt of fabric}} x 5{{NamedRef|bolttype|group=a}}
+!
+|{{plinkt|Bolt of linen|txt=Bolt of fabric}} x 10{{NamedRef|bolttype|group=a}}
+|-
+|}
+{{reflist|group=a}}
+
+=== Stats ===
+Stat wise, the Acceleration bonuses provided by the Mast and sails at a specific tier is the '''same''' for both skiff and sloop, however the speedboost duration of the Mahogany raft Mast and sails is shorter by 1. Speedboost duration is measured in [[Game tick|game ticks]].
+{{Boat Mast_and_sails Stats}}
+
+==Raft masts and sails==
+Each type of boat uses a different quantity of materials. Rafts require 5 logs, 20 nails, and 5 bolts of fabric.
+{|class="wikitable align-left-4" style="text-align:center;"
+!{{SCP|Sailing}} Level
+!{{SCP|Construction}} Level
+!colspan=2|Mast and sails
+!Materials
+!{{SCP|Sailing}} Trimming experience
+!Storm resistance
+!Speed boost duration
+!Acceleration
+!{{SCP|Construction}} Experience
+!Cost
+!Shipwright fee
+|-
+|1
+|1
+|{{plinkt|Wooden mast and linen sails#Raft|txt=Wooden mast and linen sails|pic=Wooden mast and linen sails icon}}
+|{{plink|Logs}} x5<br />{{plink|Bronze nails}} x20<br />{{plink|Bolt of linen}} x5
+|10.5
+|None
+|20
+|0.5
+|20
+|{{Coins|{{GEP|Logs|5}} + {{GEP|Bronze nails|20}} + {{GEP|Bolt of linen|5}}}}
+|{{NA}}
+|-
+|24
+|11
+|{{plinkt|Oak mast and linen sails#Raft|txt=Oak mast and linen sails|pic=Oak mast and linen sails icon}}
+|{{plink|Oak logs}} x5<br />{{plink|Iron nails}} x20<br />{{plink|Bolt of linen}} x5
+|19.5
+|Partial
+|22
+|0.5
+|28
+|{{Coins|{{GEP|Oak logs|5}} + {{GEP|Iron nails|20}} + {{GEP|Bolt of linen|5}}}}
+|{{Coins|920}}
+|-
+|36
+|26
+|{{plinkt|Teak mast and canvas sails#Raft|txt=Teak mast and canvas sails|pic=Teak mast and canvas sails icon}}
+|{{plink|Teak logs}} x5<br />{{plink|Steel nails}} x20<br />{{plink|Bolt of canvas}} x5
+|30
+|Partial
+|24
+|0.5
+|41
+|{{Coins|{{GEP|Teak logs|5}} + {{GEP|Steel nails|20}} + {{GEP|Bolt of canvas|5}}}}
+|{{Coins|5800}}
+|-
+|52
+|45
+|{{plinkt|Mahogany mast and canvas sails#Raft|txt=Mahogany mast and canvas sails|pic=Mahogany mast and canvas sails icon}}
+|{{plink|Mahogany logs}} x5<br />{{plink|Mithril nails}} x20<br />{{plink|Bolt of canvas}} x5
+|48
+|Partial
+|26
+|0.5
+|55
+|{{Coins|{{GEP|Mahogany logs|5}} + {{GEP|Mithril nails|20}} + {{GEP|Bolt of canvas|5}}}}
+|{{Coins|41000}}
+|-
+|68
+|60
+|{{plinkt|Camphor mast and canvas sails#Raft|txt=Camphor mast and canvas sails|pic=Camphor mast and canvas sails icon}}
+|{{plink|Camphor logs}} x5<br />{{plink|Adamantite nails}} x20<br />{{plink|Bolt of canvas}} x5
+|64
+|Full
+|30
+|1.0
+|85
+|{{Coins|{{GEP|Camphor logs|5}} + {{GEP|Adamantite nails|20}} + {{GEP|Bolt of canvas|5}}}}
+|{{NA}}
+|-
+|83
+|77
+|{{plinkt|Ironwood mast and cotton sails#Raft|txt=Ironwood mast and cotton sails|pic=Ironwood mast and cotton sails icon}}
+|{{plink|Ironwood logs}} x5<br />{{plink|Rune nails}} x20<br />{{plink|Bolt of cotton}} x5
+|80
+|Full
+|33
+|1.0
+|152
+|{{Coins|{{GEP|Ironwood logs|5}} + {{GEP|Rune nails|20}} + {{GEP|Bolt of cotton|5}}}}
+|{{NA}}
+|-
+|94
+|85
+|{{plinkt|Rosewood mast and cotton sails#Raft|txt=Rosewood mast and cotton sails|pic=Rosewood mast and cotton sails icon}}
+|{{plink|Rosewood logs}} x5<br />{{plink|Dragon nails}} x20<br />{{plink|Bolt of cotton}} x5
+|125
+|Full
+|36
+|1.0
+|175
+|{{Coins|{{GEP|Rosewood logs|5}} + {{GEP|Dragon nails|20}} + {{GEP|Bolt of cotton|5}}}}
+|{{NA}}
+|}
+
+==Skiff masts and sails==
+Each type of boat uses a different quantity of materials. Skiffs require 10 logs, 40 nails, and 5 bolts of fabric.
+{|class="wikitable align-left-4" style="text-align:center;"
+!{{SCP|Sailing}} Level
+!{{SCP|Construction}} Level
+!colspan=2|Mast and sails
+!Materials
+!{{SCP|Sailing}} Trimming experience
+!Storm resistance
+!Speed boost duration
+!Acceleration
+!{{SCP|Construction}} Experience
+!Cost
+!Shipwright fee
+|-
+|1
+|1
+|{{plinkt|Wooden mast and linen sails#Skiff|txt=Wooden mast and linen sails|pic=Wooden mast and linen sails icon}}
+|{{plink|Logs}} x10<br />{{plink|Bronze nails}} x40<br />{{plink|Bolt of linen}} x5
+|10.5
+|None
+|20
+|0.5
+|24
+|{{Coins|{{GEP|Logs|10}} + {{GEP|Bronze nails|40}} + {{GEP|Bolt of linen|5}}}}
+|{{NA}}
+|-
+|24
+|11
+|{{plinkt|Oak mast and linen sails#Skiff|txt=Oak mast and linen sails|pic=Oak mast and linen sails icon}}
+|{{plink|Oak logs}} x10<br />{{plink|Iron nails}} x40<br />{{plink|Bolt of linen}} x5
+|19.5
+|Partial
+|22
+|0.5
+|36
+|{{Coins|{{GEP|Oak logs|10}} + {{GEP|Iron nails|40}} + {{GEP|Bolt of linen|5}}}}
+|{{Coins|920}}
+|-
+|36
+|26
+|{{plinkt|Teak mast and canvas sails#Skiff|txt=Teak mast and canvas sails|pic=Teak mast and canvas sails icon}}
+|{{plink|Teak logs}} x10<br />{{plink|Steel nails}} x40<br />{{plink|Bolt of canvas}} x5
+|30
+|Partial
+|24
+|0.5
+|49
+|{{Coins|{{GEP|Teak logs|10}} + {{GEP|Steel nails|40}} + {{GEP|Bolt of canvas|5}}}}
+|{{Coins|5800}}
+|-
+|52
+|45
+|{{plinkt|Mahogany mast and canvas sails#Skiff|txt=Mahogany mast and canvas sails|pic=Mahogany mast and canvas sails icon}}
+|{{plink|Mahogany logs}} x10<br />{{plink|Mithril nails}} x40<br />{{plink|Bolt of canvas}} x5
+|48
+|Partial
+|27
+|0.5
+|70
+|{{Coins|{{GEP|Mahogany logs|10}} + {{GEP|Mithril nails|40}} + {{GEP|Bolt of canvas|5}}}}
+|{{Coins|41000}}
+|-
+|68
+|60
+|{{plinkt|Camphor mast and canvas sails#Skiff|txt=Camphor mast and canvas sails|pic=Camphor mast and canvas sails icon}}
+|{{plink|Camphor logs}} x10<br />{{plink|Adamantite nails}} x40<br />{{plink|Bolt of canvas}} x5
+|64
+|Full
+|30
+|1.0
+|110
+|{{Coins|{{GEP|Camphor logs|10}} + {{GEP|Adamantite nails|40}} + {{GEP|Bolt of canvas|5}}}}
+|{{NA}}
+|-
+|83
+|77
+|{{plinkt|Ironwood mast and cotton sails#Skiff|txt=Ironwood mast and cotton sails|pic=Ironwood mast and cotton sails icon}}
+|{{plink|Ironwood logs}} x10<br />{{plink|Rune nails}} x40<br />{{plink|Bolt of cotton}} x5
+|80
+|Full
+|33
+|1.0
+|197
+|{{Coins|{{GEP|Ironwood logs|10}} + {{GEP|Rune nails|40}} + {{GEP|Bolt of cotton|5}}}}
+|{{NA}}
+|-
+|94
+|85
+|{{plinkt|Rosewood mast and cotton sails#Skiff|txt=Rosewood mast and cotton sails|pic=Rosewood mast and cotton sails icon}}
+|{{plink|Rosewood logs}} x10<br />{{plink|Dragon nails}} x40<br />{{plink|Bolt of cotton}} x5
+|125
+|Full
+|36
+|1.0
+|231
+|{{Coins|{{GEP|Rosewood logs|10}} + {{GEP|Dragon nails|40}} + {{GEP|Bolt of cotton|5}}}}
+|{{NA}}
+|}
+
+==Sloop masts and sails==
+Each type of boat uses a different quantity of materials. Sloops require 15 logs, 60 nails, and 10 bolts of fabric.
+{|class="wikitable align-left-4" style="text-align:center;"
+!{{SCP|Sailing}} Level
+!{{SCP|Construction}} Level
+!colspan=2|Mast and sails
+!Materials
+!{{SCP|Sailing}} Trimming experience
+!Storm resistance
+!Speed boost duration
+!Acceleration
+!{{SCP|Construction}} Experience
+!Cost
+!Shipwright fee
+|-
+|50
+|1
+|{{plinkt|Wooden mast and linen sails#Sloop|txt=Wooden mast and linen sails|pic=Wooden mast and linen sails icon}}
+|{{plink|Logs}} x15<br/>{{plink|Bronze nails}} x60<br/>{{plink|Bolt of linen}} x10
+|10.5
+|None
+|20
+|0.5
+|31
+|{{Coins|{{GEP|Logs|15}} + {{GEP|Bronze nails|60}} + {{GEP|Bolt of linen|10}}}}
+|{{NA}}
+|-
+|50
+|11
+|{{plinkt|Oak mast and linen sails#Sloop|txt=Oak mast and linen sails|pic=Oak mast and linen sails icon}}
+|{{plink|Oak logs}} x15<br/>{{plink|Iron nails}} x60<br/>{{plink|Bolt of linen}} x10
+|19.5
+|Partial
+|22
+|0.5
+|46
+|{{Coins|{{GEP|Oak logs|15}} + {{GEP|Iron nails|60}} + {{GEP|Bolt of linen|10}}}}
+|{{Coins|920}}
+|-
+|50
+|26
+|{{plinkt|Teak mast and canvas sails#Sloop|txt=Teak mast and canvas sails|pic=Teak mast and canvas sails icon}}
+|{{plink|Teak logs}} x15<br/>{{plink|Steel nails}} x60<br/>{{plink|Bolt of canvas}} x10
+|30
+|Partial
+|24
+|0.5
+|65
+|{{Coins|{{GEP|Teak logs|15}} + {{GEP|Steel nails|60}} + {{GEP|Bolt of canvas|10}}}}
+|{{Coins|5800}}
+|-
+|52
+|45
+|{{plinkt|Mahogany mast and canvas sails#Sloop|txt=Mahogany mast and canvas sails|pic=Mahogany mast and canvas sails icon}}
+|{{plink|Mahogany logs}} x15<br/>{{plink|Mithril nails}} x60<br/>{{plink|Bolt of canvas}} x10
+|48
+|Partial
+|27
+|0.5
+|90
+|{{Coins|{{GEP|Mahogany logs|15}} + {{GEP|Mithril nails|60}} + {{GEP|Bolt of canvas|10}}}}
+|{{Coins|41000}}
+|-
+|68
+|60
+|{{plinkt|Camphor mast and canvas sails#Sloop|txt=Camphor mast and canvas sails|pic=Camphor mast and canvas sails icon}}
+|{{plink|Camphor logs}} x15<br/>{{plink|Adamantite nails}} x60<br/>{{plink|Bolt of canvas}} x10
+|64
+|Full
+|30
+|1.0
+|139
+|{{Coins|{{GEP|Camphor logs|15}} + {{GEP|Adamantite nails|60}} + {{GEP|Bolt of canvas|10}}}}
+|{{NA}}
+|-
+|83
+|77
+|{{plinkt|Ironwood mast and cotton sails#Sloop|txt=Ironwood mast and cotton sails|pic=Ironwood mast and cotton sails icon}}
+|{{plink|Ironwood logs}} x15<br/>{{plink|Rune nails}} x60<br/>{{plink|Bolt of cotton}} x10
+|80
+|Full
+|33
+|1.0
+|250
+|{{Coins|{{GEP|Ironwood logs|15}} + {{GEP|Rune nails|60}} + {{GEP|Bolt of cotton|10}}}}
+|{{NA}}
+|-
+|94
+|85
+|{{plinkt|Rosewood mast and cotton sails#Sloop|txt=Rosewood mast and cotton sails|pic=Rosewood mast and cotton sails icon}}
+|{{plink|Rosewood logs}} x15<br/>{{plink|Dragon nails}} x60<br/>{{plink|Bolt of cotton}} x10
+|125
+|Full
+|36
+|1.0
+|291
+|{{Coins|{{GEP|Rosewood logs|15}} + {{GEP|Dragon nails|60}} + {{GEP|Bolt of cotton|10}}}}
+|{{NA}}
+|}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 7 January 2026
+|update = QoL Tweaks & Fixes
+|change = Trimming sails now require the Sailing level equal to that needed to build those mast and sails.
+}}
+{{Subject changes footer}}
+
+{{Shipbuilding}}

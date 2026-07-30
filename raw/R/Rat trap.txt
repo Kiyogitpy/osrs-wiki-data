@@ -1,0 +1,77 @@
+{{External|rs}}
+{{Infobox Scenery
+|version1 = Empty
+|version2 = Cheese-loaded
+|name = Rat trap
+|image1 = [[File:Rat trap.png|284px]]
+|image2 = [[File:Rat trap (Cheese).png|284px]]
+|release = [[28 November]] [[2005]]
+|update = Rat Catchers and Rat Pits!
+|members = Yes
+|quest = No
+|location = [[Rat Pits]]
+|options = Take
+|examine1 = A device for imposing human nature's arrogant will.
+|examine2 = A device for imposing human-nature's arrogant will.
+|map = No
+|dropversion = Empty,Cheese-loaded
+|id1 = 10290
+|id2 = 10291,10292
+|leagueRegion = Fremennik,Asgarnia,Kandarin
+}}
+'''Rat traps''' are found in [[Rat Pits]]. If the trap is loaded with [[cheese]], players are able to take it off the trap whilst being dealt 3 damage. If the trap has no cheese on it, the player will still take the damage. Additionally if the trap is empty a player may add cheese to the trap to turn it into a loaded trap.
+
+Some rat traps will have the cheese respawn after a certain amount of time.
+
+==Locations==
+{{ObjectTableHead}}
+{{ObjectLocLine
+|name = Rat trap
+|location = [[Keldagrim]] [[Rat Pits]]
+|members = Yes
+|mapID = 10088
+|plane = 0
+|x:1932,y:4687|x:1943,y:4705|x:1945,y:4689|x:1948,y:4715|x:1939,y:4687
+|mtype = pin
+|version = 10290, 10291
+|leagueRegion = Fremennik
+}}
+{{ObjectLocLine
+|name = Rat trap
+|location = [[Port Sarim]] [[Rat Pits]]
+|members = Yes
+|mapID = -1
+|plane = 0
+|x:2975,y:9632|x:2990,y:9650|x:2963,y:9645|x:2987,y:9657
+|mtype = pin
+|version = 10290, 10291
+|leagueRegion = Asgarnia
+}}
+{{ObjectLocLine
+|name = Rat trap
+|location = [[East Ardougne]]
+|members = Yes
+|mapID = 0
+|plane = 0
+|x:2561,y:3318
+|mtype = pin
+|version = 10290
+|leagueRegion = Kandarin
+}}
+{{ObjectTableBottom}}
+
+==Drops==
+{{DropsTableHead|dropversion=Cheese-loaded}}
+{{DropsLineReward|name=Cheese|quantity=1|rarity=Always|raritynotes=<ref name="refname" group="d">Only if the trap is loaded.</ref>}}
+{{DropsTableBottom}}
+
+==Money making==
+{{Mmgsection|Taking cheese from rat traps}}
+
+==Transcript==
+{{Hastranscript|scenery}}
+
+==Trivia==
+* By adding cheese to an empty trap, it is possible to transfer cheese from a normal account to an ironman.
+
+{{Rat Pits}}

@@ -1,0 +1,81 @@
+{{Redirect|Tips|tips for new players|New player guide|a list of game facts shown on login|Did you know?}}
+
+{{Infobox Construction
+|name = Tip jar
+|image = [[File:Tip jar built.png|190px]]
+|icon = [[File:Tip jar icon.png]]
+|furniturename = Tip jar
+|release = [[25 August]] [[2016]]
+|update = The Construction Expansion
+|level = 40
+|experience = 651
+|room = [[Garden]], [[Formal Garden]]
+|hotspot = [[Tip jar space]]
+|flatpack = No
+|examine = Show appreciation to your host.
+|id = 29146
+|itemid = 20634
+}}
+
+The '''tip jar''' can be built in the [[tip jar space]] of the [[garden]] and [[formal garden]] in a [[player-owned house]]. It requires 40 [[Construction]] to build and gives 651 [[experience]] when built. The player must have a [[hammer]] and a [[saw]] in their inventory to build it.
+
+Guests in a player's house may use the tip jar to gift [[coins]] and [[platinum token]]s to the house owner.
+
+==Behaviour==
+
+When a player tips the host, the host receives a message in the chatbox, stating {{mes|[Player name] has left you a tip: Coins x [number of coins]}} if coins are tipped, and {{mes|[Player name] has left you a tip: Platinum token x [number of tokens]}} if platinum tokens are tipped. Players can mute this notification by right-clicking "Setup" on the tip jar.
+
+Any money stored in the tip jar is permanently stored until the player withdraws the money, even if they have logged out. Players can enable automatic deposit of the tip jar's contents to the bank upon logging out by right-clicking "Setup" on the tip jar.
+
+Using the tip jar as a host will display its contents, displaying the coin and "platinum"<!-- The interface displays: "[number of tokens] platinum" --> balances separately. Next, options are presented to withdraw the entire balance in the jar to the player's inventory or the player's bank. When withdrawing to the player's inventory and the player's available inventory spaces are limited, coins will be withdrawn first. If the tip jar is empty, instead no options are given.
+
+Using the tip jar as a guest will display an interface to select an amount to tip, which will take from available money in the guest player's inventory. Using coins or platinum tokens on your own tip jar will display {{mes|You can't use the tip jar to give yourself gifts.}} in the chatbox.
+
+The tip jar cannot be removed in [[building mode]] if it contains money. The room containing the tip jar similarly cannot be removed.
+
+===Duplicate tip jars===
+
+Players may construct multiple tip jars in their house. Every jar shares the same balance, and adding or removing coins from one will accordingly affect all other jars.
+
+Duplicate tip jars share the restriction of being unable to be removed if they contain money. Players are not restricted from building additional jars while the existing jars contain money.
+
+Players '''are''' permitted to remove a room containing a duplicate tip jar while their jars contain money, provided that there are at least two jars in the house. This will remove the jar in that room, bypassing the restriction of removing the jar itself. The last jar cannot be removed this way.
+
+==Notes==
+
+The [[formal garden]]'s tip jar is placed in a slightly different location from the [[garden]]'s tip jar and may partially block an entrance to another room.
+
+[[Ironmen]] cannot give or receive tips, even in their own tip jar. [[Group Ironmen]] can give tips to other members of their group just as normal accounts.
+
+==Creation==
+{{Recipe
+|skill1 = Construction
+|skill1lvl = 40
+|skill1boostable = Yes
+|skill1exp = 651
+|members = Yes
+|ticks = 5
+|tools = Saw, Hammer
+|mat1 = Mahogany plank
+|mat1quantity = 2
+|mat2 = Molten glass
+|mat3 = Gold leaf
+|mat4 = Platinum token
+|mat4quantity = 5
+|mat4cost = 1000
+|output1 = Tip jar
+|output1pic = Tip jar icon
+|output1cost = 0
+}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 23 September 2020
+|update = More Poll 72 Updates
+|change = Player Owned House tip jars can no longer cause donated cash to spill out onto the ground.
+}}
+{{Subject changes footer}}
+
+{{Garden}}
+{{Formal garden}}

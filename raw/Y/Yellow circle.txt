@@ -1,0 +1,48 @@
+{{External|rs}}
+{{Cache}}
+{{Infobox Item
+|name = Yellow circle
+|image = [[File:Yellow circle.png]]
+|release = [[15 August]] [[2006]]
+|update = The Eyes of Glouphrie
+|members = Yes
+|quest = [[The Eyes of Glouphrie]], [[The Path of Glouphrie]]
+|tradeable = No
+|equipable = No
+|stackable = Yes
+|noteable = No
+|options = Drop
+|examine = A yellow circular crystalline disc.
+|value = 1
+|weight = 0.000
+|id = 9605
+}}
+[[File:Yellow circle detail.png|100px|left]]
+The '''yellow circle''' is an unobtainable item, intended to be obtained from [[Oaknock's Exchanger]] used in [[The Eyes of Glouphrie]]. It has a value of 3 in the elven machine as calculated by multiplying the value of the shape's colour and the number of sides the shapes have.
+
+The yellow circle is unobtainable; it cannot be received from [[Brimstail]]. The exchanger will never give the player a yellow circle, due to the mathematical formula that it uses. If the puzzle requires a value of 3, [[a red triangle]] must be used instead.
+
+==Oaknock's Exchanger==
+The exchanger uses a precise formula when selecting which tokens to give in exchange. Depending on the pieces put in, the machine must give a certain value in exchange. It will first select a random token greater than <math>\lfloor \frac{n-1}{2} \rfloor + 2</math>, and less than the total value. This is subtracted from the required value, and the process is repeated with additional tokens being offered until the value offered in exchange matches.
+
+If the '''final''' required value is 4 or less, the machine is fixed to always give the same result. If it needs a value of 4, it will always provide [[a green circle]] as opposed to [[a red square]]; if it needs a value of 3, it will always give the red triangle instead of the yellow circle.
+
+The machine still has a possibility to give out these shapes as the second or third, rather than the final piece. The formula means that to give out a red square (and still have enough remaining to give a final piece), the required value must be 5 or 6. In order to receive the yellow circle, the required value must be 3 or 4 - but this is too low, as the machine is fixed at these values to always give the same result.
+
+Because of this, the yellow circle can never be obtained.
+
+{{Crystals combination}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 13 September 2023
+|update = The Path of Glouphrie
+|poll =
+|change = The item's name was changed from "A yellow circle" to "Yellow circle".
+}}
+{{Subject changes footer}}
+
+{{The Eyes of Glouphrie}}
+{{The Path of Glouphrie}}
+{{Unobtainable items}}

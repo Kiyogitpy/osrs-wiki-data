@@ -1,0 +1,39 @@
+{{Infobox Item
+|name = Enchanted quill
+|image = [[File:Enchanted quill.png]]
+|release = [[20 April]] [[2017]]
+|update = Client of Kourend
+|members = Yes
+|quest = [[Client of Kourend]]
+|tradeable = No
+|equipable = No
+|stackable = No
+|noteable = No
+|options = Destroy
+|destroy = You can get another by speaking with Veos.
+|examine = This quill can send messages from the Enchanted scroll Veos gave me, to his client.
+|value = 1
+|weight = 0.001
+|id = 21260
+}}
+[[File:Enchanted quill detail.png|left|100px]]
+The '''enchanted quill''' is a [[quest items|quest item]] used only in [[Client of Kourend]]. It is made by using a [[feather]] on an [[enchanted scroll]]. 
+
+It is to write on the [[enchanted scroll]] so the client can see what the player is writing without any visible writing.
+
+Duplicates can be obtained by banking the first one to obtain another. After giving Veos the scroll and quill, all copies in the inventory and bank are deleted. This item cannot leave a placeholder. If a player tries to make another quill while already having one in their inventory, a message will appear saying that "there's no need to make another". If a player tries to use the quill on an enchanted scroll, then a message appears saying that "you can't create another quill... by using the quill on the scroll."
+
+==Creation==
+{{Recipe
+|notes = {{SCP|Quest}} Partial completion of [[Client of Kourend]]
+|members = Yes
+|ticks = 1
+|tools = Enchanted scroll
+|mat1 = Feather
+|output1 = Enchanted quill
+|output1cost = No
+}}
+
+{{Client of Kourend}}
+{{Feather}}
+[[Category:Feathers]]

@@ -1,0 +1,171 @@
+'''Sailing hazards''' are dangerous effects that can be encountered in the ocean while [[Sailing]]. When completing a [[sea charting]] task, if there are hazards in the area the task will give a warning about them.
+
+If the player enters a hazardous area without adequate protection, any crewmembers operating ship facilities will "panic", cancelling their current orders and will not respond to the player's commands until the ship is out of the hazard zone. Additionally, the player's ship is significantly slowed.
+
+Some hazards can be prevented or mitigated through having better equipment on the player's ship.
+
+As with some content in [[sealed crates]], some sailing hazards '''can kill players''', and [[Ironman Mode#Hardcore Ironman|Hardcore Ironmen]] will lose their status if they die in such a manner.
+
+{|class="wikitable align-center-1 align-center-3 align-center-5"
+! Hazard !! Locations 
+!Equipment
+!Effects if not protected against
+!Skill Requirements!! Appearance
+|- 
+| [[Stormy seas|'''Stormy seas''']]
+|
+*[[Ardent Ocean]]
+**[[The Storm Tempor]]
+**[[Kharazi Strait]]
+|[[Mast and sails]] (Oak and linen or better)
+|Ship will be dealt 10 damage every few seconds.
+{{Mes|The sails are not strong enough to withstand the lightning in these stormy seas!|colour=Red}}
+|{{SCP|Sailing|24}}, {{SCP|Construction|11}}
+|[[File:Stormy seas.png|x150px]]
+|-
+|'''[[Jagged reefs]]'''
+|
+* Around [[Crandor]]
+* [[Aehecatl]]
+|None
+|Ship will be slowed and damaged by 5 (Crandor) or 20 (Aehecatl) every few ticks.
+{{Mes|The jagged reefs here shred the underside of the boat! No hull nor keel can withstand them!|colour=Red}}
+|{{NA}}
+|[[File:Jagged reefs.png|x150px]]
+|- 
+| '''[[Fetid waters]]'''
+|
+*[[Shrouded Ocean]]
+**[[Breakbone Strait]]
+**[[Backwater]]
+**[[Zul-Egil]]
+**[[Mythic Sea]]
+**[[Sea of Souls]]
+|[[Innoculation station]]
+|Ship will be slowed. Player will take 5 damage every few ticks and become rapidly [[disease]]d.
+{{Mes|Without an inoculation station, the acrid environment will soon start to infect you!|colour=Red}}
+
+{{Mes|Without an inoculation station, the acrid environment infects you with disease!|colour=Red}}
+|{{SCP|Sailing|40}}, {{SCP|Construction|37}}
+|[[File:Fetid waters.png|x150px]]
+|- 
+| '''[[Crystal-flecked waters]]'''
+|
+*[[Western Ocean]]
+**[[Tirannwn Bight]]
+**[[Porth Gwenith]]
+**[[Porth Neigwl]]
+**[[Piscatoris Sea]]
+|[[Keel]] (Adamant and better)
+|Ship will be slowed and dealt 20 damage every few seconds.
+{{Mes|The keel is not strong enough to withstand the sharp crystals floating in the water!|colour=Red}}
+|{{SCP|Sailing|66}}, {{SCP|Construction|62}}
+||[[File:Crystal-flecked waters.png|x150px]]
+|- 
+| '''[[Tangled kelp]]'''
+|
+*[[Shrouded Ocean]]
+**[[Rainbow Reef]]
+**[[Southern Expanse]]
+|[[Helm]] (Adamant and better)
+|Ship will be slowed and take 4 damage every few ticks.
+{{Mes|The helm is not strong enough to move through the tangled kelp in these waters!|colour=Red}}
+|{{SCP|Sailing|72}}, {{SCP|Construction|59}}
+|[[File:Tangled kelp.png|x150px]]
+|- 
+| '''[[Icy seas]]'''
+|
+*[[Northern Ocean]]
+**[[Weiss Melt]]
+**[[Idestia Strait]]
+**[[Everwinter Sea]]
+**[[Lunar Sea]]
+**[[Stoneheart Sea]]
+**[[Weissmere]]
+**[[Winter's Edge]]
+**[[Shiverwake Expanse]]
+**[[Kannski Tides]]
+**[[V's Belt]]
+|[[Eternal brazier]]
+|Crew will be frozen, cancelling actions. Player will be frozen soon afterwards and both they and ship will take increasing damage over time if area is not left.
+{{Mes|Without a brazier's warmth, the icy seas will soon freeze you to your core!|colour=Red}}
+
+{{Mes|Without a brazier's warmth, the icy seas freeze you to your core, locking you in place!|colour=Red}}
+|{{SCP|Sailing|78}}, {{SCP|Construction|72}}
+|[[File:Icy Seas.png|x150px]]
+|-
+|'''[[Eternal cold]]'''
+|
+*[[Forgotten Ocean]]
+** Parts of [[Dagger's Edge]]
+** [[Lovkengj's Shroud]]
+** [[The Endless Sea]]
+** [[Frostgrave Depths]]
+** [[Sulphur Cove]]
+|Not currently bypassable; ability to traverse will be added in a later game update.
+|Ship will be slowed and take 50 damage every few seconds. Crew will be frozen, cancelling actions. Player will be frozen soon afterwards and take increasing damage over time if area is not left; damage is significantly higher than Icy Seas.
+{{Mes|You feel the warmth sap from your body. No boat can withstand these waters!|colour=Red}}
+
+{{Mes|The endless winter freezes you in place. No boat can withstand these waters!|colour=Red}}
+|{{NA}}
+|[[File:Eternal Cold.png|x150px]]
+|-
+|'''[[Sunbaked seas]]'''
+|
+* [[Eastern Ocean]]
+** [[Sanctuary's End]]
+** [[Uzer Channel]]
+** [[Scabaras' Shallows]]
+** [[The Iron Sea]]
+*[[Sunset Ocean]]
+**[[Horizon's End]]
+|Not currently bypassable; ability to traverse will be added in a later game update.
+|Ship will be slowed. After a brief warning, Player will take between 1 and 13 points of damage every few seconds. Despite what the warning says, [[Waterskin|waterskins]] or other related items will NOT prevent damage taken.
+{{Mes|The heat of the sunbaked seas builds around you. You will soon start to die of thirst!|colour=Red}}
+
+{{Mes|You feel yourself dying of thirst due to the heat of the sunbaked seas!|colour=Red}}
+|{{NA}}
+|[[File:Sunbaked seas.png|x150px]]
+|-
+|'''[[Profane waters]]'''
+|
+* [[Cursed Archipelago]]
+** [[Tainted Tides]]
+** [[Shrieking Waters]]
+** [[Forbidden Depths]]
+|Not currently bypassable; ability to traverse will be added in a later game update.
+|Player and ship will take 5 damage, player will additionally lose 5 prayer points every 12 ticks.
+{{Mes|No boat can withstand these profane waters!|colour=Red}}
+|{{NA}}
+|[[File:Profane waters.png|x150px]]
+|-
+|'''[[Scalding seas]]'''
+|
+*[[Untamed Ocean]]
+|Not currently bypassable; ability to traverse will be added in a later game update.
+|Ship will be slowed. Player and ship will '''rapidly''' take damage every tick (Player takes 4, ship takes 10), and the player will also be afflicted with a [[burn]] stack every tick.
+{{Mes|The scalding seas sear your flesh. No boat can withstand these waters!|colour=Red}}
+|{{NA}}
+|[[File:Scalding seas.png|x150px]]
+|-
+|'''Cursed seas'''
+|
+*Parts of the Eastern Ocean
+**Parts of [[Bleakwater Bay]]
+**[[Haunted Coast]]
+**[[Dragon's Maw]]
+**[[Gravewater Bay]]
+**[[Hallowed Sea]]
+**[[Slepe Sound]]
+**[[Eastern Ridge]]
+**[[Murkshore Sea]]
+**[[Mos Le'Water]]
+**[[Strait of Discord]]
+|Not currently bypassable; ability to traverse will be added in a later game update.
+|Effects not currently known.
+|{{NA}}
+|[[File:Cursed sea.png|x150px]]
+|}
+
+{{Sailing}}
+{{Area effects}}

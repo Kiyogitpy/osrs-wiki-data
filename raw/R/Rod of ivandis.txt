@@ -1,0 +1,154 @@
+{{External|rs}}
+{{Infobox Item
+|defver = 10
+|version1 = (1)
+|version2 = (2)
+|version3 = (3)
+|version4 = (4)
+|version5 = (5)
+|version6 = (6)
+|version7 = (7)
+|version8 = (8)
+|version9 = (9)
+|version10 = (10)
+|name1 = Rod of ivandis (1)
+|name2 = Rod of ivandis (2)
+|name3 = Rod of ivandis (3)
+|name4 = Rod of ivandis (4)
+|name5 = Rod of ivandis (5)
+|name6 = Rod of ivandis (6)
+|name7 = Rod of ivandis (7)
+|name8 = Rod of ivandis (8)
+|name9 = Rod of ivandis (9)
+|name10 = Rod of ivandis (10)
+|image = [[File:Rod of ivandis.png]]
+|release = [[22 March]] [[2006]]
+|update = In Aid of the Myreque
+|members = Yes
+|quest = [[In Aid of the Myreque]]
+|tradeable = No
+|equipable = Yes
+|stackable = No
+|noteable = No
+|options = Wield, Drop
+|examine1 = A partially charged rod.
+|examine2 = 2! 2 charges left! Ha Ha Ha.
+|examine3 = A partially charged rod.
+|examine4 = A partially charged rod.
+|examine5 = A partially charged rod.
+|examine6 = A partially charged rod.
+|examine7 = A partially charged rod.
+|examine8 = A partially charged rod.
+|examine9 = A partially charged rod.
+|examine10 = A fully charged rod.
+|value = 1000
+|weight = 0.001
+|id1 = 7648
+|id2 = 7647
+|id3 = 7646
+|id4 = 7645
+|id5 = 7644
+|id6 = 7643
+|id7 = 7642
+|id8 = 7641
+|id9 = 7640
+|id10 = 7639
+}}
+[[File:Rod of ivandis detail.png|left|130px]]
+The '''rod of Ivandis''' is a [[Weapons/Categories#Staff|staff]] created during the [[In Aid of the Myreque]] [[quest]]. As a silver weapon, it increases damage against [[vampyre (attribute)|vampyres]] by 10%. It is also one of the weapons that is capable of killing tier 2 vampyres. Being in the [[Weapons/Categories#Staff|staff]] weapon category, it can [[autocast]] spells. It can only autocast from the [[Standard spellbook|Standard Spellbook]]. Its [[Special attacks|special attack]] can be used to fully defeat [[Vampyre Juveniles]] and [[Vampyre Juvinates]], at the cost of one of its 10 charges. After all charges are used, it turns into [[rod dust]]. 
+
+The rod is created by casting [[Lvl-1 Enchant]] on a [[silvthrill rod]] and then dipping the enchanted rod into the well at [[Paterdomus]] using a [[rope]]. A silvthrill rod can be created by using a [[sapphire]], [[mithril bar]], and [[silver bar]] on a [[furnace]] with a [[rod mould]] in the [[inventory]]. 
+
+The rod of Ivandis features in [[A Taste of Hope]], in which it is used along with a [[chain]] and an [[enchanted emerald sickle (b)]] to make the [[Ivandis flail]]. The Ivandis flail and its upgraded versions, the [[blisterwood flail]] and the [[hallowed flail]], are the only weapons capable of damaging [[Vyrewatch]]. The weapon is a reconstruction of the one used by [[Ivandis Seergaze]], one of the [[Seven Priestly Warriors]].
+
+==Combat stats==
+{{Infobox Bonuses
+|version1 = (1)
+|version2 = (2)
+|version3 = (3)
+|version4 = (4)
+|version5 = (5)
+|version6 = (6)
+|version7 = (7)
+|version8 = (8)
+|version9 = (9)
+|version10 = (10)
+|astab = 0
+|aslash = -1
+|acrush = 7
+|amagic = 4
+|arange = 0
+|dstab = 2
+|dslash = 3
+|dcrush = 1
+|dmagic = 4
+|drange = 0
+|str = 3
+|rstr = 0
+|mdmg = 0
+|prayer = 0
+|slot = weapon
+|speed = 5
+|attackrange = staff
+|combatstyle = Staff
+|image = [[File:Rod of ivandis equipped male.png|150px]]
+|altimage = [[File:Rod of ivandis equipped female.png|150px]]
+}}
+{{CombatStyles|Staff|speed=5|attackrange=staff}}
+{{Autocasting|standard=yes|arceuus=no|ancient=no}}
+
+==Special attack==
+[[File:Retainer (rod).gif|frame|A player performs the rod of Ivandis' special attack, ''Retainer''.]]
+The rod of Ivandis has a special attack, ''Retainer'', which traps a [[Vampyre Juvenile]] or [[Vampyre Juvinate]] that has less than 50% hitpoints remaining, preventing it from retaliating for 30 seconds. This consumes 10% of the player's special attack energy.
+
+Each special attack consumes one charge from the rod. After all charges have been used, the player will be left with [[rod dust]] in their weapon slot.
+
+Even if the attack fails to activate, stating either {{mes|This spell can only be used on vampyre juveniles or vampyre juvinates.}} or {{mes|This spell only works against vampyres with less than half of their health remaining.}}, it will still incur the normal attack delay, so take care not to accidentally use it in those circumstances.
+
+==Treasure Trails==
+{{FaloItem|rod of Ivandis|Vampyres are agile opponents, damaged best with a weapon of many components.}} Alternatively, an [[Ivandis flail]] or [[blisterwood flail]] can be used.
+
+==Creation==
+{{Recipe
+|members = Yes
+|ticks = 1
+|tools = Rope
+|facilities = Well (Paterdomus)
+|mat1 = Silvthrill rod (e)
+|mat1cost = No
+|output1 = Rod of ivandis
+|output1cost = No
+}}
+
+==Products==
+{{Uses material list|Rod of ivandis}}
+
+==Shop locations==
+{{Store locations list|Rod of ivandis (10)}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 24 May 2018
+|update = A Taste of Hope
+|change = The item was renamed from "Rod of ivandis(n)" to "Rod of ivandis (n)".
+}}
+{{Subject changes
+|date = 3 September 2015
+|update = Barrows Features & Saradomin's Light
+|change = Added a game message stating why the rod of Ivandis special attack may not have activated.
+}}
+{{Subject changes footer}}
+
+==Trivia==
+*Once the rod of Ivandis has 2 charges remaining, the examine text changes to become {{mes|2! 2 charges left! Ha Ha Ha.}} This is a reference to {{WP|Count von Count}} of Sesame Street.
+
+{{Silver}}
+{{A Taste of Hope}}
+{{Magic weapons}}
+{{Attribute_affinities}}
+{{Mithril equipment}}
+{{In Aid of the Myreque}}
+
+[[Category:Weapons with Special attacks]]
+[[Category:Items with charges]]

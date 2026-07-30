@@ -1,0 +1,80 @@
+{{External|rs}}
+{{Infobox Prayer
+|name = Retribution
+|image = [[File:Retribution.png]]
+|release = [[6 September]] [[2005]]
+|update = New shortcuts and prayers
+|members = Yes
+|level = 46
+|drain = 5
+|effect = Inflicts damage to nearby targets if you die. (Drain: 1pt per 12s)
+|sound = [[File:Retribution.ogg]]
+|anim = [[File:Retribution.gif]]
+}}
+[[File:Retribution overhead.png|left]]
+'''Retribution''' is an overhead [[Prayer]] unlocked at level 46 Prayer. In some cases of [[death]], Retribution can inflict damage up to 25% of the user's Prayer level, rounded down, to nearby enemies. Retribution can still hit 0s, despite the [[Update:Project Rebalance: Combat Changes|change to successful hits]].
+
+If a player [[die]]s from another player that dealt the final blow with either the spell [[Vengeance]] or from a [[Ring of recoil]], Retribution ''will not activate''. This probably occurs with other forms of damage reflection (and probably in PVM as well), but beyond the special attack of Chaos Fanatic this has not been confirmed exhaustively. 
+
+If a player dies by Retribution damage while also having Retribution active, it will not trigger, eliminating the possibility of a chain reaction.
+
+Retribution does not activate upon death from a failed pickpocket.
+
+NPCs killed via Retribution will not award kill credit for [[Achievement Diary]] tasks requiring you to kill them. However, dealing most of the damage with Retribution and then dealing the last damage yourself will still award kill credit.
+==Damage==
+The maximum amount of damage dealt is based on a player's base prayer level. The formula is  <math display="inline">\lfloor PrayerLevel \times \frac{1}{4} \rfloor</math>.
+{| class="wikitable" style="text-align:center"
+!{{SCP|Prayer}} Level
+!Max Hit
+!{{SCP|Prayer}} Level
+!Max Hit
+|-
+|'''46&ndash;48'''
+|11
+|'''72&ndash;75'''
+|18
+|-
+|'''49&ndash;51'''||12||'''76&ndash;79'''||19
+|-
+|'''52&ndash;55'''||13||'''80&ndash;83'''||20
+|-
+|'''56&ndash;59'''||14||'''84&ndash;87'''||21
+|-
+|'''60&ndash;63'''||15||'''88&ndash;91'''||22
+|-
+|'''64&ndash;67'''||16||'''92&ndash;95'''||23
+|-
+|'''68&ndash;71'''|| 17||'''96&ndash;99'''||24
+|}
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 26 March 2025
+|update = Poll 83 QoL Changes
+|change = The prayer's tooltip now includes the base drain rate of the prayer.
+}}
+{{Subject changes
+|date = 18 April 2023
+|update = Makeover Improvements
+|change = The prayer's overhead icon was reverted.
+}}
+{{Subject changes
+|date = 12 April 2023
+|update = Desert Treasure II Rewards Beta
+|poll = 
+|change = The prayer's overhead icon was unintentionally updated.
+}}
+{{Subject changes footer}}
+
+===Gallery (historical)===
+{|style="text-align: center" cellpadding="10"
+|[[File:Retribution overhead v1.png|center]]
+|[[File:Retribution overhead v2.png|center]]
+|[[File:Retribution overhead.png|center]]
+|-
+|6 September 2005–<br/>12 April 2023
+|12 April 2023–<br/>18 April 2023
+|18 April 2023 ⁠–<br/>present
+|}
+
+{{Prayers}}

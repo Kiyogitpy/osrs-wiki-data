@@ -1,0 +1,793 @@
+{{External|rs}}
+{{Infobox Activity
+|name = Dorgesh-Kaan market trading
+|image = [[File:Dorgesh-Kaan market trading.png]]
+|release = [[20 March]] [[2007]]
+|update = Dorgesh-Kaan
+|type = Minigame
+|members = Yes
+|location = [[Dorgesh-Kaan]]
+|players = 1
+|skills = None
+|currency = [[Coins]]
+|tutorial = Yes
+|music = [[Dorgeshuun City]]
+|map = {{Map|name=Dorgesh-Kaan market trading|x=2717|y=5310|mtype=square|mapID=5}}
+|leagueRegion = Misthalin
+}}
+'''Dorgesh-Kaan market trading''' is an activity that can be played at the market of [[Dorgesh-Kaan]]. It revolves around selling "exotic" surface foods to [[Dorgeshuun]] [[gourmet]]s for a certain price, with some foods being more or less desired than others. If executed well, a significant amount of money may be earned this way. Completion of [[Death to the Dorgeshuun]] is required to access the market.
+
+==Starting out==
+Before being able to sell foods, you will need to get permission first. This is done by speaking to [[Lurgon]], owner of [[Dorgesh-Kaan General Supplies]] - he can be found wandering around the middle of the market. He will explain the basics of trading and inform you that you will need permission from the [[Dorgeshuun Council]] first, with a certain (random) councillor in charge of the marketplace. Find this councillor and ask for permission, which you are granted instantly. Return to Lurgon - you will now be able to sell food to the goblins. This permission is only valid on the [[Server|game world]] it was earned on. Attempting to start the minigame on another world will require permission to be earned on that world, removing your permission from the previous world.
+
+{| class="wikitable align-center-1"
+!colspan=2|Councillor
+!Location
+|-
+|[[File:Ur-lun chathead.png|80px]]||[[Ur-lun]]
+|In the south-east of the city, along with [[Ur-pel]].
+|-
+|[[File:Ur-meg chathead.png|80px]]||[[Ur-meg]]
+|In her house west of the market, south of [[Barlak]]'s shop.
+|-
+|[[File:Ur-pel chathead.png|80px]]||[[Ur-pel]]
+|In the south-east of the city, along with [[Ur-lun]].
+|-
+|[[File:Ur-taal chathead.png|80px]]||[[Ur-taal]]
+|In the north-west of the city, by the large pond and outside [[Oldak]]'s laboratory, along with [[Ur-zek]].
+|-
+|[[File:Ur-tag chathead.png|80px]]||[[Ur-tag]]
+|East of the council's meeting room in the north-east of the city, on the {{FloorNumber|uk=1}}.
+|-
+|[[File:Ur-vass chathead.png|80px]]||[[Ur-vass]]
+|Slightly north-east of the market, east of the fountains.
+|-
+|[[File:Ur-zek chathead.png|80px]]||[[Ur-zek]]
+|In the north-west of the city, by the large pond and outside [[Oldak]]'s laboratory, along with [[Ur-taal]].
+|}
+
+==Overview==
+As a result of the established connection to the surface, many goblins have developed a craving for exotic human food. There are four differently dressed [[gourmet]]s wandering around the market, to whom you are able sell your food. Simply use a piece of food on them and name your price. If your price is too high, however, the gourmet will not buy anything since the food will be too expensive for them; likewise, if the price is too low, the goblin will think the food is of poor quality and not buy it either. If the gourmet agrees with the price, they will offer to buy a certain amount of food (usually up to five pieces depending on whether the price was on the low or high end) and you may agree to sell or decline. If you don't have the amount of food the gourmet desires, you may still sell what you have. Moreover, it is not required to stick with the gourmet's wish - you may sell less if you want to. After completing a transaction with one of the gourmets, you must trade with a different one next - the gourmets will not want to buy from you twice in a row.
+
+Offering a suitable price is tricky. You may use the food on Lurgon to get a rough estimate of the price that the food goes for, along with some advice (see the last section for these prices). This price is usually higher than its [[high level alchemy]] value, but it depends on popularity as well. You may deviate from the suggested price, but not too much. As a rule of thumb, the foods will generally sell best for slightly above Lurgon's price if the gourmet liked its look or smell.
+
+After a successful trade, there is a 6/20 chance for a grateful gourmet to reward the player with a free piece of Dorgeshuun food. This will be one out of [[mushrooms]], [[fillets]], [[loach]], [[roast frog]], [[eel sushi]], or [[grubs à la mode]].
+
+===Gourmet's reaction===
+When determining your price, the gourmet's reaction to the food must be taken into account as well. If they react positively, they will be willing to pay more. However, if they don't like the look of the food, they will not pay as much and it may be a good idea to try selling to a different gourmet, preferably the one with the most positive response. Additionally, it's important to sell a variety of food types; the novelty of all foods quickly wears off, causing the gourmets to pay less if offered the same type of food repeatedly. However, this discount due to repeated selling is only about 0.7% of the price, and can nearly be ignored.
+
+{| class="wikitable"
+!Gourmet's response
+!Reaction
+!Multiplier
+|-
+|Yuck, that looks horrid. What is it?
+|Very negative
+|1
+|-
+|Eww, what's that?
+|Negative
+|1.5
+|-
+|So what's that then?
+|Neutral
+|2
+|-
+|That smells nice; what is it?
+|Positive
+|2.5
+|-
+|Mmm, that smells good... What is it?
+|Very positive
+|3
+|}
+
+===Making an offer===
+To determine the price that a Gourmet is willing to pay, find the price of the item (by talking to Lurgon or consulting the table below). Then, multiply this price by the multiplier. 
+
+For example, when offering a [[Manta ray]] to a Gourmet that had a "positive" response, that Gourmet will "value" it at 2.5 times the Dorgeshuun value (100 x 2.5 = 250). 
+
+If you were to offer to sell the manta ray for ≤ 45% (250 x 0.45 - 1), the Gourmet would offer to buy two of them.
+{| class="wikitable"
+!Gourmet's response
+!Price range (% of value)
+|-
+|Hmm...if you're selling them that cheaply there must be something wrong with them. I think I'll pass.
+|≤ 10% (won't buy)
+|-
+|That sounds like a great deal to me. I'll take five!
+|≤ 25%
+|-
+|That sounds like a great deal to me. I'll take four!
+|≤ 35%
+|-
+|That sounds like a good deal to me. I'll take three!
+|≤ 40%
+|-
+|That sounds like a good deal to me. I'll take two!
+|≤ 45%
+|-
+|That's fair. I'll take one.
+|≤ 50%
+|-
+|Hmm, okay. I'll buy one.
+|≤ 60%
+|-
+|That's a bit much for me.
+|≤ 100%
+|-
+|Don't be absurd - it's clearly not worth that!
+| no limit (won't buy)
+|-
+|Goodness! We don't deal in sums of money that big in the marketplace.
+| no limit (won't buy, > 5000 coins)
+|}
+
+The trick is to find a balance between a high price and the gourmet's willingness to buy more pieces. Sometimes, lowering the price a bit may lead to greater profits since the gourmet will want to buy more. It's always handy to bring several pieces of the foods you are trying to sell.
+
+===Overselling===
+If you sell too many of the same item, over time, the Gourmets will start to offer less money for it. The discount is 1% multiplied by how many of the item you've sold, but this count decrements by one every minute. It is world-specific and true for all players. The discount is capped at 50%, meaning the Gourmets will always pay at least half of the normal price, even if you've sold thousands. You can get a sense of whether the Gourmets are tired of a particular food based on their dialogue response:
+
+{|class="wikitable"
+!Count
+!Response
+|-
+|0
+|Ooh, I've never had that before. How exciting!
+|-
+|1-10
+|Oh, I think I've heard people talking about that.
+|-
+|11-20
+|Oh, of course. I've had that occasionally.
+|-
+|21-40
+|Oh, we have that all the time.
+|-
+|40+
+|That again?
+|}
+
+If a gourmet has never had a food before, there is a 1% chance that they'll be amazed by the food, and tell all their friends about it. This means that the gourmets will treat this food as "Very positive" for the next 20 minutes, meaning you can charge more money for it.
+
+==Types of food==
+{| class="wikitable sortable align-center-1 align-left-2" style="text-align: right;"
+! colspan="2" |Item
+! data-sort-type="number" |Price
+! data-sort-type="number" |[[Grand Exchange|GE]] Price
+! data-sort-type="number" |Profit
+|-
+|{{plinkt|1/2 anchovy pizza|pic=1-2 anchovy pizza}}||{{Coins|90}}||{{NA}}||{{NA}}
+|-
+|{{plinkt|1/2 meat pizza|pic=1-2 meat pizza}}||{{Coins|75}}||{{NA}}||{{NA}}
+|-
+|{{plinkt|1/2 pineapple pizza|pic=1-2 pineapple pizza}}||{{Coins|150}}||{{NA}}||{{NA}}
+|-
+|{{plinkt|1/2 plain pizza|pic=1-2 plain pizza}}||{{Coins|60}}||{{NA}}||{{NA}}
+|-
+|{{plinkt|2/3 cake|pic=2-3 cake}}||{{Coins|90}}||{{NA}}||{{NA}}
+|-
+|{{plinkt|2/3 chocolate cake|pic=2-3 chocolate cake}}||{{Coins|150}}||{{NA}}||{{NA}}
+|-
+|{{plinkt|Admiral pie}}||{{Coins|930}}||{{Coins|{{GEP|Admiral pie}}}}||{{Coins|930 - {{GEP|Admiral pie}}}}
+|-
+|{{plinkt|Anchovies}}||{{Coins|7}}||{{Coins|{{GEP|Anchovies}}}}||{{Coins|7 - {{GEP|Anchovies}}}}
+|-
+|{{plinkt|Anchovy pizza}}||{{Coins|180}}||{{Coins|{{GEP|Anchovy pizza}}}}||{{Coins|180 - {{GEP|Anchovy pizza}}}}
+|-
+|{{plinkt|Anglerfish}}||{{Coins|225}}||{{Coins|{{GEP|Anglerfish}}}}||{{Coins|225 - {{GEP|Anglerfish}}}}
+|-
+|{{plinkt|Apple pie}}||{{Coins|90}}||{{Coins|{{GEP|Apple pie}}}}||{{Coins|90 - {{GEP|Apple pie}}}}
+|-
+|{{plinkt|Banana}}||{{Coins|2}}||{{Coins|{{GEP|Banana}}}}||{{Coins|2 - {{GEP|Banana}}}}
+|-
+|{{plinkt|Banana stew}}||{{Coins|900}}||{{Coins|{{GEP|Banana stew}}}}||{{Coins|900 - {{GEP|Banana stew}}}}
+|-
+|{{plinkt|Bass}}||{{Coins|20}}||{{Coins|{{GEP|Bass}}}}||{{Coins|20 - {{GEP|Bass}}}}
+|-
+|{{plinkt|Blighted anglerfish}}||{{Coins|25}}||{{Coins|{{GEP|Blighted anglerfish}}}}||{{Coins|25-{{GEP|Blighted anglerfish}}}}
+|-
+|{{plinkt|Blighted karambwan}}||{{Coins|30}}||{{Coins|{{GEP|Blighted karambwan}}}}||{{Coins|30-{{GEP|Blighted karambwan}}}}
+|-
+|{{plinkt|Blighted manta ray}}||{{Coins|25}}||{{Coins|{{GEP|Blighted manta ray}}}}||{{Coins|25-{{GEP|Blighted manta ray}}}}
+|-
+|{{plinkt|Botanical pie}}||{{Coins|90}}||{{Coins|{{GEP|Botanical pie}}}}||{{Coins|90 - {{GEP|Botanical pie}}}}
+|-
+|{{plinkt|Bottle of wine}}||{{Coins|1500}}||{{Coins|{{GEP|Bottle of wine}}}}||{{Coins|1500 - {{GEP|Bottle of wine}}}}
+|-
+|{{plinkt|Bread}}||{{Coins|36}}||{{Coins|{{GEP|Bread}}}}||{{Coins|36 - {{GEP|Bread}}}}
+|-
+|{{plinkt|Cabbage}}||{{Coins|1}}||{{Coins|{{GEP|Cabbage}}}}||{{Coins|1 - {{GEP|Cabbage}}}}
+|-
+|{{plinkt|Cabbage (Draynor Manor)}}||{{Coins|3}}||{{NA}}||{{NA}}
+|-
+|{{plinkt|Cake}}||{{Coins|150}}||{{Coins|{{GEP|Cake}}}}||{{Coins|150 - {{GEP|Cake}}}}
+|-
+|{{plinkt|Calquat fruit}}||{{Coins|54}}||{{Coins|{{GEP|Calquat fruit}}}}||{{Coins|54 - {{GEP|Calquat fruit}}}}
+|-
+|{{plinkt|Cave eel}}||{{Coins|7}}||{{Coins|{{GEP|Cave eel}}}}||{{Coins|7 - {{GEP|Cave eel}}}}
+|-
+|{{plinkt|Caviar}}||{{Coins|25}}||{{Coins|{{GEP|Caviar}}}}||{{Coins|25 - {{GEP|Caviar}}}}
+|-
+|{{plinkt|Cheese}}||{{Coins|12}}||{{Coins|{{GEP|Cheese}}}}||{{Coins|12 - {{GEP|Cheese}}}}
+|-
+|{{plinkt|Cheese+tom batta}}||{{Coins|107}}||{{Coins|{{GEP|Cheese+tom batta}}}}||{{Coins|107 - {{GEP|Cheese+tom batta}}}}
+|-
+|{{plinkt|Chilli con carne}}||{{Coins|166}}||{{Coins|{{GEP|Chilli con carne}}}}||{{Coins|166 - {{GEP|Chilli con carne}}}}
+|-
+|{{plinkt|Chilli potato}}||{{Coins|300}}||{{Coins|{{GEP|Chilli potato}}}}||{{Coins|300 - {{GEP|Chilli potato}}}}
+|-
+|{{plinkt|Choc-ice}}||{{Coins|90}}||{{Coins|{{GEP|Choc-ice}}}}||{{Coins|90 - {{GEP|Choc-ice}}}}
+|-
+|{{plinkt|Chocchip crunchies}}||{{Coins|135}}||{{Coins|{{GEP|Chocchip crunchies}}}}||{{Coins|135 - {{GEP|Chocchip crunchies}}}}
+|-
+|{{plinkt|Chocolate slice}}||{{Coins|90}}||{{NA}}||{{NA}}
+|-
+|{{plinkt|Chocolate bar}}||{{Coins|30}}||{{Coins|{{GEP|Chocolate bar}}}}||{{Coins|30 - {{GEP|Chocolate bar}}}}
+|-
+|{{plinkt|Chocolate bomb}}||{{Coins|166}}||{{Coins|{{GEP|Chocolate bomb}}}}||{{Coins|166 - {{GEP|Chocolate bomb}}}}
+|-
+|{{plinkt|Chocolate cake}}||{{Coins|210}}||{{Coins|{{GEP|Chocolate cake}}}}||{{Coins|210 - {{GEP|Chocolate cake}}}}
+|-
+|{{plinkt|Chocolate dust}}||{{Coins|6}}||{{Coins|{{GEP|Chocolate dust}}}}||{{Coins|6 - {{GEP|Chocolate dust}}}}
+|-
+|{{plinkt|Chocolatey milk}}||{{Coins|6}}||{{NA}}||{{NA}}
+|-
+|{{plinkt|Chopped onion}}||{{Coins|45}}||{{Coins|{{GEP|Chopped onion}}}}||{{Coins|45 - {{GEP|Chopped onion}}}}
+|-
+|{{plinkt|Chopped tomato}}||{{Coins|45}}||{{Coins|{{GEP|Chopped tomato}}}}||{{Coins|45 - {{GEP|Chopped tomato}}}}
+|-
+|{{plinkt|Chopped tuna}}||{{Coins|15}}||{{Coins|{{GEP|Chopped tuna}}}}||{{Coins|15 - {{GEP|Chopped tuna}}}}
+|-
+|{{plinkt|Coconut}}||{{Coins|87}}||{{Coins|{{GEP|Coconut}}}}||{{Coins|87 - {{GEP|Coconut}}}}
+|-
+|{{plinkt|Cod}}||{{Coins|5}}||{{Coins|{{GEP|Cod}}}}||{{Coins|5 - {{GEP|Cod}}}}
+|-
+|{{plinkt|Cooked barb-tailed kebbit}}||{{Coins|4}}||{{Coins|{{GEP|Cooked barb-tailed kebbit}}}}||{{Coins|4 - {{GEP|Cooked barb-tailed kebbit}}}}
+|-
+|{{plinkt|Cooked chicken}}||{{Coins|4}}||{{Coins|{{GEP|Cooked chicken}}}}||{{Coins|4 - {{GEP|Cooked chicken}}}}
+|-
+|{{plinkt|Cooked chompy}}||{{Coins|130}}||{{Coins|{{GEP|Cooked chompy}}}}||{{Coins|130 - {{GEP|Cooked chompy}}}}
+|-
+|{{plinkt|Cooked giant crab meat|pic=Cooked giant crab meat (1)}}||{{Coins|10}}||{{NA}}||{{NA}}
+|-
+|{{plinkt|Cooked giant crab meat|pic=Cooked giant crab meat (2)}}||{{Coins|20}}||{{NA}}||{{NA}}
+|-
+|{{plinkt|Cooked giant crab meat|pic=Cooked giant crab meat (3)}}||{{Coins|30}}||{{NA}}||{{NA}}
+|-
+|{{plinkt|Cooked giant crab meat|pic=Cooked giant crab meat (4)}}||{{Coins|40}}||{{NA}}||{{NA}}
+|-
+|{{plinkt|Cooked giant crab meat|pic=Cooked giant crab meat (5)}}||{{Coins|50}}||{{Coins|{{GEP|Cooked giant crab meat}}}}||{{Coins|50 - {{GEP|Cooked giant crab meat}}}}
+|-
+|{{plinkt|Cooked dashing kebbit}}||{{Coins|4}}||{{Coins|{{GEP|Cooked dashing kebbit}}}}||{{Coins|4 - {{GEP|Cooked dashing kebbit}}}}
+|-
+|{{plinkt|Cooked fishcake}}||{{Coins|100}}||{{NA}}||{{NA}}
+|-
+|{{plinkt|Cooked graahk}}||{{Coins|4}}||{{Coins|{{GEP|Cooked graahk}}}}||{{Coins|4 - {{GEP|Cooked graahk}}}}
+|-
+|{{plinkt|Cooked jubbly}}||{{Coins|150}}||{{Coins|{{GEP|Cooked jubbly}}}}||{{Coins|150 - {{GEP|Cooked jubbly}}}}
+|-
+|{{plinkt|Cooked karambwan}}||{{Coins|125}}||{{Coins|{{GEP|Cooked karambwan}}}}||{{Coins|125 - {{GEP|Cooked karambwan}}}}
+|-
+|{{plinkt|Cooked kyatt}}||{{Coins|4}}||{{Coins|{{GEP|Cooked kyatt}}}}||{{Coins|4 - {{GEP|Cooked kyatt}}}}
+|-
+|{{plinkt|Cooked larupia}}||{{Coins|4}}||{{Coins|{{GEP|Cooked larupia}}}}||{{Coins|4 - {{GEP|Cooked larupia}}}}
+|-
+|{{plinkt|Cooked meat}}||{{Coins|4}}||{{Coins|{{GEP|Cooked meat}}}}||{{Coins|4 - {{GEP|Cooked meat}}}}
+|-
+|{{plinkt|Cooked moonlight antelope}}||{{Coins|4}}||{{Coins|{{GEP|Cooked moonlight antelope}}}}||{{Coins|4 - {{GEP|Cooked moonlight antelope}}}}
+|-
+|{{plinkt|Cooked mystery meat}}||{{Coins|4}}||{{Coins|{{GEP|Cooked mystery meat}}}}||{{Coins|4 - {{GEP|Cooked mystery meat}}}}
+|-
+|{{plinkt|Cooked oomlie wrap}}||{{Coins|105}}||{{Coins|{{GEP|Cooked oomlie wrap}}}}||{{Coins|105 - {{GEP|Cooked oomlie wrap}}}}
+|-
+|{{plinkt|Cooked pyre fox}}||{{Coins|4}}||{{Coins|{{GEP|Cooked pyre fox}}}}||{{Coins|4 - {{GEP|Cooked pyre fox}}}}
+|-
+|{{plinkt|Cooked rabbit}}||{{Coins|4}}||{{Coins|{{GEP|Cooked rabbit}}}}||{{Coins|4 - {{GEP|Cooked rabbit}}}}
+|-
+|{{plinkt|Cooked slimy eel}}||{{Coins|1}}||{{Coins|{{GEP|Cooked slimy eel}}}}||{{Coins|1 - {{GEP|Cooked slimy eel}}}}
+|-
+|{{plinkt|Cooked sunlight antelope}}||{{Coins|4}}||{{Coins|{{GEP|Cooked sunlight antelope}}}}||{{Coins|4 - {{GEP|Cooked sunlight antelope}}}}
+|-
+|{{plinkt|Cooked sweetcorn}}||{{Coins|9}}||{{Coins|{{GEP|Cooked sweetcorn}}}}||{{Coins|9 - {{GEP|Cooked sweetcorn}}}}
+|-
+|{{plinkt|Cooked undead chicken|pic=Cooked chicken (undead)}}||{{Coins|4}}||{{NA}}||{{NA}}
+|-
+|{{plinkt|Cooked undead meat|pic=Cooked meat (undead)}}||{{Coins|4}}||{{NA}}||{{NA}}
+|-
+|{{plinkt|Cooked wild kebbit}}||{{Coins|4}}||{{Coins|{{GEP|Cooked wild kebbit}}}}||{{Coins|4 - {{GEP|Cooked wild kebbit}}}}
+|-
+|{{plinkt|Corrupted shark}}||{{Coins|0}}||{{NA}}||{{NA}}
+|-
+|{{plinkt|Curry}}||{{Coins|60}}||{{Coins|{{GEP|Curry}}}}||{{Coins|60 - {{GEP|Curry}}}}
+|-
+|{{plinkt|Dragonfruit pie}}||{{Coins|210}}||{{Coins|{{GEP|Dragonfruit pie}}}}||{{Coins|210 - {{GEP|Dragonfruit pie}}}}
+|-
+|{{plinkt|Dragonfruit}}||{{Coins|95}}||{{Coins|{{GEP|Dragonfruit}}}}||{{Coins|95 - {{GEP|Dragonfruit}}}}
+|-
+|{{plinkt|Dwellberries}}||{{Coins|4}}||{{Coins|{{GEP|Dwellberries}}}}||{{Coins|4 - {{GEP|Dwellberries}}}}
+|-
+|{{plinkt|Dark crab}}||{{Coins|160}}||{{Coins|{{GEP|Dark crab}}}}||{{Coins|160 - {{GEP|Dark crab}}}}
+|-
+|{{plinkt|Dwarven rock cake}}||{{Coins|1}}||{{NA}}||{{NA}}
+|-
+|{{plinkt|Edible seaweed}}||{{Coins|6}}||{{Coins|{{GEP|Edible seaweed}}}}||{{Coins|6 - {{GEP|Edible seaweed}}}}
+|-
+|{{plinkt|Equa leaves}}||{{Coins|2}}||{{Coins|{{GEP|Equa leaves}}}}||{{Coins|2 - {{GEP|Equa leaves}}}}
+|-
+|{{plinkt|Egg and tomato}}||{{Coins|150}}||{{Coins|{{GEP|Egg and tomato}}}}||{{Coins|150 - {{GEP|Egg and tomato}}}}
+|-
+|{{plinkt|Egg potato}}||{{Coins|150}}||{{Coins|{{GEP|Egg potato}}}}||{{Coins|150 - {{GEP|Egg potato}}}}
+|-
+|{{plinkt|Fresh monkfish}}||{{Coins|5}}||{{NA}}||{{NA}}
+|-
+|{{plinkt|Fruit batta}}||{{Coins|200}}||{{Coins|{{GEP|Fruit batta}}}}||{{Coins|200 - {{GEP|Fruit batta}}}}
+|-
+|{{plinkt|Fried onions}}||{{Coins|21}}||{{Coins|{{GEP|Fried onions}}}}||{{Coins|21 - {{GEP|Fried onions}}}}
+|-
+|{{plinkt|Frog spawn}}||{{Coins|2}}||{{NA}}||{{NA}}
+|-
+|{{plinkt|Fat snail meat}}||{{Coins|30}}||{{Coins|{{GEP|Fat snail meat}}}}||{{Coins|30 - {{GEP|Fat snail meat}}}}
+|-
+|{{plinkt|Field ration}}||{{Coins|30}}||{{NA}}||{{NA}}
+|-
+|{{plinkt|Fried mushrooms}}||{{Coins|126}}||{{Coins|{{GEP|Fried mushrooms}}}}||{{Coins|126 - {{GEP|Fried mushrooms}}}}
+|-
+|{{plinkt|Fish pie}}||{{Coins|300}}||{{Coins|{{GEP|Fish pie}}}}||{{Coins|300 - {{GEP|Fish pie}}}}
+|-
+|{{plinkt|Giant carp}}||{{Coins|5}}||{{NA}}||{{NA}}
+|-
+|{{plinkt|Garden pie}}||{{Coins|72}}||{{Coins|{{GEP|Garden pie}}}}||{{Coins|72 - {{GEP|Garden pie}}}}
+|-
+|{{plinkt|Giant frog legs}}||{{Coins|100}}||{{Coins|{{GEP|Giant frog legs}}}}||{{Coins|100 - {{GEP|Giant frog legs}}}}
+|-
+|{{plinkt|Gout tuber}}||{{Coins|200}}||{{Coins|{{GEP|Gout tuber}}}}||{{Coins|200 - {{GEP|Gout tuber}}}}
+|-
+|{{plinkt|Half an admiral pie}}||{{Coins|465}}||{{NA}}||{{NA}}
+|-
+|{{plinkt|Half a fish pie}}||{{Coins|300}}||{{NA}}||{{NA}}
+|-
+|{{plinkt|Half a botanical pie}}||{{Coins|45}}||{{NA}}||{{NA}}
+|-
+|{{plinkt|Half a dragonfruit pie}}||{{Coins|105}}||{{NA}}||{{NA}}
+|-
+|{{plinkt|Half a meat pie}}||{{Coins|24}}||{{NA}}||{{NA}}
+|-
+|{{plinkt|Half a garden pie}}||{{Coins|36}}||{{NA}}||{{NA}}
+|-
+|{{plinkt|Half a redberry pie}}||{{Coins|18}}||{{NA}}||{{NA}}
+|-
+|{{plinkt|Half a mushroom pie}}||{{Coins|45}}||{{NA}}||{{NA}}
+|-
+|{{plinkt|Half a summer pie}}||{{Coins|210}}||{{NA}}||{{NA}}
+|-
+|{{plinkt|Half a wild pie}}||{{Coins|273}}||{{NA}}||{{NA}}
+|-
+|{{plinkt|Half an apple pie}}||{{Coins|45}}||{{NA}}||{{NA}}
+|-
+|{{plinkt|Half coconut}}||{{Coins|87}}||{{NA}}||{{NA}}
+|-
+|{{plinkt|Herring}}||{{Coins|5}}||{{Coins|{{GEP|Herring}}}}||{{Coins|5 - {{GEP|Herring}}}}
+|-
+|{{plinkt|Jangerberries}}||{{Coins|1}}||{{Coins|{{GEP|Jangerberries}}}}||{{Coins|1 - {{GEP|Jangerberries}}}}
+|-
+|{{plinkt|Jug of wine}}||{{Coins|3}}||{{Coins|{{GEP|Jug of wine}}}}||{{Coins|3 - {{GEP|Jug of wine}}}}
+|-
+|{{plinkt|Karambwanji}}||{{Coins|5}}||{{NA}}||{{NA}}
+|-
+|{{plinkt|Kebab}}||{{Coins|9}}||{{Coins|{{GEP|Kebab}}}}||{{Coins|9 - {{GEP|Kebab}}}}
+|-
+|{{plinkt|Keg of beer}}||{{Coins|750}}||{{Coins|{{GEP|Keg of beer}}}}||{{Coins|750 - {{GEP|Keg of beer}}}}
+|-
+|{{plinkt|King worm}}||{{Coins|2}}||{{Coins|{{GEP|King worm}}}}||{{Coins|2 - {{GEP|King worm}}}}
+|-
+|{{plinkt|Lean snail meat}}||{{Coins|20}}||{{Coins|{{GEP|Lean snail meat}}}}||{{Coins|20 - {{GEP|Lean snail meat}}}}
+|-
+|{{plinkt|Lemon}}||{{Coins|2}}||{{Coins|{{GEP|Lemon}}}}||{{Coins|2 - {{GEP|Lemon}}}}
+|-
+|{{plinkt|Lemon chunks}}||{{Coins|2}}||{{Coins|{{GEP|Lemon chunks}}}}||{{Coins|2 - {{GEP|Lemon chunks}}}}
+|-
+|{{plinkt|Lemon slices}}||{{Coins|2}}||{{Coins|{{GEP|Lemon slices}}}}||{{Coins|2 - {{GEP|Lemon slices}}}}
+|-
+|{{plinkt|Lime}}||{{Coins|2}}||{{Coins|{{GEP|Lime}}}}||{{Coins|2 - {{GEP|Lime}}}}
+|-
+|{{plinkt|Lime chunks}}||{{Coins|1}}||{{Coins|{{GEP|Lime chunks}}}}||{{Coins|1 - {{GEP|Lime chunks}}}}
+|-
+|{{plinkt|Lime slices}}||{{Coins|2}}||{{Coins|{{GEP|Lime slices}}}}||{{Coins|2 - {{GEP|Lime slices}}}}
+|-
+|{{plinkt|Locust meat}}||{{Coins|1}}||{{Coins|{{GEP|Locust meat}}}}||{{Coins|1 - {{GEP|Locust meat}}}}
+|-
+|{{plinkt|Lobster}}||{{Coins|35}}||{{Coins|{{GEP|Lobster}}}}||{{Coins|35 - {{GEP|Lobster}}}}
+|-
+|{{plinkt|Lava eel}}||{{Coins|75}}||{{NA}}||{{NA}}
+|-
+|{{plinkt|Meat pizza}}||{{Coins|150}}||{{Coins|{{GEP|Meat pizza}}}}||{{Coins|150 - {{GEP|Meat pizza}}}}
+|-
+|{{plinkt|Meat pie}}||{{Coins|45}}||{{Coins|{{GEP|Meat pie}}}}||{{Coins|45 - {{GEP|Meat pie}}}}
+|-
+|{{plinkt|Mushroom pie}}||{{Coins|90}}||{{Coins|{{GEP|Mushroom pie}}}}||{{Coins|90 - {{GEP|Mushroom pie}}}}
+|-
+|{{plinkt|Monkey bar}}||{{Coins|150}}||{{Coins|{{GEP|Monkey bar}}}}||{{Coins|150 - {{GEP|Monkey bar}}}}
+|-
+|{{plinkt|Monkey nuts}}||{{Coins|9}}||{{Coins|{{GEP|Monkey nuts}}}}||{{Coins|9 - {{GEP|Monkey nuts}}}}
+|-
+|{{plinkt|Monkfish}}||{{Coins|115}}||{{Coins|{{GEP|Monkfish}}}}||{{Coins|115 - {{GEP|Monkfish}}}}
+|-
+|{{plinkt|Mackerel}}||{{Coins|7}}||{{Coins|{{GEP|Mackerel}}}}||{{Coins|7 - {{GEP|Mackerel}}}}
+|-
+|{{plinkt|Manta ray}}||{{Coins|100}}||{{Coins|{{GEP|Manta ray}}}}||{{Coins|100 - {{GEP|Manta ray}}}}
+|-
+|{{plinkt|Mushroom potato}}||{{Coins|400}}||{{Coins|{{GEP|Mushroom potato}}}}||{{Coins|400 - {{GEP|Mushroom potato}}}}
+|-
+|{{plinkt|Minced meat}}||{{Coins|107}}||{{Coins|{{GEP|Minced meat}}}}||{{Coins|107 - {{GEP|Minced meat}}}}
+|-
+|{{plinkt|Mushroom & onion}}||{{Coins|400}}||{{Coins|{{GEP|Mushroom & onion}}}}||{{Coins|400 - {{GEP|Mushroom & onion}}}}
+|-
+|{{plinkt|Onion & tomato}}||{{Coins|45}}||{{Coins|{{GEP|Onion & tomato}}}}||{{Coins|45 - {{GEP|Onion & tomato}}}}
+|-
+|{{plinkt|Onion}}||{{Coins|3}}||{{Coins|{{GEP|Onion}}}}||{{Coins|3 - {{GEP|Onion}}}}
+|-
+|{{plinkt|Orange}}||{{Coins|2}}||{{Coins|{{GEP|Orange}}}}||{{Coins|2 - {{GEP|Orange}}}}
+|-
+|{{plinkt|Orange chunks}}||{{Coins|2}}||{{Coins|{{GEP|Orange chunks}}}}||{{Coins|2 - {{GEP|Orange chunks}}}}
+|-
+|{{plinkt|Orange slices}}||{{Coins|2}}||{{Coins|{{GEP|Orange slices}}}}||{{Coins|2 - {{GEP|Orange slices}}}}
+|-
+|{{plinkt|Papaya fruit}}||{{Coins|64}}||{{Coins|{{GEP|Papaya fruit}}}}||{{Coins|64 - {{GEP|Papaya fruit}}}}
+|-
+|{{plinkt|Pineapple}}||{{Coins|2}}||{{Coins|{{GEP|Pineapple}}}}||{{Coins|2 - {{GEP|Pineapple}}}}
+|-
+|{{plinkt|Pineapple chunks}}||{{Coins|1}}||{{Coins|{{GEP|Pineapple chunks}}}}||{{Coins|1 - {{GEP|Pineapple chunks}}}}
+|-
+|{{plinkt|Pineapple ring}}||{{Coins|1}}||{{Coins|{{GEP|Pineapple ring}}}}||{{Coins|1 - {{GEP|Pineapple ring}}}}
+|-
+|{{plinkt|Pot of cream}}||{{Coins|2}}||{{Coins|{{GEP|Pot of cream}}}}||{{Coins|2 - {{GEP|Pot of cream}}}}
+|-
+|{{plinkt|Premade c+t batta}}||{{Coins|120}}||{{Coins|{{GEP|Premade c+t batta}}}}||{{Coins|120 - {{GEP|Premade c+t batta}}}}
+|-
+|{{plinkt|Premade ch' crunch}}||{{Coins|85}}||{{Coins|{{GEP|Premade ch' crunch}}}}||{{Coins|85 - {{GEP|Premade ch' crunch}}}}
+|-
+|{{plinkt|Premade choc bomb}}||{{Coins|160}}||{{Coins|{{GEP|Premade choc bomb}}}}||{{Coins|160 - {{GEP|Premade choc bomb}}}}
+|-
+|{{plinkt|Premade fr't batta}}||{{Coins|120}}||{{Coins|{{GEP|Premade fr't batta}}}}||{{Coins|120 - {{GEP|Premade fr't batta}}}}
+|-
+|{{plinkt|Premade s'y crunch}}||{{Coins|85}}||{{Coins|{{GEP|Premade s'y crunch}}}}||{{Coins|85 - {{GEP|Premade s'y crunch}}}}
+|-
+|{{plinkt|Premade t'd batta}}||{{Coins|120}}||{{Coins|{{GEP|Premade t'd batta}}}}||{{Coins|120 - {{GEP|Premade t'd batta}}}}
+|-
+|{{plinkt|Premade t'd crunch}}||{{Coins|85}}||{{Coins|{{GEP|Premade t'd crunch}}}}||{{Coins|85 - {{GEP|Premade t'd crunch}}}}
+|-
+|{{plinkt|Premade ttl}}||{{Coins|160}}||{{Coins|{{GEP|Premade ttl}}}}||{{Coins|160 - {{GEP|Premade ttl}}}}
+|-
+|{{plinkt|Premade veg ball}}||{{Coins|150}}||{{Coins|{{GEP|Premade veg ball}}}}||{{Coins|150 - {{GEP|Premade veg ball}}}}
+|-
+|{{plinkt|Premade veg batta}}||{{Coins|120}}||{{Coins|{{GEP|Premade veg batta}}}}||{{Coins|120 - {{GEP|Premade veg batta}}}}
+|-
+|{{plinkt|Premade w'm batta}}||{{Coins|120}}||{{Coins|{{GEP|Premade w'm batta}}}}||{{Coins|120 - {{GEP|Premade w'm batta}}}}
+|-
+|{{plinkt|Premade w'm crun'}}||{{Coins|85}}||{{Coins|{{GEP|Premade w'm crun'}}}}||{{Coins|85 - {{GEP|Premade w'm crun'}}}}
+|-
+|{{plinkt|Premade worm hole}}||{{Coins|150}}||{{Coins|{{GEP|Premade worm hole}}}}||{{Coins|150 - {{GEP|Premade worm hole}}}}
+|-
+|{{plinkt|Peach}}||{{Coins|1}}||{{NA}}||{{NA}}
+|-
+|{{plinkt|Poison karambwan}}||{{Coins|125}}||{{NA}}||{{NA}}
+|-
+|{{plinkt|Pike}}||{{Coins|10}}||{{Coins|{{GEP|Pike}}}}||{{Coins|10 - {{GEP|Pike}}}}
+|-
+|{{plinkt|Baked potato}}||{{Coins|15}}||{{Coins|{{GEP|Potato}}}}||{{Coins|15 - {{GEP|Potato}}}}
+|-
+|{{plinkt|Potato with cheese}}||{{Coins|107}}||{{Coins|{{GEP|Potato with cheese}}}}||{{Coins|107 - {{GEP|Potato with cheese}}}}
+|-
+|{{plinkt|Potato with butter}}||{{Coins|90}}||{{Coins|{{GEP|Potato with butter}}}}||{{Coins|90 - {{GEP|Potato with butter}}}}
+|-
+|{{plinkt|Pineapple pizza}}||{{Coins|300}}||{{Coins|{{GEP|Pineapple pizza}}}}||{{Coins|300 - {{GEP|Pineapple pizza}}}}
+|-
+|{{plinkt|Plain pizza}}||{{Coins|120}}||{{Coins|{{GEP|Plain pizza}}}}||{{Coins|120 - {{GEP|Plain pizza}}}}
+|-
+|{{plinkt|Pumpkin pie}}||{{Coins|36}}||{{NA}}||{{NA}}
+|-
+|{{plinkt|Purple sweets}}||{{Coins|45}}||{{Coins|{{GEP|Purple sweets}}}}||{{Coins|45 - {{GEP|Purple sweets}}}}
+|-
+|{{plinkt|Rock cake}}||{{Coins|3}}||{{NA}}||{{NA}}
+|-
+|{{plinkt|Roll}}||{{Coins|75}}||{{NA}}||{{NA}}
+|-
+|{{plinkt|Potato}}||{{Coins|1}}||{{Coins|{{GEP|Potato}}}}||{{Coins|1 - {{GEP|Potato}}}}
+|-
+|{{plinkt|Roast beast meat}}||{{Coins|25}}||{{Coins|{{GEP|Roast beast meat}}}}||{{Coins|25 - {{GEP|Roast beast meat}}}}
+|-
+|{{plinkt|Roast bird meat}}||{{Coins|17}}||{{Coins|{{GEP|Roast bird meat}}}}||{{Coins|17 - {{GEP|Roast bird meat}}}}
+|-
+|{{plinkt|Roast rabbit}}||{{Coins|20}}||{{Coins|{{GEP|Roast rabbit}}}}||{{Coins|20 - {{GEP|Roast rabbit}}}}
+|-
+|{{plinkt|Rainbow fish}}||{{Coins|60}}||{{Coins|{{GEP|Rainbow fish}}}}||{{Coins|60 - {{GEP|Rainbow fish}}}}
+|-
+|{{plinkt|Roe}}||{{Coins|10}}||{{Coins|{{GEP|Roe}}}}||{{Coins|10 - {{GEP|Roe}}}}
+|-
+|{{plinkt|Rotten apple}}||{{Coins|1}}||{{NA}}||{{NA}}
+|-
+|{{plinkt|Red banana}}||{{Coins|5}}||{{NA}}||{{NA}}
+|-
+|{{plinkt|Redberry pie}}||{{Coins|36}}||{{Coins|{{GEP|Redberry pie}}}}||{{Coins|36 - {{GEP|Redberry pie}}}}
+|-
+|{{plinkt|Seaweed sandwich}}||{{Coins|3}}||{{NA}}||{{NA}}
+|-
+|{{plinkt|Slice of cake}}||{{Coins|30}}||{{NA}}||{{NA}}
+|-
+|{{plinkt|Stuffed snake}}||{{Coins|3}}||{{NA}}||{{NA}}
+|-
+|{{plinkt|Spinach roll}}||{{Coins|3}}||{{Coins|{{GEP|Spinach roll}}}}||{{Coins|3 - {{GEP|Spinach roll}}}}
+|-
+|{{plinkt|Steak sandwich}}||{{Coins|75}}||{{NA}}||{{NA}}
+|-
+|{{plinkt|Square sandwich}}||{{Coins|75}}||{{NA}}||{{NA}}
+|-
+|{{plinkt|Super kebab}}||{{Coins|9}}||{{Coins|{{GEP|Super kebab}}}}||{{Coins|9 - {{GEP|Super kebab}}}}
+|-
+|{{plinkt|Stew}}||{{Coins|60}}||{{Coins|{{GEP|Stew}}}}||{{Coins|60 - {{GEP|Stew}}}}
+|-
+|{{plinkt|Strange fruit}}||{{Coins|3}}||{{Coins|{{GEP|Strange fruit}}}}||{{Coins|3 - {{GEP|Strange fruit}}}}
+|-
+|{{plinkt|Sliced banana}}||{{Coins|2}}||{{Coins|{{GEP|Sliced banana}}}}||{{Coins|2 - {{GEP|Sliced banana}}}}
+|-
+|{{plinkt|Spider on shaft}}||{{Coins|40}}||{{Coins|{{GEP|Spider on shaft}}}}||{{Coins|40 - {{GEP|Spider on shaft}}}}
+|-
+|{{plinkt|Spider on stick}}||{{Coins|50}}||{{Coins|{{GEP|Spider on stick}}}}||{{Coins|50 - {{GEP|Spider on stick}}}}
+|-
+|{{plinkt|Strawberry}}||{{Coins|17}}||{{Coins|{{GEP|Strawberry}}}}||{{Coins|17 - {{GEP|Strawberry}}}}
+|-
+|{{plinkt|Salmon}}||{{Coins|15}}||{{Coins|{{GEP|Salmon}}}}||{{Coins|15 - {{GEP|Salmon}}}}
+|-
+|{{plinkt|Sardine}}||{{Coins|5}}||{{Coins|{{GEP|Sardine}}}}||{{Coins|5 - {{GEP|Sardine}}}}
+|-
+|{{plinkt|Sea turtle}}||{{Coins|100}}||{{Coins|{{GEP|Sea turtle}}}}||{{Coins|100 - {{GEP|Sea turtle}}}}
+|-
+|{{plinkt|Shark}}||{{Coins|85}}||{{Coins|{{GEP|Shark}}}}||{{Coins|85 - {{GEP|Shark}}}}
+|-
+|{{plinkt|Shrimps}}||{{Coins|2}}||{{Coins|{{GEP|Shrimps}}}}||{{Coins|2 - {{GEP|Shrimps}}}}
+|-
+|{{plinkt|Swordfish}}||{{Coins|40}}||{{Coins|{{GEP|Swordfish}}}}||{{Coins|40 - {{GEP|Swordfish}}}}
+|-
+|{{plinkt|Spicy sauce}}||{{Coins|45}}||{{Coins|{{GEP|Spicy sauce}}}}||{{Coins|45 - {{GEP|Spicy sauce}}}}
+|-
+|{{plinkt|Spicy tomato}}||{{Coins|45}}||{{Coins|{{GEP|Spicy tomato}}}}||{{Coins|45 - {{GEP|Spicy tomato}}}}
+|-
+|{{plinkt|Sweetcorn (bowl)}}||{{Coins|13}}||{{Coins|{{GEP|Sweetcorn (bowl)}}}}||{{Coins|13 - {{GEP|Sweetcorn (bowl)}}}}
+|-
+|{{plinkt|Spicy minced meat}}||{{Coins|135}}||{{Coins|{{GEP|Spicy minced meat}}}}||{{Coins|135 - {{GEP|Spicy minced meat}}}}
+|-
+|{{plinkt|Spicy crunchies}}||{{Coins|200}}||{{Coins|{{GEP|Spicy crunchies}}}}||{{Coins|200 - {{GEP|Spicy crunchies}}}}
+|-
+|{{plinkt|Scrambled egg}}||{{Coins|45}}||{{Coins|{{GEP|Scrambled egg}}}}||{{Coins|45 - {{GEP|Scrambled egg}}}}
+|-
+|{{plinkt|Tchiki monkey nuts}}||{{Coins|15}}||{{NA}}||{{NA}}
+|-
+|{{plinkt|Tchiki nut paste}}||{{Coins|15}}||{{NA}}||{{NA}}
+|-
+|{{plinkt|Triangle sandwich}}||{{Coins|75}}||{{Coins|{{GEP|Triangle sandwich}}}}||{{Coins|75 - {{GEP|Triangle sandwich}}}}
+|-
+|{{plinkt|Tenti pineapple}}||{{Coins|1}}||{{NA}}||{{NA}}
+|-
+|{{plinkt|Thin snail meat}}||{{Coins|10}}||{{Coins|{{GEP|Thin snail meat}}}}||{{Coins|10 - {{GEP|Thin snail meat}}}}
+|-
+|{{plinkt|Toad's legs}}||{{Coins|2}}||{{Coins|{{GEP|Toad's legs}}}}||{{Coins|2 - {{GEP|Toad's legs}}}}
+|-
+|{{plinkt|Tomato}}||{{Coins|4}}||{{Coins|{{GEP|Tomato}}}}||{{Coins|4 - {{GEP|Tomato}}}}
+|-
+|{{plinkt|Trout}}||{{Coins|5}}||{{Coins|{{GEP|Trout}}}}||{{Coins|5 - {{GEP|Trout}}}}
+|-
+|{{plinkt|Tuna}}||{{Coins|20}}||{{Coins|{{GEP|Tuna}}}}||{{Coins|20 - {{GEP|Tuna}}}}
+|-
+|{{plinkt|Tangled toad's legs}}||{{Coins|333}}||{{Coins|{{GEP|Tangled toad's legs}}}}||{{Coins|333 - {{GEP|Tangled toad's legs}}}}
+|-
+|{{plinkt|Toad batta}}||{{Coins|150}}||{{Coins|{{GEP|Toad batta}}}}||{{Coins|150 - {{GEP|Toad batta}}}}
+|-
+|{{plinkt|Tuna and corn}}||{{Coins|45}}||{{Coins|{{GEP|Tuna and corn}}}}||{{Coins|45 - {{GEP|Tuna and corn}}}}
+|-
+|{{plinkt|Tuna potato}}||{{Coins|166}}||{{Coins|{{GEP|Tuna potato}}}}||{{Coins|166 - {{GEP|Tuna potato}}}}
+|-
+|{{plinkt|Toad crunchies}}||{{Coins|100}}||{{Coins|{{GEP|Toad crunchies}}}}||{{Coins|100 - {{GEP|Toad crunchies}}}}
+|-
+|{{plinkt|Ugthanki kebab}}||{{Coins|60}}||{{Coins|{{GEP|Ugthanki kebab}}}}||{{Coins|60 - {{GEP|Ugthanki kebab}}}}
+|-
+|{{plinkt|Ugthanki kebab (bad)}}||{{Coins|60}}||{{NA}}||{{NA}}
+|-
+|{{plinkt|Ugthanki meat}}||{{Coins|5}}||{{Coins|{{GEP|Ugthanki meat}}}}||{{Coins|5 - {{GEP|Ugthanki meat}}}}
+|-
+|{{plinkt|Veg ball}}||{{Coins|150}}||{{Coins|{{GEP|Veg ball}}}}||{{Coins|150 - {{GEP|Veg ball}}}}
+|-
+|{{plinkt|Vegetable batta}}||{{Coins|136}}||{{Coins|{{GEP|Vegetable batta}}}}||{{Coins|136 - {{GEP|Vegetable batta}}}}
+|-
+|{{plinkt|Worm batta}}||{{Coins|150}}||{{Coins|{{GEP|Worm batta}}}}||{{Coins|150 - {{GEP|Worm batta}}}}
+|-
+|{{plinkt|Worm crunchies}}||{{Coins|200}}||{{Coins|{{GEP|Worm crunchies}}}}||{{Coins|200 - {{GEP|Worm crunchies}}}}
+|-
+|{{plinkt|Worm hole}}||{{Coins|333}}||{{Coins|{{GEP|Worm hole}}}}||{{Coins|333 - {{GEP|Worm hole}}}}
+|-
+|{{plinkt|Watermelon}}||{{Coins|48}}||{{Coins|{{GEP|Watermelon}}}}||{{Coins|48 - {{GEP|Watermelon}}}}
+|-
+|{{plinkt|Watermelon slice}}||{{Coins|16}}||{{Coins|{{GEP|Watermelon slice}}}}||{{Coins|16 - {{GEP|Watermelon slice}}}}
+|-
+|{{plinkt|White pearl}}||{{Coins|1}}||{{NA}}||{{NA}}
+|-
+|{{plinkt|White tree fruit}}||{{Coins|1}}||{{NA}}||{{NA}}
+|}
+
+===Cannot be sold===
+The following are considered disgusting to the Dorgeshuun, prompting Lurgon to say "Yuk!"
+{| class="wikitable align-center-1"
+!colspan=2|Item
+|-
+|{{plinkt|Black mushroom}}
+|-
+|{{plinkt|Cave nightshade}}
+|-
+|{{plinkt|Easter egg}}
+|-
+|{{plinkt|Pumpkin}}
+|-
+|{{plinkt|Summer pie}}
+|-
+|{{plinkt|Wild pie}}
+|}
+
+The following items cannot be sold, because they are Dorgeshuun cuisine, prompting Lurgon to say "No, there's no point trying to sell Dorgeshuun foods in the market."
+{| class="wikitable align-center-1"
+!colspan=2|Item
+|-
+|{{plinkt|Bat shish}}
+|-
+|{{plinkt|Coated frogs' legs}}
+|-
+|{{plinkt|Eel sushi}}
+|-
+|{{plinkt|Fillets}}
+|-
+|{{plinkt|Fingers}}
+|-
+|{{plinkt|Frogburger}}
+|-
+|{{plinkt|Frogspawn gumbo}}
+|-
+|{{plinkt|Green gloop soup}}
+|-
+|{{plinkt|Grubs à la mode}}
+|-
+|{{plinkt|Loach}}
+|-
+|{{plinkt|Mushrooms}}
+|-
+|{{plinkt|Roast frog}}
+|}
+
+The following are not considered food items.
+{| class="wikitable align-center-1"
+!colspan=2|Item
+|-
+|{{plinkt|Asgarnian ale}}
+|-
+|{{plinkt|Asgoldian ale}}
+|-
+|{{plinkt|Beer}}
+|-
+|{{plinkt|Beer tankard}}
+|-
+|{{plinkt|Braindeath 'rum'}}
+|-
+|{{plinkt|Brandy}}
+|-
+|{{plinkt|Bucket of milk}}
+|-
+|{{plinkt|Cavefish}}
+|-
+|{{plinkt|Choc saturday}}
+|-
+|{{plinkt|Chopped garlic}}
+|-
+|{{plinkt|Chopped ugthanki}}
+|-
+|{{plinkt|Cider}}
+|-
+|{{plinkt|Cup of tea}}
+|-
+|{{plinkt|Damp egg}}
+|-
+|{{plinkt|Dirty blast}}
+|-
+|{{plinkt|Dyed orange}}
+|-
+|{{plinkt|Enchanted bear}}
+|-
+|{{plinkt|Enchanted beef}}
+|-
+|{{plinkt|Enchanted chicken}}
+|-
+|{{plinkt|Enchanted rat}}
+|-
+|{{plinkt|Elven dawn}}
+|-
+|{{plinkt|Fat snail}}
+|-
+|{{plinkt|Fruit blast}}
+|-
+|{{plinkt|Garlic}}
+|-
+|{{plinkt|Garlic powder}}
+|-
+|{{plinkt|Greenman's ale(m)}}
+|-
+|{{plinkt|Guppy}}
+|-
+|{{plinkt|Hangover cure}}
+|-
+|{{plinkt|Infernal eel}}
+|-
+|{{plinkt|Kebab mix}}
+|-
+|{{plinkt|Lean snail}}
+|-
+|{{plinkt|Milky mixture}}
+|-
+|{{plinkt|Mint cake}}
+|-
+|{{plinkt|Nettle tea}}
+|-
+|{{plinkt|Pat of butter}}
+|-
+|{{plinkt|Pineapple punch}}
+|-
+|{{plinkt|Poison chalice}}
+|-
+|{{plinkt|Poisoned cheese}}
+|-
+|{{plinkt|Sacred eel}}
+|-
+|{{plinkt|Seasoned chompy}}
+|-
+|{{plinkt|Seasoned sardine}}
+|-
+|{{plinkt|Servery cooked meat}}
+|-
+|{{plinkt|Servery meat pie}}
+|-
+|{{plinkt|Servery pineapple pizza}}
+|-
+|{{plinkt|Servery plain pizza}}
+|-
+|{{plinkt|Servery potato}}
+|-
+|{{plinkt|Servery stew}}
+|-
+|{{plinkt|Short green guy}}
+|-
+|{{plinkt|Slop of compromise}}
+|-
+|{{plinkt|Spicy maggots}}
+|-
+|{{plinkt|Spooky egg}}
+|-
+|{{plinkt|Sweetcorn}}
+|-
+|{{plinkt|Tetra}}
+|-
+|{{plinkt|Ugthanki & onion}}
+|-
+|{{plinkt|Ugthanki & tomato}}
+|-
+|{{plinkt|Wizard blizzard}}
+|}
+
+==Trivia==
+* When the city of Dorgesh-Kaan was first released in March of 2007, there was a bug that allowed players to sell food to the gourmets for prices far higher than intended, up to 2,147,483,647 gp.{{CiteDiscord|author=Mod Ash|url=https://discord.com/channels/324132423636090880/431834766325841920/1304512347456667679|date=8 November 2024|archiveurl=https://reldo.runescape.wiki/i/27962703#chat-messages-431834766325841920-1304512347456667679|archivedate=7 March 2026|quote=Goblins be weird. Did you ever hear about the bug back in ~2006-7 where you could ask them for immense sums like 2b and they might actually just hand it over? It arose because of an INT overflow in the code that wasn't well sanitised, so the goblin might think the number was reasonable when it really wasn't.|image=Ash Dorgesh-Kaan market trading glitch 1.png}} If a player would offer to sell the food item for more than the maximum number of coins, the interaction would immediately end due to a bounds check.{{CiteDiscord|author=Mod Ash|url=https://discord.com/channels/324132423636090880/431834766325841920/1407637968457302147|date=20 August 2025|archiveurl=https://reldo.runescape.wiki/i/27962702#chat-messages-431834766325841920-1407637968457302147|archivedate=7 March 2026|quote=Little-known detail about that bug, in case anyone's interested...
+If you typed a huge number that was UNDER the 2.147b cap, the internal calculations could overflow the INT limit, sometimes landing on plausible-looking positive values that the game would deem acceptable, so it'd agree to the trade - using the huge number you typed.<br>
+QA had obviously been told to do some bounds-checking, as one would expect.<br>
+But if you typed a huge number that was OVER the 2.147b cap, the game would simply reject it and end the dialogue completely. The tester experienced this, considered that it was handling the bounds-checking satisfactorily, and signed it off.<br>
+For OSRS, if you type a huge number that's over the 2.147b cap, the game just interprets it as being the 2.147b max INT, so that you get a big number like you apparently wanted - it's hopefully a bit more intuitive for the player than having the game just ignore the input.|image=Ash Dorgesh-Kaan market trading glitch 2.png}} However, if one were to offer slightly less than this sum, the game would move to the next step in the calculation, which was to apply the multiplier to the proffered sum in order to determine how many (if any) of that food item the gourmet would like to buy. This calculation could overflow the maximum integer limit, returning an acceptable sum to the gourmet. They would then agree to buy the item for the value originally entered by the player.
+:This unintended interaction was very quickly discovered by a player who reported it to Jagex, and returned the coins gained through this bug.{{CiteGeneral|author=Grimy_Bunyip|url=https://forum.tip.it/topic/325099-future-update-discussions/page/97/#comment-5073438|title=Future Update Discussions|postdate=30 October 2011|archiveurl=https://reldo.runescape.wiki/i/27963962|archivedate=2 May 2026|notes=A player writing up some information disclosed during {{RSL|RuneFest 2011}} documented the following exchange: "[What's the biggest bug?] when we released the city of dorgeshuun, you could sell a piece of cheese to the merchants for 600m gp, but fortunately only one person found that out and told us immediately. He was even so nice he gave us the money back."}}
+
+==References==
+{{Reflist}}
+
+{{Activities}}
+{{Dorgesh-Kaan}}

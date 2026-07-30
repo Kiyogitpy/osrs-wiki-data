@@ -1,0 +1,111 @@
+{{Infobox Item
+|name = Bone mace
+|image = [[File:Bone mace.png]]
+|release = [[24 January]] [[2024]]
+|update = Scurrius, the Rat King
+|members = Yes
+|quest = No
+|tradeable = No
+|equipable = Yes
+|stackable = No
+|noteable = No
+|options = Wield, Drop
+|examine = A spiky mace hardened with Scurrius' spine.
+|value = 1
+|alchable = No
+|weight = 1.814
+|id = 28792
+|leagueRegion = Misthalin
+}}
+[[File:Bone mace detail.png|left|130px]]
+The '''bone mace''' is a weapon requiring level 50 [[Attack]] to wield. It is made by combining a [[rune mace]] with [[Scurrius' spine]] at an [[anvil]], requiring a [[hammer]] and level 35 [[Smithing]] to do so; players without the required level can alternatively pay [[Historian Aldo]] 50,000 [[coins]] to create it on their behalf. The mace has almost identical stats to the [[dragon mace]], missing only the 5 [[prayer bonus]].
+
+As a [[rat bone weapon]], it is effective against all types of [[rat (attribute)|rats]] by adding 10 damage to the player's [[maximum hit]].{{CiteTwitter|author=Mod Ash|url=https://twitter.com/JagexAsh/status/1754468057638973449|date=5 February 2024|archiveurl=https://reldo.runescape.wiki/i/106036|archivedate=5 February 2024|quote=Looks like a static +10 in the code, from what I can see.}} Additionally, it has no attack cooldown when attacking the [[Giant rat (Scurrius)|giant rats]] that [[Scurrius]] summons. The mace '''cannot be used''' against any other type of monster (including manual cast [[spell]]s); doing so will yield the game message {{Mes|You can only use this weapon against rats.}}
+
+==Combat stats==
+{{Infobox Bonuses
+|astab = +40
+|aslash = -2
+|acrush = +60
+|amagic = 0
+|arange = 0
+|dstab = 0
+|dslash = 0
+|dcrush = 0
+|dmagic = 0
+|drange = 0
+|str = +55
+|rstr = 0
+|mdmg = 0
+|prayer = 0
+|slot = weapon
+|speed = 4
+|attackrange = 1
+|combatstyle = Spiked
+|image = [[File:Bone mace equipped male.png|130px]]
+|altimage = [[File:Bone mace equipped female.png|140px]]
+}}
+
+{{CombatStyles|Spiked|speed=4|attackrange=1|attack range=1}}
+
+==Creation==
+<tabber>
+|-|Smithing = 
+{{Recipe
+|skill1 = Smithing
+|skill1lvl = 35
+|skill1exp = 300
+|skill1boostable = yes
+|members = yes
+|ticks = 5
+|tools = Hammer
+|facilities = Anvil
+|mat1 = Rune mace
+|mat2 = Scurrius' spine
+|output1 = Bone mace
+|output1subtxt = Smithing
+}}
+|-|Historian Aldo =
+{{Recipe
+|members = Yes
+|ticks = 0
+|facilities = Historian Aldo
+|mat1 = Rune mace
+|mat2 = Scurrius' spine
+|mat3 = Coins
+|mat3quantity = 50000
+|mat3cost = 1
+|output1 = Bone mace
+|output1subtxt = Historian Aldo
+}}
+</tabber>
+
+==Used in recommended equipment==
+{{Used in recommended equipment|Bone mace}}
+
+==Gallery==
+<gallery mode="packed" heights="200" style="text-align:left">
+Scurrius, the Rat King (1).png|Concept art for the bone weapons, by [[Mod Jerv]].
+Rat bone weapons original suggestion.jpg|The inspiration behind the [[rat bone weapons]], originating from a player suggestion.
+</gallery>
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 31 January 2024
+|update = Scurrius & DT2 Combat Achievements
+|change = The weapon can now be used against [[Combat dummy space|dummies]] within a [[player-owned house]].
+}}
+{{Subject changes footer}}
+
+==Trivia==
+* The weapon seems to resemble a flail, rather than a mace. The former is a weapon that has a striking head connected to a handle via a chain or rope, while the latter consists of only a handle with a striking head attached directly on top.
+* The weapon shares attack animations with the two-handed [[Verac's flail]] despite the Bone mace being one-handed.
+* The rat bone weapons were based on a suggestion by a user named ''N1nja_P1g'', and was credited by [[Mod Jerv]] for the suggestion that inspired the in-game designs.{{CiteTwitter|author=Mod Jerv|url=https://twitter.com/JagexJerv/status/1750118834327982369|date=24 January 2024|archiveurl=https://reldo.runescape.wiki/i/108643|archivedate=2 February 2023|quote=I would like to shout out @N1nja_P1g for the awesome player suggestions that helped inspire the final designs. Especially the addition of stinky cheese and the mace!}}
+
+==References==
+{{reflist}}
+
+{{Scurrius}}
+{{Crush weapons}}
+{{Attribute_affinities}}

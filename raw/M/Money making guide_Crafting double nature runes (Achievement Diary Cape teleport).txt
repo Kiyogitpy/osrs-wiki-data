@@ -1,0 +1,116 @@
+{{Mmgtable
+|Activity = Crafting double [[nature rune]]s with the [[achievement diary cape]] teleport<ref>This guide only covers the [[achievement diary cape]] teleport method. Players interested in other methods may refer to the training guide section on [[Pay-to-play Runecraft training#Levels 91–95/99: Double nature runes|nature runecrafting]].'''</ref>
+|Category = Skilling
+|Image = [[File:Nature Altar inside.png|300px]]
+|Item =
+* [[Achievement diary cape]]
+* [[Colossal pouch]]
+* A full set of the [[Raiments of the Eye]]
+* Runes for [[NPC Contact]] ({{Plinkp|Cosmic rune}}{{Plinkp|Astral rune}} and [[air staff]])
+* [[Desert amulet 4]] to restore stamina at the [[Elidinis Statuette]]
+* Access to the nature altar (one of [[Nature talisman]], [[Catalytic talisman]], [[Runecraft cape]] or [[Hat of the eye]] attuned to nature or catalytic tiara)
+* [[Runecraft cape]] or [[Max cape]] to save needing to bring runes for NPC Contact to repair pouches (optional)
+* [[Rune pouch]] to store runes for NPC Contact (optional)
+* [[Weight-reducing clothing]] (optional)
+* [[Ring of endurance]] with at least 500 charges (optional)
+*Note: Since the [[Update:Run Energy Changes]] on 8 January 2025, most of the recommendations for run energy can be disregarded if your Agility level is high enough.
+|Location = [[Nature Altar]]
+|Members = Yes
+|Experience1 = Runecraft
+|Experience1num = {{#expr:66*9}}
+|kph = 110
+|kph name = Trips per hour 
+|isperkill = y
+|Input1 = Pure essence
+|Input1num = 66
+|Input2 = NPC Contact
+|Input2num = 0.125
+|Input2value = {{GEP|Astral rune|1}} + {{GEP|Cosmic rune|1}}
+|Output1 = Nature rune
+|Output1num = 132
+|Output2 = Nature rune
+|Output2num = 132*0.6
+|Output2note = (additional runes from [[Raiments of the Eye]])
+|Intensity = High
+|Quest = All quests (requirement for the [[Achievement diary cape]])
+|Skill =
+* {{SCP|Runecraft|91+}}
+* All [[Achievement diary cape#Requirements|skills required for the achievement diary cape]]
+|SkillCategory = Runecraft
+|Details = 
+<references/>
+{{Equipment
+|align = right
+|head = Hat of the eye
+|cape = Achievement diary cape
+|neck = Desert amulet 4
+|weapon = Staff of air
+|torso = Robe top of the eye
+|legs = Robe bottoms of the eye
+|gloves = Graceful gloves
+|boots = Boots of the eye
+|ring = Ring of endurance
+}}
+{{Inventory
+|align = right
+|1 = Colossal pouch
+|2 = Pure essence
+|3 = Pure essence
+|4 = Pure essence
+|5 = Pure essence
+|6 = Pure essence
+|7 = Pure essence
+|8 = Pure essence
+|9 = Pure essence
+|10 = Pure essence
+|11 = Pure essence
+|12 = Pure essence
+|13 = Pure essence
+|14 = Pure essence
+|15 = Pure essence
+|16 = Pure essence
+|17 = Pure essence
+|18 = Pure essence
+|19 = Pure essence
+|20 = Pure essence
+|21 = Pure essence
+|22 = Pure essence
+|23 = Pure essence
+|24 = Pure essence
+|25 = Pure essence
+|26 = Pure essence
+|27 = Pure essence
+|28 = Rune pouch
+}}
+{{Rune pouch
+| align = right
+| 1 = Astral rune
+| 2 = Cosmic rune
+| 3 = Nature rune
+}}
+'''Note for Ironmen: [[Ali's Discount Wares]] will buy unlimited [[nature runes]] for {{Coins|90}} each. Assuming 110 trips per hour, this method produces {{Coins|{{#expr:66*2*1.6*110*90}}}} worth of nature runes per hour if sold to Ali.
+<br>
+<br>
+The listed profit rate assumes 110 trips per hour, but 120-125 trips per hour can be achieved when tick perfect. This includes the time required to repair the pouch and restore stamina. 
+<br>
+<br>
+Because this method relies heavily on [[achievement diary cape]] teleports, the "Menu Entry Swapper" plugin on [[RuneLite]] is highly recommended since it allows players to configure 1-click teleports for the cape if the "Teleport submenus" setting is toggled on. Without the plugin, players must navigate a sub-menu for each teleport, though this can still be done efficiently by using keyboard shortcuts. The plugin can also be used to swap the left click option on the colossal pouch to "Empty" when outside of the bank interface and "Fill" when inside.
+<br>
+<br>
+To begin a trip, use the achievement diary cape in your inventory to teleport to [[Kaleb Paramaya]]. Climb down the ladder, run north-east to the agility shortcut, then run north to the [[Nature Altar]]. Craft runes at the altar, teleport to the bank to retrieve more essence, then repeat the process. The player can keep the camera facing east for the entire trip.
+<br>
+<br>
+For banking, players should use either the achievement diary cape teleport to [[Jarr]] or the [[Crafting cape]] teleport. Using the crafting cape teleport places the player a few tiles closer to the bank, but using the Jarr teleport allows the player to bring one additional essence each trip. All things considered, the Jarr teleport is very slightly (<1%) more efficient, assuming it is configured for 1-click teleports each way (e.g. left-click to Jarr and shift-click to Kaleb Paramaya).
+<br>
+<br>
+If not using [[Runecraft cape]] or [[Max cape]], the [[Colossal pouch]] will degrade every 8 trips, which reduces its capacity from 40 to 35 essence. When this happens, players can use the [[NPC Contact]] spell to contact the [[Dark Mage]] and repair the pouch. As soon as the Dark Mage responds with "''Fine. A simple transfiguration spell should resolve things for you''", the pouch will be repaired and you may exit the dialogue without going any further.
+<br>
+<br>
+When run energy is almost depleted, players should use the equipped [[desert amulet 4]] to teleport to [[Nardah]] and restore their stamina at the [[Elidinis Statuette]]. Ideally, this should be done immediately before the player would otherwise teleport to the bank or to Kaleb Paramaya in order to minimize the disruption to the trip.
+<br>
+<br>
+This guide assumes players will carry 66 [[essence]] each trip (40 in the pouch + 26 in the inventory). For players under level 99, this is accomplished by equipping the achievement diary cape, attuning the [[hat of the eye]] to a [[nature tiara|nature]] or [[catalytic tiara]], and storing nature runes in the rune pouch each trip before banking. However, if navigating to the equipment tab to use the cape teleports adds even one tick on average to the trips, it is more efficient to keep the cape in the inventory and equip a weight reducing cape instead. Players with the Runecraft cape or max cape equipped can still bring 66 essence per trip, while achievement diary cape will take an inventory slot, the rune pouch does not need to be brought as the Runecraft cape removes the need for NPC contact.
+<br>
+When using a similar technique, but using [[karamja gloves 3]] or [[karamja gloves 4|4]] instead of the diary cape, players should expect to achieve 70-75 trips per hour.
+}}
+{{Money making}}

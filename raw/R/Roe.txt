@@ -1,0 +1,87 @@
+{{External|rs}}
+{{Otheruses|def=no|the Hallowed Sepulchre reward|Ring of endurance|the Guardians of the Rift reward|Ring of the elements}}
+{{Infobox Item
+|name = Roe
+|image = [[File:Roe.png]]
+|release = [[3 July]] [[2007]]
+|update = Barbarian Training
+|members = Yes
+|quest = No
+|tradeable = Yes
+|equipable = No
+|stackable = No
+|noteable = Yes
+|edible = Yes
+|options = Eat, Drop
+|examine = Roe, or cheap fishy eggs.
+|value = 20
+|weight = 0.050
+|exchange = Yes
+|id = 11324
+}}
+[[File:Roe detail.png|left|100px]]
+'''Roe''' is a food and ingredient used in the [[Barbarian Herblore]] to make [[Barbarian Training#Enhancing Potions|Barbarian mixes]]. It can be obtained by using a [[knife]] to cut open [[Leaping salmon]] and [[Leaping trout]], which are caught through [[Barbarian Training#Barbarian Fishing|Barbarian fishing]] with the [[Barbarian rod]]. The chance of receiving roe scales off [[Cooking]] level, and depends on which fish is being cut. 
+
+Roe can be used with the respective two dose potions to make [[Attack mix]], [[Strength mix]], [[Restore mix]], [[Antipoison mix]], and [[Relicym's mix]]. All other Barbarian mixes require [[caviar]] as the additional ingredient. Roe can also be eaten to restore 3 [[hitpoints]] or used as bait to catch more fish while Barbarian fishing.
+
+Players training fishing can either deposit the roe at a nearby bank such as the Bank Chest at [[Barbarian Assault]] for later use, or use the roe along with the [[fish offcuts]] as baits for more Barbarian fishing. Roe is only used as bait when there are no other fishing bait types or offcuts in the inventory.   
+==Creation==
+===Leaping trout===
+{{Recipe
+|skill1 = Cooking
+|skill1lvl = 1
+|skill1exp = 10
+|members = Yes
+|ticks = 0
+|ticksnote = Auto-cutting leaping fish is 3 ticks
+|tools = Knife
+|mat1 = Leaping trout
+|output1 = Roe
+|output1quantity = {{#expr:99/150}}
+|output1quantitynote = Expected quantity scales with the player's [[Cooking]] level, with 0.0067 (1/150) at level 1 and 0.66 (99/150) at level 99.
+|output2 = Fish offcuts
+|output2quantity = {{#expr:1/2 * 99/150}}
+|output2quantitynote = There is a 50% (1/2) chance of receiving offcuts after successfully cutting a leaping trout into roe.
+}}
+===Leaping salmon===
+{{Recipe
+|skill1 = Cooking
+|skill1lvl = 1
+|skill1exp = 10
+|members = Yes
+|ticks = 0
+|ticksnote = Auto-cutting leaping fish is 3 ticks
+|tools = Knife
+|mat1 = Leaping salmon
+|output1 = Roe
+|output1quantitynote = Expected quantity scales with the player's [[Cooking]] level, with 0.0125 (1/80) at level 1 and 1.0 (80/80) at level 80.
+|output2 = Fish offcuts
+|output2quantity = {{#expr:3/4}}
+|output2quantitynote = There is a 75% (3/4) chance of receiving offcuts after successfully cutting a leaping salmon into roe.
+}}
+===Creation chance===
+{{Skilling success chart|label=Roe creation chance|xlabel=Cooking Level|showbefore=no|caviar=yes
+|label1=Leaping salmon|denom1=80|req1=1|color1=pink|image1=Leaping salmon.png
+|label2=Leaping trout|denom2=150|req2=1|color2=gray|image2=Leaping trout.png
+}}
+
+==Products==
+{{Uses material list|Roe}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 16 October 2024
+|update = Halloween 2024
+|change = 
+* Roe can now be added to a [[reagent pouch]].
+* Wearing [[prescription goggles]] will now save roe when making [[barbarian potion]]s.
+}}
+{{Subject changes
+|date = 16 November 2022
+|update = Poll 77 Changes & More
+|change = Cutting leaping fish is now automatic upon using a knife on one, though manually cutting them remains faster.
+}}
+{{Subject changes footer}}
+
+{{Barbarian Training}}

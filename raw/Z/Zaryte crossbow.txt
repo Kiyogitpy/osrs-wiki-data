@@ -1,0 +1,185 @@
+{{Infobox Item
+|name = Zaryte crossbow
+|image = [[File:Zaryte crossbow.png]]
+|release = [[5 January]] [[2022]]
+|update = Nex: The Fifth General
+|members = Yes
+|quest = No
+|tradeable = Yes
+|equipable = Yes
+|stackable = No
+|noteable = Yes
+|options = Wield, Drop
+|examine = A weapon born out of conflict.
+|value = 990000
+|weight = 6.001
+|exchange = Yes
+|id = 26374
+|leagueRegion = Asgarnia
+}}
+[[File:Zaryte crossbow detail.png|left|150px]]
+The '''Zaryte crossbow''' is a [[ranged weapon]] that requires a [[Ranged]] level of 80 to wield, and can fire up to [[dragon bolts]]. The crossbow has an [[attack range]] of 8, and the longrange combat style will increase it by 2. It is only outclassed by the [[dragon hunter crossbow]] when fighting [[draconic]] monsters. This item counts as a [[Zaros]] item in the [[God Wars Dungeon]].
+
+The crossbow itself is crafted by attaching a [[nihil horn]], obtained as a rare drop from [[Nex]], with an [[Armadyl crossbow]] and 250 [[nihil shard]]s. The Zaryte crossbow counts as a [[Zaros]]ian item, but not as an [[Armadyl]]ean item in the [[God Wars Dungeon]]. In addition, the crossbow possesses a [[special attack]] as well as a [[passive effect]], both of which synergise extremely well with the effects of [[enchanted bolts]].
+
+The Zaryte crossbow is primarily used for its special attack, which can deal a guaranteed 110 damage when used with [[ruby bolts (e)]] against high-health enemies. Additionally, it is the strongest weapon against non-draconic enemies weak to heavy Ranged attacks, such as [[the Leviathan]].
+
+==Combat stats==
+{{Infobox Bonuses
+|astab = 0
+|aslash = 0
+|acrush = 0
+|amagic = 0
+|arange = +110
+|dstab = +14
+|dslash = +14
+|dcrush = +12
+|dmagic = +15
+|drange = +16
+|str = 0
+|rstr = 0
+|mdmg = 0
+|prayer = +1
+|slot = weapon
+|speed = 6
+|attackrange = 8
+|combatstyle = Crossbow
+|image = [[File:Zaryte crossbow equipped male.png|180px]]
+|altimage = [[File:Zaryte crossbow equipped female.png|180px]]
+}}
+
+{{CombatStyles|Crossbow|speed=6|attackrange=8}}
+
+==Passive effect==
+The Zaryte crossbow has a [[passive effect]] that strengthens the effects of [[enchanted bolt]]s by 10%. For example, with [[ruby bolts (e)|enchanted ruby bolts]], the bolt's special effect, ''Blood Forfeit'', would deal 22% of the opponent's current [[hitpoints]] with a cap of 110 damage, rather than the usual 20% damage and 100 hitpoints damage cap. 
+
+Because of the way the game handles rounding, the passive effect does not apply to [[Jade bolts (e)|jade]], [[Topaz bolts (e)|red topaz]], and [[sapphire bolts (e)|sapphire]] bolts.
+
+{| class="wikitable align-center-1"
+|+
+! colspan="2" | Bolt type
+! Effect
+|-
+| {{plinkt|Opal bolts (e)}}
+| rowspan="2" | Added damage is increased from [visible ranged / 10] to [visible ranged / 9].
+|-
+| {{plinkt|Opal dragon bolts (e)}}
+|-
+| {{plinkt|Pearl bolts (e)}}
+| rowspan="2" | Added damage is increased from [visible ranged / 15] to [visible ranged / 13] for fiery targets; [visible ranged / 20] to [visible ranged / 18] for all others.
+|-
+| {{plinkt|Pearl dragon bolts (e)}}
+|-
+| {{plinkt|Sapphire bolts (e)}}
+| rowspan="2" | PvM: prayer drain is increased from [target's ranged level / 10] to [floor(target's ranged level / 10) * 1.1].
+PvP: prayer drain is increased from [attacker's visible ranged level / 20] to [attacker's visible ranged level / 18].
+|-
+| {{plinkt|Sapphire dragon bolts (e)}}
+|-
+|-
+| {{plinkt|Emerald bolts (e)}}
+| rowspan="2" | Starting poison damage is increased from 5 to 6.
+|-
+| {{plinkt|Emerald dragon bolts (e)}}
+|-
+| {{plinkt|Ruby bolts (e)}}
+| rowspan="2" | Damage is increased from 20% of target's current hitpoints to 22%, and the damage cap is increased to 110.
+|-
+| {{plinkt|Ruby dragon bolts (e)}}
+|-
+| {{plinkt|Diamond bolts (e)}}
+| rowspan="2" | Max hit is increased from 115% of normal max hit to 126%.{{CiteTwitter|author=Mod Ash|url=https://twitter.com/JagexAsh/status/1691880489802445187|date=16 August 2023|archiveurl=https://reldo.runescape.wiki/i/104479|archivedate=16 August 2023|quote=[Does this mean Diamond bolts (e) are 126.5% when using ZCB? (110% x 115%)] It still rounds down to the integer, so 126%.}}
+|-
+| {{plinkt|Diamond dragon bolts (e)}}
+|-
+| {{plinkt|Dragonstone bolts (e)}}
+| rowspan="2" | Dragonfire damage is increased from [visible ranged * 20%] to [visible ranged * 22%].
+|-
+| {{plinkt|Dragonstone dragon bolts (e)}}
+|-
+| {{plinkt|Onyx bolts (e)}}
+| rowspan="2" | Max hit is increased from 120% of normal max to 132%.{{CiteTwitter|author=Mod Ash|url=https://twitter.com/JagexAsh/status/1691025838311903232|date=14 August 2023|archiveurl=https://reldo.runescape.wiki/i/106004|archivedate=14 August 2023|quote=132% - it's being 110% x 120%, avoiding rounding down at this step.}}
+|-
+| {{plinkt|Onyx dragon bolts (e)}}
+|}
+
+==Special attack==
+[[File:Evoke.gif|thumb|280px|A player performing the Zaryte crossbow's special attack, ''Evoke'', with [[Diamond bolts (e)|enchanted diamond bolts]].]]
+The Zaryte crossbow has a [[special attack]], ''Evoke'', which consumes 75% of the player's special attack energy. The special attack provides doubled accuracy for the attack, and guarantees the special effect of any [[enchanted bolt]]s used, provided that the player lands a [[successful hit]] on the target.
+
+[[Enchanted ruby bolts]] are the most popular bolts to use with ''Evoke'' in most [[boss]] encounters, as successful hits can guarantee that up to 110 damage is dealt. Unless the enemy has high Ranged defence or low health (with diminishing returns below 500), this makes the Zaryte crossbow one of the most powerful special attack weapons in the game, dealing an extremely high amount of damage reliably. For prolonged encounters, wearing the [[lightbearer]] will make this combination even more effective.
+
+Coupled with natural ruby bolt procs, this special attack is also popular for speed-based [[Combat Achievement]] tasks where frequent high hits are necessary.
+
+==Creation==
+[[File:Enchant bolts.gif|frame|A player creates the Zaryte crossbow.]]
+{{Recipe
+|members = Yes
+|ticks = 6
+|mat1 = Armadyl crossbow
+|mat2 = Nihil horn
+|output1 = Zaryte crossbow
+|mat3 = Nihil shard
+|mat3quantity = 250
+}}
+
+==Comparison between other ranged weapons==
+{{Ranged weapons comparison}}
+
+==Used in recommended equipment==
+{{Used in recommended equipment|Zaryte crossbow}}
+
+==Gallery==
+<gallery mode="packed" heights="150" style="text-align:left">
+Nex Rewards - Updated (7).jpg|Concept art of the Zaryte crossbow by [[Mod Jerv]].
+</gallery>
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 25 January 2023
+|update = Wilderness Boss Rework
+|change = The interaction between the Zaryte crossbow [[special attack]] and [[Sapphire bolts (e)|enchanted Sapphire bolts]]'s Clear Mind effect has been adjusted.
+}}
+{{Subject changes
+|date = 11 January 2023
+|update = Secrets of the North & More!
+|change = The item has been added to the Grand Exchange's [[Grand_Exchange#Items_regulated_via_item_sink|item sink list]].
+}}
+{{Subject changes
+|date = 16 February 2022
+|update = 9th Birthday Event
+|change = Using the crossbow's special attack now correctly applies the teleport-blocking effect that exists when using offensive special attacks in PvP combat.
+}}
+{{Subject changes
+|date = 12 January 2022
+|update = Nex Changes & Tweaks
+|change = The crossbow's passive effect has been added to the [[Worn Equipment]] set bonus interface.
+}}
+{{Subject changes
+|date = 5 January 2022
+|update = Nex: The Fifth General
+|poll = Nex and Old School's Economy Poll
+|change = The item is now obtainable.
+}}
+{{Subject changes
+|date = 16 December 2021
+|update = Christmas 2021
+|change = The item was added to the game, but was unobtainable.
+}}
+{{Subject changes footer}}
+
+==Trivia==
+* Unlike other [[Crossbow (weapon)|crossbows]], the Zaryte crossbow grants defensive bonuses.
+* It is one of two crossbows with a [[Prayer]] bonus, the other being the [[Armadyl crossbow]] from which it is crafted. 
+
+==References==
+{{Reflist}}
+
+{{Upgraded equipment}}
+{{Crossbow}}
+{{Ranged weapons}}
+{{God Wars Dungeon}}
+[[Category:Weapons with Special attacks]]
+[[Category:Items subject to Grand Exchange item sink]]
+[[Category:Upgraded equipment]]

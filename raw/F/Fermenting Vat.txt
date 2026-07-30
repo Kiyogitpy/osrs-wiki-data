@@ -1,0 +1,110 @@
+{{otheruses|the vat used in general brewing|vat used during the fight with [[Duke Sucellus]]|Fermentation Vat}}
+{{External|rs}}
+{{Infobox Scenery
+|version1 = Empty
+|version2 = Water
+|version3 = Barley
+|version4 = Bad ale
+|version5 = Bad cider
+|name = Fermenting Vat
+|image1 = [[File:Fermenting Vat (empty).png|250x250px]]
+|image2 = [[File:Fermenting Vat (water).png|250x250px]]
+|image3 = [[File:Fermenting Vat (barley).png|250x250px]]
+|image4 = [[File:Fermenting Vat (bad ale).png|250x250px]]
+|image5 = [[File:Fermenting Vat (bad cider).png|250x250px]]
+|release = [[11 July]] [[2005]]
+|update = Farming
+|members = Yes
+|quest = No
+|location = [[Keldagrim]]<br/>[[Port Phasmatys]]<br/>[[Aldarin]]
+|options = None
+|examine1 = This vat is empty.
+|examine2 = This vat is filled with water.
+|examine3 = This vat contains a mixture of water and barley malt.
+|examine4 = This vat is filled with bad ale.
+|examine5 = This vat is filled with bad cider.
+|map = No
+|id1 = 23931,11670,24956
+|id2 = 23932
+|id3 = 23935
+|id4 = 23933
+|id5 = 23934
+}}
+
+'''Fermenting vats''' are used in [[brewing]] to prepare the various types of [[ale]]s and [[cider]] as part of the [[Cooking]] [[skill]]. There are four fermenting vats in ''Gielinor''. One is located in eastern [[Keldagrim]], on the {{FloorNumber|uk=1}} of the [[Laughing Miner Pub]]. The other vats are located in [[Port Phasmatys]] underneath the [[The Green Ghost]] pub, in the [[Moonrise Brewery and Winery]] on [[Aldarin]] island in [[Varlamore]], and in the [[Burgh de Rott]] [[Myreque Hideout]].
+
+To use the vats, brewing ingredients must be put into them, followed by waiting until it is done. On average this takes 26 hours, then players must drain the vat with the [[Valve (brewing)|valve]] into the nearby [[Barrel (brewing)|barrel]] and then collect it with either 8 [[beer glass]]es or 2 [[calquat keg]]s.
+
+==Locations==
+{{ObjectTableHead}}
+{{ObjectLocLine
+|name = Fermenting Vat
+|location = {{FloorNumber|uk=1}} of the [[Laughing Miner Pub]] in eastern [[Keldagrim]]
+|members = Yes
+|mapID = 10
+|plane = 1
+|x:2917,y:10194
+|mtype = pin
+|leagueRegion = Fremennik
+}}
+{{ObjectLocLine
+|name = Fermenting Vat
+|location = Basement of [[The Green Ghost]] in [[Port Phasmatys]]
+|members = Yes
+|mapID = 14
+|plane = 0
+|x:3679,y:9889
+|mtype = pin
+|leagueRegion = Morytania
+}}
+{{ObjectLocLine
+|name = Fermenting Vat
+|location = Ground Floor of the [[Moonrise Brewery and Meadery]] on [[Aldarin]]
+|members = Yes
+|mapID = 0
+|plane = 0
+|x:1359,y:2924
+|mtype = pin
+|leagueRegion = Varlamore
+}}
+{{ObjectLocLine
+|name = Fermenting Vat
+|location = [[Myreque Hideout]] inside [[Burgh de Rott]] (after completion of [[The Blood Moon Rises]])
+|members = Yes
+|mapID = -1
+|plane = 0
+|x:3495,y:9628
+|mtype = pin
+|leagueRegion=Morytania
+}}
+{{ObjectTableBottom}}
+
+==Brewing Process==
+===Ales===
+The main ingredients for ales are: 2 [[bucket of water]], 2 [[barley malt]], 1 [[ale yeast]], and optionally: 1 [[the stuff]]
+{{Instructions
+|step1 = Use 2 [[bucket of water]] on the [[fermenting vat]]
+|step2 = Use 2 [[barley malt]] on the fermenting vat
+|step3 = ''Optional:'' Use 1 [[the stuff]] on the fermenting vat, increasing the chance to mature the ale from 5% to 64%
+|step4 = Use the ingredients specific to the brew type you want to make
+|step5 = Use 1 [[ale yeast]] on the fermenting vat
+|step6 = Wait for 3 x 640 minute cycles (with the stuff added, between 3 x 640 and 16 x 640 minutes)
+|step7 = Use the valve to drain the completed ale into the barrel
+|step8 = Use 8 [[beer glass]]es or 2 [[calquat keg]]s on the barrel full of the completed ale
+}}
+
+===Cider===
+The main ingredients for cider are: 4 buckets of [[apple mush]], 1 [[ale yeast]]
+{{Instructions
+|step1 = Use 4 buckets of [[apple mush]] on the [[fermenting vat]]
+|step2 = Use 1 [[ale yeast]] on the fermenting vat
+|step3 = Wait for three 640 minutes farming cycles
+|step6 = Use the valve to drain the completed ale into the barrel
+|step7 = Use 8 [[beer glass]]es or 2 [[calquat keg]]s on the barrel full of the completed cider
+}}
+
+==Products==
+{{Uses facility list|Brewery}}
+
+{{Brewing}}
+[[Category:Drinks]]

@@ -1,0 +1,49 @@
+{{Otheruses|cooked swordtip squid|the raw form|Raw swordtip squid}}
+{{Infobox Item
+|name = Swordtip squid
+|image = [[File:Swordtip squid.png]]
+|release = [[19 November]] [[2025]]
+|update = Sailing is OUT TODAY!
+|members = Yes
+|quest = No
+|tradeable = Yes
+|equipable = No
+|stackable = No
+|noteable = Yes
+|options = Eat, Drop
+|examine = Doesn't look too appetising, but looks can be deceiving.
+|value = 100
+|weight = 0.450
+|exchange = Yes
+|id = 31556
+}}
+[[File:Swordtip squid detail.png|130px|left]]
+'''Swordtip squid''' is a type of [[fish]] that restores 15 [[Hitpoints]] when eaten. It can be obtained by cooking [[raw swordtip squid]] on a [[fire]] or [[cooking range]], requiring level 56 [[Cooking]] and granting 150 experience when successful.
+
+When cooking there is a chance to fail, resulting in [[burnt swordtip squid]]. The [[burn rate]] decreases as the player's Cooking level increases, and it will stop burning entirely at level 91, or 85 if using a cooking range.
+
+==Creation==
+{{Recipe
+|skill1 = Cooking
+|skill1lvl = 56
+|skill1boostable = Yes
+|skill1exp = 150
+|members = Yes
+|ticks = 4
+|facilities = Cooking range
+|mat1 = Raw swordtip squid
+|output1 = Swordtip squid
+}}
+
+===Cooking chance===
+{{DropLogProject|jagex=yes|success=yes}}
+
+{{Skilling success chart|label=Swordtip squid cooking chance|showbefore=no
+|label1=Fire|low1=-150|high1=295|req1=56|color1=orange|image1=Firemaking icon.png
+|label2=Range|low2=-150|high2=325|req2=56|color2=saddlebrown|image2=Cooking range icon.png
+|label3=Hosidius +5%|low3=-138|high3=337|req3=56|color3=red|image3=Cooking range icon.png
+|label4=Hosidius +10%|low4=-125|high4=350|req4=56|color4=blue|image4=Cooking range icon.png
+}}
+
+{{Fish}}
+{{Sailing resources}}

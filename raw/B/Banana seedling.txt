@@ -1,0 +1,113 @@
+{{External|rs}}
+{{Infobox Item
+|version1 = Unwatered
+|version2 = Watered
+|name1 = Banana seedling
+|name2 = Banana seedling (w)
+|image1 = [[File:Banana seedling.png]]
+|image2 = [[File:Banana seedling (w).png]]
+|release = [[11 July]] [[2005]]
+|update = Farming
+|members = Yes
+|quest = No
+|tradeable = No
+|equipable = No
+|stackable = No
+|noteable = No
+|options = Drop
+|examine1 = A banana tree seed has been sown in this plant pot.
+|examine2 = A banana tree seed has been sown and watered in this plant pot.
+|value = 1
+|weight = 0.907
+|id1 = 5481
+|id2 = 5489
+}}
+{{Synced switch
+|version1 = [[File:Banana seedling detail.png|left|120px]]
+|version2 = [[File:Banana seedling (w) detail.png|left|120px]]
+}}
+A '''banana seedling''' is created by sowing a [[banana tree seed]] in a [[plant pot]] filled with soil with a [[gardening trowel]]. Once watered, it will grow into a [[banana sapling]]. A banana sapling requires level 33 Farming to plant in a [[Fruit tree patch#Fruit tree patches|fruit tree patch]].
+
+==Farming info==
+{{Farming page|Banana tree (Farming)}}
+
+==Creation==
+===Planting===
+{{Recipe
+|skill1 = Farming
+|skill1lvl = 33
+|skill1boostable = Yes
+|skill1exp = 0
+|members = Yes
+|ticks = 0
+|tools = Gardening trowel
+|mat1 = Filled plant pot
+|mat2 = Banana tree seed
+|output1 = Banana seedling
+|output1cost = No
+|output1subtxt = Planting
+}}
+
+===Watering===
+{{Recipe
+|skill1 = Farming
+|skill1lvl = 33
+|skill1boostable = Yes
+|skill1exp = 0
+|members = Yes
+|ticks = 0
+|tools = Watering can
+|mat1 = Banana seedling
+|mat1cost = No
+|output1 = Banana seedling
+|output1pic = Banana seedling (w)
+|output1cost = No
+|output1subtxt = Watering
+}}
+
+==Products==
+===Planted===
+{{Uses material list|Banana seedling}}
+
+===Watered===
+{{Uses material list|Banana seedling (w)}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes 
+|date = 10 January 2019
+|update = The Kebos Lowlands
+|change = The watered version was graphically updated to distinguish it from the unwatered version.
+}}
+{{Subject changes
+|date = 30 January 2014
+|update = Patch Notes (30 January 2014)
+|change = The watered version was renamed from "Banana seedling" to "Banana seedling (w)".
+}}
+{{Subject changes
+|date = 11 July 2005
+|update = Farming
+|change = *The items were made obtainable.
+*The items were renamed from "Plant pot" to "Banana seedling".
+*The items' examines were changed from "''Farming skill coming soon!''"
+}}
+{{Subject changes
+|date = 6 June 2005
+|update = Seeds, Bankspace And Advisors
+|change = The items were added to the game cache.
+}}
+{{Subject changes footer}}
+
+===Gallery (historical)===
+{|style="text-align: center" cellpadding="15"
+|[[File:Banana seedling (w) (v1) detail.png|center|300x150px]]
+|[[File:Banana seedling (w) detail.png|center|300x150px]]
+|-
+|[[File:Banana seedling (w) v1.png|center]]
+|[[File:Banana seedling (w).png|center]]
+|-
+|6 June 2005 –<br/>10 January 2019
+|10 January 2019 –<br/>present
+|}
+
+{{Seedling}}

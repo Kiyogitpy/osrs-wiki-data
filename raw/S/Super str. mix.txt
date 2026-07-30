@@ -1,0 +1,96 @@
+{{External|rs=Super strength mix}}
+{{Infobox Item
+|defver = 2
+|version1 = 1 dose
+|version2 = 2 dose
+|bucketname1 = (1)
+|bucketname2 = (2)
+|name1 = Super str. mix(1)
+|name2 = Super str. mix(2)
+|image1 = [[File:Super str. mix(1).png]]
+|image2 = [[File:Super str. mix(2).png]]
+|release = [[3 July]] [[2007]]
+|update = Barbarian Training
+|members = Yes
+|quest = No
+|tradeable = Yes
+|equipable = No
+|stackable = No
+|noteable = Yes
+|options = Drink, Empty, Drop
+|examine1 = One dose of fishy super Strength potion.
+|examine2 = Two doses of fishy super Strength potion.
+|value1 = 110
+|value2 = 165
+|weight1 = 0.045
+|weight2 = 0.075
+|exchange = Yes
+|id1 = 11487
+|id2 = 11485
+}}
+{{Synced switch
+|version1 = [[File:Super str. mix(1) detail.png|left|130px]]
+|version2 = [[File:Super str. mix(2) detail.png|left|130px|class=pageimage]]
+}}
+'''Super str. mix''' is a [[barbarian potion]] that [[boosts]] a player's [[Strength]] level by 5-19 and heals 6 [[Hitpoints]]. It is made by adding [[caviar]] to a [[super strength(2)]], requiring level 59 [[Herblore]] and giving 42 [[experience]]. This mix can only be created after completing the [[Herblore]] part of the [[Barbarian Training]] [[miniquest]] with [[Otto Godblessed]].
+
+Drinking a sip of the potion gives the message ''"You drink the lumpy potion"''. If the player drinks all doses or empties the potion, it will become a regular empty [[vial]]. 
+
+==Strength boost by level==
+{| class="wikitable" style="text-align:center;"
+!{{SCP|Strength}} Level
+!Boost
+!{{SCP|Strength}} Level
+!Boost
+!{{SCP|Strength}} Level
+!Boost
+|-
+|'''1-6'''||+5||'''34-39'''||+10||'''67-73'''||+15
+|-
+|'''7-13'''||+6||'''40-46'''||+11||'''74-79'''||+16
+|-
+|'''14-19'''||+7||'''47-53'''||+12||'''80-86'''||+17
+|-
+|'''20-26'''||+8||'''54-59'''||+13||'''87-93'''||+18
+|-
+|'''27-33'''||+9||'''60-66'''||+14||'''94-99'''||+19
+|}
+==Creation==
+{{Recipe
+|skill1 = Herblore
+|skill1lvl = 59
+|skill1boostable = Yes
+|skill1exp = 42
+|notes = {{SCP|Quest}} Learn [[Barbarian_Training#Barbarian_Herblore| Barbarian Herblore]]
+|members = Yes
+|ticks = 1
+|mat1 = Super strength(2)
+|mat2 = Caviar
+|output1 = Super str. mix(2)
+}}
+
+==Item sources==
+===Super str. mix(1)===
+{{Drop sources|Super str. mix(1)}}
+
+===Super str. mix(2)===
+{{Drop sources|Super str. mix(2)}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 15 April 2016
+|update = Bank Placeholder Feedback Changes
+|change = Half full potions could now be turned into bank placeholders.
+}}
+{{Subject changes
+|date = 26 February 2015
+|update = The Grand Exchange
+|change = The item was renamed from "Sup. str. mix" to "Super str. mix".
+}}
+{{Subject changes footer}}
+
+{{Potions}}
+[[Category:Items storable in the potion storage]]
+[[Category:Temporary skill boost]]
+[[Category:Strength boosting items]]

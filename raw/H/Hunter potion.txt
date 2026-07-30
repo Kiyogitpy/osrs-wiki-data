@@ -1,0 +1,91 @@
+{{External|rs}}
+{{Infobox Item
+|defver = 4
+|version1 = 1 dose
+|version2 = 2 dose
+|version3 = 3 dose
+|version4 = 4 dose
+|bucketname1 = (1)
+|bucketname2 = (2)
+|bucketname3 = (3)
+|bucketname4 = (4)
+|name1 = Hunter potion(1)
+|name2 = Hunter potion(2)
+|name3 = Hunter potion(3)
+|name4 = Hunter potion(4)
+|image1 = [[File:Hunter potion(1).png]]
+|image2 = [[File:Hunter potion(2).png]]
+|image3 = [[File:Hunter potion(3).png]]
+|image4 = [[File:Hunter potion(4).png]]
+|release = [[21 November]] [[2006]]
+|update = HUNTER SKILL!
+|members = Yes
+|quest = No
+|tradeable = Yes
+|equipable = No
+|stackable = No
+|noteable = Yes
+|options = Drink, Empty, Drop
+|examine1 = 1 dose of Hunter potion.
+|examine2 = 2 doses of Hunter potion.
+|examine3 = 3 doses of Hunter potion.
+|examine4 = 4 doses of Hunter potion.
+|value1 = 6
+|value2 = 9
+|value3 = 12
+|value4 = 15
+|weight1 = 0.020
+|weight2 = 0.025
+|weight3 = 0.030
+|weight4 = 0.035
+|exchange = Yes
+|id1 = 10004
+|id2 = 10002
+|id3 = 10000
+|id4 = 9998
+}}
+{{Synced switch
+|version1 = [[File:Hunter potion(1) detail.png|left|130x200px]]
+|version2 = [[File:Hunter potion(2) detail.png|left|130x200px]]
+|version3 = [[File:Hunter potion(3) detail.png|left|130x200px]]
+|version4 = [[File:Hunter potion(4) detail.png|left|130x200px|class=pageimage]]
+}}
+'''Hunter potions''' are [[potions]] that boost your [[Hunter]] level by 3. Players with at least 53 [[Herblore]] can make this potion. The required ingredients are one clean [[avantoe]] and [[kebbit teeth dust]]. 120 Herblore experience is given per potion made. A player can obtain kebbit teeth dust by using a [[pestle and mortar]] on [[kebbit teeth]]. These teeth are loot from hunting [[sabre-toothed kebbit]]s.
+
+After [[Barbarian Training#Barbarian Herblore|Barbarian Herblore Training]] is completed, [[caviar]] can be added to a hunter potion(2) to produce a [[hunting mix]]. This requires 58 Herblore and provides 40 Herblore experience. A hunting mix has 2 doses, each of which heals 6 [[Hitpoints]] in addition to the normal hunter potion boost.
+
+==Creation==
+{{Recipe
+|skill1 = Herblore
+|skill1lvl = 53
+|skill1boostable = Yes
+|skill1exp = 120
+|members = Yes
+|ticks = 2
+|mat1 = Avantoe potion (unf)
+|mat2 = Kebbit teeth dust
+|output1 = Hunter potion(3)
+}}
+==Products==
+{{Uses material list|Hunter potion(1)|Hunter potion(2)|Hunter potion(3)|Hunter potion(4)}}
+
+==Price per dose==
+{{Price per dose|Hunter potion}}
+
+==Item sources==
+===Hunter potion(3)===
+{{Drop sources|Hunter potion(3)}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 15 April 2016
+|update = Bank Placeholder Feedback Changes
+|change = Half full potions could now be turned into bank placeholders.
+}}
+{{Subject changes footer}}
+
+{{Potions}}
+[[Category:Items storable in the potion storage]]
+[[Category:Temporary skill boost]]
+[[Category:Hunter boosting items]]

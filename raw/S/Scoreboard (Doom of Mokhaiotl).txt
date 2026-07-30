@@ -1,0 +1,55 @@
+{{Infobox Scenery
+|name = Scoreboard
+|image = [[File:Scoreboard (Doom of Mokhaiotl).png|250x250px]]
+|release = [[23 July]] [[2025]]
+|update = Varlamore: The Final Dawn Out Now
+|members = Yes
+|quest = No
+|location = [[Ruins of Mokhaiotl]]
+|options = Read, General-stats, Delve-stats
+|examine = Details some interesting statistics.
+|map = {{Map|name=Scoreboard|x=1314|y=9547|plane=0|r=4|mapID=-1|mtype=pin}}
+|id = 57288
+}}
+A '''scoreboard''' can be found within the [[Ruins of Mokhaiotl]], showing statistics related to the [[Doom of Mokhaiotl]].
+
+Unlike other bosses with scoreboards, the Doom's scoreboard has two unique interactions:
+* '''General stats''', which records both the player's and global's deepest delve, deaths, best time and deep delves conducted.
+* '''Delve stats''', which records both the player's and global's delves, amount of times that delve was completed and best time.
+
+Times on the scoreboard are displayed to the nearest second, or nearest millisecond if the '''Enable precise timing''' [[setting]] is enabled.
+
+As of [[1 July]] [[2026]], the total deep delves are '''24,343,775''', total deaths are '''17,532,455''', the global best time (1-8) is '''5:40.80''', and the global deepest delve is '''243'''.
+
+As of [[1 July]] [[2026]], the global delve statistics are as shown in the table below:
+{| class="wikitable"
+|-
+! Delve !! Total completions !! Best Time (m:s.ms)
+|-
+| 1 || {{+=|int|35,655,862|echo=2}}|| 0:14.40
+|-
+| 2 || {{+=|int|34,314,859|echo=2}} || 0:16.20
+|-
+| 3 || {{+=|int|31,428,452|echo=2}} || 0:28.80
+|-
+| 4 || {{+=|int|27,464,389|echo=2}} || 0:30.00
+|-
+| 5 || {{+=|int|23,080,730|echo=2}} || 0:37.20
+|-
+| 6 || {{+=|int|19,129,473|echo=2}} || 0:40.20
+|-
+| 7 || {{+=|int|14,903,355|echo=2}} || 0:35.40
+|-
+| 8 || {{+=|int|7,860,419|echo=2}} || 0:41.40
+|-
+| 8+ || {{+=|int|16,483,364|echo=2}} || 0:40.20
+|-
+! Total 
+| {{Formatexpr|{{#var:int}}}} || ---
+|}
+
+[[File:Doom of Mokhaiotl scoreboard.png|thumb|left|Reading the scoreboard (General-stats)]]
+[[File:Doom of Mokhaiotl delve scoreboard.png|thumb|left|Reading the scoreboard (Delve-stats)]]
+
+{{Doom of Mokhaiotl}}
+{{Global scoreboard}}

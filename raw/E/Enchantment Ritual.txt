@@ -1,0 +1,126 @@
+{{Infobox Activity
+|name = Enchanted Ritual
+|image = [[File:Forestry - enchantment ritual.png|250px]]
+|release = [[25 October]] [[2023]]
+|update = Forestry: Part Two
+|type = Forestry
+|members = Yes
+|location = Various
+|skills = [[Woodcutting]]
+|currency = [[Anima-infused bark]]
+|map = No
+|leagueRegion = General
+}}
+'''Enchantment Ritual''' is a [[Forestry event]] where players attempt to help a [[Dryad]] complete an eight-step ritual by standing on [[Ritual circle|ritual circles]] that are unique to its group.
+
+==Overview==
+The goal of this event is for players to recognise and stand on a ritual circle that is unique to its group. There are five ritual circles with one unique circle that a player must stand on; this will complete one step out of eight to complete the ritual. Eligible players can earn both [[anima-infused bark]] and [[Woodcutting]] experience. However, players who do not stand on the correct circle do not get any rewards for the step, as well as a decrease in bonus rewards. Players can prevent this with a strategy of creating shape and coloured pairs; afterwards, the player must stand on the one circle without a pair. At the end of the event, eligible players can also receive bonus anima bark, Woodcutting experience, and a chance of receiving a [[Petal garland]], depending on the individual's performance.
+
+==How to play==
+The length of this event is two minutes, which includes eight correct steps; each step spawns five ritual circles, with one circle being the "odd one out". Each ritual circle may have one shape and one colour from the following:
+
+Colour - Blue, Green, Red, and Yellow
+
+Shape - Hexagon, Square, Star, and Triangle
+
+To determine the unique circle, pair up two circles with matching shapes; these circles are not unique since they have a common shape. Then, pair up two circles with matching colours; these circles are not unique since they have a common colour. The circle that is not paired is considered unique, and the player must stand on it within 15 seconds (or 25 ticks equivalent) of the group spawning. An example of this is shown below:
+
+<gallery mode="nolines" widths="120" heights="120">
+File:Ritual_circle_(green)_(triangle).png|alt=|Not Unique
+File:Ritual_circle_(blue)_(star).png|alt=|'''Unique'''
+File:Ritual_circle_(red)_(square).png|alt=|Not Unique
+File:Ritual_circle_(red)_(triangle).png|alt=|Not Unique
+File:Ritual_circle_(green)_(square).png|alt=|Not Unique
+</gallery>
+
+To determine the unique ritual circle in this example, pair the two triangles and squares together, and pair the two orange and green colours together. The player must stand on the '''blue star circle''' since that circle was not involved in creating similar pairs. It may be useful to cast prayer spells such as [[Redemption]] to tell other players where to stand, especially if other players are on the mobile client.
+
+Each player standing on the correct ritual circle receives an average of 20.8 anima bark and Woodcutting experience depending on the player's Woodcutting level, as described below. Bonuses of each are also rewarded when the event concludes. One only has to stand on the correct circle at the end of those 15 seconds to get experience, so if you time it right, it is possible to keep cutting wood until the very last moment to get full rewards.
+
+==Rewards==
+{{DropLogProject|kills=1690331}}
+Eligible players can receive Woodcutting experience and anima bark during the event, and bonus portions of each upon completing it. There is also a small chance to receive the cosmetic [[petal garland]].
+
+===Experience===
+During the event, players receive experience based on their Woodcutting level each time they stand on the correct circle. Players who level up during the event will only get experience based on their previous level. Visible and invisible [[Woodcutting#Temporary boosts|Woodcutting boosts]] increase the level used in the calculation, and boosts from the [[Lumberjack outfit|Lumberjack]] and [[Forestry outfit]]s apply to the final total.
+
+:<math>Experience\ = 2 \times Woodcutting\ level\ + 60</math>
+
+At the end of the event, bonus Woodcutting experience is awarded according Woodcutting level and how many steps were completed successfully. All boosts apply in the same way as above.
+
+:<math>Bonus\ experience\ = 2 \times correct\ steps\ \times Woodcutting\ level\ + 55</math>
+
+===Petal garland===
+When receiving the Petal garland, a game message in the chatbox will state {{mes|The Dryad also hands you a Petal garland.}} This reward is merely cosmetic and does not grant any boosts. However, it can be traded into the [[Friendly Forester]] for 150 anima bark.
+
+{{DropsTableHead|leagueRegion=General}}
+{{DropsLineReward|name=Petal garland|quantity=1|rarity=1/30|raritynotes={{Refn|group=d|1/30 per event, not per ritual step.{{CiteTwitter|author=Mod Ash|url=https://twitter.com/JagexAsh/status/1722239434819829871|date=8 November 2023|archiveurl=https://archive.is/tIDE2|archivedate=8 November 2023|quote=[(...) Does the number of ritual steps completed in the Dryad forestry event affect the chance of receiving a petal garland?] Looks like a flat rate, unaffected by any factors, from what I see in my colleagues' code there.}}}}|gemw=no}}
+{{DropsTableBottom}}
+
+===Anima bark===
+During the event, either 20 or 21 anima-infused bark (20.8 on average) are awarded each time the player stands on the correct circle.
+
+{{DropsTableHead|dropversion=During event|leagueRegion=General}}
+{{DropsLineReward|name=Anima-infused bark|quantity=20|rarity=1/5|gemw=no}}
+{{DropsLineReward|name=Anima-infused bark|quantity=21|rarity=4/5|gemw=no}}
+{{DropsTableBottom}}
+
+On completion, approximately 17.9 bonus bark are given for each step completed successfully. Players who are ineligible for full rewards but still complete steps receive only one bonus bark.
+
+{{DropsTableHead|dropversion=Bonus|leagueRegion=General}}
+{{DropsLineReward|name=Anima-infused bark|quantity=1-144|rarity=Always|gemw=no}}
+{{DropsTableBottom}}
+<!-- all of these averages are n or n+1, e.g. 17.9 means you get 17x 10% of the time and 18x 90% of the time; it's not possible to get 16 or 19 for example. -->
+{| class="wikitable alternating-rows" style="text-align:center"
+!Correct<br>steps
+!Average<br>bark
+|-
+|Ineligible || 1
+|-
+|1 || 17.9
+|-
+|2 || 35.8
+|-
+|3 || 53.7
+|-
+|4 || 71.6
+|-
+|5 || 89.6
+|-
+|6 || 107.5
+|-
+|7 || 125.4
+|-
+|8 || 143.3
+|}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 5 February 2025
+|update = Royal Titans
+|change = The drop rate for the Petal Garland has been adjusted to 1 in 30 (previously 1 in 50).
+}}
+{{Subject changes
+|date = 6 March 2024
+|update = Miscellaneous Quality of Life Changes
+|change = * Unique drops from forestry events are now received in the inventory, provided that there is space.
+* The dryad event is no longer blocked by wandering NPCs in tight-spaced areas.
+}}
+
+{{Subject changes
+|date = 14 February 2024
+|update = Barbarian Training, Forestry Changes & More
+|change = * Players who are not present when an event spawns will now only receive 1 Woodcutting experience, and are no longer eligible for any rewards, even if they were on the same world.
+* The chance of a forestry event spawning has been adjusted, increasing the time between them. To compensate, the chance of unique rewards has been increased.
+* Event-triggering items have been removed. Any remaining items prior to this update were converted to coins based on its Grand Exchange price.
+}}
+{{Subject changes footer}}
+
+==Trivia==
+* Using the combination formula, there are 4,368 unique groups of five ritual circles calculated by <sub>16</sub>C<sub>5</sub>, or:  <math>\frac{16!}{5!(16-5)!} = \frac{16!}{5!(11)!} = 4,368</math>
+
+==References==
+{{Reflist}}
+
+{{Forestry}}

@@ -1,0 +1,106 @@
+{{Infobox Item
+|version1 = Closed
+|version2 = Open
+|name1 = Small fur pouch
+|name2 = Small fur pouch (open)
+|image1 = [[File:Small fur pouch.png]]
+|image2 = [[File:Small fur pouch (open).png]]
+|release1 = [[20 March]] [[2024]]
+|release2 = [[24 April]] [[2024]]
+|update1 = Varlamore: Part One
+|update2 = Varlamore Tweaks, GameJam V Commences & More!
+|members = Yes
+|quest = No
+|tradeable = No
+|equipable = No
+|stackable = No
+|noteable = No
+|options1 = Fill, Empty, Check, Open, Destroy
+|options2 = Fill, Empty, Check, Close, Destroy
+|examine = A small pouch for carrying animal furs.
+|value = 3000
+|weight = 1.000
+|id1 = 29299
+|id2 = 29466
+}}
+{{Synced switch
+|version1 = [[File:Small fur pouch detail.png|left|130px]]
+|version2 = [[File:Small fur pouch (open) detail.png|left|130px]]
+}}
+'''Small fur pouches''' are an item that can store up to 14 furs acquired from [[hunter creatures]]. They are made with level 35 [[Crafting]] from 4 [[larupia fur]], as well as a [[needle]] and [[thread]], granting 20 Crafting experience. A [[costume needle]] can also be used in place of the regular needle and thread.
+
+Players can right-click to open the pouch, which will have furs that the player acquires from hunting to be automatically placed inside the pouch, provided there is space for it. Players can check the contents of the pouch by selecting the "Check" right-click option, which tells the number of furs the player has inside. Players may empty the pouch at a [[bank]] or a [[bank deposit box]] by right-clicking "Empty" on the item whilst the bank interface is open.
+
+A small fur pouch is required to make a [[medium fur pouch]], alongside level 50 Crafting and 3 [[graahk fur]].
+
+The pouch shares its inventory with every pouch you own. This means creating multiple pouches will not let you store more furs. If you have multiple pouches in your inventory, and destroy any of the other pouches, all contents throughout your inventory and bank will be removed. 
+
+[[Tatty fur]]s cannot be stored in the pouch.
+
+==Creation==
+{{Tabber
+|tab1 = Needle
+|tab2 = Costume needle
+|tab1content = 
+{{Recipe
+|skill1 = Crafting
+|skill1lvl = 35
+|skill1boostable = Yes
+|skill1exp = 20
+|tools = Needle
+|members = yes
+|ticks = 3
+|mat1 = Larupia fur
+|mat1quantity = 4
+|mat2 = Thread
+|mat2quantity = 0.2
+|output1 = Small fur pouch
+|output1cost = no
+|output1subtxt = Needle
+}}
+|tab2content =
+{{Recipe
+|skill1 = Crafting
+|skill1lvl = 35
+|skill1boostable = Yes
+|skill1exp = 20
+|tools = Costume needle
+|members = yes
+|ticks = 3
+|mat1 = Larupia fur
+|mat1quantity = 4
+|output1 = Small fur pouch
+|output1cost = no
+|output1subtxt = Costume needle
+}}
+}}
+
+==Products==
+{{Uses material list|Small fur pouch}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 24 April 2024
+|update = Varlamore Tweaks, GameJam V Commences & More!
+|change =
+* The pouch can now be opened or closed. When open, the pouch will fill up with their respective resources.
+* The pouch can now be emptied directly into the [[bank]].
+* The closed variant's inventory icon has been [[graphically updated]].
+}}
+{{Subject changes footer}}
+
+===Gallery (historical)===
+{|style="text-align: center" cellpadding="15"
+|[[File:Small fur pouch detail v1.png|center|300x150px]]
+|[[File:Small fur pouch detail.png|center|300x150px]]
+|-
+|[[File:Small fur pouch v1.png|center]]
+|[[File:Small fur pouch.png|center]]
+|-
+|20 March 2024 –<br/>24 April 2024
+|24 April 2024–<br/>present
+|}
+
+{{Storage Items}}
+{{Hunter}}

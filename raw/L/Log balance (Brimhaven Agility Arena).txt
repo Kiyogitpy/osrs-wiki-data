@@ -1,0 +1,37 @@
+{{External|rs}}
+{{Infobox Scenery
+|name = Log balance
+|image = [[File:Brimhaven Agility Arena - Log balance.png]]
+|release = [[27 July]] [[2004]]
+|update = Agility, Potions and Parties!
+|members = Yes
+|location = [[Brimhaven Agility Arena]]
+|options = Walk-on
+|examine = I can balance on this log.
+|map = {{Map|2767,9579|2794,9584|2805,9551|plane=3|mapID=-1|mtype=pin}}
+|id = 3553,3554
+}}
+The '''log balance''' is an [[Agility]] obstacle found within the [[Brimhaven Agility Arena]]. Failing to cross will cause the player to fall and take damage; they will need to go up a nearby climbing rope to get back onto the course.
+
+The amount of damage dealt by the fall is based on the player's current health, according to the formula below.{{CiteTwitter|author=Mod Ash|url=https://twitter.com/JagexAsh/status/707860724291411969|date=10 March 2016|archiveurl=https://web.archive.org/web/20200430184728/https://twitter.com/JagexAsh/status/707860724291411969|archivedate=30 April 2020|quote=[(...) while on the subject whats the math behind the damage the obstacles deal? it seems to decrease w/ hp] ((HP * 5) / 100) + 2}}
+
+<math>\left\lfloor \frac{ \text{Hitpoints} \cdot 5}{100} \right\rfloor + 2</math>
+
+==Agility info==
+{{Agility info
+|name = Log Balance
+|version1 = Standard
+|version2 = Karamja gloves
+|level = 1
+|xp1 = 12
+|xp2 = 13.2
+|course = [[Brimhaven Agility Arena]]
+|type = Obstacle
+}}
+
+==References==
+{{Reflist}}
+
+{{Brimhaven Agility Arena}}
+{{Agility course obstacles}}
+[[Category:Needs skilling success chart]]

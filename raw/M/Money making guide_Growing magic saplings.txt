@@ -1,0 +1,208 @@
+{{Mmgtable recurring
+|Activity = Growing [[magic sapling]]s
+|Category = Processing (Sapling)
+|Activity Time = 10
+|Recurrence Time = 240 minutes
+|Image = {{Money making guide/Growing saplings|Magic|Magic seed}}
+|Input1 = Magic seed
+|Input1num = 200
+|Input2 = Filled plant pot
+|Input2num = 200
+|Input3 = Astral rune
+|Input3num = 8
+|Intensity = Moderate
+|Item = {{Coins|25,000,000}}+ recommended<br/>[[Steam battlestaff]]<br/>[[Gardening trowel]]
+|Location = [[Grand Exchange]]
+|Members = Yes
+|Other = [[Lunar Spellbook]]
+|Other Benefits = {{SCP|Magic|{{Formatexpr|65*68}}}}
+|Output1 = Magic sapling
+|Output1num = 200
+|Quest = [[Dream Mentor]]
+|Skill = {{SCP|Farming|75}}<br/>{{SCP|Magic|68}}<br/>{{SCP|Combat|85}} needed for [[Dream Mentor]], to unlock the spell "[[Humidify]]"
+|Details = [[Magic sapling]]s are used to train [[Farming]]. Because it is time consuming and gives little to no experience, planting the [[magic seed]]s in [[filled plant pot]]s to grow saplings is often skipped in favour of buying the saplings directly from the [[Grand Exchange]]. This opens up an opportunity to grow magic saplings for profit. Like all methods involving large amounts of buying and selling, which require a relatively high capital to start, it is recommended to test the market by growing one sapling first to make sure it is profitable. This guide assumes all magic seeds are purchased on the Grand Exchange.
+
+To plant the seeds in the pots, use one of them on the other with a [[gardening trowel]] in your inventory. This produces a [[seedling]]. When all the plant pots are filled with seeds, cast [[Humidify]] to water them. These watered seedlings will take approximately five minutes to turn into saplings, but this will happen even when [[bank]]ed. Repeating this process quickly will make around 1,700 saplings an hour.
+
+Saplings can also be watered with [[watering can]]s instead of Humidify, however this makes the process far more click-intensive and time-consuming.
+
+Please note that magic seeds have a relatively low [[Grand Exchange#Buying limit|buying limit]], so you may want to stock up on them beforehand, or grow several different trees at once. 
+It is especially recommended to put in low buy offers overnight and slow sell the finished saplings, as the margins are already small relative to the price of a magic seed, and the GE tax eats heavily into the profit anyway.
+
+Once you've finished making the saplings, sell them on the Grand Exchange. 
+
+If for whatever reason magic trees aren't possible for you, this method can be very profitable with other seeds as well. Use this table to determine what the best seed for you is.
+}}
+{|class="wikitable sortable"
+!Tree seed
+!Farming level required
+!Seed price
+!Sapling price
+!Profit per seed
+!Profit per hour (1700 estimate)
+!Seed Volume
+!Sapling Volume
+|-
+|[[Acorn]]
+|15
+|{{Coins|{{GEP|Acorn}}}}
+|{{Coins|{{GEP|Oak sapling}}}}
+|{{Coins|{{ #expr:( {{ GEP|Oak sapling }} - {{ GEP|Oak sapling }} * 0.02 - {{ GEP|Acorn }} - {{ GEP|Filled plant pot }} - ( {{ GEP|Astral rune }} / 25 ) ) }} }}
+|{{Coins|{{ #expr:( ( {{ GEP|Oak sapling }} - {{ GEP|Oak sapling }} * 0.02 - {{ GEP|Acorn }} - {{ GEP|Filled plant pot }} - ( {{GEP|Astral rune}} / 25 ) ) * 1700 ) }} }}
+|{{GEVolume|Acorn}}
+|{{GEVolume|Oak sapling}}
+|-
+|[[Apple tree seed]]
+|27
+|{{Coins|{{GEP|Apple tree seed}}}}
+|{{Coins|{{GEP|Apple sapling}}}}
+|{{Coins|{{ #expr:( {{ GEP|Apple sapling }} - {{ GEP|Apple sapling }} * 0.02 - {{ GEP|Apple tree seed }} - {{ GEP|Filled plant pot }} - ( {{ GEP|Astral rune }} / 25 ) ) }} }}
+|{{Coins|{{ #expr:( ( {{ GEP|Apple sapling }} - {{ GEP|Apple sapling }} * 0.02  - {{ GEP|Apple tree seed }} - {{ GEP|Filled plant pot }} - ( {{GEP|Astral rune}} / 25 ) ) * 1700 ) }} }}
+|{{GEVolume|Apple tree seed}}
+|{{GEVolume|Apple sapling}}
+|-
+|[[Willow seed]]
+|30
+|{{Coins|{{GEP|Willow seed}}}}
+|{{Coins|{{GEP|Willow sapling}}}}
+|{{Coins|{{ #expr:( {{ GEP|Willow sapling }} - {{ GEP|Willow sapling }} * 0.02 - {{ GEP|Willow seed }} - {{ GEP|Filled plant pot }} - ( {{ GEP|Astral rune }} / 25 ) ) }} }}
+|{{Coins|{{ #expr:( ( {{ GEP|Willow sapling }} - {{ GEP|Willow sapling }} * 0.02 - {{ GEP|Willow seed }} - {{ GEP|Filled plant pot }} - ( {{GEP|Astral rune}} / 25 ) ) * 1700 ) }} }}
+|{{GEVolume|Willow seed}}
+|{{GEVolume|Willow sapling}}
+|-
+|[[Banana tree seed]]
+|33
+|{{Coins|{{GEP|Banana tree seed}}}}
+|{{Coins|{{GEP|Banana sapling}}}}
+|{{Coins|{{ #expr:( {{ GEP|Banana sapling }} - {{ GEP|Banana sapling }} * 0.02 - {{ GEP|Banana tree seed }} - {{ GEP|Filled plant pot }} - ( {{ GEP|Astral rune }} / 25 ) ) }} }}
+|{{Coins|{{ #expr:( ( {{ GEP|Banana sapling }} - {{ GEP|Banana sapling }} * 0.02 - {{ GEP|Banana tree seed }} - {{ GEP|Filled plant pot }} - ( {{GEP|Astral rune}} / 25 ) ) * 1700 ) }} }}
+|{{GEVolume|Banana tree seed}}
+|{{GEVolume|Banana sapling}}
+|-
+|[[Teak seed]]
+|35
+|{{Coins|{{GEP|Teak seed}}}}
+|{{Coins|{{GEP|Teak sapling}}}}
+|{{Coins|{{ #expr:( {{ GEP|Teak sapling }} - {{ GEP|Teak sapling }} * 0.02 - {{ GEP|Teak seed }} - {{ GEP|Filled plant pot }} - ( {{ GEP|Astral rune }} / 25 ) ) }} }}
+|{{Coins|{{ #expr:( ( {{ GEP|Teak sapling }} - {{ GEP|Teak sapling }} * 0.02 - {{ GEP|Teak seed }} - {{ GEP|Filled plant pot }} - ( {{GEP|Astral rune}} / 25 ) ) * 1700 ) }} }}
+|{{GEVolume|Teak seed}}
+|{{GEVolume|Teak sapling}}
+|-
+|[[Orange tree seed]]
+|39
+|{{Coins|{{GEP|Orange tree seed}}}}
+|{{Coins|{{GEP|Orange sapling}}}}
+|{{Coins|{{ #expr:( {{ GEP|Orange sapling }} - {{ GEP|Orange sapling }} * 0.02 - {{ GEP|Orange tree seed }} - {{ GEP|Filled plant pot }} - ( {{ GEP|Astral rune }} / 25 ) ) }} }}
+|{{Coins|{{ #expr:( ( {{ GEP|Orange sapling }} - {{ GEP|Orange sapling }} * 0.02 - {{ GEP|Orange tree seed }} - {{ GEP|Filled plant pot }} - ( {{GEP|Astral rune}} / 25 ) ) * 1700 ) }} }}
+|{{GEVolume|Orange tree seed}}
+|{{GEVolume|Orange sapling}}
+|-
+|[[Curry tree seed]]
+|42
+|{{Coins|{{GEP|Curry tree seed}}}}
+|{{Coins|{{GEP|Curry sapling}}}}
+|{{Coins|{{ #expr:( {{ GEP|Curry sapling }} - {{ GEP|Curry sapling }} * 0.02 - {{ GEP|Curry tree seed }} - {{ GEP|Filled plant pot }} - ( {{ GEP|Astral rune }} / 25 ) ) }} }}
+|{{Coins|{{ #expr:( ( {{ GEP|Curry sapling }} - {{ GEP|Curry sapling }} * 0.02 - {{ GEP|Curry tree seed }} - {{ GEP|Filled plant pot }} - ( {{GEP|Astral rune}} / 25 ) ) * 1700 ) }} }}
+|{{GEVolume|Curry tree seed}}
+|{{GEVolume|Curry sapling}}
+|-
+|[[Maple seed]]
+|45
+|{{Coins|{{GEP|Maple seed}}}}
+|{{Coins|{{GEP|Maple sapling}}}}
+|{{Coins|{{ #expr:( {{ GEP|Maple sapling }} - {{ GEP|Maple sapling }} * 0.02 - {{ GEP|Maple seed }} - {{ GEP|Filled plant pot }} - ( {{ GEP|Astral rune }} / 25 ) ) }} }}
+|{{Coins|{{ #expr:( ( {{ GEP|Maple sapling }} - {{ GEP|Maple sapling }} * 0.02 - {{ GEP|Maple seed }} - {{ GEP|Filled plant pot }} - ( {{GEP|Astral rune}} / 25 ) ) * 1700 ) }} }}
+|{{GEVolume|Maple seed}}
+|{{GEVolume|Maple sapling}}
+|-
+|[[Pineapple seed]]
+|51
+|{{Coins|{{GEP|Pineapple seed}}}}
+|{{Coins|{{GEP|Pineapple sapling}}}}
+|{{Coins|{{ #expr:( {{ GEP|Pineapple sapling }} - {{ GEP|Pineapple sapling }} * 0.02 - {{ GEP|Pineapple seed }} - {{ GEP|Filled plant pot }} - ( {{ GEP|Astral rune }} / 25 ) ) }} }}
+|{{Coins|{{ #expr:( ( {{ GEP|Pineapple sapling }} - {{ GEP|Pineapple sapling }} * 0.02 - {{ GEP|Pineapple seed }} - {{ GEP|Filled plant pot }} - ( {{GEP|Astral rune}} / 25 ) ) * 1700 ) }} }}
+|{{GEVolume|Pineapple seed}}
+|{{GEVolume|Pineapple sapling}}
+|-
+|[[Mahogany seed]]
+|55
+|{{Coins|{{GEP|Mahogany seed}}}}
+|{{Coins|{{GEP|Mahogany sapling}}}}
+|{{Coins|{{ #expr:( {{ GEP|Mahogany sapling }} - {{ GEP|Mahogany sapling }} * 0.02 - {{ GEP|Mahogany seed }} - {{ GEP|Filled plant pot }} - ( {{ GEP|Astral rune }} / 25 ) ) }} }}
+|{{Coins|{{ #expr:( ( {{ GEP|Mahogany sapling }} - {{ GEP|Mahogany sapling }} * 0.02 - {{ GEP|Mahogany seed }} - {{ GEP|Filled plant pot }} - ( {{GEP|Astral rune}} / 25 ) ) * 1700 ) }} }}
+|{{GEVolume|Mahogany seed}}
+|{{GEVolume|Mahogany sapling}}
+|-
+|[[Papaya tree seed]]
+|57
+|{{Coins|{{GEP|Papaya tree seed}}}}
+|{{Coins|{{GEP|Papaya sapling}}}}
+|{{Coins|{{ #expr:( {{ GEP|Papaya sapling }} - {{ GEP|Papaya sapling }} * 0.02 - {{ GEP|Papaya tree seed }} - {{ GEP|Filled plant pot }} - ( {{ GEP|Astral rune }} / 25 ) ) }} }}
+|{{Coins|{{ #expr:( ( {{ GEP|Papaya sapling }} - {{ GEP|Papaya sapling }} * 0.02 - {{ GEP|Papaya tree seed }} - {{ GEP|Filled plant pot }} - ( {{GEP|Astral rune}} / 25 ) ) * 1700 ) }} }}
+|{{GEVolume|Papaya tree seed}}
+|{{GEVolume|Papaya sapling}}
+|-
+|[[Yew seed]]
+|60
+|{{Coins|{{GEP|Yew seed}}}}
+|{{Coins|{{GEP|Yew sapling}}}}
+|{{Coins|{{ #expr:( {{ GEP|Yew sapling }} - {{ GEP|Yew sapling }} * 0.02 - {{ GEP|Yew seed }} - {{ GEP|Filled plant pot }} - ( {{ GEP|Astral rune }} / 25 ) ) }} }}
+|{{Coins|{{ #expr:( ( {{ GEP|Yew sapling }} - {{ GEP|Yew sapling }} * 0.02 - {{ GEP|Yew seed }} - {{ GEP|Filled plant pot }} - ( {{GEP|Astral rune}} / 25 ) ) * 1700 ) }} }}
+|{{GEVolume|Yew seed}}
+|{{GEVolume|Yew sapling}}
+|-
+|[[Palm tree seed]]
+|68
+|{{Coins|{{GEP|Palm tree seed}}}}
+|{{Coins|{{GEP|Palm sapling}}}}
+|{{Coins|{{ #expr:( {{ GEP|Palm sapling }} - {{ GEP|Palm sapling }} * 0.02 - {{ GEP|Palm tree seed }} - {{ GEP|Filled plant pot }} - ( {{ GEP|Astral rune }} / 25 ) ) }} }}
+|{{Coins|{{ #expr:( ( {{ GEP|Palm sapling }} - {{ GEP|Palm sapling }} * 0.02 - {{ GEP|Palm tree seed }} - {{ GEP|Filled plant pot }} - ( {{GEP|Astral rune}} / 25 ) ) * 1700 ) }} }}
+|{{GEVolume|Palm tree seed}}
+|{{GEVolume|Palm sapling}}
+|-
+|[[Calquat tree seed]]
+|72
+|{{Coins|{{GEP|Calquat tree seed}}}}
+|{{Coins|{{GEP|Calquat sapling}}}}
+|{{Coins|{{ #expr:( {{ GEP|Calquat sapling }} - {{ GEP|Calquat sapling }} * 0.02 - {{ GEP|Calquat tree seed }} - {{ GEP|Filled plant pot }} - ( {{ GEP|Astral rune }} / 25 ) ) }} }}
+|{{Coins|{{ #expr:( ( {{ GEP|Calquat sapling }} - {{ GEP|Calquat sapling }} * 0.02 - {{ GEP|Calquat tree seed }} - {{ GEP|Filled plant pot }} - ( {{GEP|Astral rune}} / 25 ) ) * 1700 ) }} }}
+|{{GEVolume|Calquat tree seed}}
+|{{GEVolume|Calquat sapling}}
+|-
+|[[Magic seed]]
+|75
+|{{Coins|{{GEP|Magic seed}}}}
+|{{Coins|{{GEP|Magic sapling}}}}
+|{{Coins|{{ #expr:( {{ GEP|Magic sapling }} - {{ GEP|Magic sapling }} * 0.02 - {{ GEP|Magic seed }} - {{ GEP|Filled plant pot }} - ( {{ GEP|Astral rune }} / 25 ) ) }} }}
+|{{Coins|{{ #expr:( ( {{ GEP|Magic sapling }} - {{ GEP|Magic sapling }} * 0.02 - {{ GEP|Magic seed }} - {{ GEP|Filled plant pot }} - ( {{GEP|Astral rune}} / 25 ) ) * 1700 ) }} }}
+|{{GEVolume|Magic seed}}
+|{{GEVolume|Magic sapling}}
+|-
+|[[Dragonfruit tree seed]]
+|81
+|{{Coins|{{GEP|Dragonfruit tree seed}}}}
+|{{Coins|{{GEP|Dragonfruit sapling}}}}
+|{{Coins|{{ #expr:( {{ GEP|Dragonfruit sapling }} - ({{ GEP|Dragonfruit sapling }} * 0.02) - {{ GEP|Dragonfruit tree seed }} - {{ GEP|Filled plant pot }} - ( {{ GEP|Astral rune }} / 25 ) ) }} }}
+|{{Coins|{{ #expr:( ( {{ GEP|Dragonfruit sapling }} - ({{ GEP|Dragonfruit sapling }} * 0.02) - {{ GEP|Dragonfruit tree seed }} - {{ GEP|Filled plant pot }} - ( {{GEP|Astral rune}} / 25 ) ) * 1700 ) }} }}
+|{{GEVolume|Dragonfruit tree seed}}
+|{{GEVolume|Dragonfruit sapling}}
+|-
+|[[Celastrus seed]]
+|85
+|{{Coins|{{GEP|Celastrus seed}}}}
+|{{Coins|{{GEP|Celastrus sapling}}}}
+|{{Coins|{{ #expr:( {{ GEP|Celastrus sapling }} - {{ GEP|Celastrus sapling }} * 0.02 - {{ GEP|Celastrus seed }} - {{ GEP|Filled plant pot }} - ( {{ GEP|Astral rune }} / 25 ) ) }} }}
+|{{Coins|{{ #expr:( ( {{ GEP|Celastrus sapling }} - {{ GEP|Celastrus sapling }} * 0.02 - {{ GEP|Celastrus seed }} - {{ GEP|Filled plant pot }} - ( {{GEP|Astral rune}} / 25 ) ) * 1700 ) }} }}
+|{{GEVolume|Celastrus seed}}
+|{{GEVolume|Celastrus sapling}}
+|-
+|[[Redwood tree seed]]
+|90
+|{{Coins|{{GEP|Redwood tree seed}}}}
+|{{Coins|{{GEP|Redwood sapling}}}}
+|{{Coins|{{ #expr:( {{ GEP|Redwood sapling }} - {{ GEP|Redwood sapling }} * 0.02 - {{ GEP|Redwood tree seed }} - {{ GEP|Filled plant pot }} - ( {{ GEP|Astral rune }} / 25 ) ) }} }}
+|{{Coins|{{ #expr:( ( {{ GEP|Redwood sapling }} - {{ GEP|Redwood sapling }} * 0.02 - {{ GEP|Redwood tree seed }} - {{ GEP|Filled plant pot }} - ( {{GEP|Astral rune}} / 25 ) ) * 1700 ) }} }}
+|{{GEVolume|Redwood tree seed}}
+|{{GEVolume|Redwood sapling}}
+|}
+{{Money making}}

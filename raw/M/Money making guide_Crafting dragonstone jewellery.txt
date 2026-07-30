@@ -1,0 +1,48 @@
+{{#switch:{{Max|{{GEP|Dragonstone ring}} - {{GEP|Dragonstone}} - {{GEP|Gold bar}}|{{GEP|Dragon necklace}} - {{GEP|Dragonstone}} - {{GEP|Gold bar}}|{{GEP|Dragonstone bracelet}} - {{GEP|Dragonstone}} - {{GEP|Gold bar}}|{{GEP|Dragonstone amulet (u)}} - {{GEP|Dragonstone}} - {{GEP|Gold bar}}}}<!--
+-->|{{#expr:{{GEP|Dragonstone ring}} - {{GEP|Dragonstone}} - {{GEP|Gold bar}}}} = {{#vardefine:output|Dragonstone ring}}{{#vardefine:skill|55}}{{#vardefine:experience|100}}{{#vardefine:mould|[[Ring mould]]}}<!--
+-->|{{#expr:{{GEP|Dragon necklace}} - {{GEP|Dragonstone}} - {{GEP|Gold bar}}}} = {{#vardefine:output|Dragon necklace}}{{#vardefine:skill|72}}{{#vardefine:experience|105}}{{#vardefine:mould|[[Necklace mould]]}}<!--
+-->|{{#expr:{{GEP|Dragonstone bracelet}} - {{GEP|Dragonstone}} - {{GEP|Gold bar}}}} = {{#vardefine:output|Dragonstone bracelet}}{{#vardefine:skill|74}}{{#vardefine:experience|110}}{{#vardefine:mould|[[Bracelet mould]]}}<!--
+-->|{{#expr:{{GEP|Dragonstone amulet (u)}} - {{GEP|Dragonstone}} - {{GEP|Gold bar}}}} = {{#vardefine:output|Dragonstone amulet (u)}}{{#vardefine:skill|80}}{{#vardefine:experience|150}}{{#vardefine:mould|[[Amulet mould]]}}<!--
+-->}}<!--
+-->{{Mmgtable
+|Activity = Crafting dragonstone jewellery
+|Image = [[File:Dragonstone.png]] + [[File:Gold bar.png]] = [[File:{{#var:output}}.png]]
+|Skill = {{SCP|Crafting|{{#var:skill}}}}
+|Item = {{#var:mould}}
+{{Coins|{{GEP|Gold bar}}+{{GEP|Dragonstone}}}} (x1200) = {{Coins|1200*({{GEP|Gold bar}}+{{GEP|Dragonstone}})}}
+|Quest = None
+|Other = None
+|Experience1 = Crafting
+|Experience1num = {{#var:experience}}
+|isperkill = y
+|kph = 1200
+|kph name = {{#var:output}} per hour
+|Input1 = Gold bar
+|Input2 = Dragonstone
+|Output1 = {{#var:output}}
+|Location = [[Edgeville]]
+|Category = Skilling
+|SkillCategory = Crafting
+|Members = Yes
+|Intensity = Low
+|Details =
+This guide assumes {{#var:kph}} pieces crafted each hour. Each [[gold bar]] costs {{Coins|{{GEP|Gold bar}}}}, each [[dragonstone]] costs {{Coins|{{GEP|Dragonstone}}}}.
+
+It is recommended to use the [[Edgeville furnace]], as it is the closest one to a bank without requirements. Each inventory takes approximately 40 seconds to complete, for an hourly rate of around 80–100 trips. Ideally one should only turn sprint on when returning to the bank to save up on stamina, as the outputs are noticeably lighter than the inputs. It is also recommended to have no armour equipped, as the extra weight severely increases stamina drain.
+
+[[Money making guide/Enchanting dragonstone jewellery|Enchanting dragonstone jewellery]] can also be done for additional profit.
+
+[[High Level Alchemy]] can be cast on the jewellery, requiring 55 [[Magic]] and [[nature rune]]s.
+}}
+{| class="wikitable"
+!colspan=2|Item!!{{SCP|Crafting}} Level!!Profit!![[File:High Level Alchemy.png]][[High Level Alchemy|HA]] Profit
+|-
+|{{plinkt|Dragonstone ring}}||55||{{Coins|{{GEP|Dragonstone ring}}-{{GEP|Gold bar}}-{{GEP|Dragonstone}}}}||{{Coins|{{HA|Dragonstone ring}}-{{GEP|Gold bar}}-{{GEP|Dragonstone}}-{{GEP|Nature rune}}}}
+|-
+|{{plinkt|Dragon necklace}}||72||{{Coins|{{GEP|Dragon necklace}}-{{GEP|Gold bar}}-{{GEP|Dragonstone}}}}||{{Coins|{{HA|Dragon necklace}}-{{GEP|Gold bar}}-{{GEP|Dragonstone}}-{{GEP|Nature rune}}}}
+|-
+|{{plinkt|Dragonstone bracelet}}||74||{{Coins|{{GEP|Dragonstone bracelet}}-{{GEP|Gold bar}}-{{GEP|Dragonstone}}}}||{{Coins|{{HA|Dragonstone bracelet}}-{{GEP|Gold bar}}-{{GEP|Dragonstone}}-{{GEP|Nature rune}}}}
+|-
+|{{plinkt|Dragonstone amulet (u)}}||80||{{Coins|{{GEP|Dragonstone amulet (u)}}-{{GEP|Gold bar}}-{{GEP|Dragonstone}}}}||{{Coins|{{HA|Dragonstone amulet (u)}}-{{GEP|Gold bar}}-{{GEP|Dragonstone}}-{{GEP|Nature rune}}}}
+|}
+{{Money making}}

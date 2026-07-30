@@ -1,0 +1,102 @@
+{{Infobox Item
+|name = Unidentified minerals
+|image = [[File:Unidentified minerals.png]]
+|release = [[22 June]] [[2017]]
+|update = Mining Guild Expansion
+|members = Yes
+|quest = No
+|tradeable = No
+|equipable = No
+|stackable = Yes
+|noteable = No
+|options = Drop
+|examine = I wonder if someone can identify these.
+|value = 50
+|weight = 0.000
+|id = 21341
+}}
+[[File:Unidentified minerals detail.png|left|130px]]
+'''Unidentified minerals''' are rare minerals obtained by [[mining]] [[rocks]] in the members' area of the [[Mining Guild]]. They can be traded in for [[mining gloves]], [[superior mining gloves]], [[soft clay pack]]s, and [[bag full of gems|bags full of gems]] at [[Belona]]'s [[Mining Guild Mineral Exchange]]. Players can also pay 40 minerals to combine both gloves into a pair of [[expert mining gloves]], 180 unidentified minerals are needed to complete the expert mining gloves from scratch.  
+
+The [[infernal pickaxe]]'s ore-consuming effect will NOT negate the ability to receive unidentified minerals upon activation.
+
+At current Grand Exchange prices, the item that is worth the most coins per mineral spent is a {{#ifexpr: {{Average drop value|Bag full of gems|raw=y}} / 20 > {{GEP|Soft clay|10}} |[[bag full of gems]], worth {{Coins|{{#expr:{{Average drop value|Bag full of gems|raw=y}} / 20}}}}|[[soft clay pack]], worth {{Coins|{{GEP|Soft clay|10}}}}}} per unidentified mineral.
+
+They give no mining experience.
+
+==Obtaining==
+The chances of obtaining one are dependent on the rock they are obtained from:{{CiteForum|author=Mod Ed|url=http://services.runescape.com/m=forum/forums.ws?380,381,397,65924240,goto,4|archiveurl=https://reldo.runescape.wiki/i/106356|archivedate=28 March 2022|title=Mining Guild Expansion|forum=Old School Announcements|postdate=22 June 2017}}
+
+{| class=wikitable
+! Rock || Chance
+|-
+| [[Iron rocks]] || 1/100
+|-
+| [[Coal rocks]] || 1/60
+|-
+| [[Mithril rocks]] || 1/40
+|-
+| [[Adamantite rocks]] || 1/30
+|-
+| [[Runite rocks]] || 1/20
+|-
+| [[Amethyst crystals]] || 1/20
+|}
+
+Additional resources granted by [[mining enhancers]] '''do not''' provide extra unidentified minerals when their effects are triggered.{{CiteTwitter|author=Mod Ash|url=https://twitter.com/JagexAsh/status/1318248740071874560|date=19 October 2020|archiveurl=https://reldo.runescape.wiki/i/105797|archivedate=24 August 2021|quote=No, you only get one roll for minerals even if the Varrock diary gave you an extra amethyst.}} [[Mining gloves (disambiguation)|Mining gloves]], however, '''do''' assist in finding minerals, albeit indirectly: as minerals can be obtained whenever ore is successfully mined, the additional harvest opportunities granted by the gloves also serve to provide additional chances to find minerals from a given rock before it depletes, reducing both the click-intensity of mining as well as the amount of time spent moving between rocks. 
+
+Power-mining [[iron rocks]] is the fastest but most click-intensive method of gathering unidentified minerals. The ore can either be banked or dropped, although mining the 3 rocks closest to the bank and depositing the ore is the least tedious option. Wearing any tier of mining gloves will improve the collection process, and additionally increase rates if not used at a 3-rock spot.
+
+A slower but a less click-intensive method is mining [[coal rocks]]. If the coal is being banked, a [[coal bag]] can be used to hold an additional 26 coal (35 if a [[Smithing cape]] is equipped). Wearing any tier of mining gloves will increase rates due to spending less time moving between rocks.
+
+Unidentified minerals obtained while your inventory is full will drop to the floor. 
+
+You can also stop receiving unidentified minerals by using the right-click option on [[Belona]], or speaking to her and choosing the "I don't want to receive minerals." option. You can start receiving them by talking to her again and choosing the "I would like to receive minerals." option. 
+
+When obtained, the message {{Mes|You find some minerals while you mine.}} will be displayed.
+
+==Exchanging==
+{{Main|Mining Guild Mineral Exchange}}
+At current values based on the price of [[soft clay]], each unidentified minerals is worth {{Coins|{{GEP|Soft clay|100}} / 10|c}}. Likewise, based on the average value of [[Bag full of gems|bags full of gems]], each unidentified minerals is worth {{Coins|({{Average drop value|mob=bag full of gems|raw=y}} / 20)|c}}.
+
+In addition to the actual shop stock, you can also speak with [[Belona]] to exchange a pair of mining gloves, a pair of superior mining gloves, and 40 unidentified minerals for a pair of [[expert mining gloves]].
+
+{|class="wikitable align-center-1 align-right-3" sty
+!colspan=2|Item
+!{{plinkp|Unidentified minerals}} Cost
+![[GE]] Value
+!GP / {{plinkp|Unidentified minerals}}
+|-
+|{{plinkt|Bag full of gems#Unidentified minerals|pic=Bag full of gems (unidentified minerals)|txt=Bag full of gems}}
+|{{plinkp|Unidentified minerals}} 20
+|{{Coins|{{Average drop value|mob=bag full of gems|raw=y}}}}
+|{{Coins|{{Average drop value|mob=bag full of gems|raw=y}}/20}}
+|-
+|{{plinkt|Soft clay pack}}
+|{{plinkp|Unidentified minerals}} 10
+|{{Coins|{{GEP|Soft clay|100}} round 2}}
+|{{Coins|{{GEP|Soft clay|100}}/10}}
+|-
+|{{plinkt|Mining gloves}}
+|{{plinkp|Unidentified minerals}} 40
+|{{NA}}
+|{{NA}}
+|-
+|{{plinkt|Superior mining gloves}}
+|{{plinkp|Unidentified minerals}} 100
+|{{NA}}
+|{{NA}}
+|}
+
+==Products==
+{{Uses material list|Unidentified minerals}}
+
+==Item sources==
+{{Drop sources|Unidentified minerals}}
+
+==References==
+{{Reflist}}
+
+{{Currencies}}
+{{Mining Guild}}
+{{Mining}}

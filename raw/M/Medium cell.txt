@@ -1,0 +1,95 @@
+{{Infobox Item
+|name = Medium cell
+|image = [[File:Medium cell.png]]
+|release = [[23 March]] [[2022]]
+|update = Guardians of the Rift Launch
+|members = Yes
+|quest = No
+|tradeable = No
+|bankable = No
+|equipable = No
+|stackable = No
+|noteable = 
+|options = Inspect, Drop
+|destroy = ''The Medium cell is destroyed as you drop it.''
+|examine = Contains a moderate amount of runic energy.
+|value = 30
+|alchable = No
+|weight = 1.000
+|id = 26884
+}}
+[[File:Medium cell detail.png|left|120px]]
+'''Medium cells''' are an item obtained during the [[Guardians of the Rift]] [[minigame]]. Players can obtain one by imbuing an [[uncharged cell]] at the [[Water Altar|Water]], [[Cosmic Altar|Cosmic]], or [[Chaos Altar]], which are accessible directly by entering the active Portal Guardians of that type.
+
+The medium cell can be used alongside a [[chisel]] to create [[Medium elemental guardian|medium elemental]] and [[Medium catalytic guardian|catalytic guardians]], be placed on a [[weak cell tile]] to create [[Medium Barrier|medium barriers]], or reinforce an existing barrier. Doing so will grant 100 [[Runecraft]] experience and 80 [[Crafting]] experience.
+
+When inspected, the chatbox will state {{mes|A magical cell charged with a moderate amount of runic energy.}}
+
+==Creation==
+{{Tabber
+|tab1=Water Altar
+|tab1content={{Recipe
+|skill1 = Runecraft
+|skill1lvl = 27
+|skill1boostable = no
+|skill1exp = 10
+|members = yes
+|ticks = 1
+|facilities = Water Altar
+|notes = Accessible only in the [[Guardians of the Rift]] minigame.
+|mat1 = Uncharged cell
+|mat1itemnote = A charged weak cell can be used instead.
+|mat1cost = no
+|output1 = Medium cell
+|output1itemnote = Only one charged cell can be carried at a time.
+|output1cost = no
+|output1subtxt = Water Altar
+}}
+|tab2=Cosmic Altar
+|tab2content={{Recipe
+|skill1 = Runecraft
+|skill1lvl = 27
+|skill1boostable = no
+|skill1exp = 10
+|members = yes
+|ticks = 1
+|facilities = Cosmic Altar
+|notes = Accessible only in the [[Guardians of the Rift]] minigame.
+|mat1 = Uncharged cell
+|mat1itemnote = A charged weak cell can be used instead.
+|mat1cost = no
+|output1 = Medium cell
+|output1itemnote = Only one charged cell can be carried at a time.
+|output1cost = no
+|output1subtxt = Cosmic Altar
+}}
+|tab3=Chaos Altar
+|tab3content={{Recipe
+|skill1 = Runecraft
+|skill1lvl = 35
+|skill1boostable = yes
+|skill1exp = 10
+|members = yes
+|ticks = 1
+|facilities = Chaos Altar
+|notes = Accessible only in the [[Guardians of the Rift]] minigame.
+|mat1 = Uncharged cell
+|mat1itemnote = A charged weak cell can be used instead.
+|mat1cost = no
+|output1 = Medium cell
+|output1itemnote = Only one charged cell can be carried at a time.
+|output1cost = no
+|output1subtxt = Chaos Altar
+}}
+}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 30 March 2022
+|update = Guardians of the Rift Improvements
+|change = The item now has a "Drop" option instead of "Destroy". Previously, the destroy text was "You will have to charge another uncharged cell at a runic altar."
+}}
+{{Subject changes footer}}
+
+{{Guardians of the Rift}}

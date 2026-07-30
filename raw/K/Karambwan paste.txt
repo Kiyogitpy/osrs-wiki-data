@@ -1,0 +1,103 @@
+{{External|rs}}
+{{Infobox Item
+|defver = 2
+|version1 = Raw
+|version2 = Poison
+|version3 = Cooked
+|name = Karambwan paste
+|image1 = [[File:Karambwan paste (raw).png]]
+|image2 = [[File:Karambwan paste (poison).png]]
+|image3 = [[File:Karambwan paste (cooked).png]]
+|release = [[14 September]] [[2004]]
+|update = Tai Bwo Wannai Trio
+|members = Yes
+|quest = [[Tai Bwo Wannai Trio]]
+|tradeable = No
+|equipable = No
+|stackable = No
+|noteable = No
+|options = Drop
+|examine1 = Freshly made octopus paste.
+|examine2 = Freshly made octopus paste. This smells quite nauseating.
+|examine3 = Freshly made octopus paste.
+|value = 15
+|weight = 0.010
+|id1 = 3152
+|id2 = 3153
+|id3 = 3154
+}}
+{{Synced switch
+|version1 = [[File:Karambwan paste (raw) detail.png|left|130px]]
+|version2 = [[File:Karambwan paste (poison) detail.png|left|130px]]
+|version3 = [[File:Karambwan paste (cooked) detail.png|left|130px]]
+}}
+'''Karambwan paste''' is made by using [[raw karambwan|raw]], [[poison karambwan|poison]], or cooked [[karambwan]] with a [[pestle and mortar]]. The paste produced from a poison karambwan can be used to coat [[spear]]s or [[hasta]]e—but '''not''' [[dagger]]s or [[partisan]]s—with karambwan [[poison]]. A weapon coated with this poison will have the suffix [[(kp)]]. Karambwan paste produced by crushing raw or cooked karambwan '''cannot''' be used to poison weaponry. 
+
+Karambwan poison deals 6 damage every 18 seconds (30 [[Game tick|game ticks]]), which is the same damage as [[Weapon poison(++)|poison(++)]].  If it is not reapplied to the target, the poison deals 1 less damage every 5 hits until the target is no longer poisoned.
+
+Karambwan paste can be removed from a weapon with a [[cleaning cloth]].
+
+==Creation==
+<tabber>
+Raw=
+{{Recipe
+|members = Yes
+|ticks = 0
+|ticksnote = Auto-crushing karambwan is 0, then 2, then 3 ticks.
+|tools = Pestle and mortar
+|mat1 = Raw karambwan
+|output1 = Karambwan paste
+|output1pic = Karambwan paste (raw)
+|output1cost = No
+}}
+|-|
+Poison=
+{{Recipe
+|members = Yes
+|ticks = 0
+|ticksnote = Auto-crushing karambwan is 0, then 2, then 3 ticks.
+|tools = Pestle and mortar
+|mat1 = Poison karambwan
+|mat1cost = No
+|output1 = Karambwan paste
+|output1pic = Karambwan paste (poison)
+|output1cost = No
+}}
+|-|
+Cooked=
+{{Recipe
+|members = Yes
+|ticks = 0
+|ticksnote = Auto-crushing karambwan is 0, then 2, then 3 ticks.
+|tools = Pestle and mortar
+|mat1 = Cooked karambwan
+|output1 = Karambwan paste
+|output1pic = Karambwan paste (cooked)
+|output1cost = No
+}}
+</tabber>
+
+==Total Poison damage==
+Total damage (D) is calculated by the sum of all numbers (n) up to the max hit (M), times the amount of hits per number (H=4).
+
+<math>\begin{align}
+D(M) &= H\cdot\sum_{n=1}^{M}n = H\cdot\frac{1}{2}M(M+1) = 2 \cdot 6(6+1) = 84 \\
+\end{align}</math>
+
+==Uses==
+===Quests===
+*[[Tai bwo wannai trio]]: 1 × karambwan paste obtained during the quest to give to Tamayu after applying to an iron spear or better
+
+==Products==
+{{Uses material list|Karambwan paste (poison)}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 26 November 2015
+|update = Zulrah Scale Fishing
+|change = Spears poisoned with poisoned Karambwan paste will now be converted to the tradeable form and lost on death, and hence can be lost from your bank on Deadman worlds.
+}}
+{{Subject changes footer}}
+
+{{Tai Bwo Wannai Trio}}

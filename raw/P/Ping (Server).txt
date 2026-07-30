@@ -1,0 +1,18 @@
+'''Ping''' is the time it takes for a player's computer to send a request to the server, and for the server to respond, usually measured in milliseconds. If the server has many players or is farther away, the '''Ping''' will be higher. If the server has fewer players or is closer, the '''Ping''' will be lower. The higher the '''Ping''', the longer the server takes to respond.
+
+==Expected values==
+
+As a general rule of thumb, a [[World]] with more than 200 is not recommended for dangerous situations, 100 and below is generally [[lag]] free, and anything below 50 will have no lag.
+
+For example, a World with a value of 35 will probably have no lag compared with a World with a value of 192.
+
+==Checking Ping==
+
+To manually check the '''Ping''' value to a specific server, enter the following command in the system command line (e.g. <code>cmd</code> on Windows or a Linux terminal):
+
+:<code>ping oldschool1.runescape.com</code>
+
+This command will send echo packets to the server and display the time it takes to receive the response. Replace <code>1</code> with the server number to check minus 300. For example, <code>1</code> stands for [[World]] 301, while <code>255</code> represents World 555.
+
+Alternatively, some approved third-party clients, such as [[RuneLite]] or [[HDOS]] can display the server '''Ping''' using plugins.
+{{mechanics}}

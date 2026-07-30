@@ -1,0 +1,85 @@
+{{Infobox Item
+|name = Osmumten's fang
+|image = [[File:Osmumten's fang (Last Man Standing).png]]
+|release = [[25 March]] [[2026]]
+|update = Easter 2026 & PvP QoL Improvements
+|members = No
+|quest = No
+|tradeable = Yes
+|equipable = Yes
+|stackable = No
+|noteable = No
+|options = Wield, Drop
+|examine = A deadly sword created long ago.
+|value = 100
+|alchable = No
+|weight = 1.814
+|id = 33174
+}}
+[[File:Osmumten's fang (Last Man Standing) detail.png|160px|left]]
+'''Osmumten's fang''' from [[Last Man Standing]] is a minigame-exclusive variant of the normal [[Osmumten's fang]]. It can be obtained from opening the [[Chest (Last Man Standing)|chests]] with a [[bloody key]], or looting the [[Crate (Last Man Standing)|crates]] that spawn at random locations on the map. It is dropped on death to whoever killed you.
+
+==Combat stats==
+{{Infobox Bonuses
+|astab = 105
+|aslash = 75
+|acrush = 0
+|amagic = 0
+|arange = 0
+|dstab = 0
+|dslash = 0
+|dcrush = 0
+|dmagic = 0
+|drange = 0
+|str = 103
+|rstr = 0
+|mdmg = 0
+|prayer = 0
+|slot = weapon
+|speed = 5
+|attackrange = 0
+|combatstyle = stab sword
+|image = [[File:Osmumten's fang (Last Man Standing) equipped male.png|160px]]
+|altimage = [[File:Osmumten's fang (Last Man Standing) equipped female.png|160px]]
+}}
+
+{{CombatStyles|stab sword|speed=5|attackrange=0}}
+
+==Passive effects==
+[[File:Osmumten's fang attack.gif|thumb|250px|A player attacks an opponent with Osmumten's fang.]]
+When using Osmumten's fang, it has two [[passive effect]]s where it behaves differently at both stages of an attack. That is, when determining if a [[successful hit]] has occurred, and then how much damage is applied. The first effect only occurs when using the Stab attack styles (''Stab'', ''Lunge'', and ''Block'').
+
+===Successful hit chance===
+The first effect concerns the [[Damage_per_second/Melee#Step_six:_Calculate_the_hit_chance|probability]] of landing a successful hit on an opponent and only occurs when using the Stab attack styles (''Stab'', ''Lunge'', and ''Block''), which differs depending on whether the weapon is used within or outside of the [[Tombs of Amascut]] raid.{{CiteTwitter|author=OldSchoolRS|url=https://twitter.com/OldSchoolRS/status/1587104713383845891|date=31 October 2022|archiveurl=https://archive.ph/km46w|archivedate=31 October 2022|quote=Whilst within the tombs, the previous behaviour of rolling both the player's accuracy and the monster's defence will apply, as it did before today's change.}} Within the raid, this check is performed using the standard mechanics, but is repeated; if either check succeeds, a successful hit has been made. This means the opponent's defence is also re-rolled, making the accuracy far higher.
+
+When determining if the attack lands outside the raid, two independent accuracy rolls are made and if either is higher than the opponent's original defence roll, the attack succeeds. To calculate the exact probability, the following formula can be used (where <math display="inline">a</math> represents your maximum attack roll and <math display="inline">d</math> represents the opponent's maximum defence roll):
+
+<math>
+\text{Hit Chance} = \begin{cases}
+ \displaystyle 1-\frac{(d+2) (2 d+3)}{6 (a+1)^2}, & \quad \text{when } a \ge d, \text{ and} \\
+ \displaystyle \frac{a (4 a+5)}{6 (a+1) (d+1)}, & \quad \text{when } a < d.
+\end{cases}
+</math>
+
+In simpler terms, the fang rolls accuracy twice in a single hit.
+
+===Damage calculation===
+The second effect involves using a different formula to determine damage rolls and occurs with any attack type; unlike other weapons that roll between one and the [[maximum hit]] of the player upon a [[successful hit]], the fang will instead always deal between 15% and 85% of the maximum hit upon a successful hit, except when making use of the weapon's [[#Special attack|special attack]]. For example, if the fang's true max hit was 60, it would roll between 9 and 51 instead of 1 and 60 (inclusive) damage upon a successful hit. While this effect does not increase the expected [[Damage_per_second/Melee|damage per second]], it does have the effect of lowering the overall variance of the damage output.
+
+==Special attack==
+[[File:Eviscerate.gif|thumb|250px|A player performing Osmumten's fang's special attack, ''Eviscerate''.]]
+Osmumten's fang has a [[special attack]], ''Eviscerate'', which consumes 25% of the player's special attack energy. The attack provides a 50% increase to accuracy for the next hit. The fang's normal attacks are limited to 85% of the player's max hit; the special attack instead uses the fang's true max hit when determining damage rolls (i.e., 100% of max hit). 
+
+For example, if the fang's true max hit was 60, it would roll between 9 to 60 damage upon a successful hit, rather than the usual 9 to 51 damage it would normally roll. This effectively increases damage by the same amount as a weapon special that increases max hit by 17.65%.
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 25 March 2026
+|update = Easter 2026 & PvP QoL Improvements
+|change = [[Osmumten's fang]] added to [[Last Man Standing]].
+}}
+{{Subject changes footer}}
+
+{{Last Man Standing}}
+{{Last Man Standing in-game items}}

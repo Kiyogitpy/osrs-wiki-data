@@ -1,0 +1,200 @@
+{{Infobox Item
+|defver = 2
+|version1 = 1 dose
+|version2 = 2 dose
+|name1 = Black warlock mix (1)
+|name2 = Black warlock mix (2)
+|image1 = [[File:Black warlock mix (1).png]]
+|image2 = [[File:Black warlock mix (2).png]]
+|release = [[20 March]] [[2024]]
+|update = Varlamore: Part One
+|members = Yes
+|quest = No
+|tradeable = Yes
+|equipable = No
+|stackable = No
+|noteable = Yes
+|options = Drink, Empty, Drop
+|examine = There's a black warlock butterfly in here.
+|value = 70
+|weight = 0.020
+|exchange = Yes
+|id1 = 29207
+|id2 = 29189
+}}
+{{Synced switch
+|version1 = [[File:Black warlock mix (1) detail.png|100px|left]]
+|version2 = [[File:Black warlock mix (2) detail.png|100px|left]]
+}}
+A '''black warlock mix''' is a type of [[hunter's mix]] that players can drink to boost their [[Strength]] level by 4 + 15% of their Strength level, rounded down. If drunk in a [[multicombat area]], up to three players who are standing within two tiles of the drinker will receive the same boost, provided that they have [[Accept Aid]] toggled on.
+
+They are made by using a jarred [[Black warlock (item)|black warlock]] with certain raw meats (cooked meat will not work) acquired from [[hunter creatures]]; doing so requires a [[pestle and mortar]], and does not appear to have any skill requirements associated to mix them.
+
+==Creation==
+<tabber>
+Wild kebbit =
+{{Recipe
+|skill1 = 
+|skill1lvl = 
+|skill1boostable =
+|skill1exp = 0
+|members = Yes
+|ticks = 3
+|tools = Pestle and mortar
+|mat1 = Black warlock (item)
+|mat2 = Raw wild kebbit 
+|output1 = Black warlock mix (2)
+|output1subtxt = Wild kebbit
+}}
+|-|
+Larupia =
+{{Recipe
+|skill1 = 
+|skill1lvl = 
+|skill1boostable =
+|skill1exp = 0
+|members = Yes
+|ticks = 3
+|tools = Pestle and mortar
+|mat1 = Black warlock (item)
+|mat2 = Raw larupia 
+|output1 = Black warlock mix (2)
+|output1subtxt = Larupia
+}}
+|-|
+Barb-tailed kebbit =
+{{Recipe
+|skill1 = 
+|skill1lvl = 
+|skill1boostable =
+|skill1exp = 0
+|members = Yes
+|ticks = 3
+|tools = Pestle and mortar
+|mat1 = Black warlock (item)
+|mat2 = Raw barb-tailed kebbit 
+|output1 = Black warlock mix (2)
+|output1subtxt = Barb-tailed kebbit
+}}
+|-|
+Graahk =
+{{Recipe
+|skill1 = 
+|skill1lvl = 
+|skill1boostable =
+|skill1exp = 0
+|members = Yes
+|ticks = 3
+|tools = Pestle and mortar
+|mat1 = Black warlock (item)
+|mat2 = Raw graahk
+|output1 = Black warlock mix (2)
+|output1subtxt = Graahk
+}}
+|-|
+Kyatt =
+{{Recipe
+|skill1 = 
+|skill1lvl = 
+|skill1boostable =
+|skill1exp = 0
+|members = Yes
+|ticks = 3
+|tools = Pestle and mortar
+|mat1 = Black warlock (item)
+|mat2 = Raw kyatt
+|output1 = Black warlock mix (2)
+|output1subtxt = Kyatt
+}}
+|-|
+Pyre fox =
+{{Recipe
+|skill1 = 
+|skill1lvl = 
+|skill1boostable =
+|skill1exp = 0
+|members = Yes
+|ticks = 3
+|tools = Pestle and mortar
+|mat1 = Black warlock (item)
+|mat2 = Raw pyre fox
+|output1 = Black warlock mix (2)
+|output1subtxt = Pyre fox
+}}
+|-|
+Sunlight antelope =
+{{Recipe
+|skill1 = 
+|skill1lvl = 
+|skill1boostable =
+|skill1exp = 0
+|members = Yes
+|ticks = 3
+|tools = Pestle and mortar
+|mat1 = Black warlock (item)
+|mat2 = Raw sunlight antelope
+|output1 = Black warlock mix (2)
+|output1subtxt = Sunlight antelope
+}}
+|-|
+Dashing kebbit =
+{{Recipe
+|skill1 = 
+|skill1lvl = 
+|skill1boostable =
+|skill1exp = 0
+|members = Yes
+|ticks = 3
+|tools = Pestle and mortar
+|mat1 = Black warlock (item)
+|mat2 = Raw dashing kebbit 
+|output1 = Black warlock mix (2)
+|output1subtxt = Dashing kebbit
+}}
+|-|
+Moonlight antelope =
+{{Recipe
+|skill1 = 
+|skill1lvl = 
+|skill1boostable =
+|skill1exp = 0
+|members = Yes
+|ticks = 3
+|tools = Pestle and mortar
+|mat1 = Black warlock (item)
+|mat2 = Raw moonlight antelope
+|output1 = Black warlock mix (2)
+|output1subtxt = Moonlight antelope
+}}
+|-|
+</tabber>
+
+==Effects==
+Strength boost is calculated with: <math>\lfloor StrengthLevel \times \frac{15}{100} \rfloor + 4</math>
+{| class="wikitable" style="text-align:center"
+!{{SCP|Strength}} Level!!Boost!!{{SCP|Strength}} Level!!Boost!!{{SCP|Strength}} Level!!Boost
+|-
+|'''1-6'''||+4||'''34-39'''||+9||'''67-73'''||+14
+|-
+|'''7-13'''||+5||'''40-46'''||+10||'''74-79'''||+15
+|-
+|'''14-19'''||+6||'''47-53'''||+11||'''80-86'''||+16
+|-
+|'''20-26'''||+7||'''54-59'''||+12||'''87-93'''||+17
+|-
+|'''27-33'''||+8||'''60-66'''||+13||'''94-99'''||+18
+|}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 3 April 2024
+|update = Varlamore Tweaks & Drop Rates
+|change = [[Group Ironmen]] can now correctly share hunter mixes and butterflies with their group.
+}}
+{{Subject changes footer}}
+
+{{Jars}}
+[[Category:Temporary skill boost]]
+[[Category:Strength boosting items]]
+[[Category:Potions]]

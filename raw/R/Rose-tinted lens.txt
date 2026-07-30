@@ -1,0 +1,54 @@
+{{external|rs}}
+{{Infobox Item
+|name = Rose-tinted lens
+|image = [[File:Rose-tinted lens.png]]
+|release = [[10 January]] [[2006]]
+|update = The Hand in the Sand
+|members = Yes
+|quest = [[The Hand in the Sand]], [[While Guthix Sleeps]]
+|tradeable = No
+|equipable = No
+|stackable = No
+|noteable = No
+|options = Destroy
+|destroy = You'll need to use some pink dye to make another.
+|examine = This lens has a pinkish tinge to it.
+|value = 1
+|weight = 0.050
+|id = 6956
+}}
+[[File:Rose-tinted lens detail.png|left|150px]]
+A '''rose-tinted lens''' is a [[quest]] item used in [[The Hand in the Sand]] and [[While Guthix Sleeps]]. Players make it by using [[pink dye]] on a [[lantern lens]]. Pink dye can only be obtained from [[Betty]] in [[Port Sarim]] for 20 coins. The lens cannot be made after both quests have been completed, attempting to do so gives the message {{mes|You have no need for a rose-tinted lens right now.}}
+
+==Creation==
+{{Recipe
+|notes = {{SCP|Quest}} Partial completion of [[The Hand in the Sand]] or [[While Guthix Sleeps]]
+|members = Yes
+|ticks = 1
+|mat1 = Pink dye
+|mat1cost = 20
+|mat2 = Lantern lens
+|output1 = Rose-tinted lens
+|output1cost = No
+}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 24 July 2024
+|update = Deadman: Armageddon & While Guthix Sleeps Tweaks
+|change = The item's name was changed from "Rose tinted lens" to "Rose-tinted lens".
+}}
+{{Subject changes
+|date = 16 January 2006
+|update = Agility Pyramid
+|change = The "Drop" option was replaced with a "Destroy" option.
+}}
+{{Subject changes footer}}
+
+==Trivia==
+* The item name comes from the expression "rose-tinted glasses", referring to a personal outlook where one sees only the positive side of something.
+* If you attempt to use the lens on a bullseye lantern (unf) you will receive the message {{mes|This is not the correct lens to use.}}
+
+{{The Hand in the Sand}}
+{{While Guthix Sleeps}}

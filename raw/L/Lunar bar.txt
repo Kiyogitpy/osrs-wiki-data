@@ -1,0 +1,73 @@
+{{External|rs}}
+{{Infobox Item
+|name = Lunar bar
+|image = [[File:Lunar bar.png]]
+|release = [[24 July]] [[2006]]
+|update = Lunar Diplomacy
+|members = Yes
+|quest = [[Lunar Diplomacy]], [[The Fremennik Exiles]]
+|tradeable = No
+|equipable = No
+|stackable = No
+|noteable = No
+|options = Destroy
+|destroy = You'll have to get more lunar ore to make another bar.
+|examine = It's a bar of magic metal.
+|value = 8
+|weight = 1.814
+|id = 9077
+}}
+[[File:Lunar bar detail.png|left|150px]]
+A '''lunar bar''' is a bar of refined [[lunar ore]]. It is created by smelting lunar ore, which can be mined from the [[Stalagmites (Lunar Isle)|stalagmites]] in the western part of the [[Lunar Isle mine|caves]] underneath [[Lunar Isle]].
+
+During [[Lunar Diplomacy]], one bar is needed to make a [[lunar helm]]. During [[The Fremennik Exiles]], three lunar bars are needed to make the [[V sigil]].
+
+During Fremennik Exiles, the fastest way to make lunar bars is to use the [[Superheat Item]] spell, then head over to [[Seers' Village]] and use the lunar bars on the anvil there.
+
+==Creation==
+<tabber>
+Standard=
+{{Recipe
+|skill1 = Smithing
+|skill1lvl = 1
+|skill1exp = 6.2
+|notes = {{SCP|Quest}} Partial completion of [[Lunar Diplomacy]]
+|members = Yes
+|ticks = 6
+|facilities = Furnace
+|mat1 = Lunar ore
+|mat1cost = No
+|output1 = Lunar bar
+|output1cost = No
+|output1subtxt = Normal furnace
+}}
+|-|
+Superheat= 
+{{Recipe
+|skill1 = Smithing
+|skill1lvl = 1
+|skill1exp = 6.2
+|skill2 = Magic
+|skill2lvl = 43
+|skill2boostable = Yes
+|skill2exp = 53
+|notes = {{SCP|Quest}} Partial completion of [[Lunar Diplomacy]]
+|members = Yes
+|ticks = 3
+|mat1 = Lunar ore
+|mat1cost = No
+|mat2 = Nature rune
+|mat3 = Fire rune
+|mat3quantity = 4
+|output1 = Lunar bar
+|output1cost = No
+|output1subtxt = Superheat
+}}
+</tabber>
+
+==Products==
+{{Uses material list|Lunar bar}}
+
+{{Bar}}
+{{Lunar Diplomacy}}
+{{The Fremennik Exiles}}

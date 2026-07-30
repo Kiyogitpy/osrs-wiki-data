@@ -1,0 +1,287 @@
+{{HasTask|Nechryael}}
+{{Otheruses|the stronger variant|the normal variant|Nechryael|the superior variant|Nechryarch}}
+{{Infobox Monster
+|version1 = Regular
+|version2 = Wilderness Slayer Cave
+|name = Greater Nechryael
+|image = [[File:Greater Nechryael.png|145px]]
+|release1 = [[9 June]] [[2016]]
+|release2 = [[3 February]] [[2022]]
+|update1 = The Catacombs of Kourend
+|update2 = Revenant Maledictus & Wilderness Changes
+|members = Yes
+|combat = 200
+|size = 1
+|examine = An evil death demon.
+|attributes = demon
+|xpbonus = 2.5
+|max hit = 21
+|aggressive = No
+|poisonous = No
+|attack style = [[Crush]]
+|attack speed = 4
+|respawn = 15
+|slaylvl = 80
+|slayxp = 210
+|cat = Nechryael
+|assignedby = krystilia,vannaka,chaeldar,konar,nieve,duradel
+|hitpoints = 205
+|att = 197
+|str = 197
+|def = 85
+|mage = 1
+|range = 1
+|attbns = 0
+|strbns = 0
+|amagic = 0
+|mbns = 0
+|arange = 0
+|rngbns = 0
+|dstab = 50
+|dslash = 50
+|dcrush = 50
+|dmagic = 0
+|dlight = 50
+|dstandard = 50
+|dheavy = 50
+|poisonresistance = 0
+|venomresistance = 0
+|immunecannon = No
+|immunethrall = No
+|dropversion1 = Regular,Catacombs of Kourend
+|dropversion2 = Wilderness Slayer Cave
+|id1 = 7278
+|id2 = 11240
+}}
+[[File:Nechryael icon.png|left]]
+'''Greater nechryael''' are stronger variants of [[nechryael]] that require level 80 [[Slayer]] to kill. They are found within the [[Catacombs of Kourend]], [[Iorwerth Dungeon]] and the [[Wilderness Slayer Cave]].
+
+Like normal nechryael, greater nechryael can summon up to two [[Death spawn|Death spawns]] when fighting a player. These death spawns are the same as the ones summoned by normal nechryael. Using [[Protect from Melee]] is recommended, as the greater nechryael is more accurate and deals even more damage. [[Emberlight]] can be very effective against greater nechryael, as these are considered to be [[demons|demonic creatures]].
+
+Unlike the [[twisted banshee]], [[mutated bloodveld]], [[deviant spectre]] and [[warped jelly|warped jellies]], who have unique superior creatures compared to their standard counterparts, greater nechryael do not. They simply get the normal [[nechryarch]] instead, although its drop table is adjusted accordingly.
+
+==Locations==
+{{LocTableHead}}
+{{LocLine
+|name = Greater Nechryael
+|location = [[Catacombs of Kourend]]
+|levels = 200
+|members = Yes
+|mapID = 32
+|plane = 0
+|x:1691,y:10081|x:1692,y:10078|x:1692,y:10083|x:1694,y:10082|x:1694,y:10084|x:1695,y:10079|x:1696,y:10081|x:1704,y:10081|x:1705,y:10079|x:1706,y:10083|x:1707,y:10085|x:1708,y:10079|x:1709,y:10081|x:1709,y:10083
+|mtype = pin
+|dropversion = Regular,Catacombs of Kourend
+|leagueRegion = Kourend
+}}
+{{LocLine
+|name = Greater Nechryael
+|location = [[Iorwerth Dungeon]]
+|levels = 200
+|members = Yes
+|mapID = 34
+|plane = 0
+|x:3218,y:12421|x:3220,y:12417|x:3220,y:12425|x:3223,y:12421|x:3223,y:12427|x:3225,y:12417|x:3226,y:12424|x:3228,y:12421|x:3221,y:12454|x:3221,y:12460|x:3224,y:12458|x:3225,y:12455|x:3228,y:12461|x:3231,y:12458|x:3234,y:12453|x:3234,y:12459
+|mtype = pin
+|dropversion = Regular
+|leagueRegion = Tirannwn
+}}
+{{LocLine
+|name=Greater Nechryael
+|location = [[Wilderness Slayer Cave]]
+|levels=200
+|members= Yes
+|mapID=26
+|plane=0
+|x:3335,y:10114|x:3332,y:10101|x:3334,y:10105|x:3334,y:10110|x:3336,y:10102|x:3337,y:10107|x:3339,y:10104|x:3341,y:10101
+|mtype= pin
+|dropversion = Wilderness Slayer Cave
+|leagueRegion = Wilderness
+}}
+{{LocTableBottom}}
+
+==Money making==
+{{Mmgsection|Nechrecycling}}
+
+==Drops (regular)==
+{{DropLogProject|kills=534942}}<!--
+
+-->{{#vardefine:Nech_alchs|{{#expr:
+  7/128 * {{Alch|Adamant kiteshield}} +
+  7/128 * {{Alch|Rune axe}} +
+  7/128 * {{Alch|Rune sq shield}} +
+  5/128 * {{Alch|Adamant battleaxe}} +
+  4/128 * {{Alch|Rune med helm}} +
+  3/128 * {{Alch|Rune full helm}} +
+  2/128 * {{Alch|Mystic air staff}} +
+  1/128 * {{Alch|Rune boots}} +
+  1/128 * {{Alch|Rune chainbody}} +
+  1/87381 * {{Alch|Rune spear}} +
+  1/174763 * {{Alch|Shield left half}} +
+  1/233017 * {{Alch|Dragon spear}}
+}}}}
+
+{{Average drop value|mob=Greater Nechryael#Regular|mobname=Greater Nechryael}}
+
+{{Average drop value|mob=Greater Nechryael#Regular|mobname=Greater Nechryael|brimstone=yes}}
+
+The average high alch value of a Greater Nechryael kill is {{Coins|floor(({{#var:Nech_alchs}}))}}, counting only the "Weapons and armour" drop table, as other loot will not realistically be alched.
+
+===100%===
+{{DropsTableHead|dropversion=Regular}}
+{{DropsLine|name=Malicious ashes|quantity=1|rarity=Always}}
+{{DropsTableBottom}}
+
+===Weapons and armour===
+{{DropsTableHead|dropversion=Regular}}
+{{DropsLine|name=Adamant kiteshield|quantity=1|rarity=7/128}}
+{{DropsLine|name=Rune axe|quantity=1|rarity=7/128}}
+{{DropsLine|name=Rune sq shield|quantity=1|rarity=7/128}}
+{{DropsLine|name=Adamant battleaxe|quantity=1|rarity=5/128}}
+{{DropsLine|name=Rune med helm|quantity=1|rarity=4/128}}
+{{DropsLine|name=Rune full helm|quantity=1|rarity=3/128}}
+{{DropsLine|name=Mystic air staff|quantity=1|rarity=2/128}}
+{{DropsLine|name=Rune boots|quantity=1|rarity=1/128}}
+{{DropsLine|name=Rune chainbody|quantity=1|rarity=1/128}}
+{{DropsTableBottom}}
+
+===Runes===
+{{DropsTableHead|dropversion=Regular}}
+{{DropsLine|name=Death rune|quantity=23|rarity=12/128}}
+{{DropsLine|name=Blood rune|quantity=20|rarity=10/128}}
+{{DropsLine|name=Chaos rune|quantity=50|rarity=10/128}}
+{{DropsLine|name=Air rune|quantity=150|rarity=6/128}}
+{{DropsLine|name=Soul rune|quantity=25|rarity=5/128}}
+{{DropsTableBottom}}
+
+===Herbs===
+{{HerbDropTableInfo|7/128}}
+{{DropsTableHead|dropversion=Regular}}
+{{HerbDropLines|7/128}}
+{{DropsTableBottom}}
+
+===Seeds===
+{{RareSeedDropTableInfo|override=There is a 5/128 chance of rolling the [[rare seed drop table]]. The seed table is rolled twice, dropping two random seeds.}}
+{{DropsTableHead|dropversion=Regular}}
+{{RareSeedDropLines|5/128|rolls=2}}
+{{DropsTableBottom}}
+
+===Other===
+{{DropsTableHead|dropversion=Regular}}
+{{DropsLine|name=Lobster|quantity=1|rarity=10/128}}
+{{DropsLine|name=Coins|quantity=2000-2500|rarity=8/128|gemw=No}}
+{{DropsLine|name=Gold bar|quantity=5 (noted)|rarity=7/128}}
+{{DropsLine|name=Tuna|quantity=2|rarity=6/128}}
+{{DropsLine|name=Wine of zamorak|quantity=3 (noted)|rarity=2/128}}
+{{DropsTableBottom}}
+
+===Gem drop table===
+{{GemDropTable|3/128|naturetalisman=yes|dropversion=Regular}}
+
+===Tertiary===
+{{DropsTableHead|dropversion=Regular}}
+{{DropsLine|name=Crystal shard|quantity=3-5|rarity=1/24|raritynotes=<ref group=d>Crystal shards are only dropped by those found within the [[Iorwerth Dungeon]].</ref>|leagueRegion=Tirannwn}}
+{{DropsLine|name=Brimstone key|quantity=1|rarity={{Brimstone rarity|200|bonus=yes}}|raritynotes=<ref group=d>Brimstone keys are only dropped if killed on a [[Slayer task]] given by [[Konar quo Maten]].</ref>|gemw=No|leagueRegion=Kourend}}
+{{DropsLineClue|type=hard|rarity=1/128|raritynotes={{CiteTwitter|author=Mod Tide|url=https://twitter.com/JagexTide/status/1131933683714330624|date=24 May 2019|archiveurl=https://reldo.runescape.wiki/i/106558|archivedate=24 May 2019|quote=I know its been a while since the clue expansion but here is the information on clue scroll drop rates and loot chances! If anything changes I will keep you posted.|name=Clue rates tweet}}}}
+{{DropsTableBottom}}
+
+===Catacombs tertiary===
+{{CatacombsDropTable|hitpoints=205|dropversion=Catacombs of Kourend}}
+
+==Drops (Wilderness Slayer Cave)==
+{{#vardefine:Wildy_nech_alchs|{{#expr:
+  7/112 * {{Alch|Adamant kiteshield}} +
+  7/112 * {{Alch|Rune axe}} +
+  7/112 * {{Alch|Rune sq shield}} +
+  5/112 * {{Alch|Adamant battleaxe}} +
+  4/112 * {{Alch|Rune med helm}} +
+  3/112 * {{Alch|Rune full helm}} +
+  2/112 * {{Alch|Mystic air staff}} +
+  1/112 * {{Alch|Rune boots}} +
+  1/112 * {{Alch|Rune chainbody}} +
+  1/76459 * {{Alch|Rune spear}} +
+  1/152917 * {{Alch|Shield left half}} +
+  1/203890 * {{Alch|Dragon spear}}
+}}}}<!--
+
+-->{{Average drop value|mob=Greater Nechryael#Wilderness Slayer Cave|mobname=Greater Nechryael}}
+
+The average high alch value of a Greater Nechryael kill is {{Coins|floor(({{#var:Wildy_nech_alchs}}))}}, counting only the "Weapons and armour" drop table, as other loot will not realistically be alched.
+
+===100%===
+{{DropsTableHead|dropversion=Wilderness Slayer Cave}}
+{{DropsLine|name=Malicious ashes|quantity=1|rarity=Always}}
+{{DropsTableBottom}}
+
+===Weapons and armour===
+{{DropsTableHead|dropversion=Wilderness Slayer Cave}}
+{{DropsLine|name=Adamant kiteshield|quantity=1|rarity=7/112}}
+{{DropsLine|name=Rune axe|quantity=1|rarity=7/112}}
+{{DropsLine|name=Rune sq shield|quantity=1|rarity=7/112}}
+{{DropsLine|name=Adamant battleaxe|quantity=1|rarity=5/112}}
+{{DropsLine|name=Rune med helm|quantity=1|rarity=4/112}}
+{{DropsLine|name=Rune full helm|quantity=1|rarity=3/112}}
+{{DropsLine|name=Mystic air staff|quantity=1|rarity=2/112}}
+{{DropsLine|name=Rune boots|quantity=1|rarity=1/112}}
+{{DropsLine|name=Rune chainbody|quantity=1|rarity=1/112}}
+{{DropsTableBottom}}
+
+===Runes===
+{{DropsTableHead|dropversion=Wilderness Slayer Cave}}
+{{DropsLine|name=Death rune|quantity=23|rarity=12/112}}
+{{DropsLine|name=Blood rune|quantity=20|rarity=10/112}}
+{{DropsLine|name=Chaos rune|quantity=50|rarity=10/112}}
+{{DropsLine|name=Air rune|quantity=150|rarity=6/112}}
+{{DropsLine|name=Soul rune|quantity=25|rarity=5/112}}
+{{DropsTableBottom}}
+
+===Herbs===
+{{HerbDropTableInfo|7/112}}
+{{DropsTableHead|dropversion=Wilderness Slayer Cave}}
+{{HerbDropLines|7/112}}
+{{DropsTableBottom}}
+
+===Seeds===
+{{RareSeedDropTableInfo|5/112|override=There is a 5/112 chance of rolling the [[rare seed drop table]]. The seed table is rolled twice, dropping two random seeds.}}
+{{DropsTableHead|dropversion=Wilderness Slayer Cave}}
+{{RareSeedDropLines|5/112|1-2}}
+{{DropsTableBottom}}
+
+===Other===
+{{DropsTableHead|dropversion=Wilderness Slayer Cave}}
+{{DropsLine|name=Coins|quantity=2000-2500|rarity=8/112|gemw=No}}
+{{DropsLine|name=Gold bar|quantity=5 (noted)|rarity=7/112}}
+{{DropsLine|name=Wine of zamorak|quantity=3 (noted)|rarity=2/112}}
+{{DropsTableBottom}}
+
+===Gem drop table===
+{{GemDropTable|3/112|naturetalisman=yes|dropversion=Wilderness Slayer Cave}}
+
+===Tertiary===
+{{DropsTableHead|dropversion=Wilderness Slayer Cave}}
+{{DropsLine|name=Looting bag|quantity=1|rarity=1/3|gemw=No}}
+{{DropsLineClue|type=hard|rarity=1/128|raritynotes=<ref group=d>The hard clue scroll drop rate increases to 1/64 if a [[ring of wealth (i)]] is worn.</ref>{{CiteTwitter|author=Mod Tide|url=https://twitter.com/JagexTide/status/1131933683714330624|date=24 May 2019|archiveurl=https://reldo.runescape.wiki/i/106558|archivedate=24 May 2019|quote=I know its been a while since the clue expansion but here is the information on clue scroll drop rates and loot chances! If anything changes I will keep you posted.|name=Clue rates tweet}}|altrarity=1/64}}
+{{DropsTableBottom}}
+{{Reflist|group=d}}
+
+===Wilderness Slayer tertiary===
+{{WildernessSlayerDropTable|combat=200|hitpoints=205|revenant=yes|slayerbonus=yes|dropversion=Wilderness Slayer Cave}}
+
+===Wilderness Slayer Cave tertiary===
+{{WildernessSlayerCaveDropTable|92/100|dropversion=Wilderness Slayer Cave}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 11 September 2024
+|update = Araxxor CAs, Poll 82 Updates & More!
+|change = The amount of [[crystal shard]]s obtained from slayer monsters in the [[Iorwerth Dungeon]] has increased from 1 to 3-5.
+}}
+{{Subject changes footer}}
+
+==References==
+{{Reflist}}
+
+{{Slayer monsters}}
+{{Demons}}
+{{Iorwerth Dungeon}}

@@ -1,0 +1,129 @@
+{{Mmgtable
+|Activity = Killing [[Yama]] (solo)
+|Image = [[File:Yama.png|300px]]
+|Skill =
+* {{SCP|Attack|80+}}, {{SCP|Strength|80+}}, {{SCP|Defence|75+}} recommended
+* {{SCP|Magic|82+}}, {{SCP|Hitpoints|80+}}
+* {{SCP|Prayer|77+}} recommended for [[Augury]]
+|Item =
+For recommended equipment and inventory, see [[Yama/Strategies#Equipment|Yama/Strategies]].
+|Quest =
+* [[A Kingdom Divided]]
+|Other =
+* Teleport method to [[Chasm of Fire]]
+* [[Arceuus spellbook]]
+|Other Benefits = 
+* Varies {{SCP|Combat}}</br>
+|isperkill = y
+|Input1 = Prayer potion(4)
+|Input1num = 10/4
+|Input2 = Sanfew serum(4)
+|Input2num = 1/4
+|Input3 = Cooked karambwan
+|Input3num = 5
+|Input4 = Dark Demonbane
+|Input4num = 12
+|Input4value = {{GEP|Fire rune|7}} + {{GEP|Soul rune|2}}
+|Input5 = Tumeken's shadow
+|Input5num = 100
+|Input5value = {{GEP|Soul rune|2}} + {{GEP|Chaos rune|5}}
+|Input5note = (Charges)
+|Input6 = Death Charge
+|Input6num = 2
+|Input6note = (Casts)
+|Input6value = {{GEP|Aether rune|1}} + {{GEP|Death rune|1}} + {{GEP|Blood rune|1}}
+|Input7 = Mark of Darkness
+|Input7num = 1
+|Input7value = {{GEP|Aether rune|1}}+{{GEP|Aether rune|1}}
+|Input7note = (Casts)
+|Input8 = Resurrect Greater Ghost
+|Input8num = 2
+|Input8value = {{GEP|Fire rune|10}}+{{GEP|Blood rune|5}}+{{GEP|Aether rune|1}}
+|Input8note = (Casts)
+
+
+{{#vardefine:stdroll|{{#expr:119/120 * 11/12 * 29/30 * 14/15}}}}
+|Output1 = Oathplate shards
+|Output1num = 12 / 17.07
+|Output2 = Forgotten lockbox
+|Output2num = 1 / 33
+|Output2value = {{Average drop value|mob=Forgotten lockbox|raw=y}}
+|Output3 = Dossier
+|Output3num = 1 / 12.1
+|Output3value = {{Average drop value|mob=Dossier|raw=y}}
+|Output4 = Soulflame horn
+|Output4num = 2 / 600
+|Output5 = Oathplate helm
+|Output5num = 1 / 600
+|Output6 = Oathplate chest
+|Output6num = 1 / 600
+|Output7 = Oathplate legs
+|Output7num = 1 / 600
+|Output8 = Pineapple pizza
+|Output8num = {{#expr:3.5 * 1/2 * 15/78 * {{#var:stdroll}}}}
+|Output9 = Wild pie
+|Output9num = {{#expr:3.5 * 1/2 * 15/78 * {{#var:stdroll}}}}
+|Output10 = Prayer potion(3)
+|Output10num = {{#expr:2 * 1/2 * 15/78 * {{#var:stdroll}}}}
+|Output11 = Super restore mix(2)
+|Output11num = {{#expr:2 * 1/2 * 15/78 * {{#var:stdroll}}}}
+|Output12 = Super combat potion(1)
+|Output12num = {{#expr:1 * 1/2 * 15/78 * {{#var:stdroll}}}}
+|Output13 = Zamorak mix(2)
+|Output13num = {{#expr:1 * 1/2 * 15/78 * {{#var:stdroll}}}}
+|Output14 = Rune chainbody
+|Output14num = {{#expr:8 * 5/78 * {{#var:stdroll}}}}
+|Output15 = Rune platebody
+|Output15num = {{#expr:8 * 3/78 * {{#var:stdroll}}}}
+|Output16 = Battlestaff
+|Output16num = {{#expr:40 * 4/78 * {{#var:stdroll}}}}
+|Output17 = Dragon plateskirt
+|Output17num = {{#expr:1 * 2/78 * {{#var:stdroll}}}}
+|Output18 = Dragon platelegs
+|Output18num = {{#expr:1 * 2/78 * {{#var:stdroll}}}}
+|Output19 = Blood rune
+|Output19num = {{#expr:400 * 3/78 * {{#var:stdroll}}}}
+|Output20 = Law rune
+|Output20num = {{#expr:150 * 3/78 * {{#var:stdroll}}}}
+|Output21 = Smoke rune
+|Output21num = {{#expr:350 * 2/78 * {{#var:stdroll}}}}
+|Output22 = Soul rune
+|Output22num = {{#expr:(500 * 2/78 * {{#var:stdroll}}) + (1000 * 2/78 * {{#var:stdroll}})}}
+|Output23 = Fire rune
+|Output23num = {{#expr:40000 * 1/78 * {{#var:stdroll}}}}
+|Output24 = Wrath rune
+|Output24num = {{#expr:800 * 1/78 * {{#var:stdroll}}}}
+|Output25 = Aether catalyst
+|Output25num = {{#expr:850 * 7/78 * {{#var:stdroll}}}}
+|Output26 = Diabolic worms
+|Output26num = {{#expr:90 * 7/78 * {{#var:stdroll}}}}
+|Output27 = Barrel of demonic tallow (full)
+|Output27num = {{#expr:1 * 5/78 * {{#var:stdroll}}}}
+|Output28 = Chasm teleport scroll
+|Output28num = {{#expr:6 * 4/78 * {{#var:stdroll}}}}
+|Output29 = Emerald
+|Output29num = {{#expr:40 * 3/78 * {{#var:stdroll}}}}
+|Output30 = Ruby
+|Output30num = {{#expr:40 * 3/78 * {{#var:stdroll}}}}
+|Output31 = Diamond
+|Output31num = {{#expr:40 * 3/78 * {{#var:stdroll}}}}
+|Output32 = Onyx bolt tips
+|Output32num = {{#expr:150 * 1/78 * {{#var:stdroll}}}}
+
+|Location = [[Chasm of Fire]]
+|Category = Combat/High
+|Members = Yes
+|Intensity = High
+|Details = 
+[[Yama]] is a high-level boss located in the Chasm of Fire.
+
+'''The profit rate assumes {{#var:kph}} kills per hour with 100% kill participation (solo), with '''magic only'''. The costs will be significantly lower if using a melee/mage setup, but the risk of dying is greater with mistakes.
+Actual profit may vary based on RNG and kill speed.'''
+
+For recommended equipment and inventory, see [[Yama/Strategies#Equipment|Yama/Strategies]].
+|kph = 10
+|exclude = Yes
+}}
+
+{{Money making}}
+[[Category:MMG/Combat]]

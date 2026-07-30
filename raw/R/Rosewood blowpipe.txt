@@ -1,0 +1,143 @@
+{{Infobox Item
+|defver = 2
+|version1 = Empty
+|version2 = Charged
+|name1 = Rosewood blowpipe (empty)
+|name2 = Rosewood blowpipe
+|image1 = [[File:Rosewood blowpipe (empty).png]]
+|image2 = [[File:Rosewood blowpipe.png]]
+|release = [[19 November]] [[2025]]
+|update = Sailing is OUT TODAY!
+|members = Yes
+|quest = No
+|tradeable1 = Yes
+|tradeable2 = No
+|equipable = Yes
+|stackable = No
+|noteable1 = Yes
+|noteable2 = No
+|options1 = Drop
+|options2 = Wield, Check, Unload
+|examine = Breath powered dart delivering system with a hint of rosewood.
+|value = 4800
+|weight1 = 0.300
+|weight2 = 0.500
+|exchange1 = Yes
+|exchange2 = No
+|id1 = 31585
+|id2 = 31583
+}}
+{{Synced switch
+|version1 = [[File:Rosewood blowpipe (empty) detail.png|130px|left]]
+|version2 = [[File:Rosewood blowpipe detail.png|130px|left]]
+}}
+The '''rosewood blowpipe''' is a [[blowpipe]] that requires 65 [[Ranged]] to wield. It is made with a [[knife]] from two [[rosewood logs]] and a [[squid beak]], requiring 84 [[Fletching]] and granting 200 experience. It is able to shoot up to [[rune dart]]s. It can store a maximum of 16,383 darts.
+
+As with all blowpipes, the base [[attack speed]] varies; in [[player versus monster]] encounters, its attack speed is '''3''', or equal to darts. During [[player versus player]] combat, its attack speed is '''4''', or equal to a [[Shortbow (weapon)|shortbow]].
+
+Like the [[toxic blowpipe]], it must be charged with darts by using the darts on the blowpipe. Unlike the toxic blowpipe, it does '''not''' need to be charged with [[Zulrah's scales]] to use it. 
+
+If the blowpipe is [[Protect Item|protected]] upon death, all darts will be maintained in the blowpipe when you respawn.
+
+{{Bug|It is currently impossible to use only a [[fletching knife]] to fletch a blowpipe. With both a regular [[knife]] and a fletching knife on the player, the fletching action does get sped up by one tick, however.}}
+
+==Combat stats==
+{{Infobox Bonuses
+|version1 = Empty
+|version2 = Charged
+|astab = 0
+|aslash = 0
+|acrush = 0
+|amagic = 0
+|arange = +22
+|dstab = 0
+|dslash = 0
+|dcrush = 0
+|dmagic = 0
+|drange = 0
+|str = 0
+|rstr = +6
+|mdmg = 0
+|prayer = 0
+|slot = 2h
+|speed = 3
+|attackrange = 5
+|combatstyle = Thrown
+|image1 = [[File:Rosewood blowpipe (empty) equipped male.png]]
+|image2 = [[File:Rosewood blowpipe equipped male.png]]
+|altimage1 = [[File:Rosewood blowpipe (empty) equipped female.png]]
+|altimage2 = [[File:Rosewood blowpipe equipped female.png]]
+}}
+
+{{CombatStyles|Thrown|speed=3|attackrange=5}}
+
+==Special attack==
+[[File:Rapid Burst.gif|250px|thumb|A player performs the rosewood blowpipe's special attack, ''Rapid Burst''.]]
+The rosewood blowpipe has a [[special attack]], ''Rapid Burst'', which will shoot two darts in rapid succession, using 25% of a player's special attack energy.
+
+It functions similarly to a budget [[dragon knife]] for enemies with low defence, or against targets on which the player is guaranteed a [[successful hit]].
+
+{{bug|The tooltip incorrectly states that the special attack has reduced accuracy and increased damage.}}
+
+Ranged and Hitpoints experience is granted for the second hit even if the first hit fully depletes the target's hitpoints. The second hit will show as a blue zero damage hitsplat despite being calculated as a hit.
+
+==Creation==
+{{Recipe
+|skill1 = Fletching
+|skill1lvl = 84
+|skill1boostable = Yes
+|skill1exp = 200
+|members = Yes
+|ticks = 3
+|tools = Knife
+|mat1 = Rosewood logs
+|mat1quantity = 2
+|mat2 = Squid beak
+|output1 = Rosewood blowpipe (empty)
+}}
+
+==Treasure Trails==
+{{EmoteClueHeader}}
+{{EmoteClue|tier=master|emote=Bow|location=In front of the cave on [[Brittle Isle]]|item1=Medallion of the deep|item2=Rosewood blowpipe (empty)|cost1=0}}
+{{EmoteClueBottom}}
+
+==Used in recommended equipment==
+{{Used in recommended equipment|Rosewood blowpipe}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 22 July 2026
+|update = Summer Sweep-Up Gear & PvM Changes
+|change = 
+* The rosewood blowpipe can now fire [[rune dart]]s, up from [[adamant dart]]s.
+* The special attack, ''Rapid Burst'', has had its 10% damage and -20% accuracy bonuses removed.
+}}
+{{Subject changes
+|date = 8 July 2026
+|update = The Blood Moon Rises Tweaks & Fixes
+|change = The special attack description tooltip for the rosewood blowpipe has been corrected.
+}}
+{{Subject changes
+|date = 21 January 2026
+|update = Holy Moleys and the Hooded Slayer Helm are Here!
+|change = A rosewood blowpipe filled with darts can once again be deposited in the STASH unit.
+}}
+{{Subject changes
+|date = 14 January 2026
+|update = New Player Improvements Round 2
+|type = Hotfix
+|change = A rosewood blowpipe filled with darts can no longer be deposited in the STASH unit due to a bug deleting the darts.
+}}
+{{Subject changes footer}}
+
+==Trivia==
+* The maximum amount of darts that can be held by the blowpipe, which is 16,383, is equivalent to the maximum value that can be represented by 14 bits (<math>2^{14}-1</math>). This property is shared by the [[toxic blowpipe]], which has 14 bits allocated for storing the ammo count while the rest of the bits in its 32-bit metadata are allocated for dart types and futureproofing.{{CiteTwitter|author=Mod Ash|url=https://twitter.com/JagexAsh/status/1408149310097723395|date=24 June 2021|archiveurl=https://reldo.runescape.wiki/i/99494|archivedate=27 June 2021|quote=14 bits were allocated for that part of its data. The other bits were allocated for remembering the dart types, and any potential expansion that might be wanted for it later - it's always awkward when you want to add another feature later but you used up all 32 bits already.}}
+
+==References==
+{{Reflist}}
+
+{{Ranged weapons}}
+[[Category:Blowpipes]]
+[[Category:Weapons with Special attacks]]
+[[Category:Items needed for an emote clue]]

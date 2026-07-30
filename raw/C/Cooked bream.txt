@@ -1,0 +1,74 @@
+{{Otheruses|cooked bream|the raw version|Raw bream}}
+{{Infobox Item
+|name = Cooked bream
+|image = [[File:Cooked bream.png]]
+|release = [[20 March]] [[2024]]
+|update = Varlamore: Part One
+|members = Yes
+|quest = No
+|tradeable = No
+|equipable = No
+|stackable = No
+|noteable = No
+|edible = Yes
+|options = Eat, Drop
+|examine = Crispy.
+|value = 1
+|alchable = No
+|weight = 0.350
+|id = 29217
+}}
+[[File:Cooked bream detail.png|130px|left]]
+'''Cooked Bream''' are a type of [[fish]] obtained by cooking [[raw bream]] at the campsites within [[Neypotzli]] after completion of [[Perilous Moons]]. It can be used as food whilst fighting the [[Moons of Peril]].
+
+Level 30 [[Cooking]] is required to cook bream, and up to two bream can be cooked with a single action, with the chance depending on the player's Cooking level. Players will never burn bream.
+
+The amount of Hitpoints restored is 1/3rd of the player's Cooking level or Fishing level, whichever skill is the lowest.
+
+When leaving Neypotzli, this item is removed from the player's inventory with the message: {{Mes|The resources from Neypotzli fizzle to dust as they are severed from its magic.}}
+
+==Amount healed==
+
+Following table shows the amount healed based on [[Cooking|cooking]] and [[Fishing|fishing]] levels. The '''lowest value''' based on these levels is the amount healed.
+
+{| class="wikitable" style="text-align: center;"
+! {{SCP|Cooking}} {{SCP|Fishing}} !! {{SCP|Hitpoints}} !! !! {{SCP|Cooking}} {{SCP|Fishing}} !! {{SCP|Hitpoints}} !! !! {{SCP|Cooking}} {{SCP|Fishing}} !! {{SCP|Hitpoints}}
+|-
+| 30 || 10 || || 57 || 19 || || 84 || 28
+|-
+| 33 || 11 || || 60 || 20 || || 87 || 29
+|-
+| 36 || 12 || || 63 || 21 || || 90 || 30
+|-
+| 39 || 13 || || 66 || 22 || || 93 || 31
+|-
+| 42 || 14 || || 69 || 23 || || 96 || 32
+|-
+| 45 || 15 || || 72 || 24 || || 99 || 33
+|-
+| 48 || 16 || || 75 || 25 || || 102 || 34
+|-
+| 51 || 17 || || 78 || 26 || ||  ||
+|-
+| 54 || 18 || || 81 || 27 || ||  || 
+|-
+|}
+
+==Creation==
+{{Recipe
+|skill1 = Cooking
+|skill1lvl = 30
+|skill1boostable = Yes 
+|skill1exp = 45
+|members = Yes
+|ticks = 1
+|facilities = Cooking range
+|mat1 = Raw bream
+|output1 = Cooked bream
+}}
+
+==Trivia==
+* At 20 Fishing, the first level you can fish for [[raw bream]], you heal 7 hitpoints instead 6. This is the only case where the healing of the cooked bream rounds up instead of down.
+
+{{Neypotzli}}
+{{Fish}}

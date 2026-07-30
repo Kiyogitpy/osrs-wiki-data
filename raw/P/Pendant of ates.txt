@@ -1,0 +1,125 @@
+{{Infobox Item
+|defver = 2
+|version1 = Inert
+|version2 = Charged
+|name1 = Pendant of ates (inert)
+|name2 = Pendant of ates
+|image1 = [[File:Pendant of ates (inert).png]]
+|image2 = [[File:Pendant of ates.png]]
+|release = [[25 September]] [[2024]]
+|update = Varlamore: The Rising Darkness is OUT NOW
+|members = Yes
+|quest = No
+|tradeable = No
+|equipable = Yes
+|stackable = No
+|noteable = No
+|options1 = Wear, Check, Dismantle, Drop
+|options2 = Wear, Rub, Check, Uncharge
+|wornoptions1 = Check
+|wornoptions2 = Darkfrost, Twilight Temple, Ralos' Rise, North Aldarin, Kastori, Nemus Retreat, Check
+|examine = An ancient pendant infused with frozen tears.
+|value1 = 350
+|value2 = 351
+|weight = 0.060
+|id1 = 29892
+|id2 = 29893
+|leagueRegion = Varlamore
+}}
+{{Synced switch
+|version1 = [[File:Pendant of ates (inert) detail.png|left|120px]]
+|version2 = [[File:Pendant of ates detail.png|left|120px]]
+}}
+The '''pendant of ates''' is an amulet that can be charged to provide teleports to six locations around [[Varlamore]]. The pendant is an untradeable rare drop from killing [[Frost Nagua|frost nagua]]s or [[Amoxliatl]].
+
+Upon obtaining the pendant, it is inert and uncharged. Each [[Frozen tear]] provides one charge, and the necklace holds up to 1,000 charges. The charges can be refunded, returning the tears used to charge it and reverting the pendant to its inert state.
+
+No teleports are available by default. To unlock locations, a player must first activate the [[Statue (Ates)|statue of ates]] at each location.
+
+It is possible to obtain multiple pendants; however, the charges are not shared, and multiple charged pendants will not stack in the bank. Extra pendants can be dismantled, providing 100 frozen tears, giving the item an indirect value of {{Coins|{{GEP|Frozen tear|100}}}}.
+
+==Combat stats==
+{{Infobox Bonuses
+|version1 = Inert
+|version2 = Charged
+|astab = 0
+|aslash = 0
+|acrush = 0
+|amagic1 = 2
+|amagic2 = 0
+|arange = 0
+|dstab = 0
+|dslash = 0
+|dcrush = 0
+|dmagic1 = 0
+|dmagic2 = +3
+|drange = 0
+|str = 0
+|rstr = 0
+|mdmg = 0
+|prayer1 = 0
+|prayer2 = +2
+|slot = neck
+|image1 = [[File:Pendant of ates (inert) equipped male.png]]
+|image2 = [[File:Pendant of ates equipped male.png]]
+|altimage1 = [[File:Pendant of ates (inert) equipped female.png]]
+|altimage2 = [[File:Pendant of ates equipped female.png]]
+}}
+
+==Teleportation options==
+The pendant of ates has 6 teleport locations, each of which must be unlocked by activating the [[Statue_(Ates)|Statue of Ates]] at the location.
+
+{| class="wikitable sortable lighttable sticky-header"
+!Location
+! class="unsortable" |Map
+|-
+{{TeleportLocationLine|name=1. [[The Darkfrost]] - west of the base camp|x=1491|y=3283|mtype=pin}}
+{{TeleportLocationLine|name=2. [[Twilight Temple]] - east of the [[Tower of Ascension]]|x=1668|y=3223|mtype=pin}}
+{{TeleportLocationLine|name=3. [[Ralos' Rise]] - east of the [[exposed altar]]|x=1459|y=3138|mtype=pin}}
+{{TeleportLocationLine|name=4. North [[Aldarin]] - north of the market|note={{Efn|To unlock this location, after completing [[Death on the Isle]], pickpocket [[Constantinius]] for a [[chest key (Fancy chest)|key]], open the [[fancy chest]] in the Villa Lucens wine cellar, and search the south-west fountain outside the villa to acquire an [[Icon_(Aldarin)|icon]]. Using this icon on the statue will unlock the ability to teleport there.|group=E}}|x=1426|y=2995|mtype=pin}}
+{{TeleportLocationLine|name=5. North of [[Kastori]] - south of a [[Gemstone Crab]] location.|x=1366|y=3086|mtype=pin}}
+{{TeleportLocationLine|name=6. [[Nemus Retreat]] - south of the town, near a [[Vale Totems]] site.|x=1364|y=3277|mtype=pin}}
+{{TableBottom}}
+{{Notelist}}
+
+==Products==
+{{Uses material list|Pendant of ates (inert)}}
+
+==Item sources==
+{{Drop sources|Pendant of ates#Inert}}
+
+==Transcript==
+{{Hastranscript|item}}
+
+==Gallery==
+<gallery mode="packed" heights="200" style="text-align:left">
+Glacial temotli concept art.png|Concept art of the Pendant of Ates, by [[Mod Jerv]].
+Pendant of ates teleport interface.png|Pendant of Ates teleport interface.
+Pendant of ates teleport.mp4|A player teleporting with the pendant.
+</gallery>
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 23 July 2025
+|update = Varlamore: The Final Dawn Out Now
+|change = Teleports were added to Kastori and Nemus Retreat.
+}}
+{{Subject changes
+|date = 12 March 2025
+|update = Permanent Deadman: World 345 Improvements
+|change = The pendant of ates supports a bank item option for changing charges.
+}}
+{{Subject changes
+|date = 12 February 2025
+|update = Royal Titans Feedback & 12th Birthday Celebrations
+|change = The "Rub" option on the pendant now includes the following minimenu options: "The Darkfrost", "Twilight Temple", "Ralos' Rise", "North Aldarin".
+}}
+{{Subject changes footer}}
+
+==Trivia==
+* "Ates" is a word in the [[Old Ones]]' language meaning lake, pond, or water.
+
+{{Teleportation items}}
+[[Category:Collection log items]]
+[[Category:Items with charges]]

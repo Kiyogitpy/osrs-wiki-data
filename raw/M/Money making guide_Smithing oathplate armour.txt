@@ -1,0 +1,45 @@
+{{MMGWarning|Extremely high input costs and inaccurate GE prices}}
+{{Mmgtable
+|Exclude = Yes
+|Activity = Smithing Oathplate armour from [[Crushed infernal shale]] and [[Oathplate shards]]
+|Category = Skilling
+|Experience1 = Smithing
+|Experience1num = 30350
+<!-- 
+This expression compares the GE prices of Oathplate chest, helmet and legs, then returns the most valuable one as the image for this MMG. Similar code is being used for determining which one should be crafted at any time.
+-->
+|Image = {{#ifexpr: 
+  {{#expr: {{#iferror:{{GEP|Oathplate helm}}|0}} }} > {{#expr: {{#iferror:{{GEP|Oathplate chest}}|0}} }} 
+  and 
+  {{#expr: {{#iferror:{{GEP|Oathplate helm}}|0}} }} > {{#expr: {{#iferror:{{GEP|Oathplate legs}}|0}} }}
+  | [[File:Oathplate helm_detail.png|100px]]
+  | {{#ifexpr: 
+      {{#expr: {{#iferror:{{GEP|Oathplate chest}}|0}} }} > {{#expr: {{#iferror:{{GEP|Oathplate legs}}|0}} }}
+      | [[File:Oathplate chest_detail.png|100px]]
+      | [[File:Oathplate legs_detail.png|100px]]
+    }}
+}}
+|Skill =
+* {{SCP|Smithing|83}}+
+|Item = a [[Hammer]]
+|Quest = [[A Kingdom Divided]] completed to access Yama's mines<br/>
+|isperkill = y
+|kph name = Armour pieces per hour
+|kph = 4
+|Input1 = Crushed infernal shale
+|Input1num = 2520
+|Input2 = Oathplate shards
+|Input2num = 450
+<!-- 
+This expression compares the GE prices of Oathplate chest, helmet and legs, returning the most valuable one at any time.
+-->
+|Output1 = {{#ifexpr: {{GEP|Oathplate helm}} > {{GEP|Oathplate chest}} and {{GEP|Oathplate helm}} > {{GEP|Oathplate legs}} | Oathplate helm | {{#ifexpr: {{GEP|Oathplate chest}} > {{GEP|Oathplate legs}} | Oathplate chest | Oathplate legs }} }}
+|Output1num = 1
+|Intensity = Moderate
+|Members = Yes
+|Details = '''The profit rate assumes {{#var:kph}} pieces of armour made per hour with few mistakes made during the smithing process. The guide automatically picks the highest value piece for display and profit calculations.'''
+}}
+
+Crafting oathplate armour is a complicated process with many steps that can be optimised. When smithing efficiently, each [[Infernal plate]] takes slightly less than 1:30~. Nine plates are required with the crafting of the armour piece itself taking 20 seconds. At high efficiency with few mistakes, a player should be able to produce one piece of oathplate armour every 14~ minutes.
+{{Money making}}
+[[Category:MMG/Skilling]]

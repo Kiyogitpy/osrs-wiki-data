@@ -1,0 +1,132 @@
+{{Mmgtable
+|Activity = Killing [[Spitting Wyvern]]s
+|Image = [[File:Spitting Wyvern.png|350px]]
+|Skill =
+* {{SCP|Slayer|66}}
+* {{SCP|Attack|80+}}, {{SCP|Strength}}, {{SCP|Defence}} recommended for [[Melee]]
+* {{SCP|Prayer|70+}} recommended for [[Piety]]
+* {{SCP|Magic|55}} ([[High Level Alchemy]]) (optional)
+|Item =
+* [[Barrows equipment]] or [[Justiciar armour]]
+* [[Zamorakian hasta]] or better stab weapon ([[Osmumten's fang]]
+* [[Elemental shield|Elemental]]/[[Mind shield|Mind]]/[[Dragonfire shield|Dragonfire]]/[[Dragonfire Ward]]/[[Ancient wyvern shield]]
+* [[Runes]] to cast [[High Level Alchemy]] (optional)
+|Quest =
+* Completed [[Bone Voyage]] 
+* Completed [[Elemental Workshop I]]
+|Intensity = Moderate
+|Experience1 = Combat
+|Experience1num = {{#expr: 200*1.025*4}}
+|Experience2 = Hitpoints
+|Experience2num = {{#expr: 200*1.025}}
+|Experience3 = Slayer
+|Experience3num = 205
+|isperkill = y
+|kph = 120
+|Input1 = Divine super combat potion(4)
+|Input1num = 3
+|Input1isph = y
+|Input2 = Shark
+|Input2num = 60
+|Input2isph = y
+|Input3 = Prayer potion(4)
+|Input3num = 12
+|Input3isph = y
+|Output1 = Wyvern bones
+|Output1num = {{#vardefineecho:kph|1}}
+|Output2 = Air battlestaff
+|Output2num = {{#expr:1*(1/30.75)}}
+|Output3 = Battlestaff
+|Output3num = {{#expr:4*(1/41)}}
+|Output4 = Adamant battleaxe
+|Output4num = {{#expr:1*(1/61.5)}}
+|Output5 = Adamant full helm
+|Output5num = {{#expr:1*(1/61.5)}}
+|Output6 = Rune pickaxe
+|Output6num = {{#expr:1*(1/61.5)}}
+|Output7 = Adamant platebody
+|Output7num = {{#expr:1*(1/61.5)}}
+|Output8 = Granite longsword
+|Output8num = {{#expr:1*(1/512)}}
+|Output9 = Granite boots
+|Output9num = {{#expr:1*(1/2560)}}
+|Output10 = Adamant arrow
+|Output10num = {{#expr:40*(1/20.5)}}
+|Output11 = Water rune
+|Output11num = {{#expr:50*(1/30.75)}}
+|Output12 = Chaos rune
+|Output12num = {{#expr:15*(1/30.75)}}
+|Output13 = Law rune
+|Output13num = {{#expr:15*(1/30.75)}}
+|Output14 = Death rune
+|Output14num = {{#expr:15*(1/30.75)}}
+|Output15 = Blood rune
+|Output15num = {{#expr:15*(1/30.75)}}
+|Output16 = Soul rune
+|Output16num = {{#expr:10*(1/123)}}
+|Output17 = Runite bolts
+|Output17num = {{#expr:21*(1/123)}}
+|Output18 = Grimy kwuarm
+|Output18num = {{#expr:2*(1/43.7)}}
+|Output19 = Grimy cadantine
+|Output19num = {{#expr:2*(1/54.7)}}
+|Output20 = Grimy dwarf weed
+|Output20num = {{#expr:2*(1/54.7)}}
+|Output21 = Grimy ranarr weed
+|Output21num = {{#expr:1*(1/61.5)}}
+|Output22 = Grimy torstol
+|Output22num = {{#expr:1*(1/61.5)}}
+|Output23 = Grimy lantadyme
+|Output23num = {{#expr:2*(1/72.9)}}
+|Output24 = Ranarr seed
+|Output24num = {{#expr:1*(1/58)}}
+|Output25 = Yew seed
+|Output25num = {{#expr:1*(1/114.7)}}
+|Output26 = Snapdragon seed
+|Output26num = {{#expr:1*(1/1098)}}
+|Output27 = Torstol seed
+|Output27num = {{#expr:1*(1/1398)}}
+|Output28 = Magic seed
+|Output28num = {{#expr:1*(1/2563)}}
+|Output29 = Palm tree seed
+|Output29num = {{#expr:1*(1/3075)}}
+|Output30 = Dragonfruit tree seed
+|Output30num = {{#expr:1*(1/5125)}}
+|Output31 = Celastrus seed
+|Output31num = {{#expr:1*(1/7688)}}
+|Output32 = Redwood tree seed
+|Output32num = {{#expr:1*(1/7688)}}
+|Output33 = Adamantite bar
+|Output33num = {{#expr:3*(1/20.5)}}
+|Output34 = Teak logs
+|Output34num = {{#expr:35*(1/20.5)}}
+|Output35 = Snape grass
+|Output35num = {{#expr:12.5*(1/41)}}
+|Output36 = Runite ore
+|Output36num = {{#expr:1.5*(1/41)}}
+|Output37 = Prayer potion(4)
+|Output37num = {{#expr:1*(1/17.57)}}
+|Output38 = Adamant crossbow (u)
+|Output38num = {{#expr:1*(1/61.5)}}
+|Output39 = Volcanic ash
+|Output39num = {{#expr:40*(1/61.5)}}
+|Output40 = Numulite
+|Output40num = {{#expr:14.5*(1/19.44)}}
+|Output41 = Wyvern visage
+|Output41num = {{#expr:1*(1/12000)}}
+|Output42 = Coins
+|Output42num = {{#expr:3000*(1/11.18)}}
+|Output42value = 1
+|Location = [[Wyvern Cave]]
+|Category = Combat/High
+|Members = Yes
+|Details = 
+'''The profit rate assumes {{#var:kph}} kills per hour. Your actual profit may be higher or lower depending on your speed, gear and stats.'''
+
+
+For example, with [[Oathplate armour]], [[Amulet of rancour]], [[Infernal cape]], [[Dragon hunter lance]] and [[Ferocious gloves]] one can achieve close to '''160 kills per hour'''.
+  
+The simplest strategy is to have relatively high defence gear alongside [[Piety]] and simply kill the Wyverns. If on a slayer task, one can take an [[Expeditious bracelet]] to speed up the Slayer task.
+}}
+{{Money making}}
+[[Category:MMG/Combat]]

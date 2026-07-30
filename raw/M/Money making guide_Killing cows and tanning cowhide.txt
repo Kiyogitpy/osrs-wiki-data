@@ -1,0 +1,43 @@
+{{#ifexpr:{{GEP|Hard leather}} - 3 > {{GEP|Leather}} - 1
+|{{#vardefine:leather|Hard leather}}{{#vardefine:coins|3}}
+|{{#vardefine:leather|Leather}}{{#vardefine:coins|1}}
+}}<!--
+-->{{Mmgtable
+|Activity = Killing [[cows]] and tanning [[cowhide]]
+|Image = [[File:Killing_cows.png|300px]]
+|Skill = {{SCP|Combat|20+}} recommended
+|Item = [[Mithril equipment]] or better, [[Cowbell amulet]]
+|Quest = [[Prince Ali Rescue]] and [[The Ides of Milk]] strongly recommended
+|Other = None
+|isperkill = y
+|kph = 325
+|kph name = Leather made per hour
+|Experience1 = Combat
+|Experience1num = 4 * 8
+|Experience2 = Hitpoints
+|Experience2num = 1.33 * 8
+|Input1 = Coins
+|Input1num = {{#var:coins}}
+|Input1value = 1
+|Output1 = {{#var:leather}}
+|Output1num = 1
+|Location = [[Lumbridge cow field]]
+|Category = Combat/Low
+|Members = No
+|Intensity = Low
+|Details = {{Map|name=Lumbridge cow field|zoom=1|mtype=polygon|3241,3299|3240,3298|3240,3296|3241,3295|3241,3294|3242,3293|3242,3290|3241,3289|3241,3288|3240,3287|3240,3285|3244,3281|3244,3280|3246,3278|3249,3278|3251,3276|3251,3274|3253,3272|3253,3255|3266,3255|3266,3297|3264,3299|3262,3299|3261,3300|3257,3300|3256,3299|align=right|caption=The recommended place to kill cows.}}
+Level 2 [[cow]]s in [[Lumbridge]] have 8 [[Hitpoints]] and always drop [[cowhide]]. Using any decent [[weapon]], players are fairly likely to kill them in one hit. The recommended place to kill cows is at the [[Lumbridge cow field]]. It is most efficient to kill one cow, then another, and then loot the first cow's hide. This is faster than waiting for the first one to die. Once you have 27 cowhide, travel to [[Ellis]] in north-western [[Al Kharid]] (completion of the [[Prince Ali Rescue]] [[quest]] is recommended so that players do not have to pay to travel between Lumbridge and Al Kharid), who will tan them into [[hard leather]] for 3 [[coins]] each. Run further south to the Al Kharid bank, bank the leather, use the [[Cowbell amulet]] from [[The Ides of Milk]] to teleport back to the cow field, and repeat.
+
+The [[attack speed]] of the player's weapon will be the main factor determining the player's kills per hour – a level 20 player with a [[mithril scimitar]] will kill them nearly as fast as a player with high level equipment. Players should be able to fairly consistently get over 300 cowhide (and thus [[hard leather]]) per hour.
+
+For players who intend to use either [[Magic]] or [[Ranged]], it is highly recommended to equip a weapon with decent accuracy that minimises ammunition use (e.g. [[air battlestaff]], [[willow shortbow]]).
+
+At times, it may be better to make [[soft leather]] instead – hard leather is worth {{NoCoins|{{GEP|Hard leather}}}}, while soft leather is worth {{NoCoins|{{GEP|Leather}}}}.
+
+Players can also farm the [[raw beef]] from the cows. The beef can be cooked into [[sinew]] for three [[Cooking]] experience each, then wound into [[crossbow string]]s for 15 [[Crafting]] experience each and sold on the [[Grand Exchange]] for {{NoCoins|{{GEP|Crossbow string}}}} coins each. The Lumbridge castle has a range, spinning wheel, and bank in it, making it possible to farm up to 100-200 strings per hour whilst also getting multiple kinds of experience.
+
+Alternatively one could kill cows and collect their hides at [[Falador farm]], bank the hides in Falador bank, then when enough hides are collected make the trip to [[Ellis]].
+
+Additionally, if a player is not interested in tanning hides, it is at times equally profitable to kill cows, take their hide, bones, and raw beef, and bank it at the [[Falador east bank]]. At higher attack/strength levels with a rune scimitar, roughly 25 trips per hour can be completed. Totally, the player could collect 250 hides, 225 bones, and 225 raw beef, which are worth {{Coins|{{GEP|Cowhide|250}}}}, {{Coins|{{GEP|Bones|225}}}}, and {{Coins|{{GEP|Raw beef|225}}}} respectively.
+}}
+{{Money making}}

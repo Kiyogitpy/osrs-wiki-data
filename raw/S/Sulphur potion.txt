@@ -1,0 +1,52 @@
+{{Infobox Item
+|name = Sulphur potion
+|image = [[File:Sulphur potion.png]]
+|release = [[16 June]] [[2021]]
+|update = A Kingdom Divided
+|members = Yes
+|quest = [[A Kingdom Divided]]
+|tradeable = No
+|equipable = No
+|stackable = No
+|noteable = No
+|options = Drink, Destroy
+|destroy = You'll need to make another by adding some volcanic sulphur to a defence potion.
+|examine = A defence potion with sulphur in. It needs enchanting.
+|value = 30
+|alchable = No
+|weight = 0.056
+|id = 25812
+}}
+[[File:Sulphur potion detail.png|left|120px]]
+The '''sulphur potion''' is an item obtained during [[A Kingdom Divided]], in which players make it by adding [[volcanic sulphur]] to a [[defence potion]] with three or more doses. It is enchanted into a [[shielding potion]] by the [[Tasakaal]].
+
+If players attempt to drink it, they will exclaim "''I really don't think I should drink this.''"
+
+==Creation==
+<tabber>
+Defence potion(3)=
+{{Recipe
+|members = Yes
+|ticks = 2
+|mat1 = Defence potion(3)
+|mat2 = Volcanic sulphur
+|mat2cost = No
+|output1 = Sulphur potion
+|output1cost = No
+}}
+|-|
+Defence potion(4)=
+{{Recipe
+|members = Yes
+|ticks = 2
+|mat1 = Defence potion(4)
+|mat2 = Volcanic sulphur
+|mat2cost = No
+|output1 = Sulphur potion
+|output1cost = No
+}}
+|-|
+</tabber>
+
+{{A Kingdom Divided}}
+{{Potions}}

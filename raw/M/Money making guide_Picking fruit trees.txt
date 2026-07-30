@@ -1,0 +1,126 @@
+{{Mmgtable recurring
+|Exclude = Yes
+|Activity = Picking [[Fruit trees]]
+|Image = 
+{{#switch:{{max|{{#var:appleprofit}}||{{#var:bananaprofit}}||{{#var:orangeprofit}}||{{#var:curryprofit}}||{{#var:pineappleprofit}}||{{#var:papayaprofit}}||{{#var:coconutprofit}}||{{#var:dragonfruitprofit}}}}
+|{{#var:appleprofit}} = [[File:Apple tree (grown).png|x215px]]
+|{{#var:bananaprofit}} = [[File:Banana tree (grown).png|x215px]]
+|{{#var:orangeprofit}} = [[File:Orange tree (grown).png|x215px]]
+|{{#var:curryprofit}} = [[File:Curry tree (grown).png|x215px]]
+|{{#var:pineappleprofit}} = [[File:Pineapple plant (grown).png|x215px]]
+|{{#var:papayaprofit}} = [[File:Papaya tree (grown).png|x215px]]
+|{{#var:coconutprofit}} = [[File:Palm tree (grown).png|x215px]]
+|{{#var:dragonfruitprofit}} = [[File:Dragonfruit tree (grown).png|x215px]] }}
+|Activity Time = 3
+|Recurrence Time = 180 minutes
+|Skill =
+{{#switch:{{max|{{#var:appleprofit}}||{{#var:bananaprofit}}||{{#var:orangeprofit}}||{{#var:curryprofit}}||{{#var:pineappleprofit}}||{{#var:papayaprofit}}||{{#var:coconutprofit}}||{{#var:dragonfruitprofit}}}}
+|{{#var:appleprofit}} = {{SCP|Farming|27}}
+|{{#var:bananaprofit}} = {{SCP|Farming|33}}
+|{{#var:orangeprofit}} = {{SCP|Farming|39}}
+|{{#var:curryprofit}} = {{SCP|Farming|42}}
+|{{#var:pineappleprofit}} = {{SCP|Farming|51}}
+|{{#var:papayaprofit}} = {{SCP|Farming|57}}
+|{{#var:coconutprofit}} = {{SCP|Farming|68}}
+|{{#var:dragonfruitprofit}} = {{SCP|Farming|81}}}} (85+ recommended)
+|Item =
+* [[Teleport crystal]] (recommended)
+* [[Pendant of ates]] (recommended)
+|Quest =
+* Partial completion of [[Twilight's Promise]] (recommended)
+* [[The Grand Tree]] (recommended)
+* Started [[Mourning's End Part I]] (recommended)
+|Other =
+Fully grown {{#switch:{{max|{{#var:appleprofit}}||{{#var:bananaprofit}}||{{#var:orangeprofit}}||{{#var:curryprofit}}||{{#var:pineappleprofit}}||{{#var:papayaprofit}}||{{#var:coconutprofit}}||{{#var:dragonfruitprofit}}}}
+|{{#var:appleprofit}} = [[Apple tree]]
+|{{#var:bananaprofit}} = [[Banana tree]]
+|{{#var:orangeprofit}} = [[Orange tree]]
+|{{#var:curryprofit}} = [[Curry tree]]
+|{{#var:pineappleprofit}} = [[Pineapple plant]]
+|{{#var:papayaprofit}} = [[Papaya tree]]
+|{{#var:coconutprofit}} = [[Palm tree]]
+|{{#var:dragonfruitprofit}} = [[Dragonfruit tree]]}} in [[fruit tree patch]]es
+|Other Benefits = 
+{{#switch:{{max|{{#var:appleprofit}}||{{#var:bananaprofit}}||{{#var:orangeprofit}}||{{#var:curryprofit}}||{{#var:pineappleprofit}}||{{#var:papayaprofit}}||{{#var:coconutprofit}}||{{#var:dragonfruitprofit}}}}
+|{{#var:appleprofit}} = {{SCP|Farming|{{Formatexpr|6*8.5 round 0}}}}
+|{{#var:bananaprofit}} = {{SCP|Farming|{{Formatexpr|6*10.5 round 0}}}}
+|{{#var:orangeprofit}} = {{SCP|Farming|{{Formatexpr|6*13.5 round 0}}}}
+|{{#var:curryprofit}} = {{SCP|Farming|{{Formatexpr|6*15 round 0}}}}
+|{{#var:pineappleprofit}} = {{SCP|Farming|{{Formatexpr|6*21.5 round 0}}}}
+|{{#var:papayaprofit}} = {{SCP|Farming|{{Formatexpr|6*27 round 0}}}}
+|{{#var:coconutprofit}} = {{SCP|Farming|{{Formatexpr|6*41.5 round 0}}}} 
+|{{#var:dragonfruitprofit}} = {{SCP|Farming|{{Formatexpr|6*70 round 0}}}}}}
+|Output1 = 
+{{#vardefineecho:bestfruit|
+{{#vardefine:appleprofit|{{#expr:({{GEP|Cooking apple}}-floor({{GEP|Cooking apple|}}/50))*42}}}}
+{{#vardefine:bananaprofit|{{#expr:({{GEP|Banana}}-floor({{GEP|Banana|}}/50))*42}}}}
+{{#vardefine:orangeprofit|{{#expr:({{GEP|Orange}}-floor({{GEP|Orange|}}/50))*42}}}}
+{{#vardefine:curryprofit|{{#expr:({{GEP|Curry leaf}}-floor({{GEP|Curry leaf|}}/50))*42}}}}
+{{#vardefine:pineappleprofit|{{#expr:({{GEP|Pineapple}}-floor({{GEP|Pineapple|}}/50))*42}}}}
+{{#vardefine:papayaprofit|{{#expr:({{GEP|Papaya fruit}}-floor({{GEP|Papaya fruit|}}/50))*42}}}}
+{{#vardefine:coconutprofit|{{#expr:({{GEP|Coconut}}-floor({{GEP|Coconut|}}/50))*42}}}}
+{{#vardefine:dragonfruitprofit|{{#expr:({{GEP|Dragonfruit}}-floor({{GEP|Dragonfruit|}}/50))*42}}}}
+{{#switch:{{max|{{#var:appleprofit}}||{{#var:bananaprofit}}||{{#var:orangeprofit}}||{{#var:curryprofit}}||{{#var:pineappleprofit}}||{{#var:papayaprofit}}||{{#var:coconutprofit}}||{{#var:dragonfruitprofit}}}}
+|{{#var:appleprofit}} = Cooking apple
+|{{#var:bananaprofit}} = Banana
+|{{#var:orangeprofit}} = Orange
+|{{#var:curryprofit}} = Curry leaf
+|{{#var:pineappleprofit}} = Pineapple
+|{{#var:papayaprofit}} = Papaya fruit
+|{{#var:coconutprofit}} = Coconut
+|{{#var:dragonfruitprofit}} = Dragonfruit}}}}
+|Output1num = 46
+|Location = [[Catherby]], [[Brimhaven]], [[Tree Gnome Stronghold]], [[Tree Gnome Village (location)|Tree Gnome Village]], [[Lletya]], [[Kastori]] and [[Farming Guild]] (85 Farming required) [[fruit tree patch]]es
+|Category = Farming
+|Intensity = Low
+|Details = Fruit trees may be harvested repeatedly, with a fruit growing back every 30 minutes on average, for a maximum of six per fruit tree.
+
+Harvesting trips are most efficient when the player has, at most, 4 items in their inventory, to minimise time spent running to the [[tool leprechaun]]s to note fruits. An efficient inventory setup includes a [[Construction cape]], [[Farming cape]], a [[Teleportation crystal]] and a [[Pendent of ates]]. This way, the player only needs to use the noting function of the tool leprechaun once.
+
+'''Recommended route:'''
+* Teleport to the [[Brimhaven]] house portal using the [[Construction cape]] and run north, harvesting all 6 fruits from the fruit tree.  
+* Teleport to [[Lletya]] using a [[Teleport crystal]] and run south-east, harvesting all 6 fruits from the fruit tree. Note 12 fruits with the [[tool leprechaun]] located 2 tiles north of the tree. 
+* Teleport to the [[Farming Guild]] using the [[Farming cape]] and run north into the advanced tier of the guild, harvesting all 6 fruits from the fruit tree. 
+* Teleport to [[Catherby]] using the [[Catherby Teleport]] and run east to the shore, harvesting all 6 fruits from the fruit tree. 
+* Teleport to your [[player-owned house]] and use the [[Spirit tree]] to teleport to the [[Gnome Stronghold]]. Harvest all 6 fruits from the fruit tree to the east before returning back to the Spirit tree and travelling to the [[Tree Gnome Village (location)|Tree Gnome Village]]. Squeeze through the fence to the south-west and exit the maze quickly by following [[Elkoy]]. Once out of the maze, travel south-west and harvest all 6 fruits from the fruit tree. 
+* Finally, teleport to [[Kastori]] using the [[Pendent of ates]] and run south-west, harvesting all 6 fruits from the fruit tree. 
+}}
+
+=Picking Fruit Trees Profitability=
+
+The below table details all pickable fruit trees, their profitability, and the expected experience gained per run.
+
+All prices are calculated using current [[Grand Exchange]] market prices, meaning the actual profit per hour may vary from what is stated here, especially for lower volume items. If you notice a discrepancy between profits listed here and profits listed on guide pages, it is possibly a caching issue. You can force this page to update by clicking {{Purge|here|tag=span|noinplace=true}}.
+
+{| class="wikitable sortable" style="text-align:center"
+|+ Picking Fruit Trees Profitability
+|-
+! Farming <br> Level
+! Fruit Tree
+! Output
+! Profit <br> (includes G.E. tax)
+! Effective Profit <br> (per hour)  
+! Average Farming Experience <br> (per instance)
+|-  
+| {{SCP|Farming|27}} || [[File:Apple tree (grown).png|x30px]] <br> [[Apple tree]] || {{plink|Cooking apple}} || {{Coins|{{decimals|({{GEP|Cooking apple}}-floor({{GEP|Cooking apple}}/50))*42|0}}}} || {{Coins|{{decimals|60/3*{{#var:appleprofit}}|0}}}} || {{SCP|Farming|{{Formatexpr|6*8.5 round 0}}}}
+|-
+| {{SCP|Farming|33}} || [[File:Banana tree (grown).png|x30px]] <br> [[Banana tree]] || {{plink|Banana}} || {{Coins|{{decimals|({{GEP|Banana}}-floor({{GEP|Banana}}/50))*42|0}}}} || {{Coins|{{decimals|60/3*{{#var:bananaprofit}}|0}}}} || {{SCP|Farming|{{Formatexpr|6*10.5 round 0}}}}
+|-
+| {{SCP|Farming|39}} || [[File:Orange tree (grown).png|x30px]] <br> [[Orange tree]] || {{plink|Orange}} || {{Coins|{{decimals|({{GEP|Orange}}-floor({{GEP|Orange}}/50))*42|0}}}} || {{Coins|{{decimals|60/3*{{#var:orangeprofit}}|0}}}} || {{SCP|Farming|{{Formatexpr|6*13.5 round 0}}}}
+|-
+| {{SCP|Farming|42}} || [[File:Pineapple plant (grown).png|x30px]] <br> [[Curry tree]] || {{plink|Curry leaf}} || {{Coins|{{decimals|({{GEP|Curry leaf}}-floor({{GEP|Curry leaf}}/50))*42|0}}}} || {{Coins|{{decimals|60/3*{{#var:curryprofit}}|0}}}} || {{SCP|Farming|{{Formatexpr|6*15 round 0}}}}
+|-
+| {{SCP|Farming|51}} || [[File:Curry tree (grown).png|x30px]] <br> [[Pineapple plant]] || {{plink|Pineapple}} || {{Coins|{{decimals|({{GEP|Pineapple}}-floor({{GEP|Pineapple}}/50))*42|0}}}} || {{Coins|{{decimals|60/3*{{#var:pineappleprofit}}|0}}}} || {{SCP|Farming|{{Formatexpr|6*21.5 round 0}}}}
+|-
+| {{SCP|Farming|57}} || [[File:Papaya tree (grown).png|x30px]] <br> [[Papaya tree]] || {{plink|Papaya fruit}} || {{Coins|{{decimals|({{GEP|Papaya fruit}}-floor({{GEP|Papaya fruit}}/50))*42|0}}}} || {{Coins|{{decimals|60/3*{{#var:papayaprofit}}|0}}}} || {{SCP|Farming|{{Formatexpr|6*27 round 0}}}}
+|-
+| {{SCP|Farming|68}} || [[File:Palm tree (grown).png|x30px]] <br> [[Palm tree]] || {{plink|Coconut}} || {{Coins|{{decimals|({{GEP|Coconut}}-floor({{GEP|Coconut}}/50))*42|0}}}} || {{Coins|{{decimals|60/3*{{#var:coconutprofit}}|0}}}} || {{SCP|Farming|{{Formatexpr|6*41.5 round 0}}}}
+|-
+| {{SCP|Farming|81}} || [[File:Dragonfruit tree (grown).png|x30px]] <br> [[Dragonfruit tree]] || {{plink|Dragonfruit}} || {{Coins|{{decimals|({{GEP|Dragonfruit}}-floor({{GEP|Dragonfruit}}/50))*42|0}}}} || {{Coins|{{decimals|60/3*{{#var:dragonfruitprofit}}|0}}}} || {{SCP|Farming|{{Formatexpr|6*70 round 0}}}}
+|-
+|}
+
+{{:Fruit tree patch/Patches}}
+
+{{Money making}}
+[[Category:MMG/Skilling]]

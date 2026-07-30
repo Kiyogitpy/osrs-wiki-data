@@ -1,0 +1,51 @@
+{{Otheruses|def=no|other uses|Shop keeper}}
+{{Infobox NPC
+|name = Shopkeeper
+|image = [[File:Shopkeeper (Outer Fortis).png|120px]]
+|release = [[20 March]] [[2024]]
+|update = Varlamore: Part One
+|members = Yes
+|location = [[Civitas illa Fortis]]
+|shop = [[Outer Fortis General Store]]
+|gender = Male
+|options = Talk-to, Trade
+|examine = Fancy some stuff? He'll sell it to you.
+|map = {{Map|name=Shopkeeper (Outer Fortis)|x=1721|y=3065|r=3|plane=0|mtype=square}}
+|id = 13331
+|leagueRegion = Varlamore
+}}
+[[File:Shopkeeper (Outer Fortis) chathead.png|left]]
+The '''Shopkeeper''' runs the [[Outer Fortis General Store|general store]] on the south side of [[Outer Fortis]].
+
+==Stock==
+{{StoreTableHead|sellmultiplier=|buymultiplier=|delta=|bucket=No}}
+{{StoreLine|name=Chisel|stock=5|restock=20}}
+{{StoreLine|name=Spade|stock=5|restock=20}}
+{{StoreLine|name=Hammer|stock=5|restock=20}}
+{{StoreLine|name=Knife|stock=5|restock=20}}
+{{StoreLine|name=Tinderbox|stock=5|restock=20}}
+{{StoreLine|name=Needle|stock=5|restock=20}}
+{{StoreLine|name=Thread|stock=30|restock=20}}
+{{StoreLine|name=Rope|stock=10|restock=30}}
+{{StoreLine|name=Pot|stock=15|restock=20}}
+{{StoreLine|name=Jug|stock=15|restock=20}}
+{{StoreLine|name=Bucket|stock=15|restock=20}}
+{{StoreLine|name=Bowl|stock=15|restock=20}}
+{{StoreLine|name=Cake tin|stock=15|restock=20}}
+{{StoreLine|name=Empty jug pack|stock=5|restock=30|gemw=no}}
+{{StoreLine|name=Empty bucket pack|stock=5|restock=30|gemw=no}}
+{{StoreTableBottom}}
+
+===Demonic Pacts League===
+The following items are only available from this store on a [[Demonic Pacts League]] world.
+{{StoreTableHead|sellmultiplier=1300|buymultiplier=400|delta=30|namenotes=Demonic Pacts League|hidecaption=y|hiderestock=y|bucket=no}}
+{{StoreLine|name=Bird snare|stock=5|restock=0}}
+{{StoreLine|name=Box trap|stock=5|restock=0}}
+{{StoreLine|name=Pestle and mortar|stock=10|restock=0}}
+{{StoreTableBottom}}
+
+==Dialogue==
+{{Hastranscript|npc}}
+
+{{Outer Fortis}}
+{{Shops}}

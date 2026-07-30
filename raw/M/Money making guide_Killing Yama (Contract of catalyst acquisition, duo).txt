@@ -1,0 +1,130 @@
+{{MMGWarning|Incorrect G.E. prices from new update}}{{Mmgtable
+|Activity = Completing the [[Contract of catalyst acquisition]] (duo)
+|Exclude = No
+|Image = [[File:Contract of catalyst acquisition detail.png|300px]]
+|Skill =
+* {{SCP|Magic|99}}, {{SCP|Hitpoints|99}}, {{SCP|Prayer|77+}}, {{SCP|Defence|75+}}
+|Item =
+* Mage: [[Tumeken's shadow]], [[Tormented bracelet]], [[Occult necklace]], [[God_capes#Imbuing|Imbued god cape]], [[Saturated heart]], [[Ancestral robes]], [[Eternal boots]], [[Magus ring]], [[Purging staff]], [[Elysian spirit shield]] (optional)
+* Food & Potions: [[Sanfew serum]]s, [[Anglerfish]], [[Phoenix necklace]]s,  [[Saturated heart]]
+* Other: [[Rune pouch]] containing runes for Arceuus spells.
+|Quest = [[A Kingdom Divided]] completed to access Yama<br/>
+|Other = A friend, [[Augury]]
+|Other Benefits = Varied {{SCP|Combat}}
+|isperkill = y
+|kph = 11
+|Input1 = Sanfew serum(4)
+|Input1num = 4
+|Input2 = Anglerfish
+|Input2num = 6
+|Input3 = Phoenix necklace
+|Input3num = 2
+|Input4 = Cooked karambwan
+|Input4num = 7
+|Input5 = Contract of catalyst acquisition
+|Input5num = 0.5
+
+|Input6 = Tumeken's shadow
+|Input6num = 50
+|Input6value = {{GEP|Soul rune|2}} + {{GEP|Chaos rune|5}}
+|Input6note = (Charges)
+|Input7 = Dark Demonbane
+|Input7num = 10
+|Input7note = (Casts)
+|Input7value = {{GEP|Fire rune|7}} + {{GEP|Aether rune|2}}
+|Input8 = Death Charge
+|Input8num = 2
+|Input8note = (Casts)
+|Input8value = {{GEP|Aether rune|1}} + {{GEP|Death rune|1}} + {{GEP|Blood rune|1}}
+|Input9 = Mark of Darkness
+|Input9num = 1
+|Input9value = {{GEP|Aether rune|1}}+{{GEP|Aether rune|1}}
+|Input9note = (Casts)
+|Input10 = Resurrect Greater Ghost
+|Input10num = 2
+|Input10value = {{GEP|Fire rune|10}}+{{GEP|Blood rune|5}}+{{GEP|Aether rune|1}}
+|Input10note = (Casts)
+
+
+
+|Output1 = Aether catalyst
+|Output1num = 1000
+|Output2 = Forgotten lockbox
+|Output2num = 1 / 33
+|Output2value = {{Average drop value|mob=Forgotten lockbox|raw=y}}
+|Output3 = Dossier
+|Output3num = 1 / 12.1
+|Output3value = {{Average drop value|mob=Dossier|raw=y}}
+|Output4 = Soulflame horn
+|Output4num = 2 / 1200
+|Output5 = Oathplate helm
+|Output5num = 1 / 1200
+|Output6 = Oathplate chest
+|Output6num = 1 / 1200
+|Output7 = Oathplate legs
+|Output7num = 1 / 1200
+|Output8 = Oathplate shards
+|Output8num = 12 / 34.14
+
+|Category = Combat/High
+|Intensity = High
+|Members = Yes
+|Details = '''The profit rate assumes {{#var:kph}} kills per hour in duos with 0 deaths, with each player contributing half of the contracts required. Your profit heavily depends on your rate of completion of the contract, which is difficult.''' 
+}}
+Each failed attempt will result in a {{Coins|{{GEP|Contract of catalyst acquisition}}}} loss from the contract price.
+
+Both players will roll on the unique table, but only the contract host will receive the contract reward. Profit expects both players to split evenly and is per player. Players can complete this contract significantly slower in a solo format.
+
+===Learning===
+It's recommended players practice beforehand with whichever of the three contracts are cheaper as they are the same fight.
+*Giving Yama 100x [[Pineapple pizza]] at the cost of {{Coins|100 *{{GEP|Pineapple pizza}}}} per attempt
+*[[Contract of worm acquisition]] at the cost of {{Coins|{{GEP|Contract of worm acquisition}}}} per attempt.
+*[[Contract of catalyst acquisition]] at the cost of {{Coins|{{GEP|Contract of catalyst acquisition}}}} per attempt.
+
+==Suggested Inventory Setup==
+<div style="display: flex; justify-content: center; gap: 2em; margin-top: 1em;">
+<div>
+{{Equipment
+    |align =
+    |head = Ancestral hat
+    |neck = Occult necklace
+    |cape = Imbued saradomin cape
+    |ammo = Rada's blessing 4
+    |torso = Ancestral robe top
+    |legs = Ancestral robe bottom
+    |gloves = Confliction gauntlets
+    |boots = Avernic treads (max)
+    |weapon = Purging staff
+    |shield = Elysian spirit shield
+    |ring = Magus ring
+    }}
+</div>
+<div>
+{{Inventory
+    |Tumeken's shadow|Saturated heart|Sanfew serum|Sanfew serum
+    |Contract of catalyst acquisition|Phoenix necklace|Sanfew serum|Sanfew serum
+    |Saradomin godsword|Phoenix necklace|Anglerfish|Anglerfish
+    |Accursed sceptre|Cooked karambwan|Cooked karambwan|Cooked karambwan
+    |Anglerfish|Anglerfish|Anglerfish|Anglerfish
+    |Cooked karambwan|Cooked karambwan|Cooked karambwan|Cooked karambwan
+    |Divine rune pouch|Book of the dead|Chasm teleport scroll|Teleport to house (tablet)
+    }}
+<div style="margin-top: 0.5em;">
+{{Rune pouch
+      |1=Aether rune
+      |2=Fire rune
+      |3=Death rune
+      |4=Blood rune
+      }}
+</div>
+</div>
+</div>
+
+==Other contracts==
+It should be noted that [[Contract of shard acquisition]] is the same difficulty and may be cheaper to practice, or more profitable.
+
+{{Mmgsection|Killing Yama (Contract of oathplate acquisition)|Killing Yama (Contract of harmony acquisition)|Killing Yama (Contract of shard acquisition, duo)|Killing Yama (Contract of catalyst acquisition, duo)|mobname=Yama contracts}}
+Wiki prices are based on the G.E suggested value and can be very inaccurate for newly released content.
+
+{{Money making}}
+[[Category:MMG/Combat]]

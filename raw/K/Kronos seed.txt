@@ -1,0 +1,73 @@
+{{Infobox Item
+|name = Kronos seed
+|image = [[File:Kronos seed 1.png]] [[File:Kronos seed 2.png]] [[File:Kronos seed 3.png]] [[File:Kronos seed 4.png]] [[File:Kronos seed 5.png]]
+|release = [[10 January]] [[2019]]
+|update = The Kebos Lowlands
+|members = Yes
+|quest = No
+|tradeable = No
+|equipable = No
+|stackable = Yes
+|noteable = No
+|options = Drop
+|examine = Plant this in an anima farming patch.
+|value = 1000
+|weight = 0.000
+|id = 22885
+|leagueRegion = Kourend
+}}
+[[File:Kronos seed detail.png|left|150px]]
+'''Kronos seeds''' are a type of [[anima seed]] requiring level 76 Farming to plant. They are obtained exclusively from the [[Hespori]], and can only be planted in the [[anima patch]] within the intermediate tier of the [[Farming Guild]]. Planting a kronos seed gives 100 [[Farming]] [[experience]].
+
+From the moment the seed is planted, the [[kronos plant]] provides a chance for all Farming patches worldwide (excluding kronos itself) to skip a growth stage during their next [[Farming#Growth timing|growth cycle]]; this chance is shared between all farming patches of that growth cycle. For example, if a 20 minute growth cycle is skipped, both herb and bush patches (which advance a growth stage every 20 minutes) will skip a growth stage. Multiple growth stages can be skipped in the same Farming tick. 
+
+Kronos plant can also speed up some other processes tied to the Farming clock, such as the rate at which berries, fruit, or cactus spines regrow after they've been picked.{{CiteTwitter|author=Mod Ash|url=https://twitter.com/JagexAsh/status/1108458928185245697|date=20 March 2019|archiveurl=https://reldo.runescape.wiki/i/100611|archivedate=2 May 2023|quote=[Does Kronos give a chance for berries to regrow on bushes faster once they’re been picked once, or only when the bush is initially growing? Same for fruit trees and cactus. (...)] I think it does work on the regrowth of fruit on patches like those.}} That said, neither [[fermenting vat]]s nor [[compost bin]]s benefit from the effects of a kronos plant.{{CiteTwitter|author=Mod Ash|url=https://twitter.com/JagexAsh/status/1173865373038469121|date=17 September 2019|archiveurl=https://reldo.runescape.wiki/i/102834|archivedate=8 May 2023|quote=Yes, with the caveat that the kronos one doesn't work on itself. Nor does it work on compost bins because those aren't considered to be "growing".}}{{CiteTwitter|author=Mod Ash|url=https://twitter.com/JagexAsh/status/1440345193262190597|date=21 September 2021|archiveurl=https://reldo.runescape.wiki/i/97078|archivedate=8 May 2023|quote=[As fermenting relies on the farming growth cycle, is it affected by kronos?] While it's part of the farming growth cycle as you say, it is not affected by Kronos.}}
+
+The plant will provide this effect for approximately 3.5 days (8 x 640 mins) before dying. To maximise the duration of the plant's effects, it is recommended to plant it ~10 minutes after the [[Farming tick]] occurs in the following times (UTC):
+*Day 1: 12:00 AM, 10:40 AM, 9:20 PM
+*Day 2: 8:00 AM, 6:40 PM
+*Day 3: 5:20 AM, 4:00 PM
+*Day 4: 2:40 AM, 1:20 PM
+It occurs in the following times (EST):
+
+* Day 1: 6:40 AM, 5:20 PM
+* Day 2: 4:00 AM, 2:40 PM
+* Day 3: 1:20 AM, 12:00 PM
+* Day 4: 10:40 PM, 9:20 AM, 8:00 PM
+
+The next growth stage will occur in approximately '''{{#expr:floor((640-floor(({{#time:U}} mod 38400) / 60)) / 60)}} hours and {{#expr:(640-floor(({{#time:U}} mod 38400) / 60)) mod 60}} minutes''' {{Purge|(refresh)|hover=The timer uses the clock from the site cache. Click to refresh it for a more accurate time.}}. When (after refreshing) this timer indicates 10 hours and 40 minutes, this signifies a Farming tick just occurred (due to the farming tick varying between accounts, it is recommended to wait another 15 minutes).
+
+Once the kronos plant reaches its eighth growth stage (~74 hours after planting), it will begin to take on a withered appearance, indicating the plant will die in the next growth stage, though the benefits will remain until death. In order to reap the kronos plant's benefits again, players must clear the anima patch and plant another kronos seed. The plant cannot be resurrected with the [[Resurrect Crops]] spell. Players can remove the plant before the plant dies by using a spade on the anima patch, being prompted ''"are you sure you want to dig up this patch?"''
+
+==Farming info==
+{{Farming page|Kronos plant}}
+
+==Item sources==
+{{Drop sources|Kronos seed}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 17 January 2019
+|update = Kebos Graphical Changes and Other Fixes
+|change = [[Anima seed]]s no longer give hints about growing them in plant pots when attempting to plant them in non-anima patches, as that is not how they grow.
+}}
+{{Subject changes footer}}
+
+==Gallery==
+<gallery captionalign="center" widths="120">
+Kronos seed 1 detail.png|One kronos seed
+Kronos seed 2 detail.png|Two kronos seeds
+Kronos seed 3 detail.png|Three kronos seeds
+Kronos seed 4 detail.png|Four kronos seeds
+Kronos seed detail.png|Five kronos seeds
+</gallery>
+
+==Trivia==
+* The name of this plant likely refers to {{wp|Chronos}}, a primordial deity and the personification of time in some Ancient Greek literature and myths, or to the Greek ''khronos'', meaning "time."{{refn|https://www.etymonline.com/word/chrono-}}
+
+==References==
+{{Reflist}}
+
+{{Seeds}}
+[[Category:Collection log items]]

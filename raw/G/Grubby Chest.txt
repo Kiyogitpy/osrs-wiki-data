@@ -1,0 +1,110 @@
+{{Infobox Scenery
+|version1 = Closed
+|version2 = Open
+|name = Grubby Chest
+|image1 = [[File:Grubby Chest (closed).png|300px]]
+|image2 = [[File:Grubby Chest (open).png|300px]]
+|release = [[4 July]] [[2019]]
+|update = Forthos Dungeon
+|members = Yes
+|quest = No
+|location = [[Forthos Dungeon]]
+|options1 = Open, Check
+|options2 = None
+|examine = I wonder what's inside.
+|map = {{Map|name=Grubby Chest|x=1795|y=9925|mapID=32|mtype=pin}}
+|id1 = 34838
+|id2 = 34839
+|leagueRegion = Kourend
+}}
+The '''Grubby Chest''' can be found on the south-west corner of the [[Forthos Dungeon]], behind a locked gate that requires level 57 [[Thieving]] to open. The chest is locked and can only be opened by using a [[grubby key]], which is obtained from killing monsters in the Forthos Dungeon. There is a warning message when attempting to open the chest with fewer than 11 free inventory spaces, which can be disabled.
+
+==Money making==
+{{Mmgsection|Opening grubby chests}}
+
+==Rewards==
+{{DropLogProject|kills=72344|type=chests}}
+
+{{Average drop value|mob=Grubby Chest|killname=open}}
+
+When the cost of a [[Grubby key]] is subtracted, opening the chest is worth {{Coins|{{#expr: {{Average drop value|raw=y}} - {{GEP|Grubby key}} }}}} on average.
+
+The Grubby Chest uses a special mechanic to determine the items obtained from the chest.
+
+===Food roll===
+''There are two rolls from this table.''
+{{DropsTableHead}}
+{{DropsLineReward|name=Shark|quantity=4|rarity=7/20|rolls=2}}
+{{DropsLineReward|name=Egg potato|quantity=4|rarity=12/20|rolls=2}}
+{{DropsLineReward|name=Saradomin brew(2)|quantity=3|rarity=1/20|rolls=2|raritynotes=<ref name="dual-drop-food" group="d">Players will receive [[Saradomin brew]]s together with a [[super restore]]</ref>}}
+{{DropsLineReward|name=Super restore(2)|quantity=1|rarity=1/20|rolls=2|raritynotes=<ref name="dual-drop-food" group="d"/>}}
+{{DropsTableBottom}}
+
+{{Reflist|group="d"}}
+
+===Potion roll===
+''There is one roll from this table.''
+{{DropsTableHead}}
+{{DropsLineReward|name=Super attack(2)|quantity=1|rarity=8/20|raritynotes=<ref name="dual-drop-superset" group="d">Players will receive [[super attack]] potions together with [[super strength]] and [[super defence]] potions.</ref>}}
+{{DropsLineReward|name=Super strength(2)|quantity=1|rarity=8/20|raritynotes=<ref name="dual-drop-superset" group="d" />}}
+{{DropsLineReward|name=Super defence(2)|quantity=1|rarity=16/20|raritynotes=<ref name="dual-drop-superset" group="d" /><ref name="dual-drop-rangingset" group="d" />}}
+{{DropsLineReward|name=Ranging potion(2)|quantity=1|rarity=8/20|raritynotes=<ref name="dual-drop-rangingset" group="d">Players will receive [[ranging potion]]s together with a [[super defence]] potion.</ref>}}
+{{DropsLineReward|name=Super restore(3)|quantity=2|rarity=1/20}}
+{{DropsLineReward|name=Prayer potion(3)|quantity=2|rarity=3/20}}
+{{DropsTableBottom}}
+
+{{Reflist|group="d"}}
+
+===Main roll===
+''There is one roll from this table.''
+{{DropsTableHead}}
+{{DropsLineReward|name=Law rune|quantity=200|rarity=10/100}}
+{{DropsLineReward|name=Death rune|quantity=200|rarity=10/100}}
+{{DropsLineReward|name=Astral rune|quantity=200|rarity=10/100}}
+{{DropsLineReward|name=Dragon dart tip|quantity=50|rarity=2/100}}
+{{DropsLineReward|name=Dragon arrowtips|quantity=100|rarity=2/100}}
+{{DropsLineReward|name=Blood rune|quantity=200|rarity=10/100}}
+{{DropsLineReward|name=Crystal key|quantity=1|rarity=6/100|raritynotes={{CiteTwitter|author=Mod Husky|url=https://twitter.com/jagexhusky/status/1157401931905753093|archiveurl=https://archive.fo/4I0DI|archivedate=2 August 2019|quote=Ah fair enough. Well the crystal key is a 6% chance so it's not super high. Not sure what number you were hoping for.}}}}
+{{DropsLineReward|name=Dragon bones|quantity=10 (noted)|rarity=6/100}}
+{{DropsLineReward|name=Red dragonhide|quantity=10 (noted)|rarity=6/100}}
+{{DropsLineReward|name=Grimy toadflax|quantity=10 (noted)|rarity=8/100}}
+{{DropsLineReward|name=Grimy ranarr weed|quantity=10 (noted)|rarity=8/100}}
+{{DropsLineReward|name=Grimy snapdragon|quantity=10 (noted)|rarity=7/100}}
+{{DropsLineReward|name=Grimy torstol|quantity=5 (noted)|rarity=7/100}}
+{{DropsLineReward|name=Coins|quantity=10000|rarity=8/100}}
+{{DropsTableBottom}}
+
+===Tertiary===
+{{DropsTableHead}}
+{{DropsLineReward|name=Orange egg sac|quantity=1|rarity=1/25}}
+{{DropsLineReward|name=Blue egg sac|quantity=1|rarity=1/25}}
+{{DropsTableBottom}}
+
+==Transcript==
+{{Hastranscript|transclude=Yes}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 30 June 2021
+|update = Phosani's Nightmare
+|poll = A Night At The Theatre and Old School Content Poll 75: PvM
+|change = Coloured egg sacs to recolour [[Sraracha]] have been added to the drop table.
+}}
+{{Subject changes
+|date = 13 January 2021
+|update = God Wars Instancing and Soul Wars Improvements
+|change = The Grubby Chest now has a 'Check' option which tells how many times it has been opened by the player.
+}}
+{{Subject changes
+|date = 11 July 2019
+|update = Last Man Standing Beta and Splashing Restrictions
+|change = The Grubby Chest will now give Red dragonhide and Dragon bones in noted form.
+}}
+{{Subject changes footer}}
+
+==References==
+{{Reflist}}
+
+{{Chests}}
+{{Forthos Dungeon}}

@@ -1,0 +1,186 @@
+{{External|rs|dw}}
+{{Otheruses|the regular loom|the loom on Fossil Island|Half-built Loom#Loom|the loom on Laguna Aurorae|Loom (amenity)}}
+{{Infobox Scenery
+|name = Loom
+|image = [[File:Loom.png|150px]]
+|release = [[20 September]] [[2004]]
+|update = Plague City Part 4 Released
+|members = Yes
+|quest = No
+|options = Weave
+|examine = A loom.
+|map = No
+|id = 787,8717
+|leagueRegion = Tirannwn,Asgarnia,Kourend,Varlamore,Misthalin,Desert
+}}
+[[File:Loom interface.png|right|thumb|The Loom interface.]]
+A '''loom''' is a piece of [[Crafting]] equipment. You can use six [[willow branch]]es to make a [[basket]], four [[jute fibre]]s to make an [[empty sack]], two jute fibres to make a [[drift net]], four [[ball of wool|balls of wool]] to make a [[strip of cloth]], or various bolts of fabric from their respective yarns.
+
+Most items can be crafted at a loom in 4 [[tick]]s for the first item, followed by 3 ticks per item for each additional item (when using Make-All). The exception to this is the drift net, which only takes 3 ticks to craft each item.
+
+{| class="wikitable sortable"
+|-
+!colspan="2" | Raw material
+!colspan="2" | Product
+!Crafting Level
+!Experience
+!Profit
+|-
+| {{plinkp|Ball of wool}} || 4 [[Ball of wool|Balls of wool]]
+| {{plinkp|Strip of cloth}} || [[Strip of cloth]]
+|10
+|12
+|{{NA}}
+|-
+|{{Plinkp|Linen yarn}}
+|2 [[Linen yarn]]
+|{{Plinkp|Bolt of linen}}
+|[[Bolt of linen]]
+|12
+|20
+|{{Coins|{{GEP|Bolt of linen}}-{{GEP|Linen yarn|2}}}}
+|-
+| {{plinkp|Jute fibre}} || 4 [[Jute fibre]]s
+| {{plinkp|Empty sack}} || [[Empty sack]]
+|21
+|38
+|{{Coins|{{GEP|Empty sack}}-{{GEP|Jute fibre|4}}}}
+|-
+| {{plinkp|Jute fibre}} || 2 [[Jute fibre]]s
+| {{plinkp|Drift net}} || [[Drift net]]
+|26
+|55
+|{{Coins|{{GEP|Drift net}}-{{GEP|Jute fibre|2}}}}
+|-
+| {{plinkp|Willow branch}} || 6 [[Willow branch]]es
+| {{plinkp|Basket}} || [[Basket]]
+|36
+|56
+|{{Coins|{{GEP|Basket}}-{{GEP|Willow branch|6}}}}
+|-
+|{{Plinkp|Hemp yarn}}
+|2 [[Hemp yarn]]
+|{{Plinkp|Bolt of canvas}}
+|[[Bolt of canvas]]
+|39
+|75
+|{{Coins|{{GEP|Bolt of canvas}}-{{GEP|Hemp yarn|2}}}}
+|-
+|{{Plinkp|Cotton yarn}}
+|2 [[Cotton yarn]]
+|{{Plinkp|Bolt of cotton}}
+|[[Bolt of cotton]]
+|73
+|132
+|{{Coins|{{GEP|Bolt of cotton}}-{{GEP|Cotton yarn|2}}}}
+|}
+
+==Locations==
+{{ObjectTableHead}}
+{{ObjectLocLine
+|name = Loom
+|location = [[Iorwerth Camp]]
+|members = Yes
+|mapID = 0
+|plane = 0
+|x:2198,y:3249
+|mtype = pin
+|version = 34959, 787
+|leagueRegion = Tirannwn
+}}
+{{ObjectLocLine
+|name = Loom
+|location = [[Prifddinas]]
+|members = Yes
+|mapID = 29
+|plane = 0
+|x:3219,y:6074
+|mtype = pin
+|version = 787
+|leagueRegion = Tirannwn
+}}
+{{ObjectLocLine
+|name = Loom
+|location = [[Hosidius]]
+|members = Yes
+|mapID = 0
+|plane = 0
+|x:1753,y:3532
+|mtype = pin
+|version = 8717
+|leagueRegion = Kourend
+}}
+{{ObjectLocLine
+|name = Loom
+|location = [[South Falador Farm]]
+|members = Yes
+|mapID = 0
+|plane = 0
+|x:3039,y:3287
+|mtype = pin
+|version = 8717
+|leagueRegion = Asgarnia
+}}
+{{ObjectLocLine
+|name = Loom
+|location = [[Aldarin]]
+|members = Yes
+|mapID = 0
+|plane = 0
+|x:1346,y:2950
+|mtype = pin
+|version = 8717
+|leagueRegion = Varlamore
+}}
+{{ObjectLocLine
+|name = Loom
+|location = [[Museum Camp]]<ref group=notes>Starts as a [[Half-built Loom]] that must be repaired before use</ref>
+|members = Yes
+|mapID = 0
+|plane = 0
+|x:3731,y:3820
+|mtype = pin
+|version = 8717
+|leagueRegion = Misthalin
+}}
+{{ObjectLocLine
+|name = Loom
+|location = [[Auburnvale]]
+|members = Yes
+|mapID = 0
+|plane = 0
+|x:1370,y:3362
+|mtype = pin
+|version = 8717
+|leagueRegion = Varlamore
+}}
+{{ObjectLocLine
+|name = Loom
+|location = [[Ruins of Unkah]]
+|members = Yes
+|mapID = 0
+|plane = 0
+|x:3155,y:2794
+|mtype = pin
+|version = 8717
+|leagueRegion = Desert
+}}
+{{ObjectLocLine
+|name = Loom
+|location = [[Laguna Aurorae]]<ref group=notes>Starts as a [[Loom space]] which must be built before use</ref>
+|members = Yes
+|mapID = 0
+|plane = 0
+|x:1155,y:2777
+|mtype = pin
+|version = 8717
+|leagueRegion = N/A
+}}
+{{ObjectTableBottom}}
+{{reflist|group=notes}}Once built, the [[Museum Camp]] loom is the current closest loom to a [[bank]], and is also 2 tiles away from a [[spinning wheel]], allowing yarn to be produced on the spinning wheel and then immediately processed into the corresponding bolts on the loom without extra bank trips. The [[Prifddinas]] loom is also notable for being close to a [[Portal (Player-owned house)|house portal]] and 4 tiles away from a spinning wheel, so with the [[Construct. Cape|Construction Cape]] or [[Max Cape]] teleport in conjunction with a fast wearable teleport to a bank, it can be slightly faster to use from a bank than the Museum Camp loom, and faster to get to in the first place.
+
+==Products==
+{{Uses facility list|Loom}}
+
+{{South Falador Farm}}
+[[Category:Crafting]]

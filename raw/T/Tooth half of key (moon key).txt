@@ -1,0 +1,76 @@
+{{otheruses|the key part used to make the [[moon key]]|the key part used to make the [[crystal key]]|Tooth half of key}}
+{{Infobox Item
+|name = Tooth half of key
+|image = [[File:Tooth half of key (moon key).png]]
+|release = [[25 September]] [[2024]]
+|update = Varlamore: The Rising Darkness is OUT NOW
+|members = Yes
+|quest = No
+|tradeable = No
+|equipable = No
+|stackable = No
+|noteable = No
+|options = Drop
+|examine = The tooth end of the mysterious Moon Key.
+|value = 100
+|weight = 0.005
+|id = 30105
+|leagueRegion = Varlamore
+}}
+[[File:Tooth half of key (moon key) detail.png|130px|left]]
+The '''tooth half of key''' can be obtained by killing [[Amoxliatl]], [[The Hueycoatl]], [[Doom of Mokhaiotl|The Doom of Mokhaiotl]]  and creatures within the [[Ruins of Tapoyauik]]. It can be combined with a [[Loop half of key (moon key)|loop half of key]] to create a [[moon key]].
+
+Multiple tooth halves can be received before finishing or using any moon keys.
+
+==Products==
+{{Uses material list|Tooth half of key (moon key)}}
+
+==Item sources==
+{{Drop sources|Tooth half of key (moon key)}}
+
+==Drop rate==
+The drop rate from monsters in the Ruins of Tapoyauik depends on their combat levels and whether they are [[Slayer monsters]]. It can be computed as follows:
+
+:<math>
+combat\ level = \min(combat\ level, 250)
+</math>
+
+:<math>
+denominator = \left\lfloor 2/100 \cdot (combat\ level - 250)^2 \right\rfloor + 250
+</math>
+
+:If the monster is [[Amoxliatl]]:
+::<math>
+drop\ rate = 1 / \left\lfloor denominator \cdot 1/2 \right\rfloor
+</math>
+
+:Otherwise, if the monster has a Slayer level requirement to kill:
+::<math>
+drop\ rate = 1 / \max \left( \left\lfloor denominator \cdot 4/5 \right\rfloor , 100 \right)
+</math>
+
+:Otherwise:
+::<math>
+drop\ rate = 1 / denominator
+</math>
+
+For a Slayer monster, the highest possible drop rate is 1/200, and for a non-Slayer monster it is 1/250. Note that this formula only applies in the Ruins of Tapoyauik; the [[Doom of Mokhaiotl]] and the [[Hueycoatl]] are special cases.
+
+Despite [[icefiend]]s having the rarest drop rate, they only have 15 hitpoints and are found in multicombat regions, so they are perhaps the most abundant source of key halves in terms of drops per hour. Using the [[venator bow]] and [[goading potion]]s, players can kill between 1000 and 1500 icefiends per hour, leading to a droprate of approximately 1 key piece per hour.
+
+==Transcript==
+{{Hastranscript|transclude=yes}}
+
+== Changes ==
+{{Subject changes header}}
+{{Subject changes
+|change = The drop rate from [[Frost Crab]] has been increased from 1/3011 to 1/1354.
+|date = 10 September 2025
+|update = Pet Insurance Rework & More
+}}
+{{Subject changes
+|change = The drop rates for Lunar Keys from various PVM encounters in Varlamore were adjusted. However, the rates provided in the blog were not all correct.
+|date = 27 August 2025
+|update = Summer Sweep Up Slayer & More
+}}
+{{Subject changes footer}}{{Keys}}

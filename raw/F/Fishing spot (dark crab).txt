@@ -1,0 +1,72 @@
+{{Infobox NPC
+|name = Fishing spot
+|image = [[File:Fishing spot new.webp|300px]]
+|release = [[13 March]] [[2014]]
+|update = Rejuvenating the Wilderness: More risk, more reward
+|members = Yes
+|location = '''See page'''
+|options = Cage
+|examine = I can see fish swimming in the water.
+|map = No
+|dropversion = Dark bait,No bait
+|id = 1535,1536
+|leagueRegion = Wilderness
+}}
+'''Fishing spots''' can be found in the [[Wilderness]]. These spots are used to fish [[raw dark crab]]s.
+
+==Locations==
+{{ObjectTableHead}}
+{{ObjectLocLine
+|name = Fishing spot (dark crab)
+|location = [[Wilderness]] East Coast
+|members = Yes
+|mapID = 0
+|plane = 0
+|x:3349,y:3793|x:3350,y:3817
+|mtype = pin
+|leagueRegion = wilderness
+}}
+{{ObjectLocLine
+|name = Fishing spot (dark crab)
+|location = [[Wilderness Resource Area]]
+|members = Yes
+|mapID = 0
+|plane = 0
+|x:3181,y:3926|x:3183,y:3926|x:3185,y:3926|x:3187,y:3927
+|mtype = pin
+|leagueRegion = wilderness
+}}
+{{ObjectTableBottom}}
+
+==Cage (free-to-play)==
+{{Fishing info
+|name = Fishing spot (cage, harpoon)
+|level = 40
+|xp = 90
+|tool = {{plink|Lobster pot}}
+|bait = Nothing
+|bucket = No
+|dropversion = No bait
+}}
+{{DropsTableHead|dropversion=No bait}}
+{{DropsLineSkill|name=Raw lobster|quantity=1|rarity=always|skill=Fishing|level=40}}
+{{DropsTableBottom}}
+
+==Cage (dark bait)==
+{{Fishing info
+|name = Fishing spot
+|level = 85
+|xp = 130
+|tool = {{plink|Lobster pot}}
+|bait = {{plink|Dark fishing bait}}
+|bucket = No
+|dropversion = Dark bait
+}}
+{{DropsTableHead|dropversion=Dark bait}}
+{{DropsLineSkill|name=Raw dark crab|quantity=1|rarity=Always|skill=Fishing|level=85}}
+{{DropsTableBottom}}
+
+==Trivia==
+* On [[free-to-play]] worlds, the fishing spots located on the east coast of the Wilderness are replaced with regular lobster [[Fishing spot (cage, harpoon)|fishing spots]].
+
+{{Fishing spots}}

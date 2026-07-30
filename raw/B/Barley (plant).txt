@@ -1,0 +1,174 @@
+{{External|rs=Barley (Farming)}}
+{{Multi Infobox
+|text1 = Growing
+|item1 =
+{{Infobox Scenery
+|defver = 5
+|version1 = Stage 1
+|version2 = Stage 2
+|version3 = Stage 3
+|version4 = Stage 4
+|version5 = Grown
+|name = Barley
+|image1 = [[File:Barley (stage 1).png|x300px]]
+|image2 = [[File:Barley (stage 2).png|x300px]]
+|image3 = [[File:Barley (stage 3).png|x300px]]
+|image4 = [[File:Barley (stage 4).png|x300px]]
+|image5 = [[File:Barley (grown).png|x300px]]
+|release = [[6 June]] [[2005]]
+|update = Farming
+|members = Yes
+|quest = No
+|location = [[Hops patches]]
+|options1 = Inspect, Guide
+|options2 = Inspect, Guide
+|options3 = Inspect, Guide
+|options4 = Inspect, Guide
+|options5 = Harvest, Inspect, Guide
+|examine1 = Barley seeds have been sown in this farming patch.
+|examine2 = Barley is growing in this farming patch.
+|examine3 = Barley is growing in this farming patch.
+|examine4 = Barley is growing in this farming patch.
+|examine5 = This patch is full of Barley.
+|map = No
+|id1 = 8192
+|id2 = 8193
+|id3 = 8194
+|id4 = 8195
+|id5 = 8196
+|leagueRegion = Misthalin, Asgarnia, Kandarin, Varlamore
+}}
+|text2 = Watered
+|item2 =
+{{Infobox Scenery
+|version1 = Watered, stage 1
+|version2 = Watered, stage 2
+|version3 = Watered, stage 3
+|version4 = Watered, stage 4
+|name = Barley
+|image1 = [[File:Barley (watered, stage 1).png|x300px]]
+|image2 = [[File:Barley (watered, stage 2).png|x300px]]
+|image3 = [[File:Barley (watered, stage 3).png|x300px]]
+|image4 = [[File:Barley (watered, stage 4).png|x300px]]
+|release = [[6 June]] [[2005]]
+|update = Farming
+|members = Yes
+|quest = No
+|location = [[Hops patches]]
+|options = Inspect, Guide
+|examine1 = Barley seeds have been sown in this farming patch.
+|examine2 = Barley is growing in this farming patch.
+|examine3 = Barley is growing in this farming patch.
+|examine4 = Barley is growing in this farming patch.
+|map = No
+|id1 = 8197
+|id2 = 8198
+|id3 = 8199
+|id4 = 8200
+|leagueRegion = Misthalin, Asgarnia, Kandarin, Varlamore
+}}
+|text3 = Diseased
+|item3 =
+{{Infobox Scenery
+|version1 = Diseased, stage 2
+|version2 = Diseased, stage 3
+|version3 = Diseased, stage 4
+|name = Diseased Barley
+|image1 = [[File:Diseased Barley (stage 2).png|x300px]]
+|image2 = [[File:Diseased Barley (stage 3).png|x300px]]
+|image3 = [[File:Diseased Barley (stage 4).png|x300px]]
+|release = [[6 June]] [[2005]]
+|update = Farming
+|members = Yes
+|quest = No
+|location = [[Hops patches]]
+|options = Cure, Inspect, Guide
+|examine = This Barley is diseased.
+|map = No
+|id1 = 8201
+|id2 = 8202
+|id3 = 8203
+|leagueRegion = Misthalin, Asgarnia, Kandarin, Varlamore
+}}
+|text4 = Dead
+|item4 =
+{{Infobox Scenery
+|version1 = Dead, stage 2
+|version2 = Dead, stage 3
+|version3 = Dead, stage 4
+|name = Dead Barley
+|image1 = [[File:Dead Barley (stage 2).png|x300px]]
+|image2 = [[File:Dead Barley (stage 3).png|x300px]]
+|image3 = [[File:Dead Barley (stage 4).png|x300px]]
+|release = [[6 June]] [[2005]]
+|update = Farming
+|members = Yes
+|quest = No
+|location = [[Hops patches]]
+|options = Clear, Inspect, Guide
+|examine = This Barley has died from disease.
+|map = No
+|id1 = 8204
+|id2 = 8205
+|id3 = 8206
+|leagueRegion = Misthalin, Asgarnia, Kandarin, Varlamore
+}}
+}}
+'''Barley''' can be [[barley seed|planted]] in a [[hops patch]] at level 3 [[Farming]] to yield [[barley]], which, when used on a [[range]] to make [[barley malt]], is used in [[brewing]] or as payment to protect [[Jute (plant)|jute]] (x6). 4 seeds are required per patch.
+
+A nearby [[Group of Advanced Gardeners|gardener]] will watch over growing barley for 3 buckets of [[compost]]. Using compost will reduce the chances of [[Disease (Farming)|disease]] and increase yield. 
+
+Barley gives 8.5 XP when planted and 9.5 XP when harvested. It takes 40 minutes to grow. Diseased barley may be restored with [[plant cure]] or the [[Lunar spellbook|Lunar spell]] [[Cure Plant]].
+
+==Farming info==
+{{Farming info
+|name = Barley
+|level = 3
+|patch = [[Hops patch|Hops]]
+|seed = {{plink|Barley seed}}
+|seedsper = 4
+|payment = 3 {{plink|Compost|txt=buckets of compost}}
+|time = 40 min (4x10 min)
+|plant = [[Barley (plant)|Barley]]
+|crop = {{plink|Barley}}
+|yield = 3+ ([[Variable crop yield|varies]])
+|regrow = No
+|plantxp = 8.5
+|checkxp = No
+|harvestxp = 9.5
+}}
+
+{{DropsTableHead}}
+{{DropsLineSkill|name=Barley|quantity=1|rarity=Always|skill=Farming}}
+{{DropsTableBottom}}
+{{reflist|group=d}}
+
+===Average harvest yield===
+Each time a bundle of barley is picked from a fully grown plant, one of its [[Farming#Variable crop yield|harvest lives]] risks being expended in the process. The chance to successfully harvest a barley without losing a harvest life scales with the player's Farming level and ranges from 40.6% at level 3 up to a 70.7% chance at level 99.{{refn|The low and high CTS (chance-to-save) values for this crop are sourced from Twitter DMs with Mod Easty, which are posted on the [[Talk:Farming#Yield rates of various crops|talk page]] of the main Farming article.}} These chances can be increased further by bringing along a pair of [[magic secateurs]], in addition to having an [[attas plant]] growing in one's [[Farming Guild#Anima patch|anima patch]].
+
+{{Farming yield calculator|name=Barley|lvlreq=3|low=103|high=180}}
+
+==Growth stages==
+{{Growth stages
+|stage1 = [[File:Barley (stage 1).png|102px]]
+|stage2 = [[File:Barley (stage 2).png|111px]]
+|stage3 = [[File:Barley (stage 3).png|113px]]
+|stage4 = [[File:Barley (stage 4).png|139px]]
+|stage5 = [[File:Barley (grown).png|180px]]
+|diseased2 = [[File:Diseased Barley (stage 2).png|111px]]
+|diseased3 = [[File:Diseased Barley (stage 3).png|113px]]
+|diseased4 = [[File:Diseased Barley (stage 4).png|139px]]
+|dead2 = [[File:Dead Barley (stage 2).png|111px]]
+|dead3 = [[File:Dead Barley (stage 3).png|113px]]
+|dead4 = [[File:Dead Barley (stage 4).png|139px]]
+}}
+
+==Gielinor's Flora==
+The plant is described in ''[[Gielinor's flora - hops|hops]]'', [[Gielinor's Flora]] volume 3:
+
+{{Blockquote|A cereal grain and a member of the grass family, barley is a key ingredient in beer and whisky. According to historians, barley beer is likely one of the first alcoholic drinks ever developed by the early settlers of Gielinor. In order for barley to be edible, the fibrous outer hull must be removed. Before brewing, the process of malting is started where the grain is placed and soaked in hot water and allowed to grow slightly. This is halted by drying under heat. Once the barley malt is made, the brewing of ale can begin. This is done using a brewing vat filled with water and barley malt as a base. Most ale is fermented with ale yeast and flavoured with hops.|quotesource=[[Gielinor's flora - hops]]}}
+
+==References==
+{{Reflist}}
+
+{{Farming plants}}

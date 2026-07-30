@@ -1,0 +1,138 @@
+{{External|rs}}
+{{Infobox Item
+|defver = 4
+|version1 = 1 dose
+|version2 = 2 dose
+|version3 = 3 dose
+|version4 = 4 dose
+|bucketname1 = (1)
+|bucketname2 = (2)
+|bucketname3 = (3)
+|bucketname4 = (4)
+|name1 = Relicym's balm(1)
+|name2 = Relicym's balm(2)
+|name3 = Relicym's balm(3)
+|name4 = Relicym's balm(4)
+|image1 = [[File:Relicym's balm(1).png]]
+|image2 = [[File:Relicym's balm(2).png]]
+|image3 = [[File:Relicym's balm(3).png]]
+|image4 = [[File:Relicym's balm(4).png]]
+|release = [[17 May]] [[2005]]
+|update = Zogre Flesh Eaters
+|members = Yes
+|quest = No
+|tradeable = Yes
+|equipable = No
+|stackable = No
+|noteable = Yes
+|options = Drink, Empty, Drop
+|examine1 = 1 dose of Relicym's balm, which helps cure disease.
+|examine2 = 2 doses of Relicym's balm, which helps cure disease.
+|examine3 = 3 doses of Relicym's balm, which helps cure disease.
+|examine4 = 4 doses of Relicym's balm, which helps cure disease.
+|value1 = 75
+|value2 = 150
+|value3 = 200
+|value4 = 225
+|weight1 = 0.020
+|weight2 = 0.025
+|weight3 = 0.030
+|weight4 = 0.035
+|exchange = Yes
+|id1 = 4848
+|id2 = 4846
+|id3 = 4844
+|id4 = 4842
+}}
+{{Synced switch
+|version1 = [[File:Relicym's balm(1) detail.png|left|130px]]
+|version2 = [[File:Relicym's balm(2) detail.png|left|130px]]
+|version3 = [[File:Relicym's balm(3) detail.png|left|130px]]
+|version4 = [[File:Relicym's balm(4) detail.png|left|130px|class=pageimage]]
+}}
+'''Relicym's balm''' is a [[Herblore#Potions|potion]] that can cure [[disease]]. To do so, multiple doses of relicym's balm must be drunk, with each dose weakening the strength of the disease. However, the potion does not offer any temporary immunity, unlike [[Sanfew serum]].
+
+The potion is made by mixing [[rogue's purse]] and [[snake weed]] in a [[vial of water]], giving 40 [[Herblore]] experience. It requires level 8 Herblore and completion of the [[Zogre Flesh Eaters]] quest to the point where [[Sithik Ints]] tells the player how to cure the [[Zogre]] disease.
+
+Players may purchase 3 dose potions from [[Uglug Nar]] for 200 [[coins]] once they've learned how to make the potion. To open Uglug Nar's store, simply give him a Relicym's balm potion of any dosage, for which he will pay 100 (1 dose), 300 (2 doses), 650 (3 doses) or 1000 (4 doses) gold. Note that Uglug will buy these potions from players for 120 gold as well if he has none in stock, but it must be a 3 dose potion for him to make an offer.
+
+After [[Barbarian Training#Barbarian Herblore|Barbarian Herblore Training]], [[roe]] or [[caviar]] can be added to a 2 dose relicym's balm, requiring 9 Herblore, yielding a [[Relicym's mix]] and 14 Herblore experience.
+
+Relicym's balm is the preferred weapon to use against yellow [[broodoo victim]]s during the [[Tai Bwo Wannai Cleanup]] [[minigame]], as it can deal over 25 damage to them. Relicym's balm can also be used as a cheaper alternative to [[Sanfew serum]]s to reduce the damage caused by [[Parasite|parasites]] when fighting [[The Nightmare]].
+
+Six Relicym's balm are needed to construct an [[innoculation station]] on a ship, which provides immunity to [[fetid waters]] when sailing the seas.
+
+==Creation==
+{{Tabber
+|tab1 = Full process
+|tab1content =
+{{Recipe
+|skill1 = Herblore
+|skill1lvl = 8
+|skill1boostable = Yes
+|skill1exp = 40
+|notes = {{SCP|Quest}} Partial completion of [[Zogre Flesh Eaters]]
+|members = Yes
+|ticks = na
+|ticksnote = Make-All is 2 ticks
+|mat1 = Vial of water
+|mat2 = Rogue's purse
+|mat2cost = No
+|mat3 = Snake weed
+|mat3cost = No
+|output1 = Relicym's balm(3)
+}}
+|tab2 = Snake weed
+|tab2content =
+{{Recipe
+|skill1 = Herblore
+|skill1lvl = 8
+|skill1boostable = Yes
+|skill1exp = 40
+|notes = {{SCP|Quest}} Partial completion of [[Zogre Flesh Eaters]]
+|members = Yes
+|ticks = 1
+|ticksnote = Make-All is 2 ticks
+|mat1 = Unfinished potion (Rogue's Purse)
+|mat1cost = No
+|mat2 = Snake weed
+|mat2cost = No
+|output1 = Relicym's balm(3)
+}}
+|tab3 = Rogue's purse
+|tab3content =
+{{Recipe
+|skill1 = Herblore
+|skill1lvl = 8
+|skill1boostable = Yes
+|skill1exp = 40
+|notes = {{SCP|Quest}} Partial completion of [[Zogre Flesh Eaters]]
+|members = Yes
+|ticks = 1
+|ticksnote = Make-All is 2 ticks
+|mat1 = Snakeweed mixture
+|mat1cost = No
+|mat2 = Rogue's purse
+|mat2cost = No
+|output1 = Relicym's balm(3)
+}}
+}}
+
+==Products==
+{{Uses material list|Relicym's balm(1)|Relicym's balm(2)|Relicym's balm(3)|Relicym's balm(4)}}
+
+==Shop locations==
+{{Store locations list|Relicym's balm(3)}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 15 April 2016
+|update = Bank Placeholder Feedback Changes
+|change = Half full potions could now be turned into bank placeholders.
+}}
+{{Subject changes footer}}
+
+{{Potions}}
+{{Zogre Flesh Eaters}}
+[[Category:Items storable in the potion storage]]

@@ -1,0 +1,144 @@
+{{Infobox Item
+|name = Bonecrusher necklace
+|image = [[File:Bonecrusher necklace.png]]
+|release = [[10 January]] [[2019]]
+|update = The Kebos Lowlands
+|members = Yes
+|quest = No
+|tradeable = No
+|equipable = Yes
+|stackable = No
+|noteable = No
+|options = Wear, Activity, Check/Uncharge, Dismantle
+|wornoptions = Check, Activity, Uncharge
+|destroy = ''Are you sure you wish to dismantle your Bonecrusher Necklace into a Hydra Tail, Dragonbone Necklace and Bonecrusher?''
+|examine = A necklace made out of dragon bones, hydra tail and a bonecrusher.
+|value = 80000
+|weight = 0.025
+|id = 22986
+|leagueRegion = Kourend
+}}
+[[File:Bonecrusher necklace detail.png|left|130px]]
+The '''bonecrusher necklace''' is a necklace that can be created by combining the [[bonecrusher]] and [[dragonbone necklace]] with a [[hydra tail]]. It requires level 70 in [[Prayer]] to equip and shares its best in slot +12 [[prayer bonus]] with the dragonbone necklace.
+
+The necklace possesses the effects of both the bonecrusher and the dragonbone necklace, being able to automatically crush bones while restoring prayer, saving an inventory slot. Like the [[bonecrusher]], the necklace must be charged with [[ecto-token]]s (25 charges per token). It can be charged quickly using the free [[bonemeal]] and [[Bucket of slime|buckets of slime]] from [[Robin]] given daily as part of the [[Morytania Diary|hard Morytania diary rewards]]. The prayer restoration effect '''does not''' stack with the [[Catacombs of Kourend]] prayer restoration effect. When unequipped, the bonecrusher necklace behaves like an ordinary bonecrusher, granting Prayer experience but no restoration.
+
+The bones crushed can include those from monsters killed traditionally, but can also include those killed using [[hunter]] methods such as deadfall traps.
+
+When killed in PvP, the bonecrusher necklace and its charges are kept when protected. When unprotected, only the bonecrusher is kept with the charges, the hydra tail and dragonbone necklace are always dropped to the killer.
+
+The amount of points restored are as follows:
+*[[Bones]], [[Burnt bones]], [[Monkey bones]], [[Wolf bones]], and [[Bat bones]] restore 1 prayer point.
+*[[Big bones]], [[Jogre bones]], [[Zogre bones]], [[Wyrmling bones]], [[Shaikahan bones]], and [[Small ninja monkey bones]] restore 2 prayer points.
+*[[Baby dragon bones]], [[Bull bones]], [[Wyrm bones]], and [[Strykewyrm bones]] restore 3 prayer points.
+*[[Dragon bones|Dragon]], [[Frost dragon bones|Frost dragon]], [[Wyvern bones|Wyvern]], [[Drake bones|Drake]], [[dagannoth bones|Dagannoth]], [[Hydra bones|Hydra]], [[Fayrg bones|Fayrg]], [[Raurg bones|Raurg]], and [[Lava dragon bones]] restore 4 prayer points.
+*[[Superior dragon bones]], [[Giant bones]], and [[Ourg bones]] restore 5 prayer points.
+
+The bonecrusher necklace will not affect demonic ashes. For automatic scattering, use the [[Ash sanctifier]]. For spectral creatures that do not drop ashes or bones, use the [[Ectoplasmator]]. Neither the ash sanctifier, nor the ectoplasmator will restore prayer points. 
+
+Players cannot have a [[bonecrusher]] and a bonecrusher necklace at the same time.
+
+==Combat stats==
+{{Infobox Bonuses
+|astab = 10
+|aslash = 10
+|acrush = 10
+|amagic = 10
+|arange = 10
+|dstab = 2
+|dslash = 2
+|dcrush = 2
+|dmagic = 2
+|drange = 2
+|str = 2
+|rstr = 0
+|mdmg = 0
+|prayer = +12
+|slot = neck
+|image = [[File:Bonecrusher necklace equipped male.png|130px]]
+|altimage = [[File:Bonecrusher necklace equipped female.png|130px]]
+}}
+
+==Charging==
+The bonecrusher necklace must be charged with [[ecto-token]]s to function, gaining 25 charges per ecto-token used. One charge is used per bone crushed. The charge limit is {{formatexpr|2^31-1}}, the [[wikipedia:2,147,483,647#In_computing|maximum value of a 32-bit signed integer]]. Players can configure the charges while the necklace is in their bank by right-clicking on Configure-Charges, as long as players have the required materials. Assembling and dismantling the bonecrusher necklace will retain the charges on the regular bonecrusher.
+
+Uncharging the bonecrusher necklace will return one ecto-token per 25 charges stored. Leftover charges less than 25 will remain on the bonecrusher necklace. It cannot be uncharged a second time to remove the remaining charges, however, dismantling the necklace and destroying the unattached bonecrusher will remove them.
+
+It can be charged quickly using the free [[bonemeal]] and [[Bucket of slime|buckets of slime]] from [[Robin]] given daily as part of the [[Morytania Diary|hard Morytania diary rewards]].
+
+==Creation==
+{{Recipe
+|members = Yes
+|ticks = 0
+|mat1 = Bonecrusher
+|mat1cost = No
+|mat2 = Dragonbone necklace
+|mat3 = Hydra tail
+|output1 = Bonecrusher necklace
+|output1cost = No
+}}
+Using the materials on each other will ask the player "Are you sure you wish to combine the Hydra Tail, Dragonbone Necklace, and the Bonecrusher to create the Bonecrusher Necklace.{{sic|There is no question mark at the end.}}". The necklace can be reverted back into its components.
+
+'''Note''': When combined, the charges that the bonecrusher held will be added to the bonecrusher necklace.
+
+
+==Used in recommended equipment==
+{{Used in recommended equipment|Bonecrusher necklace}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 10 December 2025
+|update = Christmas Event 2025
+|change = The Bonecrusher and Bonecrusher Necklace now work for any [[Sailing]] creatures who drop bones.
+}}
+{{Subject changes
+|date = 5 March 2025
+|update = Game Jam: Charges QoL
+|change = The Bonecrusher necklace supports a bank item option for changing charges.
+}}
+{{Subject changes
+|date = 26 May 2021
+|update = Clans Full Launch
+|change = The Bonecrusher necklace now protects with higher priority on death.
+}}
+{{Subject changes
+|date = 21 April 2021
+|update = Fishing Trawler Improvements and Equipment Rebalance: Part One
+|change =
+* Equipping the necklace now requires level 70 Prayer instead of 80.
+* The prayer restore effect now activates instantly rather than nine seconds after it being equipped.
+* Attack bonuses have been increased from 0 to 10.
+* Defence bonuses have been increased from 0 to 2.
+* Strength bonus has been increased from 0 to 2.
+}}
+{{Subject changes
+|date = 23 January 2020
+|update = Wiki Integration
+|change = The confirmation message when dismantling now properly states the dragonbone necklace is received.
+}}
+{{Subject changes
+|date = 14 January 2019
+|update = Konar Loot Table Balancing
+|type = hotfix
+|change = A bug where the Bonecrusher necklace couldn't be made even if you had all the parts was fixed.{{CiteTwitter|author=Old School RuneScape|url=https://twitter.com/OldSchoolRS/status/1084842456221474817|date=14 January 2019|archiveurl=https://reldo.runescape.wiki/i/109155|archivedate=06 September 2021|quote=
+10. The Lizardman Shaman Caves for Konar Slayer tasks have been replaced with a Molch area. The caves are now covered by the Lizardmen Settlement area.
+
+11. A bug where the Bonecrusher necklace couldn't be made even if you had all the parts was fixed.
+
+4/5
+}}
+}}
+{{Subject changes footer}}
+
+==Trivia==
+* If the player were to somehow have a bonecrusher necklace on the floor while already having one in their inventory or bank, attempting to pick the one on the floor up deletes it and gives the message {{mes|You already have a bonecrusher necklace.}}
+
+==References==
+{{Reflist}}
+
+{{Necklace}}
+{{Prayer items}}
+{{Upgraded equipment}}
+[[Category:Items with charges]]
+[[Category:Upgraded equipment]]

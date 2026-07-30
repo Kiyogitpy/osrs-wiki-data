@@ -1,0 +1,145 @@
+{{Infobox Item
+|version1 = Unpoisoned
+|version2 = Poison
+|version3 = Poison+
+|version4 = Poison++
+|bucketname1 = (unp)
+|bucketname2 = (p)
+|bucketname3 = (p+)
+|bucketname4 = (p++)
+|name1 = Amethyst dart
+|name2 = Amethyst dart(p)
+|name3 = Amethyst dart(p+)
+|name4 = Amethyst dart(p++)
+|image1 = [[File:Amethyst dart.png]]
+|image2 = [[File:Amethyst dart(p).png]]
+|image3 = [[File:Amethyst dart(p+).png]]
+|image4 = [[File:Amethyst dart(p++).png]]
+|release = [[30 June]] [[2021]]
+|update = Phosani's Nightmare
+|members = Yes
+|quest = No
+|tradeable = Yes
+|equipable = Yes
+|stackable = Yes
+|noteable = No
+|options = Wield, Drop
+|examine1 = A deadly throwing dart with an amethyst tip.
+|examine2 = A deadly poisoned dart with an amethyst tip.
+|examine3 = A deadly poisoned dart with an amethyst tip.
+|examine4 = A deadly poisoned dart with an amethyst tip.
+|value = 400
+|weight = 0.000
+|exchange = Yes
+|id1 = 25849
+|id2 = 25851
+|id3 = 25855
+|id4 = 25857
+}}
+{{Synced switch
+|version1 = [[File:Amethyst dart detail.png|left|100px]]
+|version2 = [[File:Amethyst dart(p) detail.png|left|100px]]
+|version3 = [[File:Amethyst dart(p+) detail.png|left|100px]]
+|version4 = [[File:Amethyst dart(p++) detail.png|left|100px]]
+}}
+'''Amethyst darts''' are [[Ranged]] throwing weapons. To wield them, the player must have at least 50 Ranged. They can be obtained by using the [[Mining]], [[Crafting]], and [[Fletching]] skills or trading with other players. Amethyst darts can be [[Poison#Weapon poisoning|poisoned]] and are one-handed, so they can be wielded with a [[shield]] or [[god book]] for protection. To fletch amethyst darts, the player must have at least 90 Fletching. [[Amethyst dart tip]]s are combined with [[feathers]], awarding 21 Fletching experience per dart.
+
+Amethyst dart tips can be [[Crafting|crafted]] from [[amethyst]], creating 8 [[amethyst dart tip]]s and earning 60 Crafting experience for each mineral.
+
+Amethyst darts have a '''+2''' higher Ranged strength bonus compared to [[rune dart]]s. The strongest dart type, [[dragon dart]]s, have a '''+7''' higher Ranged strength bonus advantage over amethyst darts. However, dragon darts are much more costly to use.
+
+==Combat stats==
+{{Infobox Bonuses
+|version1 = Unpoisoned
+|version2 = Poison
+|version3 = Poison+
+|version4 = Poison++
+|bucketname1 = (unp)
+|bucketname2 = (p)
+|bucketname3 = (p+)
+|bucketname4 = (p++)
+|astab = 0
+|aslash = 0
+|acrush = 0
+|amagic = 0
+|arange = 0
+|dstab = 0
+|dslash = 0
+|dcrush = 0
+|dmagic = 0
+|drange = 0
+|str = 0
+|rstr = +28
+|mdmg = 0
+|prayer = 0
+|slot = weapon
+|speed = 3
+|attackrange = 3
+|combatstyle = Thrown
+|image1 = [[File:Amethyst dart equipped.png|100px]]
+|image2 = [[File:Amethyst dart(p) equipped.png|100px]]
+|image3 = [[File:Amethyst dart(p+) equipped.png|100px]]
+|image4 = [[File:Amethyst dart(p++) equipped.png|100px]]
+}}
+
+{{CombatStyles|Thrown|speed=3|attackrange=3}}
+
+==Creation==
+{{Switch infobox
+|text1 = Unpoisoned
+|item1 = {{Recipe
+|skill1 = Fletching
+|skill1lvl = 90
+|skill1boostable = Yes
+|skill1exp = 210
+|members = Yes
+|ticks = 0
+|mat1 = Amethyst dart tip
+|mat1quantity = 10
+|mat2 = Feather
+|mat2quantity = 10
+|output1 = Amethyst dart
+|output1quantity = 10
+}}
+|text2 = Poison
+|item2 = {{Recipe
+|members = Yes
+|ticks = 0
+|mat1 = Amethyst dart
+|mat1quantity = 5
+|mat2 = Weapon poison
+|mat2quantity = 1
+|output1 = Amethyst dart(p)
+|output1quantity = 5
+}}
+|text3 = Poison+
+|item3 = {{Recipe
+|members = Yes
+|ticks = 0
+|mat1 = Amethyst dart
+|mat1quantity = 5
+|mat2 = Weapon poison(+)
+|mat2quantity = 1
+|output1 = Amethyst dart(p+)
+|output1quantity = 5
+}}
+|text4 = Poison++
+|item4 = {{Recipe
+|members = Yes
+|ticks = 0
+|mat1 = Amethyst dart
+|mat1quantity = 5
+|mat2 = Weapon poison(++)
+|mat2quantity = 1
+|output1 = Amethyst dart(p++)
+|output1quantity = 5
+}}
+}}
+
+==Used in recommended equipment==
+{{Used in recommended equipment|Amethyst dart}}
+
+{{Ranged weapons}}
+{{Amethyst}}
+[[Category:Darts]]
+[[Category:Weapons that inflict poison]]

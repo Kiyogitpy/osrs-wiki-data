@@ -1,0 +1,106 @@
+{{External|rs}}
+{{Infobox Item
+|name = Sinew
+|image = [[File:Sinew.png]]
+|release = [[31 July]] [[2006]]
+|update = Crossbows
+|members = Yes
+|quest = No
+|tradeable = Yes
+|equipable = No
+|stackable = No
+|noteable = Yes
+|options = Drop
+|examine = I can use this to make a crossbow string.
+|value = 2
+|weight = 0.002
+|exchange = Yes
+|id = 9436
+}}
+[[File:Sinew detail.png|left|120px]]
+'''Sinew''' can be used on a [[spinning wheel]] by a [[member]] with 10 [[Crafting]] to create [[crossbow string]], granting 15 Crafting [[experience]]. It is created through the [[Cooking]] skill, by using a piece of [[raw beef]] (not of the [[Raw beef (undead)|undead kind]]), [[raw boar meat]], or [[raw bear meat]] with a [[range]] and choosing to make sinew, granting 3 Cooking experience.
+
+Sinew can also be created by using a [[knife]] on a [[damaged monkey tail]], requiring 10 Crafting.
+==Creation==
+<tabber>
+Raw beef =
+{{Recipe
+|skill1 = Cooking
+|skill1lvl = 1
+|skill1exp = 3
+|members = Yes
+|ticks = 1
+|ticksnote = Make-all is 0, 3, then 4 ticks.
+|facilities = Cooking range
+|mat1 = Raw beef
+|output1 = Sinew
+}}
+|-|
+Raw bear meat =
+{{Recipe
+|skill1 = Cooking
+|skill1lvl = 1
+|skill1exp = 3
+|members = Yes
+|ticks = 1
+|ticksnote = Make-all is 0, 3, then 4 ticks.
+|facilities = Cooking range
+|mat1 = Raw bear meat
+|output1 = Sinew
+}}
+|-|
+Raw boar meat =
+{{Recipe
+|skill1 = Cooking
+|skill1lvl = 1
+|skill1exp = 3
+|members = Yes
+|ticks = 1
+|ticksnote = Make-all is 0, 3, then 4 ticks.
+|facilities = Cooking range
+|mat1 = Raw boar meat
+|output1 = Sinew
+}}
+|-|
+Raw impaler meat =
+{{Recipe
+|skill1 = Cooking
+|skill1lvl = 1
+|skill1exp = 3
+|members = Yes
+|ticks = 1
+|ticksnote = Make-all is 0, 3, then 4 ticks.
+|facilities = Cooking range
+|mat1 = Raw impaler meat
+|output1 = Sinew
+}}
+|-|
+Damaged monkey tail =
+{{Recipe
+|skill1 = Crafting
+|skill1lvl = 10
+|skill1exp = 15
+|skill1boostable = Yes
+|members = Yes
+|ticks = 1
+|ticksnote = Make-all is 0, 3, then 4 ticks.
+|tools = Knife
+|mat1 = Damaged monkey tail
+|output1 = Sinew
+}}
+</tabber>
+
+===Cooking chance===
+{{Skilling success chart|label=Sinew cooking chance
+|label1=Range|low1=128|high1=512|req1=1|color1=gray|image1=Sinew.png
+|label2=Hosidius +5%|low2=140|high2=524|req2=1|color2=red|image2=Sinew.png
+|label3=Hosidius +10%|low3=153|high3=537|req3=79|color3=blue|image3=Sinew.png
+}}
+
+==Products==
+{{Uses material list|Sinew}}
+
+{{Fletching}}
+
+[[Category:Meat]]
+[[Category:Crafting items]]

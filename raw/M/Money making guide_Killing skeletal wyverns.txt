@@ -1,0 +1,213 @@
+{{Mmgtable
+|Activity = Killing [[Skeletal Wyvern]]s
+|Image = [[File:Skeletal Wyvern.png|350px]]
+|Skill =
+* {{SCP|Slayer|72}}
+* {{SCP|Attack|80+}}, {{SCP|Strength}}, {{SCP|Defence}} recommended for [[Melee]]
+* {{SCP|Ranged|80+}} recommended for [[Ranged]]
+* {{SCP|Prayer|44+}} (70+ recommended, especially for Melee)
+* {{SCP|Magic|55}} ([[High Level Alchemy]]) (optional)
+|Item =
+* Level 70+ [[weaponry]] and [[gear]]
+* [[Elemental shield|Elemental]]/[[Mind shield|Mind]]/[[Dragonfire shield|Dragonfire]]/[[Dragonfire Ward]]/[[Ancient wyvern shield]]
+* Some [[food]] (4 [[Cooked karambwan]] or better if using [[Ranged]]; 8-12 [[Cooked karambwan]] or better if using [[Melee]])
+* 6-12 [[Prayer potion]]s (optional)
+* 3 [[Divine ranging potion]]s or 3 [[Super set]]/[[Divine super combat potion]]s (optional)
+* [[Dramen staff|Dramen]] or [[Lunar staff]] (optional)
+* [[Runes]] to cast [[High Level Alchemy]] (optional)
+|Quest =
+* Completed [[Elemental Workshop I]] and/or [[Elemental Workshop II|II]] if not using [[Dragonfire shield]]
+* Started [[Fairytale II - Cure a Queen]] for [[Fairy rings]] (optional)
+* Completed [[Lost City]] for [[Dramen staff]] or the [[Lumbridge & Draynor Diary#Elite|elite Lumbridge & Draynor Diary]] (optional)
+|Intensity = Low
+|Other = [[Giantsoul amulet]], a [[Player-owned house]] located in [[Rimmington]] or [[Fairy ring]] code {{Fairycode|AIQ}} for easier access to the [[Asgarnian Ice Dungeon|dungeon]]
+|Experience1 = Combat
+|Experience1num = 840
+|Experience2 = Hitpoints
+|Experience2num = 280
+|Experience3 = Slayer
+|Experience3num = 210
+|isperkill = y
+|kph = 90
+|Input1 = Divine super combat potion(4)
+|Input1num = 3
+|Input1isph = y
+|Input1note = Or 3 x {{plink|Divine ranging potion(4)}} ({{NoCoins|{{GEP|Divine ranging potion(4)|3}}}})
+|Input2 = Cooked karambwan
+|Input2num = 42
+|Input2isph = y
+|Input2note = Or 230 x {{plink|Diamond bolts (e)}} ({{NoCoins|{{GEP|Diamond bolts (e)|230}}}}) if ranging
+|Output1 = Wyvern bones
+|Output1num = {{#vardefineecho:kph|1}}
+|Output2 = Draconic visage
+|Output2num = {{#expr:0.0001}} round 5
+|Output3 = Dragon platelegs
+|Output3num = {{#expr:1*(1/512)}}
+|Output4 = Dragon plateskirt
+|Output4num = {{#expr:1*(1/512)}}
+|Output5 = Granite legs
+|Output5num = {{#expr:1*(1/512)}}
+|Output6 = Earth battlestaff
+|Output6num = {{#expr:1*(4/128)}}
+|Output7 = Battlestaff
+|Output7num = {{#expr:10*(3/128)}}
+|Output8 = Rune axe
+|Output8num = {{#expr:1*(3/128)}}
+|Output9 = Rune battleaxe
+|Output9num = {{#expr:1*(2/128)}}
+|Output10 = Rune warhammer
+|Output10num = {{#expr:1*(2/128)}}
+|Output11 = Rune full helm
+|Output11num = {{#expr:1*(2/128)}}
+|Output12 = Rune kiteshield
+|Output12num = {{#expr:1*(2/128)}}
+|Output13 = Air rune
+|Output13num = {{#expr:225*(6/128)}}
+|Output14 = Rune arrow
+|Output14num = {{#expr:36*(5/128)}}
+|Output15 = Water rune
+|Output15num = {{#expr:150*(4/128)}}
+|Output16 = Chaos rune
+|Output16num = {{#expr:80*(4/128)}}
+|Output17 = Law rune
+|Output17num = {{#expr:45*(4/128)}}
+|Output18 = Death rune
+|Output18num = {{#expr:40*(4/128)}}
+|Output19 = Blood rune
+|Output19num = {{#expr:25*(4/128)}}
+|Output20 = Adamant bolts
+|Output20num = {{#expr:87*(3/128)}}
+|Output21 = Runite bolts
+|Output21num = {{#expr:39.5*(3/128)}}
+|Output22 = Soul rune
+|Output22num = {{#expr:20*(1/128)}}
+|Output23 = Herbs
+|Output23num = {{#expr:3*(7/128)}}
+|Output23value = {{HerbDTValue}}
+|Output24 = Pure essence
+|Output24num = {{#expr:250*(8/128)}}
+|Output25 = Magic logs
+|Output25num = {{#expr:35*(6/128)}}
+|Output26 = Adamantite bar
+|Output26num = {{#expr:10*(6/128)}}
+|Output27 = Iron ore
+|Output27num = {{#expr:200*(3/128)}}
+|Output28 = Uncut ruby
+|Output28num = {{#expr:10*(2/128)}}
+|Output29 = Uncut diamond
+|Output29num = {{#expr:5*(2/128)}}
+|Output30 = Coins
+|Output30num = {{#expr:300*(12/128)}}
+|Output30value = 1
+|Output31 = Lobster
+|Output31num = {{#expr:6*(8/128)}}
+|Output32 = Prayer potion(4)
+|Output32num = {{#expr:2*(7/128)}}
+|Output33 = Unpowered orb
+|Output33num = {{#expr:75*(2/128)}}
+|Output34 = Runite crossbow (u)
+|Output34num = {{#expr:1*(2/128)}}
+|Output35 = Ranarr seed
+|Output35num = {{#expr:3*(2/128)}}
+|Output36 = Snapdragon seed
+|Output36num = {{#expr:1*(2/128)}}
+|Output37 = Rare drop table
+|Output37num = {{#expr:1*(3/128)}}
+|Output37value = {{RDTValue}}
+|Location = [[Asgarnian Ice Dungeon]]
+|Category = Combat/High
+|Members = Yes
+|Details = [[File:Skeletal Wyvern door safespot.png|thumb|The door safespot.]]
+[[File:Skeletal Wyvern southern safespot.png|thumb|The pillar safespot.]]
+'''The profit rate assumes {{#var:kph}} kills per hour. Your actual profit may be higher or lower depending on your speed.'''
+
+[[Skeletal wyvern]]s are [[Slayer monster]]s with a high [[Combat level]] that require high-level [[gear]] and 72 [[Slayer]]. They are commonly killed for their profitability due to valuable drops, such as 35 noted [[magic logs]], 10 noted [[battlestaves]], and 10 noted [[adamant bar]]s in addition to a chance at [[dragon armour]] pieces and the elusive [[Draconic visage]]. The average skeletal wyvern kill, including its unique drops, is worth {{NoCoins|{{#vardefineecho:oneskelwyvernLoot|{{#expr:
+
+1/10000*{{GEP|Draconic visage}} +
+
+{{#vardefineecho:skelwyvernUniq|{{#expr:
+1/512*{{GEP|Dragon plateskirt}} +
+1/512*{{GEP|Dragon platelegs}} +
+1/512*{{GEP|Granite legs}}
+}}}} +
+
+{{#vardefineecho:skelwyvernReg|{{#expr:
+1 * {{GEP|Wyvern bones}} +
+(4/128) * 1 * {{GEP|Earth battlestaff}} +
+(3/128) * 1 * {{GEP|Rune axe}} +
+(2/128) * 1 * {{GEP|Rune battleaxe}} +
+(2/128) * 1 * {{GEP|Rune warhammer}} +
+(2/128) * 1 * {{GEP|Rune full helm}} +
+(1/128) * 1 * {{GEP|Rune kiteshield}} +
+(1/128) * 1 * {{GEP|Dragon platelegs}} +
+(1/128) * 1 * {{GEP|Dragon plateskirt}} +
+(1/128) * 1 * {{GEP|Dragon med helm}} +
+(8/128) * 250 * {{GEP|Pure essence}} +
+(6/128) * 225 * {{GEP|Air rune}} +
+(4/128) * 150 * {{GEP|Water rune}} +
+(4/128) * 80 * {{GEP|Chaos rune}} +
+(4/128) * 45 * {{GEP|Law rune}} +
+(4/128) * 40 * {{GEP|Death rune}} +
+(4/128) * 25 * {{GEP|Blood rune}} +
+(1/128) * 20 * {{GEP|Soul rune}} +
+(5/128) * 36 * {{GEP|Rune arrow}} +
+(3/128) * 87 * {{GEP|Adamant bolts}} +
+(3/128) * 39.5 * {{GEP|Runite bolts}} +
+(2/128) * 3 * {{GEP|Ranarr seed}} +
+(2/128) * 1 * {{GEP|Snapdragon seed}} +
+(7/128 * 32/128) * 2 * {{GEP|Grimy guam leaf}} +
+(7/128 * 24/128) * 2 * {{GEP|Grimy marrentill}} +
+(7/128 * 18/128) * 2 * {{GEP|Grimy tarromin}} +
+(7/128 * 14/128) * 2 * {{GEP|Grimy harralander}} +
+(7/128 * 11/128) * 2 * {{GEP|Grimy ranarr weed}} +
+(7/128 * 8/128) * 2 * {{GEP|Grimy irit leaf}} +
+(7/128 * 6/128) * 2 * {{GEP|Grimy avantoe}} +
+(7/128 * 5/128) * 2 * {{GEP|Grimy kwuarm}} +
+(7/128 * 4/128) * 2 * {{GEP|Grimy cadantine}} +
+(7/128 * 3/128) * 2 * {{GEP|Grimy lantadyme}} +
+(7/128 * 3/128) * 2 * {{GEP|Grimy dwarf weed}} +
+(6/128) * 35 * {{GEP|Magic logs}} +
+(6/128) * 10 * {{GEP|Adamantite bar}} +
+(3/128) * 200 * {{GEP|Iron ore}} +
+(3/128) * 10 * {{GEP|Battlestaff}} +
+(2/128) * 75 * {{GEP|Unpowered orb}} +
+(2/128) * 10 * {{GEP|Uncut ruby}} +
+(2/128) * 5 * {{GEP|Uncut diamond}} +
+(12/128) * 300 * 1 +
+(8/128) * 6 * {{GEP|Lobster}} +
+(7/128) * 2 * {{GEP|Prayer potion(4)}} +
+(2/128) * 1 * {{GEP|Runite crossbow (u)}} +
+(3/128) * 1 * {{RDTValue}}
+}}}}
+}} }}
+
+}}. Without unique drops, the average kill is worth {{NoCoins|floor({{#var:skelwyvernReg}})}}.
+
+Players can reach [[skeletal wyvern]]s by using a charged [[Giantsoul amulet]] and running east. Alternatively players can also reach wyverns by using [[player-owned house]] [[teleport]] while their house is located in [[Rimmington]] or using a [[scroll of redirection]] to create [[Rimmington teleport]]s. [[Fairy ring]] code {{Fairycode|AIQ}} can also be used to get to [[Mudskipper Point]], just south of the Asgarnian Ice Dungeon entrance. This process takes up to 2 minutes. Thus players should min-max to stay as long as possible per trip. This includes burying [[wyvern bones]], when you have the supplies to last longer, to make space in your inventory rather than banking.
+
+Players must use an [[elemental shield]]/[[mind shield]]/[[dragonfire shield]]/[[dragonfire ward]]/[[ancient wyvern shield]] to avoid taking massive damage from the skeletal wyverns [[icy breath]] attack. [[Antifire potion]]s will have no effect.
+
+Although skeletal wyverns are highly resistant to range attacks, players commonly attack them using range due to the various [[safespot]]s only after they become [[tolerant]]. While the skeletal wyverns are [[aggressive]] the player can pray [[protect from missiles]] and stand exactly 6 tiles away (not 5 or less as they will still use [[icy breath]]) to avoid all damage until they are [[tolerant]] at which time the player can safespot to avoid all damage and use solely offensive prayers. The player could stay indefinitely if they bury/leave [[wyvern bones]] and use [[high level alchemy]] on [[rune equipment]]/[[dragon equipment]]/[[granite legs]]/[[earth battlestaff]] drops. Ranging skeletal wyverns and not taking advantage of this strategy may net you a few more kills/hr but requires a lot more attention because you have to worry about getting hit by the skeletal wyverns range attack, losing health, banking, etc. If players wish to maximise their kills/hr they should melee skeletal wyverns.
+
+Melee is the most effective [[combat style]] to use against them. Players should have 80+ {{SCP|Attack}}, {{SCP|Strength}}, {{SCP|Defence}} before attempting to kill skeletal wyverns with melee as they will be exposed to all attacks including an [[icy breath]] attack which can freeze. Unlike most [[draconic]] creatures, wyverns are equally weak against [[slashing]] and [[crushing]] attacks and resistant to [[stabbing]] attacks. Players should be wary if they are frozen by the icy breath as the skeletal wyvern may change [[aggression]] towards another player, and there is more than enough time for another player to [[kill-steal]].
+
+[[Magic]] may also work. However, as magical defensiveness is mostly based on the target's Magic and only partially the target's Defence level, spells may splash often. Players will also most likely lose profit if using high-levelled spells to fight wyverns, even though [[powered staves]] are capable of safespotting wyverns.
+
+====Kills per hour estimates and methodology====
+* 45+ kills/hr ({{NoCoins|floor{{#expr: 45*{{#var:oneskelwyvernLoot}} }} }} gp) with 80+ {{SCP|Ranged}}, [[blessed dragonhide armour|blessed d'ide]]/[[Hueycoatl hide armour|hueycoatl]]/[[void knight equipment|void]], [[hunters' sunlight crossbow]], [[mind shield]], [[eagle eye]]/[[deadeye]] and [[safespotting]]
+* 65+ kills/hr ({{NoCoins|floor{{#expr: 65*{{#var:oneskelwyvernLoot}} }} }} gp) with 80+ {{SCP|Attack}}, {{SCP|Strength}}, {{SCP|Defence}}, [[Barrows armour]], [[abyssal whip]], [[dragonfire shield]], [[chivalry]]/[[piety]] and banking every ~15 minutes.
+* 75+ kills/hr ({{NoCoins|floor{{#expr: 75*{{#var:oneskelwyvernLoot}} }} }} gp) with 90+ {{SCP|Ranged}}, [[blessed dragonhide armour|blessed d'ide]]/[[Hueycoatl hide armour|hueycoatl]]/[[void knight equipment|void]], [[dragon hunter crossbow]], [[dragonfire ward]], [[deadeye]]/[[rigour]] and [[safespotting]]
+* 85+ kills/hr ({{NoCoins|floor{{#expr: 85*{{#var:oneskelwyvernLoot}} }} }} gp) with 90+ {{SCP|Attack}}, {{SCP|Strength}}, {{SCP|Defence}}, [[Bandos armour|bandos]], [[dragon hunter lance]]/[[osmumten's fang]], [[dragonfire shield]]/[[ancient wyvern shield]], [[chivalry]]/[[piety]] and banking every ~15 minutes.
+* 90+ kills/hr ({{NoCoins|floor{{#expr: 90*{{#var:oneskelwyvernLoot}} }} }} gp) with max {{SCP|Ranged}}, best in slot ranged gear 
+* 110+ kills/hr ({{NoCoins|floor{{#expr: 110*{{#var:oneskelwyvernLoot}} }} }} gp) with max {{SCP|Attack}}, {{SCP|Strength}}, {{SCP|Defence}}, best in slot melee gear.
+
+====Additional tips/info==== 
+* When using a [[dragon hunter lance]] players should put their [[attack style]] on [[crush]]/[[slash]] because skeletal wyverns are resistant to the [[stab]] [[attack style]]. When using [[Osmumten's fang]] players should actually leave their [[attack style]] on [[stab]] due to its passive effect.
+* A [[dwarf multicannon]] can be placed in the skeletal wyvern's cave further increasing kills/hr but more testing on this strategy must be completed to determine whether the cost of [[steel cannonball]]s is worth the increased kills/hr. Up to the player to try it out for now.
+* For long trips consider bringing a [[bolt pouch]], [[herb sack]], [[seed box]], [[bonecrusher]], and a [[rune pouch]]  to hold fire and nature runes for casting [[high level alchemy]].
+* Players can switch their offhand safely while safespotting but the risk of a lure going wrong for a minor dps increase is not worth it. It only takes one full icy breath attack to land to end a whole trip and the player needing to leave resetting the wyerns [[tolerant|tolerance]]
+* The [[ancient wyvern shield]] gives players immunity to the skeletal wyvern's icy breath attack. Thus giving players immunity to being frozen, allowing them to attack the skeletal wyverns more (increasing kills/hr). Additionally the shield is good for melee players who want to pay less attention because when the player is frozen they are knocked out of combat so in order to attack the skeletal wyvern the player must have auto retaliate on and wait to be attacked (wasting several seconds) or click on the dragon after being frozen.
+* Players should use offensive prayers to maximize gp/hr. If [[safespotting]], [[deadeye]] is preferable over [[rigour]] as it is much more prayer efficent. If using melee it is worth bringing an extra prayer potion or two per trip to have 100% prayer uptime. Wearing [[devout boots]] and/or [[ring of the gods]] is a good option to maximize prayer especially for [[safespot]] rangers.
+}}
+{{Money making}}
+[[Category:MMG/Combat]]

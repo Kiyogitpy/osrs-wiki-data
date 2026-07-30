@@ -1,0 +1,148 @@
+{{External|rs=Nature staff}}
+{{Infobox Item
+|version1 = Uncharged
+|version2 = Charged
+|name1 = Bryophyta's staff (uncharged)
+|name2 = Bryophyta's staff
+|image1 = [[File:Bryophyta's staff (uncharged).png]]
+|image2 = [[File:Bryophyta's staff.png]]
+|release = [[3 May]] [[2018]]
+|update = Bryophyta: The Moss Giant Boss
+|members = No
+|quest = No
+|tradeable1 = Yes
+|tradeable2 = No
+|equipable = Yes
+|stackable = No
+|noteable1 = Yes
+|noteable2 = No
+|options1 = Wield, Check, Drop
+|options2 = Wield, Check, Uncharge, Drop
+|wornoptions = Check
+|examine1 = It's a slightly magical stick. All natural, of course.
+|examine2 = It's a slightly more magical stick. All natural, of course.
+|value = 65000
+|weight = 1.500
+|exchange1 = Yes
+|exchange2 = No
+|id1 = 22368
+|id2 = 22370
+}}
+{{Synced switch
+|version1 = [[File:Bryophyta's staff (uncharged) detail.png|left|180px]]
+|version2 = [[File:Bryophyta's staff detail.png|left|180px]]
+}}
+'''Bryophyta's staff''' is a [[staves|staff]] requiring level 30 [[Attack]] and [[Magic]] to wield. 
+
+It can be obtained by paying 50,000 [[coins]] to [[Zaff]], in central [[Varrock]], with a [[Bryophyta's essence]] in your inventory. [[Members]] with 62 [[Crafting]] can make one, by using the essence on a [[battlestaff]] or vice versa. In both cases, the essence will be consumed, along with any battlestaff. 
+
+The staff can be charged with up to 1,000 [[nature rune]]s. While the staff is equipped, it acts as if the player is holding the charged number of nature runes. When equipped and charged, it has a 1/15 chance to save a single charge, whenever a spell requiring nature runes is cast. Players can configure the charges while the weapon is in their bank by right-clicking on Configure-Charges, as long as players have the required materials. 
+
+The staff is untradeable while it has any charges. '''Players can use a right-click option to remove all of the staff's charges, but the nature runes stored within it are not returned.''' In addition, if the player dies with a charged staff, all charges except one will be lost. [[Ultimate ironmen]] do not keep additional charges on death.
+
+The staff can be used along with a [[tome of fire]] to increase profits with [[High Level Alchemy]]; however, it takes several thousand spell casts to negate any resale tax, and hundreds of thousands more to pay for the staff alone. 
+
+It is required for a certain [[Clue scroll (master)|master clue scroll]] [[Clue scroll (master) - Beckon by a collection of crystalline maple trees|emote clue]]. 
+
+==Combat stats==
+Its stats are almost identical to the members-only [[Ancient staff]], differing only by its one tick slower melee attack speed and the absence of the negative [[Prayer bonus]]. As such, it has the highest Magic Attack and Magic Defence bonuses of any item in free-to-play (+5 higher than all [[elemental staves]] and the [[magic staff]]). Additionally, it sits between the [[rune warhammer]] and [[rune mace]] in melee combat; it is essentially a [[rune longsword]] for [[Crush weapons|crushing]], despite requiring levels expected of [[Adamant equipment|adamant]] weaponry. These factors combine to make it an exceptionally flexible and potent weapon for its class, and currently the highest [[Damage per second/Melee|DPS]] melee weapon for Attack levels 30 to 39.{{Infobox Bonuses
+|version1 = Uncharged
+|version2 = Charged
+|astab = +10
+|aslash = -1
+|acrush = +40
+|amagic = +15
+|arange = 0
+|dstab = +2
+|dslash = +3
+|dcrush = +1
+|dmagic = +15
+|drange = 0
+|str = +50
+|rstr = 0
+|mdmg = 0
+|prayer = 0
+|slot = weapon
+|speed = 5
+|attackrange = staff
+|combatstyle = Staff
+|image1 = [[File:Bryophyta's staff (uncharged) equipped.png|170px]]
+|image2 = [[File:Bryophyta's staff equipped.png|170px]]
+|altimage1 = [[File:Bryophyta's staff (uncharged) equipped female.png|170px]]
+|altimage2 = [[File:Bryophyta's staff equipped female.png|170px]]
+}}{{CombatStyles|Staff|speed=5|attackrange=staff}}
+{{Autocasting|standard=yes|arceuus=no|ancient=no}}
+==Passive effect==
+While equipped and charged, the staff has a 1/15 chance of not consuming a charge when any spell that uses a [[nature rune]] is cast. When the staff's effect activates, the message {{Mes|Your staff saved you a nature rune.}} is displayed. If a spell costs multiple nature runes to cast, only one rune is saved by the staff in case of a successful activation.{{CiteTwitter|author=Mod Ash|url=https://twitter.com/JagexAsh/status/1242013276365561856|date=23 March 2020|archiveurl=https://reldo.runescape.wiki/i/105466|archivedate=21 April 2023|quote=No, it's a 1/15 chance of saving ONE nature rune out of however many the spell uses.}} When a charge is saved, it can be saved again at the same chance. The average number of charges per nature rune (if casting a spell that costs one nature rune per cast) can be represented as a geometric series <math display="inline">S(x) = x \sum_{n=0}^{\infty} 15^{-n}</math>, which converges to (15/14)x ≈ 1.071x charges per x nature runes. Thus the effective number of nature runes for a fully charged staff is 1,071.43 on average, with a 95% chance of lying between 1,055 and 1,089.
+
+At current market prices, this saves an average of {{NoCoins|{{GEP|Nature rune}} / 14|c}} per rune consumed, meaning approximately '''{{Formatexpr|ceil(15*{{GEP|Bryophyta's staff (uncharged)}}/{{GEP|Nature rune}})}}''' casts are required before the staff will pay for itself, without considering the opportunity cost of saving other coins by using an elemental staff. However, considering the elemental runes used may result in a loss. For example, casting high alchemy with a Bryophyta's staff instead of a fire staff results in an average cost change of {{NoCoins|{{GEP|Nature rune}} / 14 - 5*{{GEP|Fire rune}}|c}} per cast (though the use of a [[Tome of fire]] at the same time would negate this). When selling back the staff, assuming only the 2% GE tax is used as cost with the Tome of fire, approximately '''{{Formatexpr|ceil(2*0.15*{{GEP|Bryophyta's staff (uncharged)}}/{{GEP|Nature rune}})}}''' casts are required before one would start turning a profit from using the staff. When using [[High Level Alchemy]] at max efficiency (1200 cast per hour), one would expect a profit after approximately '''{{Formatexpr|ceil(0.15*{{GEP|Bryophyta's staff (uncharged)}}/(120*{{GEP|Nature rune}}))/10}}''' hours of spell casting.
+
+==Creation==
+[[File:Creating Bryophyta's staff.gif|right|thumb|250px|A player creating Bryophyta's staff.]]
+<tabber>
+|-|Crafting = 
+{{Recipe
+|skill1 = Crafting
+|skill1lvl = 62
+|skill1boostable = Yes
+|skill1exp = 0
+|members = Yes
+|ticks = 
+|mat1 = Battlestaff
+|mat2 = Bryophyta's essence
+|output1 = Bryophyta's staff (uncharged)
+|output1subtxt = Crafting
+}}
+|-|Zaff = 
+{{Recipe
+|members = No
+|ticks = 0
+|facilities = Zaff
+|mat1 = Bryophyta's essence
+|mat2 = Coins
+|mat2quantity = 50000
+|mat2cost = 1
+|output1 = Bryophyta's staff (uncharged)
+|output1subtxt = Zaff
+}}
+</tabber>
+
+{{Nature Rune Spells}}
+
+==Comparison between other magic weapons==
+{{Magic weapons comparison}}
+
+==Treasure Trails==
+{{EmoteClueHeader}}
+{{EmoteClue|tier=master|emote=Beckon|location=North of [[Gwenith]], near the maple trees. |item1=Bryophyta's staff|item2=nature tiara|cost={{GEP|Bryophyta's staff (uncharged)}}}}
+{{EmoteClueBottom}}
+
+==Used in recommended equipment==
+{{Used in recommended equipment|Bryophyta's staff}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 5 March 2025
+|update = Game Jam: Charges QoL
+|change = The Bryophyta's staff supports a bank item option for changing charges.
+}}
+{{Subject changes
+|date = 11 May 2022
+|update = Equipment Rebalance Tier Changes & Poll 76
+|poll = Old School Content Poll 76: Game Improvements
+|change = Bryophyta's staff is a now a [[free-to-play]] item, and can now be made there by bringing [[Bryophyta's essence]] and 50,000 [[coins]] to [[Zaff]].
+}}
+{{Subject changes footer}}
+
+==Trivia==
+*While {{Formatexpr|ceil(15*{{GEP|Bryophyta's staff (uncharged)}}/{{GEP|Nature rune}})}} casts would be required for the staff to pay for itself, a player can go from 55-99 magic with only {{Formatexpr|ceil(({{XP|99}}-{{XP|55}})/65)}} casts of [[High Level Alchemy]]. Despite this, a player may still find the staff to be profitable if they are able to sell it for a good price once they are finished using it.
+*It is the equivalent of the {{RSL|nature staff}} from ''RuneScape 3'', released 8 years prior.
+
+==References==
+{{Reflist}}
+
+{{Varrock Sewers}}
+{{Magic weapons}}
+
+[[Category:Items with charges]]

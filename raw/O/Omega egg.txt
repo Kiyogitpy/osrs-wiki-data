@@ -1,0 +1,95 @@
+{{External|rs}}
+{{Infobox Item
+|name = Omega egg
+|image = [[File:Omega egg.png]]
+|release = [[4 January]] [[2007]]
+|update = Barbarian Assault
+|members = Yes
+|quest = No
+|tradeable = No
+|equipable = No
+|stackable = No
+|noteable = No
+|options = Destroy
+|destroy = You wouldn't do this!
+|examine = A heated, poisoned, spiky egg - pass to the Collector for loading!
+|value = 100
+|alchable = No
+|weight = 0.020
+|id = 10537
+}}
+[[File:Omega egg detail.png|left|130px]]
+The '''omega egg''' is used during the last wave of the [[Barbarian Assault]] [[minigame]] to defeat the [[Penance Queen]]. The omega egg is launched using the [[egg launcher]]. This is the only way the queen can be damaged and defeated. Each hit with the omega egg deals 30-39 damage.
+
+The omega egg can only be shot if the wave's [[Penance runner|runners]], [[Penance fighter|fighters]], [[Penance healer|healers]], and [[Penance ranger|rangers]] have been defeated.
+
+== Obtaining ==
+
+A [[Yellow egg]] is converted into an omega egg through the following process:
+
+*The '''Collector''' gathers '''Yellow eggs''', which spawn near/under the  Queen. The eggs are passed ("Use" option) to the ''Healer''.
+*The '''Healer''' dunks the eggs in the green '''poison pools''', creating [[poisoned egg|poisoned eggs]]. Once done, the eggs are given to the ''Attacker''.
+*The '''Attacker''' adds spikes to the eggs from the '''spiked mushrooms''', creating [[Spiked/pois. egg|Spiked/pois. eggs]]. The eggs are passed along to the ''Defender''.
+*The '''Defender''' dunks the eggs in the orange '''lava craters''', turning them into omega eggs, and hands them back to the ''Collector''.
+*The '''Collector''' places them in the '''Egg Hopper''', and the Egg Launcher is ready to be fired.
+*Fire the egg. Anyone can fire the egg from the launcher, so it is advised that all team members except for the collector (who should be loading the eggs) and the team leader (the one who made the team with the scroll at the start) start shooting for a quicker kill. See the [[Barbarian_Assault/Strategies#Spamming_omega_eggs|Barbarian Assault strategy guide]] for more information.
+
+A simple mnemonic that can help remember this process is '''CHAD''': '''C'''ollector, '''H'''ealer, '''A'''ttacker, '''D'''efender, and back to the Collector.
+
+==Number of egg hits needed==
+Each egg hit deals 30 to 39 damage, and the queen has 250 hitpoints. Under reasonable assumptions (uniform independent damage distributions), one can calculate the probability of the queen dying with a certain number of hits:
+* At least 7 hits are required: Probability of dying with exactly 7 hits is 14.9568%
+* Usually 8 hits are required: Probability of dying with exactly 8 hits is 85.01889%
+* In exceptional cases 9 hits are required: Probability of dying with exactly 9 hits is 0.02431%, about 1/4113.5
+
+==Creation==
+{{Recipe
+|members = Yes
+|ticks = 0
+|facilities = Lava crater
+|mat1 = Spiked/pois. egg
+|mat1pic = Spiked+pois. egg
+|mat1cost = No
+|mat2cost = No
+|output1 = Omega egg
+|output1cost = No
+}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 20 January 2021
+|update = Puro-Puro Improvements and Barbarian Assault Changes
+|change = Barbarian Assault eggs have been remodelled to be more colourblind friendly.
+}}
+{{Subject changes
+|date = 6 January 2021
+|update = Soul Wars And 20th Anniversary Event
+|change = The item's [[value]] was changed from 100,000,000 to 100.
+}}
+{{Subject changes
+|date = 8 March 2018
+|update = Tournament Worlds: Theatre of Blood rewards
+|change = *The "Drop" option was replaced with a "Destroy" option.
+*Shift-clicking will now destroy the item.
+}}
+{{Subject changes
+|date = 11 August 2016
+|update = Elder Chaos Druid Hood & Junk
+|change = The item's value was increased from 1 to 100,000,000.
+}}
+{{Subject changes footer}}
+
+===Gallery (historical)===
+{|style="text-align: center" cellpadding="15"
+|[[File:Omega egg (v1) detail.png|center|300x150px]]
+|[[File:Omega egg detail.png|center|300x150px]]
+|-
+|[[File:Omega egg v1.png|center]]
+|[[File:Omega egg.png|center]]
+|-
+|4 January 2007 –<br/>20 January 2021
+|20 January 2021 –<br/>present
+|}
+
+{{Barbarian Assault}}

@@ -1,0 +1,138 @@
+{{Otheruses|cooked haddock|the raw form|raw haddock}}
+{{Infobox Item
+|name = Haddock
+|image = [[File:Haddock.png]]
+|release = [[19 November]] [[2025]]
+|update = Sailing is OUT TODAY!
+|members = Yes
+|quest = No
+|tradeable = Yes
+|equipable = No
+|stackable = No
+|noteable = Yes
+|options = Eat, Drop
+|examine = Some nicely cooked haddock.
+|value = 170
+|weight = 0.650
+|exchange = Yes
+|id = 32320
+}}
+[[File:Haddock detail.png|130px|left]]
+'''Haddock''' is a type of [[fish]] that restores 18 [[Hitpoints]] when eaten. Haddock may also boost hitpoints above the base level, by 20% of the base level or by 10, whichever is lower. Similar to the [[anglerfish]], eating a haddock will not overheal if the player is in combat in a [[PvP]] area, whether with another player or a monster.
+
+It can be obtained by cooking [[raw haddock]] on a [[fire]] or [[cooking range]], requiring level 73 [[Cooking]] and granting 180 [[experience]] when successful. When cooking there is a chance to fail, resulting in a [[burnt haddock]]. The [[burn rate]] decreases as the player's Cooking level increases, and it will only stop burning at level 99 (96 if the elite [[Kourend & Kebos Diary]] has been completed) when cooking at the [[Hosidius Kitchen]].
+
+==Healing==
+If <math>x</math> is the player's base Hitpoints level, the amount overhealed while at full health is given by <math>\left\lfloor\min(10, 0.2x)\right\rfloor</math>.
+
+{| class="wikitable"
+!{{SCP|Hitpoints|link=yes}} level
+!Health boost
+|-
+|10–14||2
+|-
+|15-19||3
+|-
+|20-24||4
+|-
+|25-29||5
+|-
+|30-34||6
+|-
+|35–39||7
+|-
+|40-44||8
+|-
+|45–49||9
+|-
+|50-99||10
+|}
+
+==Creation==
+{{Recipe
+|skill1 = Cooking
+|skill1lvl = 73
+|skill1boostable =Yes
+|skill1exp = 180
+|members = Yes
+|ticks = 4
+|facilities = Cooking range
+|mat1 = Raw haddock
+|output1 = Haddock
+}}
+
+===Cooking chance===
+{{DropLogProject|jagex=yes|success=yes}}
+
+{{Skilling success chart|label=Haddock cooking chance|showbefore=no
+|label1=Fire|low1=-330|high1=237|req1=73|color1=orange|image1=Firemaking icon.png
+|label2=Range|low2=-320|high2=247|req2=73|color2=saddlebrown|image2=Cooking range icon.png
+|label3=Hosidius +5%|low3=-308|high3=259|req3=73|color3=red|image3=Cooking range icon.png
+|label4=Hosidius +10%|low4=-295|high4=272|req4=73|color4=blue|image4=Cooking range icon.png
+}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 17 June 2026
+|update = Bank Tags, Trouver System Rework & More!
+|change = If you are already overhealed from a Haddock and have between 100 and 108 Hitpoints, eating another Haddock will now correctly restore your Hitpoints to 109.
+}}
+{{Subject changes
+|date = 13 May 2026
+|update = Sailing Changes and Gem Bag Expansion
+|change = The item was graphically updated to be more vibrant.
+}}
+{{Subject changes
+|date = 19 November 2025
+|update = Sailing is OUT TODAY!
+|change = The item was released.
+}}
+{{Subject changes
+|prerelease = yes
+|date = 5 November 2025
+|update = Sailing Technical Pre-Release
+|change = The item was added to the game but unobtainable.
+}}
+{{Subject changes
+|date = 3 July 2025
+|update = Introducing a New Renderer for the Official Client!
+|change = Removed from the beta cache with the end of the [[June 2025 Sailing Alpha|Sailing Beta]].
+}}
+{{Subject changes
+|date = 26 June 2025
+|update = Sailing Beta - Available Now On Desktop or Mobile
+|change = Added to the beta cache during the Sailing Beta. The appearance was updated from the alpha version.
+}}
+{{Subject changes
+|date = 26 March 2025
+|update = Poll 83 QoL Changes
+|change = Removed from the beta cache with the end of the [[March 2025 Sailing Alpha|Sailing Alpha]].
+}}
+{{Subject changes
+|date = 20 March 2025
+|update = Sailing Alpha Live Now!
+|change = Added to the beta cache during the Sailing Alpha.
+}}
+{{Subject changes footer}}
+
+===Gallery (historical)===
+{|style="text-align: center" cellpadding="15"
+|[[File:Haddock detail (alpha).png|center|300x150px]]
+|[[File:Haddock v1 detail.png|center|300x150px]]
+|[[File:Haddock detail.png|center|300x150px]]
+|-
+|[[File:Haddock (alpha).png|center]]
+|[[File:Haddock v1.png|center]]
+|[[File:Haddock.png|center]]
+|-
+|20 March 2025 –<br/>26 March 2025
+|26 June 2025 –<br/>13 May 2026
+|13 May 2026 –<br/>Present
+|}
+
+{{Deep sea fishing}}
+{{Fish}}
+[[Category:Food]]
+[[Category:Hitpoints boosting items]]
+[[Category:Temporary skill boost]]

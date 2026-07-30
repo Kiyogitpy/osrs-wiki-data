@@ -1,0 +1,100 @@
+{{Infobox Item
+|name = Elder maul (or)
+|image = [[File:Elder maul (or).png]]
+|release = [[24 May]] [[2023]]
+|update = Bounty Hunter is Back!
+|members = Yes
+|quest = None
+|tradeable = No
+|equipable = Yes
+|stackable = No
+|noteable = No
+|options = Wield, Dismantle
+|examine = A maul crafted from the component parts of Tekton and various decorative materials.
+|value = 500010
+|weight = 5.443
+|id = 27100
+}}
+[[File:Elder maul (or) detail.png|left|170px]]
+The '''elder maul (or)''' is a cosmetic variant of the [[elder maul]] with an [[elder maul ornament kit]] added to it. It can be dismantled at any time, returning both parts back to the player. It is a two-handed [[crush weapon]] that requires [[Attack]] and [[Strength]] levels of 75 to wield. 
+
+Along with the non-cosmetic variant, it is the highest tier crush weapon available. It overtakes the [[Godsword|godswords]] as the weapon with the highest [[strength bonus]]. Despite the strength bonus, the [[abyssal bludgeon]] often has higher overall damage output against low-defence monsters because of its quicker [[attack speed]], making it only useful in places such as [[Tekton]]. Because of its high strength bonus, it is often used as a finisher in [[player killing]]. The colour of the ornament kit matches that of the [[Bandos armour|Bandos]] armour set. 
+
+==Combat stats==
+{{Infobox Bonuses
+|astab = 0
+|aslash = 0
+|acrush = +135
+|amagic = 0
+|arange = 0
+|dstab = 0
+|dslash = 0
+|dcrush = 0
+|dmagic = 0
+|drange = 0
+|str = +147
+|rstr = 0
+|mdmg = 0
+|prayer = 0
+|slot = 2h
+|speed = 6
+|attackrange = 1
+|combatstyle = Blunt
+|image = [[File:Elder maul (or) equipped male.png|250px]]
+|altimage = [[File:Elder maul (or) equipped female.png|240px]]
+}}
+
+{{CombatStyles|Blunt|speed=6|attackrange=1}}
+
+==Special attack==
+The elder maul has a [[special attack]], ''Pulverize'', costing 50% special attack energy. Increasing the player's accuracy by 25%, a [[successful hit]] will reduce the target's '''current''' Defence level by 35%, effectively acting as a superior version of the [[dragon warhammer]]'s special attack. Even then, due to the maul's stats, it is slightly more accurate than a dragon warhammer with an [[avernic defender]], beating the pair by +12 crush bonus and +54 strength bonus.
+
+Depending on the player's weapons, the maul can be an upgrade or downgrade in terms of inventory spots. For example, if a player is using another two-handed weapon alongside the maul, their inventory space will not be affected. However, if the player is using a one-handed weapon and a shield/defender with a full inventory, one item must be dropped in order to equip the maul.
+
+When used against [[Tekton]], the first special attack from an elder maul is guaranteed to hit, however, if subsequent attacks were to fail to hit, it will instead reduce 5% of his Defence level.
+
+Defence level reductions '''will''' stack over multiple successful hits; each reduction is calculated from the current temporary level (so follow-up drains reduce fewer levels). The Defence level of the target after each respective hit, with no rounding, would be 65%, 42.25%, 27.5%, 17.85%, 11.6% then 7.5% of the original. However, fractional defence levels reduced by the special attack will be rounded down.
+
+For example, on a monster with 75 Defence, the first special attack will reduce 26 levels (rounded down from 26.25), leaving the enemy at 49 Defence. The next special attack will then reduce 17 levels (rounded down from 17.15), leaving the enemy at 32 Defence.
+
+'''Note:''' The special attack has a 1-tick delay over a regular attack, meaning if you are [[flinching]] a monster like [[Kalphite Queen]] you will be attacked.
+
+==Creation==
+{{Recipe
+|members = Yes
+|ticks = 0
+|mat1 = Elder maul
+|mat2 = Elder maul ornament kit
+|mat2cost = 0
+|output1 = Elder maul (or)
+|output1cost = No
+}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 5 June 2024
+|update = Pride 2024
+|change = The elder maul can now be used to ring the gong outside the [[God Wars Dungeon#Bandos' Stronghold|Bandosian quarter]] of the God Wars Dungeon and to build or upgrade the bank chest in [[Chambers of Xeric]].
+}}
+{{Subject changes
+|date = 29 May 2024
+|update = Project Rebalance: Combat Changes
+|change = The elder maul has been given a [[special attack]].
+}}
+{{Subject changes
+|date = 24 May 2023
+|update = Bounty Hunter is Back!
+|poll = Bounty Hunter Rewards Poll
+|change = The item is now obtainable.
+}}
+{{Subject changes
+|date = 6 July 2022
+|update = PvP Arena: Soft Launch
+|poll = 
+|change = The item was added to the game, but was unobtainable due to it failing the [[Poll:PvP Arena Rewards v2|PvP Arena Rewards v2]] poll.
+}}
+{{Subject changes footer}}
+
+{{Bounty Hunter}}
+{{Crush weapons}}

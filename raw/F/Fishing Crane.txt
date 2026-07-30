@@ -1,0 +1,172 @@
+{{Infobox Scenery
+|version1 = Broken
+|version2 = Repaired
+|name = Fishing Crane
+|image1 = [[File:Fishing Crane (broken).png|x200px]]
+|image2 = [[File:Fishing Crane (repaired).png|x200px]]
+|release = [[7 January]] [[2016]]
+|update = Zeah: Great Kourend
+|members = Yes
+|quest = No
+|location = [[Port Piscarilius]]
+|options1 = Repair
+|options2 = None
+|examine1 = It looks like the crane is in need of repair.
+|examine2 = It's used for collecting fish from below the docks.
+|map = {{Map|x:1819,y:3728|x:1819,y:3723|x:1831,y:3732|x:1828,y:3754|x:1828,y:3758|mtype=pin|zoom=2}}
+|id1 = 27555
+|id2 = 27556
+}}
+Repairing '''fishing cranes''' is a training activity in [[Port Piscarilius]], requiring level 30 [[Crafting]] and 30 [[Construction]]. Repairing a fishing crane grants the involved players four times their Crafting level and four times their Construction level as experience for those skills. Only 30 to 60 seconds after having fixed a fishing crane, it will once again fall into disrepair.{{CiteTwitter|author=Mod Kieren|url=https://twitter.com/JagexKieren/status/685065256423526401|date=7 January 2016|archiveurl=https://reldo.runescape.wiki/i/97454|archivedate=15 February 2023|quote=We're going to update the Piscarilius Cranes with the fishing nets to become broken more quickly. 30s-60s instead of 30m-60m.}}
+
+Broken fishing cranes require a [[hammer]], three [[plank]]s of the same type, and at least nine [[nails]] (of any type) to be repaired. Nails will bend easily when fixing a fishing crane. The chance to accidentally bend a nail depends on whichever is higher of the player's visible [[Crafting]] or [[Construction]] level.{{CiteTwitter|author=Mod Ash|url=https://twitter.com/JagexAsh/status/1784852480313983479|date=29 April 2024|archiveurl=https://archive.is/84tD6|archivedate=07 June 2024|quote=[(...) does it still just roll off crafting?] It now rolls off whichever of those two has a higher visible level at the time.}} Nails made out of a high-tier metal will not perform any better than bronze nails.{{CiteTwitter|author=Mod Ash|url=https://twitter.com/JagexAsh/status/1201436615618547717|date=2 December 2019|archiveurl=https://web.archive.org/web/20191202095227/https://twitter.com/JagexAsh/status/1201436615618547717|archivedate=2 December 2019|quote=Nail type doesn't affect it. Only basic planks are accepted. Other players run the code completely independently of you, like when you're mining a rock.}}
+
+==Mechanics==
+Whenever a character attempts to repair a fishing crane, one of two things happen. If they succeed in repairing it, the crane is fixed on the same tick they made the attempt, immediately rewarding experience. Alternatively, if they fail to repair it, they're considered to be repairing the crane for the next ten ticks. If left uninterrupted, they will automatically attempt to repair the crane again every ten ticks. 
+
+An attempt to repair the crane will be made on the first tick after having selected the repair option, followed by an additional attempt every tenth tick thereafter. Each failed attempt will lead to one nail being bent. It is possible to shorten this interval by [[Tick manipulation|interrupting it with another skilling action]], allowing one to attempt a repair every seventh tick instead. Repeated clicks on a crane you've already attempted to repair before the seventh tick threshold will cancel the automatic ten tick repair attempts.
+
+Every character attempting to repair cranes performs these rolls independently.{{CiteTwitter|author=Mod Ash|url=https://twitter.com/JagexAsh/status/1745505408809078897|date=11 January 2024|archiveurl=https://archive.is/jIe1R|archivedate=11 January 2024|quote=You're all performing random rolls completely independently of each other. The first person to succeed will trigger the "You successfully repair the fishing crane" message and XP for all of you.}} If one character succeeds in repairing it, all characters close enough to the repaired crane that are considered to be "repairing a crane" gain the experience, and have their current skilling action interrupted. This means that you still get experience if a nearby crane that isn't the one you attempted to fix was repaired, and that you still get the experience even if you cancel the repairing animation by [[Alchemy spells|alching]], [[fletching]], or just walking away. The only thing that matters is that it's repaired within ten ticks of your last failed repair attempt and that you're close enough to the repaired crane.
+
+Once you do receive the experience for a successful crane repair, you lose nine nails and three planks. Regardless of when you receive this experience, you cannot attempt to repair another crane until seven ticks have passed since you last attempted to repair a crane, even if you receive the experience from another character successfully repairing a crane.
+
+The [[dock worker]]s do not make any actual checks to repair the cranes.
+
+==Repairing==
+<tabber>
+Plank =
+{{Recipe
+|skill1 = Crafting
+|skill1lvl = 30
+|skill1boostable = No
+|skill1exp = 4{{X}}Crafting level
+|skill2 = Construction
+|skill2lvl = 30
+|skill2boostable = No
+|skill2exp = 4{{X}}Construction level
+|members = Yes
+|ticks = 10
+|ticksnote = An attempt to repair the crane is made on the first tick, and then every ten ticks thereafter.
+|tools = Hammer
+|mat1 = Plank
+|mat1quantity = 3
+|mat2 = Bronze nails
+|mat2quantity = 9
+|mat2quantitynote = At least nine nails are required to repair the crane, in addition to any that are bent in the process.
+|output1 = Fishing Crane#Repaired
+|output1pic = Bank filler<!-- Fishing Crane (repaired) -->
+|output1cost = 0
+}}
+|-|
+Oak plank =
+{{Recipe
+|skill1 = Crafting
+|skill1lvl = 30
+|skill1boostable = No
+|skill1exp = 4{{X}}Crafting level
+|skill2 = Construction
+|skill2lvl = 30
+|skill2boostable = No
+|skill2exp = 4{{X}}Construction level
+|members = Yes
+|ticks = 10
+|ticksnote = An attempt to repair the crane is made on the first tick, and then every ten ticks thereafter.
+|tools = Hammer
+|mat1 = Oak plank
+|mat1quantity = 3
+|mat2 = Bronze nails
+|mat2quantity = 9
+|mat2quantitynote = At least nine nails are required to repair the crane, in addition to any that are bent in the process.
+|output1 = Fishing Crane#Repaired
+|output1pic = Bank filler<!-- Fishing Crane (repaired) -->
+|output1cost = 0
+}}
+|-|
+Teak plank =
+{{Recipe
+|skill1 = Crafting
+|skill1lvl = 30
+|skill1boostable = No
+|skill1exp = 4{{X}}Crafting level
+|skill2 = Construction
+|skill2lvl = 30
+|skill2boostable = No
+|skill2exp = 4{{X}}Construction level
+|members = Yes
+|ticks = 10
+|ticksnote = An attempt to repair the crane is made on the first tick, and then every ten ticks thereafter.
+|tools = Hammer
+|mat1 = Teak plank
+|mat1quantity = 3
+|mat2 = Bronze nails
+|mat2quantity = 9
+|mat2quantitynote = At least nine nails are required to repair the crane, in addition to any that are bent in the process.
+|output1 = Fishing Crane#Repaired
+|output1pic = Bank filler<!-- Fishing Crane (repaired) -->
+|output1cost = 0
+}}
+|-|
+Mahogany plank =
+{{Recipe
+|skill1 = Crafting
+|skill1lvl = 30
+|skill1boostable = No
+|skill1exp = 4{{X}}Crafting level
+|skill2 = Construction
+|skill2lvl = 30
+|skill2boostable = No
+|skill2exp = 4{{X}}Construction level
+|members = Yes
+|ticks = 10
+|ticksnote = An attempt to repair the crane is made on the first tick, and then every ten ticks thereafter.
+|tools = Hammer
+|mat1 = Mahogany plank
+|mat1quantity = 3
+|mat2 = Bronze nails
+|mat2quantity = 9
+|mat2quantitynote = At least nine nails are required to repair the crane, in addition to any that are bent in the process.
+|output1 = Fishing Crane#Repaired
+|output1pic = Bank filler<!-- Fishing Crane (repaired) -->
+|output1cost = 0
+}}
+</tabber>
+
+===Success chance===
+The chances of successfully repairing the crane scales with either the player's visible Crafting or Construction level – whichever is higher. The odds scale from a minimum of around 20% at level 30, up to a maximum of 30% at level 99.{{CiteTwitter|author=Mod Ash|url=https://xcancel.com/JagexAsh/status/1760632546679751081|date=22 February 2024|archiveurl=https://archive.ph/nUyht|archivedate=2026-01-10|quote=On each attempt it's 16% at level 1, 30% at level 99. It uses whichever of those skills has a higher *visible* level, and ignores the other skill. N.B. I recently posted that it checked the base level, not the visible one; that has subsequently changed.}}
+{{Skilling success chart|label=Repairing crane success rate|xlabel=Crafting or Construction level|showbefore=no
+|label1=Fishing crane|low1=41|high1=76|req1=30|color1=#b79515|image1=Hammer.png
+}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 12 June 2024
+|update = Miscellaneous Changes
+|change = Fishing cranes can now be repaired with [[oak plank|oak]], [[teak plank|teak]], or [[mahogany plank]]s, provided the same type of plank is used per repair.
+}}
+{{Subject changes
+|date = 7 February 2024
+|update = Poll 80 Wilderness Changes & More
+|change = Players are now rewarded XP more reliably when working together to fix the [[Port Piscarilius]] cranes.
+}}
+{{Subject changes
+|date = 10 January 2024
+|update = Children of the Sun
+|poll = Varlamore Activities & Kourend Changes
+|change =
+* As [[Kourend Favour]] has been removed, the amount of Crafting experience given has been increased from 3x the player's level to 4x.
+* A level requirement of 30 Construction has been added, giving Construction experience equal to 4x the player's level.
+* Repairing fishing cranes has been made slightly faster.<!--I assume this means in terms of success rate, as it still takes 10 ticks-->
+}}
+{{Subject changes
+|date = 7 January 2016
+|update = Zeah: Great Kourend
+|type = hotfix
+|change = The pace at which repaired fishing cranes break down again is now 30 to 60 seconds instead of 30 to 60 minutes.
+}}
+{{Subject changes footer}}
+
+==References==
+{{Reflist}}
+
+{{Port Piscarilius}}

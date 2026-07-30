@@ -1,0 +1,53 @@
+{{Mmgtable
+|Activity = Crafting emerald jewellery
+|Image = {{#switch:{{MaxPrice|Emerald ring|Emerald necklace|Emerald amulet (u)|format=item|link=n}}
+|Emerald ring = [[File:Emerald ring detail.png|250px]]
+|Emerald necklace = [[File:Emerald necklace detail.png|250px]]
+|Emerald amulet (u) = [[File:Emerald amulet (u) detail.png|250px]]
+}}
+|Skill = {{SCP|Crafting|27}}+
+|Item = {{#switch:{{MaxPrice|Emerald ring|Emerald necklace|Emerald amulet (u)|format=item|link=n}}
+|Emerald ring = [[Ring mould]]
+|Emerald necklace = [[Necklace mould]]
+|Emerald amulet (u) = [[Amulet mould]]
+}}<br/>{{Coins|{{#expr:ceil(1200*({{GEP|Gold bar}}+{{GEP|Emerald}})/30000)}}*10000}}+
+|Quest = None
+|Other = None
+|Experience1 = Crafting
+|Experience1num = {{#switch:{{MaxPrice|Emerald ring|Emerald necklace|Emerald amulet (u)|format=item|link=n}}
+|Emerald ring = 55
+|Emerald necklace = 60
+|Emerald amulet (u) = 70
+}}
+|isperkill = y
+|kph = 1200
+|kph name = {{#switch:{{MaxPrice|Emerald ring|Emerald necklace|Emerald amulet (u)|format=item|link=n}}
+|Emerald ring = Rings
+|Emerald necklace = Necklaces
+|Emerald amulet (u) = Unstrung amulets
+}} per hour
+|Input1 = Gold bar
+|Input2 = Emerald
+|Output1 = {{MaxPrice|var=item|Emerald ring|Emerald necklace|Emerald amulet (u)|format=item|link=n}}
+|Location = [[Edgeville]]
+|Category = Skilling
+|SkillCategory = Crafting
+|Members = No
+|Intensity = Low
+|Details =
+This guide assumes {{#var:kph}} pieces crafted each hour. Each [[Gold bar]] costs {{Coins|{{GEP|Gold bar}}}}, each [[Emerald]] costs {{Coins|{{GEP|Emerald}}}}.
+
+It is recommended to use the [[Edgeville furnace]], as it is the closest one to a bank without requirements. Each inventory takes approximately 40 seconds to complete, for an hourly rate of around 80-100 trips. Ideally one should only turn sprint on when returning to the bank to save up on stamina, as the outputs are noticeably lighter than the inputs. It is also recommended to have no armour equipped, as the extra weight severely increases stamina drain.
+
+[[High Level Alchemy]] can be cast on the jewellery, requiring 55 [[Magic]] and [[nature rune]]s.
+}}
+{| class="wikitable"
+!colspan=2|Item!!{{SCP|Crafting}} Level!!Profit!![[File:High Level Alchemy.png]][[High Level Alchemy|HA]] Profit
+|-
+|{{plinkt|Emerald ring}}||27||{{Coins|{{GEP|Emerald ring}}-{{GEP|Gold bar}}-{{GEP|Emerald}}}}||{{Coins|{{HA|Emerald ring}}-{{GEP|Gold bar}}-{{GEP|Emerald}}-{{GEP|Nature rune}}}}
+|-
+|{{plinkt|Emerald necklace}}||29||{{Coins|{{GEP|Emerald necklace}}-{{GEP|Gold bar}}-{{GEP|Emerald}}}}||{{Coins|{{HA|Emerald necklace}}-{{GEP|Gold bar}}-{{GEP|Emerald}}-{{GEP|Nature rune}}}}
+|-
+|{{plinkt|Emerald amulet (u)}}||31||{{Coins|{{GEP|Emerald amulet (u)}}-{{GEP|Gold bar}}-{{GEP|Emerald}}}}||{{Coins|{{HA|Emerald amulet (u)}}-{{GEP|Gold bar}}-{{GEP|Emerald}}-{{GEP|Nature rune}}}}
+|}
+{{Money making}}

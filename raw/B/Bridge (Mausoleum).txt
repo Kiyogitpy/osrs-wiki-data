@@ -1,0 +1,60 @@
+{{Infobox Scenery
+|version1 = Unrepaired
+|version2 = Build option
+|version3 = Repaired shortcut
+|name = Bridge
+|image = [[File:Bridge (Mausoleum).png]]
+|release1 = [[31 January]] [[2005]]
+|release2 = [[17 September]] [[2025]]
+|release3 = [[17 September]] [[2025]]
+|update1 = Creature of Fenkenstrain
+|update2 = Poll 85 - Bridges, Boots, Ropes & Roots
+|update3 = Poll 85 - Bridges, Boots, Ropes & Roots
+|members = Yes
+|location = [[Morytania]]
+|options1 = Cross
+|options2 = Build
+|options3 = Cross
+|examine1 = There's no way to cross this bridge.
+|examine2 = There's no way to cross this bridge... Yet.
+|examine3 = There's no way to cross this bridge... Without jumping!
+|map = {{Map|3505,3560|3503,3560|3503,3556|3505,3556|mtype=polygon}}
+|id1 = 5159,5160,57710
+|id2 = 57711,57712
+|id3 = 57713,57714
+}}
+'''Bridge''' is an [[Agility]] [[shortcut]] that can be repaired to connect the [[mausoleum]] island and mainland [[Morytania]]. If repaired, an Agility level of 69 is required to use the shortcut.
+
+Repairing this shortcut requires 59 [[Construction]], a [[hammer]], 6 [[teak plank]]s, and 28 [[nails]] per side (12 planks and 56 nails in total). A plank sack can be used during construction. A saw is '''not''' required, and as such the [[Crystal Saw]] does not work to boost for the level requirement.
+
+A total of 1,100 Construction experience is rewarded for repairing the bridge, 550 experience per side. You will need to progress through [[Creature of Fenkenstrain]] quest until passing through the experiment cave in order to repair the other side of the bridge. You must start repairing it '''from the island side of the bridge''', otherwise there will be no "Build" option.
+
+Attempting to build either side of the bridge without the required materials in the player's inventory will display the message {{Mes|You need 6x Teak plank, 28 nails to build that.}}
+
+Building one side of the bridge for the first time will show an animation of the player fixing it and [[cheer]]ing, only for the bridge span to collapse, with the message {{mes|Despite your best attempt, the bridge span collapses into the water.}}. The player will opt to reinforce the side of the bridge they are on instead, giving the message {{mes|You reinforce this side of the bridge.}}. Once both sides are reinforced, the message {{mes|You reinforce this side of the bridge. It is now sturdy enough that you could jump over the gap!}} appears.
+
+Attempting to cross two separate tiles of the bridge consecutively if it has not been repaired will lock the player's camera to a cinematic view of the mausoleum.
+
+'''Note''': When attempting to build the bridge in the case that the quest was auto-completed (Leagues, DMM, etc), you may need to go through the tunnel manually once before the Build option appears on the bridge.
+
+==Agility info==
+{{Agility info
+|name = Bridge
+|level = 69
+|skill2name = Construction
+|skill2lvl = 59
+|xp = 0
+|type = Shortcut
+}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 17 September 2025
+|update = Poll 85 - Bridges, Boots, Ropes & Roots
+|poll = Poll 85 - Clan Chat and Player Tweaks
+|change = The mausoleum bridge in [[Morytania]] has been made repairable into a jump shortcut.
+}}
+{{Subject changes footer}}
+
+{{Agility shortcuts}}

@@ -1,0 +1,64 @@
+{{Infobox Ship Part
+|name = Chum station
+|image = [[File:Chum station.png|290px]]
+|icon = [[File:Chum station icon.png]]
+|release = [[19 November]] [[2025]]
+|update = Sailing is OUT TODAY!
+|members = Yes
+|hotspot = [[Facility hotspot|Facility]]
+|options = Operate
+|examine = Used to spread basic fish offcuts into the sea.
+|id = 59743,59744,59745,59746
+|itemid = 32225
+}}
+'''Chum stations''' are a [[boat facility]] used to bait shoals whilst [[deep sea trawling]]. It can be built at specific [[facility hotspot]]s on the boat, requiring level 56 [[Sailing]] and 45 [[Construction]], granting 1,522 Construction experience. It requires 64 [[Fishing]] to operate. 
+
+Operating a chum station will spread regular fish offcuts that are stored in a [[cargo hold]] into the sea, which acts as optional bait for low-tier shoals; doing so gives a 20% chance to catch an extra fish per successful catch, on top of the catch bonus provided by [[trawling net]]s. Additionally, using raw fish (except [[leaping fish]]) on the station will cut them into regular [[fish offcuts]] or [[fine fish offcuts]] at a rate of two fish per tick, though spreading fine offcuts require an [[advanced chum station]] or better.
+
+When cutting raw fish with secondary drops at a chum station (such as [[haddock eye]]s and [[squid beak]]s), it will roll the chance of obtaining them per action rather than per fish but give double the yield if successful. For example, cutting one [[raw jumbo squid]] with a [[knife]] gives a 1/512 chance of yielding a squid beak, but cutting two at once with a chum station would give a 1/512 chance of yielding two squid beaks rather than rolling the chance for each squid.
+
+[[Crewmates]] with at least level 1 [[Deckhandiness]] can be assigned to operate the chum station, provided that fish offcuts are stored in the cargo hold and the player has the required Sailing level. As such, players who used [[Temporary skill boost|temporary boosts]] to build it must maintain the Sailing boost when a crewmate or themselves are using it.
+
+==Creation==
+{{Recipe
+|skill1 = Sailing
+|skill1lvl = 56
+|skill1boostable = Yes
+|skill1exp = 0
+|skill2 = Construction
+|skill2lvl = 45
+|skill2boostable = Yes
+|skill2exp = 1522
+|members = Yes
+|ticks = 5
+|tools = Saw, Hammer
+|mat1 = Mahogany plank
+|mat1quantity = 10
+|mat2 = Mithril nails
+|mat2quantity = 40
+|mat3 = Steel bar
+|mat3quantity = 2
+|mat4 = Fishing bait
+|mat4quantity = 1000
+|mat5 = Knife
+|mat5quantity = 1
+|output1 = Chum station
+|output1pic = Chum station icon
+}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 3 December 2025
+|update = Sailing XP Review & Further Fixes
+|change = Chum stations now require the same Sailing level to use as is required to build them.
+}}
+{{Subject changes
+|date = 5 November 2025
+|update = Sailing Technical Pre-Release
+|change = The scenery was added to the game but unobtainable.
+}}
+{{Subject changes footer}}
+
+{{Deep sea trawling}}
+{{Shipbuilding}}

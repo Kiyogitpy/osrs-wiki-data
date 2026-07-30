@@ -1,0 +1,62 @@
+{{External|rs}}
+{{otheruses|the weapon known as a blackjack|the training method that makes use of this weapon|Thieving training#Levels 45–49, 65–84/91/99: Blackjacking}}
+{{Infobox Weapon Group
+|name = Blackjack
+|images = {{plinkp|Oak blackjack}}{{plinkp|Willow blackjack}}{{plinkp|Maple blackjack}}{{plinkp|Oak blackjack(o)}}{{plinkp|Willow blackjack(o)}}{{plinkp|Maple blackjack(o)}}{{plinkp|Oak blackjack(d)}}{{plinkp|Willow blackjack(d)}}{{plinkp|Maple blackjack(d)}}
+|primary = [[Crush]]
+|secondary = None
+|speed = 4
+}}
+'''Blackjacks''' are a group of [[members' only]] [[melee weapon]]s. They are used in the [[Thieving]] skill to lure/knockout certain [[NPC]]s located in [[Pollnivneach]]. There are three types of blackjack: ordinary, offensive (also known as attack), and defensive. Ordinary blackjacks provide a small bonus to strength, while offensive and defensive raise both strength and their respective crush types.
+
+An ordinary [[willow blackjack]] can be purchased from the [[blackjack seller]] near the kebab shop in Pollnivneach after completion of [[The Feud]]. Other blackjacks are available from [[Ali Morrisane]] after the blackjack section of [[Rogue Trader]].
+
+Although the blackjack types are functionally the same when used to lure/knockout specific NPCs, they each provide different combat bonuses, with higher tier blackjacks being capable of stunning enemies for longer if used in melee combat.{{CiteTwitter|author=Mod Ash|url=https://twitter.com/JagexAsh/status/1255189274481381377|date=28 April 2020|archiveurl=https://archive.is/cOtsD|archivedate=27 May 2020|quote=I don't see anything in the knock-out code that would be affected by the wood version or the other stat changes. Better wood does give you a longer 'stun' effect if it triggers that effect during combat.}}
+
+==Combat styles==
+{{CombatStyles|Blunt}}
+
+==Blackjacks==
+{{Infotable Bonuses|Oak blackjack|Oak blackjack(o)|Oak blackjack(d)|Willow blackjack|Willow blackjack(o)|Willow blackjack(d)|Maple blackjack|Maple blackjack(o)|Maple blackjack(d)|sort=str|nototals=yes}}
+
+==Uses==
+An ordinary [[willow blackjack]] can be purchased from the trader near the kebab shop in Pollnivneach after the blackjacking section of [[The Feud]]. To obtain offensive and defensive blackjacks or a [[maple blackjack]], the player must first complete the blackjack section of the [[Rogue Trader]] miniquest. Once this is completed, the player can either buy ordinary/offensive blackjacks or ordinary/defensive ones from [[Ali Morrisane]] and, if they want to switch types, can talk to the [[blackjack seller]] in [[Pollnivneach]].
+
+To use the blackjacks the player must first have progressed enough in [[The Feud]] to learn how to use a blackjack and have the necessary [[Thieving]] level to pickpocket either [[Villager]]s, [[Bandit (Pollnivneach)|bandits]], or [[Menaphite Thug]]s. Once the requirements are met and the player is wielding a blackjack, they can select 'Lure' on the right-click menu. When away from other NPCs the player should choose 'Knock-out', though there is always a chance they will fail to knock-out the NPC. The player can then safely pickpocket the unconscious NPC.
+
+The knockout success rate is determined by the player's Thieving level. When knocking out Menaphite Thugs, the success rate at level 99 Thieving is 94%{{CiteTwitter|author=Mod Ash|url=https://twitter.com/JagexAsh/status/651001639042719745|date=05 October 2015|archiveurl=https://archive.is/02tgE|archivedate=27 May 2020|quote=Random roll on your Thieving level. 94% success at level 99.}}, increasing linearly from 31% at level 1 (disregarding the actual requirement).{{CiteTwitter|author=Mod Ash|url=https://twitter.com/JagexAsh/status/651043373755826180|date=05 October 2015|archiveurl=https://archive.is/Pgs4F|archivedate=27 May 2020|quote=It's 31% at level 1 (disregarding the actual requirement) and increasing linearly from that.}} The knockout success rate by level is shown in the following graph for [[Menaphite Thug]]s.
+
+{{Skilling success chart|label=Blackjack Knock-Out Chance|xlabel=Thieving level
+|label1=Menaphite Thug|low1=80|high1=240|req1=65|color1=purple|image1=Menaphite Thug chathead.png
+}}
+
+==Notes for effective blackjacking==
+
+[[File:Blackjack demo.gif|thumb|Blackjacking in action.]]
+
+*'Lure' only needs to be used if the NPC can be seen by other NPCs. If you lure your target NPC into a house and close the door, you should not have to use 'Lure' anymore.
+*Once you successfully knock out an NPC, you can guarantee '''two''' pickpockets. To do so, you need to 'Pickpocket' as fast as possible. The guaranteed pickpocket attempts can be seen when your player bends over (bury [[bone]] animation) instead of doing a normal pickpocket animation. If your inventory is completely full and you don't have any coinbags on you, or if you have 28 coinbags on you, then you will almost only ever be able to do guaranteed pickpockets as normal pickpockets will give you the "inventory full" message. This is helpful when pickpocketing to interrupt the second hit after a failed knockout.
+*If you fail to knock the NPC out, it may attack you. The attacking NPC '''can be interrupted before its second hit''' by doing either 'Pickpocket' (successfully or not!) or a successful 'Knock-Out'. Alternatively, you can briefly climb a nearby ladder if your HP is low, or if you fail to interrupt the NPC before his second hit.
+*If you engage combat with the NPC, you can interrupt it by using 'lure' at the same time he attacks and going through the dialogue before the next attack occurs. You don't want to interact again right away, otherwise he will still attack you; you have to wait a few ticks for him to become [[unaggressive]].
+*Because of this, it can be good practice to immediately 'Pickpocket' after selecting 'Knock-Out'. If your Knock-Out fails, then you will immediately interrupt the NPC. If you succeed, then you will pickpocket quickly enough to get the second guaranteed pickpocket.
+*Buy [[wine]] from [[Faisal the Barman]] for food. Alternatively, there is a [[Banknote Exchange Merchant]] near the general store. Bring cheap, noted food and use your pickpocket money to minimise downtime. A good food suggestion is [[strawberries]], which are the most efficient healing to inventory-space ratio food item.
+
+==Combat mechanics==
+[[File:Blackjack stun.gif|thumb|250px|A player stuns their opponent with a blackjack.]]
+When a blackjack is used in combat, it has a chance to temporarily stun your opponent, delaying their next attack. The chance of this stun depends on your hit, and the opponent's current hitpoints: a random integer is generated between 0 and your hit (inclusive), and compared against another random integer between 0 and your opponent's hitpoints (inclusive). If the first number is greater, the opponent will be stunned.{{CiteTwitter|author=Mod Ash|url=https://twitter.com/JagexAsh/status/1268109762589274113|archiveurl=https://archive.vn/wqgow|date=3 June 2020|archivedate=3 June 2020|quote=If the damage were zero, there is no chance.
+Otherwise, the game picks a random number between 0 and the damage (inclusive, and picks a random number between 0 and the target's current HP (inclusive). If the first one's higher, it applies the stun effect.}}
+
+This stun mechanic does not depend at all on whether the blackjack is defensive or offensive. The length of the delay depends on the tier of the blackjack:
+* Oak blackjacks delay the next hit by 1 tick
+* Willow blackjacks delay the next hit by 2 tick
+* Maple blackjacks delay the next hit by 3 tick
+
+Multiple stuns will stack and further delay the opponent's hit by the same amount.
+
+{{Calculator:Blackjack stun}}
+
+==References==
+{{Reflist}}
+{{Weapon}}
+{{Blackjack}}
+[[Category:Thieving]]

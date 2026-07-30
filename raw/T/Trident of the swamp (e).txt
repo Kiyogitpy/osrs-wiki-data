@@ -1,0 +1,167 @@
+{{Parentitle override}}
+{{Hatnote|The [[Uncharged toxic trident (e)|'''Toxic trident (e)''']] is the uncharged version of this item and becomes [[Trident of the swamp (e)]] when charged.}}
+{{Infobox Item
+|defver = 2
+|version1 = Uncharged
+|version2 = Charged
+|name1 = Uncharged toxic trident (e)
+|name2 = Trident of the swamp (e)
+|image1 = [[File:Uncharged toxic trident (e).png]]
+|image2 = [[File:Trident of the swamp (e).png]]
+|release = [[8 February]] [[2018]]
+|update = PvM QoL updates & Wilderness Rejuvenation improvements
+|members = Yes
+|quest = No
+|tradeable1 = Yes
+|tradeable2 = No
+|equipable = Yes
+|stackable = No
+|noteable1 = Yes
+|noteable2 = No
+|options1 = Wield, Check, Dismantle, Drop
+|options2 = Wield, Check, Uncharge, Drop
+|wornoptions = Check
+|examine1 = It needs to be charged with death runes, chaos runes, fire runes and Zulrah's scales.
+|examine2 = An enhanced toxic weapon from the deep.
+|value1 = 108000
+|value2 = 108500
+|weight = 1.814
+|exchange1 = Yes
+|exchange2 = No
+|id1 = 22294
+|id2 = 22292
+|leagueRegion = Kandarin&Tirannwn
+}}
+{{Synced switch
+|version1 = [[File:Uncharged toxic trident (e) detail.png|left|150px]]
+|version2 = [[File:Trident of the swamp (e) detail.png|left|150px]]
+}}
+The '''trident of the swamp (e)''' is a one-handed [[powered staff]] that requires 78 [[Magic]] to wield. It is an enhanced version of the regular [[trident of the swamp]] obtained by giving [[Lieve McCracken]] 10 [[kraken tentacle]]s, costing {{NoCoins|{{GEP|Kraken tentacle|10}}|c}}. It holds 20,000 charges, rather than the 2,500 charges of the unenhanced version. 
+
+To fully charge an enhanced trident, it would cost {{NoCoins|{{GEP|Zulrah's scales|20000}}+{{GEP|Death rune|20000}}+{{GEP|Chaos rune|20000}}+{{GEP|Fire rune|100000}}|c}}, requiring one death rune, one chaos rune, 5 fire runes, and a Zulrah scale per charge. Players can configure the charges while the trident is in their bank by right-clicking on Configure-Charges, as long as players have the required materials.
+
+If lost on death, any scales that were used to charge the trident will appear on the floor along with the uncharged trident.
+
+==Combat stats==
+{{Infobox Bonuses
+|version1 = Uncharged
+|version2 = Charged
+|astab = 0
+|aslash = 0
+|acrush = 0
+|amagic = 25
+|arange = 0
+|dstab = 2
+|dslash = 3
+|dcrush = 1
+|dmagic = 15
+|drange = 0
+|str = 0
+|rstr = 0
+|mdmg = 0
+|prayer = 0
+|slot = weapon
+|speed = 4
+|attackrange = 7
+|combatstyle = Powered Staff
+|image1 = [[File:Uncharged toxic trident (e) equipped.png|150px]]
+|image2 = [[File:Trident of the swamp (e) equipped.png|150px]]
+|altimage1 = [[File:Uncharged toxic trident (e) equipped female.png|150px]]
+|altimage2 = [[File:Trident of the swamp (e) equipped female.png|150px]]
+}}
+
+{{CombatStyles|Powered Staff|speed=4|attackrange=7}}
+
+==Creation==
+<tabber>
+|-|Toxic first=
+{{Recipe
+|facilities = Lieve McCracken
+|members = Yes
+|ticks = 1
+|mat1 = Uncharged toxic trident
+|mat2 = Kraken tentacle
+|mat2quantity = 10
+|output1 = Uncharged toxic trident (e)
+}}
+|-|Enhance first=
+{{Recipe
+|skill1 = Crafting
+|skill1lvl = 59
+|skill1boostable = Yes
+|skill1exp = 0
+|tools = Chisel
+|members = Yes
+|ticks = 
+|mat1 = Uncharged trident (e)
+|mat2 = Magic fang
+|output1 = Uncharged toxic trident (e)
+}}
+</tabber>
+
+==Charging==
+To use the trident's magic spell, it must be charged with various [[runes]], holding up to 20,000 charges when fully charged. One charge is consumed each time you cast the built-in spell. Charging the trident requires level 78 Magic, and the following items are required for a single charge:
+
+{| class="wikitable align-right-2"
+!Resource 
+!Cost per charge
+|-
+|1 x {{plink|Death rune}}
+|{{Coins|{{GEP|Death rune}}}}
+|-
+|1 x {{plink|Chaos rune}}
+|{{Coins|{{GEP|Chaos rune}}}}
+|-
+|5 x {{plink|Fire rune}}
+|{{Coins|{{GEP|Fire rune|5}}}}
+|-
+|1 x {{plink|Zulrah's scales}}
+|{{Coins|{{GEP|Zulrah's scales}}}}
+|-
+! '''Total cost per charge'''
+| style="text-align:right;" | {{Coins|{{GEP|Death rune}}+{{GEP|Chaos rune}}+{{GEP|Fire rune|5}}+{{GEP|Zulrah's scales}}}}
+|}
+
+To charge the trident, use the runes or scales on the trident. With a maximum of 20,000 charges, fully charging a trident costs {{NoCoins|{{GEP|Zulrah's scales|20000}}+{{GEP|Death rune|20000}}+{{GEP|Chaos rune|20000}}+{{GEP|Fire rune|100000}}|c}}. Assuming non-stop use (one cast every 2.4 seconds, 1,500 casts per hour), the trident costs {{NoCoins|({{GEP|Death rune}}+{{GEP|Chaos rune}}+{{GEP|Fire rune|5}}+{{GEP|Zulrah's scales}}) * 1500|c}} per hour to use.
+
+Any remaining charges within the trident can be removed at any time to recover the [[runes]] and [[Zulrah's scale]]s.
+
+If lost on death, any scales that were used to charge the trident will appear on the floor along with the uncharged trident.
+
+==Products==
+{{Uses material list|Trident of the swamp (e)}}
+
+==Maximum hit==
+The [[Maximum Magic hit|maximum hit]] dealt by the trident is dependent on the player's current [[Magic]] level, starting at 24 with level 78 Magic and increasing by one every three Magic levels, up to a maximum of 39 at level 123 (obtainable only through [[smelling salts]] in [[Tombs of Amascut]]). Both magic damage bonuses and visible stat boosts will modify the max hit of the spell; likewise, stat-reductions will lower the damage. Invisible boosts, such as from the tridents's attack styles, do not affect the max hit. The trident always has a max hit of at least 4, even when reduced to 0 magic. Compared to the other two powered staves, the [[Trident of the seas]] has a lower base maximum hit by 3 (max of 20 at level 75), and the [[Sanguinesti staff]] increases the base maximum hit by 1 (max of 26 at level 82).
+
+===Calculator===
+{{Magic damage calculator|Trident of the swamp}}
+
+==Comparison between other magic weapons==
+{{Magic weapons comparison}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 14 May 2025
+|update = Yama, the Master of Pacts: Out Today
+|change = The trident of the swamp can now be charged with [[combination rune]]s.
+}}
+{{Subject changes
+|date = 5 March 2025
+|update = Game Jam: Charges QoL
+|change = The Trident of the swamp supports a bank item option for changing charges.
+}}
+{{Subject changes
+|date = 11 May 2022
+|update = Equipment Rebalance Tier Changes & Poll 76
+|change = The trident of the swamp (e) now requires level 78 Magic to wield instead of level 75 Magic.
+}}
+{{Subject changes footer}}
+
+{{Upgraded equipment}}
+{{Zulrah}}
+{{Magic weapons}}
+
+[[Category:Items with charges]]
+[[Category:Upgraded equipment]]

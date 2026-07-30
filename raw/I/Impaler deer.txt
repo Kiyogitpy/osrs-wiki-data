@@ -1,0 +1,74 @@
+{{Infobox Monster
+|name = Impaler deer
+|image = [[File:Impaler deer.png|220px]]
+|release = [[30 June]] [[2026]]
+|update = The Blood Moon Rises - Out Today!
+|members = Yes
+|combat = 119
+|size = 2
+|examine = A not so noble creature!
+|xpbonus = 
+|max hit = 12
+|aggressive = Yes
+|poisonous = No
+|attack style = [[Stab]]
+|attack speed = 4
+|hitpoints = 50
+|att = 200
+|str = 110
+|def = 30
+|mage = 10
+|range = 1
+|attbns = 0
+|strbns = 0
+|amagic = 0
+|mbns = 0
+|arange = 0
+|rngbns = 0
+|dstab = 0
+|dslash = 0
+|dcrush = 0
+|dmagic = 0
+|dlight = 0
+|dstandard = 0
+|dheavy = 0
+|poisonresistance = 0
+|venomresistance = 0
+|immunecannon = no
+|immunethrall = no
+|freezeresistance = 
+|id = 15759
+}}
+'''Impaler deer''' can be found through the forests of [[Vampyrium]]. Its attacks push the target back 1 tile, even if the initial attack deals 0 damage (due to Protect from Melee or a missed accuracy roll).
+
+Impaler deer cannot push a player into an unwalkable tile (such as a tree or other blocked tile). If a valid tile is not available behind the target, the attack instead triggers an additional guaranteed damage hit. When this occurs, the chatbox displays the message {{mes|You painfully hit the obstruction behind you.}}. This secondary hit cannot be avoided with overhead prayers, does not miss, and consistently deals 7–9 damage. It creates a second hitsplat that happens simultaneously as the hitsplat of the main attack.
+
+==Locations==
+{{LocTableHead}}
+{{LocLine
+|name = Impaler deer
+|location = [[Sotfa Forest]] - south-west of the [[Ruined Village]]
+|levels = 106
+|members = Yes
+|mapID = -1
+|mtype = pin
+|x:2635,y:7764|x:2637,y:7769|x:2640,y:7762|x:2675,y:7781|x:2690,y:7808
+}}
+{{LocTableBottom}}
+
+==Drops==
+===100%===
+{{DropsTableHead}}
+{{DropsLine|name=Raw impaler meat|quantity=1|rarity=Always}}
+{{DropsLine|name=Bones|quantity=1|rarity=Always}}
+{{DropsTableBottom}}
+
+==Gallery==
+<gallery mode="packed" heights="300" style="text-align:left">
+Vampyrium - native creatures concept art.png|Concept art of various fauna found in Vampyrium, by [[Mod Jerv]]. Notably, it includes various unused creatures.
+</gallery>
+
+==Trivia==
+* The examine text "A not so noble creature!" is a reference to the examine text of [[stag]]s, [[oryx]], and [[antelope]]s, which is "A noble creature!".
+
+{{Vampyrium}}

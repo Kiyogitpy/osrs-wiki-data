@@ -1,0 +1,94 @@
+{{Infobox Item
+|name = Huasca
+|image = [[File:Huasca.png]]
+|release = [[25 September]] [[2024]]
+|update = Varlamore: The Rising Darkness is OUT NOW
+|members = Yes
+|quest = No
+|tradeable = Yes
+|equipable = No
+|stackable = No
+|noteable = Yes
+|options = Drop
+|examine = A powerful herb.
+|value = 75
+|weight = 0.007
+|exchange = Yes
+|id = 30097
+}}
+[[File:Huasca detail.png|130px|left]]
+'''Huasca''' is a [[herb]] which requires level 58 [[Herblore]] to clean and yields 11.8 [[experience]]. Huasca can be grown in [[herb patch]]es at level 65 [[Farming]] with a [[huasca seed]].
+
+They are used to create [[huasca potion (unf)]], which can be combined with [[aldarium]] to create [[prayer regeneration potion]]s.
+
+According to the book [[Gielinor's flora - herbs]], huasca were used in rituals by the [[Old Ones]] in order to gain a deeper connection to their gods. It is believed that huasca can reveal hidden spiritual knowledge and restore balance to the soul, and is still used in [[Varlamore]]'s [[Losanium|religious traditions]] to this day.
+
+==Creation==
+{{tabber
+|tab1=Clean herb
+|tab1content={{Recipe
+|skill1 = Herblore
+|skill1lvl = 58
+|skill1boostable = Yes
+|skill1exp = 11.8
+|members = Yes
+|ticks = 0
+|mat1 = Grimy huasca
+|output1 = Huasca
+}}
+|tab2=Degrime spell
+|tab2content={{Recipe
+|skill1 = Magic
+|skill1lvl = 70
+|skill1boostable = Yes
+|skill1exp = 83
+|skill2 = Herblore
+|skill2lvl = 58
+|skill2boostable = Yes
+|skill2exp = 5.9
+|notes = {{SCP|Quest}} Completion of [[A Kingdom Divided]]
+|members = Yes
+|ticks = 
+|mat1 = Grimy huasca
+|mat2 = Earth rune
+|mat2quantity = 4
+|mat3 = Nature rune
+|mat3quantity = 2
+|output1 = Huasca
+|output1subtxt = Degrime
+}}
+}}
+
+==Products==
+{{Uses material list|Huasca}}
+
+==Uses==
+{| class="wikitable"
+! Potion/item
+! Level
+! Secondary ingredient
+! XP
+! Effect
+|-
+|{{plink|Prayer regeneration potion|pic=Prayer regeneration potion(3)}}
+|{{SCP|Herblore|58}}
+|[[Aldarium]]
+|132
+|Restores 66 [[Prayer points]] gradually over 8 minutes.
+|}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 8 January 2025
+|update = Run Energy Changes
+|poll = 
+|change = [[Zahur]] can now process Huasca into [[Huasca potion (unf)]].
+}}
+{{Subject changes footer}}
+
+==Trivia==
+* The name "huasca" may be a reference to {{wp|ayahuasca}}, a South American psychoactive beverage.
+** The "huasca" in "ayahuasca" is itself derived from the {{wp|Quechuan languages|Quechua}} word ''waska'', meaning "rope" or "woody vine", "{{wp|liana}}".
+
+{{Herb}}

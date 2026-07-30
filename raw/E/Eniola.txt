@@ -1,0 +1,54 @@
+{{External|rs}}
+{{Infobox NPC
+|name = Eniola
+|image = [[File:Eniola.png|150px]]
+|release = [[13 October]] [[2016]]
+|update = The Ourania Altar
+|members = Yes
+|race = [[Human]]
+|location = [[Ourania Cave]]
+|gender = Male
+|options = Bank, Talk-to, Collect
+|examine = A roving banker.
+|map = {{Map|name=Eniola|x=3013|y=5625|mtype=pin|mapID=-1}}
+|id = 8132
+|leagueRegion = Kandarin
+}}
+[[File:Eniola chathead.png|left]]
+'''Eniola''' is a roving [[bank]]er located just inside the entrance to the [[Ourania Cave]].
+
+{{MinPrice|format=none|coins=f|var=cheaprune|Air rune|Mind rune|Water rune|Earth rune|Fire rune|Body rune}}Eniola's services allow the convenient withdrawal of [[pure essence]] for use at the [[Ourania Altar]]. Each banking session with Eniola costs a stack of 20 [[runes]] of any type (excluding [[combination rune]]s), taken from the inventory or a [[rune pouch]]. Currently, the cheapest runes (by [[Grand Exchange]] pricing) for this purpose are {{#var:cheaprune_item}}s, at a cost of {{Coins|{{#expr:{{#var:cheaprune_price}}*20}}}} coins per trip or {{Coins|{{#var:cheaprune_price}}}} coins per rune.
+
+The type of rune used as payment may be pre-arranged by speaking with Eniola. Alternatively, payment can be made by using runes from the inventory directly on Eniola.
+
+[[Group Ironman Mode|Group Iron accounts]] can access their shared storage through Eniola, but cannot deposit [[pure essence]]. Attempting to do so displays a chat message that says: {{Mes|You cannot deposit that item as it is untradable.}}
+
+==Dialogue==
+{{hastranscript|NPC}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 22 May 2025
+|update = Yama: The Calm Before the Contract Storm
+|change = Eniola's rune-selection menu now shows quantities more reliably for players with [[rune pouch]]es.
+}}
+{{Subject changes
+|date = 18 November 2020
+|update = More Poll 73 Updates & Leagues Changes
+|change = Some of Eniola's payment notifications are now blocked by the spam filter.
+}}
+{{Subject changes
+|date = 13 June 2019
+|update = PvP Improvements and W45 Changes
+|poll =
+|change = Eniola now lets players unlock their bank PIN before considering taking their runes, since it was a waste of runes if one failed to enter the PIN after paying him.
+}}
+{{Subject changes footer}}
+
+==Trivia==
+*Eniola reveals that the Bank of Gielinor is a neutral corporate entity, as shown by asking who he is and what he is doing near the altar.
+*If the player exits out of the bank PIN entry screen with Eniola, it will trigger his dialogue regarding you lacking runes for payment, regardless of actually having the runes.
+*Eniola is a popular Nigerian unisex name of Yoruba origin, meaning "a person of wealth" or "a person of influence," often symbolizing prosperity and good fortune.
+{{Ourania Cave}}
+{{Bankers}}

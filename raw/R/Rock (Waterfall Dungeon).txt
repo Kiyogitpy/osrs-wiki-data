@@ -1,0 +1,37 @@
+{{Infobox Scenery
+|version1 = Normal
+|version2 = Rope
+|name = Rock
+|image1 = [[File:Rock (Waterfall Dungeon).png|250x250px]]
+|image2 = [[File:Rock (Waterfall Dungeon, rope).png|250x250px]]
+|release = 
+|update = 
+|members = Yes
+|quest = [[Waterfall Quest]]
+|location = [[Baxtorian Falls]]
+|options = Swim to
+|examine = I should be safe if I can reach this.
+|map = {{Map|2512,3468|mtype=pin}}
+|id1 = 1996
+|id2 = 1997
+}}
+A '''rock''' is located on a small island above the [[Baxtorian Falls]]. The rock is used to safely swim down the [[River Dougne]] in order to reach the [[Waterfall Dungeon]] during the [[Waterfall Quest]].
+
+In order to reach the dungeon, the player must use a [[rope]] on the rock. There is an option to "swim to" the rock, but this will always fail and the player will be swept down the river and wash up downstream.
+
+==Interactions==
+Using a [[rope]] on the rock will cause the player to lasso the rope around the rock and swim down the river to the small island.
+
+{{Map|2513,3469|mtype=pin|align=left|group=rope|caption=The location of the player after using a rope on the rock.}}
+
+{{clear|left}}
+
+Attempting to swim to the rock without using a rope will print the message "''You swim out into the water...''" followed by "''...but the current is too strong, washing you downstream.''". The player will wash up on the shore some distance to the south.
+
+{{Map|2527,3413|mtype=pin|align=left|group=swim|caption=The location of the player after attempting to swim to the rock.}}
+
+{{clear|left}}
+
+Attempting to use a rope or swim to the rock while already on the small island prints the message {{mes|You don't see that being any help.}}
+
+{{Waterfall Quest}}

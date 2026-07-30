@@ -1,0 +1,80 @@
+{{Otheruses|def=no|the chest accessed through keys from this chest|Dark Chest}}
+{{Infobox Scenery
+|version1 = Closed
+|version2 = Open
+|name = Chest
+|image1 = [[File:Chest (Isle of Souls Dungeon).png|x200px]]
+|image2 = [[File:Chest (Isle of Souls Dungeon, open).png|x200px]]
+|release = [[3 February]] [[2021]]
+|update = The Isle of Souls
+|members = Yes
+|quest = No
+|location = [[Isle of Souls Dungeon]]
+|options1 = Picklock
+|options2 = None
+|examine1 = I wonder what's inside it.
+|examine2 = An open chest.
+|map = {{Map|name=Chest (Isle of Souls Dungeon)|mapID=-1|mtype=pin|x=2139|y=9299}}
+|id1 = 40739
+|id2 = 40740
+|leagueRegion = Misthalin
+}}
+The '''Chest''' is a thievable chest in the [[Isle of Souls Dungeon]] which requires level 28 [[Thieving]] to steal from. Each chest yields 150 [[experience]], and the chest's loot respawns after 2 ticks. This chest is one of two sources of [[dark key]]s, which are used to loot the [[Dark Chest]] in the [[Crumbling Tower]] basement, the other being the Dark Chest itself. It is possible to trigger a trap and get teleported out of the dungeon.
+
+To optimise inventory management during looting, players are advised to carry a [[gem bag]] and a [[herb sack]].
+
+== Thieving Info ==
+{{Thieving info
+|name = Chest
+|level = 28
+|xp = 150
+|type = Chest
+|tool = [[Lockpick]] (optional)
+}}
+
+=== Success Chance ===
+The likelihood of successfully unlocking the Chest ranges from -9% at level 1 to 60% at level 99, with linear interpolation in between. Carrying a [[lockpick]] enhances the success rate.{{CiteTwitter|author=Mod Ash|url=https://twitter.com/JagexAsh/status/1526998390491516931|date=18 May 2022|archiveurl=https://archive.ph/AR59A|archivedate=18 May 2022|quote=[Low/Highs for soul chest are] -23, 153, and the lockpick's doing +26.|notes=|name=|group=}}
+
+Failure to unlock the chest carries a 1 in 6 chance{{CiteTwitter|author=Mod Ash|url=https://twitter.com/JagexAsh/status/1450810611877793794|date=20 October 2021|archiveurl=https://archive.md/od3cd|archivedate=4 November 2021|quote=1/6 if you failed the thieving roll.}} of teleporting the player north-east of the dungeon entrance.
+
+{{Skilling success chart|label=Soul chest success chance|showbefore=no
+|label1=Normal|low1=-23|high1=153|req1=28|color1=tan|image1=Dark key.png
+|label2=Lockpick|low2=3|high2=179|req2=28|color2=dimgray|image2=Lockpick.png
+}}
+
+== Loot ==
+{{DropLogProject|kills=100219|type=loots}}
+
+{{Average drop value|mob=Chest (Isle of Souls Dungeon)|killname=opening}}
+This does not include loot obtained using dark keys.
+
+{{DropsTableHead}}
+{{DropsLineSkill|name=Nothing|rarity=29/200|raritynotes=<ref group=d>Nothing is obtained whenever the player only has one free inventory slot, when two unstackable items would be awarded.</ref>|skill=Thieving}}
+{{DropsLineSkill|name=Coins|quantity=90-190|rarity=20/200|skill=Thieving}}
+{{DropsLineSkill|name=Feather|quantity=30-80|rarity=20/200|skill=Thieving}}
+{{DropsLineSkill|name=Chocolate bar|quantity=1|rarity=6/200|skill=Thieving}}
+{{DropsLineSkill|name=Bird snare|quantity=1-2|rarity=6/200|skill=Thieving}}
+{{DropsLineSkill|name=Box trap|quantity=1-2|rarity=6/200|skill=Thieving}}
+{{DropsLineSkill|name=Grimy guam leaf|quantity=1-2|rarity=20/200|skill=Thieving}}
+{{DropsLineSkill|name=Grimy lantadyme|quantity=1|rarity=12/200|skill=Thieving}}
+{{DropsLineSkill|name=Grimy ranarr weed|quantity=1|rarity=10/200|skill=Thieving}}
+{{DropsLineSkill|name=Uncut sapphire|quantity=1-2|rarity=8/200|skill=Thieving}}
+{{DropsLineSkill|name=Uncut emerald|quantity=1-2|rarity=8/200|skill=Thieving}}
+{{DropsLineSkill|name=Uncut ruby|quantity=1-2|rarity=6/200|skill=Thieving}}
+{{DropsLineSkill|name=Uncut diamond|quantity=1-2|rarity=4/200|skill=Thieving}}
+{{DropsLineSkill|name=Mithril pickaxe|quantity=1|rarity=6/200|skill=Thieving}}
+{{DropsLineSkill|name=Mithril axe|quantity=1|rarity=6/200|skill=Thieving}}
+{{DropsLineSkill|name=Adamant scimitar|quantity=1|rarity=4/200|skill=Thieving}}
+{{DropsLineSkill|name=Mind rune|quantity=1-10|rarity=15/200|skill=Thieving}}
+{{DropsLineSkill|name=Nature rune|quantity=1-2|rarity=20/200|skill=Thieving}}
+{{DropsLineSkill|name=Death rune|quantity=1-2|rarity=20/200|skill=Thieving}}
+{{DropsLineSkill|name=Clue scroll (medium)|quantity=1|rarity=2/200|skill=Thieving}}
+{{DropsLineSkill|name=Dark key|quantity=1|rarity=1/200|skill=Thieving}}
+{{DropsTableBottom}}
+{{Reflist|group=d}}
+
+== References ==
+{{Reflist}}
+
+{{Isle of Souls}}
+{{Chests}}

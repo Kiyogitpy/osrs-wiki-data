@@ -1,0 +1,126 @@
+{{Infobox Scenery
+|version1 = Full, left
+|version2 = Full, right
+|version3 = Empty, left
+|version4 = Empty, right
+|name1 = Barronite rocks
+|name2 = Barronite rocks
+|name3 = Rocks
+|name4 = Rocks
+|image1 = [[File:Barronite rocks (full, left).png|250x250px]]
+|image2 = [[File:Barronite rocks (full, right).png|250x250px]]
+|image3 = [[File:Barronite rocks (empty, left).png|250x250px]]
+|image4 = [[File:Barronite rocks (empty, right).png|250x250px]]
+|release = [[14 April]] [[2021]]
+|update = Below Ice Mountain
+|members = No
+|quest = No
+|location = [[Camdozaal Mines]]
+|options = Mine
+|examine = A rocky outcrop.
+|map = No
+|id1 = 41547
+|id2 = 41548
+|id3 = 41549
+|id4 = 41550
+}}
+'''Barronite rocks''' are found in the [[Ruins of Camdozaal]] that contain [[barronite shards]] and have a small chance of giving a [[barronite deposit]] when mined. The [[Varrock platebody]] does not give a chance of receiving double deposits.
+
+==Locations==
+{{ObjectTableHead}}
+{{ObjectLocLine
+|name = Barronite rocks
+|location = [[Camdozaal Mines]]
+|members = No
+|x:2905,y:5812|x:2910,y:5806|x:2910,y:5816|x:2914,y:5817|x:2918,y:5820|x:2924,y:5822|x:2928,y:5821|x:2937,y:5806|x:2941,y:5810|x:2905,y:5813|x:2910,y:5807|x:2911,y:5816|x:2915,y:5817|x:2919,y:5820|x:2925,y:5822|x:2929,y:5821|x:2936,y:5806|x:2941,y:5809
+|mtype = pin
+|mapID = -1
+|leagueRegion = asgarnia
+}}
+{{ObjectTableBottom}}
+
+==Mining info==
+{{Mining info
+|name = Barronite rocks
+|level = 14
+|skill1label = [[Barronite shards]] [[Mining|XP]]
+|skill1exp = 16
+|skill2label = [[Barronite deposit]] [[Mining|XP]]
+|skill2exp = 32
+|tool = [[Pickaxe]]
+|time = 1 minute
+|typename = Depletion time
+|type = 20 seconds
+}}
+
+Rocks deplete 20 seconds after they start being being mined, and produce either [[barronite shards]] or a [[barronite deposit]] on every successful mining attempt. Receiving a deposit grants twice the experience of receiving shards.
+
+{{DropsTableHead}}
+{{DropsLineSkill|name=Barronite shards|quantity=4-6|rarity=76/100|skill=Mining|gemw=no}}
+{{DropsLineSkill|name=Barronite deposit|quantity=1|rarity=24/100|skill=Mining|gemw=no}}
+{{DropsTableBottom}}
+
+The probability to succeed on a given mining attempt scales with Mining level according to the figure below,{{CiteTwitter|author=Mod Ash|url=https://twitter.com/JagexAsh/status/1442837202262712322|date=28 August 2021|archiveurl=https://reldo.runescape.wiki/i/96356|archivedate=10 October 2019|quote=Using the usual linear thing, I think it'd go from 31% at level 1 to 39% at level 99, though you may have unlocked a buff to help.|name=Barronite rock success chance tweet}} and can be permanently increased by 10% by activating the [[Charm of Mining]].
+
+{{Skilling success chart|label=Barronite rock mining chance|showbefore=no
+|label1=Barronite rock|low1=80|high1=100|req1=14|color1=mediumpurple|image1=Barronite deposit.png
+|label2=Charm of Mining|low2=105|high2=125|req2=14|color2=cadetblue|image2=Charm of Mining.png
+}}
+
+===Pre-roll===
+{{MiningPreGemDropTable}}
+
+===Tertiary===
+The following items can drop together with the main resources. The rates shown are for a successful mining attempt.
+
+{{DropsTableHead}}
+{{SkillingTertiaryDropLines|skill=mining|baserate=741600|minlevel=14|maxlevel=99|varlamore=no|f2p=yes}}
+{{DropsTableBottom}}
+
+==Equipment==
+*{{plink|Celestial ring}}s and [[Celestial signet|signets]] provide an invisible +4 boost to Mining level, regardless of charges.
+*{{plink|Prospector kit|pic=Prospector helmet}} boosts Mining experience by 2.5%.
+*{{plink|Amulet of glory|pic=Amulet of glory(4)}} increases the chance of obtaining gems when charged.
+*[[Mining gloves (disambiguation)|Mining gloves]], [[Mining cape]]s, [[Varrock armour]], and charged celestial rings do not provide any chance to receive extra resources.
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 15 March 2023
+|update = The Last of Poll 78
+|poll= New Skill: Community Consultation and Poll 78
+|change = * The object has been renamed from "Rocks" to "Barronite rocks".
+* The "Prospect" option was removed.
+}}
+{{Subject changes
+|date = 21 September 2022
+|update = Tombs of Amascut Changes & Beta Tweaks
+|change = An audio cue has been added to indicate the depletion of Barronite veins.
+}}
+{{Subject changes
+|date = 16 April 2021
+|type = Hotfix
+|update = Below Ice Mountain
+|change =
+* Mining experience gained from obtaining a Barronite deposit increased from 24 to 32.
+* Mining experience gained from obtaining Barronite shards increased from 12 to 16.
+* The chance of successfully mining Barronite at high Mining levels has been decreased, but the chance at low Mining levels has been increased.
+* The extra chance of success afforded by the Charm of Mining has been increased from 5% to 10%.
+}}
+{{Subject changes
+|date = 15 April 2021
+|type = Hotfix
+|update = Below Ice Mountain
+|change =
+* The base chance of getting a Barronite deposit increased from 3% to 24%.
+* Mining experience gained from obtaining a Barronite deposit reduced to 24 from 250.
+* Mining experience gained from obtaining Barronite shards reduced to 12 from 25.
+* The Charm of Mining now gives an extra 5% chance of success when mining, rather than 5% additional deposits.
+}}
+{{Subject changes footer}}
+
+==References==
+{{Reflist}}
+
+{{Ruins of Camdozaal}}
+{{Mining}}

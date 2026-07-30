@@ -1,0 +1,75 @@
+{{#ifeq:{{PAGENAME}}|Temporary skill boost|===Cooking===|}}
+{| class="wikitable align-center-1"
+! colspan="2" |Boost
+!Level<br/>increase
+!Visibility
+!Other info
+|-
+|{{plinkt|Cooking cape}}
+|1
+|Visible
+|When the Cooking cape is equipped, nearly any food cooked by the player will never become [[burnt]]. 
+|-
+|{{plinkt|Eel sushi}}
+|1
+|Visible
+|{{SCP|Hitpoints|link=yes}} 10
+|-
+|{{plinkt|Fillets}}
+|1
+|Visible
+|{{SCP|Hitpoints|link=yes}} 2
+|-
+|{{plinkt|Grubs à la mode}}
+|1
+|Visible
+|{{SCP|Hitpoints|link=yes}} 2
+|-
+|{{plinkt|Loach}}
+|1
+|Visible
+|{{SCP|Hitpoints|link=yes}} 3
+|-
+|{{plinkt|Mushrooms}}
+|1
+|Visible
+|{{SCP|Hitpoints|link=yes}} 2
+|-
+|{{plinkt|Roast frog}}
+|1
+|Visible
+|{{SCP|Hitpoints|link=yes}} 2
+|-
+|{{plinkt|Whirlpool surprise}}
+|2
+|Visible
+|{{SCP|Hitpoints|link=yes}} 1<br/>
+{{SCP|Sailing|link=yes}} 3<br/>
+{{SCP|Agility|link=yes}} -2<br/>
+When onboard in a [[keg (facility)|keg]], it grants a +2 invisible Sailing boost and gives the [[Crew Management|crew]] a minimum of 2 [[Deckhandiness]] and 2 [[Helmsmanship]].
+|-
+|{{plinkt|Bottle of dognose draught}}
+|3
+|Visible
+|{{SCP|Farming|link=yes}} -2
+{{SCP|Sailing|link=yes}} Requires access to the Ardent Ocean<br/>'''Cannot be reobtained after use, and must be consumed on a boat.'''
+|-
+|{{plinkt|Spicy stew}}<br/>([[orange spice]])
+|±0-5
+|Visible
+|{{SCP|Hitpoints|link=yes}} 11<br/>Depending on type of stew, any skill except [[Hitpoints]] can be boosted or reduced by 0 to 5 levels randomly.
+|-
+|{{plinkt|Chef's delight}}
+|1-5
+|Visible
+|{{SCP|Hitpoints|link=yes}} 1<br/>{{SCP|Cooking|link=yes}} 1 + floor(StaticLevel * 0.05)
+{{SCP|Attack|link=yes}} - floor(CurrentLevel * 0.05) - 2<br/>{{SCP|Strength|link=yes}} - floor(CurrentLevel * 0.05) - 2
+|-
+|{{plinkt|Chef's delight(m)}}
+|2-6
+|Visible
+|{{SCP|Hitpoints|link=yes}} 2<br/>{{SCP|Cooking|link=yes}} 2 + floor(StaticLevel * 0.05)
+{{SCP|Attack|link=yes}} - floor(CurrentLevel * 0.05) - 3<br/>{{SCP|Strength|link=yes}} - floor(CurrentLevel * 0.05) - 3
+|}{{#ifeq:{{PAGENAME}}|Cooking||[[Category:Cooking]]
+[[Category:Temporary skill boost]]
+}}<!-- categorisation is done by [[Template:Infobox Skill]] -->

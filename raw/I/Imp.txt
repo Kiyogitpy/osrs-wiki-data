@@ -1,0 +1,557 @@
+{{External|rs|rsc}}
+{{Otheruses|the monster|the NPC that players are transformed into|Imp (Castle Wars)|the Chasm of Fire imp named Jim|Jim}}
+{{Infobox Monster
+|version1 = Normal
+|version2 = GWD
+|name = Imp
+|image1 = [[File:Imp.png|220px]]
+|image2 = [[File:Imp (GWD).png|180px]]
+|release1 = [[16 February]] [[2001]]
+|release2 = [[17 October]] [[2013]]
+|update1 = New quest, and more fixes
+|update2 = The God Wars Dungeon has been uncovered!
+|members1 = No
+|members2 = Yes
+|combat1 = 2
+|combat2 = 7
+|size = 1
+|examine1 = A cheeky little imp.
+|examine2 = Have you checked your pockets lately?
+|attributes = demon
+|xpbonus = 0
+|max hit1 = 0
+|max hit2 = 1
+|aggressive = No
+|poisonous = No
+|attack style = [[Stab]]
+|attack speed = 4
+|respawn1 = 50
+|respawn2 = 60
+|hitpoints1 = 8
+|hitpoints2 = 10
+|att1 = 1
+|att2 = 5
+|str1 = 1
+|str2 = 5
+|def1 = 1
+|def2 = 6
+|mage = 1
+|range = 1
+|attbns = -42
+|strbns = -37
+|amagic = 0
+|mbns = 0
+|arange = 0
+|rngbns = 0
+|dstab = -42
+|dslash = -42
+|dcrush = -42
+|dmagic = -42
+|dlight = -42
+|dstandard = -42
+|dheavy = -42
+|elementalweaknesstype = Water
+|elementalweaknesspercent = 10
+|poisonresistance = 0
+|venomresistance = 0
+|immunecannon = No
+|immunethrall = No
+|id1 = 5007
+|id2 = 3134
+}}
+[[File:Imp chathead.png|left]]
+'''Imps''' are amongst the smallest creatures in [[Gielinor]]. They are central in the [[Imp Catcher]] [[quest]] due to their unique bead drops. Every 30–120 seconds there is a 25% chance for an imp to disappear into a puff of smoke and teleport a short distance away.{{CiteTwitter|author=Mod Ash|url=https://twitter.com/JagexAsh/status/1711280844504007132|date=9 October 2023|archiveurl=https://reldo.runescape.wiki/i/98857|archivedate=9 October 2023|quote=They have a 1/4 chance of trying it every 30-120 secs.}} At level 71 [[Hunter]] players may catch imps with [[magic box]]es, including imps found in the [[God Wars Dungeon]].
+
+Outside of the bead drops, imps are primarily killed to obtain God Wars Dungeon Zamorak kill-count, and for their extremely rare [[Imp champion scroll]] drop.
+
+==Locations==
+{{LocTableHead}}
+{{LocLine
+|name = Imp
+|location = South of [[Stonecutter Outpost]]
+|levels = 2
+|members = Yes
+|mapID = 0
+|plane = 0
+|x:1728,y:2938|x:1729,y:2941|x:1742,y:2937|x:1772,y:2943|x:1765,y:2949|x:1758,y:2936
+|mtype = pin
+|leagueRegion = Varlamore
+}}
+{{LocLine
+|name = Imp
+|location = South-west [[Civitas illa Fortis]]
+|levels = 2
+|members = Yes
+|mapID = 0
+|plane = 0
+|x:1651,y:3086|x:1626,y:3091|x:1627,y:3096|x:1636,y:3088
+|mtype = pin
+|leagueRegion = Varlamore
+}}
+{{LocLine
+|name = Imp
+|location = North of [[Kourend Castle]]
+|levels = 2
+|members = Yes
+|mapID = 0
+|plane = 0
+|x:1616,y:3704
+|mtype = pin
+|leagueRegion = Kourend
+}}
+{{LocLine
+|name = Imp
+|location = Around the [[Monk camp]]
+|levels = 2
+|members = Yes
+|mapID = 0
+|plane = 0
+|x:1798,y:3491|x:1750,y:3506|x:1758,y:3510|x:1734,y:3511|x:1740,y:3480|x:1744,y:3484|x:1748,y:3480|x:1759,y:3481|x:1762,y:3476|x:1770,y:3478
+|mtype = pin
+|leagueRegion = Kourend
+}}
+{{LocLine
+|name = Imp
+|location = Outside the [[Chasm of Fire]]
+|levels = 2
+|members = Yes
+|mapID = 0
+|plane = 0
+|x:1429,y:3663|x:1431,y:3675|x:1432,y:3672|x:1435,y:3660|x:1439,y:3680|x:1442,y:3672
+|mtype = pin
+|leagueRegion = Kourend
+}}
+{{LocLine
+|name = Imp
+|location = South of [[Port Piscarilius]]
+|levels = 2
+|members = Yes
+|mapID = 0
+|plane = 0
+|x:1792,y:3648|x:1794,y:3654
+|mtype = pin
+|leagueRegion = Kourend
+}}
+{{LocLine
+|name = Imp
+|location = [[Draynor Village]]
+|levels = 2
+|members = No
+|mapID = 0
+|plane = 0
+|x:3073,y:3250
+|mtype = pin
+|leagueRegion = Misthalin
+}}
+{{LocLine
+|name = Imp
+|location = [[Rimmington]]
+|levels = 2
+|members = No
+|mapID = 0
+|plane = 0
+|x:2941,y:3236
+|mtype = pin
+|leagueRegion = Asgarnia
+}}
+{{LocLine
+|name = Imp
+|location = Scattered around [[Varrock]]
+|levels = 2
+|members = No
+|mapID = 0
+|plane = 0
+|x:3262,y:3514|x:3246,y:3458|x:3177,y:3405|x:3205,y:3355|x:3234,y:3506|x:3134,y:3487|x:3238,y:3390|x:3213,y:3502
+|mtype = pin
+|leagueRegion = Misthalin
+}}
+{{LocLine
+|name = Imp
+|location = [[Edgeville]]
+|levels = 2
+|members = No
+|mapID = 0
+|plane = 0
+|x:3073,y:3498|x:3078,y:3499|x:3078,y:3461
+|mtype = pin
+|leagueRegion = Misthalin
+}}
+{{LocLine
+|name = Imp
+|location = East of [[Ardougne Monastery]]
+|levels = 2
+|members = Yes
+|mapID = 0
+|plane = 0
+|x:2625,y:3203|x:2625,y:3217|x:2629,y:3233|x:2630,y:3210|x:2632,y:3202|x:2633,y:3222|x:2633,y:3243|x:2639,y:3206|x:2639,y:3230|x:2629,y:3210|x:2631,y:3200|x:2635,y:3213
+|mtype = pin
+|leagueRegion = Kandarin
+}}
+{{LocLine
+|name = Imp
+|location = [[Lumbridge Castle]]
+|levels = 2
+|members = No
+|mapID = 0
+|plane = 0
+|x:3217,y:3226
+|mtype = pin
+|leagueRegion = Misthalin
+}}
+{{LocLine
+|name = Imp
+|location = North of [[Lumbridge]]
+|levels = 2
+|members = No
+|mapID = 0
+|plane = 0
+|x:3214,y:3281|x:3240,y:3307
+|mtype = pin
+|leagueRegion = Misthalin
+}}
+{{LocLine
+|name = Imp
+|location = Western [[Falador]]
+|levels = 2
+|members = No
+|mapID = 0
+|plane = 0
+|x:2951,y:3360|x:2947,y:3329
+|mtype = pin
+|leagueRegion = Asgarnia
+}}
+{{LocLine
+|name = Imp
+|location = East of [[Kingstown]]
+|levels = 2
+|members = Yes
+|mapID = 0
+|plane = 0
+|x:1734,y:3700|x:1749,y:3702|x:1750,y:3708|x:1696,y:3683|x:1703,y:3688
+|mtype = pin
+|leagueRegion = Kourend
+}}
+{{LocLine
+|name = Imp
+|location = [[Farming Guild]]
+|levels = 2
+|members = Yes
+|mapID = 0
+|plane = 0
+|x:1283,y:3720
+|mtype = pin
+|leagueRegion = Kourend
+}}
+{{LocLine
+|name = Imp
+|location = [[Al Kharid mine]]
+|levels = 2
+|members = No
+|mapID = 0
+|plane = 0
+|x:3299,y:3273
+|mtype = pin
+|leagueRegion = Desert
+}}
+{{LocLine
+|name = Imp
+|location = South of [[Falador]]
+|levels = 2
+|members = No
+|mapID = 0
+|plane = 0
+|x:3009,y:3307|x:3011,y:3314|x:3015,y:3314
+|mtype = pin
+|leagueRegion = Asgarnia
+}}
+{{LocLine
+|name = Imp
+|location = North of the [[Woodcutting Guild]]
+|levels = 2
+|members = Yes
+|mapID = 0
+|plane = 0
+|x:1623,y:3527|x:1639,y:3524|x:1634,y:3553
+|mtype = pin
+|leagueRegion = Kourend
+}}
+{{LocLine
+|name = Imp
+|location = [[Karamja Volcano]]
+|levels = 2
+|members = No
+|mapID = 0
+|plane = 0
+|x:2832,y:3170|x:2832,y:3177|x:2837,y:3184|x:2841,y:3163|x:2849,y:3186|x:2850,y:3165|x:2857,y:3179|x:2859,y:3177
+|mtype = pin
+|leagueRegion = Karamja
+}}
+{{LocLine
+|name = Imp
+|location = North of [[Yanille]]
+|levels = 2
+|members = Yes
+|mapID = 0
+|plane = 0
+|x:2595,y:3131|x:2597,y:3120|x:2606,y:3126|x:2608,y:3134|x:2614,y:3116|x:2616,y:3126|x:2621,y:3133|x:2622,y:3118
+|mtype = pin
+|leagueRegion = Kandarin
+}}
+{{LocLine
+|name = Imp
+|location = [[God Wars Dungeon]]
+|levels = 7
+|members = Yes
+|mapID = 7
+|plane = 0
+|x:2839,y:5344|x:2886,y:5313|x:2898,y:5313|x:2902,y:5357|x:2907,y:5348|x:2920,y:5356|x:2925,y:5352
+|mtype = pin
+|leagueRegion = Asgarnia
+}}
+{{LocLine
+|name = Imp
+|location = [[Isle of Souls]]
+|levels = 2
+|members = Yes
+|mapID = 0
+|plane = 0
+|x:2269,y:2853|x:2267,y:2842|x:2275,y:2833|x:2258,y:2831
+|mtype = pin
+|leagueRegion = Misthalin
+}}
+{{LocLine
+|name = Imp
+|location = [[Wilderness God Wars Dungeon]]
+|levels = 7
+|members = Yes
+|mapID = 26
+|plane = 0
+|x:2960,y:10102|x:2966,y:10104|x:2973,y:10101
+|mtype = pin
+|leagueRegion = Wilderness
+}}
+{{LocLine
+|name = Imp
+|location = [[Sunset Coast]]
+|levels = 2
+|members = Yes
+|mapID = 0
+|plane = 0
+|x:1534,y:2997
+|mtype = pin
+|leagueRegion = Varlamore
+}}
+{{LocLine
+|name = Imp
+|location = [[Avium Savannah]]
+|levels = 2
+|members = Yes
+|mapID = 0
+|plane = 0
+|x:1620,y:3032|x:1629,y:3004
+|mtype = pin
+|leagueRegion = Varlamore
+}}
+{{LocLine
+|name = Imp
+|location = [[Outer Fortis]]
+|levels = 2
+|members = Yes
+|mapID = 0
+|plane = 0
+|x:1745,y:3040|x:1784,y:3072|x:1671,y:3073
+|mtype = pin
+|leagueRegion = Varlamore
+}}
+{{LocLine
+|name = Imp
+|location = [[Fortis Aqueduct]]
+|levels = 2
+|members = Yes
+|mapID = 0
+|plane = 0
+|x:1537,y:3136
+|x:1591,y:3176
+|x:1618,y:3135
+|mtype = pin
+|leagueRegion = Varlamore
+}}
+{{LocLine
+|name = Imp
+|location = [[Gloomthorn Trail]]
+|levels = 2
+|members = Yes
+|mapID = 0
+|plane = 0
+|x:1379,y:3218
+|x:1370,y:3229
+|x:1388,y:3224
+|x:1367,y:3216
+|x:1363,y:3207
+|x:1357,y:3202
+|x:1366,y:3189
+|x:1353,y:3193
+|x:1359,y:3177
+|mtype = pin
+|leagueRegion = Varlamore
+}}
+{{LocLine
+|name = Imp
+|location = [[Citlalli]]'s basement
+|levels = 2
+|members = Yes
+|mapID = -1
+|plane = 0
+|x:1381,y:9451
+|x:1380,y:9454
+|x:1384,y:9449
+|x:1378,y:9450
+|mtype = pin
+|leagueRegion = Varlamore
+}}
+{{LocTableBottom}}
+
+==Hunter info==
+{{Hunter info
+|version1 = Regular
+|version2 = GWD
+|name = Imp
+|level = 71
+|xp = 450
+|container = {{plink|Magic box}}
+|retaliation = Only when attacked
+|trap = ''See container''
+}}
+
+The catch rate is 0% at lvl 1 and 77% at lvl 99.{{CiteDiscord|author=Mod Ash|url=https://discord.com/channels/324132423636090880/431834766325841920/1411981063873495051|date=1 September 2025|quote=0% at level 1 (if that were allowed), 77% at level 99, interpolate linearly between those.|image=Ash imp catch.png|ctxquote=What is the catch rate of regular imps for hunting with magic boxes?|archiveurl=https://reldo.runescape.wiki/i/27962799#chat-messages-431834766325841920-1411981063873495051|archivedate=2026-03-07}}
+{{Skilling success chart|label=Imp catch chance|showbefore=no|label1=Imp|low1=0|high1=197|req1=71|color1=#5c4a2c|image1=Imp icon.png}}
+
+==Money making==
+{{Mmgsection|Killing imps}}
+
+==Drops==
+{{DropLogProject|jagex=yes}}
+
+{{Average drop value}}
+
+===100%===
+{{DropsTableHead}}
+{{DropsLine|name=Fiendish ashes|quantity=1|rarity=Always}}
+{{DropsTableBottom}}
+
+===Beads===
+{{DropsTableHead}}
+{{DropsLine|name=Black bead|quantity=1|rarity=5/128}}
+{{DropsLine|name=Red bead|quantity=1|rarity=5/128}}
+{{DropsLine|name=White bead|quantity=1|rarity=5/128}}
+{{DropsLine|name=Yellow bead|quantity=1|rarity=5/128}}
+{{DropsTableBottom}}
+
+===Equipment===
+{{DropsTableHead}}
+{{DropsLine|name=Bronze bolts|quantity=1|rarity=8/128}}
+{{DropsLine|name=Blue wizard hat|quantity=1|rarity=8/128}}
+{{DropsTableBottom}}
+
+===Food===
+{{DropsTableHead}}
+{{DropsLine|name=Egg|quantity=1|rarity=5/128}}
+{{DropsLine|name=Raw chicken|quantity=1|rarity=5/128}}
+{{DropsLine|name=Burnt bread|quantity=1|rarity=4/128|gemw=No}}
+{{DropsLine|name=Burnt meat|quantity=1|rarity=4/128|gemw=No}}
+{{DropsLine|name=Cabbage|quantity=1|rarity=2/128}}
+{{DropsLine|name=Bread dough|quantity=1|rarity=2/128}}
+{{DropsLine|name=Bread|quantity=1|rarity=1/128}}
+{{DropsLine|name=Cooked meat|quantity=1|rarity=1/128}}
+{{DropsTableBottom}}
+
+===Tools===
+{{DropsTableHead}}
+{{DropsLine|name=Hammer|quantity=1|rarity=8/128}}
+{{DropsLine|name=Tinderbox|quantity=1|rarity=5/128}}
+{{DropsLine|name=Shears|quantity=1|rarity=4/128}}
+{{DropsLine|name=Bucket|quantity=1|rarity=4/128}}
+{{DropsLine|name=Bucket of water|quantity=1|rarity=2/128}}
+{{DropsLine|name=Jug|quantity=1|rarity=2/128}}
+{{DropsLine|name=Jug of water|quantity=1|rarity=2/128}}
+{{DropsLine|name=Pot|quantity=1|rarity=2/128}}
+{{DropsLine|name=Pot of flour|quantity=1|rarity=2/128}}
+{{DropsTableBottom}}
+
+===Other===
+{{DropsTableHead}}
+{{DropsLine|name=Ball of wool|quantity=1|rarity=8/128}}
+{{DropsLine|name=Mind talisman|quantity=1|rarity=7/128}}
+{{DropsLine|name=Ashes|quantity=1|rarity=6/128}}
+{{DropsLine|name=Clay|quantity=1|rarity=4/128}}
+{{DropsLine|name=Cadava berries|quantity=1|rarity=4/128}}
+{{DropsLine|name=Grain|quantity=1|rarity=3/128}}
+{{DropsLine|name=Chef's hat|quantity=1|rarity=2/128}}
+{{DropsLine|name=Flyer|quantity=1|rarity=2/128|gemw=No}}
+{{DropsLine|name=Potion (Apothecary)|alt=Potion|quantity=1|rarity=1/128|gemw=No}}
+{{DropsTableBottom}}
+
+===Tertiary===
+{{DropsTableHead}}
+{{DropsLine|name=Ensouled imp head|namenotes={{(m)}}|quantity=1|rarity=1/25}}
+{{DropsLine|name=Looting bag|namenotes={{(m)}}|quantity=1|rarity=1/15|raritynotes=<ref group=d>Looting bags are only dropped by imps in the [[Wilderness]].</ref>|gemw=No|leagueRegion=Wilderness}}
+{{DropsLineEcumenical|f2p=yes}}
+{{DropsLine|name=Imp champion scroll|namenotes={{(m)}}|quantity=1|rarity=1/5000|gemw=No}}
+{{DropsTableBottom}}
+{{Reflist|group=d}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 25 June 2025
+|update = Summer Sweep Up: Combat
+|change = Imps now have a 10% [[elemental weakness]] to [[water spells]].
+}}
+{{Subject changes
+|date = 16 June 2021
+|update = A Kingdom Divided
+|poll = A Kingdom Divided
+|change = Imps now drops [[fiendish ashes]] in place of regular ashes.
+}}
+{{Subject changes
+|date = 17 March 2021
+|update = Shooting Stars
+|change = Several monsters, including Imps, were tagged as demonic, allowing demonbane weapons to work on them.
+}}
+{{Subject changes
+|date = 8 August 2019
+|update = Smithing and Silver Crafting Interfaces
+|change = The drop rate for [[ecumenical key]]s have been changed to be 1/60 regardless of keys owned.
+}}
+{{Subject changes
+|date = 21 November 2006
+|update = Concerning imps and other things...
+|change = The NPC was graphically updated.
+}}
+{{Subject changes footer}}
+===Gallery (historical)===
+{|style="text-align: center" cellpadding="15"
+|[[File:Imp (historical).png|center|300x150px]]
+|[[File:Imp.png|center|300x150px]]
+|-
+|[[File:Imp chathead (historical).png|center]]
+|[[File:Imp chathead.png|center]]
+|-
+|29 March 2004 –<br/>21 November 2006
+|21 November 2006 –<br/>present
+|}
+
+==Trivia==
+*The standard variant of imps had a festive override wearing a [[white partyhat]] during the [[2016 Christmas event/Gallery|2016]], [[2017 Christmas event/Gallery|2017]], [[2018 Christmas event/Gallery|2018]], [[2019 Christmas event/Gallery|2019]], [[2020 Christmas event/Gallery|2020]], [[2021 Christmas event/Gallery|2021]], [[2022 Christmas event/Gallery|2022]], [[2023 Christmas event/Gallery|2023]], [[2024 Christmas event/Gallery|2024]], and [[2025 Christmas event/Gallery|2025]] Christmas events. The hunter icon also had the override for the events from 2016-2019.
+*The [[Classic imp costume|classic imp costume]] released during the [[2025 Birthday event]] is based on the appearance of imps prior to their graphical rework in 2006.
+
+==References==
+{{Reflist}}
+
+{{Demons}}
+{{Hunter creatures}}
+{{Imp Catcher}}
+{{God Wars Dungeon}}
+[[Category:Zamorakians]]
+[[Category:Needs skilling success chart]]
+[[Category:Monsters that retreat when low hitpoints]]

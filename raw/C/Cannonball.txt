@@ -1,0 +1,224 @@
+'''Cannonballs''' are ammunition fired from [[Cannon (facility)|cannons]] on a [[boat]] during [[boat combat]]. On land, the [[dwarf multicannon]] can fire [[Steel cannonball|steel]] and [[granite cannonball]]s.
+
+Most cannonballs are created at a [[furnace]], using an [[ammo mould]] to make 4 at a time or a [[double ammo mould]] to make 8. With level 87 [[Sailing]], players can use the [[Ancient Furnace|forge]] in [[Grimstone Dungeon]] to halve the time it takes to cast a set of cannonballs.
+
+==Dwarf multicannon==
+Dwarf multicannons are often used to attack monsters in [[multicombat areas]] and complete [[Slayer task]]s more quickly. They can fire two types of cannonballs:
+
+{| class="wikitable align-center-4"
+!colspan=2 | Item
+!Level
+![[File:Ranged Strength icon.png]] Max Hit
+![[GE]] price
+!Notes
+|-
+|{{plinkt|Steel cannonball}}
+|{{SCP|Smithing|35}}
+|30
+|{{Coins|{{GEP|Steel cannonball}}}}
+|Requires completion of [[Dwarf Cannon]]
+|-
+|{{plinkt|Granite cannonball}}
+|{{SCP|Smithing|50}}
+|35
+|{{NA}}
+|Requires 75 [[Slayer]] to obtain [[granite dust]]
+|}
+
+==Ship combat==
+Additional metal cannonballs for ship-based combat were released alongside the [[Sailing]] skill. Firing a cannon awards both Sailing and [[Ranged]] experience, though when [[Crew Management|crewmates]] fire cannons only Sailing XP is granted. Smithing any type of cannonball requires completion of [[Dwarf Cannon]].
+
+===Regular===
+Regular cannonballs are the primary means of dealing damage to monsters at sea.
+
+Bronze cannonballs can be bought from [[Trader Stan's Trading Post|charter ship shops]]. Once players have hit 50 Sailing, they may dock at [[Port Roberts]], where they can find a [[Port Roberts Cannonball Stall|cannonball store]] run by [[Iron Bill]], who sells bronze, iron, and mithril. 
+
+Cannonballs may also be smithed (except for dragon), acquired as monster drops, or stolen from the [[cannonball stall]] in [[Port Roberts]].
+
+When actively manned by a player, cannonballs receive an additional Heavy Ranged Strength bonus, applied on top of the standard ranged strength of the cannonball.<ref>https://secure.runescape.com/m=news/remaining-getting-around-changes?oldschool=1</ref>
+
+{| class="wikitable align-center-4 align-center-5 align-center-6"
+! colspan="2" | Item
+!Level
+![[File:Ranged icon.png]] Accuracy
+![[File:Ranged Strength icon.png]] Strength
+!Heavy Ranged Bonus
+![[GE]] price
+|-
+|{{plinkt|Bronze cannonball}}
+|{{SCP|Smithing|5}}
+|12
+|43
+|15
+|{{Coins|{{GEP|Bronze cannonball}}}}
+|-
+|{{plinkt|Iron cannonball}}
+|{{SCP|Smithing|20}}
+|16
+|56
+|30
+|{{Coins|{{GEP|Iron cannonball}}}}
+|-
+|{{plinkt|Steel cannonball}}
+|{{SCP|Smithing|35}}
+|20
+|74
+|40
+|{{Coins|{{GEP|Steel cannonball}}}}
+|-
+|{{plinkt|Mithril cannonball}}
+|{{SCP|Smithing|55}}
+|30
+|105
+|50
+|{{Coins|{{GEP|Mithril cannonball}}}}
+|-
+|{{plinkt|Granite cannonball}}
+|{{SCP|Smithing|50}}
+|30
+|125
+|65
+|{{NA}}
+|-
+|{{plinkt|Adamant cannonball}}
+|{{SCP|Smithing|75}}
+|50
+|157
+|80
+|{{Coins|{{GEP|Adamant cannonball}}}}
+|-
+|{{plinkt|Rune cannonball}}
+|{{SCP|Smithing|90}}
+|64
+|201
+|90
+|{{Coins|{{GEP|Rune cannonball}}}}
+|-
+|{{plinkt|Dragon cannonball}}
+|{{NA}}{{Efn|Dragon cannonballs are exclusively obtained as drops and cannot be smithed.}}
+|80
+|270
+|100
+|{{Coins|{{GEP|Dragon cannonball}}}}
+|}
+{{Notelist}}
+
+===Upgraded cannonballs===
+Chainshot and incendiary cannonballs, which are made from regular cannonballs, can be made of any smithable cannonballs. Smithing level requirements for upgrading cannonballs are the same as for smithing regular cannonballs of same tier. 
+
+====Chainshot====
+Chainshot cannonballs deal damage and half the target's movement speed. They are made 2 at a time from 2 cannonballs and 1 [[Chain]]
+
+{| class=wikitable
+!colspan=2 | Item
+![[GE]] price
+|-
+|{{plinkt|Bronze chainshot cannonball}}
+|{{Coins|{{GEP|Bronze chainshot cannonball}}}}
+|-
+|{{plinkt|Iron chainshot cannonball}}
+|{{Coins|{{GEP|Iron chainshot cannonball}}}}
+|-
+|{{plinkt|Steel chainshot cannonball}}
+|{{Coins|{{GEP|Steel chainshot cannonball}}}}
+|-
+|{{plinkt|Mithril chainshot cannonball}}
+|{{Coins|{{GEP|Mithril chainshot cannonball}}}}
+|-
+|{{plinkt|Adamant chainshot cannonball}}
+|{{Coins|{{GEP|Adamant chainshot cannonball}}}}
+|-
+|{{plinkt|Rune chainshot cannonball}}
+|{{Coins|{{GEP|Rune chainshot cannonball}}}}
+|}
+
+====Incendiary====
+Incendiary cannonballs always{{fact|Needs to be tested if this applies to lower Sailing/Ranged levels and lower level balls/cannons}} inflict [[burn]] damage based on the following formula:
+
+<math>
+\text{Burn damage} = \Bigg\lfloor\frac{\text{Damage roll}}{5}\Bigg\rfloor
+</math>
+
+Here, the burn damage that is applied to the monster is calculated based on the damage roll, meaning it is calculated before applying the target's [[flat armour]] modifiers. This also has the effect that monsters with positive flat armour can be hit a 0 from an incendiary cannonball, but still be burnt by the attack, but only if that attack would have dealt 5 base damage before applying flat armour. After burn is applied, a total of 6 instances of burn damage are dealt to the burnt monster over the course of {{Ticks|30}}.
+
+Unlike other types of [[burn]] damage, incendiary cannonballs do not use burn stacks to apply their damage. Instead, whenever incendiary burn is applied to a monster, the burn counter for that monster is reset to 6, and if the newly applied burn would be greater than the monster's current burn damage, the old burn damage is overwritten by the new, higher burn damage. This means the burn damage applies as follows:
+
+<math>
+\;
+\begin{array}{l}
+\text{Base damage} < 5
+\;\rightarrow\;
+\text{Burn damage / counter unaffected}
+\\
+\text{Base damage} \ge 5
+\;\rightarrow\;
+\left\{
+\begin{array}{l}
+\text{Apply }\max\left(\text{current burn}, \left\lfloor\dfrac{\text{Base damage}}{5}\right\rfloor\right) \text{ burn damage}
+\\
+\text{Reset burn counter to }6
+\end{array}
+\right.
+\end{array}
+</math>
+
+This has the effect that high burn damage can be sustained by subsequent lower damage dealt using incendiary cannonballs. Because of this, it can be useful to deal the first instance(s) of damage as a player manning the cannon, after which crewmates can reset the burn counter using lower damage attacks. Because the burn damage is calculated based on the base damage instead of the actual damage, these cannonballs can be used effectively against monsters with high [[flat armour]] like [[Veiled kraken]], to circumvent their usual damage reduction.
+
+Incendiary cannonballs are made 2 at a time from 2 cannonballs and 10 [[Rubium splinters]]
+
+{| class=wikitable
+!colspan=2 | Item
+![[GE]] price
+|-
+|{{plinkt|Bronze incendiary cannonball}}
+|{{Coins|{{GEP|Bronze incendiary cannonball}}}}
+|-
+|{{plinkt|Iron incendiary cannonball}}
+|{{Coins|{{GEP|Iron incendiary cannonball}}}}
+|-
+|{{plinkt|Steel incendiary cannonball}}
+|{{Coins|{{GEP|Steel incendiary cannonball}}}}
+|-
+|{{plinkt|Mithril incendiary cannonball}}
+|{{Coins|{{GEP|Mithril incendiary cannonball}}}}
+|-
+|{{plinkt|Adamant incendiary cannonball}}
+|{{Coins|{{GEP|Adamant incendiary cannonball}}}}
+|-
+|{{plinkt|Rune incendiary cannonball}}
+|{{Coins|{{GEP|Rune incendiary cannonball}}}}
+|}
+
+== Making Cannonballs ==
+An [[Ammo mould]] can be used to smith [[cannonballs]] with [[Bar|metal bars]] at a [[furnace]] to make 4 cannonballs per bar, or alternatively a [[Double ammo mould]] can be used to make 8 cannonballs with two bars. Additionally, if the player has 87 Sailing, the [[Ancient Furnace|Ancient furnace]] can be used on [[Grimstone]] island (fairy ring code: {{Fairycode|DLP}}) to forge cannonballs at twice the rate of 5 ticks per action instead of 10. This can be further improved by recruiting [[Isles]] who allows the player to un-note select metal bars right next to the Ancient furnace.
+
+The following smithing rates are rough estimates and will vary depending on how attentive vs AFK the player is. For the non-ancient furnace it's assumed the player is using the [[Edgeville furnace]].
+{| class="wikitable"
+|+Cannon Ball smithing rates
+!Strategy
+!bars/h
+!balls/h
+|-
+|Furnace + Single mould
+|600
+|2400
+|-
+|Furnace + Double mould
+|1100
+|4400
+|-
+|Ancient furnace with Isles + Double mould
+|2100
+|8400
+|}
+For [[Ironman Mode]] players looking to acquire cannon balls for sailing, it's generally recommended to buy either Bronze, Iron, or Mithril cannonballs from [[Port Roberts Cannonball Stall]] instead of smithing them as manually making cannonballs is comparatively a much less efficient process than acquiring the gold to buy them directly.
+
+==Other==
+===Items===
+*{{plink|Cannon ball (Between a Rock...)|txt=Cannon ball}} from [[Between a Rock...]] which is [[Gold cannonball|fired]] from a [[Dwarf MultiCannon (Between a Rock...)|cannon]] in an attempt to breach [[Dondakan's mine]].
+*{{plink|Cannon ball (Cabin Fever)|txt=Cannon ball}} from [[Cabin Fever]] which is fired from a [[Cannon (Cabin Fever)|cannon]] on ''[[The Adventurous]]'' to sink an enemy ship.
+
+===Scenery===
+*[[Cannonballs (Dondakan's Rock)]]
+
+== References ==

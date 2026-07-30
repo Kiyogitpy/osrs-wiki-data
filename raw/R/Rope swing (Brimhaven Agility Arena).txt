@@ -1,0 +1,49 @@
+{{External|rs}}
+{{Infobox Scenery
+|name = Rope swing
+|image = [[File:Rope swing (Brimhaven Agility Arena).png]]
+|release = [[27 July]] [[2004]]
+|update = Agility, Potions and Parties!
+|members = Yes
+|quest = No
+|location = [[Brimhaven Agility Arena]]
+|options = Swing-on
+|examine = Use this to swing over to the next platform.
+|map = {{Map|2766,9569|2767,9567|2804,9584|2806,9585|mapID=10025|mtype=pin|ptype=object}}
+|id = 3566
+}}
+
+The '''rope swing''' is an [[Agility]] obstacle found within the [[Brimhaven Agility Arena]]. Failing the obstacle will cause the player to fall and take damage; they will need to go up a nearby climbing rope to get back onto the course. 
+
+The amount of damage dealt by the fall is based on the player's current health, according to the formula below.{{CiteTwitter|author=Mod Ash|url=https://twitter.com/JagexAsh/status/707860724291411969|date=10 March 2016|archiveurl=https://web.archive.org/web/20200430184728/https://twitter.com/JagexAsh/status/707860724291411969|archivedate=30 April 2020|quote=[(...) while on the subject whats the math behind the damage the obstacles deal? it seems to decrease w/ hp] ((HP * 5) / 100) + 2}}
+
+<math>\left\lfloor \frac{ \text{Hitpoints} \cdot 5}{100} \right\rfloor + 2</math>
+
+==Agility info==
+{{Agility info
+|name = Rope Swing
+|version1 = Standard
+|version2 = Karamja gloves
+|level = 1
+|xp1 = 20
+|xp2 = 22
+|course = [[Brimhaven Agility Arena]]
+|type = Obstacle
+}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 18 February 2016
+|update = Dragon Claws & 3rd Birthday
+|poll = Quality of Life - Top 10 Skilling Suggestions
+|change = The click-zone has been made larger on the ropeswing.
+}}
+{{Subject changes footer}}
+
+==References==
+{{Reflist}}
+
+{{Brimhaven Agility Arena}}
+{{Agility course obstacles}}
+[[Category:Needs skilling success chart]]

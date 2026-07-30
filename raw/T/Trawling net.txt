@@ -1,0 +1,60 @@
+A '''trawling net''' is a type of [[facility]] that can be installed on player-owned [[skiff]]s and [[sloop]]s. They can be used for [[deep sea trawling]] at shoals, providing [[Sailing]] and [[Fishing]] [[experience]] and fish that can be placed in the ship's [[cargo hold]]. Better trawling nets will allow players to catch higher quantities of fish per successful action, as well as being able to catch certain shoals that swim to deeper depths. All nets fish at the same speed of 3 ticks, although with [[tick manipulation]] this can be every 2 ticks.
+
+A maximum of 250 fish can be stored in a net, regardless of type, before it is full; the "Collect-from" option will allow players to place their catch in the inventory or cargo hold.  Additionally, having two trawling nets on a boat does not provide additional capacity, and emptying one will empty both.
+
+If the player disembarks or teleports away, any uncollected fish will be '''discarded''' upon doing so. When logging out via the logout button, a warning message will be shown to allow uncollected fish to be automatically be transferred to the cargo hold upon logging out, if the cargo hold is full, any excess will be '''discarded'''. However, any forceful logouts (X-logging, 6 hours log or disconnecting) will result in any uncollected fish to be '''discarded'''. If both the cargo hold and inventory are full, and there are still fish in the net that haven't been collected, the player can either drop fish and collect, or use them on one of the chum facilities. Alternatively, the player can sail to the [[bank boat]] to empty their cargo without disembarking.
+
+[[Ironman]] accounts receive a warning if they try to use a trawling net tier that they have not personally constructed at least once. This restriction is based on the highest tier of trawling net installed on the ship. For example, if a ship is fitted with both a hemp and a linen trawling net, an Ironman who has only ever built up to a linen trawling net will not be able to use the nets on that ship, because the presence of the hemp net requires them to have previously built a hemp trawling net.
+
+When an ironman acts as a [[crewmate]] operating the trawling net, the net's capacity for the crewmate player is independent of the capacity for the ship's owner, and the fish caught by the crewmate can not be emptied into the cargo hold. As such, ironmen can not receive help to acquire fish faster.
+
+==Net types==
+{|class="wikitable align-left-2" style="text-align:center;"
+|-
+! colspan="2" |Type
+!{{SCP|Sailing|Level}}
+!{{SCP|Construction|Level}}
+!Sea depth(s)
+!Max fish per catch
+!Materials
+!{{SCP|Construction|XP}}
+!Cost
+|-
+|{{ilinkt|Rope trawling net}}
+|56
+|45
+|Shallow
+|2
+|{{plink|Rope}} x7<br/>{{plink|Teak plank}} x4<br/>{{plink|Steel bar}} x4<br/>{{plink|Lead bar}} x2
+|458
+|{{Coins|{{GEP|Rope|7}} + {{GEP|Teak plank|4}} + {{GEP|Steel bar|4}} + {{GEP|Lead bar|2}}}}
+|-
+|{{ilinkt|Linen trawling net}}
+|65
+|61
+|Shallow,<br/>Moderate
+|3
+|{{plink|Linen yarn}} x6<br/>{{plink|Rope}} x1<br/>{{plink|Mahogany plank}} x4<br/>{{plink|Mithril bar}} x4<br/>{{plink|Lead bar}} x2
+|697
+|{{Coins|{{GEP|Linen yarn|6}} + {{GEP|Rope}} + {{GEP|Mahogany plank|4}} + {{GEP|Mithril bar|4}} + {{GEP|Lead bar|2}}}}
+|-
+|{{ilinkt|Hemp trawling net}}
+|76
+|70
+|Shallow,<br/>Moderate, Deep
+|4
+|{{plink|Hemp yarn}} x6<br/>{{plink|Rope}} x1<br/>{{plink|Camphor plank}} x4<br/>{{plink|Adamantite bar}} x4<br/>{{plink|Cupronickel bar}} x2<br/>{{plink|Ray barbs}} x4
+|1,003
+|{{Coins|{{GEP|Hemp yarn|6}} + {{GEP|Rope}} + {{GEP|Camphor plank|4}} + {{GEP|Adamantite bar|4}} + {{GEP|Cupronickel bar|2}} + {{GEP|Ray barbs|4}}}}
+|-
+|{{ilinkt|Cotton trawling net}}
+|84
+|73
+|Shallow,<br/>Moderate, Deep
+|5
+|{{plink|Cotton yarn}} x6<br/>{{plink|Rope}} x1<br/>{{plink|Ironwood plank}} x4<br/>{{plink|Runite bar}} x4<br/>{{plink|Cupronickel bar}} x2<br/>{{plink|Ray barbs}} x8
+|1,289
+|{{Coins|{{GEP|Cotton yarn|6}} + {{GEP|Rope}} + {{GEP|Ironwood plank|4}} + {{GEP|Runite bar|4}} + {{GEP|Cupronickel bar|2}} + {{GEP|Ray barbs|8}}}}
+|}
+
+{{Shipbuilding}}

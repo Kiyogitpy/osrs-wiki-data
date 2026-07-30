@@ -1,0 +1,69 @@
+{{External|rs}}
+{{Infobox Item
+|name = Ruined chompy
+|image = [[File:Ruined chompy.png]]
+|release = [[18 May]] [[2004]]
+|update = Big Chompy Bird Hunting
+|members = Yes
+|quest = No
+|tradeable = Yes
+|equipable = No
+|stackable = No
+|noteable = Yes
+|options = Drop
+|examine = It's really burnt.
+|value = 1
+|weight = 10.000
+|id = 2880
+}}
+[[File:Ruined chompy detail.png|left|150px]]
+'''Ruined chompy''' is the result of accidentally [[burnt food|burning]] a [[raw chompy]] while attempting to make a [[cooked chompy]]. The [[burn rate]] while cooking these will decrease as players reach higher [[Cooking]] levels, stopping entirely at level 99.
+
+Cooking chompy on a [[fire]] alone is not possible - it needs to either be used on one of the [[ogre spit-roast|ogre spits]], or used with an [[iron spit]] and then cooked on a fire.
+
+The ruined chompy has no use whatsoever. Like most other burnt food, it is tradeable to other players but not on the [[Grand Exchange]].
+
+==Creation==
+<tabber>
+Fire=
+{{Recipe
+|skill1 = Cooking
+|skill1lvl = 30
+|skill1boostable = Yes
+|skill1exp = 0
+|skill2 = Firemaking
+|skill2lvl = 20
+|skill2boostable = Yes
+|skill2exp = 0
+|members = Yes
+|ticks = 3
+|facilities = Cooking range
+|mat1 = Skewered chompy
+|output1 = Ruined chompy
+|output2 = Iron spit
+}}
+|-|
+Ogre spit-roast=
+{{Recipe
+|skill1 = Cooking
+|skill1lvl = 30
+|skill1boostable = Yes
+|skill1exp = 0
+|members = Yes
+|ticks = 5
+|facilities = Ogre spit-roast
+|mat1 = Raw chompy
+|output1 = Ruined chompy
+}}
+</tabber>
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 26 February 2015
+|update = The Grand Exchange
+|change = The item was made untradeable on the [[Trading Post]]/[[Grand Exchange]].
+}}
+{{Subject changes footer}}
+
+{{Burnt food}}

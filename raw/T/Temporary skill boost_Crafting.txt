@@ -1,0 +1,29 @@
+{{#ifeq:{{PAGENAME}}|Temporary skill boost|===Crafting===|}}
+{| class="wikitable align-center-1"
+! colspan="2" |Boost
+!Level<br/>increase
+!Visibility
+!Other info
+|-
+|{{plinkt|Crafting cape}}
+|1
+|Visible
+|The Crafting cape provides unlimited teleports to the [[Crafting Guild]]. 
+|-
+|{{plinkt|Poison chalice}}
+|0-1
+|Visible
+|Has a variety of beneficial and harmful effects. See [[poison chalice]] for details.
+|-
+|{{plinkt|Mushroom pie}}
+|4
+|Visible
+|{{SCP|Hitpoints|link=yes}} 8 per bite.
+|-
+|{{plinkt|Spicy stew}}<br/>([[orange spice]])
+|±0-5
+|Visible
+|{{SCP|Hitpoints|link=yes}} 11<br/>Depending on type of stew, any skill except [[Hitpoints]] can be boosted or reduced by 0 to 5 levels randomly.
+|}{{#ifeq:{{PAGENAME}}|Crafting||[[Category:Crafting]]
+[[Category:Temporary skill boost]]
+}}<!-- categorisation is done by [[Template:Infobox Skill]] -->

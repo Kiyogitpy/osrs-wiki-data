@@ -1,0 +1,246 @@
+{{Infobox Item
+|name = Lye paste
+|image = [[File:Lye paste.png]]
+|release = [[25 September]] [[2024]]
+|update = Varlamore: The Rising Darkness is OUT NOW
+|members = Yes
+|quest = No
+|tradeable = No
+|equipable = No
+|stackable = Yes
+|noteable = No
+|options = Drop
+|examine = A sticky, red, acrid-smelling substance.
+|value = 30
+|alchable = No
+|weight = 0.510
+|id = 30009
+}}
+[[File:Lye paste detail.png|150px|left]]
+'''Lye paste''' is a reagent used to make Varlamorian potions in [[Mastering Mixology]]. It can be obtained by using mid-level herbs or unfinished potions made with said herbs on the [[refiner]].
+
+The [[mixology lab notes]] (found at [[lab books]]helf near the bank) can be referenced for combinations used for each potion.
+
+==Creation==
+===Herbs===
+<tabber>
+Ranarr weed=
+{{Recipe
+|skill1 = Herblore
+|skill1lvl = 1
+|skill1boostable = 
+|skill1exp = 6
+|members = Yes
+|ticks = 1
+|facilities = Refiner
+|mat1 = Ranarr weed
+|mat1quantity = 1
+|output1 = Lye paste
+|output1quantity = 26
+}}
+|-|
+Toadflax=
+{{Recipe
+|skill1 = Herblore
+|skill1lvl = 1
+|skill1boostable = 
+|skill1exp = 6
+|members = Yes
+|ticks = 1
+|facilities = Refiner
+|mat1 = Toadflax
+|mat1quantity = 1
+|output1 = Lye paste
+|output1quantity = 32
+}}
+|-|
+Avantoe=
+{{Recipe
+|skill1 = Herblore
+|skill1lvl = 1
+|skill1boostable = 
+|skill1exp = 6
+|members = Yes
+|ticks = 1
+|facilities = Refiner
+|mat1 = Avantoe
+|mat1quantity = 1
+|output1 = Lye paste
+|output1quantity = 30
+}}
+|-|
+Kwuarm=
+{{Recipe
+|skill1 = Herblore
+|skill1lvl = 1
+|skill1boostable = 
+|skill1exp = 6
+|members = Yes
+|ticks = 1
+|facilities = Refiner
+|mat1 = Kwuarm
+|mat1quantity = 1
+|output1 = Lye paste
+|output1quantity = 33
+}}
+|-|
+Snapdragon=
+{{Recipe
+|skill1 = Herblore
+|skill1lvl = 1
+|skill1boostable = 
+|skill1exp = 6
+|members = Yes
+|ticks = 1
+|facilities = Refiner
+|mat1 = Snapdragon
+|mat1quantity = 1
+|output1 = Lye paste
+|output1quantity = 40
+}}
+</tabber>
+===Unfinished Potions===
+<tabber>
+Ranarr weed=
+{{Recipe
+|skill1 = Herblore
+|skill1lvl = 1
+|skill1boostable = 
+|skill1exp = 6
+|members = Yes
+|ticks = 1
+|facilities = Refiner
+|mat1 = Ranarr potion (unf)
+|mat1quantity = 1
+|output1 = Lye paste
+|output1quantity = 26
+}}
+|-|
+Toadflax=
+{{Recipe
+|skill1 = Herblore
+|skill1lvl = 1
+|skill1boostable = 
+|skill1exp = 6
+|members = Yes
+|ticks = 1
+|facilities = Refiner
+|mat1 = Toadflax potion (unf)
+|mat1quantity = 1
+|output1 = Lye paste
+|output1quantity = 32
+}}
+|-|
+Avantoe=
+{{Recipe
+|skill1 = Herblore
+|skill1lvl = 1
+|skill1boostable = 
+|skill1exp = 6
+|members = Yes
+|ticks = 1
+|facilities = Refiner
+|mat1 = Avantoe potion (unf)
+|mat1quantity = 1
+|output1 = Lye paste
+|output1quantity = 30
+}}
+|-|
+Kwuarm=
+{{Recipe
+|skill1 = Herblore
+|skill1lvl = 1
+|skill1boostable = 
+|skill1exp = 6
+|members = Yes
+|ticks = 1
+|facilities = Refiner
+|mat1 = Kwuarm potion (unf)
+|mat1quantity = 1
+|output1 = Lye paste
+|output1quantity = 33
+}}
+|-|
+Snapdragon=
+{{Recipe
+|skill1 = Herblore
+|skill1lvl = 1
+|skill1boostable = 
+|skill1exp = 6
+|members = Yes
+|ticks = 1
+|facilities = Refiner
+|mat1 = Snapdragon potion (unf)
+|mat1quantity = 1
+|output1 = Lye paste
+|output1quantity = 40
+}}
+</tabber>
+
+==Creation cost==
+{| class="wikitable sortable align-center-1 align-center-4 align-right-5 align-right-6 align-right-7"
+! rowspan="2" colspan="2" |Herb
+! colspan="2" |Paste
+! colspan="2" |Cost/paste
+! colspan="4" |Opportunity cost{{efn|Calculates the amount of experience typically gained when using the herb in the normal potion granting the highest experience.}}
+|-
+!Type
+!Qty
+!Herb
+!(unf)
+! colspan="2"| Potion
+! XP
+! XP / Paste
+|-
+| {{plinkt|Ranarr weed}}
+| {{plink|Lye paste|txt=Lye}}
+|26
+| {{Coins|{{GEP|Ranarr weed}}/26}}
+| {{Coins|{{GEP|Ranarr potion (unf)}}/26}}
+| {{plinkt|Prayer potion(3)}}
+| 87.5
+| {{#expr:87.5 / 26 round 1}}
+|-
+| {{plinkt|Toadflax}}
+| {{plink|Lye paste|txt=Lye}}
+|32
+| {{Coins|{{GEP|Toadflax}}/32}}
+| {{Coins|{{GEP|Toadflax potion (unf)}}/32}}
+| {{plinkt|Saradomin brew(3)}}
+| 180
+| {{#expr:180 / 32 round 1}}
+|-
+| {{plinkt|Avantoe}}
+| {{plink|Lye paste|txt=Lye}}
+|30
+| {{Coins|{{GEP|Avantoe}}/30}}
+| {{Coins|{{GEP|Avantoe potion (unf)}}/30}}
+| {{plinkt|Stamina potion(3)}}
+| 117.5 + 76.5
+| {{#expr:(117.5 + 76.5) / 30 round 1}}{{efn|Based on creating regular [[Stamina potions]]; calculations differ when creating [[Hunter potion|Hunter]] ({{#expr:120 / 30 round 1}}), [[Super energy potion|Super energy]] ({{#expr:117.5/ 30 round 1}}), [[Extreme energy potion|Extreme energy]] ({{#expr:(117.5 + 63) / 30 round 1}}), or [[Extended stamina potion|Extended stamina]] ({{#expr:(117.5 + 76.5 + 82.5) / 30 round 1}}).}}
+|-
+| {{plinkt|Kwuarm}}
+| {{plink|Lye paste|txt=Lye}}
+|33
+| {{Coins|{{GEP|Kwuarm}}/33}}
+| {{Coins|{{GEP|Kwuarm potion (unf)}}/33}}
+| {{plinkt|Super strength(3)}}
+| 125
+| {{#expr:125 / 33 round 1}}
+|-
+| {{plinkt|Snapdragon}}
+| {{plink|Lye paste|txt=Lye}}
+|40
+| {{Coins|{{GEP|Snapdragon}}/40}}
+| {{Coins|{{GEP|Snapdragon potion (unf)}}/40}}
+| {{plinkt|Super restore(3)}}
+| 142
+| {{#expr:142.5 / 40 round 1}}
+|}
+
+{{notelist}}
+
+==Products==
+{{Uses material list|Lye paste}}
+
+{{Mastering Mixology}}

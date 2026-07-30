@@ -1,0 +1,76 @@
+{{External|rs}}
+{{Infobox Item
+|name = Tuna and corn
+|image = [[File:Tuna and corn.png]]
+|release = [[30 January]] [[2006]]
+|update = Runesquares, Harpie Bugs and new potato recipes!
+|members = Yes
+|quest = No
+|tradeable = Yes
+|equipable = No
+|stackable = No
+|noteable = Yes
+|edible = Yes
+|options = Eat, Drop
+|examine = A bowl of cooked tuna and sweetcorn.
+|value = 113
+|weight = 0.500
+|exchange = Yes
+|id = 7068
+}}
+[[File:Tuna and corn detail.png|left|130px]]
+'''Tuna and corn''' is [[food]] and a cooking ingredient that can only be created by [[member]]s with a [[Cooking]] level of 67. It can be created by using a [[Sweetcorn (bowl)|bowl of sweetcorn]] on cooked [[tuna]] with a [[Fletching knife]] equipped, or while a [[knife]] is in your inventory, or by adding [[cooked sweetcorn]] to a bowl of [[chopped tuna]], or by using a bowl of sweetcorn on chopped tuna.
+
+It heals 13 [[hitpoints]]. Making all ingredients for tuna and corn from scratch provides you with 204 Cooking experience.
+
+It is mostly used as one of the final ingredients for a [[tuna potato]], which heals 22 [[hitpoints]]. To make a [[tuna potato]], use a tuna and corn with a [[potato with butter]] at level 68 [[Cooking]].
+==Creation==
+<tabber>
+Sweetcorn bowl and tuna =
+{{Recipe
+|skill1 = Cooking
+|skill1lvl = 67
+|skill1boostable =yes 
+|skill1exp = 0
+|members = Yes
+|ticks = 2
+|tools = Knife
+|mat1 = Sweetcorn (bowl)
+|mat2 = Tuna
+|output1 = Tuna and corn
+}}
+|-|
+Sweetcorn bowl and chopped tuna=
+{{Recipe
+|skill1 = Cooking
+|skill1lvl = 67
+|skill1boostable = Yes 
+|skill1exp = 0
+|members = Yes
+|ticks = 2
+|mat1 = Sweetcorn (bowl)
+|mat2 = Chopped tuna
+|output1 = Tuna and corn
+|output2 = Bowl
+}}
+|-|
+Cooked sweetcorn=
+{{Recipe
+|skill1 = Cooking
+|skill1lvl = 67
+|skill1boostable = Yes 
+|skill1exp = 0
+|members = Yes
+|ticks = 2
+|mat1 = Cooked sweetcorn
+|mat2 = Chopped tuna
+|output1 = Tuna and corn
+}}
+</tabber>
+
+==Products==
+{{Uses material list|Tuna and corn}}
+
+{{Potatoes}}
+{{Bowls}}
+[[Category:Food]]

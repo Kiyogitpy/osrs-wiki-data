@@ -1,0 +1,68 @@
+{{otheruses|mixes made from butterflies and moths|the barbarian mix|Hunting mix}}
+'''Hunter's mixes''' are consumable items created by using a [[Butterfly (Hunter)|jarred butterfly or moth]] with [[Hunter meat|raw hunter meat]], whilst having a [[pestle and mortar]] in your inventory. Cooked Hunter meats cannot be used. Upon creating the mix, the player will receive the following chatbox message: {{Mes|You mix the meat into the butterfly jar... Don't think too hard about it.}}
+
+Each mix has two doses upon creation. Unlike [[barbarian mixes]], Hunter mixes do not have an added healing effect, but in multicombat areas they apply the effect of the mix to the drinker and up to three players adjacent to them (who have [[Accept Aid]] toggled on). Hunter mixes share a 3 tick (1.8 second) consumption cooldown with potions, and do not incur an [[Food/Fast foods|eating]] or attack delay. 
+
+{{#switch:{{Min|{{GEP|Raw wild kebbit }}|{{GEP|Raw larupia }}|{{GEP|Raw barb-tailed kebbit }}|{{GEP|Raw graahk}}|{{GEP|Raw kyatt}}|{{GEP|Raw pyre fox}}|{{GEP|Raw sunlight antelope}}|{{GEP|Raw dashing kebbit}}|{{GEP|Raw moonlight antelope}}}}<!--
+-->|{{#expr:{{GEP|Raw wild kebbit}}}}= {{#vardefine:input|Raw wild kebbit }} <!--
+-->|{{#expr:{{GEP|Raw larupia}}}}= {{#vardefine:input|Raw larupia}} <!--
+-->|{{#expr:{{GEP|Raw barb-tailed kebbit}}}}= {{#vardefine:input|Raw barb-tailed kebbit}} <!--
+-->|{{#expr:{{GEP|Raw graahk}}}}= {{#vardefine:input|Raw graahk}} <!--
+-->|{{#expr:{{GEP|Raw kyatt}}}}= {{#vardefine:input|Raw kyatt}} <!--
+-->|{{#expr:{{GEP|Raw pyre fox}}}}= {{#vardefine:input|Raw pyre fox}} <!--
+-->|{{#expr:{{GEP|Raw sunlight antelope}}}}= {{#vardefine:input|Raw sunlight antelope}} <!--
+-->|{{#expr:{{GEP|Raw dashing kebbit}}}}= {{#vardefine:input|Raw dashing kebbit}} <!--
+-->|{{#expr:{{GEP|Raw moonlight antelope}}}}= {{#vardefine:input|Raw moonlight antelope}} <!--
+-->}}<!--
+-->At {{Coins|{{GEP|{{#var:input}}}}}} per mix, using [[{{#var:input}}]] as meat is the most economical for creating mixes.
+
+{|class="wikitable sortable align-center-1 align-center-3"
+! colspan="2" | Item
+! Effect
+! Hunter level required to catch
+|-
+|[[File:Ruby harvest mix.png|link=]]
+|[[Ruby harvest mix]]
+|Boosts Attack level by 4 + 15% of Attack level, rounded down. 
+|15
+|-
+|[[File:Sapphire glacialis mix.png|link=]]
+|[[Sapphire glacialis mix]]
+|Boosts Defence level by 4 + 15% of Defence level, rounded down.
+|25
+|-
+|[[File:Snowy knight mix.png|link=]]
+|[[Snowy knight mix]]
+|Heals 8 Hitpoints per "dose"
+|35
+|-
+|[[File:Black warlock mix.png|link=]]
+|[[Black warlock mix]]
+|Boosts Strength level by 4 + 15% of Strength level, rounded down.
+|45
+|-
+|[[File:Sunlight moth mix.png|link=]]
+|[[Sunlight moth mix]]
+|Restores 6 + 20% of reduced stats,
+as well as 8 Hitpoints, not including Prayer.
+|65
+|-
+|[[File:Moonlight moth mix.png|link=]]
+|[[Moonlight moth mix]]
+|Restores 22 Prayer Points.
+|75
+|}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 3 April 2024
+|update = Varlamore Tweaks & Drop Rates
+|change = [[Group Ironmen]] can now correctly share hunter mixes and butterflies with their group.
+}}
+{{Subject changes footer}}
+[[Category:Recipes that require a tool]]
+[[Category:Tradeable items]]
+[[Category:Items]]
+[[Category:Grand Exchange items]]
+[[Category:Members' items]]

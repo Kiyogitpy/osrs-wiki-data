@@ -1,0 +1,95 @@
+{{Infobox Scenery
+|version1 = Variant 1
+|version2 = Variant 2
+|name = Lovakite rocks
+|image1 = [[File:Lovakite rocks.png|220px]]
+|image2 = [[File:Lovakite rocks (2).png|220px]]
+|release = [[7 January]] [[2016]]
+|update = Zeah: Great Kourend
+|members = Yes
+|quest = No
+|location = [[Lovakite Mine]]
+|options = Mine
+|examine = A rocky outcrop.
+|map = No
+|id1 = 28597
+|id2 = 28596
+}}
+'''Lovakite rocks''' are a rock containing [[lovakite ore]]. A player with a [[Mining]] level of 65 or higher can mine lovakite ore from the rocks. Each rock grants 60 Mining [[experience]] for each ore mined. After being mined, a lovakite rock takes approximately 35 seconds to respawn.
+
+==Locations==
+{{ObjectTableHead}}
+{{ObjectLocLine
+|name = Lovakite rocks
+|location = [[Lovakite mine]]
+|members = Yes
+|x:1434,y:3856|x:1423,y:3855|x:1435,y:3855|x:1437,y:3853|x:1423,y:3852|x:1438,y:3852|x:1421,y:3851|x:1425,y:3851|x:1442,y:3850|x:1448,y:3850|x:1437,y:3849|x:1438,y:3849|x:1441,y:3849|x:1440,y:3846|x:1426,y:3845|x:1439,y:3845|x:1450,y:3844|x:1426,y:3843|x:1433,y:3843|x:1430,y:3842|x:1445,y:3842|x:1434,y:3840|x:1443,y:3840|x:1446,y:3840|x:1451,y:3838|x:1423,y:3834|x:1423,y:3832|x:1421,y:3831|x:1443,y:3831|x:1432,y:3829|x:1421,y:3825|x:1427,y:3820|x:1426,y:3819|x:1437,y:3817|x:1424,y:3815|x:1439,y:3815|x:1425,y:3814|x:1430,y:3811|x:1436,y:3811|x:1427,y:3810|x:1438,y:3810|x:1429,y:3809
+|x:1431,y:3859|x:1424,y:3856|x:1435,y:3856|x:1424,y:3855|x:1421,y:3852|x:1425,y:3852|x:1437,y:3850|x:1448,y:3849|x:1450,y:3845|x:1426,y:3844|x:1451,y:3844|x:1432,y:3843|x:1433,y:3842|x:1435,y:3842|x:1425,y:3841|x:1446,y:3841|x:1423,y:3840|x:1429,y:3840|x:1442,y:3840|x:1445,y:3840|x:1452,y:3840|x:1449,y:3838|x:1452,y:3837|x:1450,y:3836|x:1422,y:3833|x:1431,y:3830|x:1443,y:3828|x:1431,y:3826|x:1422,y:3824|x:1421,y:3823|x:1426,y:3821|x:1427,y:3819|x:1439,y:3817|x:1425,y:3816|x:1438,y:3816|x:1436,y:3810|x:1430,y:3809|x:1426,y:3808|x:1429,y:3807
+|mtype = pin
+|mapID = -1
+|leagueRegion = kourend
+}}
+{{ObjectTableBottom}}
+
+==Mining info==
+{{Mining info
+|name = Lovakite rocks
+|level = 65
+|xp = 60
+|tool = [[Pickaxe]]
+|time = 35 seconds
+}}
+
+Rocks deplete and produce one [[lovakite ore]] on every successful mining attempt, though more can be gained using [[#Equipment|special equipment]].
+
+{{DropsTableHead}}
+{{DropsLineSkill|name=Lovakite ore|quantity=1|rarity=Always|skill=Mining|gemw=no}}
+{{DropsTableBottom}}
+
+===Pre-roll===
+{{MiningPreGemDropTable}}
+
+===Tertiary===
+The following items can drop together with the main resource. The rates shown are for a successful mining attempt.
+
+{{DropsTableHead}}
+{{SkillingTertiaryDropLines|skill=mining|baserate=245562|minlevel=65|maxlevel=99|varlamore=no}}
+{{DropsTableBottom}}
+
+==Equipment==
+*{{plink|Varrock armour 2}}, 3, and and 4 give a 10% chance to receive an extra ore.
+*{{plink|Celestial ring}}s and [[Celestial signet|signets]] provide an invisible +4 boost to Mining level, regardless of charges. When charged with [[stardust]], they also give a 10% chance to receive an extra ore.
+*{{plink|Prospector kit|pic=Prospector helmet}} boosts Mining experience by 2.5%.
+*{{plink|Amulet of glory|pic=Amulet of glory(4)}} increases the chance of obtaining gems when charged.
+*{{plink|Mining cape}}s give a 5% chance to receive an extra ore.
+*Varrock armour, celestial rings, and Mining capes roll independently; multiple bonus resources can be given.
+*[[Mining gloves]] and all their variants have no effect.
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 10 January 2024
+|update = Children of the Sun
+|poll = Varlamore Activities & Kourend Changes
+|change = As [[Kourend Favour]] has been removed, the amount of Mining experience given from mining lovakite ore has been increased from 10 to 60.
+}}
+{{Subject changes
+|date = 15 March 2023
+|update = The Last of Poll 78
+|poll= New Skill: Community Consultation and Poll 78
+|change = * The object has been renamed from "Rocks" to "Lovakite rocks".
+* The "Prospect" option was removed.
+}}
+{{Subject changes
+|date = 7 December 2022
+|update = Quest Speedrunning: Batch 3 & More
+|poll = Old School Content Poll 77: Quality of Life
+|change = The random tick delay after mining lovakite has been removed.
+}}
+{{Subject changes footer}}
+
+==References==
+{{Reflist}}
+
+{{Mining}}
+[[Category:Needs skilling success chart]]

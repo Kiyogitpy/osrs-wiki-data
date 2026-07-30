@@ -1,0 +1,119 @@
+{{External|rs}}
+{{otheruses|one of three types of [[Chinchompa (weapon)|chinchompa]], an exploding ranged weapon|other uses|Chinchompa (disambiguation)}}
+{{Infobox Item
+|name = Chinchompa
+|image = [[File:Chinchompa.png]]
+|release = [[21 November]] [[2006]]
+|update = HUNTER SKILL!
+|members = Yes
+|quest = No
+|tradeable = Yes
+|equipable = Yes
+|stackable = Yes
+|noteable = No
+|options = Wield, Drop
+|examine = Handle with care.
+|value = 140
+|weight = 0.000
+|exchange = Yes
+|id = 10033
+}}
+[[File:Chinchompa detail.png|left|120px]]
+'''Chinchompas''' are one-handed, multi-target, stackable [[Ranged weapons]] requiring level 45 [[Ranged]] to wield. Chinchompas can be obtained by [[box trapping]] [[Chinchompa (Hunter)|grey chinchompas]] in the [[Piscatoris Hunter area]], the [[Kourend Woodland]], or on the [[Isle of Souls]]. This requires 53 [[Hunter]] and completion of the [[Eagles' Peak]] quest, and will give the player 198.4 Hunter experience per catch. They have a catch rate of about 146/255 at 53 Hunter and a guaranteed chance to catch at 95 Hunter.{{CiteTwitter|author=Mod Ash|url=https://twitter.com/JagexAsh/status/894570010236133376|date=7 August 2017|archiveurl=https://reldo.runescape.wiki/i/96636|archivedate=26 May 2020|quote=At level 1, greys are 6/255. At 99, they're 268/255. Half-way between those they're about 137/255 because that's half-way between 6 and 268.}} To use chinchompas in [[combat]], they must be wielded in the [[weapons]] [[slot]]. Chinchompas are thrown like [[dart]]s or [[throwing knife|throwing knives]]; however, they explode on impact. In [[PvM]], they can hit up to 11 targets in a 3x3 area. In [[PvP]], the cap is 9 targets. They cannot be picked up again from the ground after being thrown, and [[Ava's device]] does not return them. 
+
+When throwing a chinchompa at a group, the accuracy roll is based on the targeted NPC. If you miss on this target, you will miss on all targets. If you hit on this target, you will hit on all targets. The damage rolls are done independently per target. The max hit for the targeted NPC is calculated normally, however the max hit used for the damage roll on the additional targets is the max hit for the initial target with the boosts from Salve and Avarice removed.{{CiteDiscord|author=Mod Ash|url=https://discord.com/channels/324132423636090880/431834766325841920/1369643295508140072|date=07 May 2025|quote=The accuracy roll is performed for the NPC you targeted. If you splash off it, you'll splash off the whole group. If you succeed in the accuracy roll, you've succeeded for the whole group. Hence the tactic for attacking a bodyguard who's standing next to a boss, so that the accuracy roll will be easier than if you attacked the boss directly.
+A max hit is calculated for the NPC you targeted, taking into account Salves and Avarice. You roll damage for the targeted NPC up to that max hit.
+A (potentially) different max hit is calculated for all the other NPCs in the group, disregarding boosts from Salves and Avarice. You do an individual damage roll for each other NPC in the group, up to this max value.
+
+I believe the Salve exception was written into the design because of concern that it'd be OP if it could buff the max hit against the whole group.|image=Ash_Chinchompa_Accuracy_Damage_Roll.png|archiveurl=https://reldo.runescape.wiki/i/27962708#chat-messages-431834766325841920-1369643295508140072|archivedate=2026-03-07}} The accuracy roll made on the initial target uses the 'heavy' ranged defence for determining the opponent's defence roll.<ref>{{PlainCiteTwitter|author=Mod Ash|url=https://twitter.com/JagexAsh/status/1817838437292032420|date=29 July 2024|archiveurl=https://archive.is/dS7ny|archivedate=30 July 2024|quote=I believe those are 'heavy'.}}</ref>
+
+Fuses are used to describe the attack speed for throwing chinchompas. It is just another name for the conventional styles of ranged training.
+*Short fuse (accurate): 4 ticks
+*Medium fuse (rapid): 3 ticks
+*Long fuse (longrange): 4 ticks
+
+==Combat stats==
+{{Infobox Bonuses
+|astab = 0
+|aslash = 0
+|acrush = 0
+|amagic = 0
+|arange = +45
+|dstab = 0
+|dslash = 0
+|dcrush = 0
+|dmagic = 0
+|drange = 0
+|str = 0
+|rstr = 0
+|mdmg = 0
+|prayer = 0
+|slot = weapon
+|speed = 4
+|attackrange = 9
+|combatstyle = Chinchompas
+|image = [[File:Chinchompa equipped male.png]]
+|altimage = [[File:Chinchompa equipped female.png]]
+}}
+
+{{CombatStyles|Chinchompas|speed=4|attackrange=9}}
+
+==Chinchompa guide==
+[[File:Grey Chins.gif|thumb|A player fighting with grey chinchompas.]]
+Using grey chinchompas is a practical way of training [[Ranged]] and [[Hitpoints]] since combat experience per hour is determined by how much DPS (damage per second) the player can deal. This causes high demand for chinchompas, and thus they are generally expensive, but cheaper than their stronger counterparts, the [[Red chinchompa|red]] and [[black chinchompa]]s.
+
+It is best used against multiple aggressive targets occupying a 3x3 (or smaller) space and piled together, such as the [[Skeleton (Ape Atoll)|Skeletons]] of [[Ape Atoll]] or the [[Maniacal monkey]]s in [[Kruk's Dungeon]], as these monsters are highly aggressive and easily stack on top of each other, meaning that you will deal plenty of damage against them.
+
+Chinchompas' accuracy is based on the distance from the target.{{CiteTwitter|author=Mod Ash|url=https://twitter.com/JagexAsh/status/993196171677126661|date=6 May 2018|archiveurl=https://reldo.runescape.wiki/i/100487|archivedate=26 May 2020|quote=Nearly. Medium fuses 0-3 tiles and 7+ tiles are 75%, not 50%. It's applied to the accuracy/defence roll when the attack is cast, like armour bonuses are.}} For larger monsters, it's the target's tile closest to the player.{{CiteTwitter|author=Mod Ash|url=https://twitter.com/JagexAsh/status/1433094187797340166|date=1 September 2021|archiveurl=https://reldo.runescape.wiki/i/103313|archivedate=9 April 2022|quote=The tile closest to you.}}
+{| class="wikitable"
+!Style
+!0-3 Squares
+!4-6 Squares
+!7+ Squares
+|-
+|Short fuse
+|100%
+|75%
+|50%
+|-
+|Medium fuse
+|75%
+|100%
+|75%
+|-
+|Long fuse
+|50%
+|75%
+|100%
+|}
+
+==Item sources==
+{{Drop sources|Chinchompa}}
+
+==Comparison between other ranged weapons==
+{{Ranged weapons comparison}}
+
+==Used in recommended equipment==
+{{Used in recommended equipment|Chinchompa}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 30 April 2025
+|update = Poll 84: Batch II
+|poll = Poll 84 - PvM Improvements, Agility Shortcuts & more!
+|change = 
+* The "Destroy" option was changed to "Drop".
+* Chinchompas are no longer destroyed upon death.
+}}
+{{Subject changes footer}}
+
+==Trivia==
+*The name ''chinchompa'' is inspired by {{wp|chinchilla}}s. The explosive property is from the {{wp|Lemming}} which was believed to explode from anger.
+
+==References==
+{{Reflist}}
+
+{{Chinchompas}}
+{{Ranged weapons}}
+[[Category:Chinchompas]]

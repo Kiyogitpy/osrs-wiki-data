@@ -1,0 +1,75 @@
+{{otheruses|nightshade obtained via the [[Farming]] skill|nightshade found in the [[Skavid caves]]|cave nightshade}}
+{{Infobox Item
+|name = Nightshade
+|image = [[File:Nightshade 1.png]] [[File:Nightshade 2.png]] [[File:Nightshade 3.png]]
+|release = [[15 February]] [[2023]]
+|update = More Poll 78 Changes!
+|members = Yes
+|quest = No
+|tradeable = No
+|equipable = No
+|stackable = Yes
+|noteable = No
+|options = Eat, Drop
+|examine = Deadly but compact.
+|value = 30
+|weight = 0.000
+|id = 27790
+}}
+[[File:Nightshade 3 detail.png|left|130px]]
+'''Nightshade''', also known as '''belladonna''', is a stackable variant of [[cave nightshade]] that can be harvested from the [[Draynor Manor]] and [[Auburnvale]] [[Special patches#Special patches|belladonna patches]] after planting [[belladonna seed]]s. It is used in [[Herblore]] to make [[weapon poison(++)]] or as an addition to [[dynamite]] for [[Dynamite(p)|poison dynamite]].
+
+Players can eat nightshade, but this is not recommended in most situations. When eaten, the player will say, "Ahhhh! What have I done!" in a dialogue box, and take up to 15 damage (damage taken scales with the player's current [[Hitpoints]]). Additionally, the message {{Mes|You eat the nightshade...
+The nightshade was highly poisonous.}} will be displayed. Like most self-damaging items, it is impossible for the player to kill themselves with it. ('''Note:''' It is possible for players to eat this without losing health; if the player were to accidentally eat the nightshade, they can teleport away to avoid losing any hitpoints, provided they don't click "Continue" on the dialogue text.)
+
+Damage taken is given by the following formula:
+
+<math>Damage(Hitpoints) = \begin{cases} 15, & \text{if }Hitpoints \geq 20 \\ \left\lfloor \frac{Hitpoints}{2}\right\rfloor & \text{if }Hitpoints < 20 \end{cases}</math>
+{| class="wikitable"
+!{{SCP|Hitpoints}} Hitpoints
+!Damage
+taken
+|-
+|'''1'''||0
+|-
+|'''2&ndash;3'''||1
+|-
+|'''4-5'''||2
+|-
+|'''6-7'''||3
+|-
+|'''8-9'''||4
+|-
+|'''10-11'''||5
+|-
+|'''12-13'''||6
+|-
+|'''14-15'''||7
+|-
+|'''16&ndash;17'''|| 8
+|-
+|'''18-19'''||9
+|-
+|'''20-99'''||15
+|}
+
+Harvesting nightshade is a task in the [[Lumbridge & Draynor Diary#Hard|hard Lumbridge and Draynor Diary]].
+
+Although nightshade is untradeable, it is an ingredient to make a tradeable potion; therefore, it has a theoretical value of {{NoCoins|({{GEP|Weapon poison(++)}}-{{GEP|Coconut milk}}-{{GEP|Poison ivy berries}})|c}} when buying [[coconut milk]] and [[poison ivy berries]] and selling the resulting weapon poison(++).
+
+==Products==
+{{Uses material list|Nightshade}}
+
+==Item sources==
+{{Drop sources|Nightshade}}
+
+==Gallery==
+<gallery captionalign="center" widths="120">
+Nightshade 1 detail.png|One nightshade
+Nightshade 2 detail.png|Two nightshades
+Nightshade 3 detail.png|Three nightshades
+</gallery>
+
+{{Items that can damage oneself}}
+{{Farming produce}}
+{{Herblore secondaries}}

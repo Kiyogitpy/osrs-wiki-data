@@ -1,0 +1,44 @@
+{{Infobox Scenery
+|name = Steam Pump
+|image = [[File:Steam Pump.png|250x250px]]
+|release = [[4 July]] [[2006]]
+|update = Trouble Brewing
+|members = Yes
+|quest = No
+|location = [[Trouble Brewing]]
+|options = Pump, Vent
+|examine = You can scald your enemies with this device.
+|map = {{Map|3814,2999|3819,2952|plane=0|mapID=-1|mtype=pin}}
+|id = 15928,15929
+}}
+
+The '''Steam Pump''' is a part of the [[Trouble Brewing]] [[minigame]] on [[Mos Le'Harmless]]. It can be used as a [[Trouble_Brewing#Defence|defensive measure]], when the other team is sabotaging your pipes. Pumping the steam pump requires at least 50% run energy, consumes 10% per pump, and grants 25 Strength experience per pump. Once the pumping has drained run energy down to below 50%, the player will stop pumping and a message {{mes|You are too tired to keep pumping.}} appears in the chat box. It can hold up to 10 pumps worth of pressure.
+
+Using the vent option will send a burst of steam through the pipes that puts out any fires and damages any nearby members of the opposing team. Any pipes that were burning will be extinguished, although they will still be damaged afterwards, just like when extinguishing the fires with water. Venting the pipes does not decrease the stored pressure, meaning this does not allow players to train their strength for more than the total of 10 pumps per game.
+
+==Strength info==
+{{Skill info
+|skill1name=Strength
+|skill1lvl=1
+|skill1exp=25
+|timename = Pump duration
+|time = 4 ticks (2.4 seconds)
+}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|change = * Increasing the boiler pressure now awards 25 Strength XP, down from 80.
+|date = 15 January 2025
+|update = Leagues_V:_Raging_Echos_Rewards_Are_Here
+}}
+{{Subject changes
+|date = 23 May 2024
+|update = Minigame Tweaks, Skilling Adjustments & more!
+|change = * Increasing the boiler pressure awards 80 [[Strength]] XP.
+}}
+{{Subject changes footer}}
+
+
+
+{{Trouble Brewing}}

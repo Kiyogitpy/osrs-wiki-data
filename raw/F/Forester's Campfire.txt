@@ -1,0 +1,297 @@
+{{external|rs=Bonfire}}
+{{Otheruses|the fire created and maintained by players|the scenery object|camp fire}}
+{{Confuse|Bonfire}}
+{{Infobox Scenery
+|version1 = Regular
+|version2 = Red
+|version3 = Green
+|version4 = Blue
+|version5 = White
+|version6 = Purple
+|name = Forester's Campfire
+|image1 = [[File:Forester's Campfire.png|220px]]
+|image2 = [[File:Forester's Campfire (red logs).png|220px]]
+|image3 = [[File:Forester's Campfire (green logs).png|220px]]
+|image4 = [[File:Forester's Campfire (blue logs).png|220px]]
+|image5 = [[File:Forester's Campfire (white logs).png|220px]]
+|image6 = [[File:Forester's Campfire (purple logs).png|220px]]
+|release = [[25 October]] [[2023]]
+|update = Forestry: Part Two
+|members = No
+|location = Made by the player. Cannot be created within 5 tiles of another campfire.
+|options = Tend-to, Check, Rest
+|examine = A cosy campfire that emits sweet smelling smoke.
+|map = No
+|id1 = 49927
+|id2 = 49928
+|id3 = 49929
+|id4 = 49930
+|id5 = 49931
+|id6 = 49932
+}}
+A '''forester's campfire''' is a fire that can be created by using [[Log (disambiguation)|logs]] on an already-existing [[fire]]. Logs can be continuously added to a forester's campfire via a similar interface to the cooking skill, granting the same [[Firemaking]] [[experience]] as burning that log normally. [[Pyre logs (disambiguation)|Pyre logs]] and coloured logs '''do not''' work, though the latter can be used as a regular fire that can have logs added to it. The duration of the forester's campfire is dependent only on the type of log that is added to an existing fire, '''not''' the log that started the fire. A tinderbox is '''not''' needed to tend a forester's campfire, but '''is'''  required to start one.
+
+Campfires must have at least 5 [[Game square|tiles]] between them; attempting to create one within this range gives the message {{mes|There's a Forester's Campfire nearby, help tend to that one or move further away.}}
+
+Players can use the "Rest" option to sit at the campfire, however this is a strictly visual effect, and does not provide any benefits to the player. Players cannot rest at the campfire while in a PvP zone.
+
+==Mechanics==
+===Burn length===
+[[File:Tending to campfire.gif|thumb|200px|A player tending to a forester's campfire.]]
+Forester's campfires deplete over time, but can burn indefinitely if logs are continuously added. Adding logs increases the timer, up to a maximum of 300 ticks (~180 seconds). Higher level logs add an increased duration of burn time for the fire.
+
+Players can use the "Check" option to get a rough estimate on how long the fire will last before being depleted:
+{| class="wikitable"
+!Tier
+!Message
+!Time remaining
+|-
+|1
+|The embers glow softly.
+|0.6s-34.8s
+|-
+|2
+|The flames flicker gently.
+|35.4s-70.8s
+|-
+|3
+|The fire burns steadily.
+|71.4s-106.8s
+|-
+|4
+|The fire burns brightly.
+|107.4s-142.8s
+|-
+|5
+|The roaring fire crackles invitingly.
+|143.4s-179.4s
+|}
+
+===Experience===
+Players gain full Firemaking experience whilst burning logs on a forester's campfire. Assuming players don't need to move to a bank, they can reasonably expect to burn 665 logs per hour with minimal effort, or 975 logs per hour if tending to the campfire immediately after gaining experience.
+
+[[File:Resting at campfire.gif|thumb|200px|A player resting by a forester's campfire.]]
+
+<!-- Timing methodology: duration measured as difference between the tick number that the campfire object appeared and the tick number that the campfire object disappeared. This means the start-time is several ticks after a player starts the filling animation for the first time. -->
+{| class="wikitable sortable align-center-1 align-center-2 align-left-3" style="text-align: right;"
+!Level
+! colspan="2" |Logs
+!XP
+!GP/XP
+!XP/h Low effort
+!XP/h Immediate tending
+!Burn Duration (ticks)
+!Burn Time added (ticks)
+|-
+|1
+|{{plinkt|Achey tree logs}}
+|40||{{Coins|-{{GEP|Achey tree logs}}/40}}
+|{{formatnum: {{#expr: 665 * 40}}}}
+|{{formatnum: {{#expr: 975 * 40}}}}
+|102
+|3
+|-
+|1
+|{{plinkt|Logs}}
+|40||{{Coins|-{{GEP|Logs}}/40}}
+|{{formatnum: {{#expr: 665 * 40}}}}
+|{{formatnum: {{#expr: 975 * 40}}}}
+|102
+|3
+|-
+|15
+|{{plinkt|Oak logs}}
+|60.0||{{Coins|-{{GEP|Oak logs}}/60}}
+|{{formatnum: {{#expr: 665 * 60.0}}}}
+|{{formatnum: {{#expr: 975 * 60.0}}}}
+|109
+|10
+|-
+|30
+|{{plinkt|Willow logs}}
+|90.0||{{Coins|-{{GEP|Willow logs}}/90}}
+|{{formatnum: {{#expr: 665 * 90.0}}}}
+|{{formatnum: {{#expr: 975 * 90.0}}}}
+|116
+|17
+|-
+|35
+|{{plinkt|Teak logs}}
+|105.0||{{Coins|-{{GEP|Teak logs}}/105}}
+|{{formatnum: {{#expr: 665 * 105.0}}}}
+|{{formatnum: {{#expr: 975 * 105.0}}}}
+|118
+|19
+|-
+|42
+|{{plinkt|Arctic pine logs}}
+|125||{{Coins|-{{GEP|Arctic pine logs}}/125}}
+|{{formatnum: {{#expr: 665 * 125}}}}
+|{{formatnum: {{#expr: 975 * 125}}}}
+|121
+|22
+|-
+|45
+|{{plinkt|Maple logs}}
+|135.0||{{Coins|-{{GEP|Maple logs}}/135}}
+|{{formatnum: {{#expr: 665 * 135.0}}}}
+|{{formatnum: {{#expr: 975 * 135.0}}}}
+|123
+|24
+|-
+|50
+|{{plinkt|Mahogany logs}}
+|157.5||{{Coins|-{{GEP|Mahogany logs}}/157.5}}
+|{{formatnum: {{#expr: 665 * 157.5}}}}
+|{{formatnum: {{#expr: 975 * 157.5}}}}
+|125
+|26
+|-
+|60
+|{{plinkt|Yew logs}}
+|202.5||{{Coins|-{{GEP|Yew logs}}/202.5}}
+|{{formatnum: {{#expr: 665 * 202.5}}}}
+|{{formatnum: {{#expr: 975 * 202.5}}}}
+|130
+|31
+|-
+|62
+|{{plinkt|Blisterwood logs}}
+|96.0||{{NA}}
+|{{formatnum: {{#expr: 665 * 96.0}}}}
+|{{formatnum: {{#expr: 975 * 96.0}}}}
+|131
+|32
+|-
+|66
+|{{plinkt|Camphor logs}}
+|180.0||{{Coins|-{{GEP|Camphor logs}}/180.0}}
+|{{formatnum: {{#expr: 665 * 180.0}}}}
+|{{formatnum: {{#expr: 975 * 180.0}}}}
+|Unknown
+|Unknown
+|-
+|75
+|{{plinkt|Magic logs}}
+|303.8||{{Coins|-{{GEP|Magic logs}}/303.8}}
+|{{formatnum: {{#expr: 665 * 303.8}}}}
+|{{formatnum: {{#expr: 975 * 303.8}}}}
+|137
+|38
+|-
+|80
+|{{plinkt|Ironwood logs}}
+|220.5||{{Coins|-{{GEP|Ironwood logs}}/220.5}}
+|{{formatnum: {{#expr: 665 * 220.5}}}}
+|{{formatnum: {{#expr: 975 * 220.5}}}}
+|Unknown
+|Unknown
+|-
+|90
+|{{plinkt|Redwood logs}}
+|350.0||{{Coins|-{{GEP|Redwood logs}}/350}}
+|{{formatnum: {{#expr: 665 * 350.0}}}}
+|{{formatnum: {{#expr: 975 * 350.0}}}}
+|144
+|45
+|-
+|92
+|{{plinkt|Rosewood logs}}
+|268.0||{{Coins|-{{GEP|Rosewood logs}}/268}}
+|{{formatnum: {{#expr: 665 * 268.0}}}}
+|{{formatnum: {{#expr: 975 * 268.0}}}}
+|Unknown
+|Unknown
+|}
+
+== Permanent fire conversions ==
+Some [[Fire#Permanent fire locations|permanent fires]] can be transformed into a forester's campfire. The campfire will revert to a normal fire if logs stop being added to it, dropping [[ashes]] when it is depleted. Locations of tested permanent fires that have been confirmed to either convert or not convert to forester's campfires are listed below:
+
+=== Convertable fire locations ===
+*[[Rogues' Den]] fire near [[Grace]].
+*[[Fishing Guild]] moss giant fire
+*The [[bank]] outside the [[Volcanic Mine]]
+*On a mound with [[ogre]]s, north-west of [[Yanille]].
+*On the training grounds of [[Burthorpe]].
+*[[Barbarian Village]] longhall.
+*[[Kebos Lowlands]], by the shack north-east of the Farming Guild.
+*The [[Dwarven Mine]], just north of Hura, west of the Dwarven Mine anvil.
+*[[Tai Bwo Wannai]], just south of the village.
+*At the centre of [[Molch Island]].
+*Around the [[Iorwerth Camp]].
+*In the [[Poison Waste]], next to [[Lady Carys Hefin]].
+*North of [[Prifddinas]], next to [[Lenny]].
+*North of the [[Arandar]] gate.
+*On the island east of [[Gu'Tanoth]], near [[Gorad]].
+*West of [[Rantz's Cave]], by the tomato spawn.
+*In the south-east of [[West Ardougne]].
+*South of the entrance to the [[Shadow Dungeon]].
+*In the pen north of [[East Ardougne]] used during [[Sheep Herder]].
+*West of the [[Brimhaven Dungeon]] entrance.
+*On the eastern shore of [[Karamja]], next to the Gnome glider.
+*On [[White Wolf Mountain]], near some ice giants.
+*Inside [[Tenzing]]'s house.
+*At the centre of [[Goblin Village]].
+*Southern part of the [[Ruins of Unkah]].
+*At the [[Digsite]], by the [[Panning guide]].
+*Within the [[Bandit Camp (Wilderness)]].
+*At the campsite east of the entrance to [[Vet'ion's Rest]].
+*Inside the Wilderness [[Resource Area]].
+*Eastern [[Prifddinas]].
+*Inside [[Rantz's Cave]].
+*Within the [[Underground Pass (dungeon)|Underground Pass]].
+*In the [[Clock Tower Dungeon]].
+*Inside the southern [[Ardougne Sewers]], next to [[Hazeel]].
+*Within the dungeon below the [[Chaos Druid Tower]].
+*Inside the [[Goblin Cave]].
+*In the middle of the [[White Wolf Tunnel]].
+*Within the [[Draynor Sewers]], next to [[Ruantun]].
+*Inside the [[Edgeville Dungeon]], north of the hill giant area.
+*Inside the boss room of [[Bryophyta]].
+*Within the tunnel between the [[Troll Arena]] and [[Trollheim]].
+
+=== Nonconvertible fire locations ===
+*[[Rogues' Den]] fire near [[Emerald Benedict]].
+*[[Burgh de Rott]]
+*[[Mor Ul Rek]] ([[sulphur vent]]s)
+*[[Seers' Village]]
+*[[Olaf Hradson|Olaf]] (near [[Rellekka Hunter area]])
+*[[Wintertodt Camp]]
+*[[Barbarian Village]] next to the fishing spot and [[Peksa's Helmet Shop]]
+*[[Port Khazard]], just south of the bank chest.
+*[[Prifddinas]] next to the [[Friendly Forester]]
+
+
+Campfires can still be made in the areas where permanent fires can't be converted.
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 17 December 2025
+|update = More Sailing and Interface Changes
+|change = You can no longer rest at Forester's Campfires where PvP is enabled, to prevent some unintended abuse cases.
+}}
+{{Subject changes
+|date = 11 June 2025
+|update = Misc Galore & Yama Tweaks
+|change = Players should now find it easier to interrupt the bonfire animation when starting another skilling activity.
+}}
+{{Subject changes
+|date = 29 May 2025
+|update = Yama CAs & More!
+|change = Burning logs at a forester's campfire now grants the same xp that traditional Firemaking grants (up from 1/3 of the amount). Adding logs to a forester's campfire now takes 9 ticks (up from 4 ticks).
+}}
+{{Subject changes
+|date = 1 November 2023
+|update = Forestry Tweaks, Security & More
+|change = A bug in which players can create a forester's campfire without consuming a log, by cancelling the lighting mid-animation, has been fixed.
+}}
+{{Subject changes footer}}
+
+==Trivia==
+*The Forester's Campfire is based on the [[rsw:Bonfire|bonfire]] from ''{{RSL|RuneScape}}''.
+*The "rest" animation is based on the [[rsw:rest|resting]] feature, released in 2009.
+*Players are able to add logs to, as well as cook food on, a Forester's Campfire from a diagonally adjacent tile, unlike normal fires or ranges.
+
+{{Forestry}}
+{{Fires}}

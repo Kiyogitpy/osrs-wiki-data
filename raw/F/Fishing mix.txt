@@ -1,0 +1,69 @@
+{{External|rs}}
+{{Infobox Item
+|defver = 2
+|version1 = 1 dose
+|version2 = 2 dose
+|bucketname1 = (1)
+|bucketname2 = (2)
+|name1 = Fishing mix(1)
+|name2 = Fishing mix(2)
+|image1 = [[File:Fishing mix(1).png]]
+|image2 = [[File:Fishing mix(2).png]]
+|release = [[3 July]] [[2007]]
+|update = Barbarian Training
+|members = Yes
+|quest = No
+|tradeable = Yes
+|equipable = No
+|stackable = No
+|noteable = Yes
+|options = Drink, Empty, Drop
+|examine1 = One dose of fishy Fishing potion.
+|examine2 = Two doses of fishy Fishing potion.
+|value1 = 100
+|value2 = 150
+|weight1 = 0.045
+|weight2 = 0.075
+|exchange = Yes
+|id1 = 11479
+|id2 = 11477
+}}
+{{Synced switch
+|version1 = [[File:Fishing mix(1) detail.png|left|130px]]
+|version2 = [[File:Fishing mix(2) detail.png|left|130px|class=pageimage]]
+}}
+'''Fishing mix''' is a [[barbarian potion]] that [[boosts]] a player's [[Fishing]] level by 3 and heals 6 [[Hitpoints]]. It is made by adding [[caviar]] to a [[fishing potion(2)]], requiring level 53 [[Herblore]] and giving 38 [[experience]]. This mix can only be created after completing the [[Herblore]] part of [[Barbarian training]] with [[Otto Godblessed]].
+
+Drinking a sip of the potion gives the message ''"You drink the lumpy potion"''. If the player drinks all doses or empties the potion, it will become a regular empty [[vial]].
+
+==Creation==
+{{Recipe
+|skill1 = Herblore
+|skill1lvl = 53
+|skill1boostable = Yes
+|skill1exp = 38
+|notes = {{SCP|Quest}} Learn [[Barbarian_Training#Barbarian_Herblore| Barbarian Herblore]]
+|members = Yes
+|ticks = 1
+|mat1 = Fishing potion(2)
+|mat2 = Caviar
+|output1 = Fishing mix(2)
+}}
+
+==Item sources==
+===Fishing mix(2)===
+{{Drop sources|Fishing mix(2)}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 15 April 2016
+|update = Bank Placeholder Feedback Changes
+|change = Half full potions could now be turned into bank placeholders.
+}}
+{{Subject changes footer}}
+
+{{Potions}}
+[[Category:Items storable in the potion storage]]
+[[Category:Temporary skill boost]]
+[[Category:Fishing boosting items]]

@@ -1,0 +1,62 @@
+{{Otheruses|def=no|more details about the bind mechanic|Stun (status)}}
+'''Grasp spells''' are a category of offensive spells in the [[Arceuus spellbook]]. Requiring completion of [[A Kingdom Divided]] to use (excluding [[Ghostly Grasp]]), these spells deal damage and provide a chance to stop the target from moving for a short time; streak marks mid-animation indicate a successful [[Stun (status)#Spells|bind]] on the target.
+
+The bind chance of a grasp spell is doubled if the [[Mark of Darkness]] spell is active,{{CiteTwitter|author=Mod Ash|url=https://twitter.com/JagexAsh/status/1505268527120400388|date=19 March 2022|archiveurl=https://archive.ph/1Lmyx|archivedate=28 January 2023|quote=Looks like it's simply doubling the 10%, 25% or 50% chance associated with the spell you chose.}} though this will not increase the duration of the bind.{{CiteTwitter|author=Mod Ash|url=https://twitter.com/JagexAsh/status/1616033092417851395|date=19 January 2023|archiveurl=https://archive.ph/z4O8K|archivedate=28 January 2023|quote=Oh, you meant to ask about the mark instead? It'd double the accuracy of a grasp spell, but I didn't see it affecting such a spell's duration.}} However, if the target is under the effect of the [[Ward of Arceuus]] spell, they will only be bound in place for 0.6 seconds if successfully bound by the caster. Note that the chance to bind an opponent is only provided upon a [[successful hit]], which means that a bind will not be rolled for if a grasp spell fails the accuracy roll.{{CiteTwitter|author=Mod Ash|url=https://twitter.com/JagexAsh/status/1615745353038397461|date=16 January 2023|archiveurl=https://archive.ph/eURQw|archivedate=28 January 2023|quote=Not seeing any references to corruption in the binding spells' code. And failing an attack roll will indeed make a spell not try to bind. (...)}}
+
+An immunity period of 2 ticks (1.2 seconds) is extended to the victim of a grasp spell after the bind wears off.{{CiteTwitter|author=Mod Ash|url=https://twitter.com/JagexAsh/status/1710221852545630519|date=6 October 2023|archiveurl=https://archive.ph/Aceow|archivedate=6 October 2023|quote=[Do the Arceuus spellbook grasp spells grant immunity to freezing after their freeze wears off, like entangle does?] There's meant to be 2 ticks of immunity, I believe.}} Wearing [[swampbark armour]] will not extend the bind duration of grasp spells.{{CiteTwitter|author=Mod Ash|url=https://twitter.com/JagexAsh/status/1510262087314030593|date=2 April 2022|archiveurl=https://archive.is/s7KYJ|archivedate=28 January 2023|quote=[ I was looking at the swampbark armour that increases duration of bind spells, does that also work with the Grasp spells from Arceuus spellbook?] I think not.}}
+
+{|class="wikitable" style="text-align:center;"
+!Icon
+![[Mobile]]<br/>icon
+!Spell
+!{{SCP|Magic}} Level
+!Runes
+!Experience
+!Damage
+!Bind<br>chance
+!Bind time<br>(seconds)
+|-
+|[[File:Ghostly Grasp.png]]
+|[[File:Ghostly Grasp icon (mobile).png]]
+|[[Ghostly Grasp]]
+|{{SCP|Magic|35}}
+|{{RuneReq|Air=4|Chaos=1}}
+|22.5
+|12
+|10%
+|1.2
+|-
+|[[File:Skeletal Grasp.png]]
+|[[File:Skeletal Grasp icon (mobile).png]]
+|[[Skeletal Grasp]]
+|{{SCP|Magic|56}}
+|{{RuneReq|Earth=8|Death=1}}
+|33
+|17
+|25%
+|1.8
+|-
+|[[File:Undead Grasp.png]]
+|[[File:Undead Grasp icon (mobile).png]]
+|[[Undead Grasp]]
+|{{SCP|Magic|79}}
+|{{RuneReq|Fire=12|Blood=1}}
+|46.5
+|24
+|50%
+|2.4
+|}
+
+==Gallery==
+<gallery>
+Ghostly Grasp.gif|Ghostly Grasp
+Skeletal Grasp.gif|Skeletal Grasp
+Undead Grasp.gif|Undead Grasp
+</gallery>
+
+==References==
+{{Reflist}}
+
+{{Arceuus spellbook}}
+[[Category:Spells]]
+[[Category:Members' spells]]

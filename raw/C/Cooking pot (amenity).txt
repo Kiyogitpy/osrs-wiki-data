@@ -1,0 +1,107 @@
+{{Infobox Scenery
+|defver = 2
+|version1 = Unbuilt
+|version2 = Built
+|name1 = Cooking pot space
+|name2 = Cooking pot
+|image1 = [[File:Cooking pot space.png|x300px]]
+|image2 = [[File:Cooking pot (amenity).png|x300px]]
+|release = [[19 November]] [[2025]]
+|update = Sailing is OUT TODAY!
+|members = Yes
+|quest = No
+|location = [[Chinchompa Island]], [[Anglers' Retreat]], [[Minotaurs' Rest]], [[Laguna Aurorae]], [[The Crown Jewel]], and [[Sunbleak Island]]
+|options1 = Build, Inspect
+|options2 = None
+|examine1 = I could build something here!
+|examine2 = Cook your food here.
+|map = No
+|id1 = 58646
+|id2 = 58647
+|leagueRegion = No
+}}
+A '''cooking pot''' is an [[island amenity]] that can be built in a cooking pot space on [[Chinchompa Island]], [[Anglers' Retreat]], [[Laguna Aurorae]], [[The Crown Jewel]], and [[Sunbleak Island]] with level 19 [[Construction]]. The pot functions as a [[range]].
+
+==Locations==
+{{ObjectTableHead}}
+{{ObjectLocLine
+|name = Cooking pot space
+|location = [[Anglers' Retreat]]
+|members = Yes
+|x:2470,y:2709
+|mapID = -1
+|mtype = pin
+|leagueRegion = N/A
+}}
+{{ObjectLocLine
+|name = Cooking pot space
+|location = [[Chinchompa Island]]
+|members = Yes
+|x:1890,y:3426
+|leagueRegion = N/A
+|mapID = -1
+|mtype = pin
+}}
+{{ObjectLocLine
+|name = Cooking pot space
+|location = [[Laguna Aurorae]]
+|members = Yes
+|x:1164,y:2780
+|mapID = -1
+|mtype = pin
+|leagueRegion = N/A
+}}
+{{ObjectLocLine
+|name = Cooking pot space
+|location = [[Sunbleak Island]]
+|members = Yes
+|x:2198,y:2315
+|mapID = -1
+|mtype = pin
+|leagueRegion = N/A
+}}
+{{ObjectLocLine
+|name = Cooking pot space
+|location = [[The Crown Jewel]]
+|members = Yes
+|x:1772,y:2652
+|mapID = -1
+|mtype = pin
+|leagueRegion = N/A
+}}
+{{ObjectTableBottom}}
+
+==Creation==
+{{Recipe
+|skill1 = Construction
+|skill1lvl = 19
+|skill1exp = 23
+|members = Yes
+|tools = Saw, Hammer
+|mat1 = Iron bar
+|mat1quantity = 2
+|mat2 = Logs
+|mat2quantity = 2
+|mat3 = Tinderbox
+|mat3quantity = 1
+|output1 = Cooking pot
+|output1pic = Cooking range icon
+|facilities = Cooking pot space
+}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 19 November 2025
+|update = Sailing is OUT TODAY!
+|change = The content was released.
+}}
+{{Subject changes
+|date = 5 November 2025
+|update = Sailing Technical Pre-Release
+|prerelease = yes
+|change = The object was added to the game, but was inaccessible.
+}}
+{{Subject changes footer}}
+
+{{Island amenities}}

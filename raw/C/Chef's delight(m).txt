@@ -1,0 +1,98 @@
+{{External|rs=Chef's delight (m)}}
+{{Infobox Item
+|name = Chef's delight(m)
+|image = [[File:Chef's delight(m).png]]
+|release = [[11 July]] [[2005]]
+|update = Farming
+|members = Yes
+|quest = No
+|tradeable = Yes
+|equipable = No
+|stackable = No
+|noteable = Yes
+|options = Drink, Drop
+|examine = This looks a good deal stronger than normal Chef's Delight.
+|value = 2
+|weight = 0.550
+|exchange = Yes
+|id = 5757
+}}
+[[File:Chef's delight(m) detail.png|left|130px]]'''Mature chef's delight''' is a type of [[ale]] that restores 2 [[Hitpoints]] and [[Temporary skill boost|temporarily boosts]] [[Cooking]] by 5% +2, while [[Temporary skill drain|draining]] [[Attack]] and [[Strength]] by  5% + 3 (see table below). It is the stronger version of regular [[chef's delight]], created through [[brewing]]. Each batch of chef's delight has a chance to produce mature chef's delight.
+
+
+
+===Stat Boost===
+<math>\lfloor Level \times \frac{5}{100} \rfloor + 2</math>
+{| class="wikitable" style="text-align:center"
+!{{SCP|Cooking}} Level
+!Boost
+|-
+|'''1-19'''|| +2
+|-
+|'''20-39'''|| +3
+|-
+|'''40-59'''|| +4
+|-
+|'''60-79'''|| +5
+|-
+|'''80-99'''|| +6
+|}
+===Stat Drain===
+<math>\lfloor Level \times \frac{5}{100} \rfloor + 3</math>
+{| class="wikitable" style="text-align:center"
+|+
+!{{SCP|Attack}} {{SCP|Strength}} Level
+!Boost
+|-
+|'''1-19'''||-3
+|-
+|'''20-39'''||-4
+|-
+|'''40-59'''||-5
+|-
+|'''60-79'''||-6
+|-
+|'''80-99'''||-7
+|}
+
+==Creation==
+{{Recipe
+|skill1 = Cooking
+|skill1lvl = 54
+|skill1boostable = Yes
+|skill1exp = 446
+|members = Yes
+|ticks = 3
+|facilities = Brewery
+|mat1 = Bucket of water
+|mat1quantity = 2
+|mat2 = Barley malt
+|mat2quantity = 2
+|mat3 = Chocolate dust
+|mat3quantity = 4
+|mat4 = Ale yeast
+|mat5 = Beer glass
+|mat5quantity = 8
+|output1 = Chef's delight(m)
+|output1quantity = 8
+}}
+
+==Instructions==
+{{Instructions
+|step1 = Use 2 [[bucket of water]] on the [[fermenting vat]]
+|step2 = Use 2 [[barley malt]] on the fermenting vat
+|step3 = ''Optional:'' Use 1 [[the stuff]] on the fermenting vat, increasing the chance to mature the ale from 5% to 64%
+|step4 = Use 4 [[chocolate dust]] on the fermenting vat
+|step5 = Use 1 [[ale yeast]] on the fermenting vat
+|step6 = Wait 1 to 1.5 days (or up to 5 days if the stuff was used) until the beer has fermented
+|step7 = Turn the valve to pour the completed ale from the vat to the barrel
+|step8 = Use 8 [[beer glass]]es on the barrel
+}}
+
+==Money making==
+{{Mmgsection|Brewing chef's delight(m)}}
+
+{{Alcoholic beverages}}
+{{Brewing}}
+[[Category:Temporary skill boost]]
+[[Category:Cooking boosting items]]

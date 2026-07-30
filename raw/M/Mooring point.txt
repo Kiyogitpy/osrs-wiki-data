@@ -1,0 +1,661 @@
+[[File:Docking point icon.png]] '''Mooring points''', also called '''docking points''', are facilities where players can board or disembark their [[boats]] or other players' boats. Clicking the [[Gangplank (Sailing)|gangplank]] at a port or the [[Mooring point (scenery)|mooring point]] at an island to disembark sets the location the player will teleport to if they escape or capsize their boat, similarly to a [[Buoy (Sailing)|buoy]]. The docks at [[Port Sarim]] and [[The Pandemonium]] can be used at level 1 [[Sailing]], but other mooring points require higher Sailing levels and/or quest requirements to use.
+
+When disembarking at a port that has a [[bank deposit box]], the first [[crew Management|crewmate]] in the crew registry will be available on the dock to bank the contents of the ship's [[cargo hold]]. This function is not available on any island, even if it has a bank. When disembarking at the destination of a [[courier task]], crewmates will automatically withdraw as many cargo crates as they can hold to bring them to the [[ledger table]].
+
+Disembarking at a mooring point is '''not''' boostable.
+
+{| class="wikitable sortable align-left-2 align-left-4 sticky-header" style="text-align:center"
+!colspan="2" class="unsortable"|Docking point
+! {{SCP|Sailing}} Level
+! Other requirements
+! [[Shipwright]]
+! [[Notice board (Sailing)|Notice board]]
+! [[Salvaging station]]
+! [[Ledger table]]
+! [[Crew Registrar]]
+! [[Bank deposit box]]
+! Map
+|-
+|{{ilinkt|Port Sarim}}
+|1
+|{{NA}}
+|{{Okay}}
+|{{Okay}}
+|{{Okay}}
+|{{Okay}}
+|{{Not okay}}
+|{{Okay}}
+|{{Map|mapID=-1|mtype=pin|type=maplink|text=Map|desc=Port Sarim<br>(level 1)|3051,3193}}
+|-
+|{{ilinkt|The Pandemonium}}
+|1
+|{{NA}}
+|{{Okay}}
+|{{Okay}}
+|{{Okay}}
+|{{Okay}}
+|{{Okay}}
+|{{Okay}}
+|{{Map|mapID=-1|mtype=pin|type=maplink|text=Map|desc=The Pandemonium<br>(level 1)|3070,2987}}
+|-
+|{{ilinkt|Land's End}}
+|5
+|Must have visited Kourend at least once before docking
+|{{Okay}}
+|{{Okay}}
+|{{Okay}}
+|{{Okay}}
+|{{Not okay}}
+|{{Okay}}
+|{{Map|mapID=-1|mtype=pin|type=maplink|text=Map|desc=Land's End<br>(level 5|1507,3403}}
+|-
+|{{ilinkt|Hosidius}}
+|5
+|Must have visited Kourend at least once before docking
+|{{Not okay}}
+|{{Not okay}}
+|{{Okay}}
+|{{Okay}}
+|{{Not okay}}
+|{{Not okay}}
+|{{Map|mapID=-1|mtype=pin|type=maplink|text=Map|desc=Hosidius<br>(level 5)|1726,3452}}
+|-
+|{{ilinkt|Musa Point}}
+|10
+|{{NA}}
+|{{Okay}}
+|{{Okay}}
+|{{Okay}}
+|{{Okay}}
+|{{Not okay}}
+|{{Not okay}}
+|{{Map|mapID=-1|mtype=pin|type=maplink|text=Map|desc=Musa Point<br>(level 10)|2961,3146}}
+|-
+|{{ilinkt|Port Piscarilius}}
+|15
+|Must have visited Kourend at least once before docking
+|{{Okay}}
+|{{Okay}}
+|{{Okay}}
+|{{Okay}}
+|{{Not okay}}
+|{{Okay}}
+|{{Map|mapID=-1|mtype=pin|type=maplink|text=Map|desc=Port Piscarillius<br>(level 15)|1845,3687}}
+|-
+|{{ilinkt|Rimmington}}
+|18
+|{{NA}}
+|{{Not okay}}
+|{{Not okay}}
+|{{Okay}}
+|{{Not okay}}
+|{{Not okay}}
+|{{Not okay}}
+|{{Map|mapID=-1|mtype=pin|type=maplink|text=Map|desc=Rimmington<br>(level 18)|2906,3225}}
+|-
+|{{ilinkt|Catherby}}
+|20
+|{{NA}}
+|{{Okay}}
+|{{Okay}}
+|{{Okay}}
+|{{Okay}}
+|{{Not okay}}
+|{{Okay}}
+|{{Map|mapID=-1|mtype=pin|type=maplink|text=Map|desc=Catherby<br>(level 20)|2796,3412}}
+|-
+|{{ilinkt|Brimhaven}}
+|25
+|{{NA}}
+|{{Okay}}
+|{{Okay}}
+|{{Okay}}
+|{{Okay}}
+|{{Not okay}}
+|{{Not okay}}
+|{{Map|mapID=-1|mtype=pin|type=maplink|text=Map|desc=Brimhaven<br>(level 25)|2758,3230}}
+|-
+|{{ilinkt|Ardougne}}
+|28
+|{{NA}}
+|{{Not okay}}
+|{{Okay}}
+|{{Okay}}
+|{{Okay}}
+|{{Not okay}}
+|{{Okay}}
+|{{Map|mapID=-1|mtype=pin|type=maplink|text=Map|desc=Ardougne<br>(level 28)|2671,3265}}
+|-
+|{{ilinkt|Port Khazard}}
+|30
+|{{NA}}
+|{{Okay}}
+|{{Okay}}
+|{{Okay}}
+|{{Okay}}
+|{{Not okay}}
+|{{Okay}}
+|{{Map|mapID=-1|mtype=pin|type=maplink|text=Map|desc=Port Khazard<br>(level 30)|2686,3162}}
+|-
+|{{ilinkt|Witchaven}}
+|34
+|{{NA}}
+|{{Not okay}}
+|{{Not okay}}
+|{{Not okay}}
+|{{Not okay}}
+|{{Not okay}}
+|{{Not okay}}
+|{{Map|mapID=-1|mtype=pin|type=maplink|text=Map|desc=Witchaven<br>(level 34)|2747,3305}}
+|-
+|{{ilinkt|Entrana}}
+|36
+|Must not be wearing any prohibited items to dock here. 
+See the page on Entrana for details.
+|{{Not okay}}
+|{{Not okay}}
+|{{Not okay}}
+|{{Okay}}
+|{{Not okay}}
+|{{Not okay}}
+|{{Map|mapID=-1|mtype=pin|type=maplink|text=Map|desc=Entrana<br>(level 36)|2879,3336}}
+|-
+|{{ilinkt|Civitas illa Fortis}}
+|38
+|Completion of [[Children of the Sun]]
+Must have visited Varlamore at least once before docking
+|{{Okay}}
+|{{Okay}}
+|{{Okay}}
+|{{Okay}}
+|{{Not okay}}
+|{{Okay}}
+|{{Map|mapID=-1|mtype=pin|type=maplink|text=Map|desc=Civitas illa Fortis<br>(level 38)|1775,3142}}
+|-
+|{{ilinkt|Corsair Cove}}
+|40
+|Completion of [[The Corsair Curse]]
+|{{Okay}}
+|{{Okay}}
+|{{Okay}}
+|{{Okay}}
+|{{Not okay}}
+|{{Okay}}
+|{{Map|mapID=-1|mtype=pin|type=maplink|text=Map|desc=Corsair Cove<br>(level 40)|2580,2844}}
+|-
+|{{ilinkt|Dognose Island}}
+|40
+|{{NA}}
+|{{Not okay}}
+|{{Not okay}}
+|{{Not okay}}
+|{{Not okay}}
+|{{Not okay}}
+|{{Not okay}}
+|{{Map|mapID=-1|mtype=pin|type=maplink|text=Map|desc=Dognose Island<br>(level 40)|3061,2631}}
+|-
+|{{ilinkt|Cairn Isle}}
+|42
+|{{NA}}
+|{{Not okay}}
+|{{Not okay}}
+|{{Okay}}
+|{{Okay}}
+|{{Not okay}}
+|{{Not okay}}
+|{{Map|mapID=-1|mtype=pin|type=maplink|text=Map|desc=Cairn Isle<br>(level 42)|2750,2952}}
+|-
+|{{ilinkt|Chinchompa Island}}
+|42
+|{{NA}}
+|{{Not okay}}
+|{{Not okay}}
+|{{Not okay}}
+|{{Not okay}}
+|{{Not okay}}
+|{{Not okay}}
+|{{Map|mapID=-1|mtype=pin|type=maplink|text=Map|desc=Chinchompa Island<br>(level 42)|1893,3429}}
+|-
+|{{ilinkt|Sunset Coast}}
+|44
+|Completion of [[Children of the Sun]]
+Must have visited Varlamore at least once before docking
+|{{Not okay}}
+|{{Not okay}}
+|{{Okay}}
+|{{Okay}}
+|{{Not okay}}
+|{{Not okay}}
+|{{Map|mapID=-1|mtype=pin|type=maplink|text=Map|desc=Sunset Coast<br>(level 44)|1512,2974}}
+|-
+|{{ilinkt|Remote Island|pic=Dognose Island icon}}
+|45
+|{{NA}}
+|{{Not okay}}
+|{{Not okay}}
+|{{Not okay}}
+|{{Not okay}}
+|{{Not okay}}
+|{{Not okay}}
+|{{Map|mapID=-1|mtype=pin|type=maplink|text=Map|desc=Remote Island<br>(level 45)|2972,2602}}
+|-
+|{{ilinkt|The Summer Shore}}
+|45
+|Completion of [[Troubled Tortugans]]
+|{{Not okay}}
+|{{Okay}}
+|{{Okay}}
+|{{Okay}}
+|{{Not okay}}
+|{{Not okay}}
+|{{Map|mapID=-1|mtype=pin|type=maplink|text=Map|desc=The Summer Shore<br>(level 45)|3174,2367}}
+|-
+|{{ilinkt|The Little Pearl}}
+|45
+|Completion of [[Troubled Tortugans]]
+|{{Not okay}}
+|{{Not okay}}
+|{{Not okay}}
+|{{Not okay}}
+|{{Not okay}}
+|{{Not okay}}
+|{{Map|mapID=-1|mtype=pin|type=maplink|text=Map|desc=The Little Pearl<br>(level 45)|3354,2216}}
+|-
+|{{ilinkt|Aldarin}}
+|46
+|Completion of [[Children of the Sun]]
+Must have visited Varlamore at least once before docking
+|{{Okay}}
+|{{Okay}}
+|{{Okay}}
+|{{Okay}}
+|{{Not okay}}
+|{{Okay}}
+|{{Map|mapID=-1|mtype=pin|type=maplink|text=Map|desc=Aldarin<br>(level 46)|1452,2970}}
+|-
+|{{ilinkt|Vatrachos Island}}
+|46
+|{{NA}}
+|{{Not okay}}
+|{{Not okay}}
+|{{Not okay}}
+|{{Not okay}}
+|{{Not okay}}
+|{{Not okay}}
+|{{Map|mapID=-1|mtype=pin|type=maplink|text=Map|desc=Vatrachos Island<br>(level 46)|1872,2984}}
+|-
+|{{ilinkt|The Onyx Crest}}
+|47
+|{{NA}}
+|{{Not okay}}
+|{{Not okay}}
+|{{Not okay}}
+|{{Not okay}}
+|{{Not okay}}
+|{{Not okay}}
+|{{Map|mapID=-1|mtype=pin|type=maplink|text=Map|desc=The Onyx Crest<br>(level 47)|2997,2288}}
+|-
+|{{ilinkt|Ruins of Unkah}}
+|48
+|{{NA}}
+|{{Not okay}}
+|{{Okay}}
+|{{Okay}}
+|{{Okay}}
+|{{Not okay}}
+|{{Okay}}
+|{{Map|mapID=-1|mtype=pin|type=maplink|text=Map|desc=Ruins of Unkah<br>(level 48)|3144,2825}}
+|-
+|{{ilinkt|Shimmering Atoll}}
+|49
+|{{NA}}
+|{{Not okay}}
+|{{Not okay}}
+|{{Not okay}}
+|{{Not okay}}
+|{{Not okay}}
+|{{Not okay}}
+|{{Map|mapID=-1|mtype=pin|type=maplink|text=Map|desc=Shimmering Atoll<br>(level 49)|1557,2770}}
+|-
+|{{ilinkt|Void Knights' Outpost}}
+|50
+|{{NA}}
+|{{Not okay}}
+|{{Okay}}
+|{{Okay}}
+|{{Okay}}
+|{{Not okay}}
+|{{Okay}}
+|{{Map|mapID=-1|mtype=pin|type=maplink|text=Map|desc=Void Knights' Outpost<br>(level 50)|2651,2678}}
+|-
+|{{ilinkt|Port Roberts}}
+|50
+|{{NA}}
+|{{Okay}}
+|{{Okay}}
+|{{Okay}}
+|{{Okay}}
+|{{Okay}}
+|{{Okay}}
+|{{Map|mapID=-1|mtype=pin|type=maplink|text=Map|desc=Port Roberts<br>(level 50)|1861,3307}}
+|-
+|{{ilinkt|Anglers' Retreat}}
+|51
+|{{NA}}
+|{{Not okay}}
+|{{Not okay}}
+|{{Not okay}}
+|{{Not okay}}
+|{{Not okay}}
+|{{Not okay}}
+|{{Map|mapID=-1|mtype=pin|type=maplink|text=Map|desc=Anglers' Retreat<br>(level 51)|2466,2720}}
+|-
+|{{ilinkt|Minotaurs' Rest}}
+|54
+|{{NA}}
+|{{Not okay}}
+|{{Not okay}}
+|{{Not okay}}
+|{{Not okay}}
+|{{Not okay}}
+|{{Not okay}}
+|{{Map|mapID=-1|mtype=pin|type=maplink|text=Map|desc=Minotaurs' Rest<br>(level 54)|1958,3116}}
+|-
+|{{ilinkt|Isle of Souls}}
+|55
+|{{NA}}
+|{{Not okay}}
+|{{Not okay}}
+|{{Not okay}}
+|{{Not okay}}
+|{{Not okay}}
+|{{Not okay}}
+|{{Map|mapID=-1|mtype=pin|type=maplink|text=Map|desc=Isle of Souls<br>(level 55)|2283,2822}}
+|-
+|{{ilinkt|Isle of Bones}}
+|56
+|{{NA}}
+|{{Not okay}}
+|{{Not okay}}
+|{{Not okay}}
+|{{Not okay}}
+|{{Not okay}}
+|{{Not okay}}
+|{{Map|mapID=-1|mtype=pin|type=maplink|text=Map|desc=Isle of Bones<br>(level 56)|2533,2530}}
+|-
+|{{ilinkt|Laguna Aurorae}}
+|58
+|{{NA}}
+|{{Not okay}}
+|{{Not okay}}
+|{{Not okay}}
+|{{Not okay}}
+|{{Not okay}}
+|{{Not okay}}
+|{{Map|mapID=-1|mtype=pin|type=maplink|text=Map|desc=Laguna Aurorae<br>(level 58)|1202,2732}}
+|-
+|{{ilinkt|Charred Island}}
+|60
+|{{NA}}
+|{{Not okay}}
+|{{Not okay}}
+|{{Not okay}}
+|{{Not okay}}
+|{{Not okay}}
+|{{Not okay}}
+|{{Map|mapID=-1|mtype=pin|type=maplink|text=Map|desc=Charred Island<br>(level 60)|2660,2394}}
+|-
+|{{ilinkt|Tear of the Soul}}
+|61
+|{{NA}}
+|{{Not okay}}
+|{{Not okay}}
+|{{Not okay}}
+|{{Not okay}}
+|{{Not okay}}
+|{{Not okay}}
+|{{Map|mapID=-1|mtype=pin|type=maplink|text=Map|desc=Tear of the Soul<br>(level 61)|2318,2773}}
+|-
+|{{ilinkt|Rellekka}}
+|62
+|Completion of [[The Fremennik Trials]]
+|{{Okay}}
+|{{Okay}}
+|{{Okay}}
+|{{Okay}}
+|{{Not okay}}
+|{{Not okay}}
+|{{Map|mapID=-1|mtype=pin|type=maplink|text=Map|desc=Rellekka<br>(level 62)|2630,3705}}
+|-
+|{{ilinkt|Wintumber Island}}
+|63
+|{{NA}}
+|{{Not okay}}
+|{{Not okay}}
+|{{Not okay}}
+|{{Not okay}}
+|{{Not okay}}
+|{{Not okay}}
+|{{Map|mapID=-1|mtype=pin|type=maplink|text=Map|desc=Wintumber Island<br>(level 63)|2057,2605}}
+|-
+|{{ilinkt|The Crown Jewel}}
+|64
+|{{NA}}
+|{{Not okay}}
+|{{Not okay}}
+|{{Not okay}}
+|{{Not okay}}
+|{{Not okay}}
+|{{Not okay}}
+|{{Map|mapID=-1|mtype=pin|type=maplink|text=Map|desc=The Crown Jewel<br>(level 64)|1765,2658}}
+|-
+|{{ilinkt|Etceteria}}
+|65
+|Completion of [[Royal Trouble]]
+|{{Not okay}}
+|{{Okay}}
+|{{Okay}}
+|{{Okay}}
+|{{Not okay}}
+|{{Okay}}
+|{{Map|mapID=-1|mtype=pin|type=maplink|text=Map|desc=Etceteria<br>(level 65)|2613,3840}}
+|-
+|{{ilinkt|Port Tyras}}
+|66
+|Completion of [[Regicide]]
+|{{Not okay}}
+|{{Okay}}
+|{{Okay}}
+|{{Okay}}
+|{{Not okay}}
+|{{Not okay}}
+|{{Map|mapID=-1|mtype=pin|type=maplink|text=Map|desc=Port Tyras<br>(level 66)|2144,3120}}
+|-
+|{{ilinkt|Lledrith Island}}
+|66
+|{{NA}}
+|{{Not okay}}
+|{{Not okay}}
+|{{Not okay}}
+|{{Not okay}}
+|{{Not okay}}
+|{{Not okay}}
+|{{Map|mapID=-1|mtype=pin|type=maplink|text=Map|desc=Lledrith Island<br>(level 66)|2097,3187}}
+|-
+|{{ilinkt|Deepfin Point}}
+|67
+|{{NA}}
+|{{Okay}}
+|{{Okay}}
+|{{Okay}}
+|{{Okay}}
+|{{Not okay}}
+|{{Okay}}
+|{{Map|mapID=-1|mtype=pin|type=maplink|text=Map|desc=Deepfin Point<br>(level 67)|1923,2758}}
+|-
+|{{ilinkt|Jatizso}}
+|68
+|Completion of [[The Fremennik Isles]]
+|{{Not okay}}
+|{{Not okay}}
+|{{Okay}}
+|{{Okay}}
+|{{Not okay}}
+|{{Okay}}<ref name=":0">Requires completion of [[The Fremennik Trials]]</ref>
+|{{Map|mapID=-1|mtype=pin|type=maplink|text=Map|desc=Jatizso<br>(level 68)|2412,3780}}
+|-
+|{{ilinkt|Neitiznot}}
+|68
+|Completion of [[The Fremennik Isles]]
+|{{Not okay}}
+|{{Not okay}}
+|{{Okay}}
+|{{Okay}}
+|{{Not okay}}
+|{{Okay}}<ref name=":0" />
+|{{Map|mapID=-1|mtype=pin|type=maplink|text=Map|desc=Netiznot<br>(level 68)|2309,3782}}
+|-
+|{{ilinkt|Rainbow's End}}
+|69
+|{{NA}}
+|{{Not okay}}
+|{{Not okay}}
+|{{Not okay}}
+|{{Not okay}}
+|{{Not okay}}
+|{{Not okay}}
+|{{Map|mapID=-1|mtype=pin|type=maplink|text=Map|desc=Rainbow's End<br>(level 69)|2345,2269}}
+|-
+|{{ilinkt|Prifddinas}}
+|70
+|Completion of [[Song of the Elves]]
+|{{Okay}}
+|{{Okay}}
+|{{Okay}}
+|{{Okay}}
+|{{Not okay}}
+|{{Okay}}
+|{{Map|mapID=-1|mtype=pin|type=maplink|text=Map|desc=Prifddinas<br>(level 70)|2158,3324}}
+|-
+|{{ilinkt|Sunbleak Island}}
+|72
+|{{NA}}
+|{{Not okay}}
+|{{Not okay}}
+|{{Not okay}}
+|{{Not okay}}
+|{{Not okay}}
+|{{Not okay}}
+|{{Map|mapID=-1|mtype=pin|type=maplink|text=Map|desc=Sunbleak Island<br>(level 72)|2189,2326}}
+|-
+|{{ilinkt|Ynysdail}}
+|73
+|{{NA}}
+|{{Not okay}}
+|{{Not okay}}
+|{{Not okay}}
+|{{Not okay}}
+|{{Not okay}}
+|{{Not okay}}
+|{{Map|mapID=-1|mtype=pin|type=maplink|text=Map|desc=Ynysdail<br>(level 73)|2222,3464}}
+|-
+|{{ilinkt|Waterbirth Island}}
+|74
+|Completion of [[The Fremennik Trials]]
+|{{Not okay}}
+|{{Not okay}}
+|{{Not okay}}
+|{{Not okay}}
+|{{Not okay}}
+|{{Not okay}}
+|{{Map|mapID=-1|mtype=pin|type=maplink|text=Map|desc=Waterbirth Island<br>(level 74)|2543,3765}}
+|-
+|{{ilinkt|Piscatoris}}
+|75
+|Completion of [[Swan Song]]
+|{{Not okay}}
+|{{Not okay}}
+|{{Okay}}
+|{{Okay}}
+|{{Not okay}}
+|{{Okay}}
+|{{Map|mapID=-1|mtype=pin|type=maplink|text=Map|desc=Piscatoris<br>(level 75)|2304,3689}}
+|-
+|{{ilinkt|Lunar Isle}}
+|76
+|Completion of [[Lunar Diplomacy]]
+|{{Not okay}}
+|{{Okay}}
+|{{Okay}}
+|{{Okay}}
+|{{Not okay}}
+|{{Okay}}
+|{{Map|mapID=-1|mtype=pin|type=maplink|text=Map|desc=Lunar Isle<br>(level 76)|2152,3881}}
+|-
+|{{ilinkt|Buccaneers' Haven}}
+|76
+|{{NA}}
+|{{Not okay}}
+|{{Not okay}}
+|{{Not okay}}
+|{{Not okay}}
+|{{Not okay}}
+|{{Not okay}}
+|{{Map|mapID=-1|mtype=pin|type=maplink|text=Map|desc=Buccaneers' Haven<br>(level 76)|2080,3690}}
+|-
+|{{ilinkt|Drumstick Isle}}
+|79
+|{{NA}}
+|{{Not okay}}
+|{{Not okay}}
+|{{Not okay}}
+|{{Not okay}}
+|{{Not okay}}
+|{{Not okay}}
+|{{Map|mapID=-1|mtype=pin|type=maplink|text=Map|desc=Drumstick Isle<br>(level 79)|2150,3529}}
+|-
+|{{ilinkt|Weiss}}
+|80
+|Completion of [[Making Friends with My Arm]]
+|{{Not okay}}
+|{{Not okay}}
+|{{Not okay}}
+|{{Not okay}}
+|{{Not okay}}
+|{{Not okay}}
+|{{Map|mapID=-1|mtype=pin|type=maplink|text=Map|desc=Weiss<br>(level 80)|2861,3971}}
+|-
+|{{ilinkt|Brittle Isle}}
+|81
+|{{NA}}
+|{{Not okay}}
+|{{Not okay}}
+|{{Not okay}}
+|{{Not okay}}
+|{{Not okay}}
+|{{Not okay}}
+|{{Map|mapID=-1|mtype=pin|type=maplink|text=Map|desc=Brittle Isle<br>(level 81)|1954,4055}}
+|-
+|{{ilinkt|Grimstone}}
+|87
+|{{NA}}
+|{{Not okay}}
+|{{Not okay}}
+|{{Not okay}}
+|{{Not okay}}
+|{{Not okay}}
+|{{Not okay}}
+|{{Map|mapID=-1|mtype=pin|type=maplink|text=Map|desc=Grimstone<br>(level 87)|2928,4055}}
+|}
+{{Reflist}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 3 December 2025
+|update = Sailing XP Review & Further Fixes
+|change = Players should no longer find themselves logging in at the last port that they visited if they logged out with their boat docked at an island's mooring point.
+}}
+{{Subject changes footer}}
+
+{{Sailing}}

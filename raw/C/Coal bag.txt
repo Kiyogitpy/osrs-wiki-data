@@ -1,0 +1,256 @@
+{{External|rs}}
+{{Redirect|Coal sack|the reward from the [[2022 Christmas event]]|Sack of coal}}
+{{Infobox Item
+|version1 = Closed
+|version2 = Open
+|name1 = Coal bag
+|name2 = Open coal bag
+|image1 = [[File:Coal bag.png]]
+|image2 = [[File:Open coal bag.png]]
+|release1 = [[15 May]] [[2014]]
+|release2 = [[23 January]] [[2020]]
+|update1 = Coal & gem bags and Attack options
+|update2 = Wiki Integration
+|members = Yes
+|quest = No
+|tradeable = No
+|equipable = No
+|stackable = No
+|noteable = No
+|options1 = Fill, Open, Check, Empty, Destroy
+|options2 = Fill, Close, Check, Empty, Destroy
+|destroy = You will have to buy another coal bag from Prospector Percy.
+|examine = You can carry coal in here.
+|value = 100
+|weight = 10.000
+|id1 = 12019
+|id2 = 24480
+|leagueRegion = asgarnia
+}}
+{{Synced switch
+|version1 = [[File:Coal bag detail.png|left|155px]]
+|version2 = [[File:Open coal bag detail.png|left|160px]]
+}}
+The '''coal bag''' is a reward purchasable from [[Prospector Percy's Nugget Shop]] for 100 [[golden nugget]]s. The coal bag holds up to 27 pieces of [[coal]] (36 if a [[Smithing cape]] is equipped). When smelting or [[superheat]]ing, coal in the bag will be used after the coal in the [[inventory]]. It is refillable just like [[essence pouch]]es, though unlike an essence pouch, it does not [[Degradation|degrade]]. This is useful for both mining and smithing as it effectively doubles the amount of coal a player can carry and thus the number of bars a player can make per inventory of ore. Coal placed inside the bag will not add additional weight to your character until removed from the coal bag.
+
+Players can right-click to open the bag, which will have coal that the player mines from [[coal rocks]] be automatically placed inside the bag, providing there is space for it.
+
+Alternatively, players can '''hold-shift and left-click to empty''' the coal bag without the need to right-click, if "''shift click to drop items''" is enabled in the settings.
+
+Only one coal bag may be in the player's possession at any time. It cannot be traded or dropped but it can be destroyed if it is empty. Players may sell their coal bag back to Percy in exchange for golden nuggets equal to 80% of its original cost (80 [[Golden nugget|golden nuggets]]). 
+
+{{Colour|Red|'''Warning:'''}} Attempting to use [[alchemy spells]] on the coal bag will destroy it regardless of whether or not there was any coal in it.
+
+==Optimal inventory setup==
+In the following charts, the first column identifies the type of bar to be made, the second indicates how many pieces of coal should be in each bag, the third represents how many of the primary ore ([[Iron bar|Iron]], [[Lovakite bar|Lovakite]], [[Mithril bar|Mithril]], [[Adamantite bar|Adamantite]], [[Runite bar|Runite]]) is required, the fourth represents how many free inventory slots remain because they were not needed for ore or coal, the fifth shows how many bars are produced, and the last indicates the experience received from smelting the full load if the coal in the bag is used.
+
+Note that smelting some of the higher ores leave several free inventory spaces. To make the best use of inventory space, the ores should be mixed instead of using just the one type of ore. For example, using 27 + 15 coal, 7 adamantite ore, 4 coals + 1 mithril ore or 5 gold ores at a normal furnace would leave no empty inventory space. This method however takes more clicking.
+
+'''[[Blast Furnace]] (starting with an empty inventory)'''
+{|class="wikitable align-left-1 align-left-3" style="text-align:center;"
+!Bar Type
+!Coal Needed (In Bag+In Inventory=Total)
+!Primary Ore
+!# of Free Inventory Spaces
+!Bar Yield
+!Smithing Experience
+|-
+|{{plink|Steel bar|txt=Steel}}
+|27 + 0 = 27
+|27 {{plink|Iron ore}}
+|0
+|27
+|472.5
+|-
+|{{plink|Mithril bar|txt=Mithril}}
+|27 + 9 = 36
+|18 {{plink|Mithril ore}}
+|0
+|18
+|540
+|-
+|{{plink|Adamantite bar|txt=Adamantite}}
+|27 + 12 = 39
+|13 {{plink|Adamantite ore}}
+|2
+|13
+|487.5
+|-
+|{{plink|Runite bar|txt=Runite}}
+|27 + 13 = 40
+|10 {{plink|Runite ore}}
+|4
+|10
+|500
+|}
+
+'''Normal [[furnace]]s (starting with an empty inventory)'''
+{|class="wikitable align-left-1 align-left-3" style="text-align:center;"
+!Bar Type
+!Coal Needed (In Bag+In Inventory=Total)
+!Primary Ore
+!# of Free Inventory Spaces
+!Bar Yield
+!Smithing Experience
+!Smithing XP without bag
+|-
+|{{plink|Steel bar|txt=Steel}}
+|27 + 9 = 36
+|18 {{plink|Iron ore}}
+|0
+|18
+|315
+|157.5
+|-
+|{{plink|Lovakite bar|txt=Lovakite}}<ref>Can only be smelted in the [[Lovakite furnace]] in [[Lovakengj]].</ref>
+|27 + 9 = 36
+|18 {{plink|Lovakite ore}}
+|0
+|18
+|360
+|180
+|-
+|{{plink|Mithril bar|txt=Mithril}}
+|27 + 13 = 40
+|10 {{plink|Mithril ore}}
+|4
+|10
+|300
+|150
+|-
+|{{plink|Adamantite bar|txt=Adamantite}}
+|27 + 15 = 42
+|7 {{plink|Adamantite ore}}
+|5
+|7
+|262.5
+|150
+|-
+|{{plink|Runite bar|txt=Runite}}
+|27 + 21 = 48
+|6 {{plink|Runite ore}}
+|0
+|6
+|300
+|150
+|}
+{{Reflist}}
+
+'''[[Superheat Item]] (starting with nature runes and a fire staff equipped)'''
+
+{|class="wikitable align-left-1 align-left-3" style="text-align:center;"
+!Bar Type
+!Coal Needed (In Bag+In Inventory=Total)
+!Primary Ore
+!# of Free Inventory Spaces
+!Bar Yield
+!Smithing Experience
+!Magic Experience
+|-
+|{{plink|Steel bar|txt=Steel}}
+|27 + 7 = 34
+|17 {{plink|Iron ore}}
+|2
+|17
+|297.5
+|901
+|-
+|{{plink|Lovakite bar|txt=Lovakite}}
+|27 + 7 = 34
+|17 {{plink|Lovakite ore}}
+|2
+|17
+|340
+|901
+|-
+|{{plink|Mithril bar|txt=Mithril}}
+|27 + 13 = 40
+|10 {{plink|Mithril ore}}
+|3
+|10
+|300
+|530
+|-
+|{{plink|Adamantite bar|txt=Adamantite}}
+|27 + 15 = 42
+|7 {{plink|Adamantite ore}}
+|4
+|7
+|262.5
+|371
+|-
+|{{plink|Runite bar|txt=Runite}}
+|27 + 13 = 40
+|5 {{plink|Runite ore}}
+|7
+|5
+|250
+|265
+|}
+
+==Shop locations==
+{{Store locations list|Coal bag}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 8 May 2024
+|update = Project Rebalance: Skilling & Poll 81 MTA Changes
+|change = The coal bag now gives more of its feedback messages via chat rather than via disruptive pop-up messages.
+}}
+{{Subject changes
+|date = 24 January 2024
+|update = Scurrius, the Rat King
+|change = [[Bank]] placeholders for [[coal]] will now be maintained when withdrawing all coal into the coal bag.
+}}
+{{Subject changes
+|date = 30 September 2020
+|update = Last Poll 72 Updates
+|poll =
+|change = Coal bags can no longer be filled from the Bank Deposit Box interface.
+}}
+{{Subject changes
+|date = 16 September 2020
+|update = Poll 72 Updates
+|poll = Old School Content Poll 72: Costume Rooms & Skilling
+|change = Players can now fill and empty a coal bag while inside their bank.
+}}
+{{Subject changes
+|date = 18 June 2020
+|update = Poll 71 and Darkmeyer Updates
+|poll =
+|change = The Coal Bag will now notify players of how many coal it is holding via the game chatbox rather than the chat dialogue box so as to prevent players from being interrupted.
+}}
+{{subject changes
+|date = 5 March 2020
+|update = Phosani's Nightmare and Tinted Hitsplats
+|change = The opened variant's name was changed from "Opened coal bag" to "Open coal bag".
+}}
+{{Subject changes
+|date = 23 January 2020
+|update = Wiki Integration
+|poll = Old School Content Poll 69: Game Improvements
+|change = 
+*Open and closed versions have been added, which allows coal that the player mines be automatically placed inside the bag while opened, providing there is space for it.
+*Open was added as a right-click option.
+}}
+{{Subject changes
+|date = 22 February 2018
+|update = Old School RuneScape's 5th Birthday
+|poll = Quality of Life - Skilling Suggestions 2018
+|change = Emptying the contents of the coal bag into the inventory can now be done by holding down shift and left-clicking it if shift-click dropping is enabled.
+}}
+{{Subject changes
+|date = 20 November 2014
+|update = Instanced Corp & Packs
+|poll = Old School Content Poll 27
+|change = Coal bags now have an 'empty' option when you have the bank interface open.
+}}
+{{Subject changes footer}}
+
+==Trivia==
+* In ''RuneScape 3'', the Coal bag used to be a purchasable reward from {{RSL|Dungeoneering}} and could hold 81 pieces of coal. This item was removed from the game in early 2019 with the release of new Mining and Smithing systems.
+
+{{Storage Items}}
+{{Motherlode Mine}}
+[[Category:Collection log items]]

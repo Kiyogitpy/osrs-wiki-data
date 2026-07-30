@@ -1,0 +1,405 @@
+{{Infobox Item
+|version1 = Uncharged
+|version2 = Charged
+|name = Alchemist's amulet
+|image1 = [[File:Alchemist's amulet (uncharged).png]]
+|image2 = [[File:Alchemist's amulet (charged).png]]
+|release = [[25 September]] [[2024]]
+|update = Varlamore: The Rising Darkness is OUT NOW
+|members = Yes
+|quest = No
+|tradeable = No
+|bankable = Yes
+|equipable = Yes
+|stackable = No
+|noteable = No
+|options1 = Wear, Charge, Drop
+|options2 = Wear, Check, Charge, Uncharge
+|examine = Useful when making potions - has the chance of giving an extra dose.
+|value = 1050
+|alchable = No
+|weight = 0.007
+|id1 = 29988
+|id2 = 29990
+|leagueRegion = Varlamore
+}}
+{{Synced switch
+|version1 = [[File:Alchemist's amulet (uncharged) detail.png|120px|left]]
+|version2 = [[File:Alchemist's amulet (charged) detail.png|120px|left]]
+}}
+The '''alchemist's amulet''' is an item purchased from the [[Mixology Rewards]] shop with 6,900 [[Mox resin]], 5,650 [[Aga resin]], and 7,400 [[Lye resin]], which are earned from participating in the [[Mastering Mixology]] minigame. While the amulet is equipped, there is a 15% chance the player will create a potion with an extra dose when brewing potions (but with no extra experience), which consumes one charge. This effect works when adding secondaries to potions with fewer than 4 doses, such as [[anti-venom]] and [[stamina potion]]s.
+
+When first purchased, the amulet is pre-charged with 50 uses. Additional charges can be added by using [[Amulet of chemistry|amulets of chemistry]] on it, each giving 10 charges, up to a maximum of 5,000. On average, each Amulet of chemistry added will last for ~67 potions made, giving a fully charged Alchemist's amulet ~33,333 potions made, of which 5,000 will have an extra dose.
+
+When the player uncharges the amulet, it returns amulets of chemistry in noted form, equal to the number of charges divided by 10 (rounded down).
+
+Unlike the amulet of chemistry, there is no option on the amulet to stop the player from making potions once it has depleted all charges.
+
+If killed by a player while wearing this amulet unprotected, it will appear at your gravestone with 0 charges. 
+
+==Combat stats==
+{{Infobox Bonuses
+|version1 = Uncharged
+|version2 = Charged
+|astab = 0
+|aslash = 0
+|acrush = 0
+|amagic = 0
+|arange = 0
+|dstab = 0
+|dslash = 0
+|dcrush = 0
+|dmagic = 0
+|drange = 0
+|str = 0
+|rstr = 0
+|mdmg = 0
+|prayer = 0
+|slot = neck
+|image1 = [[File:Alchemist's amulet (uncharged) equipped male.png|130px]]
+|image2 = [[File:Alchemist's amulet (charged) equipped male.png|130px]]
+|altimage1 = [[File:Alchemist's amulet (uncharged) equipped female.png|120px]]
+|altimage2 = [[File:Alchemist's amulet (charged) equipped female.png|120px]]
+}}
+
+==Mechanics==
+The alchemist's amulet provides no benefit when making potions that always output 4 doses, including [[antidote+]], [[antidote++]], [[anti-venom+]], [[super combat potion]], and [[super antifire]]. The amulet will not trigger when creating [[Guthix rest]] tea; the player will always create a 3 dose cup.
+<!-- The following potions need to be checked for effectiveness, and added to the table if it is: Magic essence, Sanfew serum -->
+
+When used with potion recipes that create a variable number of doses, the amulet will only trigger if the input potion is less than 4 doses. These potions include [[stamina potion]], [[extended stamina potion]], [[extreme energy potion]], [[forgotten brew]], [[extended antifire]], [[extended super antifire]], [[anti-venom]], [[extended anti-venom+]], and all of the [[Divine potion|divine potions]].  Because the amulet effect always adds one dose, making any of these potions with fewer doses increases average bonus yield per dose but takes significantly more time than processing 4-dose potions - a tradeoff that may be valuable for [[ironmen]] or to maximise profit of [[crystal dust]].
+
+{|class="wikitable"
+! !! 3-dose !! 2-dose !! 1-dose
+|-
+! Bonus yield per dose
+| 5% || 7.5% || 15%
+|-
+! Extra time taken
+| 33% || 100% || 300%
+|}
+
+Despite not being a potion, the amulet also affects [[Haemostatic dressing]], creating 4 'doses' instead of 3.
+
+==Profit==
+Since each [[amulet of chemistry]] adds ten charges, whereas the amulet of chemistry itself only has 5 charges, the cost per charge of using the Alchemist's amulet is effectively half that of the amulet of chemistry. When using the amulet for solely profit, it should only be used when a single dose of the potion you make has a value of more than 1/10th of the requisite amulet of chemistry's worth ({{NoCoins|{{#vardefineecho:amulet|{{GEP|Amulet of chemistry|0.1}}}}|c}}).
+
+{| class="wikitable sortable align-center-1 align-left-2" style="text-align:right;"
+! colspan="2" rowspan="2" | Potion
+! rowspan="2" | {{SCP|Herblore}} Level
+! colspan="2" | Single dose (1)
+! colspan="2" | One dose of (4){{efn|Typically more accurate as they are traded more often.}}
+|-
+! [[Grand Exchange|GE]] Price
+! Profit
+! [[Grand Exchange|GE]] Price
+! Profit
+|-
+| {{plinkt|Attack potion}}
+| 3
+| {{Coins|{{GEP|Attack potion(1)}}}} || {{Coins|{{GEP|Attack potion(1)}}-{{#var:amulet}}}}
+| {{Coins|{{GEP|Attack potion(4)|.25}}}} || {{Coins|{{GEP|Attack potion(4)|.25}}-{{#var:amulet}}}}
+|-
+| {{plinkt|Antipoison}}
+| 5
+| {{Coins|{{GEP|Antipoison(1)}}}} || {{Coins|{{GEP|Antipoison(1)}}-{{#var:amulet}}}}
+| {{Coins|{{GEP|Antipoison(4)|.25}}}} || {{Coins|{{GEP|Antipoison(4)|.25}}-{{#var:amulet}}}}
+|-
+| {{plinkt|Relicym's balm}}
+| 8
+| {{Coins|{{GEP|Relicym's balm(1)}}}} || {{Coins|{{GEP|Relicym's balm(1)}}-{{#var:amulet}}}}
+| {{Coins|{{GEP|Relicym's balm(4)|.25}}}} || {{Coins|{{GEP|Relicym's balm(4)|.25}}-{{#var:amulet}}}}
+|-
+| {{plinkt|Strength potion}}
+| 12
+| {{Coins|{{GEP|Strength potion(1)}}}} || {{Coins|{{GEP|Strength potion(1)}}-{{#var:amulet}}}}
+| {{Coins|{{GEP|Strength potion(4)|.25}}}} || {{Coins|{{GEP|Strength potion(4)|.25}}-{{#var:amulet}}}}
+|-
+| {{plinkt|Serum 207}}
+| 15
+| {{Coins|{{GEP|Serum 207 (1)}}}} || {{Coins|{{GEP|Serum 207 (1)}}-{{#var:amulet}}}}
+| {{Coins|{{GEP|Serum 207 (4)|.25}}}} || {{Coins|{{GEP|Serum 207 (4)|.25}}-{{#var:amulet}}}}
+|-
+| {{plinkt|Compost potion}}
+| 22
+| {{Coins|{{GEP|Compost potion(1)}}}} || {{Coins|{{GEP|Compost potion(1)}}-{{#var:amulet}}}}
+| {{Coins|{{GEP|Compost potion(4)|.25}}}} || {{Coins|{{GEP|Compost potion(4)|.25}}-{{#var:amulet}}}}
+|-
+| {{plinkt|Restore potion}}
+| 22
+| {{Coins|{{GEP|Restore potion(1)}}}} || {{Coins|{{GEP|Restore potion(1)}}-{{#var:amulet}}}}
+| {{Coins|{{GEP|Restore potion(4)|.25}}}} || {{Coins|{{GEP|Restore potion(4)|.25}}-{{#var:amulet}}}}
+|-
+| {{plinkt|Guthix balance}}
+| 22
+| {{Coins|{{GEP|Guthix balance(1)}}}} || {{Coins|{{GEP|Guthix balance(1)}}-{{#var:amulet}}}}
+| {{Coins|{{GEP|Guthix balance(4)|.25}}}} || {{Coins|{{GEP|Guthix balance(4)|.25}}-{{#var:amulet}}}}
+|-
+| {{plinkt|Energy potion}}
+| 26
+| {{Coins|{{GEP|Energy potion(1)}}}} || {{Coins|{{GEP|Energy potion(1)}}-{{#var:amulet}}}}
+| {{Coins|{{GEP|Energy potion(4)|.25}}}} || {{Coins|{{GEP|Energy potion(4)|.25}}-{{#var:amulet}}}}
+|-
+| {{plinkt|Defence potion}}
+| 30
+| {{Coins|{{GEP|Defence potion(1)}}}} || {{Coins|{{GEP|Defence potion(1)}}-{{#var:amulet}}}}
+| {{Coins|{{GEP|Defence potion(4)|.25}}}} || {{Coins|{{GEP|Defence potion(4)|.25}}-{{#var:amulet}}}}
+|-
+| {{plinkt|Agility potion}}
+| 34
+| {{Coins|{{GEP|Agility potion(1)}}}} || {{Coins|{{GEP|Agility potion(1)}}-{{#var:amulet}}}}
+| {{Coins|{{GEP|Agility potion(4)|.25}}}} || {{Coins|{{GEP|Agility potion(4)|.25}}-{{#var:amulet}}}}
+|-
+| {{plinkt|Combat potion}}
+| 36
+| {{Coins|{{GEP|Combat potion(1)}}}} || {{Coins|{{GEP|Combat potion(1)}}-{{#var:amulet}}}}
+| {{Coins|{{GEP|Combat potion(4)|.25}}}} || {{Coins|{{GEP|Combat potion(4)|.25}}-{{#var:amulet}}}}
+|-
+| {{plinkt|Prayer potion}}
+| 38
+| {{Coins|{{GEP|Prayer potion(1)}}}} || {{Coins|{{GEP|Prayer potion(1)}}-{{#var:amulet}}}}
+| {{Coins|{{GEP|Prayer potion(4)|.25}}}} || {{Coins|{{GEP|Prayer potion(4)|.25}}-{{#var:amulet}}}}
+|-
+| {{plinkt|Super attack}}
+| 45
+| {{Coins|{{GEP|Super attack(1)}}}} || {{Coins|{{GEP|Super attack(1)}}-{{#var:amulet}}}}
+| {{Coins|{{GEP|Super attack(4)|.25}}}} || {{Coins|{{GEP|Super attack(4)|.25}}-{{#var:amulet}}}}
+|-
+| {{plinkt|Goblin potion}}
+| 47
+| {{Coins|0}}|| {{Coins|-{{GEP|amulet of chemistry}}/10}}
+| {{Coins|0}}|| {{Coins|-{{GEP|amulet of chemistry}}/10}}
+|-
+| {{plinkt|Superantipoison}}
+| 48
+| {{Coins|{{GEP|Superantipoison(1)}}}} || {{Coins|{{GEP|Superantipoison(1)}}-{{#var:amulet}}}}
+| {{Coins|{{GEP|Superantipoison(4)|.25}}}} || {{Coins|{{GEP|Superantipoison(4)|.25}}-{{#var:amulet}}}}
+|-
+| {{plinkt|Fishing potion}}
+| 50
+| {{Coins|{{GEP|Fishing potion(1)}}}} || {{Coins|{{GEP|Fishing potion(1)}}-{{#var:amulet}}}}
+| {{Coins|{{GEP|Fishing potion(4)|.25}}}} || {{Coins|{{GEP|Fishing potion(4)|.25}}-{{#var:amulet}}}}
+|-
+| {{plinkt|Super energy}}
+| 52
+| {{Coins|{{GEP|Super energy(1)}}}} || {{Coins|{{GEP|Super energy(1)}}-{{#var:amulet}}}}
+| {{Coins|{{GEP|Super energy(4)|.25}}}} || {{Coins|{{GEP|Super energy(4)|.25}}-{{#var:amulet}}}}
+|-
+| {{plinkt|Hunter potion}}
+| 53
+| {{Coins|{{GEP|Hunter potion(1)}}}} || {{Coins|{{GEP|Hunter potion(1)}}-{{#var:amulet}}}}
+| {{Coins|{{GEP|Hunter potion(4)|.25}}}} || {{Coins|{{GEP|Hunter potion(4)|.25}}-{{#var:amulet}}}}
+|-
+| {{plinkt|Goading potion}}
+| 54
+| {{Coins|{{GEP|Goading potion(1)}}}} || {{Coins|{{GEP|Goading potion(1)}}-{{#var:amulet}}}}
+| {{Coins|{{GEP|Goading potion(4)|.25}}}} || {{Coins|{{GEP|Goading potion(4)|.25}}-{{#var:amulet}}}}
+|-
+| {{plinkt|Super strength}}
+| 55
+| {{Coins|{{GEP|Super strength(1)}}}} || {{Coins|{{GEP|Super strength(1)}}-{{#var:amulet}}}}
+| {{Coins|{{GEP|Super strength(4)|.25}}}} || {{Coins|{{GEP|Super strength(4)|.25}}-{{#var:amulet}}}}
+|-
+| {{plinkt|Haemostatic dressing}}
+| 56
+| {{Coins|{{GEP|Haemostatic dressing (1)}}}} || {{Coins|{{GEP|Haemostatic dressing (1)}}-{{#var:amulet}}}}
+| {{Coins|{{GEP|Haemostatic dressing (4)|.25}}}} || {{Coins|{{GEP|Haemostatic dressing (4)|.25}}-{{#var:amulet}}}}
+|-
+| {{plinkt|Prayer regeneration potion}}
+| 58
+| {{Coins|{{GEP|Prayer regeneration potion(1)}}}} || {{Coins|{{GEP|Prayer regeneration potion(1)}}-{{#var:amulet}}}}
+| {{Coins|{{GEP|Prayer regeneration potion(4)|.25}}}} || {{Coins|{{GEP|Prayer regeneration potion(4)|.25}}-{{#var:amulet}}}}
+|-
+| {{plinkt|Super fishing potion}}
+| 62
+| {{Coins|{{GEP|Super fishing potion(1)}}}} || {{Coins|{{GEP|Super fishing potion(1)}}-{{#var:amulet}}}}
+| {{Coins|{{GEP|Super fishing potion(4)|.25}}}} || {{Coins|{{GEP|Super fishing potion(4)|.25}}-{{#var:amulet}}}}
+|-
+| {{plinkt|Super restore}}
+| 63
+| {{Coins|{{GEP|Super restore(1)}}}} || {{Coins|{{GEP|Super restore(1)}}-{{#var:amulet}}}}
+| {{Coins|{{GEP|Super restore(4)|.25}}}} || {{Coins|{{GEP|Super restore(4)|.25}}-{{#var:amulet}}}}
+|-
+| {{plinkt|Sanfew serum}}
+| 65
+| {{Coins|{{GEP|Sanfew serum(1)}}}} || {{Coins|{{GEP|Sanfew serum(1)}}-{{#var:amulet}}}}
+| {{Coins|{{GEP|Sanfew serum(4)|.25}}}} || {{Coins|{{GEP|Sanfew serum(4)|.25}}-{{#var:amulet}}}}
+|-
+|{{plinkt|Super defence}}
+| 66
+| {{Coins|{{GEP|Super defence(1)}}}} || {{Coins|{{GEP|Super defence(1)}}-{{#var:amulet}}}}
+| {{Coins|{{GEP|Super defence(4)|.25}}}} || {{Coins|{{GEP|Super defence(4)|.25}}-{{#var:amulet}}}}
+|-
+| {{plinkt|Extreme energy potion}}{{efn|name="variable"}}
+| 66
+| {{Coins|{{GEP|Extreme energy potion(1)}}}} || {{Coins|{{GEP|Extreme energy potion(1)}}-{{#var:amulet}}}}
+| {{Coins|{{GEP|Extreme energy potion(4)|.25}}}} || {{Coins|{{GEP|Extreme energy potion(4)|.25}}-{{#var:amulet}}}}
+|-
+|{{plinkt|Super hunter potion}}
+| 67
+| {{Coins|{{GEP|Super hunter potion(1)}}}} || {{Coins|{{GEP|Super hunter potion(1)}}-{{#var:amulet}}}}
+| {{Coins|{{GEP|Super hunter potion(4)|.25}}}} || {{Coins|{{GEP|Super hunter potion(4)|.25}}-{{#var:amulet}}}}
+|-
+| {{plinkt|Antifire potion}}
+| 69
+| {{Coins|{{GEP|Antifire potion(1)}}}} || {{Coins|{{GEP|Antifire potion(1)}}-{{#var:amulet}}}}
+| {{Coins|{{GEP|Antifire potion(4)|.25}}}} || {{Coins|{{GEP|Antifire potion(4)|.25}}-{{#var:amulet}}}}
+|-
+| {{plinkt|Divine super attack potion}}{{efn|These potions require using input with less than 4 doses. See mechanics section above.|name="variable"}}
+| 70
+| {{Coins|{{GEP|Divine super attack potion(1)}}}} || {{Coins|{{GEP|Divine super attack potion(1)}}-{{#var:amulet}}}}
+| {{Coins|{{GEP|Divine super attack potion(4)|.25}}}} || {{Coins|{{GEP|Divine super attack potion(4)|.25}}-{{#var:amulet}}}}
+|-
+| {{plinkt|Divine super strength potion}}{{efn|name="variable"}}
+| 70
+| {{Coins|{{GEP|Divine super strength potion(1)}}}} || {{Coins|{{GEP|Divine super strength potion(1)}}-{{#var:amulet}}}}
+| {{Coins|{{GEP|Divine super strength potion(4)|.25}}}} || {{Coins|{{GEP|Divine super strength potion(4)|.25}}-{{#var:amulet}}}}
+|-
+| {{plinkt|Divine super defence potion}}{{efn|name="variable"}}
+| 70
+| {{Coins|{{GEP|Divine super defence potion(1)}}}} || {{Coins|{{GEP|Divine super defence potion(1)}}-{{#var:amulet}}}}
+| {{Coins|{{GEP|Divine super defence potion(4)|.25}}}} || {{Coins|{{GEP|Divine super defence potion(4)|.25}}-{{#var:amulet}}}}
+|-
+| {{plinkt|Ranging potion}}
+| 72
+| {{Coins|{{GEP|Ranging potion(1)}}}} || {{Coins|{{GEP|Ranging potion(1)}}-{{#var:amulet}}}}
+| {{Coins|{{GEP|Ranging potion(4)|.25}}}} || {{Coins|{{GEP|Ranging potion(4)|.25}}-{{#var:amulet}}}}
+|-
+| {{plinkt|Divine ranging potion}}{{efn|name="variable"}}
+| 74
+| {{Coins|{{GEP|Divine ranging potion(1)}}}} || {{Coins|{{GEP|Divine ranging potion(1)}}-{{#var:amulet}}}}
+| {{Coins|{{GEP|Divine ranging potion(4)|.25}}}} || {{Coins|{{GEP|Divine ranging potion(4)|.25}}-{{#var:amulet}}}}
+|-
+| {{plinkt|Magic potion}}
+| 76
+| {{Coins|{{GEP|Magic potion(1)}}}} || {{Coins|{{GEP|Magic potion(1)}}-{{#var:amulet}}}}
+| {{Coins|{{GEP|Magic potion(4)|.25}}}} || {{Coins|{{GEP|Magic potion(4)|.25}}-{{#var:amulet}}}}
+|-
+| {{plinkt|Stamina potion}}{{efn|name="variable"}}
+| 77
+| {{Coins|{{GEP|Stamina potion(1)}}}} || {{Coins|{{GEP|Stamina potion(1)}}-{{#var:amulet}}}}
+| {{Coins|{{GEP|Stamina potion(4)|.25}}}} || {{Coins|{{GEP|Stamina potion(4)|.25}}-{{#var:amulet}}}}
+|-
+| {{plinkt|Divine magic potion}}{{efn|name="variable"}}
+| 78
+| {{Coins|{{GEP|Divine magic potion(1)}}}} || {{Coins|{{GEP|Divine magic potion(1)}}-{{#var:amulet}}}}
+| {{Coins|{{GEP|Divine magic potion(4)|.25}}}} || {{Coins|{{GEP|Divine magic potion(4)|.25}}-{{#var:amulet}}}}
+|-
+| {{plinkt|Zamorak brew}}
+| 78
+| {{Coins|{{GEP|Zamorak brew(1)}}}} || {{Coins|{{GEP|Zamorak brew(1)}}-{{#var:amulet}}}}
+| {{Coins|{{GEP|Zamorak brew(4)|.25}}}} || {{Coins|{{GEP|Zamorak brew(4)|.25}}-{{#var:amulet}}}}
+|-
+| {{plinkt|Bastion potion}}
+| 80
+| {{Coins|{{GEP|Bastion potion(1)}}}} || {{Coins|{{GEP|Bastion potion(1)}}-{{#var:amulet}}}}
+| {{Coins|{{GEP|Bastion potion(4)|.25}}}} || {{Coins|{{GEP|Bastion potion(4)|.25}}-{{#var:amulet}}}}
+|-
+| {{plinkt|Battlemage potion}}
+| 80
+| {{Coins|{{GEP|Battlemage potion(1)}}}} || {{Coins|{{GEP|Battlemage potion(1)}}-{{#var:amulet}}}}
+| {{Coins|{{GEP|Battlemage potion(4)|.25}}}} || {{Coins|{{GEP|Battlemage potion(4)|.25}}-{{#var:amulet}}}}
+|-
+| {{plinkt|Saradomin brew}}
+| 81
+| {{Coins|{{GEP|Saradomin brew(1)}}}} || {{Coins|{{GEP|Saradomin brew(1)}}-{{#var:amulet}}}}
+| {{Coins|{{GEP|Saradomin brew(4)|.25}}}} || {{Coins|{{GEP|Saradomin brew(4)|.25}}-{{#var:amulet}}}}
+|-
+| {{plinkt|Extended antifire}}{{efn|name="variable"}}
+| 84
+| {{Coins|{{GEP|Extended antifire(1)}}}} || {{Coins|{{GEP|Extended antifire(1)}}-{{#var:amulet}}}}
+| {{Coins|{{GEP|Extended antifire(4)|.25}}}} || {{Coins|{{GEP|Extended antifire(4)|.25}}-{{#var:amulet}}}}
+|-
+| {{plinkt|Ancient brew}}
+| 85
+| {{Coins|{{GEP|Ancient brew(1)}}}} || {{Coins|{{GEP|Ancient brew(1)}}-{{#var:amulet}}}}
+| {{Coins|{{GEP|Ancient brew(4)|.25}}}} || {{Coins|{{GEP|Ancient brew(4)|.25}}-{{#var:amulet}}}}
+|-
+| {{plinkt|Extended stamina potion}}{{efn|name="variable"}}
+| 85
+| {{Coins|{{GEP|Extended stamina potion(1)}}}} || {{Coins|{{GEP|Extended stamina potion(1)}}-{{#var:amulet}}}}
+| {{Coins|{{GEP|Extended stamina potion(4)|.25}}}} || {{Coins|{{GEP|Extended stamina potion(4)|.25}}-{{#var:amulet}}}}
+|-
+| {{plinkt|Divine bastion potion}}{{efn|name="variable"}}
+| 86
+| {{Coins|{{GEP|Divine bastion potion(1)}}}} || {{Coins|{{GEP|Divine bastion potion(1)}}-{{#var:amulet}}}}
+| {{Coins|{{GEP|Divine bastion potion(4)|.25}}}} || {{Coins|{{GEP|Divine bastion potion(4)|.25}}-{{#var:amulet}}}}
+|-
+| {{plinkt|Divine battlemage potion}}{{efn|name="variable"}}
+| 86
+| {{Coins|{{GEP|Divine battlemage potion(1)}}}} || {{Coins|{{GEP|Divine battlemage potion(1)}}-{{#var:amulet}}}}
+| {{Coins|{{GEP|Divine battlemage potion(4)|.25}}}} || {{Coins|{{GEP|Divine battlemage potion(4)|.25}}-{{#var:amulet}}}}
+|-
+| {{plinkt|Anti-venom}}{{efn|name="variable"}}
+| 87
+| {{Coins|{{GEP|Anti-venom(1)}}}} || {{Coins|{{GEP|Anti-venom(1)}}-{{#var:amulet}}}}
+| {{Coins|{{GEP|Anti-venom(4)|.25}}}} || {{Coins|{{GEP|Anti-venom(4)|.25}}-{{#var:amulet}}}}
+|-
+| {{plinkt|Menaphite remedy}}
+| 88
+| {{Coins|{{GEP|Menaphite remedy(1)}}}} || {{Coins|{{GEP|Menaphite remedy(1)}}-{{#var:amulet}}}}
+| {{Coins|{{GEP|Menaphite remedy(4)|.25}}}} || {{Coins|{{GEP|Menaphite remedy(4)|.25}}-{{#var:amulet}}}}
+|-
+| {{plinkt|Armadyl brew}}
+| 89
+| {{Coins|{{GEP|Armadyl brew(1)}}}} || {{Coins|{{GEP|Armadyl brew(1)}}-{{#var:amulet}}}}
+| {{Coins|{{GEP|Armadyl brew(4)|.25}}}} || {{Coins|{{GEP|Armadyl brew(4)|.25}}-{{#var:amulet}}}}
+|-
+| {{plinkt|Forgotten brew}}{{efn|name="variable"}}
+| 91
+| {{Coins|{{GEP|Forgotten brew(1)}}}} || {{Coins|{{GEP|Forgotten brew(1)}}-{{#var:amulet}}}}
+| {{Coins|{{GEP|Forgotten brew(4)|.25}}}} || {{Coins|{{GEP|Forgotten brew(4)|.25}}-{{#var:amulet}}}}
+|-
+| {{plinkt|Extended anti-venom+}}{{efn|name="variable"}}
+| 94
+| {{Coins|{{GEP|Extended anti-venom+(1)}}}} || {{Coins|{{GEP|Extended anti-venom+(1)}}-{{#var:amulet}}}}
+| {{Coins|{{GEP|Extended anti-venom+(4)|.25}}}} || {{Coins|{{GEP|Extended anti-venom+(4)|.25}}-{{#var:amulet}}}}
+|-
+| {{plinkt|Divine super combat potion}}{{efn|name="variable"}}
+| 97
+| {{Coins|{{GEP|Divine super combat potion(1)}}}} || {{Coins|{{GEP|Divine super combat potion(1)}}-{{#var:amulet}}}}
+| {{Coins|{{GEP|Divine super combat potion(4)|.25}}}} || {{Coins|{{GEP|Divine super combat potion(4)|.25}}-{{#var:amulet}}}}
+|-
+| {{plinkt|Extended super antifire}}{{efn|name="variable"}}
+| 98
+| {{Coins|{{GEP|Extended super antifire(1)}}}} || {{Coins|{{GEP|Extended super antifire(1)}}-{{#var:amulet}}}}
+| {{Coins|{{GEP|Extended super antifire(4)|.25}}}} || {{Coins|{{GEP|Extended super antifire(4)|.25}}-{{#var:amulet}}}}
+|}
+{{Notelist}}
+
+==Transcript==
+{{Hastranscript|item}}
+
+==Gallery==
+<gallery mode="packed" heights="250" style="text-align:left">
+Mastering Mixology - rewards concept art.png|Concept art of various mixology rewards, by [[Mod Jerv]].
+</gallery>
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 26 March 2025
+|update = Poll 83 QoL Changes
+|change = The Alchemist's Amulet can no longer be purchased when the player has no space in their inventory.
+}}
+{{Subject changes
+|date = 12 March 2025
+|update = Permanent Deadman: World 345 Improvements
+|change = The alchemist's amulet supports a bank item option for changing charges.
+}}
+{{Subject changes
+|date = 2 October 2024
+|update = Rewards and XP Improvements - Varlamore: The Rising Darkness
+|change = 
+* The resin costs for the amulet has been adjusted:
+** Aga resin: 4,500 -> 5,650
+** Lye resin: 9,500 -> 7,400
+* The maximum number of charges was increased from 250 to 5,000.
+* A bug in which the number of charges given doesn't always match the number of amulets provided has been fixed.
+}}
+{{Subject changes footer}}
+
+{{Mastering Mixology}}
+{{Amulets}}
+{{Skilling equipment}}
+[[Category:Collection log items]]
+[[Category:Items with charges]]

@@ -1,0 +1,172 @@
+{{External|rs|dw}}
+{{Otheruses|def=no|the reward from the [[Beneath Cursed Sands]] quest|Keris partisan}}
+{{Infobox Item
+|version1 = Unpoisoned
+|version2 = Poison
+|version3 = Poison+
+|version4 = Poison++
+|bucketname1 = (unp)
+|bucketname2 = (p)
+|bucketname3 = (p+)
+|bucketname4 = (p++)
+|name1 = Keris
+|name2 = Keris(p)
+|name3 = Keris(p+)
+|name4 = Keris(p++)
+|image1 = [[File:Keris.png]]
+|image2 = [[File:Keris(p).png]]
+|image3 = [[File:Keris(p+).png]]
+|image4 = [[File:Keris(p++).png]]
+|release = [[10 January]] [[2007]]
+|update = Contact!
+|members = Yes
+|quest = [[Contact!]]
+|tradeable = No
+|equipable = Yes
+|stackable = No
+|noteable = No
+|options = Wield, Destroy
+|destroy1 = '''Before Beneath Cursed Sands:''' You can obtain another from Osman in Al Kharid.<br/>'''After Beneath Cursed Sands:''' You can obtain another from Selim in Al Kharid.
+|destroy2 = '''Before Beneath Cursed Sands:''' You can obtain another from Osman in Al Kharid. You will then need to poison it.<br/>'''After Beneath Cursed Sands:''' You can obtain another from Selim in Al Kharid. You will then need to poison it.
+|destroy3 = '''Before Beneath Cursed Sands:''' You can obtain another from Osman in Al Kharid. You will then need to poison it.<br/>'''After Beneath Cursed Sands:''' You can obtain another from Selim in Al Kharid. You will then need to poison it.
+|destroy4 = '''Before Beneath Cursed Sands:''' You can obtain another from Osman in Al Kharid. You will then need to poison it.<br/>'''After Beneath Cursed Sands:''' You can obtain another from Selim in Al Kharid. You will then need to poison it.
+|examine1 = A mystical-feeling dagger.
+|examine2 = The twisted blade is covered with a nasty poison.
+|examine3 = The twisted blade is covered with a nasty poison.
+|examine4 = The twisted blade is covered with a nasty poison.
+|value = 10000
+|weight = 0.453
+|id1 = 10581
+|id2 = 10582
+|id3 = 10583
+|id4 = 10584
+}}
+{{Synced switch
+|version1 = [[File:Keris detail.png|left|150x150px]]
+|version2 = [[File:Keris(p) detail.png|left|150x150px]]
+|version3 = [[File:Keris(p+) detail.png|left|150x150px]]
+|version4 = [[File:Keris(p++) detail.png|left|150x150px]]
+}}
+The '''keris''' is a one-handed [[stab sword]] and [[dagger]] dropped by the [[Giant Scarab]] toward the end of the [[Contact!]] quest, and is the precursor to the [[keris partisan]]. It deals 33% bonus damage against all [[Kalphite_(attribute)|kalphites and scabarites]], and has a 1/51 chance of puncturing a hole in their exoskeleton, dealing triple damage. When the special effect occurs, the chatbox will display the game message: {{mes|You slip your dagger through a gap in the creature's chitin, landing a vicious blow.}} This message is not displayed if the effect deals less than 10 damage, which can cause the activation frequency to appear lower than it is in reality.{{CiteTwitter|author=Mod Ash|url=https://twitter.com/JagexAsh/status/1632716109722923008|date=6 March 2023|archiveurl=https://reldo.runescape.wiki/i/97881|archivedate=6 March 2023|quote=The keris one works by multiplying the rolled damage by 3. Though it only tells you this has happened if the result is >10; if the keris triggers but the resulting damage is still low, you just don't get told about it.}}
+
+The keris requires 50 [[Attack]] to wield. Like most daggers, it '''can''' be [[Poison#Weapon poisoning|poisoned]]. It has offensive melee stats similar to the [[dragon dagger]] albeit slightly weaker. Its +2 [[prayer bonus]] makes it one of the three daggers to provide one, the others being [[Wolfbane]] with +5 and the [[white dagger]] with +1. It is needed to kill a [[locust rider]] for a [[Hard Desert Diary]] task.
+
+It is lost on [[death]] if it is not protected, and can be retrieved from [[Osman]], (or [[Selim]], after [[Beneath Cursed Sands]]), for a fee of {{Coins|20,000}}. Alternatively, it can be reclaimed from [[Perdu]] for a fee of {{Coins|25,000}}.
+
+==Combat stats==
+{{Infobox Bonuses
+|version1 = Unpoisoned
+|version2 = Poison
+|version3 = Poison+
+|version4 = Poison++
+|bucketname1 = (unp)
+|bucketname2 = (p)
+|bucketname3 = (p+)
+|bucketname4 = (p++)
+|astab = +40
+|aslash = +20
+|acrush = -10
+|amagic = +2
+|arange = 0
+|dstab = 0
+|dslash = 0
+|dcrush = 0
+|dmagic = +2
+|drange = 0
+|str = +30
+|rstr = 0
+|mdmg = 0
+|prayer = +2
+|slot = weapon
+|speed = 4
+|attackrange = 1
+|combatstyle = Stab Sword
+|image1 = [[File:Keris equipped.png|120px]]
+|image2 = [[File:Keris(p) equipped.png|120px]]
+|image3 = [[File:Keris(p) equipped.png|120px]]
+|image4 = [[File:Keris(p) equipped.png|120px]]
+|altimage1 = [[File:Keris equipped female.png|120px]]
+|altimage2 = [[File:Keris(p) equipped female.png|120px]]
+|altimage3 = [[File:Keris(p) equipped female.png|120px]]
+|altimage4 = [[File:Keris(p++) equipped female.png|120px]]
+}}
+
+{{CombatStyles|Stab Sword|speed=4|attackrange=1}}
+
+==Creation==
+{{Switch infobox
+|text1 = Poison
+|item1 = {{Recipe
+|members = Yes
+|ticks = 0
+|mat1 = Keris
+|mat1quantity = 1
+|mat1cost = No
+|mat2 = Weapon poison
+|mat2quantity = 1
+|output1 = Keris(p)
+|output1quantity = 1
+|output1cost = No
+}}
+|text2 = Poison+
+|item2 = {{Recipe
+|members = Yes
+|ticks = 0
+|mat1 = Keris
+|mat1quantity = 1
+|mat1cost = No
+|mat2 = Weapon poison(+)
+|mat2quantity = 1
+|output1 = Keris(p+)
+|output1quantity = 1
+|output1cost = No
+}}
+|text3 = Poison++
+|item3 = {{Recipe
+|members = Yes
+|ticks = 0
+|mat1 = Keris
+|mat1quantity = 1
+|mat1cost = No
+|mat2 = Weapon poison(++)
+|mat2quantity = 1
+|output1 = Keris(p++)
+|output1quantity = 1
+|output1cost = No
+}}
+}}
+
+==Item sources==
+{{Drop sources|Keris}}
+
+===Shop locations===
+{{Store locations list|Keris}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 21 September 2022
+|update = Tombs of Amascut Changes & Beta Tweaks
+|change = The word "chink" has been swapped with "gap" when players deal a critical hit to kalphites and scabarites with the keris. ("''You slip your weapon through a chink in the creature's chitin, landing a vicious blow.''")
+}}
+{{Subject changes
+|date = 7 July 2021
+|update = Small Changes & Tweaks
+|poll =
+|change = The position of the weapon and its variants on female players has been adjusted so that they appear to be equipped properly.
+}}
+{{Subject changes footer}}
+
+==Trivia==
+* Originally, Osman claimed that it was created by followers of [[Elidinis]] specifically to smite the followers of [[Scabaras]].{{CiteNPC|npc=Osman|quote=We discovered a stash of them in some of our investigations. As far as we have been able to determine, it was created by worshippers of Elidinis in order to smite the followers of Scabaras. They are specially enchanted against both scarab creatures and kalphites...which is odd, since we thought the two races to be entirely different.}} After the dialogue updates with [[Beneath Cursed Sands]] however, this dialogue was removed, and he now simply says that "the enchantments upon them make them very useful against both scarabs and kalphites".
+* Keris is one of five daggers with its blade pointing down; the other four are the [[dragon dagger]], [[abyssal dagger]], [[killer's knife]], and [[hunting knife]].
+* The keris is based on a real-world weapon, the ''{{Wp|kris}}'' (sometimes kêrìs), originating from the Javanese culture in Indonesia.
+
+==References==
+{{Reflist}}
+
+{{Stab weapons}}
+{{Attribute_affinities}}
+{{Contact!}}
+
+[[Category:Weapons that inflict poison]]
